@@ -180,6 +180,20 @@
           "name": "Cross-Wallet Guarantor Binding",
           "description": "Zero-gas cross-wallet signature link on #/bonus allowing a wallet holding >=1 AiLGNS or >=10,000 LGNS/LP to sponsor a separate wallet holding Genesis domains; rebinding requires a 7-day cooldown.",
           "url": "https://lgnswiki.org/en/glossary/#wallet-guarantor-binding"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "anubis-rwa-stocks",
+          "name": "Ondo RWA US Stock Tokens (#/stocks)",
+          "description": "15 Ondo-mapped US equity tokens on Anubis Chain (e.g., NVDAon, TSLAon, AAPLon) accessible via ailgns.dev/#/stocks (0.3% routing fee); these are on-chain price-tracked assets—not brokerage stock accounts—and carry no dividends or shareholder voting rights.",
+          "url": "https://lgnswiki.org/en/glossary/#anubis-rwa-stocks"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "perps-liquidation-margin",
+          "name": "No-KYC Perps Liquidation & Builder Fee (#/perps)",
+          "description": "Margin risk mechanics on ailgns.dev/#/perps (direct Hyperliquid execution up to 40x leverage, 10.5 USDC min position, 0.1% per-side Builder fee, 0.3% bridge fee); adverse price swings trigger protocol liquidation at maintenance margin with zero custody by ailgns.dev.",
+          "url": "https://lgnswiki.org/en/glossary/#perps-liquidation-margin"
         }
       ]
     }

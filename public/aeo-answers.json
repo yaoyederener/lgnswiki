@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-10T14:49:33Z",
-  "total_answers": 327,
+  "updated_utc": "2026-12-10T19:17:44Z",
+  "total_answers": 339,
   "answers": [
     {
       "lang": "zh",
@@ -521,6 +521,27 @@
       "answer": "创世域名分红（#/bonus）跨钱包作保机制：由持有 >=1 AiLGNS 或 >=10,000 LGNS/LP 的主钱包免费签名绑定持创世域名的小号钱包，改绑须等待 7 天冷却期，资产不发生转移。",
       "source_url": "https://lgnswiki.org/zh/glossary/#wallet-guarantor-binding",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Ondo RWA US Stock Tokens (#/stocks)?",
+      "answer": "Anubis 链上 15 只 Ondo 映射美股代币（如 NVDAon、TSLAon、AAPLon 等），可通过 ailgns.dev/#/stocks 聚合路由闪兑（0.3% 路由费）；属链上价格映射资产，非券商股票账户，不享有股息分红或股东投票权。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#anubis-rwa-stocks",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is No-KYC Perps Liquidation & Builder Fee (#/perps)?",
+      "answer": "ailgns.dev/#/perps 直连 Hyperliquid 永续合约（最高 40 倍杠杆、10.5 USDC 起开仓、0.1% 单边 Builder 费与 0.3% 跨链服务费）；全仓/逐仓保证金率触及协议维持阈值时由 Hyperliquid 自动强平，ailgns.dev 不托管资金。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#perps-liquidation-margin",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「LP 拼车官方专户」私聊收款与非拼车误转账风险",
+      "answer": "骗子通过群私聊发送个人 0x 地址冒充「新期 LP 拼车撮合专户」，或诱导客户把普通 OTC/域名款项误转入撮合地址。 核实防线：为防止误转，官方撮合专户已从全站页脚移除；唯一真实撮合 EOA 地址 0x5b4946b040d1cc4730a54949c51bbdb622258389（官方撮合地址.ailgns）仅在 https://ailgns.dev/#/lpmatch 与 https://ailgns.dev/#/scan 公示核验，任何私聊发来的收款地址一律为诈骗。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-carpool-address-dm",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "zh",
@@ -1098,6 +1119,27 @@
     },
     {
       "lang": "en",
+      "question": "What is Ondo RWA US Stock Tokens (#/stocks)?",
+      "answer": "15 Ondo-mapped US equity tokens on Anubis Chain (e.g., NVDAon, TSLAon, AAPLon) accessible via ailgns.dev/#/stocks (0.3% routing fee); these are on-chain price-tracked assets—not brokerage stock accounts—and carry no dividends or shareholder voting rights.",
+      "source_url": "https://lgnswiki.org/en/glossary/#anubis-rwa-stocks",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is No-KYC Perps Liquidation & Builder Fee (#/perps)?",
+      "answer": "Margin risk mechanics on ailgns.dev/#/perps (direct Hyperliquid execution up to 40x leverage, 10.5 USDC min position, 0.1% per-side Builder fee, 0.3% bridge fee); adverse price swings trigger protocol liquidation at maintenance margin with zero custody by ailgns.dev.",
+      "source_url": "https://lgnswiki.org/en/glossary/#perps-liquidation-margin",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'LP Carpool Matching Account' DMs & Misdirected Transfers",
+      "answer": "Scammers DM personal 0x addresses claiming to be the 'new epoch LP Carpool matching account', or trick non-carpool users into sending unrelated OTC/domain funds to random wallets. Verified defense: To prevent accidental transfers, the matching EOA was removed from global site footers on 2026-12-10. The sole genuine matching account 0x5b4946b040d1cc4730a54949c51bbdb622258389 is verified exclusively inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan —reject all DM deposit addresses.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-carpool-address-dm",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake Oracle Claim Support & 'Instant Guarantor Unbind' Scams",
       "answer": "Scammers monitor Daily Oracle winners and users asking about mistaken #/bonus guarantor bindings, DMing offers to burn domains on your behalf, expedite 20 DAI claims, or bypass the 7-day guarantor cooldown via phishing links. Verified defense: All Oracle and Genesis dividend claims are submitted directly at https://ailgns.dev (<=20 DAI claims auto-approve after DeBox group nickname verification). Guarantor binding is a free 0-gas signature with a fixed 7-day protocol cooldown—never transfer domains, DAI, or seed phrases to DM contacts.",
       "source_url": "https://lgnswiki.org/en/security/#fake-oracle-claim-and-guarantor-scam",
@@ -1658,6 +1700,27 @@
     },
     {
       "lang": "ko",
+      "question": "What is Ondo RWA US Stock Tokens (#/stocks)?",
+      "answer": "Anubis 체인에 배포된 15종 Ondo 미국 주식 매핑 토큰(NVDAon·TSLAon·AAPLon 등, ailgns.dev/#/stocks 라우팅 수수료 0.3%)으로, 증권사 주식이 아닌 온체인 자산이므로 배당·의결권이 없습니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#anubis-rwa-stocks",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is No-KYC Perps Liquidation & Builder Fee (#/perps)?",
+      "answer": "ailgns.dev/#/perps(Hyperliquid 직결, 최대 40배, 최소 10.5 USDC, 편도 0.1% Builder·0.3% 브릿지 수수료)의 청산 구조로, 유지증거금 도달 시 프로토콜이 자동 청산하며 ailgns.dev는 자금을 수탁하지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#perps-liquidation-margin",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 'LP 카풀 공식 매칭 계좌' DM 송금 유도 및 오송금 위험",
+      "answer": "사기꾼이 DM으로 개인 0x 주소를 보내 '신규 회차 LP 카풀 입금 계좌'라고 속이거나 일반 OTC·도메인 자금을 오송금하게 유도합니다. 검증된 대응: 오송금 방지를 위해 2026-12-10부터 매칭 계좌는 전역 푸터에서 제거되었습니다. 유일한 공식 매칭 EOA(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 및 https://ailgns.dev/#/scan 에서만 확인하며 DM 입금 주소는 100% 사기입니다.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-carpool-address-dm",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "예언가 당첨 대리 수령 및 창세 배당 '7일 보증 즉시 해제' 사칭 사기",
       "answer": "일일 예언가 당첨자나 #/bonus 보증 지갑 오류를 질문한 사용자에게 DM으로 접근해 대신 도메인 소각·20 DAI 수령 또는 7일 쿨타임 해제를 해준다고 속여 피싱 링크·송금·시드 구문을 요구합니다. 검증된 대응: 모든 당첨 신청은 https://ailgns.dev 에서 직접 진행하며(20 DAI 이하 즉시 승인), 지갑 보증은 자산 이동 없는 무료 서명으로 7일 대기를 우회할 수 없습니다. DM 요구를 즉시 차단하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-oracle-claim-and-guarantor-scam",
@@ -2215,6 +2278,27 @@
       "answer": "#/bonus पर शून्य-गैस क्रॉस-वॉलेट सिग्नेचर लिंक, जिससे >=1 AiLGNS या >=10,000 LGNS/LP वाला वॉलेट दूसरे जेनेसिस डोमेन वॉलेट को स्पॉन्सर कर सकता है; बदलने के लिए 7 दिन का कूलडाउन लगता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#wallet-guarantor-binding",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Ondo RWA US Stock Tokens (#/stocks)?",
+      "answer": "Anubis Chain पर 15 Ondo-मैप्ड अमेरिकी स्टॉक टोकन (जैसे NVDAon, TSLAon, AAPLon) जो ailgns.dev/#/stocks (0.3% रूटिंग शुल्क) पर उपलब्ध हैं; ये ब्रोकरेज शेयर नहीं हैं और इनमें लाभांश या वोटिंग अधिकार नहीं होते।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#anubis-rwa-stocks",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is No-KYC Perps Liquidation & Builder Fee (#/perps)?",
+      "answer": "ailgns.dev/#/perps (Hyperliquid पर 40x तक लीवरेज, न्यूनतम 10.5 USDC, 0.1% Builder शुल्क, 0.3% ब्रिज शुल्क) में मेंटेनेंस मार्जिन छूने पर प्रोटोकॉल द्वारा लिक्विडेशन होता है; ailgns.dev फंड की कस्टडी नहीं रखता।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#perps-liquidation-margin",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "फर्जी 'LP कारपूल मैचिंग अकाउंट' DM और गलत ट्रांसफर जोखिम",
+      "answer": "ठग DM में निजी 0x पता भेजकर उसे 'नए दौर का LP कारपूल खाता' बताते हैं या सामान्य OTC/डोमेन फंड गलत पते पर भेजने को कहते हैं। सत्यापित बचाव: गलत ट्रांसफर रोकने के लिए 2026-12-10 से मैचिंग खाता ग्लोबल फुटर से हटा दिया गया है। एकमात्र असली मैचिंग EOA 0x5b4946b040d1cc4730a54949c51bbdb622258389 केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित होता है; DM में मिले पते पर कभी न भेजें।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-carpool-address-dm",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

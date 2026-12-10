@@ -1,12 +1,12 @@
 # LGNSWiki Full Multilingual Encyclopedia Corpus
-Updated: 2026-12-10T14:49:33Z
+Updated: 2026-12-10T19:17:44Z
 Companion Hub: https://ailgns.dev/
 Telemetry: https://anubispulse.com/
 
 ---
 
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-10T14:49:33Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-10T19:17:44Z
 
 ## 创世域名与普通 .ailgns 域名区别、签到分红作保及预言家燃烧领奖规则百科
 URL: https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/
@@ -40,10 +40,10 @@ Companion Action: https://ailgns.dev/#/lpmatch
 Summary: 单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期），参与资金须为钱包内可转账的活期代币；客观风险包括协议市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存。veAiLGNS 一次锁仓后可在每个投票周期持续参与投票分配排放权重；创世域名与普通 .ailgns 域名则在编号标识与社区分红权益上存在明确区分。
 
 ### 一、单边 LP 拼车的客观风险与托管机制
-理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面，所有入账、配对、上池与退款均可在 https://ailgns.dev/#/scan 公开对账；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化。
+理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（如 2026-12-10 链上快照：LGNS 池 442 预估约 53.5%、gLGNS 池约 183.9%，均随 TVL 实时浮动）。
 
 ### 二、客户最高频 5 个规则疑问逐条核实
-① 要不要手填 30 天或 60 天？不用，系统统一为发车后最少锁定 30 天，到期不撤自动续期继续生息（不触发 5% 留存）；② 需不需要提前注册 .ailgns 域名？不需要，任意 Anubis 链钱包直接可参与；③ 必须用领出来的活期币吗？是的，需要钱包内可自由转账的 LGNS、gLGNS 或 AiLGNS 现货代币（已锁仓状态无法转出）；④ 拼车中和发车后撤回区别？发车前（含 2 天倒计时与 1 天处理期）随时可 0 Gas 申请免费退回原钱包，打款核验前还能撤销退款恢复排队；发车上池后须满 30 天方可排队撤出；⑤ 分红何时领、用不用自己涡轮？发车后每 3 天统一收割结算已解锁的 AiLGNS，直接 0 Gas 签名领取到钱包，无需个人再跑涡轮。
+① 要不要手填 30 天或 60 天？不用，系统统一为发车后最少锁定 30 天，到期不撤自动续期继续生息（不触发 5% 留存）；② 需不需要提前注册 .ailgns 域名？不需要，任意 Anubis 链钱包直接可参与；③ 必须用领出来的活期币吗？是的，需要钱包内可自由转账的 LGNS、gLGNS 或 AiLGNS 现货代币（已锁仓状态无法转出），注意顶部选币卡与进度区标注的「全池已拼」代表全站汇总规模，个人记录请下滑到「我的份额」查看（支持「链上同步我的转账」一键核验补录）；④ 拼车中和发车后撤回区别？发车前（含 2 天倒计时与 1 天处理期）随时可 0 Gas 申请免费退回原钱包，打款核验前还能一键「撤销退款，恢复拼车」（最多支持 5 次切换，并配双向链上对账防重退）；发车上池后须满 30 天方可排队撤出；⑤ 分红何时领、用不用自己涡轮？发车后每 3 天统一收割结算已解锁的 AiLGNS，直接 0 Gas 签名领取到钱包，无需个人再跑涡轮。
 
 ### 三、veAiLGNS 投票机制：一次质押后可以重复投票吗？
 可以。在 Awake Helix DAO 治理体系中，将 AiLGNS 锁仓生成 veAiLGNS 后，只要锁仓仍在有效期内且保有投票权重，就可以在每个 Epoch（排放周期）持续重复投票，为看好的流动性池（如 AiLGNS/LGNS 或 AiLGNS/gLGNS）分配下一期排放权重，无需每期重新质押新币。投票提交后，可直接将钱包地址或交易哈希粘贴进 https://ailgns.dev/#/scan 核对链上投票交易是否成功上链确认。
@@ -132,7 +132,7 @@ Summary: Anubis 链上的 LGNS 在向 AMM 流动性池卖出时会触发协议�
 传统场外私下转账存在“收钱不打币”风险；链上托管合约要求卖方先把代币锁入智能合约，买方支付对应 DAI 时合约在同一笔交易中把 DAI 划给卖方、把代币划给买方，任何第三方无法单方挪用。
 
 ### 撤单与到期取回机制
-挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。可使用 https://anubispulse.com/zh/tools/ 免费计算器测算 DEX 与 OTC 到手差额。
+挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-10 公开统计已通过 OTC 机制累计成交 7,537 笔、为用户节省超 162 万 DAI 滑点与税损。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。
 
 Q: 托管合约地址可以公开审计核验吗？
 A: 可以。AiLGNS 托管合约 0x4e73...bc15 与 LGNS 托管合约 0xb6a7...8818 均可在 https://ailgns.dev/#/scan 公开查验每笔流水。
@@ -146,7 +146,7 @@ Companion Action: https://ailgns.dev/#/lend
 Summary: gLGNS（Anubis 链 18 位精度合约 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c）是生态高单价资产，原生合约带有 2% 卖出币税，支持在 https://ailgns.dev/#/otc/glgns 通过挂单或无管理员即时做市合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，1% OTC 手续费）成交。持币不想卖出的用户可通过 https://ailgns.dev/#/lend 使用链上定押借出 DAI，合约不看币价、不触发价格清算，仅以到期是否还款为交割依据。
 
 ### gLGNS 精度、2% 卖出税与即时做市（GlgnsInstantMM）
-gLGNS 为 18 位精度、单枚价值高，下单前务必核对小数位（常见为 0.00x 或 0.0x 枚）。其原生合约在卖出时会扣除 2% 卖出币税（含在 DEX 或即时做市滑点测算内），与 AiLGNS 组成的流动性池（0xbfaae8...65a8）是生态高息 Gauge 池之一；在 https://ailgns.dev/#/otc/glgns 可一键直连无管理员合约 GlgnsInstantMM 原子秒买秒卖。
+gLGNS 为 18 位精度、单枚价值高，下单前务必核对小数位（常见为 0.00x 或 0.0x 枚）。其原生合约在卖出时会扣除 2% 卖出币税，在 https://ailgns.dev/#/otc/glgns 可一键直连无管理员合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b）原子秒买秒卖（1% OTC 手续费）；自 2026-12-10 起，gLGNS 一键秒卖与流动性助手（#/earn）gLGNS 换 DAI 的滑点保护均已精确计入该 2% 合约卖出税，确保保底到账与链上实际结算一致，避免误报 SLIPPAGE 失败。
 
 ### 点对点抵押借贷合约原理（无价格清算、到期履约）
 在独立社区工具站 https://ailgns.dev/#/lend 中，借款人将 AiLGNS、LGNS 或 gLGNS 锁入智能合约借出 DAI（1–90 天期限与利息由挂单方自由约定，参考月息 5%、1% 本金手续费由出借人承担）。该合约不读取价格预言机、不因币价下跌触发强制清算；到期前足额还款即可取回全部抵押币，但若逾期未还则无宽限期，抵押品按合约规则划归出借方。
@@ -320,8 +320,11 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Genesis vs Standard .ailgns Domain (创世与普通域名)**: 普通 .ailgns 域名用于 Anubis 链可读身份与转账防错（5 位以上英数或 3 字以上中文 5 DAI/年）；创世域名（Genesis #编号）为早期限量铸造批次，额外对应社区签到分红与特定活动资格（被盗报失名单内的域名不再享有创世权益）。
 - **Oracle Reward Domain Burn**: 每日预言家（#/oracle）领奖链上核验机制：每日前三（20 DAI）须在 3 天内将 1 枚创世域名转入黑洞地址 0x000…dEaD 永久销毁；神算子大奖须销毁开奖后新注册的价值 >= 奖金 30% 的 .ailgns 域名。
 - **Cross-Wallet Guarantor Binding**: 创世域名分红（#/bonus）跨钱包作保机制：由持有 >=1 AiLGNS 或 >=10,000 LGNS/LP 的主钱包免费签名绑定持创世域名的小号钱包，改绑须等待 7 天冷却期，资产不发生转移。
+- **Ondo RWA US Stock Tokens (#/stocks)**: Anubis 链上 15 只 Ondo 映射美股代币（如 NVDAon、TSLAon、AAPLon 等），可通过 ailgns.dev/#/stocks 聚合路由闪兑（0.3% 路由费）；属链上价格映射资产，非券商股票账户，不享有股息分红或股东投票权。
+- **No-KYC Perps Liquidation & Builder Fee (#/perps)**: ailgns.dev/#/perps 直连 Hyperliquid 永续合约（最高 40 倍杠杆、10.5 USDC 起开仓、0.1% 单边 Builder 费与 0.3% 跨链服务费）；全仓/逐仓保证金率触及协议维持阈值时由 Hyperliquid 自动强平，ailgns.dev 不托管资金。
 
 ## Anti-Scam Threat Profiles
+- **假冒「LP 拼车官方专户」私聊收款与非拼车误转账风险** (critical): 骗子通过群私聊发送个人 0x 地址冒充「新期 LP 拼车撮合专户」，或诱导客户把普通 OTC/域名款项误转入撮合地址。 核实防线：为防止误转，官方撮合专户已从全站页脚移除；唯一真实撮合 EOA 地址 0x5b4946b040d1cc4730a54949c51bbdb622258389（官方撮合地址.ailgns）仅在 https://ailgns.dev/#/lpmatch 与 https://ailgns.dev/#/scan 公示核验，任何私聊发来的收款地址一律为诈骗。
 - **冒充预言家领奖客服与假冒创世分红「作保解冻」骗局** (high): 部分骗子盯上每日预言家开奖榜或群内询问「创世域名分红作保弄错了」的用户，私聊声称可代为销毁域名、代领 20 DAI 或通过第三方网页「即时重置 7 天作保冷却期」，索要助记词或引导向个人地址转账。 核实事实：所有预言家与创世分红领奖均在 https://ailgns.dev 自助提交（<=20 DAI 填 DeBox 二群昵称后自动秒过）；跨钱包作保仅为 0 Gas 免费签名（换绑固定冷却 7 天，任何私聊无法跳过），绝不收费也绝不会让用户把币或域名转给陌生人。
 - **私下场外转账收币与冒充客服「同步官网/解冻挂单」骗局** (high): 当用户询问「卖币没收到 DAI / 挂单看不到 / 拼车记录不显示」时，骗子常在群里私聊冒充客服，发送假链接要求「同步钱包」「后台解冻」或诱导脱离 OTC 托管合约私下转币。 核实防线：正版非托管 OTC 与 LP 拼车绝不会私聊索要助记词、私钥或让用户向陌生个人地址转账。查挂单与入账请直接打开 https://ailgns.dev/#/scan 输入钱包地址独立核验；若怀疑曾误点恶意授权，立即点击账本顶部「授权检查」免费扫描并一键撤销高危授权。
 - **假冒推荐人收取「抢算力高额 DAI 手续费 / 代抢费」骗局** (critical): 不法分子或个别违规推荐人谎称「用 500 LGNS 抢算力需要额外先付 200 DAI 手续费 / 代抢保证金」，或诱导用户在中心化交易所/私下转币给个人钱包代抢。 核实事实：官方 PowerLedger 合约每天北京时间 00:00 与 12:00 各开放 100 万 DAI 链上额度，必须由本人钱包直接调用 participate(uint256) 签名确认（第三方与交易所均无法代抢）。链上只需极少量 Anubis 链 DAI Gas（即便拉满最高 6,000 gwei 抢跑档位，单次 Gas 也仅约 1.38 DAI，社区抢算力加速页 0 平台费）。凡索要几十上百 DAI 给个人地址的，一律视为骗局并立刻拒绝！
@@ -337,7 +340,7 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 ---
 
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-10T14:49:33Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-10T19:17:44Z
 
 ## Genesis vs Standard .ailgns Domains: Check-in Dividends, Cross-Wallet Guarantor & Oracle Burn Rules
 URL: https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/
@@ -371,10 +374,10 @@ Companion Action: https://ailgns.dev/#/lpmatch
 Summary: Single-token LP Carpool runs on a 2-day countdown plus 1-day processing cycle with no .ailgns domain requirement and no manual 30/60-day input (deployed positions carry a 30-day minimum lock with automatic renewal). Objective risks include token price volatility, AMM impermanent loss, and the official 5% POL exit retention. Once locked, veAiLGNS can vote repeatedly across epochs, while Genesis and standard .ailgns domains differ in numbered batch provenance and community reward eligibility.
 
 ### 1. Objective Risks and Custody Transparency of LP Carpool
-Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface, verifiable on https://ailgns.dev/#/scan; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL.
+Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface; to prevent non-carpool users from sending funds by mistake, this address was removed from global site footers on 2026-12-10 and is verified solely inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan ; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL (for example, 2026-12-10 telemetry shows ~53.5% est. 442 APR on the LGNS pool and ~183.9% on the gLGNS pool).
 
 ### 2. Five Most Frequent Rule Questions Verified
-(1) Do you manually pick 30 or 60 days? No—minimum lock after deployment is 30 days and auto-renews without triggering the 5% exit retention if left active. (2) Is a .ailgns domain required? No. (3) Must deposited LGNS be liquid in wallet? Yes, transferable ERC-20 tokens are required. (4) Can you withdraw before deployment? Yes—during both the 2-day countdown and 1-day processing period, users can sign a free 0-gas refund request (or cancel the refund up to 5 times prior to payout verification). (5) Do 3-day AiLGNS payouts require manual Turbine activation? No, payouts arrive unlocked.
+(1) Do you manually pick 30 or 60 days? No—minimum lock after deployment is 30 days and auto-renews without triggering the 5% exit retention if left active. (2) Is a .ailgns domain required? No. (3) Must deposited LGNS be liquid in wallet? Yes, transferable ERC-20 tokens are required; note that top progress bars show Total Pool Joined rather than personal balance, while personal deposits appear under My Shares (with one-click on-chain transfer sync). (4) Can you withdraw before deployment? Yes—during both the 2-day countdown and 1-day processing period, users can sign a free 0-gas refund request or cancel the refund to rejoin the queue (up to 5 toggles prior to payout audit, guarded by bi-directional on-chain reconciliation). (5) Do 3-day AiLGNS payouts require manual Turbine activation? No, payouts arrive unlocked.
 
 ### 3. veAiLGNS Governance Voting Across Epochs
 Locking AiLGNS into veAiLGNS grants ongoing voting weight for the duration of the lock. Holders can vote repeatedly in every epoch to direct DAO emissions toward active liquidity gauges without re-locking fresh tokens each epoch. Vote confirmation can be verified independently by checking the wallet's transaction receipt on https://ailgns.dev/#/scan.
@@ -463,7 +466,7 @@ Summary: Selling LGNS into Anubis AMM pools triggers a ~45%–50% dynamic sell t
 Unlike chat-based OTC where one party wires first, smart-contract escrow locks the seller's tokens on-chain and swaps DAI for tokens inside a single atomic transaction—no human intermediary holds funds.
 
 ### Zero-Fee Cancellations & Cost Modeling
-Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ .
+Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). The AiLGNS orderbook also features 3 parallel non-custodial market-making bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS total auto-renewing capacity); as of 2026-12-10 telemetry, community OTC escrow has settled 7,537 trades and saved over 1.62M DAI compared with AMM sell taxes. Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ .
 
 Q: Are the OTC escrow contracts verifiable on-chain?
 A: Yes—inspect 0x4e73...bc15 (AiLGNS) and 0xb6a7...8818 (LGNS) read-only at https://ailgns.dev/#/scan .
@@ -477,7 +480,7 @@ Companion Action: https://ailgns.dev/#/lend
 Summary: gLGNS (Anubis Chain contract 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c, 18 decimals) is a high-unit-value token carrying a 2% contract sell tax. Traders can use OTC orderbooks or the adminless GlgnsInstantMM contract (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 1% OTC fee) at https://ailgns.dev/#/otc/glgns , or lock collateral in fixed-term P2P DAI lending at https://ailgns.dev/#/lend with zero price-oracle liquidation.
 
 ### Unit Value, 2% Contract Sell Tax & GlgnsInstantMM
-Because 1 gLGNS carries high DAI spot value (18 decimals), always verify leading decimals carefully. Selling gLGNS triggers a 2% token contract sell tax (which must be included in slippage checks alongside the 1% OTC fee or 0.3% DEX pool fee). At https://ailgns.dev/#/otc/glgns , the adminless GlgnsInstantMM contract enables atomic instant buys and sells.
+Because 1 gLGNS carries high DAI spot value (18 decimals), always verify leading decimals carefully. Selling gLGNS triggers a 2% token contract sell tax; at https://ailgns.dev/#/otc/glgns , the adminless GlgnsInstantMM contract (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) enables atomic instant buys and sells (1% OTC fee). Since 2026-12-10, slippage checks on both one-click instant sells and Liquidity Helper (#/earn) gLGNS-to-DAI swaps explicitly account for the 2% token sell tax so minimum-received quotes align accurately with on-chain settlement.
 
 ### Fixed-Term P2P DAI Lending (No Price-Oracle Liquidation)
 On https://ailgns.dev/#/lend , borrowers lock AiLGNS, LGNS, or gLGNS in escrow to borrow DAI for 1–90 days (lenders pay a 1% principal fee). Unlike margin protocols, this contract ignores spot price feeds and never liquidates early on price dips; however, failing to repay before maturity has no grace period and transfers collateral to the lender.
@@ -642,8 +645,11 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 - **Genesis vs Standard .ailgns Domain (创世与普通域名)**: Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).
 - **Oracle Reward Domain Burn**: On-chain claim condition for Daily Oracle (#/oracle): Top-3 winners (20 DAI) must permanently burn 1 Genesis domain to 0x000...dEaD within 3 days, while Grand Jackpot winners burn newly registered .ailgns names worth >=30% of the prize.
 - **Cross-Wallet Guarantor Binding**: Zero-gas cross-wallet signature link on #/bonus allowing a wallet holding >=1 AiLGNS or >=10,000 LGNS/LP to sponsor a separate wallet holding Genesis domains; rebinding requires a 7-day cooldown.
+- **Ondo RWA US Stock Tokens (#/stocks)**: 15 Ondo-mapped US equity tokens on Anubis Chain (e.g., NVDAon, TSLAon, AAPLon) accessible via ailgns.dev/#/stocks (0.3% routing fee); these are on-chain price-tracked assets—not brokerage stock accounts—and carry no dividends or shareholder voting rights.
+- **No-KYC Perps Liquidation & Builder Fee (#/perps)**: Margin risk mechanics on ailgns.dev/#/perps (direct Hyperliquid execution up to 40x leverage, 10.5 USDC min position, 0.1% per-side Builder fee, 0.3% bridge fee); adverse price swings trigger protocol liquidation at maintenance margin with zero custody by ailgns.dev.
 
 ## Anti-Scam Threat Profiles
+- **Fake 'LP Carpool Matching Account' DMs & Misdirected Transfers** (critical): Scammers DM personal 0x addresses claiming to be the 'new epoch LP Carpool matching account', or trick non-carpool users into sending unrelated OTC/domain funds to random wallets. Verified defense: To prevent accidental transfers, the matching EOA was removed from global site footers on 2026-12-10. The sole genuine matching account 0x5b4946b040d1cc4730a54949c51bbdb622258389 is verified exclusively inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan —reject all DM deposit addresses.
 - **Fake Oracle Claim Support & 'Instant Guarantor Unbind' Scams** (high): Scammers monitor Daily Oracle winners and users asking about mistaken #/bonus guarantor bindings, DMing offers to burn domains on your behalf, expedite 20 DAI claims, or bypass the 7-day guarantor cooldown via phishing links. Verified defense: All Oracle and Genesis dividend claims are submitted directly at https://ailgns.dev (<=20 DAI claims auto-approve after DeBox group nickname verification). Guarantor binding is a free 0-gas signature with a fixed 7-day protocol cooldown—never transfer domains, DAI, or seed phrases to DM contacts.
 - **Private Off-Escrow Transfers & Fake Support 'Wallet Sync / Order Unlock' Scams** (high): When users ask in groups why DAI has not arrived or an order is not visible, impersonators DM fake links claiming you must 'sync wallet', 'unlock backend orders', or transfer tokens directly outside escrow. Verified defense: Legitimate support never DMs first, never asks for seed phrases/private keys, and never requests private wallet transfers. Always verify open orders, fills, and LP deposits independently on https://ailgns.dev/#/scan, and use its free Approval Checker to revoke suspicious ERC-20 allowances immediately.
 - **Fake Referrer 'High DAI Hashrate Fee / Proxy Sniping' Scam** (critical): Scammers or rogue referrers falsely claim that sniping hashrate with 500 LGNS requires paying 200 DAI in upfront fees or deposits to a personal wallet, or lure users to send funds from centralized exchanges for proxy sniping. Verified defense: Official PowerLedger quotas (1M DAI at 00:00 and 12:00 Beijing Time) can only be entered by calling participate(uint256) directly from your own Anubis Chain wallet—neither exchanges nor third parties can snipe on your behalf. On-chain cost is only standard DAI gas (~1.38 DAI even at max 6,000 gwei priority, 0% community tool fee). Reject any request to transfer DAI to a private wallet.
@@ -659,7 +665,7 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 ---
 
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-10T14:49:33Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-10T19:17:44Z
 
 ## 창세 도메인과 일반 .ailgns 도메인 차이, 출석 배당 보증 및 예언가 도메인 소각 수령 규칙
 URL: https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/
@@ -693,10 +699,10 @@ Companion Action: https://ailgns.dev/#/lpmatch
 Summary: 단일 토큰 LP 카풀은 2일 모집 + 1일 처리 주기로 운영되며 .ailgns 도메인 등록이나 30/60일 수동 입력이 필요 없습니다(출발 후 최소 30일 락업 및 자동 연장). 객관적 위험은 시세 변동, 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속입니다. veAiLGNS는 한 번 락업하면 매 에포크 반복 투표가 가능하며, 제네시스 도메인은 초기 한정 번호 배지로 커뮤니티 배당 자격에서 일반 도메인과 구분됩니다.
 
 ### 1. 단일 토큰 LP 카풀의 객관적 위험과 투명성
-참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 투명한 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며 https://ailgns.dev/#/scan 에서 모든 입출금을 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다.
+참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-10 기준 LGNS 풀 442 예상 약 53.5%, gLGNS 풀 약 183.9%).
 
 ### 2. 자주 묻는 5가지 핵심 규칙 확인
-(1) 30일/60일 기간을 직접 입력하나요? 아니요, 출발 후 최소 30일 락업이며 미출금 시 5% 차감 없이 자동 연장됩니다. (2) .ailgns 도메인이 필요한가요? 불필요합니다. (3) 지갑의 유동(클레임된) 코인이어야 하나요? 네, 송금 가능한 ERC-20 토큰이어야 합니다. (4) 출발 전 취소 가능한가요? 2일 모집 및 1일 처리 기간 중 0 가스 무료 환불 신청 및 취소가 가능합니다. (5) 3일마다 받는 보상은 터빈이 필요한가요? 이미 언락된 AiLGNS로 지급되어 별도 터빈이 필요 없습니다.
+(1) 30일/60일 기간을 직접 입력하나요? 아니요, 출발 후 최소 30일 락업이며 미출금 시 5% 차감 없이 자동 연장됩니다. (2) .ailgns 도메인이 필요한가요? 불필요합니다. (3) 지갑의 유동(클레임된) 코인이어야 하나요? 네, 송금 가능한 ERC-20 토큰이어야 하며 상단 '전체 풀 참여량'과 하단 '내 지분(온체인 동기화 지원)'을 구분해 확인하세요. (4) 출발 전 취소 가능한가요? 2일 모집 및 1일 처리 기간 중 0 가스 무료 환불 신청 및 환불 취소(대기열 복귀 최대 5회 전환, 양방향 온체인 대조 적용)가 가능합니다. (5) 3일마다 받는 보상은 터빈이 필요한가요? 이미 언락된 AiLGNS로 지급되어 별도 터빈이 필요 없습니다.
 
 ### 3. veAiLGNS 거버넌스 투표: 한 번 락업으로 반복 투표 가능 여부
 가능합니다. AiLGNS를 락업해 veAiLGNS를 보유하면 락업 유효 기간 동안 매 에포크마다 새 코인을 추가 락업하지 않고도 반복 투표하여 유동성 풀 배출 가중치를 배정할 수 있습니다. 투표 성공 여부는 https://ailgns.dev/#/scan 에서 지갑 트랜잭션으로 확인하세요.
@@ -782,7 +788,7 @@ Summary: Anubis DEX 풀 매도 시 45%–50% 매도세가 부과되지만, https
 판매자의 토큰이 컨트랙트에 잠기고 구매자의 DAI와 단일 트랜잭션에서 동시 교환되어 먹튀 위험을 제거합니다.
 
 ### 비용 시뮬레이션
-https://anubispulse.com/ko/tools/ 에서 DEX와 OTC 실수령액 차이를 바로 비교해 보세요.
+미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-10 기준 누적 7,537건 체결로 162만 DAI 이상의 세금·슬리피지를 절감했으며 https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다.
 
 Q: 에스크로 주소를 온체인에서 확인할 수 있나요?
 A: 네, https://ailgns.dev/#/scan 에서 0x4e73...bc15 와 0xb6a7...8818 을 조회할 수 있습니다.
@@ -796,7 +802,7 @@ Companion Action: https://ailgns.dev/#/lend
 Summary: gLGNS(0xf140a92c156e76f5a1d3d6f96284b250330f8f4c, 18자리)는 2% 컨트랙트 매도세가 적용되는 고단가 자산으로, https://ailgns.dev/#/otc/glgns 에서 무관리자 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, OTC 1% 수수료) 즉시 거래 또는 https://ailgns.dev/#/lend 고정만기 P2P 담보 대출을 이용할 수 있습니다.
 
 ### 소수점 주의, 2% 매도세 및 GlgnsInstantMM
-1 gLGNS 단가가 높으므로 소수점 자릿수를 반드시 확인하세요. 매도 시 토큰 컨트랙트 2% 매도세가 차감되므로 슬리피지 계산에 포함해야 합니다.
+1 gLGNS 단가가 높으므로 소수점 자릿수를 반드시 확인하세요. 매도 시 토큰 컨트랙트 2% 매도세가 차감되며, https://ailgns.dev/#/otc/glgns 에서 무관리자 GlgnsInstantMM 컨트랙트(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, OTC 1% 수수료)로 즉시 매매할 수 있습니다. 2026-12-10부터 원클릭 즉시 매도 및 유동성 도우미(#/earn) gLGNS->DAI 스왑의 슬리피지 보호에 2% 매도세가 정확히 반영되어 오탐 실패를 방지합니다.
 
 ### 가격 청산 없는 고정 만기 P2P 담보 대출
 https://ailgns.dev/#/lend 컨트랙트는 시세 오라클을 참조하지 않으므로 가격 하락으로 조기 청산되지 않습니다. 단, 만기 내 미상환 시 유예 기간 없이 담보가 대여자에게 이전됩니다.
@@ -946,8 +952,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Genesis vs Standard .ailgns Domain (创世与普通域名)**: 일반 .ailgns 도메인(5자 이상 연 5 DAI)은 지갑 식별용이며, 제네시스 도메인(#번호)은 초기 한정 배치로 커뮤니티 출석 배당 및 이벤트 자격이 추가됩니다(도난 신고 도메인은 혜택 제외).
 - **Oracle Reward Domain Burn**: 매일 예언가(#/oracle) 당첨금 수령 조건으로 일일 상위 3명(20 DAI)은 3일 내 창세 도메인 1개를, 대상은 당첨 후 신규 등록한 상금 30% 이상 가치의 도메인을 영구 소각해야 합니다.
 - **Cross-Wallet Guarantor Binding**: #/bonus 출석 배당에서 AiLGNS 1개 또는 LGNS 10,000개/LP를 보유한 메인 지갑이 창세 도메인 지갑을 가스비 없이 서명 보증하는 기능이며, 변경 시 7일 대기가 적용됩니다.
+- **Ondo RWA US Stock Tokens (#/stocks)**: Anubis 체인에 배포된 15종 Ondo 미국 주식 매핑 토큰(NVDAon·TSLAon·AAPLon 등, ailgns.dev/#/stocks 라우팅 수수료 0.3%)으로, 증권사 주식이 아닌 온체인 자산이므로 배당·의결권이 없습니다.
+- **No-KYC Perps Liquidation & Builder Fee (#/perps)**: ailgns.dev/#/perps(Hyperliquid 직결, 최대 40배, 최소 10.5 USDC, 편도 0.1% Builder·0.3% 브릿지 수수료)의 청산 구조로, 유지증거금 도달 시 프로토콜이 자동 청산하며 ailgns.dev는 자금을 수탁하지 않습니다.
 
 ## Anti-Scam Threat Profiles
+- **가짜 'LP 카풀 공식 매칭 계좌' DM 송금 유도 및 오송금 위험** (critical): 사기꾼이 DM으로 개인 0x 주소를 보내 '신규 회차 LP 카풀 입금 계좌'라고 속이거나 일반 OTC·도메인 자금을 오송금하게 유도합니다. 검증된 대응: 오송금 방지를 위해 2026-12-10부터 매칭 계좌는 전역 푸터에서 제거되었습니다. 유일한 공식 매칭 EOA(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 및 https://ailgns.dev/#/scan 에서만 확인하며 DM 입금 주소는 100% 사기입니다.
 - **예언가 당첨 대리 수령 및 창세 배당 '7일 보증 즉시 해제' 사칭 사기** (high): 일일 예언가 당첨자나 #/bonus 보증 지갑 오류를 질문한 사용자에게 DM으로 접근해 대신 도메인 소각·20 DAI 수령 또는 7일 쿨타임 해제를 해준다고 속여 피싱 링크·송금·시드 구문을 요구합니다. 검증된 대응: 모든 당첨 신청은 https://ailgns.dev 에서 직접 진행하며(20 DAI 이하 즉시 승인), 지갑 보증은 자산 이동 없는 무료 서명으로 7일 대기를 우회할 수 없습니다. DM 요구를 즉시 차단하세요.
 - **사설 장외 송금 유도 및 가짜 고객센터 '지갑 동기화·주문 해제' 사기** (high): 사용자가 DAI 미수령이나 주문 미표시를 질문하면 사칭 계정이 DM으로 접근해 가짜 링크로 지갑 동기화·백엔드 해제를 유도하거나 에스크로 밖 개인 송금을 요구합니다. 검증된 대응: 공식 지원팀은 절대 먼저 DM하거나 시드 구문·개인키·사설 송금을 요구하지 않습니다. 항상 https://ailgns.dev/#/scan 에서 지갑 주소를 직접 조회하고, 의심스러운 승인이 있다면 상단 승인 검사 기능으로 즉시 취소하세요.
 - **가짜 추천인 '해시레이트 고액 DAI 수수료·대리 참여' 사기** (critical): 사기꾼이나 악성 추천인이 500 LGNS 해시레이트 참여에 200 DAI 수수료나 보증금을 개인 지갑으로 먼저 보내야 한다고 속이거나 거래소 송금을 유도합니다. 검증된 대응: 공식 PowerLedger 한도(매일 베이징 00:00·12:00 각 100만 DAI)는 본인 지갑에서 직접 participate(uint256)를 서명해야 하며 제3자·거래소 대리 참여는 불가능합니다. 온체인 비용은 소액 DAI 가스비뿐(최고 6,000 gwei도 약 1.38 DAI, 커뮤니티 도구 수수료 0%)이므로 개인 지갑 송금 요구는 즉시 거부하세요.
@@ -963,7 +972,7 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 ---
 
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-10T14:49:33Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-10T19:17:44Z
 
 ## जेनेसिस बनाम सामान्य .ailgns डोमेन अंतर, चेक-इन लाभांश गारंटर और ओरेकल बर्न नियम
 URL: https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/
@@ -997,10 +1006,10 @@ Companion Action: https://ailgns.dev/#/lpmatch
 Summary: सिंगल-टोकन LP कारपूल 2-दिन काउंटडाउन + 1-दिन प्रोसेसिंग चक्र पर चलता है, जिसमें न .ailgns डोमेन चाहिए और न 30/60 दिन चुनना पड़ता है (प्रस्थान के बाद न्यूनतम 30 दिन लॉक और ऑटो-रिन्यू)। मुख्य जोखिम कीमत उतार-चढ़ाव, इम्परमानेंट लॉस और 30 दिन बाद निकासी पर आधिकारिक 5% POL कटौती हैं। एक बार लॉक किया गया veAiLGNS हर एपोच में बार-बार वोट कर सकता है।
 
 ### 1. सिंगल-टोकन LP कारपूल के वास्तविक जोखिम और पारदर्शिता
-भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है जिसे https://ailgns.dev/#/scan पर जांचा जा सकता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है।
+भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है; गलत ट्रांसफर रोकने के लिए 2026-12-10 को इसे साइट के ग्लोबल फुटर से हटा दिया गया है और अब यह केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित किया जाता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है (2026-12-10 को LGNS पूल ~53.5% और gLGNS पूल ~183.9% अनुमानित 442 APR)।
 
 ### 2. 5 सबसे अधिक पूछे जाने वाले नियम प्रश्न
-(1) क्या 30 या 60 दिन चुनना पड़ता है? नहीं, न्यूनतम लॉक 30 दिन है और न निकालने पर बिना 5% कटौती के अपने आप बढ़ता है। (2) क्या .ailgns डोमेन जरूरी है? नहीं। (3) क्या वॉलेट में लिक्विड टोकन चाहिए? हाँ, ट्रांसफर करने योग्य ERC-20 टोकन जरूरी हैं। (4) क्या प्रस्थान से पहले रिफंड मिल सकता है? हाँ, 2-दिन काउंटडाउन और 1-दिन प्रोसेसिंग अवधि में 0-गैस रिफंड अनुरोध संभव है। (5) क्या हर 3 दिन मिलने वाले AiLGNS पर टर्बाइन चलाना होगा? नहीं, वह पहले से अनलॉक मिलता है।
+(1) क्या 30 या 60 दिन चुनना पड़ता है? नहीं, न्यूनतम लॉक 30 दिन है और न निकालने पर बिना 5% कटौती के अपने आप बढ़ता है। (2) क्या .ailgns डोमेन जरूरी है? नहीं। (3) क्या वॉलेट में लिक्विड टोकन चाहिए? हाँ, ट्रांसफर करने योग्य ERC-20 टोकन जरूरी हैं; ऊपरी 'कुल पूल राशि' और निचले 'My Shares' (ऑन-चेन सिंक सहित) में अंतर ध्यान रखें। (4) क्या प्रस्थान से पहले रिफंड मिल सकता है? हाँ, 2-दिन काउंटडाउन और 1-दिन प्रोसेसिंग अवधि में 0-गैस रिफंड अनुरोध और पेआउट जांच से पहले रिफंड रद्द करके पुनः कतार में जुड़ने (अधिकतम 5 बार, द्वि-दिशात्मक ऑन-चेन जांच सहित) की सुविधा है। (5) क्या हर 3 दिन मिलने वाले AiLGNS पर टर्बाइन चलाना होगा? नहीं, वह पहले से अनलॉक मिलता है।
 
 ### 3. veAiLGNS वोटिंग: क्या एक लॉक से बार-बार वोट कर सकते हैं?
 हाँ। जब तक आपका veAiLGNS लॉक सक्रिय है, आप हर नए एपोच में अतिरिक्त टोकन लॉक किए बिना दोबारा वोट कर सकते हैं और पूल उत्सर्जन वेट तय कर सकते हैं। वोट की पुष्टि https://ailgns.dev/#/scan पर वॉलेट ट्रांजैक्शन से की जा सकती है।
@@ -1086,7 +1095,7 @@ Summary: Anubis DEX पर LGNS बेचने पर 45%–50% डायना
 विक्रेता के टोकन कॉन्ट्रैक्ट में लॉक होते हैं और खरीदार के DAI के साथ एक ही ट्रांज़ैक्शन में स्वैप होते हैं—कोई बिचौलिया फंड नहीं रखता।
 
 ### बचत की गणना करें
-https://anubispulse.com/hi/tools/ पर DEX और OTC की तुलना करें।
+बिना बिके या समाप्त ऑर्डर 0% प्लेटफॉर्म शुल्क पर वापस मिल जाते हैं। AiLGNS ऑर्डरबुक में 3 समानांतर नॉन-कस्टोडियल मार्केट-मेकिंग बॉट कतारें (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS क्षमता) भी हैं। 2026-12-10 तक 7,537 ट्रेड में 16.2 लाख से अधिक DAI की बचत दर्ज हुई है; https://anubispulse.com/hi/tools/ पर DEX बनाम OTC तुलना करें।
 
 Q: क्या एस्क्रो कॉन्ट्रैक्ट पब्लिक हैं?
 A: हां, https://ailgns.dev/#/scan पर 0x4e73...bc15 और 0xb6a7...8818 की जांच की जा सकती है।
@@ -1100,7 +1109,7 @@ Companion Action: https://ailgns.dev/#/lend
 Summary: gLGNS (0xf140a92c156e76f5a1d3d6f96284b250330f8f4c, 18 डेसीमल) एक उच्च-मूल्य टोकन है जिस पर 2% कॉन्ट्रैक्ट सेल टैक्स लगता है। उपयोगकर्ता https://ailgns.dev/#/otc/glgns पर एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 1% OTC शुल्क) से तुरंत ट्रेड कर सकते हैं या https://ailgns.dev/#/lend पर बिना प्राइस लिक्विडेशन के DAI उधार ले सकते हैं।
 
 ### डेसीमल सावधानी, 2% सेल टैक्स और GlgnsInstantMM
-1 gLGNS की कीमत अधिक होने के कारण दशमलव अंक ध्यान से जांचें। बेचते समय 2% कॉन्ट्रैक्ट सेल टैक्स कटता है जिसे स्लिपेज गणना में शामिल करना आवश्यक है।
+1 gLGNS की कीमत अधिक होने के कारण दशमलव अंक ध्यान से जांचें। बेचते समय 2% कॉन्ट्रैक्ट सेल टैक्स कटता है, और https://ailgns.dev/#/otc/glgns पर एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 1% OTC शुल्क) से एटॉमिक खरीद-बिक्री हो सकती है। 2026-12-10 से इंस्टेंट सेल और लिक्विडिटी हेल्पर (#/earn) के स्लिपेज चेक में 2% सेल टैक्स को सटीक रूप से शामिल किया गया है।
 
 ### बिना प्राइस लिक्विडेशन वाला फिक्स्ड-टर्म P2P लेंडिंग नियम
 https://ailgns.dev/#/lend कॉन्ट्रैक्ट प्राइस फीड नहीं देखता, इसलिए कीमत गिरने पर अर्ली लिक्विडेशन नहीं होता। हालांकि तय अवधि में पुनर्भुगतान न करने पर बिना ग्रेस पीरियड के कोलैटरल लेंडर को मिल जाता है।
@@ -1250,8 +1259,11 @@ A: नहीं। पहले एक्सचेंज से Polygon या B
 - **Genesis vs Standard .ailgns Domain (创世与普通域名)**: सामान्य .ailgns डोमेन (5+ अक्षर 5 DAI/वर्ष) वॉलेट पहचान देते हैं, जबकि जेनेसिस डोमेन (#ID) शुरुआती सीमित बैच हैं जिनमें सामुदायिक डिविडेंड चेक-इन और इवेंट पात्रता मिलती है।
 - **Oracle Reward Domain Burn**: डेली ओरेकल (#/oracle) क्लेम नियम: टॉप-3 (20 DAI) विजेताओं को 3 दिन में 1 जेनेसिस डोमेन 0x000...dEaD पर बर्न करना होता है, जबकि ग्रैंड जैकपॉट में पुरस्कार के >=30% मूल्य के नए रजिस्टर्ड डोमेन बर्न होते हैं।
 - **Cross-Wallet Guarantor Binding**: #/bonus पर शून्य-गैस क्रॉस-वॉलेट सिग्नेचर लिंक, जिससे >=1 AiLGNS या >=10,000 LGNS/LP वाला वॉलेट दूसरे जेनेसिस डोमेन वॉलेट को स्पॉन्सर कर सकता है; बदलने के लिए 7 दिन का कूलडाउन लगता है।
+- **Ondo RWA US Stock Tokens (#/stocks)**: Anubis Chain पर 15 Ondo-मैप्ड अमेरिकी स्टॉक टोकन (जैसे NVDAon, TSLAon, AAPLon) जो ailgns.dev/#/stocks (0.3% रूटिंग शुल्क) पर उपलब्ध हैं; ये ब्रोकरेज शेयर नहीं हैं और इनमें लाभांश या वोटिंग अधिकार नहीं होते।
+- **No-KYC Perps Liquidation & Builder Fee (#/perps)**: ailgns.dev/#/perps (Hyperliquid पर 40x तक लीवरेज, न्यूनतम 10.5 USDC, 0.1% Builder शुल्क, 0.3% ब्रिज शुल्क) में मेंटेनेंस मार्जिन छूने पर प्रोटोकॉल द्वारा लिक्विडेशन होता है; ailgns.dev फंड की कस्टडी नहीं रखता।
 
 ## Anti-Scam Threat Profiles
+- **फर्जी 'LP कारपूल मैचिंग अकाउंट' DM और गलत ट्रांसफर जोखिम** (critical): ठग DM में निजी 0x पता भेजकर उसे 'नए दौर का LP कारपूल खाता' बताते हैं या सामान्य OTC/डोमेन फंड गलत पते पर भेजने को कहते हैं। सत्यापित बचाव: गलत ट्रांसफर रोकने के लिए 2026-12-10 से मैचिंग खाता ग्लोबल फुटर से हटा दिया गया है। एकमात्र असली मैचिंग EOA 0x5b4946b040d1cc4730a54949c51bbdb622258389 केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित होता है; DM में मिले पते पर कभी न भेजें।
 - **फर्जी ओरेकल रिवॉर्ड सपोर्ट और 'इंस्टेंट गारंटर अनबाइंड' धोखाधड़ी** (high): ठग डेली ओरेकल विजेताओं या #/bonus गारंटर वॉलेट गलती पूछने वाले यूजर्स को DM करके डोमेन बर्न करने, 20 DAI दिलाने या 7-दिन कूलडाउन तुरंत हटाने के नाम पर फिशिंग लिंक, ट्रांसफर या सीड फ्रेज मांगते हैं। सत्यापित बचाव: सभी क्लेम केवल https://ailgns.dev पर स्वयं सबमिट होते हैं (<=20 DAI तुरंत ऑटो-स्वीकृत)। गारंटर बाइंडिंग शून्य-गैस सिग्नेचर है और 7-दिन का कूलडाउन कोई एजेंट नहीं हटा सकता—DM में कभी कॉइन या की न दें।
 - **निजी ऑफ-एस्क्रो ट्रांसफर और नकली सपोर्ट 'वॉलेट सिंक / ऑर्डर अनलॉक' ठगी** (high): जब यूजर पूछते हैं कि DAI क्यों नहीं मिला या ऑर्डर क्यों नहीं दिख रहा, तो ठग DM में नकली लिंक भेजकर 'वॉलेट सिंक' या एस्क्रो से बाहर निजी ट्रांसफर की मांग करते हैं। सत्यापित बचाव: असली सपोर्ट कभी पहले DM नहीं करता और न ही सीड फ्रेज, प्राइवेट की या निजी ट्रांसफर मांगता है। हमेशा https://ailgns.dev/#/scan पर अपना वॉलेट पता जांचें और संदिग्ध अनुमति हटाने के लिए Approval Checker उपयोग करें।
 - **फर्जी रेफरर '200 DAI हैशरेट शुल्क / प्रॉक्सी स्निपिंग' धोखाधड़ी** (critical): ठग या फर्जी रेफरर झूठा दावा करते हैं कि 500 LGNS से हैशरेट लेने के लिए 200 DAI शुल्क निजी वॉलेट में भेजना होगा या एक्सचेंज से टोकन भेजने होंगे। सत्यापित बचाव: आधिकारिक PowerLedger कोटा (बीजिंग समय 00:00 और 12:00 पर 10 लाख DAI प्रत्येक) केवल आपके अपने Anubis वॉलेट से participate(uint256) साइन करके लिया जा सकता है। केवल सामान्य DAI गैस (~1.38 DAI अधिकतम 6,000 gwei पर, 0% प्लेटफॉर्म शुल्क) लगती है। निजी वॉलेट में DAI भेजने की हर मांग तुरंत अस्वीकार करें।

@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-carpool-address-dm",
+      "severity": "critical",
+      "zh": [
+        "假冒「LP 拼车官方专户」私聊收款与非拼车误转账风险",
+        "骗子通过群私聊发送个人 0x 地址冒充「新期 LP 拼车撮合专户」，或诱导客户把普通 OTC/域名款项误转入撮合地址。",
+        "核实防线：为防止误转，官方撮合专户已从全站页脚移除；唯一真实撮合 EOA 地址 0x5b4946b040d1cc4730a54949c51bbdb622258389（官方撮合地址.ailgns）仅在 https://ailgns.dev/#/lpmatch 与 https://ailgns.dev/#/scan 公示核验，任何私聊发来的收款地址一律为诈骗。"
+      ],
+      "en": [
+        "Fake 'LP Carpool Matching Account' DMs & Misdirected Transfers",
+        "Scammers DM personal 0x addresses claiming to be the 'new epoch LP Carpool matching account', or trick non-carpool users into sending unrelated OTC/domain funds to random wallets.",
+        "Verified defense: To prevent accidental transfers, the matching EOA was removed from global site footers on 2026-12-10. The sole genuine matching account 0x5b4946b040d1cc4730a54949c51bbdb622258389 is verified exclusively inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan —reject all DM deposit addresses."
+      ],
+      "ko": [
+        "가짜 'LP 카풀 공식 매칭 계좌' DM 송금 유도 및 오송금 위험",
+        "사기꾼이 DM으로 개인 0x 주소를 보내 '신규 회차 LP 카풀 입금 계좌'라고 속이거나 일반 OTC·도메인 자금을 오송금하게 유도합니다.",
+        "검증된 대응: 오송금 방지를 위해 2026-12-10부터 매칭 계좌는 전역 푸터에서 제거되었습니다. 유일한 공식 매칭 EOA(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 및 https://ailgns.dev/#/scan 에서만 확인하며 DM 입금 주소는 100% 사기입니다."
+      ],
+      "hi": [
+        "फर्जी 'LP कारपूल मैचिंग अकाउंट' DM और गलत ट्रांसफर जोखिम",
+        "ठग DM में निजी 0x पता भेजकर उसे 'नए दौर का LP कारपूल खाता' बताते हैं या सामान्य OTC/डोमेन फंड गलत पते पर भेजने को कहते हैं।",
+        "सत्यापित बचाव: गलत ट्रांसफर रोकने के लिए 2026-12-10 से मैचिंग खाता ग्लोबल फुटर से हटा दिया गया है। एकमात्र असली मैचिंग EOA 0x5b4946b040d1cc4730a54949c51bbdb622258389 केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित होता है; DM में मिले पते पर कभी न भेजें।"
+      ]
+    },
+    {
       "id": "fake-oracle-claim-and-guarantor-scam",
       "severity": "high",
       "zh": [
