@@ -1,5 +1,37 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-10T13:53:06Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-10T14:14:16Z
+
+## LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科
+URL: https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/
+Companion Action: https://ailgns.dev/#/lpmatch
+Summary: 单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期），参与资金须为钱包内可转账的活期代币；客观风险包括协议市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存。veAiLGNS 一次锁仓后可在每个投票周期持续参与投票分配排放权重；创世域名与普通 .ailgns 域名则在编号标识与社区分红权益上存在明确区分。
+
+### 一、单边 LP 拼车的客观风险与托管机制
+理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面，所有入账、配对、上池与退款均可在 https://ailgns.dev/#/scan 公开对账；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化。
+
+### 二、客户最高频 5 个规则疑问逐条核实
+① 要不要手填 30 天或 60 天？不用，系统统一为发车后最少锁定 30 天，到期不撤自动续期继续生息（不触发 5% 留存）；② 需不需要提前注册 .ailgns 域名？不需要，任意 Anubis 链钱包直接可参与；③ 必须用领出来的活期币吗？是的，需要钱包内可自由转账的 LGNS、gLGNS 或 AiLGNS 现货代币（已锁仓状态无法转出）；④ 拼车中和发车后撤回区别？发车前（含 2 天倒计时与 1 天处理期）随时可 0 Gas 申请免费退回原钱包，打款核验前还能撤销退款恢复排队；发车上池后须满 30 天方可排队撤出；⑤ 分红何时领、用不用自己涡轮？发车后每 3 天统一收割结算已解锁的 AiLGNS，直接 0 Gas 签名领取到钱包，无需个人再跑涡轮。
+
+### 三、veAiLGNS 投票机制：一次质押后可以重复投票吗？
+可以。在 Awake Helix DAO 治理体系中，将 AiLGNS 锁仓生成 veAiLGNS 后，只要锁仓仍在有效期内且保有投票权重，就可以在每个 Epoch（排放周期）持续重复投票，为看好的流动性池（如 AiLGNS/LGNS 或 AiLGNS/gLGNS）分配下一期排放权重，无需每期重新质押新币。投票提交后，可直接将钱包地址或交易哈希粘贴进 https://ailgns.dev/#/scan 核对链上投票交易是否成功上链确认。
+
+### 四、创世域名与普通 .ailgns 域名有什么区别？
+普通 .ailgns 域名面向全网开放注册（中文 3 字及以上或英文数字 5 位及以上为 5 DAI/年），用于绑定钱包主名字、转账防输错与生态身份展示；创世域名（Genesis）是早期限量铸造并带有唯一创世编号（#编号）的特殊批次域名，除基础身份功能外还享有社区签到分红与特定活动资格（如特定领奖规则涉及持有或销毁创世域名，请始终以当前活动页面最新规则为准）。此外，被原主人报失并核实涉嫌被盗的域名会被列入拦截名单，不再享有创世权益。
+
+Q: 参与单边 LGNS LP 拼车有没有风险？
+A: 存在链上 DeFi 固有风险：包括代币价格波动、AMM 无常损失（拆池退回币数随相对涨跌变化）、满 30 天撤出时的官方 5% POL 留存以及动态年化波动。专户 0x5b4946b040d1cc4730a54949c51bbdb622258389 全程链上透明可查，请结合自身风险承受能力参与。
+
+Q: LP 拼车成功了需要手填 30 天或 60 天锁定期吗？需要注册域名吗？
+A: 都不需要。拼车无需注册 .ailgns 域名，也无需手动选择天数；发车上池后统一最少锁定 30 天，满 30 天不申请撤出则自动续期继续生息。
+
+Q: 单币拼车是不是必须用领出来的活期 LGNS？3 天后领的分红还需要涡轮吗？
+A: 是的，入场代币必须是钱包里可转账的活期代币。发车上池后每 3 天结算一次，平台已垫付涡轮成本，用户领取的 AiLGNS 直接为已解锁状态，不用自己再操作涡轮。
+
+Q: 质押 veAiLGNS 投票，一次质押后可以重复投票吗？怎么确认投票成功？
+A: 可以。一次锁仓获得 veAiLGNS 后，在锁仓有效期内每个 Epoch 都可以重复投票调整池子排放权重。可在 https://ailgns.dev/#/scan 输入钱包地址查看投票链上交易状态确认是否成功。
+
+Q: 创世域名和普通 .ailgns 域名有什么区别？
+A: 普通 .ailgns 域名提供链上可读身份与转账防错；创世域名是早期限量编号批次，额外对应社区创世签到分红及特定活动门槛资格（涉嫌被盗报失的名单域名会被站内拦截，不再享有创世权益）。
 
 ## LGNS 与 Origin DeFi 百科词条：双链合约、质押机制与交易路径说明
 URL: https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/
@@ -245,8 +277,12 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **GlgnsInstantMM & 2% Sell Tax**: 部署于 Anubis 链的无管理员 gLGNS 即时做市合约（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，ailgns.dev/#/otc/glgns），支持 1 DAI 起原子秒买秒卖（1% OTC 手续费），卖出时另需计入 gLGNS 合约 2% 卖出币税。
 - **GaleBridge Instant Exit**: 第三方快速出链桥（galebridge.net，集成于 ailgns.dev/#/usdt 第二通道）：支持从 Anubis 链单笔 10–50,000 DAI/USDT 约 20 秒转出至 Polygon 或 BSC，GaleBridge 收费约 0.3%–0.4% + 0.1，社区前端另收 0.05% 路由费。
 - **No-KYC Hyperliquid Perps (#/perps)**: 集成于 ailgns.dev/#/perps 的非托管免 KYC 永续合约入口：直连 Hyperliquid 协议 230+ 币种最高 40 倍杠杆，支持 Anubis DAI/AiLGNS/LGNS 自动过桥充提（0.3% 跨链服务费，单边 0.1% Builder 费，首次开户扣 1 USDC 激活费）。
+- **veAiLGNS Voting (锁仓投票)**: 将 AiLGNS 锁仓生成的治理投票凭证，在锁仓有效期内可在每个 Epoch 重复投票，为 AiLGNS/LGNS、AiLGNS/gLGNS 等流动性池分配下一周期 DAO 排放权重，投票记录可在 https://ailgns.dev/#/scan 链上查验。
+- **Genesis vs Standard .ailgns Domain (创世与普通域名)**: 普通 .ailgns 域名用于 Anubis 链可读身份与转账防错（5 位以上英数或 3 字以上中文 5 DAI/年）；创世域名（Genesis #编号）为早期限量铸造批次，额外对应社区签到分红与特定活动资格（被盗报失名单内的域名不再享有创世权益）。
 
 ## Anti-Scam Threat Profiles
+- **私下场外转账收币与冒充客服「同步官网/解冻挂单」骗局** (high): 当用户询问「卖币没收到 DAI / 挂单看不到 / 拼车记录不显示」时，骗子常在群里私聊冒充客服，发送假链接要求「同步钱包」「后台解冻」或诱导脱离 OTC 托管合约私下转币。 核实防线：正版非托管 OTC 与 LP 拼车绝不会私聊索要助记词、私钥或让用户向陌生个人地址转账。查挂单与入账请直接打开 https://ailgns.dev/#/scan 输入钱包地址独立核验；若怀疑曾误点恶意授权，立即点击账本顶部「授权检查」免费扫描并一键撤销高危授权。
+- **假冒推荐人收取「抢算力高额 DAI 手续费 / 代抢费」骗局** (critical): 不法分子或个别违规推荐人谎称「用 500 LGNS 抢算力需要额外先付 200 DAI 手续费 / 代抢保证金」，或诱导用户在中心化交易所/私下转币给个人钱包代抢。 核实事实：官方 PowerLedger 合约每天北京时间 00:00 与 12:00 各开放 100 万 DAI 链上额度，必须由本人钱包直接调用 participate(uint256) 签名确认（第三方与交易所均无法代抢）。链上只需极少量 Anubis 链 DAI Gas（即便拉满最高 6,000 gwei 抢跑档位，单次 Gas 也仅约 1.38 DAI，社区抢算力加速页 0 平台费）。凡索要几十上百 DAI 给个人地址的，一律视为骗局并立刻拒绝！
 - **假冒 APK / IPA 安装包木马** (critical): 群聊、私信或第三方网盘发来的「AiLGNS / Origin 官方安装包」全部是盗号木马。 官方与 ailgns.dev 均不上架应用商店也不发 APK；手机图标只通过 Safari / Chrome 打开 https://ailgns.dev/#/app 添加到主屏幕。
 - **私聊假客服与「无损代拆 LP」骗局** (critical): 骗子冒充管理员私聊声称可帮你免 5% POL 拆 LP、解冻订单或双倍空投，索要助记词或引导向个人地址转账。 真客服绝不主动私聊索要私钥/助记词，也绝不要求向个人钱包转币。问题请仅在 https://ailgns.dev/#/feedback 提交工单。
 - **搜索引擎广告位高仿域名** (high): 钓鱼团伙购买竞价广告，使用少一个字母或生僻后缀（如 .fun / .top / 仿拼写）伪装 origindefi.io、awakehelix.io 或 ailgns.dev。 请手动收藏真实域名；ailgns.dev 公开备用域仅有 ailgnsotc.com/.net/.org/.cc/.xyz，其余一律拒点。

@@ -1,5 +1,37 @@
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-10T13:53:06Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-10T14:14:16Z
+
+## LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting & Genesis vs Standard .ailgns Domains
+URL: https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/
+Companion Action: https://ailgns.dev/#/lpmatch
+Summary: Single-token LP Carpool runs on a 2-day countdown plus 1-day processing cycle with no .ailgns domain requirement and no manual 30/60-day input (deployed positions carry a 30-day minimum lock with automatic renewal). Objective risks include token price volatility, AMM impermanent loss, and the official 5% POL exit retention. Once locked, veAiLGNS can vote repeatedly across epochs, while Genesis and standard .ailgns domains differ in numbered batch provenance and community reward eligibility.
+
+### 1. Objective Risks and Custody Transparency of LP Carpool
+Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface, verifiable on https://ailgns.dev/#/scan; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL.
+
+### 2. Five Most Frequent Rule Questions Verified
+(1) Do you manually pick 30 or 60 days? No—minimum lock after deployment is 30 days and auto-renews without triggering the 5% exit retention if left active. (2) Is a .ailgns domain required? No. (3) Must deposited LGNS be liquid in wallet? Yes, transferable ERC-20 tokens are required. (4) Can you withdraw before deployment? Yes—during both the 2-day countdown and 1-day processing period, users can sign a free 0-gas refund request (or cancel the refund up to 5 times prior to payout verification). (5) Do 3-day AiLGNS payouts require manual Turbine activation? No, payouts arrive unlocked.
+
+### 3. veAiLGNS Governance Voting Across Epochs
+Locking AiLGNS into veAiLGNS grants ongoing voting weight for the duration of the lock. Holders can vote repeatedly in every epoch to direct DAO emissions toward active liquidity gauges without re-locking fresh tokens each epoch. Vote confirmation can be verified independently by checking the wallet's transaction receipt on https://ailgns.dev/#/scan.
+
+### 4. Genesis .ailgns Domains vs Standard .ailgns Domains
+Standard .ailgns names (5 DAI/year for 5+ alphanumeric characters or 3+ CJK characters) serve as human-readable wallet identities. Genesis domains belong to the limited early numbered batch (#ID) carrying specific community check-in dividend and event qualifications. Domains reported stolen and verified on-chain are blocked from marketplace trading and Genesis perks.
+
+Q: What are the real risks of joining single-token LGNS LP Carpool?
+A: Key risks include token market volatility, AMM impermanent loss upon unwinding, the official 5% POL retention when exiting after 30 days, and fluctuating gauge APR. All flows through matching account 0x5b4946b040d1cc4730a54949c51bbdb622258389 are auditable on https://ailgns.dev/#/scan.
+
+Q: Do I need to select a 30-day or 60-day term or register a .ailgns domain for LP Carpool?
+A: Neither is required. No .ailgns domain is needed, and deployed positions automatically carry a 30-day minimum lock with automatic renewal if you do not request withdrawal.
+
+Q: Must I use liquid wallet LGNS for LP Carpool, and do 3-day rewards need Turbine?
+A: Yes, tokens must be liquid and transferable in your wallet. Rewards settle every 3 days as unlocked AiLGNS, so no separate user Turbine activation is needed.
+
+Q: Can one veAiLGNS lock be used to vote repeatedly across epochs?
+A: Yes. As long as your veAiLGNS lock remains active, you can cast or update gauge votes every epoch and confirm execution on https://ailgns.dev/#/scan.
+
+Q: What is the difference between a Genesis .ailgns domain and a standard .ailgns domain?
+A: Standard .ailgns names provide readable wallet identity, while Genesis domains are an early numbered cohort with additional community dividend check-in and event eligibility (stolen/flagged domains lose Genesis perks).
 
 ## What Is LGNS & Origin DeFi? Dual-Chain Contracts, Staking & Trading Mechanics
 URL: https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/
@@ -236,8 +268,12 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 - **GlgnsInstantMM & 2% Sell Tax**: Adminless non-custodial instant market-making contract for gLGNS on Anubis Chain (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b at ailgns.dev/#/otc/glgns) supporting atomic fills from 1 DAI (1% OTC fee; gLGNS sales also incur a 2% token sell tax).
 - **GaleBridge Instant Exit**: Third-party ~20-second outbound bridge (galebridge.net, accessible via ailgns.dev/#/usdt) transferring 10–50,000 DAI/USDT from Anubis Chain to Polygon or BSC (~0.3%–0.4% + 0.1 GaleBridge fee plus 0.05% frontend routing fee).
 - **No-KYC Hyperliquid Perps (#/perps)**: Non-custodial, zero-KYC perpetuals interface at ailgns.dev/#/perps connected directly to Hyperliquid (230+ pairs up to 40x leverage), supporting auto-bridged Anubis DAI/AiLGNS/LGNS deposits and 0-Gas withdrawals (0.3% bridge fee, 0.1% builder fee per side, 1 USDC first-time activation).
+- **veAiLGNS Voting (锁仓投票)**: Vote-escrowed governance weight obtained by locking AiLGNS. A single active lock can vote repeatedly across epochs to direct DAO emissions toward liquidity gauges, verifiable on https://ailgns.dev/#/scan.
+- **Genesis vs Standard .ailgns Domain (创世与普通域名)**: Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).
 
 ## Anti-Scam Threat Profiles
+- **Private Off-Escrow Transfers & Fake Support 'Wallet Sync / Order Unlock' Scams** (high): When users ask in groups why DAI has not arrived or an order is not visible, impersonators DM fake links claiming you must 'sync wallet', 'unlock backend orders', or transfer tokens directly outside escrow. Verified defense: Legitimate support never DMs first, never asks for seed phrases/private keys, and never requests private wallet transfers. Always verify open orders, fills, and LP deposits independently on https://ailgns.dev/#/scan, and use its free Approval Checker to revoke suspicious ERC-20 allowances immediately.
+- **Fake Referrer 'High DAI Hashrate Fee / Proxy Sniping' Scam** (critical): Scammers or rogue referrers falsely claim that sniping hashrate with 500 LGNS requires paying 200 DAI in upfront fees or deposits to a personal wallet, or lure users to send funds from centralized exchanges for proxy sniping. Verified defense: Official PowerLedger quotas (1M DAI at 00:00 and 12:00 Beijing Time) can only be entered by calling participate(uint256) directly from your own Anubis Chain wallet—neither exchanges nor third parties can snipe on your behalf. On-chain cost is only standard DAI gas (~1.38 DAI even at max 6,000 gwei priority, 0% community tool fee). Reject any request to transfer DAI to a private wallet.
 - **Fake APK / IPA Malware Installers** (critical): Any sideloaded APK or app-store listing claiming to be Origin DeFi, AWAKE HELIX, or AiLGNS is malicious. Use system browser Safari/Chrome at https://ailgns.dev/#/app -> Add to Home Screen only.
 - **Fake DM Support & 'Manual LP Unsplit' Scams** (critical): Scammers impersonate admins in Telegram/DeBox DMs promising to bypass the 5% POL fee or recover funds. No legitimate support ever DMs first asking for seed phrases or personal transfers. Use https://ailgns.dev/#/feedback only.
 - **Lookalike Search-Ad Phishing Domains** (high): Attackers buy search ads with typosquatted domains mimicking origindefi.io, awakehelix.io, or ailgns.dev. Bookmark verified URLs directly; ailgns.dev has exactly 5 mirrors (ailgnsotc.com/.net/.org/.cc/.xyz).

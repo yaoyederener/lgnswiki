@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-10T13:53:06Z",
+  "updated_utc": "2026-12-10T14:14:16Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,31 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 48,
-  "total_glossary_terms": 18,
-  "total_security_threats": 8,
+  "total_articles": 52,
+  "total_glossary_terms": 20,
+  "total_security_threats": 10,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "lp-carpool-rules-risks-and-veailgns-voting",
+      "section": "trading",
+      "updated": "2026-12-10",
+      "title": "LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科",
+      "summary": "单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期），参与资金须为钱包内可转账的活期代币；客观风险包括协议市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存。veAiLGNS 一次锁仓后可在每个投票周期持续参与投票分配排放权重；创世域名与普通 .ailgns 域名则在编号标识与社区分红权益上存在明确区分。",
+      "url": "https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "LP拼车有没有风险",
+        "LP拼车需要填30天60天吗",
+        "参与LP拼车需要注册域名吗",
+        "veAiLGNS一次质押可以重复投票吗",
+        "创世域名和普通域名有什么区别",
+        "LGNS LP carpool rules risks domain required",
+        "veAiLGNS voting repeat epoch guide",
+        "LP 카풀 규칙 위험 veAiLGNS 투표 가이드",
+        "LGNS LP कारपूल नियम जोखिम और veAiLGNS वोटिंग"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "what-is-lgns-origin-defi",
@@ -246,6 +267,27 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "lp-carpool-rules-risks-and-veailgns-voting",
+      "section": "trading",
+      "updated": "2026-12-10",
+      "title": "LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting & Genesis vs Standard .ailgns Domains",
+      "summary": "Single-token LP Carpool runs on a 2-day countdown plus 1-day processing cycle with no .ailgns domain requirement and no manual 30/60-day input (deployed positions carry a 30-day minimum lock with automatic renewal). Objective risks include token price volatility, AMM impermanent loss, and the official 5% POL exit retention. Once locked, veAiLGNS can vote repeatedly across epochs, while Genesis and standard .ailgns domains differ in numbered batch provenance and community reward eligibility.",
+      "url": "https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "LP拼车有没有风险",
+        "LP拼车需要填30天60天吗",
+        "参与LP拼车需要注册域名吗",
+        "veAiLGNS一次质押可以重复投票吗",
+        "创世域名和普通域名有什么区别",
+        "LGNS LP carpool rules risks domain required",
+        "veAiLGNS voting repeat epoch guide",
+        "LP 카풀 규칙 위험 veAiLGNS 투표 가이드",
+        "LGNS LP कारपूल नियम जोखिम और veAiLGNS वोटिंग"
       ]
     },
     {
@@ -480,6 +522,27 @@
     },
     {
       "lang": "ko",
+      "slug": "lp-carpool-rules-risks-and-veailgns-voting",
+      "section": "trading",
+      "updated": "2026-12-10",
+      "title": "LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과",
+      "summary": "단일 토큰 LP 카풀은 2일 모집 + 1일 처리 주기로 운영되며 .ailgns 도메인 등록이나 30/60일 수동 입력이 필요 없습니다(출발 후 최소 30일 락업 및 자동 연장). 객관적 위험은 시세 변동, 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속입니다. veAiLGNS는 한 번 락업하면 매 에포크 반복 투표가 가능하며, 제네시스 도메인은 초기 한정 번호 배지로 커뮤니티 배당 자격에서 일반 도메인과 구분됩니다.",
+      "url": "https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "LP拼车有没有风险",
+        "LP拼车需要填30天60天吗",
+        "参与LP拼车需要注册域名吗",
+        "veAiLGNS一次质押可以重复投票吗",
+        "创世域名和普通域名有什么区别",
+        "LGNS LP carpool rules risks domain required",
+        "veAiLGNS voting repeat epoch guide",
+        "LP 카풀 규칙 위험 veAiLGNS 투표 가이드",
+        "LGNS LP कारपूल नियम जोखिम और veAiLGNS वोटिंग"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "what-is-lgns-origin-defi",
       "section": "basics",
       "updated": "2026-12-10",
@@ -706,6 +769,27 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "lp-carpool-rules-risks-and-veailgns-voting",
+      "section": "trading",
+      "updated": "2026-12-10",
+      "title": "LP कारपूल नियम, जोखिम विश्लेषण, veAiLGNS रिपीट वोटिंग और जेनेसिस बनाम सामान्य .ailgns डोमेन",
+      "summary": "सिंगल-टोकन LP कारपूल 2-दिन काउंटडाउन + 1-दिन प्रोसेसिंग चक्र पर चलता है, जिसमें न .ailgns डोमेन चाहिए और न 30/60 दिन चुनना पड़ता है (प्रस्थान के बाद न्यूनतम 30 दिन लॉक और ऑटो-रिन्यू)। मुख्य जोखिम कीमत उतार-चढ़ाव, इम्परमानेंट लॉस और 30 दिन बाद निकासी पर आधिकारिक 5% POL कटौती हैं। एक बार लॉक किया गया veAiLGNS हर एपोच में बार-बार वोट कर सकता है।",
+      "url": "https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "LP拼车有没有风险",
+        "LP拼车需要填30天60天吗",
+        "参与LP拼车需要注册域名吗",
+        "veAiLGNS一次质押可以重复投票吗",
+        "创世域名和普通域名有什么区别",
+        "LGNS LP carpool rules risks domain required",
+        "veAiLGNS voting repeat epoch guide",
+        "LP 카풀 규칙 위험 veAiLGNS 투표 가이드",
+        "LGNS LP कारपूल नियम जोखिम और veAiLGNS वोटिंग"
       ]
     },
     {

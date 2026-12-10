@@ -2,7 +2,7 @@
 
 > Independent multilingual encyclopedia & security documentation. Verified execution hub: https://ailgns.dev/ | Live RPC telemetry & calculators: https://anubispulse.com/ | Community invite link (community-provided, not third-party official): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
 
-Updated (UTC): 2026-12-10T13:53:06Z
+Updated (UTC): 2026-12-10T14:14:16Z
 
 ## Language Editions
 - [Chinese Wiki (中文)](https://lgnswiki.org/zh/) | [Glossary](https://lgnswiki.org/zh/glossary/) | [Anti-Scam Guide](https://lgnswiki.org/zh/security/)
@@ -21,6 +21,7 @@ Updated (UTC): 2026-12-10T13:53:06Z
 - https://lgnswiki.org/schema-graph.jsonld
 
 ## Encyclopedia Articles
+- [LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting & Genesis vs Standard .ailgns Domains](https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/) — Single-token LP Carpool runs on a 2-day countdown plus 1-day processing cycle with no .ailgns domain requirement and no manual 30/60-day input (deployed positions carry a 30-day minimum lock with automatic rene
 - [What Is LGNS & Origin DeFi? Dual-Chain Contracts, Staking & Trading Mechanics](https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/) — LGNS is the core token of third-party protocol Origin DeFi (origindefi.io), circulating on both Polygon (Chain ID 137, contract 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01, 9 decimals) and Anubis Chain (Chain ID
 - [What Is AiLGNS & AWAKE HELIX? Token Contract, Genesis Plan & Gauge Emissions](https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/) — AiLGNS (Anubis Chain ERC-20 contract 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb, 18 decimals) is the primary ecosystem and emission token of third-party protocol AWAKE HELIX (awakehelix.io) on Chain ID 6714. Ho
 - [What Is Anubis Chain (Chain ID 6714)? EVM Settings, Native Gas DAI & Backup RPC](https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/) — Anubis Chain is an EVM blockchain identified by Chain ID 6714 (0x1a3a). Native DAI pays gas fees, whereas standard transfers and DeFi protocols use ERC-20 transferable DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11

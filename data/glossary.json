@@ -144,6 +144,22 @@
       "en": "Non-custodial, zero-KYC perpetuals interface at ailgns.dev/#/perps connected directly to Hyperliquid (230+ pairs up to 40x leverage), supporting auto-bridged Anubis DAI/AiLGNS/LGNS deposits and 0-Gas withdrawals (0.3% bridge fee, 0.1% builder fee per side, 1 USDC first-time activation).",
       "ko": "ailgns.dev/#/perps 에서 제공하는 비수탁 무KYC 무기한 선물 인터페이스로 Hyperliquid(230개 이상 페어, 최대 40배)와 직결되며 Anubis DAI·AiLGNS·LGNS 자동 입출금(0.3% 브릿지, 편도 0.1% Builder, 최초 1 USDC 활성화)을 지원합니다.",
       "hi": "ailgns.dev/#/perps पर बिना KYC वाला नॉन-कस्टोडियल पर्पेचुअल्स इंटरफ़ेस जो Hyperliquid (230+ जोड़े, 40x तक लीवरेज) से जुड़ता है और Anubis DAI/AiLGNS/LGNS ऑटो-ब्रिज (0.3% ब्रिज शुल्क, 0.1% प्रति साइड Builder शुल्क) सपोर्ट करता है।"
+    },
+    {
+      "id": "veailgns-voting",
+      "term": "veAiLGNS Voting (锁仓投票)",
+      "zh": "将 AiLGNS 锁仓生成的治理投票凭证，在锁仓有效期内可在每个 Epoch 重复投票，为 AiLGNS/LGNS、AiLGNS/gLGNS 等流动性池分配下一周期 DAO 排放权重，投票记录可在 https://ailgns.dev/#/scan 链上查验。",
+      "en": "Vote-escrowed governance weight obtained by locking AiLGNS. A single active lock can vote repeatedly across epochs to direct DAO emissions toward liquidity gauges, verifiable on https://ailgns.dev/#/scan.",
+      "ko": "AiLGNS를 락업해 얻는 거버넌스 투표 가중치로, 락업 기간 동안 매 에포크 반복 투표하여 유동성 게이지 배출 비중을 배정할 수 있으며 https://ailgns.dev/#/scan 에서 확인 가능합니다.",
+      "hi": "AiLGNS को लॉक करके प्राप्त वोट-एस्क्रोड गवर्नेंस वेट। एक सक्रिय लॉक से हर एपोच में बार-बार वोट कर लिक्विडिटी गेज उत्सर्जन तय किया जा सकता है और https://ailgns.dev/#/scan पर सत्यापित किया जा सकता है।"
+    },
+    {
+      "id": "genesis-vs-standard-domain",
+      "term": "Genesis vs Standard .ailgns Domain (创世与普通域名)",
+      "zh": "普通 .ailgns 域名用于 Anubis 链可读身份与转账防错（5 位以上英数或 3 字以上中文 5 DAI/年）；创世域名（Genesis #编号）为早期限量铸造批次，额外对应社区签到分红与特定活动资格（被盗报失名单内的域名不再享有创世权益）。",
+      "en": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).",
+      "ko": "일반 .ailgns 도메인(5자 이상 연 5 DAI)은 지갑 식별용이며, 제네시스 도메인(#번호)은 초기 한정 배치로 커뮤니티 출석 배당 및 이벤트 자격이 추가됩니다(도난 신고 도메인은 혜택 제외).",
+      "hi": "सामान्य .ailgns डोमेन (5+ अक्षर 5 DAI/वर्ष) वॉलेट पहचान देते हैं, जबकि जेनेसिस डोमेन (#ID) शुरुआती सीमित बैच हैं जिनमें सामुदायिक डिविडेंड चेक-इन और इवेंट पात्रता मिलती है।"
     }
   ]
 }

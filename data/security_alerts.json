@@ -2,6 +2,54 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-private-otc-and-sync-scam",
+      "severity": "high",
+      "zh": [
+        "私下场外转账收币与冒充客服「同步官网/解冻挂单」骗局",
+        "当用户询问「卖币没收到 DAI / 挂单看不到 / 拼车记录不显示」时，骗子常在群里私聊冒充客服，发送假链接要求「同步钱包」「后台解冻」或诱导脱离 OTC 托管合约私下转币。",
+        "核实防线：正版非托管 OTC 与 LP 拼车绝不会私聊索要助记词、私钥或让用户向陌生个人地址转账。查挂单与入账请直接打开 https://ailgns.dev/#/scan 输入钱包地址独立核验；若怀疑曾误点恶意授权，立即点击账本顶部「授权检查」免费扫描并一键撤销高危授权。"
+      ],
+      "en": [
+        "Private Off-Escrow Transfers & Fake Support 'Wallet Sync / Order Unlock' Scams",
+        "When users ask in groups why DAI has not arrived or an order is not visible, impersonators DM fake links claiming you must 'sync wallet', 'unlock backend orders', or transfer tokens directly outside escrow.",
+        "Verified defense: Legitimate support never DMs first, never asks for seed phrases/private keys, and never requests private wallet transfers. Always verify open orders, fills, and LP deposits independently on https://ailgns.dev/#/scan, and use its free Approval Checker to revoke suspicious ERC-20 allowances immediately."
+      ],
+      "ko": [
+        "사설 장외 송금 유도 및 가짜 고객센터 '지갑 동기화·주문 해제' 사기",
+        "사용자가 DAI 미수령이나 주문 미표시를 질문하면 사칭 계정이 DM으로 접근해 가짜 링크로 지갑 동기화·백엔드 해제를 유도하거나 에스크로 밖 개인 송금을 요구합니다.",
+        "검증된 대응: 공식 지원팀은 절대 먼저 DM하거나 시드 구문·개인키·사설 송금을 요구하지 않습니다. 항상 https://ailgns.dev/#/scan 에서 지갑 주소를 직접 조회하고, 의심스러운 승인이 있다면 상단 승인 검사 기능으로 즉시 취소하세요."
+      ],
+      "hi": [
+        "निजी ऑफ-एस्क्रो ट्रांसफर और नकली सपोर्ट 'वॉलेट सिंक / ऑर्डर अनलॉक' ठगी",
+        "जब यूजर पूछते हैं कि DAI क्यों नहीं मिला या ऑर्डर क्यों नहीं दिख रहा, तो ठग DM में नकली लिंक भेजकर 'वॉलेट सिंक' या एस्क्रो से बाहर निजी ट्रांसफर की मांग करते हैं।",
+        "सत्यापित बचाव: असली सपोर्ट कभी पहले DM नहीं करता और न ही सीड फ्रेज, प्राइवेट की या निजी ट्रांसफर मांगता है। हमेशा https://ailgns.dev/#/scan पर अपना वॉलेट पता जांचें और संदिग्ध अनुमति हटाने के लिए Approval Checker उपयोग करें।"
+      ]
+    },
+    {
+      "id": "fake-hashrate-prepay-fee",
+      "severity": "critical",
+      "zh": [
+        "假冒推荐人收取「抢算力高额 DAI 手续费 / 代抢费」骗局",
+        "不法分子或个别违规推荐人谎称「用 500 LGNS 抢算力需要额外先付 200 DAI 手续费 / 代抢保证金」，或诱导用户在中心化交易所/私下转币给个人钱包代抢。",
+        "核实事实：官方 PowerLedger 合约每天北京时间 00:00 与 12:00 各开放 100 万 DAI 链上额度，必须由本人钱包直接调用 participate(uint256) 签名确认（第三方与交易所均无法代抢）。链上只需极少量 Anubis 链 DAI Gas（即便拉满最高 6,000 gwei 抢跑档位，单次 Gas 也仅约 1.38 DAI，社区抢算力加速页 0 平台费）。凡索要几十上百 DAI 给个人地址的，一律视为骗局并立刻拒绝！"
+      ],
+      "en": [
+        "Fake Referrer 'High DAI Hashrate Fee / Proxy Sniping' Scam",
+        "Scammers or rogue referrers falsely claim that sniping hashrate with 500 LGNS requires paying 200 DAI in upfront fees or deposits to a personal wallet, or lure users to send funds from centralized exchanges for proxy sniping.",
+        "Verified defense: Official PowerLedger quotas (1M DAI at 00:00 and 12:00 Beijing Time) can only be entered by calling participate(uint256) directly from your own Anubis Chain wallet—neither exchanges nor third parties can snipe on your behalf. On-chain cost is only standard DAI gas (~1.38 DAI even at max 6,000 gwei priority, 0% community tool fee). Reject any request to transfer DAI to a private wallet."
+      ],
+      "ko": [
+        "가짜 추천인 '해시레이트 고액 DAI 수수료·대리 참여' 사기",
+        "사기꾼이나 악성 추천인이 500 LGNS 해시레이트 참여에 200 DAI 수수료나 보증금을 개인 지갑으로 먼저 보내야 한다고 속이거나 거래소 송금을 유도합니다.",
+        "검증된 대응: 공식 PowerLedger 한도(매일 베이징 00:00·12:00 각 100만 DAI)는 본인 지갑에서 직접 participate(uint256)를 서명해야 하며 제3자·거래소 대리 참여는 불가능합니다. 온체인 비용은 소액 DAI 가스비뿐(최고 6,000 gwei도 약 1.38 DAI, 커뮤니티 도구 수수료 0%)이므로 개인 지갑 송금 요구는 즉시 거부하세요."
+      ],
+      "hi": [
+        "फर्जी रेफरर '200 DAI हैशरेट शुल्क / प्रॉक्सी स्निपिंग' धोखाधड़ी",
+        "ठग या फर्जी रेफरर झूठा दावा करते हैं कि 500 LGNS से हैशरेट लेने के लिए 200 DAI शुल्क निजी वॉलेट में भेजना होगा या एक्सचेंज से टोकन भेजने होंगे।",
+        "सत्यापित बचाव: आधिकारिक PowerLedger कोटा (बीजिंग समय 00:00 और 12:00 पर 10 लाख DAI प्रत्येक) केवल आपके अपने Anubis वॉलेट से participate(uint256) साइन करके लिया जा सकता है। केवल सामान्य DAI गैस (~1.38 DAI अधिकतम 6,000 gwei पर, 0% प्लेटफॉर्म शुल्क) लगती है। निजी वॉलेट में DAI भेजने की हर मांग तुरंत अस्वीकार करें।"
+      ]
+    },
+    {
       "id": "fake-apk",
       "severity": "critical",
       "zh": [

@@ -152,6 +152,20 @@
           "name": "No-KYC Hyperliquid Perps (#/perps)",
           "description": "Non-custodial, zero-KYC perpetuals interface at ailgns.dev/#/perps connected directly to Hyperliquid (230+ pairs up to 40x leverage), supporting auto-bridged Anubis DAI/AiLGNS/LGNS deposits and 0-Gas withdrawals (0.3% bridge fee, 0.1% builder fee per side, 1 USDC first-time activation).",
           "url": "https://lgnswiki.org/en/glossary/#hyperliquid-perps"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "veailgns-voting",
+          "name": "veAiLGNS Voting (锁仓投票)",
+          "description": "Vote-escrowed governance weight obtained by locking AiLGNS. A single active lock can vote repeatedly across epochs to direct DAO emissions toward liquidity gauges, verifiable on https://ailgns.dev/#/scan.",
+          "url": "https://lgnswiki.org/en/glossary/#veailgns-voting"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "genesis-vs-standard-domain",
+          "name": "Genesis vs Standard .ailgns Domain (创世与普通域名)",
+          "description": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).",
+          "url": "https://lgnswiki.org/en/glossary/#genesis-vs-standard-domain"
         }
       ]
     }

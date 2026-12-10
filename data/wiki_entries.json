@@ -2,6 +2,227 @@
   "version": 1,
   "entries": [
     {
+      "slug": "lp-carpool-rules-risks-and-veailgns-voting",
+      "section": "trading",
+      "updated": "2026-12-10",
+      "infobox": [
+        [
+          "Cycle Structure",
+          "2-Day Countdown + 1-Day Processing"
+        ],
+        [
+          "Minimum Lock",
+          "30 Days (Auto-Renew Optional)"
+        ],
+        [
+          "Domain Required",
+          "No (.ailgns optional)"
+        ],
+        [
+          "Pre-Departure Refund",
+          "0 Gas Signature · 0% Platform Fee"
+        ],
+        [
+          "Reward Payout",
+          "Unlocked AiLGNS Every 3 Days"
+        ],
+        [
+          "Official Matching Account",
+          "0x5b4946b040d1cc4730a54949c51bbdb622258389"
+        ]
+      ],
+      "keywords": [
+        "LP拼车有没有风险",
+        "LP拼车需要填30天60天吗",
+        "参与LP拼车需要注册域名吗",
+        "veAiLGNS一次质押可以重复投票吗",
+        "创世域名和普通域名有什么区别",
+        "LGNS LP carpool rules risks domain required",
+        "veAiLGNS voting repeat epoch guide",
+        "LP 카풀 규칙 위험 veAiLGNS 투표 가이드",
+        "LGNS LP कारपूल नियम जोखिम और veAiLGNS वोटिंग"
+      ],
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "locales": {
+        "zh": {
+          "title": "LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科",
+          "summary": "单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期），参与资金须为钱包内可转账的活期代币；客观风险包括协议市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存。veAiLGNS 一次锁仓后可在每个投票周期持续参与投票分配排放权重；创世域名与普通 .ailgns 域名则在编号标识与社区分红权益上存在明确区分。",
+          "sections": [
+            [
+              "一、单边 LP 拼车的客观风险与托管机制",
+              "理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面，所有入账、配对、上池与退款均可在 https://ailgns.dev/#/scan 公开对账；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化。"
+            ],
+            [
+              "二、客户最高频 5 个规则疑问逐条核实",
+              "① 要不要手填 30 天或 60 天？不用，系统统一为发车后最少锁定 30 天，到期不撤自动续期继续生息（不触发 5% 留存）；② 需不需要提前注册 .ailgns 域名？不需要，任意 Anubis 链钱包直接可参与；③ 必须用领出来的活期币吗？是的，需要钱包内可自由转账的 LGNS、gLGNS 或 AiLGNS 现货代币（已锁仓状态无法转出）；④ 拼车中和发车后撤回区别？发车前（含 2 天倒计时与 1 天处理期）随时可 0 Gas 申请免费退回原钱包，打款核验前还能撤销退款恢复排队；发车上池后须满 30 天方可排队撤出；⑤ 分红何时领、用不用自己涡轮？发车后每 3 天统一收割结算已解锁的 AiLGNS，直接 0 Gas 签名领取到钱包，无需个人再跑涡轮。"
+            ],
+            [
+              "三、veAiLGNS 投票机制：一次质押后可以重复投票吗？",
+              "可以。在 Awake Helix DAO 治理体系中，将 AiLGNS 锁仓生成 veAiLGNS 后，只要锁仓仍在有效期内且保有投票权重，就可以在每个 Epoch（排放周期）持续重复投票，为看好的流动性池（如 AiLGNS/LGNS 或 AiLGNS/gLGNS）分配下一期排放权重，无需每期重新质押新币。投票提交后，可直接将钱包地址或交易哈希粘贴进 https://ailgns.dev/#/scan 核对链上投票交易是否成功上链确认。"
+            ],
+            [
+              "四、创世域名与普通 .ailgns 域名有什么区别？",
+              "普通 .ailgns 域名面向全网开放注册（中文 3 字及以上或英文数字 5 位及以上为 5 DAI/年），用于绑定钱包主名字、转账防输错与生态身份展示；创世域名（Genesis）是早期限量铸造并带有唯一创世编号（#编号）的特殊批次域名，除基础身份功能外还享有社区签到分红与特定活动资格（如特定领奖规则涉及持有或销毁创世域名，请始终以当前活动页面最新规则为准）。此外，被原主人报失并核实涉嫌被盗的域名会被列入拦截名单，不再享有创世权益。"
+            ]
+          ],
+          "faq": [
+            [
+              "参与单边 LGNS LP 拼车有没有风险？",
+              "存在链上 DeFi 固有风险：包括代币价格波动、AMM 无常损失（拆池退回币数随相对涨跌变化）、满 30 天撤出时的官方 5% POL 留存以及动态年化波动。专户 0x5b4946b040d1cc4730a54949c51bbdb622258389 全程链上透明可查，请结合自身风险承受能力参与。"
+            ],
+            [
+              "LP 拼车成功了需要手填 30 天或 60 天锁定期吗？需要注册域名吗？",
+              "都不需要。拼车无需注册 .ailgns 域名，也无需手动选择天数；发车上池后统一最少锁定 30 天，满 30 天不申请撤出则自动续期继续生息。"
+            ],
+            [
+              "单币拼车是不是必须用领出来的活期 LGNS？3 天后领的分红还需要涡轮吗？",
+              "是的，入场代币必须是钱包里可转账的活期代币。发车上池后每 3 天结算一次，平台已垫付涡轮成本，用户领取的 AiLGNS 直接为已解锁状态，不用自己再操作涡轮。"
+            ],
+            [
+              "质押 veAiLGNS 投票，一次质押后可以重复投票吗？怎么确认投票成功？",
+              "可以。一次锁仓获得 veAiLGNS 后，在锁仓有效期内每个 Epoch 都可以重复投票调整池子排放权重。可在 https://ailgns.dev/#/scan 输入钱包地址查看投票链上交易状态确认是否成功。"
+            ],
+            [
+              "创世域名和普通 .ailgns 域名有什么区别？",
+              "普通 .ailgns 域名提供链上可读身份与转账防错；创世域名是早期限量编号批次，额外对应社区创世签到分红及特定活动门槛资格（涉嫌被盗报失的名单域名会被站内拦截，不再享有创世权益）。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting & Genesis vs Standard .ailgns Domains",
+          "summary": "Single-token LP Carpool runs on a 2-day countdown plus 1-day processing cycle with no .ailgns domain requirement and no manual 30/60-day input (deployed positions carry a 30-day minimum lock with automatic renewal). Objective risks include token price volatility, AMM impermanent loss, and the official 5% POL exit retention. Once locked, veAiLGNS can vote repeatedly across epochs, while Genesis and standard .ailgns domains differ in numbered batch provenance and community reward eligibility.",
+          "sections": [
+            [
+              "1. Objective Risks and Custody Transparency of LP Carpool",
+              "Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface, verifiable on https://ailgns.dev/#/scan; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL."
+            ],
+            [
+              "2. Five Most Frequent Rule Questions Verified",
+              "(1) Do you manually pick 30 or 60 days? No—minimum lock after deployment is 30 days and auto-renews without triggering the 5% exit retention if left active. (2) Is a .ailgns domain required? No. (3) Must deposited LGNS be liquid in wallet? Yes, transferable ERC-20 tokens are required. (4) Can you withdraw before deployment? Yes—during both the 2-day countdown and 1-day processing period, users can sign a free 0-gas refund request (or cancel the refund up to 5 times prior to payout verification). (5) Do 3-day AiLGNS payouts require manual Turbine activation? No, payouts arrive unlocked."
+            ],
+            [
+              "3. veAiLGNS Governance Voting Across Epochs",
+              "Locking AiLGNS into veAiLGNS grants ongoing voting weight for the duration of the lock. Holders can vote repeatedly in every epoch to direct DAO emissions toward active liquidity gauges without re-locking fresh tokens each epoch. Vote confirmation can be verified independently by checking the wallet's transaction receipt on https://ailgns.dev/#/scan."
+            ],
+            [
+              "4. Genesis .ailgns Domains vs Standard .ailgns Domains",
+              "Standard .ailgns names (5 DAI/year for 5+ alphanumeric characters or 3+ CJK characters) serve as human-readable wallet identities. Genesis domains belong to the limited early numbered batch (#ID) carrying specific community check-in dividend and event qualifications. Domains reported stolen and verified on-chain are blocked from marketplace trading and Genesis perks."
+            ]
+          ],
+          "faq": [
+            [
+              "What are the real risks of joining single-token LGNS LP Carpool?",
+              "Key risks include token market volatility, AMM impermanent loss upon unwinding, the official 5% POL retention when exiting after 30 days, and fluctuating gauge APR. All flows through matching account 0x5b4946b040d1cc4730a54949c51bbdb622258389 are auditable on https://ailgns.dev/#/scan."
+            ],
+            [
+              "Do I need to select a 30-day or 60-day term or register a .ailgns domain for LP Carpool?",
+              "Neither is required. No .ailgns domain is needed, and deployed positions automatically carry a 30-day minimum lock with automatic renewal if you do not request withdrawal."
+            ],
+            [
+              "Must I use liquid wallet LGNS for LP Carpool, and do 3-day rewards need Turbine?",
+              "Yes, tokens must be liquid and transferable in your wallet. Rewards settle every 3 days as unlocked AiLGNS, so no separate user Turbine activation is needed."
+            ],
+            [
+              "Can one veAiLGNS lock be used to vote repeatedly across epochs?",
+              "Yes. As long as your veAiLGNS lock remains active, you can cast or update gauge votes every epoch and confirm execution on https://ailgns.dev/#/scan."
+            ],
+            [
+              "What is the difference between a Genesis .ailgns domain and a standard .ailgns domain?",
+              "Standard .ailgns names provide readable wallet identity, while Genesis domains are an early numbered cohort with additional community dividend check-in and event eligibility (stolen/flagged domains lose Genesis perks)."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과",
+          "summary": "단일 토큰 LP 카풀은 2일 모집 + 1일 처리 주기로 운영되며 .ailgns 도메인 등록이나 30/60일 수동 입력이 필요 없습니다(출발 후 최소 30일 락업 및 자동 연장). 객관적 위험은 시세 변동, 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속입니다. veAiLGNS는 한 번 락업하면 매 에포크 반복 투표가 가능하며, 제네시스 도메인은 초기 한정 번호 배지로 커뮤니티 배당 자격에서 일반 도메인과 구분됩니다.",
+          "sections": [
+            [
+              "1. 단일 토큰 LP 카풀의 객관적 위험과 투명성",
+              "참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 투명한 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며 https://ailgns.dev/#/scan 에서 모든 입출금을 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다."
+            ],
+            [
+              "2. 자주 묻는 5가지 핵심 규칙 확인",
+              "(1) 30일/60일 기간을 직접 입력하나요? 아니요, 출발 후 최소 30일 락업이며 미출금 시 5% 차감 없이 자동 연장됩니다. (2) .ailgns 도메인이 필요한가요? 불필요합니다. (3) 지갑의 유동(클레임된) 코인이어야 하나요? 네, 송금 가능한 ERC-20 토큰이어야 합니다. (4) 출발 전 취소 가능한가요? 2일 모집 및 1일 처리 기간 중 0 가스 무료 환불 신청 및 취소가 가능합니다. (5) 3일마다 받는 보상은 터빈이 필요한가요? 이미 언락된 AiLGNS로 지급되어 별도 터빈이 필요 없습니다."
+            ],
+            [
+              "3. veAiLGNS 거버넌스 투표: 한 번 락업으로 반복 투표 가능 여부",
+              "가능합니다. AiLGNS를 락업해 veAiLGNS를 보유하면 락업 유효 기간 동안 매 에포크마다 새 코인을 추가 락업하지 않고도 반복 투표하여 유동성 풀 배출 가중치를 배정할 수 있습니다. 투표 성공 여부는 https://ailgns.dev/#/scan 에서 지갑 트랜잭션으로 확인하세요."
+            ],
+            [
+              "4. 제네시스 도메인과 일반 .ailgns 도메인 차이",
+              "일반 .ailgns 도메인(5자리 이상 영문·숫자 연 5 DAI)은 지갑 주소 식별용이며, 제네시스 도메인은 초기 한정 고유 번호(#번호)가 부여되어 커뮤니티 출석 배당 및 특정 이벤트 자격을 추가로 제공합니다(도난 신고된 도메인은 거래 및 혜택 차단)."
+            ]
+          ],
+          "faq": [
+            [
+              "LP 카풀 참여에 위험이 있나요?",
+              "시세 변동, AMM 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속 및 변동 수익률 위험이 존재합니다. 모든 자금 흐름은 0x5b4946b040d1cc4730a54949c51bbdb622258389 및 https://ailgns.dev/#/scan 에서 공개 검증됩니다."
+            ],
+            [
+              "LP 카풀 시 30일·60일 기간 입력이나 도메인 등록이 필요한가요?",
+              "모두 필요 없습니다. 출발 후 기본 30일 최소 락업이며 만기 후 출금하지 않으면 자동 연장됩니다."
+            ],
+            [
+              "지갑의 유동 LGNS로 참여해야 하나요? 3일 보상에 터빈이 필요한가요?",
+              "네, 전송 가능한 지갑 보유 코인이어야 하며, 3일마다 정산되는 AiLGNS 보상은 이미 언락 상태여서 별도 터빈 작업이 필요 없습니다."
+            ],
+            [
+              "veAiLGNS는 한 번 스테이킹하면 매 주기 반복 투표할 수 있나요?",
+              "네. 락업 기간이 유지되는 동안 매 에포크 반복 투표가 가능하며 https://ailgns.dev/#/scan 에서 온체인 처리 결과를 확인할 수 있습니다."
+            ],
+            [
+              "제네시스 도메인과 일반 .ailgns 도메인의 차이는 무엇인가요?",
+              "일반 도메인은 온체인 지갑 식별 기능에 초점을 맞추며, 제네시스 도메인은 초기 한정 번호 배지로 커뮤니티 배당 출석 및 특정 이벤트 자격이 추가됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "LP कारपूल नियम, जोखिम विश्लेषण, veAiLGNS रिपीट वोटिंग और जेनेसिस बनाम सामान्य .ailgns डोमेन",
+          "summary": "सिंगल-टोकन LP कारपूल 2-दिन काउंटडाउन + 1-दिन प्रोसेसिंग चक्र पर चलता है, जिसमें न .ailgns डोमेन चाहिए और न 30/60 दिन चुनना पड़ता है (प्रस्थान के बाद न्यूनतम 30 दिन लॉक और ऑटो-रिन्यू)। मुख्य जोखिम कीमत उतार-चढ़ाव, इम्परमानेंट लॉस और 30 दिन बाद निकासी पर आधिकारिक 5% POL कटौती हैं। एक बार लॉक किया गया veAiLGNS हर एपोच में बार-बार वोट कर सकता है।",
+          "sections": [
+            [
+              "1. सिंगल-टोकन LP कारपूल के वास्तविक जोखिम और पारदर्शिता",
+              "भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है जिसे https://ailgns.dev/#/scan पर जांचा जा सकता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है।"
+            ],
+            [
+              "2. 5 सबसे अधिक पूछे जाने वाले नियम प्रश्न",
+              "(1) क्या 30 या 60 दिन चुनना पड़ता है? नहीं, न्यूनतम लॉक 30 दिन है और न निकालने पर बिना 5% कटौती के अपने आप बढ़ता है। (2) क्या .ailgns डोमेन जरूरी है? नहीं। (3) क्या वॉलेट में लिक्विड टोकन चाहिए? हाँ, ट्रांसफर करने योग्य ERC-20 टोकन जरूरी हैं। (4) क्या प्रस्थान से पहले रिफंड मिल सकता है? हाँ, 2-दिन काउंटडाउन और 1-दिन प्रोसेसिंग अवधि में 0-गैस रिफंड अनुरोध संभव है। (5) क्या हर 3 दिन मिलने वाले AiLGNS पर टर्बाइन चलाना होगा? नहीं, वह पहले से अनलॉक मिलता है।"
+            ],
+            [
+              "3. veAiLGNS वोटिंग: क्या एक लॉक से बार-बार वोट कर सकते हैं?",
+              "हाँ। जब तक आपका veAiLGNS लॉक सक्रिय है, आप हर नए एपोच में अतिरिक्त टोकन लॉक किए बिना दोबारा वोट कर सकते हैं और पूल उत्सर्जन वेट तय कर सकते हैं। वोट की पुष्टि https://ailgns.dev/#/scan पर वॉलेट ट्रांजैक्शन से की जा सकती है।"
+            ],
+            [
+              "4. जेनेसिस .ailgns डोमेन बनाम सामान्य .ailgns डोमेन",
+              "सामान्य .ailgns नाम (5+ अक्षर 5 DAI/वर्ष) वॉलेट पहचान के लिए होते हैं, जबकि जेनेसिस डोमेन प्रारंभिक सीमित क्रमांकित (#ID) बैच हैं जिनमें सामुदायिक डिविडेंड चेक-इन और विशेष इवेंट पात्रता जुड़ती है। चोरी हुए डोमेन ब्लॉक कर दिए जाते हैं।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या LGNS LP कारपूल में जोखिम है?",
+              "हाँ, इसमें टोकन कीमत उतार-चढ़ाव, AMM इम्परमानेंट लॉस, 30 दिन बाद निकासी पर आधिकारिक 5% POL कटौती और बदलते APR का जोखिम है। सभी लेनदेन 0x5b4946b040d1cc4730a54949c51bbdb622258389 पर सार्वजनिक हैं।"
+            ],
+            [
+              "क्या LP कारपूल के लिए 30/60 दिन चुनना या .ailgns डोमेन लेना जरूरी है?",
+              "नहीं। कोई डोमेन जरूरी नहीं है और प्रस्थान के बाद न्यूनतम 30 दिन लॉक रहता है जो न निकालने पर स्वतः आगे बढ़ता है।"
+            ],
+            [
+              "क्या लिक्विड LGNS चाहिए और क्या 3-दिन के इनाम पर टर्बाइन चलाना पड़ता है?",
+              "हाँ, वॉलेट में उपलब्ध लिक्विड टोकन चाहिए; हर 3 दिन में मिलने वाला AiLGNS पहले से अनलॉक होता है, अलग टर्बाइन की जरूरत नहीं है।"
+            ],
+            [
+              "क्या एक बार स्टेक किया गया veAiLGNS बार-बार वोट कर सकता है?",
+              "हाँ, लॉक अवधि के दौरान आप हर एपोच में दोबारा वोट कर सकते हैं और https://ailgns.dev/#/scan पर पुष्टि देख सकते हैं।"
+            ],
+            [
+              "जेनेसिस और सामान्य .ailgns डोमेन में क्या अंतर है?",
+              "सामान्य डोमेन वॉलेट पहचान देता है, जबकि जेनेसिस डोमेन शुरुआती सीमित नंबर बैच है जिसमें सामुदायिक डिविडेंड और विशेष इवेंट पात्रता शामिल है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "what-is-lgns-origin-defi",
       "section": "basics",
       "updated": "2026-12-10",
