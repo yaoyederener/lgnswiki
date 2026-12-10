@@ -883,7 +883,7 @@
             ],
             [
               "单币拼车（#/lpmatch）3 天一期与 442 规则",
-              "每期包含 2 天不限额拼车倒计时 + 1 天对账/退款处理期（发车前可 0 Gas 原路申请退回）。发车后至少锁 30 天，扣默认 3.5% 涡轮成本后按 40% / 40% / 20% 每 3 天结算分红；唯一公开 EOA 专户为 0x5b4946b040d1cc4730a54949c51bbdb622258389。"
+              "每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL），扣默认 3.5% 涡轮成本后净收益按 40% / 40% / 20% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。"
             ]
           ],
           "faq": [
@@ -907,7 +907,7 @@
             ],
             [
               "Single-Token 442 Carpool Structure (#/lpmatch)",
-              "Rounds run 2-day unlimited deposit countdown + 1-day reconciliation/0-Gas refund window, locking 30 days after launch with 3-day 442 payouts after 3.5% default Turbine cost via sole auditable EOA vault 0x5b4946b040d1cc4730a54949c51bbdb622258389."
+              "Rounds follow a fixed 3-day cycle: a 2-day unlimited deposit countdown plus a 1-day reconciliation and refund processing window. Before launch payout, users can submit a 0-Gas signed refund request or cancel the refund and rejoin (up to 5 toggles per share), protected by dual on-chain reconciliation. After launch, positions lock for 30 days (auto-renewing without the 5% POL cut) and distribute or 0-Gas auto-compound net yields 40%/40%/20% every 3 days after 3.5% default Turbine cost via sole public EOA vault 0x5b4946b040d1cc4730a54949c51bbdb622258389 (note: Full Pool totals reflect aggregate pool deposits, while personal holdings appear under My Shares)."
             ]
           ],
           "faq": [
@@ -931,7 +931,7 @@
             ],
             [
               "단일 토큰 442 카풀(#/lpmatch)",
-              "2일 모집 + 1일 처리/0 Gas 환불, 출발 후 30일 락업(미출금 시 5% POL 없이 자동 연장), 3일 주기 442 배분."
+              "매 회차는 2일 무제한 모집 카운트다운 + 1일 정산·환불 처리 기간으로 운영됩니다. 출발 전 0 Gas 서명으로 환불 신청 또는 환불 철회(최대 5회 전환)가 가능하며, 출발 후 30일 락업(미출금 시 5% POL 없이 자동 연장)·기본 3.5% 터빈 비용 차감 후 3일마다 40/40/20 배분 및 0 Gas 자동 재투자를 지원합니다. 상단의 전체 풀 합계와 하단의 내 지분(My Shares)을 구분해 확인하세요(단일 공개 EOA 금고: 0x5b4946b040d1cc4730a54949c51bbdb622258389)."
             ]
           ],
           "faq": [
@@ -955,7 +955,7 @@
             ],
             [
               "सिंगल-टोकन 442 कारपूल (#/lpmatch)",
-              "2 दिन काउंटडाउन + 1 दिन 0-Gas रिफंड विंडो, 30 दिन लॉक ऑटो-रिन्यू और हर 3 दिन 442 पेआउट।"
+              "प्रत्येक राउंड 2 दिन के असीमित डिपॉज़िट काउंटडाउन + 1 दिन की रिफंड और ऑडिट विंडो पर चलता है। लॉन्च पेआउट से पहले यूज़र 0-Gas साइन करके रिफंड मांग सकते हैं या रिफंड रद्द कर वापस जुड़ सकते हैं (अधिकतम 5 बार)। लॉन्च के बाद 30 दिन का लॉक (बिना 5% POL ऑटो-रिन्यू) और 3.5% टर्बाइन कॉस्ट के बाद हर 3 दिन में 40/40/20 पेआउट व 0-Gas ऑटो-कंपाउंड मिलता है। पूल कुल राशि को अपने व्यक्तिगत My Shares से अलग जांचें (एकमात्र पब्लिक EOA वॉल्ट: 0x5b4946b040d1cc4730a54949c51bbdb622258389)।"
             ]
           ],
           "faq": [
@@ -1474,6 +1474,166 @@
             [
               "यदि मैंने ailgns.fun पर अप्रूवल दिया हो तो क्या करूं?",
               "तुरंत https://ailgns.dev/#/scan/~/appr पर जाकर 0xdf14...2092 / 0x8da1...caff सहित सभी अनजान अप्रूवल रिवोक करें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "how-anubis-usdt-bridge-and-slippage-work",
+      "section": "trading",
+      "updated": "2026-12-10",
+      "infobox": [
+        [
+          "Bridge Helper URL",
+          "https://ailgns.dev/#/usdt"
+        ],
+        [
+          "Official Bridge Fee",
+          "0% platform fee (~2m inbound / ~2h10m outbound)"
+        ],
+        [
+          "Outbound Finality",
+          "7,200 Anubis blocks (Polygon USDT only)"
+        ],
+        [
+          "Instant Exit (3rd-party)",
+          "GaleBridge ~20s (10–50,000, ~0.35%–0.45% + 0.1)"
+        ],
+        [
+          "Unsupported Network",
+          "TRON TRC20 USDT (never bridge directly)"
+        ]
+      ],
+      "keywords": [
+        "anubis usdt bridge",
+        "anubis bridge 7200 blocks",
+        "polygon usdt to anubis dai",
+        "galebridge anubis",
+        "Anubis 跨链桥教程",
+        "跨链桥 2小时未到账",
+        "아누비스 브릿지",
+        "anubis dai bridge time"
+      ],
+      "action_url": "https://ailgns.dev/#/usdt",
+      "locales": {
+        "zh": {
+          "title": "Anubis USDT 跨链桥原理、7,200 区块确认时间、滑点保护与 GaleBridge 秒到核验指南",
+          "summary": "在 Polygon / BSC 的 USDT 与 Anubis 链（Chain ID 6714）DAI 之间跨链时，独立社区执行工具站 https://ailgns.dev/#/usdt 同时整合了「官方桥（0 平台费）」与第三方「GaleBridge 秒到通道（约 20 秒出链）」。官方桥从 Polygon / BSC 进链约 2 分钟，但从 Anubis 提回 Polygon 需等待 7,200 个区块确认（约 2 小时 10 分钟），且官方桥不支持出链到 BSC、全渠道均不支持波场 TRC20 USDT。",
+          "sections": [
+            [
+              "官方桥（0 手续费）与第三方 GaleBridge（秒到）的差异",
+              "① 本站通道（官方桥，0% 平台服务费，单笔最低 10 DAI）：通过钱包直连 KyberSwap / ParaSwap 路由与 Anubis 官方桥底层合约（app.anubisbridge.com），支持 Polygon USDT 或 BSC USDT 转入 Anubis DAI（约 2 分钟到账），以及 Anubis DAI 提回 Polygon USDT（需等 7,200 个 Anubis 区块，约 2 小时 10 分钟；BSC 不支持官方出链）。② 秒到通道（第三方 GaleBridge，约 20 秒出链）：仅支持从 Anubis 往外跨出到 Polygon 或 BSC（单笔 10–50,000），GaleBridge 扣取约 0.3%–0.4% + 0.1，社区前端另收 0.05% 路由服务费；页面发交易前会自动校验 GaleBridge 合约地址与目标链池内流动性。"
+            ],
+            [
+              "防滑点、BSC 池深度上限与三链 Gas 准备",
+              "在 Polygon 换币默认开启 0.5% 滑点保护（波动超过 0.5% 自动取消交易）；BSC 链上 DAI 流动性池较浅，单笔最多 20,000 USDT（1 万约 0.26% 损耗、2 万约 1.1% 损耗），大额跨链务必优先走 Polygon。另外，Polygon 侧操作必须预留少量 POL 作 Gas（否则跨回 Polygon 的 DAI 无法换成 USDT），BSC 侧需备约 0.005 BNB，Anubis 侧需备少量原生 DAI。"
+            ],
+            [
+              "进度核验与防骗边界（7,200 区块不可加急）",
+              "跨链后可随时在 https://ailgns.dev/#/usdt 底部「我的跨链记录」或只读账本 https://ailgns.dev/#/scan 核对真实上链回执；若使用 GaleBridge 超过 3 分钟未到账，需凭交易哈希前往第三方站点 galebridge.net 核查。任何在私聊中声称「收费帮你加急提前释放 7,200 区块跨链资金」的均属诈骗。"
+            ]
+          ],
+          "faq": [
+            [
+              "为什么从 Anubis 提出去等了两个小时还没到 Polygon？",
+              "这是 Anubis 官方跨链桥的安全确认规则：出链必须等待 7,200 个 Anubis 区块确认（通常约 2 小时 10 分钟），其他链仅等 64 个区块。等待期间资金锁定在官方桥合约内，无人可加急，切勿轻信私聊收费加速骗局。"
+            ],
+            [
+              "可以把交易所的波场 TRC20 USDT 直接充进跨链桥吗？",
+              "不可以。https://ailgns.dev/#/usdt 仅支持 EVM 生态的 Polygon 与 BSC（以及 Anubis Chain 6714），完全不支持 TRON TRC20。请先从交易所提现到 Polygon 或 BSC 网络。"
+            ],
+            [
+              "为什么 1,000 USDT 换出来的 DAI 不是整数 1,000？",
+              "因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实时市场汇率的正常微幅价差（通常约 0.1% 上下，有时反而略多）。可在独立数据情报站 https://anubispulse.com/zh/ 或独立开放百科 https://lgnswiki.org/zh/ 交叉查证最新参数。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anubis USDT Cross-Chain Bridge Guide: 7,200-Block Finality, Slippage Guards & GaleBridge",
+          "summary": "At https://ailgns.dev/#/usdt , the independent community execution hub integrates the 0%-fee official Anubis Bridge alongside the third-party ~20-second GaleBridge instant exit. Inbound bridging from Polygon or BSC USDT to Anubis Chain (ID 6714) DAI takes ~2 minutes, whereas official outbound withdrawals to Polygon USDT require 7,200 Anubis blocks (~2 hours 10 minutes). Official outbound bridging does not support BSC, and TRON TRC20 USDT is completely unsupported.",
+          "sections": [
+            [
+              "Official 0%-Fee Bridge vs Third-Party GaleBridge Instant Exit",
+              "1) Official Bridge Channel (0% platform fee, 10 DAI minimum): routes Polygon or BSC USDT swaps via KyberSwap/ParaSwap into the underlying Anubis Bridge contract (app.anubisbridge.com). Inbound takes ~2 minutes; outbound (Anubis DAI to Polygon USDT only; BSC outbound unsupported) takes ~2h10m due to 7,200-block finality. 2) Instant Exit (third-party GaleBridge, ~20 seconds): outbound only from Anubis DAI/USDT to Polygon or BSC (10 to 50,000 per transfer), charging ~0.3%–0.4% + 0.1 GaleBridge fee plus a 0.05% frontend routing fee after pre-flight checks on contract address and destination liquidity."
+            ],
+            [
+              "Slippage Protection, BSC Pool Cap & Gas Requirements",
+              "Polygon swaps enforce a strict 0.5% slippage guard (canceling automatically if execution worsens beyond 0.5%). BSC's DAI pool is shallower and capped at 20,000 USDT per swap (~0.26% impact at 10k; ~1.1% at 20k)—use Polygon for large transfers. Always keep native POL on Polygon (essential to swap bridged DAI back into USDT), ~0.005 BNB on BSC, and native DAI on Anubis for gas."
+            ],
+            [
+              "Read-Only Progress Tracking & Anti-Scam Rules",
+              "Verify bridge receipts in 'My Bridge History' on https://ailgns.dev/#/usdt or read-only at https://ailgns.dev/#/scan . For third-party GaleBridge transfers delayed past 3 minutes, check the tx hash directly on galebridge.net. No human or support agent can expedite the 7,200-block official bridge delay—anyone offering paid acceleration in DMs is a scammer."
+            ]
+          ],
+          "faq": [
+            [
+              "Why does an official outbound bridge from Anubis to Polygon take over 2 hours?",
+              "The official Anubis Bridge contract waits for 7,200 Anubis confirmation blocks (~2 hours 10 minutes) before releasing DAI on Polygon, compared to 64 blocks on standard chains. Funds remain locked safely in the bridge contract—ignore any DM claiming to speed it up for a fee."
+            ],
+            [
+              "Is TRON TRC20 USDT supported by the Anubis bridge?",
+              "No. TRC20 is not EVM-compatible with this route. Withdraw USDT from your exchange over Polygon or BSC first."
+            ],
+            [
+              "Where can I cross-check bridge specs and chain status independently?",
+              "Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6714 telemetry on https://anubispulse.com/en/ before executing on https://ailgns.dev/#/usdt ."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anubis USDT 크로스체인 브릿지 가이드: 7,200블록 확정, 슬리피지 보호 및 GaleBridge",
+          "summary": "독립 커뮤니티 실행 도구 https://ailgns.dev/#/usdt 는 수수료 0% 공식 브릿지와 제3자 GaleBridge(약 20초 출금)를 통합 제공합니다. Polygon·BSC USDT 입금은 약 2분 걸리지만, 공식 브릿지로 Anubis DAI를 Polygon으로 출금할 때는 7,200블록(약 2시간 10분)이 소요되며 공식 BSC 출금 및 TRON TRC20은 지원되지 않습니다.",
+          "sections": [
+            [
+              "공식 브릿지(수수료 0%) vs 제3자 GaleBridge(약 20초)",
+              "공식 브릿지는 0% 플랫폼 수수료(최소 10 DAI)로 Polygon/BSC USDT 입금(약 2분)과 Polygon 출금(7,200블록 약 2시간 10분, BSC 출금 불가)을 지원합니다. GaleBridge 채널은 Anubis에서 Polygon·BSC로의 출금 전용(건당 10~50,000, 약 0.3%~0.4%+0.1 및 0.05% 라우팅 수수료)으로 사전 유동성 점검 후 약 20초 만에 정산됩니다."
+            ],
+            [
+              "슬리피지 제한, BSC 풀 한도 및 가스비 준비",
+              "Polygon 스왑은 0.5% 슬리피지 보호가 적용됩니다. BSC DAI 풀은 유동성이 얕아 건당 최대 20,000 USDT로 제한되므로 대액은 Polygon을 권장합니다. Polygon(POL), BSC(약 0.005 BNB), Anubis(네이티브 DAI) 가스비를 미리 준비하세요."
+            ],
+            [
+              "진행 조회 및 가속 사기 예방",
+              "진행 내역은 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서 읽기 전용으로 확인할 수 있습니다. 7,200블록 대기는 누구도 단축할 수 없으며, DM으로 유료 가속을 제안하는 계정은 100% 사기입니다."
+            ]
+          ],
+          "faq": [
+            [
+              "Anubis에서 Polygon 출금이 2시간 이상 걸리는 이유는 무엇인가요?",
+              "공식 브릿지 보안 정책상 7,200개 Anubis 블록(약 2시간 10분) 확정이 필요하기 때문입니다."
+            ],
+            [
+              "TRON TRC20 USDT도 브릿지할 수 있나요?",
+              "아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금해야 합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anubis USDT क्रॉस-चेन ब्रिज गाइड: 7,200 ब्लॉक समय, स्लिपेज सुरक्षा और GaleBridge",
+          "summary": "स्वतंत्र कम्युनिटी टूल https://ailgns.dev/#/usdt पर 0% प्लेटफॉर्म शुल्क वाला आधिकारिक ब्रिज और थर्ड-पार्टी ~20 सेकंड GaleBridge इंस्टेंट एग्जिट दोनों उपलब्ध हैं। Polygon या BSC से Anubis DAI में इनबाउंड ~2 मिनट में होता है, जबकि आधिकारिक ब्रिज से Polygon निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। आधिकारिक BSC आउटबाउंड और TRON TRC20 समर्थित नहीं हैं।",
+          "sections": [
+            [
+              "आधिकारिक ब्रिज (0% शुल्क) बनाम थर्ड-पार्टी GaleBridge (~20 सेकंड)",
+              "आधिकारिक ब्रिज 0% शुल्क (न्यूनतम 10 DAI) पर Polygon/BSC USDT इनबाउंड (~2 मिनट) और Polygon आउटबाउंड (7,200 ब्लॉक ~2 घंटे 10 मिनट; BSC आउटबाउंड असमर्थित) देता है। GaleBridge केवल Anubis से Polygon/BSC आउटबाउंड (10–50,000 रेंज, ~0.3%–0.4% + 0.1 शुल्क और 0.05% रूटिंग शुल्क) को ~20 सेकंड में पूरा करता है।"
+            ],
+            [
+              "स्लिपेज सुरक्षा, BSC पूल सीमा और गैस तैयारी",
+              "Polygon स्वैप में 0.5% स्लिपेज गार्ड सक्रिय रहता है। BSC DAI पूल गहराई कम होने से 20,000 USDT सीमा है, इसलिए बड़ी राशि के लिए Polygon चुनें। Polygon पर POL, BSC पर ~0.005 BNB और Anubis पर नेटिव DAI गैस रखें।"
+            ],
+            [
+              "रीड-ओनली ट्रैकिंग और ब्रिज तेज़ करने वाले स्कैम से बचाव",
+              "स्थिति https://ailgns.dev/#/usdt या https://ailgns.dev/#/scan पर जांचें। 7,200-ब्लॉक प्रतीक्षा समय को कोई व्यक्ति पैसे लेकर तेज़ नहीं कर सकता—DM में ऐसा दावा करने वाले ठग हैं।"
+            ]
+          ],
+          "faq": [
+            [
+              "Anubis से Polygon ब्रिज निकासी में 2 घंटे से ज़्यादा क्यों लगते हैं?",
+              "आधिकारिक ब्रिज सुरक्षा के लिए 7,200 Anubis ब्लॉक (~2 घंटे 10 मिनट) की पुष्टि आवश्यक है।"
+            ],
+            [
+              "क्या TRON TRC20 USDT सीधे ब्रिज हो सकता है?",
+              "नहीं। पहले एक्सचेंज से Polygon या BSC नेटवर्क पर USDT निकालें।"
             ]
           ]
         }

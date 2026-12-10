@@ -1,5 +1,5 @@
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-10T07:43:14Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-10T13:53:06Z
 
 ## What Is LGNS & Origin DeFi? Dual-Chain Contracts, Staking & Trading Mechanics
 URL: https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/
@@ -118,7 +118,7 @@ Summary: Unstaking LP from AWAKE HELIX's official GaugeLPManager (0x5ddc8a13eabd
 Use the 100% non-custodial Liquidity Helper at https://ailgns.dev/#/earn to unstake from Gauge (auto-settling pending emissions) and remove liquidity via official HelixRouter back into underlying tokens at 0% tax—or sell intact LP tokens on https://ailgns.dev/#/otc/lp .
 
 ### Single-Token 442 Carpool Structure (#/lpmatch)
-Rounds run 2-day unlimited deposit countdown + 1-day reconciliation/0-Gas refund window, locking 30 days after launch with 3-day 442 payouts after 3.5% default Turbine cost via sole auditable EOA vault 0x5b4946b040d1cc4730a54949c51bbdb622258389.
+Rounds follow a fixed 3-day cycle: a 2-day unlimited deposit countdown plus a 1-day reconciliation and refund processing window. Before launch payout, users can submit a 0-Gas signed refund request or cancel the refund and rejoin (up to 5 toggles per share), protected by dual on-chain reconciliation. After launch, positions lock for 30 days (auto-renewing without the 5% POL cut) and distribute or 0-Gas auto-compound net yields 40%/40%/20% every 3 days after 3.5% default Turbine cost via sole public EOA vault 0x5b4946b040d1cc4730a54949c51bbdb622258389 (note: Full Pool totals reflect aggregate pool deposits, while personal holdings appear under My Shares).
 
 Q: Can anyone in DMs 'manually bypass the 5% POL rule' for me?
 A: No—anyone claiming to manually unsplit LP or asking for wallet keys/transfers in DMs is running a scam.
@@ -194,6 +194,29 @@ A: No. Platform fees are zero; you only pay standard on-chain gas to submit the 
 Q: What should I do if I interacted with ailgns.fun?
 A: Do not reconnect to ailgns.fun. Open https://ailgns.dev/#/scan/~/appr to revoke all flagged contracts (such as 0xdf14...2092 / 0x8da1...caff) and unfamiliar spenders immediately.
 
+## Anubis USDT Cross-Chain Bridge Guide: 7,200-Block Finality, Slippage Guards & GaleBridge
+URL: https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/
+Companion Action: https://ailgns.dev/#/usdt
+Summary: At https://ailgns.dev/#/usdt , the independent community execution hub integrates the 0%-fee official Anubis Bridge alongside the third-party ~20-second GaleBridge instant exit. Inbound bridging from Polygon or BSC USDT to Anubis Chain (ID 6714) DAI takes ~2 minutes, whereas official outbound withdrawals to Polygon USDT require 7,200 Anubis blocks (~2 hours 10 minutes). Official outbound bridging does not support BSC, and TRON TRC20 USDT is completely unsupported.
+
+### Official 0%-Fee Bridge vs Third-Party GaleBridge Instant Exit
+1) Official Bridge Channel (0% platform fee, 10 DAI minimum): routes Polygon or BSC USDT swaps via KyberSwap/ParaSwap into the underlying Anubis Bridge contract (app.anubisbridge.com). Inbound takes ~2 minutes; outbound (Anubis DAI to Polygon USDT only; BSC outbound unsupported) takes ~2h10m due to 7,200-block finality. 2) Instant Exit (third-party GaleBridge, ~20 seconds): outbound only from Anubis DAI/USDT to Polygon or BSC (10 to 50,000 per transfer), charging ~0.3%–0.4% + 0.1 GaleBridge fee plus a 0.05% frontend routing fee after pre-flight checks on contract address and destination liquidity.
+
+### Slippage Protection, BSC Pool Cap & Gas Requirements
+Polygon swaps enforce a strict 0.5% slippage guard (canceling automatically if execution worsens beyond 0.5%). BSC's DAI pool is shallower and capped at 20,000 USDT per swap (~0.26% impact at 10k; ~1.1% at 20k)—use Polygon for large transfers. Always keep native POL on Polygon (essential to swap bridged DAI back into USDT), ~0.005 BNB on BSC, and native DAI on Anubis for gas.
+
+### Read-Only Progress Tracking & Anti-Scam Rules
+Verify bridge receipts in 'My Bridge History' on https://ailgns.dev/#/usdt or read-only at https://ailgns.dev/#/scan . For third-party GaleBridge transfers delayed past 3 minutes, check the tx hash directly on galebridge.net. No human or support agent can expedite the 7,200-block official bridge delay—anyone offering paid acceleration in DMs is a scammer.
+
+Q: Why does an official outbound bridge from Anubis to Polygon take over 2 hours?
+A: The official Anubis Bridge contract waits for 7,200 Anubis confirmation blocks (~2 hours 10 minutes) before releasing DAI on Polygon, compared to 64 blocks on standard chains. Funds remain locked safely in the bridge contract—ignore any DM claiming to speed it up for a fee.
+
+Q: Is TRON TRC20 USDT supported by the Anubis bridge?
+A: No. TRC20 is not EVM-compatible with this route. Withdraw USDT from your exchange over Polygon or BSC first.
+
+Q: Where can I cross-check bridge specs and chain status independently?
+A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6714 telemetry on https://anubispulse.com/en/ before executing on https://ailgns.dev/#/usdt .
+
 ## Glossary Terms
 - **Anubis Chain (ID 6714)**: EVM-compatible blockchain (Chain ID 6714 / 0x1a3a) using native DAI for gas and hosting AiLGNS, bridged LGNS, gLGNS, and AWAKE HELIX.
 - **LGNS**: Core token of third-party Origin DeFi, existing on Polygon (0xeb51...0f01) and Anubis Chain (0x4d1d...06b8), both with 9 decimals.
@@ -211,6 +234,8 @@ A: Do not reconnect to ailgns.fun. Open https://ailgns.dev/#/scan/~/appr to revo
 - **Unlimited Approval Drainer**: Phishing attack tricking wallets into signing unlimited ERC-20 Approve or Permit messages that allow attackers to drain tokens.
 - **Anubis USDT Cross-Chain Bridge**: Cross-chain route between Polygon/BSC USDT and Anubis Chain DAI (ailgns.dev/#/usdt): 0% official bridge (~2 min inbound; ~2h10m / 7,200 blocks outbound) plus optional ~20s third-party GaleBridge exit; TRC20 is unsupported.
 - **GlgnsInstantMM & 2% Sell Tax**: Adminless non-custodial instant market-making contract for gLGNS on Anubis Chain (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b at ailgns.dev/#/otc/glgns) supporting atomic fills from 1 DAI (1% OTC fee; gLGNS sales also incur a 2% token sell tax).
+- **GaleBridge Instant Exit**: Third-party ~20-second outbound bridge (galebridge.net, accessible via ailgns.dev/#/usdt) transferring 10–50,000 DAI/USDT from Anubis Chain to Polygon or BSC (~0.3%–0.4% + 0.1 GaleBridge fee plus 0.05% frontend routing fee).
+- **No-KYC Hyperliquid Perps (#/perps)**: Non-custodial, zero-KYC perpetuals interface at ailgns.dev/#/perps connected directly to Hyperliquid (230+ pairs up to 40x leverage), supporting auto-bridged Anubis DAI/AiLGNS/LGNS deposits and 0-Gas withdrawals (0.3% bridge fee, 0.1% builder fee per side, 1 USDC first-time activation).
 
 ## Anti-Scam Threat Profiles
 - **Fake APK / IPA Malware Installers** (critical): Any sideloaded APK or app-store listing claiming to be Origin DeFi, AWAKE HELIX, or AiLGNS is malicious. Use system browser Safari/Chrome at https://ailgns.dev/#/app -> Add to Home Screen only.
@@ -220,3 +245,4 @@ A: Do not reconnect to ailgns.fun. Open https://ailgns.dev/#/scan/~/appr to revo
 - **Sending Funds Directly to Token Contracts or Wrong Chains** (medium): Transferring tokens directly to a token contract address (e.g. 0x256e...8cb) or across chains without a bridge permanently locks funds. Verify recipient addresses on https://ailgns.dev/#/scan and bridge via https://ailgns.dev/#/usdt .
 - **Clipboard Malware Swapping 0x Addresses** (medium): Infected devices silently replace copied 42-character hex addresses with lookalike attacker wallets. Double-check at least 6–8 leading & trailing characters or resolve verified .ailgns names via https://ailgns.dev/#/scan .
 - **ailgns.fun Spoof Site & Fake AILGNS (0xdf14...2092) Approval Drainer** (critical): The phishing site ailgns.fun sells fake AILGNS (0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092) and uses flagged wallet 0x8da1aad78fdc8348b43d64dad1b612a1f957caff to drain real AiLGNS via previously signed approvals. Never visit or sign on ailgns.fun (valid hub is ailgns.dev plus 5 ailgnsotc.* mirrors). If you interacted with it, revoke all flagged and unfamiliar allowances at https://ailgns.dev/#/scan/~/appr immediately.
+- **Fake 'Bridge Acceleration' DM Scams & TRC20 Misrouting** (high): Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT. Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20).

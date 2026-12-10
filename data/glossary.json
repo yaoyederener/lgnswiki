@@ -128,6 +128,22 @@
       "en": "Adminless non-custodial instant market-making contract for gLGNS on Anubis Chain (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b at ailgns.dev/#/otc/glgns) supporting atomic fills from 1 DAI (1% OTC fee; gLGNS sales also incur a 2% token sell tax).",
       "ko": "Anubis 체인 무관리자 gLGNS 즉시 마켓메이킹 컨트랙트(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, ailgns.dev/#/otc/glgns)로 1 DAI부터 원자적 즉시 매매(OTC 1% + 매도 시 2% 컨트랙트 세금)를 지원합니다.",
       "hi": "Anubis Chain पर एडमिन-रहित gLGNS इंस्टेंट मार्केट-मेकिंग कॉन्ट्रैक्ट (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, ailgns.dev/#/otc/glgns), जो 1 DAI से एटॉमिक स्वैप (1% OTC शुल्क + बेचने पर 2% टोकन सेल टैक्स) देता है।"
+    },
+    {
+      "id": "galebridge",
+      "term": "GaleBridge Instant Exit",
+      "zh": "第三方快速出链桥（galebridge.net，集成于 ailgns.dev/#/usdt 第二通道）：支持从 Anubis 链单笔 10–50,000 DAI/USDT 约 20 秒转出至 Polygon 或 BSC，GaleBridge 收费约 0.3%–0.4% + 0.1，社区前端另收 0.05% 路由费。",
+      "en": "Third-party ~20-second outbound bridge (galebridge.net, accessible via ailgns.dev/#/usdt) transferring 10–50,000 DAI/USDT from Anubis Chain to Polygon or BSC (~0.3%–0.4% + 0.1 GaleBridge fee plus 0.05% frontend routing fee).",
+      "ko": "Anubis 체인에서 Polygon·BSC로 건당 10~50,000 DAI/USDT를 약 20초 만에 출금하는 제3자 브릿지(galebridge.net, ailgns.dev/#/usdt 내장; GaleBridge 약 0.3%~0.4%+0.1 + 프런트엔드 0.05%)입니다.",
+      "hi": "Anubis Chain से Polygon या BSC पर 10–50,000 DAI/USDT को ~20 सेकंड में निकालने वाला थर्ड-पार्टी ब्रिज (galebridge.net, ailgns.dev/#/usdt पर उपलब्ध; ~0.3%–0.4% + 0.1 शुल्क और 0.05% रूटिंग शुल्क)।"
+    },
+    {
+      "id": "hyperliquid-perps",
+      "term": "No-KYC Hyperliquid Perps (#/perps)",
+      "zh": "集成于 ailgns.dev/#/perps 的非托管免 KYC 永续合约入口：直连 Hyperliquid 协议 230+ 币种最高 40 倍杠杆，支持 Anubis DAI/AiLGNS/LGNS 自动过桥充提（0.3% 跨链服务费，单边 0.1% Builder 费，首次开户扣 1 USDC 激活费）。",
+      "en": "Non-custodial, zero-KYC perpetuals interface at ailgns.dev/#/perps connected directly to Hyperliquid (230+ pairs up to 40x leverage), supporting auto-bridged Anubis DAI/AiLGNS/LGNS deposits and 0-Gas withdrawals (0.3% bridge fee, 0.1% builder fee per side, 1 USDC first-time activation).",
+      "ko": "ailgns.dev/#/perps 에서 제공하는 비수탁 무KYC 무기한 선물 인터페이스로 Hyperliquid(230개 이상 페어, 최대 40배)와 직결되며 Anubis DAI·AiLGNS·LGNS 자동 입출금(0.3% 브릿지, 편도 0.1% Builder, 최초 1 USDC 활성화)을 지원합니다.",
+      "hi": "ailgns.dev/#/perps पर बिना KYC वाला नॉन-कस्टोडियल पर्पेचुअल्स इंटरफ़ेस जो Hyperliquid (230+ जोड़े, 40x तक लीवरेज) से जुड़ता है और Anubis DAI/AiLGNS/LGNS ऑटो-ब्रिज (0.3% ब्रिज शुल्क, 0.1% प्रति साइड Builder शुल्क) सपोर्ट करता है।"
     }
   ]
 }

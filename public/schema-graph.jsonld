@@ -138,6 +138,20 @@
           "name": "GlgnsInstantMM & 2% Sell Tax",
           "description": "Adminless non-custodial instant market-making contract for gLGNS on Anubis Chain (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b at ailgns.dev/#/otc/glgns) supporting atomic fills from 1 DAI (1% OTC fee; gLGNS sales also incur a 2% token sell tax).",
           "url": "https://lgnswiki.org/en/glossary/#glgns-instant-mm"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "galebridge",
+          "name": "GaleBridge Instant Exit",
+          "description": "Third-party ~20-second outbound bridge (galebridge.net, accessible via ailgns.dev/#/usdt) transferring 10–50,000 DAI/USDT from Anubis Chain to Polygon or BSC (~0.3%–0.4% + 0.1 GaleBridge fee plus 0.05% frontend routing fee).",
+          "url": "https://lgnswiki.org/en/glossary/#galebridge"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "hyperliquid-perps",
+          "name": "No-KYC Hyperliquid Perps (#/perps)",
+          "description": "Non-custodial, zero-KYC perpetuals interface at ailgns.dev/#/perps connected directly to Hyperliquid (230+ pairs up to 40x leverage), supporting auto-bridged Anubis DAI/AiLGNS/LGNS deposits and 0-Gas withdrawals (0.3% bridge fee, 0.1% builder fee per side, 1 USDC first-time activation).",
+          "url": "https://lgnswiki.org/en/glossary/#hyperliquid-perps"
         }
       ]
     }

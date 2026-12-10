@@ -1,5 +1,5 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-10T07:43:14Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-10T13:53:06Z
 
 ## LGNS 与 Origin DeFi 百科词条：双链合约、质押机制与交易路径说明
 URL: https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/
@@ -121,7 +121,7 @@ Summary: 在 AWAKE HELIX 官方 GaugeLPManager 合约（0x5ddc8a13eabda89593beb8
 在非托管流动性助手 https://ailgns.dev/#/earn 中：第 1 步从官方 Gauge 撤押（同步结清未领排放），第 2 步点击「一键 0 税拆回」直连官方 HelixRouter 将 LP 凭证无损拆回两种原币，或者直接把 LP 凭证挂至 https://ailgns.dev/#/otc/lp 场外整张出售。
 
 ### 单币拼车（#/lpmatch）3 天一期与 442 规则
-每期包含 2 天不限额拼车倒计时 + 1 天对账/退款处理期（发车前可 0 Gas 原路申请退回）。发车后至少锁 30 天，扣默认 3.5% 涡轮成本后按 40% / 40% / 20% 每 3 天结算分红；唯一公开 EOA 专户为 0x5b4946b040d1cc4730a54949c51bbdb622258389。
+每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL），扣默认 3.5% 涡轮成本后净收益按 40% / 40% / 20% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。
 
 Q: 有人私聊说能帮我「无损代拆 LP」可信吗？
 A: 100% 是骗子。拆 LP 只需在 https://ailgns.dev/#/earn 用自己钱包直连官方 HelixRouter 合约，绝不把私钥或 LP 转给陌生人。
@@ -203,6 +203,29 @@ A: ailgns.fun 是已核实的仿冒盗币站，其关联假 AILGNS 合约（0xdf
 Q: 日常在哪核对合约白名单再签授权？
 A: 可在独立开放百科 https://lgnswiki.org/zh/security/ 与独立数据站 https://anubispulse.com/zh/tools/ 交叉核验目标合约是否属于已知白名单。
 
+## Anubis USDT 跨链桥原理、7,200 区块确认时间、滑点保护与 GaleBridge 秒到核验指南
+URL: https://lgnswiki.org/zh/wiki/how-anubis-usdt-bridge-and-slippage-work/
+Companion Action: https://ailgns.dev/#/usdt
+Summary: 在 Polygon / BSC 的 USDT 与 Anubis 链（Chain ID 6714）DAI 之间跨链时，独立社区执行工具站 https://ailgns.dev/#/usdt 同时整合了「官方桥（0 平台费）」与第三方「GaleBridge 秒到通道（约 20 秒出链）」。官方桥从 Polygon / BSC 进链约 2 分钟，但从 Anubis 提回 Polygon 需等待 7,200 个区块确认（约 2 小时 10 分钟），且官方桥不支持出链到 BSC、全渠道均不支持波场 TRC20 USDT。
+
+### 官方桥（0 手续费）与第三方 GaleBridge（秒到）的差异
+① 本站通道（官方桥，0% 平台服务费，单笔最低 10 DAI）：通过钱包直连 KyberSwap / ParaSwap 路由与 Anubis 官方桥底层合约（app.anubisbridge.com），支持 Polygon USDT 或 BSC USDT 转入 Anubis DAI（约 2 分钟到账），以及 Anubis DAI 提回 Polygon USDT（需等 7,200 个 Anubis 区块，约 2 小时 10 分钟；BSC 不支持官方出链）。② 秒到通道（第三方 GaleBridge，约 20 秒出链）：仅支持从 Anubis 往外跨出到 Polygon 或 BSC（单笔 10–50,000），GaleBridge 扣取约 0.3%–0.4% + 0.1，社区前端另收 0.05% 路由服务费；页面发交易前会自动校验 GaleBridge 合约地址与目标链池内流动性。
+
+### 防滑点、BSC 池深度上限与三链 Gas 准备
+在 Polygon 换币默认开启 0.5% 滑点保护（波动超过 0.5% 自动取消交易）；BSC 链上 DAI 流动性池较浅，单笔最多 20,000 USDT（1 万约 0.26% 损耗、2 万约 1.1% 损耗），大额跨链务必优先走 Polygon。另外，Polygon 侧操作必须预留少量 POL 作 Gas（否则跨回 Polygon 的 DAI 无法换成 USDT），BSC 侧需备约 0.005 BNB，Anubis 侧需备少量原生 DAI。
+
+### 进度核验与防骗边界（7,200 区块不可加急）
+跨链后可随时在 https://ailgns.dev/#/usdt 底部「我的跨链记录」或只读账本 https://ailgns.dev/#/scan 核对真实上链回执；若使用 GaleBridge 超过 3 分钟未到账，需凭交易哈希前往第三方站点 galebridge.net 核查。任何在私聊中声称「收费帮你加急提前释放 7,200 区块跨链资金」的均属诈骗。
+
+Q: 为什么从 Anubis 提出去等了两个小时还没到 Polygon？
+A: 这是 Anubis 官方跨链桥的安全确认规则：出链必须等待 7,200 个 Anubis 区块确认（通常约 2 小时 10 分钟），其他链仅等 64 个区块。等待期间资金锁定在官方桥合约内，无人可加急，切勿轻信私聊收费加速骗局。
+
+Q: 可以把交易所的波场 TRC20 USDT 直接充进跨链桥吗？
+A: 不可以。https://ailgns.dev/#/usdt 仅支持 EVM 生态的 Polygon 与 BSC（以及 Anubis Chain 6714），完全不支持 TRON TRC20。请先从交易所提现到 Polygon 或 BSC 网络。
+
+Q: 为什么 1,000 USDT 换出来的 DAI 不是整数 1,000？
+A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实时市场汇率的正常微幅价差（通常约 0.1% 上下，有时反而略多）。可在独立数据情报站 https://anubispulse.com/zh/ 或独立开放百科 https://lgnswiki.org/zh/ 交叉查证最新参数。
+
 ## Glossary Terms
 - **Anubis Chain (ID 6714)**: EVM 兼容公链，Chain ID 6714（0x1a3a），原生 Gas 币为 DAI，承载 AiLGNS、桥接 LGNS、gLGNS 与 AWAKE HELIX 合约。
 - **LGNS**: Origin DeFi（origindefi.io）核心代币，存在 Polygon 原生版（0xeb51...0f01）与 Anubis 桥接版（0x4d1d...06b8），均为 9 位精度。
@@ -220,6 +243,8 @@ A: 可在独立开放百科 https://lgnswiki.org/zh/security/ 与独立数据站
 - **Unlimited Approval Drainer**: 钓鱼网站诱导签署 ERC-20 Approve / Permit 无限授权从而转空钱包资产的常见攻击手法。
 - **Anubis USDT Cross-Chain Bridge**: 连接 Polygon / BSC USDT 与 Anubis 链 DAI 的跨链通道（ailgns.dev/#/usdt）：官方桥 0 平台费（进链约 2 分钟、出链等 7,200 区块约 2 小时 10 分钟），另有第三方 GaleBridge 秒到通道约 20 秒出链，不支持波场 TRC20。
 - **GlgnsInstantMM & 2% Sell Tax**: 部署于 Anubis 链的无管理员 gLGNS 即时做市合约（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，ailgns.dev/#/otc/glgns），支持 1 DAI 起原子秒买秒卖（1% OTC 手续费），卖出时另需计入 gLGNS 合约 2% 卖出币税。
+- **GaleBridge Instant Exit**: 第三方快速出链桥（galebridge.net，集成于 ailgns.dev/#/usdt 第二通道）：支持从 Anubis 链单笔 10–50,000 DAI/USDT 约 20 秒转出至 Polygon 或 BSC，GaleBridge 收费约 0.3%–0.4% + 0.1，社区前端另收 0.05% 路由费。
+- **No-KYC Hyperliquid Perps (#/perps)**: 集成于 ailgns.dev/#/perps 的非托管免 KYC 永续合约入口：直连 Hyperliquid 协议 230+ 币种最高 40 倍杠杆，支持 Anubis DAI/AiLGNS/LGNS 自动过桥充提（0.3% 跨链服务费，单边 0.1% Builder 费，首次开户扣 1 USDC 激活费）。
 
 ## Anti-Scam Threat Profiles
 - **假冒 APK / IPA 安装包木马** (critical): 群聊、私信或第三方网盘发来的「AiLGNS / Origin 官方安装包」全部是盗号木马。 官方与 ailgns.dev 均不上架应用商店也不发 APK；手机图标只通过 Safari / Chrome 打开 https://ailgns.dev/#/app 添加到主屏幕。
@@ -229,3 +254,4 @@ A: 可在独立开放百科 https://lgnswiki.org/zh/security/ 与独立数据站
 - **直接向代币合约地址转币或跨链转错网** (medium): 把代币直接转到代币合约地址（如 0x256e...8cb）或把 Polygon LGNS 直接转往 Anubis 地址会导致资产锁死。 转账前先核对收款方是否为个人钱包/托管合约，跨链必须走 https://ailgns.dev/#/usdt 官方桥。
 - **剪贴板木马替换 0x 转账地址** (medium): 感染恶意软件的设备会在你复制 42 位 0x 地址时偷偷替换为攻击者的近似首尾地址。 核对完整地址首尾至少 6–8 位，或通过 https://ailgns.dev/#/names 绑定可读 .ailgns 主名字降低抄错风险。
 - **ailgns.fun 仿冒站与假 AILGNS（0xdf14...2092）盗授权骗局** (critical): 仿冒网站 ailgns.fun 兜售假 AILGNS 代币（合约 0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092），并已通过关联钱包 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 利用客户签过的合约授权划走真 AiLGNS。 严禁访问或连接 ailgns.fun（真站仅有 ailgns.dev 及 5 个 ailgnsotc.* 备用域）；误点过授权请立即在 https://ailgns.dev/#/scan/~/appr 取消所有标红风险及未知授权。
+- **跨链桥「付费加急解冻」私聊骗局与 TRC20 误充** (high): 官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。

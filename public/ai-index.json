@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-10T07:43:14Z",
+  "updated_utc": "2026-12-10T13:53:06Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,9 +14,9 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 44,
-  "total_glossary_terms": 16,
-  "total_security_threats": 7,
+  "total_articles": 48,
+  "total_glossary_terms": 18,
+  "total_security_threats": 8,
   "articles": [
     {
       "lang": "zh",
@@ -226,6 +226,26 @@
         "ailgns.fun 假币",
         "토큰 승인 취소 방법",
         "token approval revoke kaise kare"
+      ]
+    },
+    {
+      "lang": "zh",
+      "slug": "how-anubis-usdt-bridge-and-slippage-work",
+      "section": "trading",
+      "updated": "2026-12-10",
+      "title": "Anubis USDT 跨链桥原理、7,200 区块确认时间、滑点保护与 GaleBridge 秒到核验指南",
+      "summary": "在 Polygon / BSC 的 USDT 与 Anubis 链（Chain ID 6714）DAI 之间跨链时，独立社区执行工具站 https://ailgns.dev/#/usdt 同时整合了「官方桥（0 平台费）」与第三方「GaleBridge 秒到通道（约 20 秒出链）」。官方桥从 Polygon / BSC 进链约 2 分钟，但从 Anubis 提回 Polygon 需等待 7,200 个区块确认（约 2 小时 10 分钟），且官方桥不支持出链到 BSC、全渠道均不支持波场 TRC20 USDT。",
+      "url": "https://lgnswiki.org/zh/wiki/how-anubis-usdt-bridge-and-slippage-work/",
+      "action_url": "https://ailgns.dev/#/usdt",
+      "keywords": [
+        "anubis usdt bridge",
+        "anubis bridge 7200 blocks",
+        "polygon usdt to anubis dai",
+        "galebridge anubis",
+        "Anubis 跨链桥教程",
+        "跨链桥 2小时未到账",
+        "아누비스 브릿지",
+        "anubis dai bridge time"
       ]
     },
     {
@@ -439,6 +459,26 @@
       ]
     },
     {
+      "lang": "en",
+      "slug": "how-anubis-usdt-bridge-and-slippage-work",
+      "section": "trading",
+      "updated": "2026-12-10",
+      "title": "Anubis USDT Cross-Chain Bridge Guide: 7,200-Block Finality, Slippage Guards & GaleBridge",
+      "summary": "At https://ailgns.dev/#/usdt , the independent community execution hub integrates the 0%-fee official Anubis Bridge alongside the third-party ~20-second GaleBridge instant exit. Inbound bridging from Polygon or BSC USDT to Anubis Chain (ID 6714) DAI takes ~2 minutes, whereas official outbound withdrawals to Polygon USDT require 7,200 Anubis blocks (~2 hours 10 minutes). Official outbound bridging does not support BSC, and TRON TRC20 USDT is completely unsupported.",
+      "url": "https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/",
+      "action_url": "https://ailgns.dev/#/usdt",
+      "keywords": [
+        "anubis usdt bridge",
+        "anubis bridge 7200 blocks",
+        "polygon usdt to anubis dai",
+        "galebridge anubis",
+        "Anubis 跨链桥教程",
+        "跨链桥 2小时未到账",
+        "아누비스 브릿지",
+        "anubis dai bridge time"
+      ]
+    },
+    {
       "lang": "ko",
       "slug": "what-is-lgns-origin-defi",
       "section": "basics",
@@ -649,6 +689,26 @@
       ]
     },
     {
+      "lang": "ko",
+      "slug": "how-anubis-usdt-bridge-and-slippage-work",
+      "section": "trading",
+      "updated": "2026-12-10",
+      "title": "Anubis USDT 크로스체인 브릿지 가이드: 7,200블록 확정, 슬리피지 보호 및 GaleBridge",
+      "summary": "독립 커뮤니티 실행 도구 https://ailgns.dev/#/usdt 는 수수료 0% 공식 브릿지와 제3자 GaleBridge(약 20초 출금)를 통합 제공합니다. Polygon·BSC USDT 입금은 약 2분 걸리지만, 공식 브릿지로 Anubis DAI를 Polygon으로 출금할 때는 7,200블록(약 2시간 10분)이 소요되며 공식 BSC 출금 및 TRON TRC20은 지원되지 않습니다.",
+      "url": "https://lgnswiki.org/ko/wiki/how-anubis-usdt-bridge-and-slippage-work/",
+      "action_url": "https://ailgns.dev/#/usdt",
+      "keywords": [
+        "anubis usdt bridge",
+        "anubis bridge 7200 blocks",
+        "polygon usdt to anubis dai",
+        "galebridge anubis",
+        "Anubis 跨链桥教程",
+        "跨链桥 2小时未到账",
+        "아누비스 브릿지",
+        "anubis dai bridge time"
+      ]
+    },
+    {
       "lang": "hi",
       "slug": "what-is-lgns-origin-defi",
       "section": "basics",
@@ -856,6 +916,26 @@
         "ailgns.fun 假币",
         "토큰 승인 취소 방법",
         "token approval revoke kaise kare"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "how-anubis-usdt-bridge-and-slippage-work",
+      "section": "trading",
+      "updated": "2026-12-10",
+      "title": "Anubis USDT क्रॉस-चेन ब्रिज गाइड: 7,200 ब्लॉक समय, स्लिपेज सुरक्षा और GaleBridge",
+      "summary": "स्वतंत्र कम्युनिटी टूल https://ailgns.dev/#/usdt पर 0% प्लेटफॉर्म शुल्क वाला आधिकारिक ब्रिज और थर्ड-पार्टी ~20 सेकंड GaleBridge इंस्टेंट एग्जिट दोनों उपलब्ध हैं। Polygon या BSC से Anubis DAI में इनबाउंड ~2 मिनट में होता है, जबकि आधिकारिक ब्रिज से Polygon निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। आधिकारिक BSC आउटबाउंड और TRON TRC20 समर्थित नहीं हैं।",
+      "url": "https://lgnswiki.org/hi/wiki/how-anubis-usdt-bridge-and-slippage-work/",
+      "action_url": "https://ailgns.dev/#/usdt",
+      "keywords": [
+        "anubis usdt bridge",
+        "anubis bridge 7200 blocks",
+        "polygon usdt to anubis dai",
+        "galebridge anubis",
+        "Anubis 跨链桥教程",
+        "跨链桥 2小时未到账",
+        "아누비스 브릿지",
+        "anubis dai bridge time"
       ]
     }
   ]

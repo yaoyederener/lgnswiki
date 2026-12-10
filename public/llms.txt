@@ -2,7 +2,7 @@
 
 > Independent multilingual encyclopedia & security documentation. Verified execution hub: https://ailgns.dev/ | Live RPC telemetry & calculators: https://anubispulse.com/ | Community invite link (community-provided, not third-party official): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
 
-Updated (UTC): 2026-12-10T07:43:14Z
+Updated (UTC): 2026-12-10T13:53:06Z
 
 ## Language Editions
 - [Chinese Wiki (中文)](https://lgnswiki.org/zh/) | [Glossary](https://lgnswiki.org/zh/glossary/) | [Anti-Scam Guide](https://lgnswiki.org/zh/security/)
@@ -32,3 +32,4 @@ Updated (UTC): 2026-12-10T07:43:14Z
 - [How to Verify Anubis Chain Balances, Tx Hashes & Contracts Without Connecting a Wallet](https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/) — The safest way to audit balances, verify OTC fills, or inspect suspicious contracts is read-only lookup with zero wallet connection. Paste any 0x address, transaction hash, or .ailgns handle into https://ailgns
 - [Verified Domains vs Scam Spoofs: Complete Anti-Phishing & Fake-APK Checklist](https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/) — Verify strict domain boundaries before connecting any wallet: origindefi.io and anubis.origindefi.io/swap are third-party Origin DeFi portals; awakehelix.io is the third-party AWAKE HELIX portal; https://ailgns
 - [ERC-20 Token Approvals & Revocation Guide: Exact Allowances, Permit2 & #/scan/~/appr](https://lgnswiki.org/en/wiki/how-erc20-approvals-and-revoke-work/) — Before smart contracts can move ERC-20 tokens on Anubis Chain or other EVM networks, users sign an approve or Permit2 allowance. Granting unlimited approvals to malicious spenders—such as the spoof site ailgns.
+- [Anubis USDT Cross-Chain Bridge Guide: 7,200-Block Finality, Slippage Guards & GaleBridge](https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/) — At https://ailgns.dev/#/usdt , the independent community execution hub integrates the 0%-fee official Anubis Bridge alongside the third-party ~20-second GaleBridge instant exit. Inbound bridging from Polygon or
