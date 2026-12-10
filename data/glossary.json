@@ -160,6 +160,22 @@
       "en": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).",
       "ko": "일반 .ailgns 도메인(5자 이상 연 5 DAI)은 지갑 식별용이며, 제네시스 도메인(#번호)은 초기 한정 배치로 커뮤니티 출석 배당 및 이벤트 자격이 추가됩니다(도난 신고 도메인은 혜택 제외).",
       "hi": "सामान्य .ailgns डोमेन (5+ अक्षर 5 DAI/वर्ष) वॉलेट पहचान देते हैं, जबकि जेनेसिस डोमेन (#ID) शुरुआती सीमित बैच हैं जिनमें सामुदायिक डिविडेंड चेक-इन और इवेंट पात्रता मिलती है।"
+    },
+    {
+      "id": "oracle-domain-burn",
+      "term": "Oracle Reward Domain Burn",
+      "zh": "每日预言家（#/oracle）领奖链上核验机制：每日前三（20 DAI）须在 3 天内将 1 枚创世域名转入黑洞地址 0x000…dEaD 永久销毁；神算子大奖须销毁开奖后新注册的价值 >= 奖金 30% 的 .ailgns 域名。",
+      "en": "On-chain claim condition for Daily Oracle (#/oracle): Top-3 winners (20 DAI) must permanently burn 1 Genesis domain to 0x000...dEaD within 3 days, while Grand Jackpot winners burn newly registered .ailgns names worth >=30% of the prize.",
+      "ko": "매일 예언가(#/oracle) 당첨금 수령 조건으로 일일 상위 3명(20 DAI)은 3일 내 창세 도메인 1개를, 대상은 당첨 후 신규 등록한 상금 30% 이상 가치의 도메인을 영구 소각해야 합니다.",
+      "hi": "डेली ओरेकल (#/oracle) क्लेम नियम: टॉप-3 (20 DAI) विजेताओं को 3 दिन में 1 जेनेसिस डोमेन 0x000...dEaD पर बर्न करना होता है, जबकि ग्रैंड जैकपॉट में पुरस्कार के >=30% मूल्य के नए रजिस्टर्ड डोमेन बर्न होते हैं।"
+    },
+    {
+      "id": "wallet-guarantor-binding",
+      "term": "Cross-Wallet Guarantor Binding",
+      "zh": "创世域名分红（#/bonus）跨钱包作保机制：由持有 >=1 AiLGNS 或 >=10,000 LGNS/LP 的主钱包免费签名绑定持创世域名的小号钱包，改绑须等待 7 天冷却期，资产不发生转移。",
+      "en": "Zero-gas cross-wallet signature link on #/bonus allowing a wallet holding >=1 AiLGNS or >=10,000 LGNS/LP to sponsor a separate wallet holding Genesis domains; rebinding requires a 7-day cooldown.",
+      "ko": "#/bonus 출석 배당에서 AiLGNS 1개 또는 LGNS 10,000개/LP를 보유한 메인 지갑이 창세 도메인 지갑을 가스비 없이 서명 보증하는 기능이며, 변경 시 7일 대기가 적용됩니다.",
+      "hi": "#/bonus पर शून्य-गैस क्रॉस-वॉलेट सिग्नेचर लिंक, जिससे >=1 AiLGNS या >=10,000 LGNS/LP वाला वॉलेट दूसरे जेनेसिस डोमेन वॉलेट को स्पॉन्सर कर सकता है; बदलने के लिए 7 दिन का कूलडाउन लगता है।"
     }
   ]
 }

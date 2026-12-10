@@ -2,6 +2,194 @@
   "version": 1,
   "entries": [
     {
+      "slug": "ailgns-genesis-domain-and-oracle-burn-rules",
+      "section": "basics",
+      "updated": "2026-12-10",
+      "infobox": [
+        [
+          "Genesis Cap",
+          "First 10,000 Minted (Sold Out 2026-11-21)"
+        ],
+        [
+          "Standard Fee",
+          "From 5 DAI/yr (DAI or AiLGNS only)"
+        ],
+        [
+          "Dividend Draw",
+          "500 DAI Pool -> 50 x 10 DAI Shares"
+        ],
+        [
+          "Check-in Threshold",
+          ">= 1 AiLGNS or >= 10,000 LGNS / LP"
+        ],
+        [
+          "Oracle Top-3 Burn",
+          "1 Genesis Domain within 3 Days"
+        ],
+        [
+          "Guarantor Rebind",
+          "7-Day Cooldown Across Wallets"
+        ]
+      ],
+      "keywords": [
+        "创世域名与普通域名有什么区别",
+        "创世域名签到分红步骤与作保绑定",
+        "预言家领奖燃烧域名后要重新注册吗",
+        "中奖20DAI需要销毁创世域名吗",
+        "genesis vs standard ailgns domain dividend oracle burn",
+        "ailgns guarantor wallet binding 7 day cooldown",
+        "창세 도메인 일반 도메인 차이 출석 배당 소각 규칙",
+        "जेनेसिस बनाम सामान्य ailgns डोमेन लाभांश और बर्न नियम"
+      ],
+      "action_url": "https://ailgns.dev/#/bonus",
+      "locales": {
+        "zh": {
+          "title": "创世域名与普通 .ailgns 域名区别、签到分红作保及预言家燃烧领奖规则百科",
+          "summary": "创世域名为全站前 10,000 个带永久编号的限量批次（2026-11-21 已全部铸完，现仅能从二级市场购买），除基础主名字功能外，还对应每日预言家永久资格与创世签到分红（#/bonus，需满足 >=1 AiLGNS 或 >=10,000 LGNS 持仓并按枚数开平方计票，跨钱包作保改绑需等 7 天）。每日预言家每日前三（20 DAI）领奖须设主域名、加入 DeBox 二群并在 3 天内永久销毁 1 枚创世域名（<=20 DAI 提交后秒过自动发奖）；中奖销毁将 NFT 转入黑洞地址不可逆，但若钱包仍留有其他创世域名或已设其他主名字则无需因「重新领奖」而重买。",
+          "sections": [
+            [
+              "一、创世域名与普通 .ailgns 域名的核心区别",
+              "1）发行与获取：创世域名是合约早期付费注册的前 10,000 个域名，带永久创世编号（#1–#10000），已于 2026-11-21 全部铸满，当前只能通过 https://ailgns.dev/#/names 二级市场向持有人购买（买家付 3% 手续费）；普通 .ailgns 域名面向全网开放注册（中文 3 字+或英文数字 5 位+ 为 5 DAI/年，2026-11-27 起仅支持 DAI 或 AiLGNS 付款）。2）核心权益差异：普通域名可设为钱包主名字用于账本显示与防错转账，并可通过预言家入口注册获得每次 5 次预测机会；创世域名则享有每日预言家永久预测资格（不消耗次数）、创世域名每日签到分红权以及一键发币等门槛资格。注意：被原主人报失并核实涉嫌被盗的拦截名单域名会被禁止挂单且失去创世权益。"
+            ],
+            [
+              "二、创世域名签到分红步骤与「主钱包作保」纠错机制",
+              "参与路径为 https://ailgns.dev/#/bonus（0 Gas 钱包签名签到）：① 持仓门槛：签到瞬间钱包内（含官方 6 类质押 LGNS 及官方 AiLGNS/LGNS 池质押 LP）须至少持有 1 枚 AiLGNS 或 10,000 枚 LGNS（挂单或借贷中的不计入）；② 计票与开奖：按创世域名枚数开平方计票（1 枚 1 票、4 枚 2 票、9 枚 3 票），奖池满 500 DAI 自动抽 50 份（30 份按票权重、单钱包上限 5 份 + 20 份未中签钱包阳光普照），每份 10 DAI 按 OTC 买成 AiLGNS 发放，分红领奖不用销毁创世域名；③ 跨钱包作保步骤与改绑规则：若创世域名在小号钱包 A、持仓币/LP 在主钱包 B，须先用「有币/LP 的主钱包 B」打开 #/bonus 在作保区填写小号 A 地址并免费签名，再切换回「有创世域名的小号 A」保存主钱包 B 地址并点签到（票与奖记在钱包 A）；若作保钱包填反或弄错，同一主钱包同时只能作保 1 个地址，更换作保地址必须等待 7 天冷却期。"
+            ],
+            [
+              "三、每日预言家燃烧域名领奖规则（每日前三 20 DAI vs 神算子大奖）",
+              "每日预言家（https://ailgns.dev/#/oracle）领奖实行两步核验 + 链上销毁：① 任何奖项（含每日前三 20 DAI）均须保持中奖钱包已设置主域名（.ailgns / .lgns），并在中奖后 3 天内完成销毁：每日前三（20 DAI）须销毁 1 枚创世域名（自己持有或去市场新买 1 枚均可）；神算子大奖则须销毁价值 >= 奖金 30% 的 .ailgns 名字（按 5 DAI/个向上取整，且自 2026-12-02 期起仅认该期开奖后中奖钱包新注册的名字，旧名与转入名不算）。② 销毁本质是将域名 NFT 转入黑洞地址 0x000…dEaD，永久作废不可恢复；但已烧完只需按领奖卡加入 DeBox「Ailgns OTC2群」填写本人与邀请人昵称提交（<=20 DAI 自动秒过，大额自动风控或人工复核），无需为了领这一次奖再重注册域名。仅当你名下已无主域名或想继续保底参与后续轮次时，才需另设主名字或补充域名。"
+            ]
+          ],
+          "faq": [
+            [
+              "创世域名跟普通 .ailgns 域名有什么本质区别？",
+              "创世域名是前 1 万个带永久编号的限量域名（2026-11-21 已售完，现只能在市场购买），拥有创世签到分红资格与每日预言家永久预测资格；普通域名 5 DAI/年起随时可注册，用于钱包主名字展示及按注册次数参加预言家（每次 5 次），不能领创世签到分红。"
+            ],
+            [
+              "中奖每日预言家 20 DAI 需要销毁创世域名吗？烧完后要重新注册才能领奖吗？",
+              "需要。每日前三（20 DAI）同样必须在 3 天内销毁 1 枚创世域名（并保持已设主域名、加入 DeBox 二群填写昵称提交，<=20 DAI 提交后秒通过发 AiLGNS）。销毁掉那 1 枚创世名后无需为了领这笔奖重新注册，只需按页面提示完成领奖资料提交即可；但主名字若刚好被烧掉，需在域名页把钱包里保留的其他域名设为主名字。"
+            ],
+            [
+              "创世域名签到分红怎么参与？小号有创世域名但没有 1 个 AiLGNS 怎么办？",
+              "在 https://ailgns.dev/#/bonus 每日免费签名签到即可（需钱包或作保主钱包持有 >=1 AiLGNS 或 >=10,000 LGNS/官方 LP）。域名在钱包 A、币/LP 在钱包 B 时：先用「有币/LP 的钱包 B」在签到页作保区填写钱包 A 地址并签名，再切回「有域名的钱包 A」保存并点每日签到。"
+            ],
+            [
+              "创世域名分红作保的钱包弄错了，能马上重新担保吗？",
+              "不能立刻更换。一个持币/LP 的主钱包同一时间只能为 1 个创世域名钱包作保，若绑错或需要更换作保对象，系统硬性规定必须等待 7 天冷却期后才能重新绑定。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Genesis vs Standard .ailgns Domains: Check-in Dividends, Cross-Wallet Guarantor & Oracle Burn Rules",
+          "summary": "Genesis .ailgns domains comprise the first 10,000 numbered registrations (sold out on 2026-11-21 and now only traded on #/names with a 3% buyer fee). Unlike standard .ailgns names (from 5 DAI/yr), Genesis names unlock permanent Daily Oracle eligibility and check-in dividends (#/bonus, requiring >=1 AiLGNS or >=10,000 LGNS/staked LP with square-root tickets and a 7-day cooldown to rebind a guarantor wallet). Claiming Daily Oracle Top-3 (20 DAI) requires a primary domain, DeBox group nicknames (<=20 DAI auto-approved), and burning 1 Genesis domain within 3 days; burning is permanent, and no new registration is needed to receive that specific reward once burned.",
+          "sections": [
+            [
+              "1. Core Differences: Genesis Domains vs Standard .ailgns Domains",
+              "Genesis domains represent the capped first 10,000 paid registrations (#1–#10000), permanently closed to new minting since 2026-11-21 and only obtainable on the secondary marketplace at https://ailgns.dev/#/names (3% buyer fee). Standard .ailgns domains remain open from 5 DAI/year (5+ alphanumeric or 3+ CJK characters, payable only in DAI or AiLGNS since 2026-11-27). Standard domains provide readable Primary Name wallet resolution and 5 Oracle predictions per Daily Oracle-entry registration, whereas Genesis domains confer permanent Daily Oracle eligibility, check-in dividend access, and token-launch eligibility. Reported stolen Genesis names on the blocklist lose marketplace access and Genesis perks."
+            ],
+            [
+              "2. Genesis Check-in Dividends (#/bonus) & Cross-Wallet Guarantor Binding",
+              "Check in daily with a free 0-gas signature at https://ailgns.dev/#/bonus while holding >=1 AiLGNS or >=10,000 LGNS (wallet balance, 6 official staking tiers, or staked official AiLGNS/LGNS LP). Daily tickets equal the square root of your Genesis count (1->1, 4->2, 9->3). When the pool hits 500 DAI, an automated draw awards fifty 10-DAI shares in AiLGNS (30 weighted by tickets, cap 5 per wallet + 20 equal consolation shares; no domain burn required). If your Genesis domains sit in Wallet A while your tokens/LP sit in Wallet B, connect Wallet B (holding tokens/LP) first to sign the guarantor link for Wallet A, then switch to Wallet A to save Wallet B and check in. Only one wallet may be guaranteed at a time, and switching a mistakenly bound guarantor enforces a 7-day cooldown."
+            ],
+            [
+              "3. Daily Oracle Domain Burn Rules (20 DAI Top-3 vs Grand Jackpot)",
+              "On https://ailgns.dev/#/oracle, winners must keep a primary domain set and burn within 3 days: Daily Top-3 (20 DAI in AiLGNS) requires permanently burning 1 Genesis domain to 0x000...dEaD, joining the official DeBox Group 2, and submitting your and your inviter's nicknames (claims <=20 DAI auto-approve in seconds). The Grand Jackpot requires burning newly registered .ailgns names worth >=30% of the prize (5 DAI/name, rounded up; since 2026-12-02, only names newly registered by the winning wallet after that round's draw qualify). Burning destroys the NFT irreversibly, but once burned you do not need to register another domain solely to collect that payout—only ensure your wallet still has a primary name set."
+            ]
+          ],
+          "faq": [
+            [
+              "What is the exact difference between a Genesis domain and a standard .ailgns domain?",
+              "Genesis domains are the capped first 10,000 numbered domains (sold out on 2026-11-21, secondary market only), granting permanent Daily Oracle access and Genesis check-in dividends. Standard .ailgns domains start at 5 DAI/year for Primary Name display and 5 predictions per Oracle-page registration, without Genesis dividends."
+            ],
+            [
+              "Do I still need to burn a Genesis domain for a 20 DAI Daily Oracle win, and do I have to register a new one after burning?",
+              "Yes—even 20 DAI Top-3 winners must permanently burn 1 Genesis domain within 3 days, keep a primary name active, and submit DeBox group nicknames (<=20 DAI auto-approves immediately). After burning, you do not need to register a new domain to collect that reward, though you must assign another domain as your primary name if you burned your only primary one."
+            ],
+            [
+              "How do I participate in Genesis dividends if my Genesis domain wallet lacks 1 AiLGNS?",
+              "Use Cross-Wallet Guarantor Binding on https://ailgns.dev/#/bonus: connect the wallet holding >=1 AiLGNS or >=10,000 LGNS/LP first, enter your Genesis wallet address in the guarantor section and sign (0 gas), then switch to the Genesis wallet to save the link and sign your daily check-in."
+            ],
+            [
+              "I bound the wrong guarantor wallet on #/bonus—can I immediately rebind another one?",
+              "No. A token/LP guarantor wallet can only back one Genesis wallet at a time, and the protocol enforces a mandatory 7-day waiting period before you can bind a different wallet."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "창세 도메인과 일반 .ailgns 도메인 차이, 출석 배당 보증 및 예언가 도메인 소각 수령 규칙",
+          "summary": "창세 도메인은 초기 10,000개 한정 고유 번호 도메인으로 2026-11-21 완판되어 현재 마켓(#/names, 매수 수수료 3%)에서만 구매 가능합니다. 일반 도메인(연 5 DAI~)과 달리 매일 예언가 영구 참여 및 창세 출석 배당(#/bonus, AiLGNS 1개 또는 LGNS 10,000개/LP 보유, 제곱근 티켓 계산, 지갑 보증 변경 시 7일 대기) 혜택을 받습니다. 예언가 20 DAI 당첨금 수령 시에는 대표 도메인 유지, DeBox 닉네임 제출(20 DAI 이하 즉시 승인)과 함께 3일 이내 창세 도메인 1개를 소각해야 하며, 소각 후 수령을 위해 새 도메인을 다시 등록할 필요는 없습니다.",
+          "sections": [
+            [
+              "1. 창세 도메인과 일반 .ailgns 도메인의 핵심 차이",
+              "창세 도메인은 초기 유료 등록 10,000개(#1~#10000) 한정판으로 2026-11-21 모두 소진되어 https://ailgns.dev/#/names 2차 마켓에서만 거래됩니다. 일반 도메인(영숫자 5자리 이상/한자 3자 이상 연 5 DAI, 2026-11-27부터 DAI 또는 AiLGNS 결제만 지원)은 대표 이름 표시와 예언가 페이지 등록당 5회 예측권을 제공하며, 창세 도메인은 영구 예측권과 출석 배당 자격을 추가로 부여합니다. 도난 신고된 도메인은 창세 혜택과 마켓 거래가 차단됩니다."
+            ],
+            [
+              "2. 창세 도메인 출석 배당(#/bonus) 및 타 지갑 보증(작보) 오류 해결",
+              "https://ailgns.dev/#/bonus 에서 가스비 0 서명으로 매일 출석 체크할 수 있으며, 출석 시점에 AiLGNS 1개 이상 또는 LGNS 10,000개 이상(공식 6종 스테이킹 및 공식 AiLGNS/LGNS LP 포함)을 보유해야 합니다. 티켓은 창세 도메인 수의 제곱근(1개 1표, 4개 2표, 9개 3표)으로 계산되며 풀 500 DAI 달성 시 50명에게 각 10 DAI 상당의 AiLGNS를 자동 추첨 지급합니다(도메인 소각 불필요). 도메인이 A 지갑, 코인/LP가 B 지갑에 있다면 반드시 코인이 있는 B 지갑으로 먼저 접속해 A 지갑 주소를 입력·서명한 뒤 A 지갑으로 전환해 출석해야 합니다. 보증 지갑을 잘못 입력한 경우 재설정에 7일 대기 기간이 적용됩니다."
+            ],
+            [
+              "3. 예언가 도메인 소각 수령 규칙(일일 상위 3명 20 DAI vs 대상)",
+              "https://ailgns.dev/#/oracle 당첨자는 대표 도메인을 유지한 상태에서 3일 내 소각해야 합니다. 일일 상위 3명(20 DAI)은 창세 도메인 1개를 블랙홀(0x000...dEaD)로 영구 소각한 뒤 DeBox 2방 닉네임을 제출하면 20 DAI 이하 기준 즉시 승인됩니다. 대상(신산자)은 2026-12-02 회차부터 당첨 후 본인 지갑으로 새로 등록한 도메인만 소각 대상으로 인정됩니다(상금의 30% 이상 가치). 소각은 되돌릴 수 없지만 이미 소각을 마쳤다면 해당 당첨금을 받기 위해 다시 도메인을 살 필요는 없습니다."
+            ]
+          ],
+          "faq": [
+            [
+              "창세 도메인과 일반 .ailgns 도메인의 차이는 무엇인가요?",
+              "창세 도메인은 선착순 1만 개 한정 번호 도메인(완판 후 마켓 거래만 가능)으로 예언가 영구 참여와 출석 배당 자격을 가집니다. 일반 도메인은 연 5 DAI부터 등록 가능하며 대표 이름 설정과 예언가 횟수 참여(등록당 5회) 용도이며 출석 배당은 받을 수 없습니다."
+            ],
+            [
+              "예언가 20 DAI 당첨 시에도 창세 도메인을 소각해야 하나요? 소각 후 재등록해야 받나요?",
+              "네, 일일 상위 3명(20 DAI)도 3일 이내 창세 도메인 1개 소각과 대표 도메인 유지, DeBox 닉네임 제출(20 DAI 이하 즉시 승인)이 필수입니다. 소각을 완료했다면 해당 보상을 받기 위해 새로 등록할 필요는 없으며, 기존 대표 도메인이 소각된 경우 다른 보유 도메인을 대표로 지정하면 됩니다."
+            ],
+            [
+              "창세 도메인 지갑에 AiLGNS가 1개 없을 때 출석 배당을 어떻게 받나요?",
+              "https://ailgns.dev/#/bonus 에서 타 지갑 보증 기능을 사용하세요. 먼저 AiLGNS 1개 이상 또는 LGNS 10,000개 이상/LP를 보유한 지갑으로 접속해 도메인 지갑 주소를 보증 등록·서명한 뒤, 도메인이 있는 지갑으로 전환해 저장하고 매일 출석하면 됩니다."
+            ],
+            [
+              "출석 배당 보증 지갑을 잘못 연결했는데 바로 바꿀 수 있나요?",
+              "즉시 변경할 수 없습니다. 토큰 보유 지갑 1개당 동시에 1개의 도메인 지갑만 보증할 수 있으며, 잘못 연결해 변경하려면 7일 쿨타임이 지난 후 다시 설정해야 합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "जेनेसिस बनाम सामान्य .ailgns डोमेन अंतर, चेक-इन लाभांश गारंटर और ओरेकल बर्न नियम",
+          "summary": "जेनेसिस .ailgns डोमेन पहले 10,000 नंबर वाले सीमित डोमेन हैं (2026-11-21 को बिक चुके और अब केवल #/names मार्केटप्लेस पर उपलब्ध हैं)। सामान्य डोमेन (5 DAI/वर्ष से) के विपरीत, जेनेसिस डोमेन स्थायी डेली ओरेकल पात्रता और चेक-इन लाभांश (#/bonus: >=1 AiLGNS या >=10,000 LGNS/LP होल्डिंग, वर्गमूल टिकट और गलत गारंटर वॉलेट बदलने पर 7-दिन कूलडाउन) देते हैं। डेली ओरेकल टॉप-3 (20 DAI) क्लेम करने के लिए प्राइमरी नाम, DeBox ग्रुप निकनेम (<=20 DAI तुरंत स्वीकृत) और 3 दिन के भीतर 1 जेनेसिस डोमेन स्थायी रूप से बर्न करना अनिवार्य है।",
+          "sections": [
+            [
+              "1. जेनेसिस डोमेन और सामान्य .ailgns डोमेन में मुख्य अंतर",
+              "जेनेसिस डोमेन पहले 10,000 पेड रजिस्ट्रेशन (#1–#10000) हैं जो 2026-11-21 को समाप्त हो चुके हैं और अब केवल https://ailgns.dev/#/names मार्केटप्लेस (3% खरीदार शुल्क) से खरीदे जा सकते हैं। सामान्य डोमेन 5 DAI/वर्ष से उपलब्ध हैं (2026-11-27 से केवल DAI या AiLGNS में भुगतान)। सामान्य डोमेन प्राइमरी वॉलेट नाम और ओरेकल पेज रजिस्ट्रेशन पर 5 अनुमान देते हैं, जबकि जेनेसिस डोमेन स्थायी डेली ओरेकल प्रवेश और चेक-इन लाभांश का अधिकार देते हैं।"
+            ],
+            [
+              "2. जेनेसिस चेक-इन लाभांश (#/bonus) और क्रॉस-वॉलेट गारंटर नियम",
+              "https://ailgns.dev/#/bonus पर रोजाना 0-गैस साइन करके चेक-इन करें (कम से कम 1 AiLGNS या 10,000 LGNS/आधिकारिक स्टेकिंग या LP आवश्यक)। टिकट डोमेन संख्या के वर्गमूल के बराबर होते हैं (1->1, 4->2, 9->3)। पूल 500 DAI पहुंचने पर 50 x 10 DAI शेयर AiLGNS में बंटते हैं (इसमें डोमेन बर्न नहीं करना होता)। यदि डोमेन वॉलेट A में और कॉइन/LP वॉलेट B में हैं, तो पहले कॉइन वाले वॉलेट B से गारंटर साइन करें, फिर वॉलेट A पर स्विच करके चेक-इन करें। गलत गारंटर वॉलेट बदलने के लिए 7 दिन इंतजार करना होगा।"
+            ],
+            [
+              "3. डेली ओरेकल इनाम क्लेम और डोमेन बर्न नियम (20 DAI बनाम ग्रैंड जैकपॉट)",
+              "https://ailgns.dev/#/oracle पर टॉप-3 (20 DAI) विजेताओं को प्राइमरी डोमेन सक्रिय रखते हुए 3 दिनों के भीतर 1 जेनेसिस डोमेन 0x000...dEaD में बर्न करना और DeBox के आधिकारिक ग्रुप 2 का निकनेम सबमिट करना होता है (<=20 DAI स्वतः स्वीकृत)। ग्रैंड जैकपॉट के लिए 2026-12-02 से केवल ड्रॉ के बाद विजेता वॉलेट द्वारा नए रजिस्टर्ड डोमेन ही बर्न के लिए मान्य हैं (पुरस्कार का >=30% मूल्य)। बर्न के बाद उसी इनाम को पाने के लिए नया डोमेन खरीदना जरूरी नहीं है, बस प्राइमरी नाम सेट रहना चाहिए।"
+            ]
+          ],
+          "faq": [
+            [
+              "जेनेसिस डोमेन और सामान्य .ailgns डोमेन में क्या अंतर है?",
+              "जेनेसिस डोमेन पहले 10,000 नंबर वाले सीमित डोमेन हैं (अब केवल सेकेंडरी मार्केट में उपलब्ध), जिनसे स्थायी डेली ओरेकल पात्रता और चेक-इन लाभांश मिलता है। सामान्य डोमेन 5 DAI/वर्ष से मिलते हैं और प्राइमरी नाम व सीमित ओरेकल अनुमान के काम आते हैं।"
+            ],
+            [
+              "क्या 20 DAI जीतने पर भी जेनेसिस डोमेन बर्न करना होगा और क्या उसके बाद नया रजिस्ट्रेशन जरूरी है?",
+              "हां, डेली टॉप-3 (20 DAI) क्लेम के लिए भी 3 दिनों में 1 जेनेसिस डोमेन बर्न करना, प्राइमरी नाम रखना और DeBox निकनेम भरना जरूरी है (<=20 DAI तुरंत स्वीकृत)। एक बार बर्न करने के बाद उस इनाम के लिए नया डोमेन रजिस्टर करना आवश्यक नहीं है।"
+            ],
+            [
+              "मेरे जेनेसिस डोमेन वॉलेट में 1 AiLGNS नहीं है तो चेक-इन लाभांश कैसे लें?",
+              "https://ailgns.dev/#/bonus पर क्रॉस-वॉलेट गारंटर उपयोग करें: पहले >=1 AiLGNS या >=10,000 LGNS/LP वाले वॉलेट से डोमेन वॉलेट का पता गारंटर सेक्शन में साइन करें, फिर डोमेन वॉलेट से लॉगिन कर चेक-इन करें।"
+            ],
+            [
+              "लाभांश गारंटर वॉलेट गलत जुड़ गया है—क्या तुरंत दोबारा गारंटर बदल सकते हैं?",
+              "नहीं। एक होल्डिंग वॉलेट एक समय में केवल एक ही जेनेसिस वॉलेट की गारंटी दे सकता है; गलत लिंक बदलने के लिए 7 दिन की कूलडाउन अवधि पूरी करनी होगी।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "lp-carpool-rules-risks-and-veailgns-voting",
       "section": "trading",
       "updated": "2026-12-10",
@@ -848,6 +1036,14 @@
             [
               "gLGNS 支持单币 LP 拼车吗？",
               "支持。可在 https://ailgns.dev/#/lpmatch 直接投入 gLGNS 参与 442 单币拼车。"
+            ],
+            [
+              "质押借贷（#/lend）的入口在哪里？AiLGNS、LGNS、gLGNS 借贷手续费和参考利息是多少？",
+              "入口位于 https://ailgns.dev/#/lend （或左上角「☰ 更多 → 交易 → 借贷」），顶部提供 AiLGNS 抵押（#/lend）、LGNS 抵押（#/lend/lgns）与 gLGNS 抵押（#/lend/glgns）三个独立市场标签。点对点撮合收费：出借人承担本金 1% 的平台手续费；挂单、撤单、按期还款及违约划转均为 0% 平台手续费。期限 1–90 天与利息由挂单方自由约定，页面参考月息为 5% 按天折算且最低 2%（如 7 天 2%、30 天 5%、90 天 15%），抵押率建议 1–7 天 130%、8–30 天 150%、31–90 天 200%。"
+            ],
+            [
+              "借贷需要如何绑定钱包？到期还款方式和违约机制是什么？",
+              "无需注册账号或手动绑定第三方账户，直接在 Web3 钱包 DApp 浏览器打开 https://ailgns.dev/#/lend 连接你持有抵押币或 DAI 的 Anubis 链钱包即可发布或接单（资金锁入对应无管理员借贷合约）。合约不会自动扣款，借款人须在到期前手动进入「借贷 → 我的借贷」点击「还款」（支持提前还清约定的本息），抵押代币即时原路退回；若到期未还且无宽限期，抵押币按合约约定归出借人所有，中途不按币价波动触发强平。"
             ]
           ]
         },
@@ -872,6 +1068,14 @@
             [
               "Does #/lend liquidate my collateral if token prices drop?",
               "No. The lending contract does not track price feeds and has no price-based liquidation; only missing the maturity repayment deadline forfeits collateral."
+            ],
+            [
+              "Where is collateral lending located, and what are the fees and reference interest rates for AiLGNS, LGNS, and gLGNS?",
+              "Open https://ailgns.dev/#/lend (or Menu -> Trade -> Lending) and switch between three dedicated tabs: AiLGNS (#/lend), LGNS (#/lend/lgns), and gLGNS (#/lend/glgns). The lender pays a 1% principal platform fee upon match; posting, cancelling, repaying, and default settlement incur 0% platform fee. Terms (1–90 days) and rates are set freely by makers, with reference guidance of 5% monthly prorated daily (2% floor, e.g. 2% for 7 days, 5% for 30 days, 15% for 90 days) and suggested collateral ratios of 130% (1–7d), 150% (8–30d), and 200% (31–90d)."
+            ],
+            [
+              "How do I connect or 'bind' a wallet for lending, and how do repayment and default work?",
+              "There is no account registration or external binding—simply connect your Anubis Chain wallet directly inside https://ailgns.dev/#/lend to post or fill orders locked in immutable smart contracts. Repayment is never auto-debited: borrowers must manually click Repay under My Loans on or before maturity (early repayment is allowed for the full agreed principal plus interest) to retrieve collateral. Missing maturity transfers collateral to the lender with no grace period, while intermediate price swings never trigger liquidation."
             ]
           ]
         },
@@ -896,6 +1100,14 @@
             [
               "gLGNS도 단일 토큰 LP 카풀에 참여할 수 있나요?",
               "네, https://ailgns.dev/#/lpmatch 에서 참여 가능합니다."
+            ],
+            [
+              "담보 대출(#/lend)은 어디에 있으며 AiLGNS·LGNS·gLGNS 대출 수수료와 기준 이자는 얼마인가요?",
+              "https://ailgns.dev/#/lend (또는 메뉴 -> 거래 -> 대출) 상단에서 AiLGNS(#/lend), LGNS(#/lend/lgns), gLGNS(#/lend/glgns) 탭을 선택할 수 있습니다. 체결 시 대여자가 원금의 1% 수수료를 부담하며 등록·취소·상환·만기 이체는 모두 0%입니다. 기간(1~90일)과 이자는 등록자가 자유롭게 정하며, 참고 가이드라인은 월 5% 일할 계산(최소 2%, 예: 7일 2%·30일 5%·90일 15%), 권장 담보율은 1~7일 130%·8~30일 150%·31~90일 200%입니다."
+            ],
+            [
+              "대출 이용 시 지갑 연결 방법과 상환·연체 처리 방식은 어떻게 되나요?",
+              "별도 회원가입이나 계정 바인딩 없이 Anubis 체인 지갑을 https://ailgns.dev/#/lend 에 직접 연결하면 됩니다. 자동 출금은 지원되지 않으므로 차입자는 만기 전까지 '내 대출'에서 직접 상환(조기 상환 가능)을 눌러 원금과 약정 이자를 갚아야 담보가 반환됩니다. 만기 미상환 시 유예 기간 없이 담보가 대여자에게 이전되며, 기간 중 시세 하락에 따른 강제 청산은 발생하지 않습니다."
             ]
           ]
         },
@@ -920,6 +1132,14 @@
             [
               "क्या gLGNS सिंगल-टोकन LP कारपूल में शामिल हो सकता है?",
               "हां, https://ailgns.dev/#/lpmatch पर सीधे gLGNS जमा किया जा सकता है।"
+            ],
+            [
+              "कोलैटरल लेंडिंग (#/lend) कहां है और AiLGNS, LGNS, gLGNS उधार की फीस व ब्याज दर क्या है?",
+              "https://ailgns.dev/#/lend (या मेन्यू -> ट्रेड -> लेंडिंग) पर AiLGNS (#/lend), LGNS (#/lend/lgns) और gLGNS (#/lend/glgns) टैब उपलब्ध हैं। मैच होने पर ऋणदाता मूलधन का 1% प्लेटफॉर्म शुल्क देता है; ऑर्डर पोस्ट, रद्द, पुनर्भुगतान और डिफ़ॉल्ट सेटलमेंट पर 0% शुल्क है। 1–90 दिन की अवधि व ब्याज मेकर तय करते हैं, जिसकी संदर्भ दर 5% मासिक (न्यूनतम 2%, जैसे 7 दिन 2%, 30 दिन 5%, 90 दिन 15%) है।"
+            ],
+            [
+              "लेंडिंग के लिए वॉलेट कैसे जोड़ें और पुनर्भुगतान व डिफ़ॉल्ट कैसे काम करता है?",
+              "किसी अलग अकाउंट बाइंडिंग की जरूरत नहीं है—बस https://ailgns.dev/#/lend पर अपना Anubis वॉलेट कनेक्ट करें। कॉन्ट्रैक्ट से ऑटो-डेबिट नहीं होता; उधारकर्ता को समय सीमा से पहले 'My Loans' में मैन्युअल रूप से Repay दबाना होता है ताकि कोलैटरल वापस मिल सके। समय पर भुगतान न करने पर बिना ग्रेस पीरियड के कोलैटरल ऋणदाता को मिल जाता है, लेकिन बीच में कीमत गिरने पर लिक्विडेशन नहीं होता।"
             ]
           ]
         }

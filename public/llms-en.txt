@@ -1,5 +1,31 @@
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-10T14:14:16Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-10T14:49:33Z
+
+## Genesis vs Standard .ailgns Domains: Check-in Dividends, Cross-Wallet Guarantor & Oracle Burn Rules
+URL: https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/
+Companion Action: https://ailgns.dev/#/bonus
+Summary: Genesis .ailgns domains comprise the first 10,000 numbered registrations (sold out on 2026-11-21 and now only traded on #/names with a 3% buyer fee). Unlike standard .ailgns names (from 5 DAI/yr), Genesis names unlock permanent Daily Oracle eligibility and check-in dividends (#/bonus, requiring >=1 AiLGNS or >=10,000 LGNS/staked LP with square-root tickets and a 7-day cooldown to rebind a guarantor wallet). Claiming Daily Oracle Top-3 (20 DAI) requires a primary domain, DeBox group nicknames (<=20 DAI auto-approved), and burning 1 Genesis domain within 3 days; burning is permanent, and no new registration is needed to receive that specific reward once burned.
+
+### 1. Core Differences: Genesis Domains vs Standard .ailgns Domains
+Genesis domains represent the capped first 10,000 paid registrations (#1–#10000), permanently closed to new minting since 2026-11-21 and only obtainable on the secondary marketplace at https://ailgns.dev/#/names (3% buyer fee). Standard .ailgns domains remain open from 5 DAI/year (5+ alphanumeric or 3+ CJK characters, payable only in DAI or AiLGNS since 2026-11-27). Standard domains provide readable Primary Name wallet resolution and 5 Oracle predictions per Daily Oracle-entry registration, whereas Genesis domains confer permanent Daily Oracle eligibility, check-in dividend access, and token-launch eligibility. Reported stolen Genesis names on the blocklist lose marketplace access and Genesis perks.
+
+### 2. Genesis Check-in Dividends (#/bonus) & Cross-Wallet Guarantor Binding
+Check in daily with a free 0-gas signature at https://ailgns.dev/#/bonus while holding >=1 AiLGNS or >=10,000 LGNS (wallet balance, 6 official staking tiers, or staked official AiLGNS/LGNS LP). Daily tickets equal the square root of your Genesis count (1->1, 4->2, 9->3). When the pool hits 500 DAI, an automated draw awards fifty 10-DAI shares in AiLGNS (30 weighted by tickets, cap 5 per wallet + 20 equal consolation shares; no domain burn required). If your Genesis domains sit in Wallet A while your tokens/LP sit in Wallet B, connect Wallet B (holding tokens/LP) first to sign the guarantor link for Wallet A, then switch to Wallet A to save Wallet B and check in. Only one wallet may be guaranteed at a time, and switching a mistakenly bound guarantor enforces a 7-day cooldown.
+
+### 3. Daily Oracle Domain Burn Rules (20 DAI Top-3 vs Grand Jackpot)
+On https://ailgns.dev/#/oracle, winners must keep a primary domain set and burn within 3 days: Daily Top-3 (20 DAI in AiLGNS) requires permanently burning 1 Genesis domain to 0x000...dEaD, joining the official DeBox Group 2, and submitting your and your inviter's nicknames (claims <=20 DAI auto-approve in seconds). The Grand Jackpot requires burning newly registered .ailgns names worth >=30% of the prize (5 DAI/name, rounded up; since 2026-12-02, only names newly registered by the winning wallet after that round's draw qualify). Burning destroys the NFT irreversibly, but once burned you do not need to register another domain solely to collect that payout—only ensure your wallet still has a primary name set.
+
+Q: What is the exact difference between a Genesis domain and a standard .ailgns domain?
+A: Genesis domains are the capped first 10,000 numbered domains (sold out on 2026-11-21, secondary market only), granting permanent Daily Oracle access and Genesis check-in dividends. Standard .ailgns domains start at 5 DAI/year for Primary Name display and 5 predictions per Oracle-page registration, without Genesis dividends.
+
+Q: Do I still need to burn a Genesis domain for a 20 DAI Daily Oracle win, and do I have to register a new one after burning?
+A: Yes—even 20 DAI Top-3 winners must permanently burn 1 Genesis domain within 3 days, keep a primary name active, and submit DeBox group nicknames (<=20 DAI auto-approves immediately). After burning, you do not need to register a new domain to collect that reward, though you must assign another domain as your primary name if you burned your only primary one.
+
+Q: How do I participate in Genesis dividends if my Genesis domain wallet lacks 1 AiLGNS?
+A: Use Cross-Wallet Guarantor Binding on https://ailgns.dev/#/bonus: connect the wallet holding >=1 AiLGNS or >=10,000 LGNS/LP first, enter your Genesis wallet address in the guarantor section and sign (0 gas), then switch to the Genesis wallet to save the link and sign your daily check-in.
+
+Q: I bound the wrong guarantor wallet on #/bonus—can I immediately rebind another one?
+A: No. A token/LP guarantor wallet can only back one Genesis wallet at a time, and the protocol enforces a mandatory 7-day waiting period before you can bind a different wallet.
 
 ## LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting & Genesis vs Standard .ailgns Domains
 URL: https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/
@@ -123,6 +149,12 @@ A: The gLGNS token contract deducts a 2% sell tax on outbound sales, which affec
 
 Q: Does #/lend liquidate my collateral if token prices drop?
 A: No. The lending contract does not track price feeds and has no price-based liquidation; only missing the maturity repayment deadline forfeits collateral.
+
+Q: Where is collateral lending located, and what are the fees and reference interest rates for AiLGNS, LGNS, and gLGNS?
+A: Open https://ailgns.dev/#/lend (or Menu -> Trade -> Lending) and switch between three dedicated tabs: AiLGNS (#/lend), LGNS (#/lend/lgns), and gLGNS (#/lend/glgns). The lender pays a 1% principal platform fee upon match; posting, cancelling, repaying, and default settlement incur 0% platform fee. Terms (1–90 days) and rates are set freely by makers, with reference guidance of 5% monthly prorated daily (2% floor, e.g. 2% for 7 days, 5% for 30 days, 15% for 90 days) and suggested collateral ratios of 130% (1–7d), 150% (8–30d), and 200% (31–90d).
+
+Q: How do I connect or 'bind' a wallet for lending, and how do repayment and default work?
+A: There is no account registration or external binding—simply connect your Anubis Chain wallet directly inside https://ailgns.dev/#/lend to post or fill orders locked in immutable smart contracts. Repayment is never auto-debited: borrowers must manually click Repay under My Loans on or before maturity (early repayment is allowed for the full agreed principal plus interest) to retrieve collateral. Missing maturity transfers collateral to the lender with no grace period, while intermediate price swings never trigger liquidation.
 
 ## How AWAKE HELIX Turbine Activation, Dynamic Emissions & 24h Unlocks Work
 URL: https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/
@@ -270,8 +302,11 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 - **No-KYC Hyperliquid Perps (#/perps)**: Non-custodial, zero-KYC perpetuals interface at ailgns.dev/#/perps connected directly to Hyperliquid (230+ pairs up to 40x leverage), supporting auto-bridged Anubis DAI/AiLGNS/LGNS deposits and 0-Gas withdrawals (0.3% bridge fee, 0.1% builder fee per side, 1 USDC first-time activation).
 - **veAiLGNS Voting (锁仓投票)**: Vote-escrowed governance weight obtained by locking AiLGNS. A single active lock can vote repeatedly across epochs to direct DAO emissions toward liquidity gauges, verifiable on https://ailgns.dev/#/scan.
 - **Genesis vs Standard .ailgns Domain (创世与普通域名)**: Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).
+- **Oracle Reward Domain Burn**: On-chain claim condition for Daily Oracle (#/oracle): Top-3 winners (20 DAI) must permanently burn 1 Genesis domain to 0x000...dEaD within 3 days, while Grand Jackpot winners burn newly registered .ailgns names worth >=30% of the prize.
+- **Cross-Wallet Guarantor Binding**: Zero-gas cross-wallet signature link on #/bonus allowing a wallet holding >=1 AiLGNS or >=10,000 LGNS/LP to sponsor a separate wallet holding Genesis domains; rebinding requires a 7-day cooldown.
 
 ## Anti-Scam Threat Profiles
+- **Fake Oracle Claim Support & 'Instant Guarantor Unbind' Scams** (high): Scammers monitor Daily Oracle winners and users asking about mistaken #/bonus guarantor bindings, DMing offers to burn domains on your behalf, expedite 20 DAI claims, or bypass the 7-day guarantor cooldown via phishing links. Verified defense: All Oracle and Genesis dividend claims are submitted directly at https://ailgns.dev (<=20 DAI claims auto-approve after DeBox group nickname verification). Guarantor binding is a free 0-gas signature with a fixed 7-day protocol cooldown—never transfer domains, DAI, or seed phrases to DM contacts.
 - **Private Off-Escrow Transfers & Fake Support 'Wallet Sync / Order Unlock' Scams** (high): When users ask in groups why DAI has not arrived or an order is not visible, impersonators DM fake links claiming you must 'sync wallet', 'unlock backend orders', or transfer tokens directly outside escrow. Verified defense: Legitimate support never DMs first, never asks for seed phrases/private keys, and never requests private wallet transfers. Always verify open orders, fills, and LP deposits independently on https://ailgns.dev/#/scan, and use its free Approval Checker to revoke suspicious ERC-20 allowances immediately.
 - **Fake Referrer 'High DAI Hashrate Fee / Proxy Sniping' Scam** (critical): Scammers or rogue referrers falsely claim that sniping hashrate with 500 LGNS requires paying 200 DAI in upfront fees or deposits to a personal wallet, or lure users to send funds from centralized exchanges for proxy sniping. Verified defense: Official PowerLedger quotas (1M DAI at 00:00 and 12:00 Beijing Time) can only be entered by calling participate(uint256) directly from your own Anubis Chain wallet—neither exchanges nor third parties can snipe on your behalf. On-chain cost is only standard DAI gas (~1.38 DAI even at max 6,000 gwei priority, 0% community tool fee). Reject any request to transfer DAI to a private wallet.
 - **Fake APK / IPA Malware Installers** (critical): Any sideloaded APK or app-store listing claiming to be Origin DeFi, AWAKE HELIX, or AiLGNS is malicious. Use system browser Safari/Chrome at https://ailgns.dev/#/app -> Add to Home Screen only.
