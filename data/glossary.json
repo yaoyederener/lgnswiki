@@ -112,6 +112,22 @@
       "en": "Phishing attack tricking wallets into signing unlimited ERC-20 Approve or Permit messages that allow attackers to drain tokens.",
       "ko": "피싱 사이트가 무제한 ERC-20 Approve/Permit 서명을 유도해 지갑을 탈취하는 수법입니다.",
       "hi": "फ़िशिंग हमला जो वॉलेट से अनलिमिटेड Approve/Permit साइन करवाकर टोकन चुराता है।"
+    },
+    {
+      "id": "usdt-bridge",
+      "term": "Anubis USDT Cross-Chain Bridge",
+      "zh": "连接 Polygon / BSC USDT 与 Anubis 链 DAI 的跨链通道（ailgns.dev/#/usdt）：官方桥 0 平台费（进链约 2 分钟、出链等 7,200 区块约 2 小时 10 分钟），另有第三方 GaleBridge 秒到通道约 20 秒出链，不支持波场 TRC20。",
+      "en": "Cross-chain route between Polygon/BSC USDT and Anubis Chain DAI (ailgns.dev/#/usdt): 0% official bridge (~2 min inbound; ~2h10m / 7,200 blocks outbound) plus optional ~20s third-party GaleBridge exit; TRC20 is unsupported.",
+      "ko": "Polygon·BSC USDT와 Anubis 체인 DAI를 연결하는 브릿지(ailgns.dev/#/usdt): 공식 브릿지 수수료 0%(입금 약 2분, 출금 7,200블록 약 2시간 10분) 및 GaleBridge 20초 출금을 지원하며 TRC20은 미지원입니다.",
+      "hi": "Polygon/BSC USDT और Anubis DAI के बीच ब्रिज (ailgns.dev/#/usdt): 0% आधिकारिक ब्रिज (इनबाउंड ~2 मिनट, आउटबाउंड 7,200 ब्लॉक ~2 घंटे 10 मिनट) तथा विकल्प में ~20 सेकंड GaleBridge एग्जिट; TRC20 समर्थित नहीं है।"
+    },
+    {
+      "id": "glgns-instant-mm",
+      "term": "GlgnsInstantMM & 2% Sell Tax",
+      "zh": "部署于 Anubis 链的无管理员 gLGNS 即时做市合约（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，ailgns.dev/#/otc/glgns），支持 1 DAI 起原子秒买秒卖（1% OTC 手续费），卖出时另需计入 gLGNS 合约 2% 卖出币税。",
+      "en": "Adminless non-custodial instant market-making contract for gLGNS on Anubis Chain (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b at ailgns.dev/#/otc/glgns) supporting atomic fills from 1 DAI (1% OTC fee; gLGNS sales also incur a 2% token sell tax).",
+      "ko": "Anubis 체인 무관리자 gLGNS 즉시 마켓메이킹 컨트랙트(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, ailgns.dev/#/otc/glgns)로 1 DAI부터 원자적 즉시 매매(OTC 1% + 매도 시 2% 컨트랙트 세금)를 지원합니다.",
+      "hi": "Anubis Chain पर एडमिन-रहित gLGNS इंस्टेंट मार्केट-मेकिंग कॉन्ट्रैक्ट (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, ailgns.dev/#/otc/glgns), जो 1 DAI से एटॉमिक स्वैप (1% OTC शुल्क + बेचने पर 2% टोकन सेल टैक्स) देता है।"
     }
   ]
 }

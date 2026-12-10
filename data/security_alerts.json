@@ -144,6 +144,30 @@
         "संक्रमित डिवाइस कॉपी किए गए 0x पते को ठग के पते से बदल देते हैं।",
         "हमेशा आगे-पीछे के 6–8 अक्षर मिलाएं या .ailgns डोमेन उपयोग करें।"
       ]
+    },
+    {
+      "id": "fake-ailgns-fun-drainer",
+      "severity": "critical",
+      "zh": [
+        "ailgns.fun 仿冒站与假 AILGNS（0xdf14...2092）盗授权骗局",
+        "仿冒网站 ailgns.fun 兜售假 AILGNS 代币（合约 0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092），并已通过关联钱包 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 利用客户签过的合约授权划走真 AiLGNS。",
+        "严禁访问或连接 ailgns.fun（真站仅有 ailgns.dev 及 5 个 ailgnsotc.* 备用域）；误点过授权请立即在 https://ailgns.dev/#/scan/~/appr 取消所有标红风险及未知授权。"
+      ],
+      "en": [
+        "ailgns.fun Spoof Site & Fake AILGNS (0xdf14...2092) Approval Drainer",
+        "The phishing site ailgns.fun sells fake AILGNS (0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092) and uses flagged wallet 0x8da1aad78fdc8348b43d64dad1b612a1f957caff to drain real AiLGNS via previously signed approvals.",
+        "Never visit or sign on ailgns.fun (valid hub is ailgns.dev plus 5 ailgnsotc.* mirrors). If you interacted with it, revoke all flagged and unfamiliar allowances at https://ailgns.dev/#/scan/~/appr immediately."
+      ],
+      "ko": [
+        "ailgns.fun 피싱 사이트 및 가짜 AILGNS(0xdf14...2092) 승인 탈취",
+        "피싱 사이트 ailgns.fun은 가짜 AILGNS(0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092)를 판매하며 경고 지갑 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 로 기존 승인을 악용해 실제 AiLGNS를 탈취합니다.",
+        "ailgns.fun 접속 및 서명을 절대 금지하며(공식 도메인: ailgns.dev 및 5개 ailgnsotc.* 미러), 이미 승인했다면 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요."
+      ],
+      "hi": [
+        "ailgns.fun फ़िशिंग साइट और नकली AILGNS (0xdf14...2092) ड्रेनर",
+        "नकली साइट ailgns.fun फेक AILGNS (0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092) बेचती है और फ्लैग्ड वॉलेट 0x8da1aad78fdc8348b43d64dad1b612a1f957caff के जरिए पुराने अप्रूवल से असली AiLGNS चुराती है।",
+        "ailgns.fun पर कभी कनेक्ट न करें (सही साइट केवल ailgns.dev और 5 ailgnsotc.* मिरर हैं)। गलती से अप्रूवल दे दिया हो तो तुरंत https://ailgns.dev/#/scan/~/appr पर रिवोक करें।"
+      ]
     }
   ]
 }

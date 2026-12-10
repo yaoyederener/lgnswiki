@@ -124,6 +124,20 @@
           "name": "Unlimited Approval Drainer",
           "description": "Phishing attack tricking wallets into signing unlimited ERC-20 Approve or Permit messages that allow attackers to drain tokens.",
           "url": "https://lgnswiki.org/en/glossary/#approval-drainer"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "usdt-bridge",
+          "name": "Anubis USDT Cross-Chain Bridge",
+          "description": "Cross-chain route between Polygon/BSC USDT and Anubis Chain DAI (ailgns.dev/#/usdt): 0% official bridge (~2 min inbound; ~2h10m / 7,200 blocks outbound) plus optional ~20s third-party GaleBridge exit; TRC20 is unsupported.",
+          "url": "https://lgnswiki.org/en/glossary/#usdt-bridge"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "glgns-instant-mm",
+          "name": "GlgnsInstantMM & 2% Sell Tax",
+          "description": "Adminless non-custodial instant market-making contract for gLGNS on Anubis Chain (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b at ailgns.dev/#/otc/glgns) supporting atomic fills from 1 DAI (1% OTC fee; gLGNS sales also incur a 2% token sell tax).",
+          "url": "https://lgnswiki.org/en/glossary/#glgns-instant-mm"
         }
       ]
     }

@@ -1,5 +1,5 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-10T06:39:17Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-10T07:43:14Z
 
 ## LGNS 与 Origin DeFi 百科词条：双链合约、质押机制与交易路径说明
 URL: https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/
@@ -75,22 +75,25 @@ A: 可以。AiLGNS 托管合约 0x4e73...bc15 与 LGNS 托管合约 0xb6a7...881
 Q: OTC 支持哪些资产市场？
 A: 涵盖 AiLGNS、Anubis LGNS、gLGNS、AWAKE NFT 卡牌与 LP 凭证等市场。
 
-## gLGNS 代币与 Anubis 链点对点抵押借贷（#/lend）百科说明
+## gLGNS 代币、2% 卖出税、做市合约与点对点抵押借贷（#/lend）百科
 URL: https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/
 Companion Action: https://ailgns.dev/#/lend
-Summary: gLGNS（Anubis 链 18 位精度合约 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c）是生态内高单价资产，既参与高排放权重的 AiLGNS/gLGNS 流动性池，也可在 https://ailgns.dev/#/otc/glgns 进行非托管 OTC 交易。持有 AiLGNS、LGNS 或 gLGNS 但不想割肉卖币的用户，可通过 https://ailgns.dev/#/lend 使用链上抵押合约借出 DAI 周转。
+Summary: gLGNS（Anubis 链 18 位精度合约 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c）是生态高单价资产，原生合约带有 2% 卖出币税，支持在 https://ailgns.dev/#/otc/glgns 通过挂单或无管理员即时做市合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，1% OTC 手续费）成交。持币不想卖出的用户可通过 https://ailgns.dev/#/lend 使用链上定押借出 DAI，合约不看币价、不触发价格清算，仅以到期是否还款为交割依据。
 
-### gLGNS 的精度与流动性特征
-gLGNS 为 18 位精度、单枚价值高，输入数量时务必留意小数位（常见为 0.00x 或 0.0x 枚）。其与 AiLGNS 组成的流动性池是生态重要高息 Gauge 池之一。
+### gLGNS 精度、2% 卖出税与即时做市（GlgnsInstantMM）
+gLGNS 为 18 位精度、单枚价值高，下单前务必核对小数位（常见为 0.00x 或 0.0x 枚）。其原生合约在卖出时会扣除 2% 卖出币税（含在 DEX 或即时做市滑点测算内），与 AiLGNS 组成的流动性池（0xbfaae8...65a8）是生态高息 Gauge 池之一；在 https://ailgns.dev/#/otc/glgns 可一键直连无管理员合约 GlgnsInstantMM 原子秒买秒卖。
 
-### 点对点抵押借贷合约原理与清算风险
-在 https://ailgns.dev/#/lend 中，借款人将抵押物锁入智能合约借出 DAI，按约定利率与期限还款即可赎回全部抵押品；但若到期未还或触发合约约定清算线，抵押品将按链上规则归还出借方，务必控制借贷成数并提前设置还款提醒。
+### 点对点抵押借贷合约原理（无价格清算、到期履约）
+在独立社区工具站 https://ailgns.dev/#/lend 中，借款人将 AiLGNS、LGNS 或 gLGNS 锁入智能合约借出 DAI（1–90 天期限与利息由挂单方自由约定，参考月息 5%、1% 本金手续费由出借人承担）。该合约不读取价格预言机、不因币价下跌触发强制清算；到期前足额还款即可取回全部抵押币，但若逾期未还则无宽限期，抵押品按合约规则划归出借方。
 
-Q: 抵押借贷会卖掉我的原币吗？
-A: 按期足额归还本息即可原封不动取回抵押币；只有逾期违约才会触发合约处置抵押品。
+Q: gLGNS 卖出时为什么实际到手比理论市价略少？
+A: gLGNS 原生合约自带 2% 卖出币税，叠加 OTC 1% 手续费或 DEX 0.3% 池费，计算最低保底到账时需将 2% 合约税计入。
+
+Q: 币价下跌时，#/lend 抵押借贷会被提前强平吗？
+A: 不会。#/lend 合约不看币价、不设价格清算线；只要在约定到期日之前还清约定本息，抵押币原封不动退回原地址。
 
 Q: gLGNS 支持单币 LP 拼车吗？
-A: 支持。在 https://ailgns.dev/#/lpmatch 可直接投入 gLGNS 参与 442 单币拼车。
+A: 支持。可在 https://ailgns.dev/#/lpmatch 直接投入 gLGNS 参与 442 单币拼车。
 
 ## AWAKE HELIX 涡轮（Turbine）激活、动态排放领取与 24 小时解锁百科
 URL: https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/
@@ -163,7 +166,7 @@ A: #/scan 专注 Anubis 主网（ID 6714）全中文可读账本；跨链桥记�
 ## 真假网址与防骗总清单：第三方协议官网、社区工具站与假 APK 识别手册
 URL: https://lgnswiki.org/zh/wiki/official-vs-community-domains-and-scam-checklist/
 Companion Action: https://ailgns.dev/#/app
-Summary: 防范钓鱼资产被盗的第一步是牢记真实网址边界：origindefi.io 与 anubis.origindefi.io/swap 为第三方 Origin DeFi 协议网站，awakehelix.io 为第三方 AWAKE HELIX 协议网站；https://ailgns.dev/ 为独立社区工具站（其公开备用域名仅有 ailgnsotc.com / .net / .org / .cc / .xyz，ailgns.fun 等均非备用域）。以上所有网站均无应用商店 App 或 APK 安装包。
+Summary: 防范钓鱼资产被盗的第一步是牢记真实网址边界：origindefi.io 与 anubis.origindefi.io/swap 为第三方 Origin DeFi 协议网站，awakehelix.io 为第三方 AWAKE HELIX 协议网站；https://ailgns.dev/ 为独立社区执行工具站（其公开备用域名仅有 ailgnsotc.com / .net / .org / .cc / .xyz），ailgns.fun 已确认是出售假 AILGNS（0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092）并利用授权盗币的高危仿冒站。lgnswiki.org 为独立开放百科站，anubispulse.com 为独立链上数据情报站。以上站点均无应用商店 App 或 APK 安装包。
 
 ### 6 条一票否决式防骗红线
 ① 凡索要 12/24 位助记词或私钥的，100% 是骗子；② 凡私聊发送 APK/IPA 安装包或引导去应用商店下载同名 App 的，100% 是木马（桌面图标仅通过系统浏览器打开 https://ailgns.dev/#/app 添加主屏幕）；③ 凡自称“官方客服私聊帮你解冻/代拆 LP/领双倍空投”的，100% 是诈骗；④ 凡搜索引擎广告位拼写近似域名（多一个字母或换生僻后缀），立刻关闭；⑤ 凡要求先转小额测试币到个人钱包再返还的，100% 是杀猪盘；⑥ 凡不明空投链接弹出无限授权（Approve / Permit），立即拒绝。
@@ -171,11 +174,34 @@ Summary: 防范钓鱼资产被盗的第一步是牢记真实网址边界：origi
 ### 独立三方信息交叉核验习惯
 养成「在 LGNSWiki 查百科规则 → 在 AnubisPulse（https://anubispulse.com/zh/ ）核实合约与实时池价 → 在 https://ailgns.dev/ 钱包执行」的三步习惯，不点任何来路不明的群聊短链。
 
-Q: ailgns.dev 打不开时有哪些真实备用域名？
-A: 仅公开的 5 个内容一致备用域：ailgnsotc.com、ailgnsotc.net、ailgnsotc.org、ailgnsotc.cc、ailgnsotc.xyz；任何其它近似后缀请勿信任。
+Q: ailgns.dev 打不开时有哪些真实备用域名？ailgns.fun 是备用站吗？
+A: 真实公开备用域仅有 5 个：ailgnsotc.com、ailgnsotc.net、ailgnsotc.org、ailgnsotc.cc、ailgnsotc.xyz。ailgns.fun 是已确认的假币与盗授权仿冒网站，误点过授权请立即去 https://ailgns.dev/#/scan/~/appr 撤销。
 
 Q: 如何安全在手机桌面放 AiLGNS 图标？
 A: 用 Safari 或 Chrome 系统浏览器打开 https://ailgns.dev/#/app 按图文步骤「添加到主屏幕」，全程不下载安装包。
+
+## ERC-20 授权机制与撤销指南：单次精确授权、Permit2 限期与风险授权排查（#/scan/~/appr）
+URL: https://lgnswiki.org/zh/wiki/how-erc20-approvals-and-revoke-work/
+Companion Action: https://ailgns.dev/#/scan/~/appr
+Summary: 在 EVM 链上执行代币兑换或托管交易前，合约需通过 ERC-20 approve 或 Permit2 获得扣款授权。无限授权一旦签给钓鱼合约（例如仿冒站 ailgns.fun 关联的假 AILGNS 合约 0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092），攻击者可在不经再次确认的情况下划走钱包内所有对应代币。用户可随时免平台费打开只读账本 https://ailgns.dev/#/scan/~/appr 排查并一键撤销风险或未知授权。
+
+### 单次精确授权、Permit2 限期与无限授权的本质区别
+① 无限授权（MAX_UINT256）：将钱包内某代币的无限转账权限永久交给目标 Spender 合约，若目标合约存在后门或被黑，资产随时面临被划走风险；② 单次精确授权：独立社区工具站 https://ailgns.dev/ 在多链聚合闪兑（#/stocks/coins）与流动性助手（#/earn）中强制只申请当次交易所需数量，交易执行后可用余额归零（以太坊 USDT 0xdac1...1ec7 改额前还自动先归 0 再重设）；③ Permit2 限期授权：RocketSwap UniversalRouter 使用 Permit2（0x6efe5f61af18fde03d0058f98d4f2bea060748a4），设置单次额度与 30 分钟有效期（1800 秒），超时即失效。
+
+### 如何在 #/scan/~/appr 免费检查与撤销危险授权
+发现资产异常或怀疑曾点过可疑链接时，打开 https://ailgns.dev/#/scan/~/appr（或输入自己地址后点顶部橙红「🔑 授权检查」按钮），点击「🔍 查一下这个钱包的授权」，系统会列出当前全部生效授权。凡标有「🚨 风险合约」或不认识的 Spender 地址，立即点击「取消这个授权」或「🧹 一键取消」——独立社区工具站不收任何手续费，仅需支付极少链上 DAI Gas。
+
+### 什么情况撤销授权也不够？（助记词泄露边界）
+撤销授权只能收回智能合约通过 transferFrom 划转代币的权限；若你曾向假客服、假 APK 或钓鱼框输入过 12/24 位助记词或私钥，攻击者拥有的是钱包最高控制权，撤销授权无法阻止其直接转账。此时必须立刻生成全新助记词钱包并转移所有剩余资产。
+
+Q: 在 #/scan/~/appr 撤销授权需要收费吗？
+A: 平台不收取任何服务费，仅需在钱包确认一笔将授权额度设为 0 的链上交易，支付极少 Anubis 链原生 Gas（DAI）。
+
+Q: 在 ailgns.fun 点过连接或授权怎么办？
+A: ailgns.fun 是已核实的仿冒盗币站，其关联假 AILGNS 合约（0xdf14...2092）与收款钱包（0x8da1...caff）已被账本标红。请立即用真站点 https://ailgns.dev/#/scan/~/appr 撤销全部风险及未知授权；如曾输入助记词则马上迁移至新钱包。
+
+Q: 日常在哪核对合约白名单再签授权？
+A: 可在独立开放百科 https://lgnswiki.org/zh/security/ 与独立数据站 https://anubispulse.com/zh/tools/ 交叉核验目标合约是否属于已知白名单。
 
 ## Glossary Terms
 - **Anubis Chain (ID 6714)**: EVM 兼容公链，Chain ID 6714（0x1a3a），原生 Gas 币为 DAI，承载 AiLGNS、桥接 LGNS、gLGNS 与 AWAKE HELIX 合约。
@@ -192,6 +218,8 @@ A: 用 Safari 或 Chrome 系统浏览器打开 https://ailgns.dev/#/app 按图�
 - **Backup RPC (rpc.ailgns.dev)**: 当官方节点 rpc.anubispace.org 拥堵卡顿时，可零门槛切换的社区高可用 Anubis Chain 6714 节点。
 - **PWA Home-Screen App**: 通过手机系统浏览器将网站添加到主屏幕的安全网页入口（ailgns.dev/#/app），无需安装任何 APK 或 IPA。
 - **Unlimited Approval Drainer**: 钓鱼网站诱导签署 ERC-20 Approve / Permit 无限授权从而转空钱包资产的常见攻击手法。
+- **Anubis USDT Cross-Chain Bridge**: 连接 Polygon / BSC USDT 与 Anubis 链 DAI 的跨链通道（ailgns.dev/#/usdt）：官方桥 0 平台费（进链约 2 分钟、出链等 7,200 区块约 2 小时 10 分钟），另有第三方 GaleBridge 秒到通道约 20 秒出链，不支持波场 TRC20。
+- **GlgnsInstantMM & 2% Sell Tax**: 部署于 Anubis 链的无管理员 gLGNS 即时做市合约（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，ailgns.dev/#/otc/glgns），支持 1 DAI 起原子秒买秒卖（1% OTC 手续费），卖出时另需计入 gLGNS 合约 2% 卖出币税。
 
 ## Anti-Scam Threat Profiles
 - **假冒 APK / IPA 安装包木马** (critical): 群聊、私信或第三方网盘发来的「AiLGNS / Origin 官方安装包」全部是盗号木马。 官方与 ailgns.dev 均不上架应用商店也不发 APK；手机图标只通过 Safari / Chrome 打开 https://ailgns.dev/#/app 添加到主屏幕。
@@ -200,3 +228,4 @@ A: 用 Safari 或 Chrome 系统浏览器打开 https://ailgns.dev/#/app 按图�
 - **假空投诱导恶意无限授权（Approve / Permit）** (high): 不明空投网页诱导连接钱包并签署代币无限授权，签名后攻击者可随时转走钱包内全部 DAI / AiLGNS / LGNS。 签名前核对钱包弹窗里的 Spender 合约地址是否属于已知白名单；误签后立刻撤销授权并换新钱包。
 - **直接向代币合约地址转币或跨链转错网** (medium): 把代币直接转到代币合约地址（如 0x256e...8cb）或把 Polygon LGNS 直接转往 Anubis 地址会导致资产锁死。 转账前先核对收款方是否为个人钱包/托管合约，跨链必须走 https://ailgns.dev/#/usdt 官方桥。
 - **剪贴板木马替换 0x 转账地址** (medium): 感染恶意软件的设备会在你复制 42 位 0x 地址时偷偷替换为攻击者的近似首尾地址。 核对完整地址首尾至少 6–8 位，或通过 https://ailgns.dev/#/names 绑定可读 .ailgns 主名字降低抄错风险。
+- **ailgns.fun 仿冒站与假 AILGNS（0xdf14...2092）盗授权骗局** (critical): 仿冒网站 ailgns.fun 兜售假 AILGNS 代币（合约 0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092），并已通过关联钱包 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 利用客户签过的合约授权划走真 AiLGNS。 严禁访问或连接 ailgns.fun（真站仅有 ailgns.dev 及 5 个 ailgnsotc.* 备用域）；误点过授权请立即在 https://ailgns.dev/#/scan/~/appr 取消所有标红风险及未知授权。

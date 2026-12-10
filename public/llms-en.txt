@@ -1,5 +1,5 @@
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-10T06:39:17Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-10T07:43:14Z
 
 ## What Is LGNS & Origin DeFi? Dual-Chain Contracts, Staking & Trading Mechanics
 URL: https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/
@@ -75,22 +75,22 @@ A: Yes—inspect 0x4e73...bc15 (AiLGNS) and 0xb6a7...8818 (LGNS) read-only at ht
 Q: Who pays the 1% OTC fee?
 A: Only the taker pays 1% when executing a fill; makers pay 0%.
 
-## What Is gLGNS & How Does Anubis P2P Collateral Lending (#/lend) Work?
+## gLGNS Token, 2% Sell Tax, Instant MM & P2P Collateral Lending (#/lend)
 URL: https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/
 Companion Action: https://ailgns.dev/#/lend
-Summary: gLGNS (Anubis Chain contract 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c, 18 decimals) is a high-unit-value ecosystem asset active in the AiLGNS/gLGNS Gauge pool, OTC market (https://ailgns.dev/#/otc/glgns ), and peer-to-peer DAI collateral lending (https://ailgns.dev/#/lend ).
+Summary: gLGNS (Anubis Chain contract 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c, 18 decimals) is a high-unit-value token carrying a 2% contract sell tax. Traders can use OTC orderbooks or the adminless GlgnsInstantMM contract (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 1% OTC fee) at https://ailgns.dev/#/otc/glgns , or lock collateral in fixed-term P2P DAI lending at https://ailgns.dev/#/lend with zero price-oracle liquidation.
 
-### Unit Value & Decimal Care
-Because a single gLGNS carries a high DAI spot value (18 decimals), always verify leading decimals carefully before signing swaps, OTC listings, or LP deposits.
+### Unit Value, 2% Contract Sell Tax & GlgnsInstantMM
+Because 1 gLGNS carries high DAI spot value (18 decimals), always verify leading decimals carefully. Selling gLGNS triggers a 2% token contract sell tax (which must be included in slippage checks alongside the 1% OTC fee or 0.3% DEX pool fee). At https://ailgns.dev/#/otc/glgns , the adminless GlgnsInstantMM contract enables atomic instant buys and sells.
 
-### Collateralized P2P DAI Borrowing & Default Rules
-On https://ailgns.dev/#/lend , borrowers lock AiLGNS, LGNS, or gLGNS in smart-contract escrow to borrow DAI without selling exposure. Repaying principal plus interest before maturity unlocks collateral; defaulting transfers collateral per contract terms.
+### Fixed-Term P2P DAI Lending (No Price-Oracle Liquidation)
+On https://ailgns.dev/#/lend , borrowers lock AiLGNS, LGNS, or gLGNS in escrow to borrow DAI for 1–90 days (lenders pay a 1% principal fee). Unlike margin protocols, this contract ignores spot price feeds and never liquidates early on price dips; however, failing to repay before maturity has no grace period and transfers collateral to the lender.
 
-Q: Can gLGNS holders join single-token LP pooling?
-A: Yes—gLGNS is supported in single-token 442 LP Carpool at https://ailgns.dev/#/lpmatch .
+Q: Why does selling gLGNS require factoring in a 2% slippage buffer?
+A: The gLGNS token contract deducts a 2% sell tax on outbound sales, which affects net received DAI alongside exchange or OTC fees.
 
-Q: Is collateral held by a person or a smart contract?
-A: By an on-chain escrow smart contract verifiable on https://ailgns.dev/#/scan .
+Q: Does #/lend liquidate my collateral if token prices drop?
+A: No. The lending contract does not track price feeds and has no price-based liquidation; only missing the maturity repayment deadline forfeits collateral.
 
 ## How AWAKE HELIX Turbine Activation, Dynamic Emissions & 24h Unlocks Work
 URL: https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/
@@ -160,7 +160,7 @@ A: No. Public addresses and transactions are read-only public blockchain data; n
 ## Verified Domains vs Scam Spoofs: Complete Anti-Phishing & Fake-APK Checklist
 URL: https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/
 Companion Action: https://ailgns.dev/#/app
-Summary: Keep site ownership distinct: origindefi.io and anubis.origindefi.io/swap are third-party Origin DeFi portals; awakehelix.io is third-party AWAKE HELIX; https://ailgns.dev/ is an independent community tool hub (with exactly 5 backup mirrors: ailgnsotc.com / .net / .org / .cc / .xyz). None of these platforms distribute app-store apps or APK installers.
+Summary: Verify strict domain boundaries before connecting any wallet: origindefi.io and anubis.origindefi.io/swap are third-party Origin DeFi portals; awakehelix.io is the third-party AWAKE HELIX portal; https://ailgns.dev/ is the independent community execution hub (only 5 mirrors: ailgnsotc.com/.net/.org/.cc/.xyz). ailgns.fun is a confirmed phishing spoof selling fake AILGNS (0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092) and draining approved wallets. lgnswiki.org is the independent open encyclopedia and anubispulse.com is the independent telemetry site. None publish app-store apps or APKs.
 
 ### Six Zero-Tolerance Red Flags
 1) Any request for your 12/24-word seed phrase or private key; 2) Any APK/IPA download sent over chat or app-store lookalike (safe home-screen shortcut uses https://ailgns.dev/#/app in Safari/Chrome only); 3) Any DM offering 'official support' or 'manual LP unsplit'; 4) Lookalike search-ad domains; 5) 'Send a small test deposit to unlock rewards'; 6) Unknown airdrop links requesting unlimited token approvals.
@@ -168,11 +168,31 @@ Summary: Keep site ownership distinct: origindefi.io and anubis.origindefi.io/sw
 ### Safe Multi-Source Verification Workflow
 Verify definitions on LGNSWiki, check live contracts and telemetry on https://anubispulse.com/en/ , and execute solely from bookmarked URLs.
 
-Q: What are the only verified backup domains for ailgns.dev?
-A: ailgnsotc.com, ailgnsotc.net, ailgnsotc.org, ailgnsotc.cc, and ailgnsotc.xyz.
+Q: Is ailgns.fun an official mirror of ailgns.dev?
+A: No. Valid mirrors are strictly ailgnsotc.com/.net/.org/.cc/.xyz. ailgns.fun is an active phishing site—if you signed an approval there, revoke immediately at https://ailgns.dev/#/scan/~/appr .
 
-Q: Is there an official APK file?
-A: No—never install APK files claiming to be Origin, AWAKE HELIX, or AiLGNS.
+Q: How do I install a safe mobile home-screen icon?
+A: Open https://ailgns.dev/#/app in Safari or Chrome and use Add to Home Screen—never install APK or IPA files.
+
+## ERC-20 Token Approvals & Revocation Guide: Exact Allowances, Permit2 & #/scan/~/appr
+URL: https://lgnswiki.org/en/wiki/how-erc20-approvals-and-revoke-work/
+Companion Action: https://ailgns.dev/#/scan/~/appr
+Summary: Before smart contracts can move ERC-20 tokens on Anubis Chain or other EVM networks, users sign an approve or Permit2 allowance. Granting unlimited approvals to malicious spenders—such as the spoof site ailgns.fun linked to fake AILGNS (0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092)—lets attackers drain balances without further prompts. Users can audit and revoke risky allowances free of platform fees at https://ailgns.dev/#/scan/~/appr .
+
+### Exact Per-Trade Allowances vs Permit2 TTL vs Unlimited Approvals
+1) Unlimited Approvals (MAX_UINT256) leave permanent spend access on the token contract; 2) Exact Per-Trade Approvals restrict spender access strictly to the exact trade amount—enforced across https://ailgns.dev/#/stocks/coins and #/earn (including the zero-reset rule for Ethereum USDT 0xdac1...1ec7); 3) Permit2 TTL (0x6efe5f61af18fde03d0058f98d4f2bea060748a4) adds a 30-minute (1,800-second) expiration window alongside exact amounts on RocketSwap UniversalRouter.
+
+### Step-by-Step Revocation via #/scan/~/appr
+Open https://ailgns.dev/#/scan/~/appr , run the free approval scan for your wallet, and immediately revoke any allowance tagged as a flagged risk contract or unfamiliar spender. The community tool charges 0% fee—you only pay tiny native gas (DAI on Anubis Chain) to reset the allowance to zero.
+
+### When Revoking Is Not Enough: Seed Phrase Exposure
+Revoking allowances only stops spender contracts from calling transferFrom. If you ever typed a 12/24-word seed phrase or private key into a fake wallet, APK, or support form, attackers control the key directly—migrate remaining assets to a brand-new wallet immediately.
+
+Q: Does revoking an approval on ailgns.dev/#/scan/~/appr cost a platform fee?
+A: No. Platform fees are zero; you only pay standard on-chain gas to submit the zero-allowance transaction.
+
+Q: What should I do if I interacted with ailgns.fun?
+A: Do not reconnect to ailgns.fun. Open https://ailgns.dev/#/scan/~/appr to revoke all flagged contracts (such as 0xdf14...2092 / 0x8da1...caff) and unfamiliar spenders immediately.
 
 ## Glossary Terms
 - **Anubis Chain (ID 6714)**: EVM-compatible blockchain (Chain ID 6714 / 0x1a3a) using native DAI for gas and hosting AiLGNS, bridged LGNS, gLGNS, and AWAKE HELIX.
@@ -189,6 +209,8 @@ A: No—never install APK files claiming to be Origin, AWAKE HELIX, or AiLGNS.
 - **Backup RPC (rpc.ailgns.dev)**: High-availability community RPC endpoint (https://rpc.ailgns.dev) for Anubis Chain 6714 when the primary RPC lags.
 - **PWA Home-Screen App**: Zero-binary Progressive Web App shortcut installed via Safari/Chrome at ailgns.dev/#/app—no APK or app-store download required.
 - **Unlimited Approval Drainer**: Phishing attack tricking wallets into signing unlimited ERC-20 Approve or Permit messages that allow attackers to drain tokens.
+- **Anubis USDT Cross-Chain Bridge**: Cross-chain route between Polygon/BSC USDT and Anubis Chain DAI (ailgns.dev/#/usdt): 0% official bridge (~2 min inbound; ~2h10m / 7,200 blocks outbound) plus optional ~20s third-party GaleBridge exit; TRC20 is unsupported.
+- **GlgnsInstantMM & 2% Sell Tax**: Adminless non-custodial instant market-making contract for gLGNS on Anubis Chain (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b at ailgns.dev/#/otc/glgns) supporting atomic fills from 1 DAI (1% OTC fee; gLGNS sales also incur a 2% token sell tax).
 
 ## Anti-Scam Threat Profiles
 - **Fake APK / IPA Malware Installers** (critical): Any sideloaded APK or app-store listing claiming to be Origin DeFi, AWAKE HELIX, or AiLGNS is malicious. Use system browser Safari/Chrome at https://ailgns.dev/#/app -> Add to Home Screen only.
@@ -197,3 +219,4 @@ A: No—never install APK files claiming to be Origin, AWAKE HELIX, or AiLGNS.
 - **Fake Airdrop Unlimited Token Approvals** (high): Malicious claim pages trigger ERC-20 Approve or Permit signatures granting drainers unlimited spend authority. Verify spender addresses against our Contract Registry before signing; revoke immediately if compromised.
 - **Sending Funds Directly to Token Contracts or Wrong Chains** (medium): Transferring tokens directly to a token contract address (e.g. 0x256e...8cb) or across chains without a bridge permanently locks funds. Verify recipient addresses on https://ailgns.dev/#/scan and bridge via https://ailgns.dev/#/usdt .
 - **Clipboard Malware Swapping 0x Addresses** (medium): Infected devices silently replace copied 42-character hex addresses with lookalike attacker wallets. Double-check at least 6–8 leading & trailing characters or resolve verified .ailgns names via https://ailgns.dev/#/scan .
+- **ailgns.fun Spoof Site & Fake AILGNS (0xdf14...2092) Approval Drainer** (critical): The phishing site ailgns.fun sells fake AILGNS (0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092) and uses flagged wallet 0x8da1aad78fdc8348b43d64dad1b612a1f957caff to drain real AiLGNS via previously signed approvals. Never visit or sign on ailgns.fun (valid hub is ailgns.dev plus 5 ailgnsotc.* mirrors). If you interacted with it, revoke all flagged and unfamiliar allowances at https://ailgns.dev/#/scan/~/appr immediately.

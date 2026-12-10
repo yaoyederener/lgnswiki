@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-10T06:39:17Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-10T07:43:14Z
 
 ## LGNS 및 Origin DeFi 백과: Polygon vs Anubis 컨트랙트와 거래 구조
 URL: https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/
@@ -72,22 +72,22 @@ A: 네, https://ailgns.dev/#/scan 에서 0x4e73...bc15 와 0xb6a7...8818 을 조
 Q: 주문 취소 수수료가 있나요?
 A: 플랫폼 수수료는 0%이며 가스비만 듭니다.
 
-## gLGNS 토큰 및 Anubis P2P 담보 대출(#/lend) 백과
+## gLGNS 토큰, 2% 매도세, 즉시 마켓메이킹 및 P2P 담보 대출(#/lend) 백과
 URL: https://lgnswiki.org/ko/wiki/what-is-glgns-and-p2p-collateral-lending/
 Companion Action: https://ailgns.dev/#/lend
-Summary: gLGNS(0xf140a92c156e76f5a1d3d6f96284b250330f8f4c, 18자리)는 고단가 생태계 자산으로 AiLGNS/gLGNS 풀, OTC(https://ailgns.dev/#/otc/glgns ), P2P DAI 담보 대출(https://ailgns.dev/#/lend )에 활용됩니다.
+Summary: gLGNS(0xf140a92c156e76f5a1d3d6f96284b250330f8f4c, 18자리)는 2% 컨트랙트 매도세가 적용되는 고단가 자산으로, https://ailgns.dev/#/otc/glgns 에서 무관리자 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, OTC 1% 수수료) 즉시 거래 또는 https://ailgns.dev/#/lend 고정만기 P2P 담보 대출을 이용할 수 있습니다.
 
-### 소수점 입력 주의
-1 gLGNS 단가가 높으므로 거래 전 소수점 자릿수를 반드시 재확인하세요.
+### 소수점 주의, 2% 매도세 및 GlgnsInstantMM
+1 gLGNS 단가가 높으므로 소수점 자릿수를 반드시 확인하세요. 매도 시 토큰 컨트랙트 2% 매도세가 차감되므로 슬리피지 계산에 포함해야 합니다.
 
-### P2P 담보 대출 및 만기 원칙
-만기 내 원리금을 상환하면 담보가 전액 반환되며, 연체 시 컨트랙트 규칙에 따라 처리됩니다.
+### 가격 청산 없는 고정 만기 P2P 담보 대출
+https://ailgns.dev/#/lend 컨트랙트는 시세 오라클을 참조하지 않으므로 가격 하락으로 조기 청산되지 않습니다. 단, 만기 내 미상환 시 유예 기간 없이 담보가 대여자에게 이전됩니다.
+
+Q: 시세가 떨어지면 #/lend 담보가 강제 청산되나요?
+A: 아니요. 가격 기준 청산이 없으며 만기 내 원리금 상환 시 담보가 100% 반환됩니다.
 
 Q: gLGNS도 단일 토큰 LP 카풀에 참여할 수 있나요?
 A: 네, https://ailgns.dev/#/lpmatch 에서 참여 가능합니다.
-
-Q: 담보는 어디에 보관되나요?
-A: 온체인 스마트컨트랙트에 잠기며 https://ailgns.dev/#/scan 에서 조회됩니다.
 
 ## AWAKE HELIX 터빈(Turbine) 활성화, 동적 배출 수령 및 24시간 잠금 해제 가이드
 URL: https://lgnswiki.org/ko/wiki/how-turbine-and-dynamic-emissions-work/
@@ -148,13 +148,36 @@ A: 네, 읽기 전용 공개 블록체인 데이터 조회이므로 개인키 �
 ## 공식·커뮤니티 도메인 대조 및 가짜 APK 피싱 차단 체크리스트
 URL: https://lgnswiki.org/ko/wiki/official-vs-community-domains-and-scam-checklist/
 Companion Action: https://ailgns.dev/#/app
-Summary: origindefi.io와 awakehelix.io는 제3자 프로토콜 사이트이며, https://ailgns.dev/ 는 독립 커뮤니티 도구 사이트(백업 도메인: ailgnsotc.com / .net / .org / .cc / .xyz)입니다. 어떠한 사이트도 앱스토어 앱이나 APK 파일을 배포하지 않습니다.
+Summary: 지갑 연결 전 도메인 경계를 반드시 확인하세요. origindefi.io·awakehelix.io는 제3자 프로토콜이며, https://ailgns.dev/ 는 독립 커뮤니티 실행 도구 사이트(공개 미러는 ailgnsotc.com/.net/.org/.cc/.xyz 5개뿐)입니다. ailgns.fun은 가짜 AILGNS(0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092)와 승인 탈취가 확인된 피싱 사이트입니다. lgnswiki.org는 독립 오픈 백과사전, anubispulse.com은 독립 온체인 데이터 사이트이며, 모두 APK나 앱스토어 앱을 배포하지 않습니다.
 
 ### 피싱 즉시 차단 6원칙
 시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다.
 
+Q: ailgns.fun은 공식 백업 도메인인가요?
+A: 아닙니다. 공개 미러는 ailgnsotc.com/.net/.org/.cc/.xyz 5개만 유효하며 ailgns.fun은 피싱 사이트입니다. 승인했다면 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요.
+
 Q: 모바일 홈 화면 아이콘은 어떻게 안전하게 추가하나요?
-A: 기본 브라우저로 https://ailgns.dev/#/app 을 열어 '홈 화면에 추가'만 사용하세요.
+A: Safari/Chrome에서 https://ailgns.dev/#/app 을 열어 홈 화면에 추가하세요(APK 설치 금지).
+
+## ERC-20 토큰 승인(Approve)·Permit2 및 무제한 권한 취소 가이드(#/scan/~/appr)
+URL: https://lgnswiki.org/ko/wiki/how-erc20-approvals-and-revoke-work/
+Companion Action: https://ailgns.dev/#/scan/~/appr
+Summary: EVM 체인에서 스왑이나 에스크로를 이용하려면 ERC-20 approve 또는 Permit2 권한 승인이 필요합니다. ailgns.fun(가짜 AILGNS 0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092) 같은 피싱 사이트에 무제한 승인을 서명하면 추가 확인 없이 자산이 탈취될 수 있습니다. https://ailgns.dev/#/scan/~/appr 에서 플랫폼 수수료 없이 즉시 점검 및 취소할 수 있습니다.
+
+### 정확한 단건 승인·Permit2 유효기간 vs 무제한 승인
+무제한 승인은 영구 인출 권한을 부여해 위험합니다. 독립 커뮤니티 도구 https://ailgns.dev/ 의 멀티체인 스왑과 유동성 도우미는 해당 거래 수량만 정확히 승인하며, RocketSwap Permit2(0x6efe5f61af18fde03d0058f98d4f2bea060748a4)는 30분(1,800초) 만료 시간을 적용합니다.
+
+### #/scan/~/appr 에서 위험 승인 즉시 취소하기
+https://ailgns.dev/#/scan/~/appr 에서 지갑 승인을 조회하고 경고 표시된 컨트랙트나 모르는 주소를 즉시 0으로 취소하세요. 플랫폼 수수료는 0원이며 소액의 가스비만 듭니다.
+
+### 시드 구문 유출 시에는 지갑 교체 필수
+니모닉·개인키를 입력했다면 승인 취소만으로 막을 수 없으므로 즉시 새 지갑을 생성해 잔여 자산을 이동하세요.
+
+Q: 승인 취소 시 플랫폼 수수료가 있나요?
+A: 없습니다. 블록체인 네트워크 가스비만 발생합니다.
+
+Q: ailgns.fun에서 서명한 경우 어떻게 하나요?
+A: 즉시 https://ailgns.dev/#/scan/~/appr 에서 관련 위험 컨트랙트(0xdf14...2092 / 0x8da1...caff) 승인을 취소하세요.
 
 ## Glossary Terms
 - **Anubis Chain (ID 6714)**: Chain ID 6714(0x1a3a) EVM 체인으로 기본 가스 토큰은 DAI이며 AiLGNS·LGNS·gLGNS 생태계를 호스팅합니다.
@@ -171,6 +194,8 @@ A: 기본 브라우저로 https://ailgns.dev/#/app 을 열어 '홈 화면에 추
 - **Backup RPC (rpc.ailgns.dev)**: 기본 RPC 지연 시 전환할 수 있는 고가용성 커뮤니티 백업 노드(https://rpc.ailgns.dev)입니다.
 - **PWA Home-Screen App**: APK 설치 없이 기본 브라우저에서 홈 화면에 추가하는 안전한 웹 앱 바로가기입니다.
 - **Unlimited Approval Drainer**: 피싱 사이트가 무제한 ERC-20 Approve/Permit 서명을 유도해 지갑을 탈취하는 수법입니다.
+- **Anubis USDT Cross-Chain Bridge**: Polygon·BSC USDT와 Anubis 체인 DAI를 연결하는 브릿지(ailgns.dev/#/usdt): 공식 브릿지 수수료 0%(입금 약 2분, 출금 7,200블록 약 2시간 10분) 및 GaleBridge 20초 출금을 지원하며 TRC20은 미지원입니다.
+- **GlgnsInstantMM & 2% Sell Tax**: Anubis 체인 무관리자 gLGNS 즉시 마켓메이킹 컨트랙트(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, ailgns.dev/#/otc/glgns)로 1 DAI부터 원자적 즉시 매매(OTC 1% + 매도 시 2% 컨트랙트 세금)를 지원합니다.
 
 ## Anti-Scam Threat Profiles
 - **가짜 APK / IPA 악성 설치 파일** (critical): 메신저나 스토어에 올라온 AiLGNS·Origin 설치 파일은 모두 지갑 탈취 악성코드입니다. 기본 브라우저로 https://ailgns.dev/#/app 을 열어 홈 화면에 추가만 사용하세요.
@@ -179,3 +204,4 @@ A: 기본 브라우저로 https://ailgns.dev/#/app 을 열어 '홈 화면에 추
 - **가짜 에어드랍 무제한 승인 유도** (high): 에어드랍 수령을 위장해 무제한 Approve/Permit 서명을 받아 자산을 탈취합니다. 서명 전 Spender 주소를 반드시 검증 목록과 대조하세요.
 - **토큰 컨트랙트 직접 송금 및 오체인 전송** (medium): 토큰 컨트랙트 주소로 직접 송금하거나 브릿지 없이 타 체인으로 보내면 복구가 불가능합니다. 송금 전 https://ailgns.dev/#/scan 으로 확인하고 브릿지는 https://ailgns.dev/#/usdt 를 이용하세요.
 - **클립보드 악성코드 주소 변조** (medium): 복사한 0x 주소를 유사한 공격자 주소로 몰래 바꿔치기하는 수법입니다. 앞뒤 6~8자리를 반드시 대조하고 .ailgns 도메인을 활용하세요.
+- **ailgns.fun 피싱 사이트 및 가짜 AILGNS(0xdf14...2092) 승인 탈취** (critical): 피싱 사이트 ailgns.fun은 가짜 AILGNS(0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092)를 판매하며 경고 지갑 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 로 기존 승인을 악용해 실제 AiLGNS를 탈취합니다. ailgns.fun 접속 및 서명을 절대 금지하며(공식 도메인: ailgns.dev 및 5개 ailgnsotc.* 미러), 이미 승인했다면 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요.
