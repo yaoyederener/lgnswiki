@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://lgnswiki.org/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/glossary/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/glossary/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/glossary/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/glossary/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/glossary/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/glossary/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/glossary/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/glossary/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/glossary/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/glossary/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/glossary/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/glossary/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/glossary/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/glossary/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/glossary/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/glossary/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/glossary/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/glossary/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/glossary/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/glossary/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/glossary/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/glossary/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/glossary/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/glossary/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/security/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/security/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/security/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/security/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/security/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/security/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/security/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/security/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/security/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/security/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/security/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/security/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/security/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/security/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/security/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/security/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/security/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/security/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/security/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/security/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/security/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/security/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/security/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/security/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-lgns-origin-defi/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-lgns-origin-defi/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-lgns-origin-defi/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/wiki/what-is-lgns-origin-defi/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-lgns-origin-defi/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-ailgns-awake-helix/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-ailgns-awake-helix/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/wiki/what-is-ailgns-awake-helix/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-ailgns-awake-helix/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/wiki/what-is-ailgns-awake-helix/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-ailgns-awake-helix/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-ailgns-awake-helix/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-anubis-chain-6714/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-anubis-chain-6714/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/wiki/what-is-anubis-chain-6714/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-anubis-chain-6714/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/wiki/what-is-anubis-chain-6714/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-anubis-chain-6714/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-anubis-chain-6714/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/wiki/how-lgns-sell-tax-and-otc-escrow-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/wiki/how-lgns-sell-tax-and-otc-escrow-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/wiki/what-is-glgns-and-p2p-collateral-lending/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/wiki/what-is-glgns-and-p2p-collateral-lending/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-glgns-and-p2p-collateral-lending/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-turbine-and-dynamic-emissions-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-turbine-and-dynamic-emissions-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/wiki/how-turbine-and-dynamic-emissions-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-turbine-and-dynamic-emissions-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/wiki/how-turbine-and-dynamic-emissions-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-turbine-and-dynamic-emissions-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-turbine-and-dynamic-emissions-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/wiki/how-helix-lp-gauges-and-pol-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-helix-lp-gauges-and-pol-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-helix-lp-gauges-and-pol-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/wiki/how-helix-lp-gauges-and-pol-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-helix-lp-gauges-and-pol-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/wiki/how-helix-lp-gauges-and-pol-work/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-helix-lp-gauges-and-pol-work/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-helix-lp-gauges-and-pol-work/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-ailgns-domain-and-primary-name/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-ailgns-domain-and-primary-name/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/wiki/what-is-ailgns-domain-and-primary-name/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-ailgns-domain-and-primary-name/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/wiki/what-is-ailgns-domain-and-primary-name/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/what-is-ailgns-domain-and-primary-name/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/what-is-ailgns-domain-and-primary-name/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/wiki/how-to-verify-transactions-without-connecting-wallet/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/wiki/how-to-verify-transactions-without-connecting-wallet/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/wiki/how-to-verify-transactions-without-connecting-wallet/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/how-to-verify-transactions-without-connecting-wallet/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/zh/wiki/official-vs-community-domains-and-scam-checklist/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/official-vs-community-domains-and-scam-checklist/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/official-vs-community-domains-and-scam-checklist/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/wiki/official-vs-community-domains-and-scam-checklist/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/official-vs-community-domains-and-scam-checklist/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/wiki/official-vs-community-domains-and-scam-checklist/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/official-vs-community-domains-and-scam-checklist/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/official-vs-community-domains-and-scam-checklist/" />
+  </url>
+</urlset>

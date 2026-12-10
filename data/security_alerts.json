@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "threats": [
+    {
+      "id": "fake-apk",
+      "severity": "critical",
+      "zh": [
+        "假冒 APK / IPA 安装包木马",
+        "群聊、私信或第三方网盘发来的「AiLGNS / Origin 官方安装包」全部是盗号木马。",
+        "官方与 ailgns.dev 均不上架应用商店也不发 APK；手机图标只通过 Safari / Chrome 打开 https://ailgns.dev/#/app 添加到主屏幕。"
+      ],
+      "en": [
+        "Fake APK / IPA Malware Installers",
+        "Any sideloaded APK or app-store listing claiming to be Origin DeFi, AWAKE HELIX, or AiLGNS is malicious.",
+        "Use system browser Safari/Chrome at https://ailgns.dev/#/app -> Add to Home Screen only."
+      ],
+      "ko": [
+        "가짜 APK / IPA 악성 설치 파일",
+        "메신저나 스토어에 올라온 AiLGNS·Origin 설치 파일은 모두 지갑 탈취 악성코드입니다.",
+        "기본 브라우저로 https://ailgns.dev/#/app 을 열어 홈 화면에 추가만 사용하세요."
+      ],
+      "hi": [
+        "फ़ेक APK / IPA मैलवेयर फाइलें",
+        "चैट या ऐप स्टोर पर मिलने वाला कोई भी AiLGNS या Origin APK मैलवेयर है।",
+        "केवल Chrome/Safari में https://ailgns.dev/#/app खोलकर Add to Home Screen करें।"
+      ]
+    },
+    {
+      "id": "dm-support",
+      "severity": "critical",
+      "zh": [
+        "私聊假客服与「无损代拆 LP」骗局",
+        "骗子冒充管理员私聊声称可帮你免 5% POL 拆 LP、解冻订单或双倍空投，索要助记词或引导向个人地址转账。",
+        "真客服绝不主动私聊索要私钥/助记词，也绝不要求向个人钱包转币。问题请仅在 https://ailgns.dev/#/feedback 提交工单。"
+      ],
+      "en": [
+        "Fake DM Support & 'Manual LP Unsplit' Scams",
+        "Scammers impersonate admins in Telegram/DeBox DMs promising to bypass the 5% POL fee or recover funds.",
+        "No legitimate support ever DMs first asking for seed phrases or personal transfers. Use https://ailgns.dev/#/feedback only."
+      ],
+      "ko": [
+        "DM 가짜 고객센터 및 LP 대리 분해 사기",
+        "관리자를 사칭해 5% POL 면제나 복구를 미끼로 시드 구문·송금을 요구합니다.",
+        "공식 지원은 절대 먼저 DM으로 개인키를 요구하지 않습니다. https://ailgns.dev/#/feedback 만 이용하세요."
+      ],
+      "hi": [
+        "फ़ेक DM सपोर्ट और 'मैन्युअल LP अनस्प्लिट' स्कैम",
+        "ठग एडमिन बनकर 5% POL बचाने या फंड रिकवर करने के बहाने सीड फ्रेज़ या ट्रांसफर मांगते हैं।",
+        "सहायता के लिए केवल https://ailgns.dev/#/feedback उपयोग करें।"
+      ]
+    },
+    {
+      "id": "spoof-domains",
+      "severity": "high",
+      "zh": [
+        "搜索引擎广告位高仿域名",
+        "钓鱼团伙购买竞价广告，使用少一个字母或生僻后缀（如 .fun / .top / 仿拼写）伪装 origindefi.io、awakehelix.io 或 ailgns.dev。",
+        "请手动收藏真实域名；ailgns.dev 公开备用域仅有 ailgnsotc.com/.net/.org/.cc/.xyz，其余一律拒点。"
+      ],
+      "en": [
+        "Lookalike Search-Ad Phishing Domains",
+        "Attackers buy search ads with typosquatted domains mimicking origindefi.io, awakehelix.io, or ailgns.dev.",
+        "Bookmark verified URLs directly; ailgns.dev has exactly 5 mirrors (ailgnsotc.com/.net/.org/.cc/.xyz)."
+      ],
+      "ko": [
+        "검색광고 사칭 유사 도메인",
+        "오타 도메인이나 유사 확장자로 검색 최상단 광고를 띄워 지갑 연결을 유도합니다.",
+        "검증된 주소를 즐겨찾기해 직접 접속하세요 (ailgnsotc.com/.net/.org/.cc/.xyz 외 주의)."
+      ],
+      "hi": [
+        "नकली सर्च-एड फ़िशिंग डोमेन",
+        "हमलावर मिलती-जुलती स्पेलिंग वाले डोमेन से सर्च विज्ञापन चलाते हैं।",
+        "सत्यापित URL बुकमार्क करें (ailgns.dev के केवल 5 मिरर: ailgnsotc.com/.net/.org/.cc/.xyz)।"
+      ]
+    },
+    {
+      "id": "unlimited-approve",
+      "severity": "high",
+      "zh": [
+        "假空投诱导恶意无限授权（Approve / Permit）",
+        "不明空投网页诱导连接钱包并签署代币无限授权，签名后攻击者可随时转走钱包内全部 DAI / AiLGNS / LGNS。",
+        "签名前核对钱包弹窗里的 Spender 合约地址是否属于已知白名单；误签后立刻撤销授权并换新钱包。"
+      ],
+      "en": [
+        "Fake Airdrop Unlimited Token Approvals",
+        "Malicious claim pages trigger ERC-20 Approve or Permit signatures granting drainers unlimited spend authority.",
+        "Verify spender addresses against our Contract Registry before signing; revoke immediately if compromised."
+      ],
+      "ko": [
+        "가짜 에어드랍 무제한 승인 유도",
+        "에어드랍 수령을 위장해 무제한 Approve/Permit 서명을 받아 자산을 탈취합니다.",
+        "서명 전 Spender 주소를 반드시 검증 목록과 대조하세요."
+      ],
+      "hi": [
+        "फ़ेक एयरड्रॉप अनलिमिटेड अप्रूवल",
+        "नकली क्लेम पेज अनलिमिटेड Approve/Permit साइन करवाकर वॉलेट खाली कर देते हैं।",
+        "साइन करने से पहले Spender कॉन्ट्रैक्ट वेरिफाई करें।"
+      ]
+    },
+    {
+      "id": "wrong-token-contract",
+      "severity": "medium",
+      "zh": [
+        "直接向代币合约地址转币或跨链转错网",
+        "把代币直接转到代币合约地址（如 0x256e...8cb）或把 Polygon LGNS 直接转往 Anubis 地址会导致资产锁死。",
+        "转账前先核对收款方是否为个人钱包/托管合约，跨链必须走 https://ailgns.dev/#/usdt 官方桥。"
+      ],
+      "en": [
+        "Sending Funds Directly to Token Contracts or Wrong Chains",
+        "Transferring tokens directly to a token contract address (e.g. 0x256e...8cb) or across chains without a bridge permanently locks funds.",
+        "Verify recipient addresses on https://ailgns.dev/#/scan and bridge via https://ailgns.dev/#/usdt ."
+      ],
+      "ko": [
+        "토큰 컨트랙트 직접 송금 및 오체인 전송",
+        "토큰 컨트랙트 주소로 직접 송금하거나 브릿지 없이 타 체인으로 보내면 복구가 불가능합니다.",
+        "송금 전 https://ailgns.dev/#/scan 으로 확인하고 브릿지는 https://ailgns.dev/#/usdt 를 이용하세요."
+      ],
+      "hi": [
+        "टोकन कॉन्ट्रैक्ट या गलत चेन पर सीधा ट्रांसफर",
+        "टोकन कॉन्ट्रैक्ट पते पर सीधे फंड भेजने से टोकन स्थायी रूप से लॉक हो सकते हैं।",
+        "ब्रिज के लिए केवल https://ailgns.dev/#/usdt उपयोग करें।"
+      ]
+    },
+    {
+      "id": "clipboard-hijack",
+      "severity": "medium",
+      "zh": [
+        "剪贴板木马替换 0x 转账地址",
+        "感染恶意软件的设备会在你复制 42 位 0x 地址时偷偷替换为攻击者的近似首尾地址。",
+        "核对完整地址首尾至少 6–8 位，或通过 https://ailgns.dev/#/names 绑定可读 .ailgns 主名字降低抄错风险。"
+      ],
+      "en": [
+        "Clipboard Malware Swapping 0x Addresses",
+        "Infected devices silently replace copied 42-character hex addresses with lookalike attacker wallets.",
+        "Double-check at least 6–8 leading & trailing characters or resolve verified .ailgns names via https://ailgns.dev/#/scan ."
+      ],
+      "ko": [
+        "클립보드 악성코드 주소 변조",
+        "복사한 0x 주소를 유사한 공격자 주소로 몰래 바꿔치기하는 수법입니다.",
+        "앞뒤 6~8자리를 반드시 대조하고 .ailgns 도메인을 활용하세요."
+      ],
+      "hi": [
+        "क्लिपबोर्ड मैलवेयर द्वारा 0x एड्रेस बदलना",
+        "संक्रमित डिवाइस कॉपी किए गए 0x पते को ठग के पते से बदल देते हैं।",
+        "हमेशा आगे-पीछे के 6–8 अक्षर मिलाएं या .ailgns डोमेन उपयोग करें।"
+      ]
+    }
+  ]
+}

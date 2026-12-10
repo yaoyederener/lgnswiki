@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+:root {
+  --wk-bg: #ffffff;
+  --wk-sidebar: #f8fafc;
+  --wk-border: #e2e8f0;
+  --wk-border-strong: #cbd5e1;
+  --wk-ink: #0f172a;
+  --wk-ink-muted: #475569;
+  --wk-ink-subtle: #64748b;
+  --wk-cobalt: #1d4ed8;
+  --wk-cobalt-bg: #eff6ff;
+  --wk-cobalt-border: #bfdbfe;
+  --wk-danger: #dc2626;
+  --wk-danger-bg: #fef2f2;
+  --wk-danger-border: #fecaca;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--wk-bg);
+  color: var(--wk-ink);
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background: var(--wk-bg);
+  color: var(--wk-ink);
+  font-family: var(--font-sans), "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif;
+  line-height: 1.65;
+  margin: 0;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #1d4ed8;
+  color: #ffffff;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono), "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+article p,
+main p {
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--wk-cobalt);
+  outline-offset: 2px;
+}
+
+.wk-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 8px;
+  background: var(--wk-cobalt);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  border: 1px solid var(--wk-cobalt);
+  transition: transform 140ms ease, background-color 150ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .wk-btn-primary:hover {
+    background: #1e40af;
+  }
+}
+
+.wk-btn-primary:active {
+  transform: scale(0.98);
+}
+
+.wk-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 15px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--wk-ink);
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  border: 1px solid var(--wk-border-strong);
+  transition: transform 140ms ease, border-color 150ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .wk-btn-ghost:hover {
+    border-color: var(--wk-cobalt);
+    color: var(--wk-cobalt);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

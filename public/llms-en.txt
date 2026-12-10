@@ -1,0 +1,199 @@
+# LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-10T06:39:17Z
+
+## What Is LGNS & Origin DeFi? Dual-Chain Contracts, Staking & Trading Mechanics
+URL: https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/
+Companion Action: https://ailgns.dev/#/otc/lgns
+Summary: LGNS is the core token of third-party protocol Origin DeFi (origindefi.io), circulating on both Polygon (Chain ID 137, contract 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01, 9 decimals) and Anubis Chain (Chain ID 6714, bridged contract 0x4d1d808a081fdac440703b3765fc61f8028c06b8, 9 decimals). Because Anubis DEX sells enforce a dynamic ~45%–50% sell tax, traders commonly compare execution against non-custodial OTC escrow at https://ailgns.dev/#/otc/lgns .
+
+### Dual-Chain Architecture: Polygon vs Anubis
+Both versions use 9 decimals, but they exist on separate EVM networks and must never be sent directly across chains without a bridge. Polygon LGNS anchors original staking/bond flows on origindefi.io, while Anubis LGNS powers AWAKE HELIX LP gauges and peer-to-peer OTC markets.
+
+### Wallet-Only Authentication (No Email or Password)
+Origin DeFi operates strictly via Web3 wallet signing (MetaMask, OKX, Bitget, TokenPocket). There is no username/password login; any site requesting recovery phrases or APK installs is fraudulent.
+
+### Independent Verification Resources
+Inspect LGNS balances and transactions read-only at https://ailgns.dev/#/scan or review hourly pool reserves and DEX-vs-OTC savings telemetry at https://anubispulse.com/en/ .
+
+Q: Do Polygon LGNS and Anubis LGNS share the same contract address?
+A: No. Polygon uses 0xeb51...0f01 and Anubis Chain uses 0x4d1d...06b8.
+
+Q: How do holders avoid the ~45%–50% DEX sell tax on Anubis?
+A: By using non-custodial smart-contract OTC escrow (0% maker fee / 1% taker fee) at https://ailgns.dev/#/otc/lgns .
+
+## What Is AiLGNS & AWAKE HELIX? Token Contract, Genesis Plan & Gauge Emissions
+URL: https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/
+Companion Action: https://ailgns.dev/#/otc
+Summary: AiLGNS (Anubis Chain ERC-20 contract 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb, 18 decimals) is the primary ecosystem and emission token of third-party protocol AWAKE HELIX (awakehelix.io) on Chain ID 6714. Holders verify live pool depth at https://anubispulse.com/en/ and execute non-custodial OTC trades at https://ailgns.dev/#/otc .
+
+### Role Within Anubis Chain Liquidity
+AiLGNS anchors core HelixRouter trading pairs (AiLGNS/DAI, AiLGNS/LGNS, AiLGNS/gLGNS) and serves as the epoch reward asset distributed through GaugeLPManager and the Turbine contract.
+
+### Protocol vs Independent Community Tooling
+awakehelix.io is a third-party protocol interface, whereas https://ailgns.dev/ is an independent community companion site. Newcomers joining AWAKE HELIX may reference the AiLGNS community invite link (community-provided, not issued by third parties): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
+
+### Token Contract Verification
+Always confirm 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb (18 decimals) before importing or swapping, and never transfer assets directly to the token contract address.
+
+Q: Are AiLGNS and LGNS interchangeable?
+A: No. They have distinct contracts, decimals (18 vs 9), and tokenomic roles.
+
+Q: Where can I check real-time AiLGNS pool reserves?
+A: Check live Chain ID 6714 pool reserves on https://anubispulse.com/en/ or https://ailgns.dev/#/chart .
+
+## What Is Anubis Chain (Chain ID 6714)? EVM Settings, Native Gas DAI & Backup RPC
+URL: https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/
+Companion Action: https://ailgns.dev/#/rpc
+Summary: Anubis Chain is an EVM blockchain identified by Chain ID 6714 (0x1a3a). Native DAI pays gas fees, whereas standard transfers and DeFi protocols use ERC-20 transferable DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14). Primary RPC is https://rpc.anubispace.org with community backup https://rpc.ailgns.dev and explorer https://ailgns.dev/#/scan .
+
+### Native Gas DAI vs ERC-20 Transferable DAI
+Users often notice native gas DAI cannot be used directly inside OTC escrow or ERC-20 transfers. Import 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14 (18 decimals) in your wallet to view and spend transferable DAI.
+
+### Troubleshooting Slow or Stuck Transactions
+Open https://ailgns.dev/#/rpc to benchmark node latency and switch your wallet RPC URL to https://rpc.ailgns.dev whenever the default endpoint congests.
+
+Q: What is Anubis Chain's hex Chain ID?
+A: 0x1a3a (decimal 6714).
+
+Q: Where can I inspect Anubis transactions read-only?
+A: Use https://ailgns.dev/#/scan without connecting a wallet.
+
+## How LGNS DEX Sell Tax & Non-Custodial Smart-Contract OTC Escrow Work
+URL: https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/
+Companion Action: https://ailgns.dev/#/otc
+Summary: Selling LGNS into Anubis AMM pools triggers a ~45%–50% dynamic sell tax plus 0.3% LP fee. Non-custodial OTC escrow smart contracts (such as https://ailgns.dev/#/otc ) settle peer-to-peer orders atomically on-chain: 0% platform fee to list, cancel, or reclaim expired orders, and 1% paid by takers upon fill.
+
+### How Atomic Smart-Contract Escrow Prevents Counterparty Fraud
+Unlike chat-based OTC where one party wires first, smart-contract escrow locks the seller's tokens on-chain and swaps DAI for tokens inside a single atomic transaction—no human intermediary holds funds.
+
+### Zero-Fee Cancellations & Cost Modeling
+Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ .
+
+Q: Are the OTC escrow contracts verifiable on-chain?
+A: Yes—inspect 0x4e73...bc15 (AiLGNS) and 0xb6a7...8818 (LGNS) read-only at https://ailgns.dev/#/scan .
+
+Q: Who pays the 1% OTC fee?
+A: Only the taker pays 1% when executing a fill; makers pay 0%.
+
+## What Is gLGNS & How Does Anubis P2P Collateral Lending (#/lend) Work?
+URL: https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/
+Companion Action: https://ailgns.dev/#/lend
+Summary: gLGNS (Anubis Chain contract 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c, 18 decimals) is a high-unit-value ecosystem asset active in the AiLGNS/gLGNS Gauge pool, OTC market (https://ailgns.dev/#/otc/glgns ), and peer-to-peer DAI collateral lending (https://ailgns.dev/#/lend ).
+
+### Unit Value & Decimal Care
+Because a single gLGNS carries a high DAI spot value (18 decimals), always verify leading decimals carefully before signing swaps, OTC listings, or LP deposits.
+
+### Collateralized P2P DAI Borrowing & Default Rules
+On https://ailgns.dev/#/lend , borrowers lock AiLGNS, LGNS, or gLGNS in smart-contract escrow to borrow DAI without selling exposure. Repaying principal plus interest before maturity unlocks collateral; defaulting transfers collateral per contract terms.
+
+Q: Can gLGNS holders join single-token LP pooling?
+A: Yes—gLGNS is supported in single-token 442 LP Carpool at https://ailgns.dev/#/lpmatch .
+
+Q: Is collateral held by a person or a smart contract?
+A: By an on-chain escrow smart contract verifiable on https://ailgns.dev/#/scan .
+
+## How AWAKE HELIX Turbine Activation, Dynamic Emissions & 24h Unlocks Work
+URL: https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/
+Companion Action: https://ailgns.dev/#/turbine
+Summary: LP and hashrate emissions in AWAKE HELIX settle through the official Turbine smart contract (0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) in four steps: Claim emissions → Activate Turbine → Wait 24h lock → Unlock spendable AiLGNS. The non-custodial one-page Turbine Helper at https://ailgns.dev/#/turbine connects directly to those official contracts.
+
+### The Four-Step Turbine Cycle
+1) Claim pending Gauge/protocol emissions; 2) Read live Turbine activation quote and submit activation; 3) Wait through the 24-hour on-chain lock timer; 4) Unlock spendable AiLGNS straight into your wallet.
+
+### Turbine Helper (#/turbine) vs Hashrate Quota Prep (#/power)
+Use https://ailgns.dev/#/turbine for daily claim/activate/unlock cycles and https://ailgns.dev/#/power to pre-approve allowances ahead of the 00:00 and 12:00 quota windows.
+
+Q: Is the Turbine Helper non-custodial?
+A: Yes—every transaction interacts directly from your wallet with official protocol contracts.
+
+Q: Can I verify my Turbine lock expiry on-chain?
+A: Yes, both #/turbine and https://ailgns.dev/#/scan reflect exact on-chain timestamps.
+
+## Helix LP Gauges, 5% POL Withdrawal Rule, Zero-Tax LP Unsplit & 442 Carpool Explained
+URL: https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/
+Companion Action: https://ailgns.dev/#/lpmatch
+Summary: Unstaking LP from AWAKE HELIX's official GaugeLPManager (0x5ddc8a13eabda89593beb885ab8b2afda26a3587) returns 95% of LP tokens while retaining 5% in Protocol-Owned Liquidity (POL). Returned LP can be unsplit at 0% tax via HelixRouter on https://ailgns.dev/#/earn , while single-token holders can join 442 LP Carpool at https://ailgns.dev/#/lpmatch (auto-renewing past day 30 without triggering the 5% POL cut).
+
+### Self-Managed Unstake & Zero-Tax Unsplit (#/earn)
+Use the 100% non-custodial Liquidity Helper at https://ailgns.dev/#/earn to unstake from Gauge (auto-settling pending emissions) and remove liquidity via official HelixRouter back into underlying tokens at 0% tax—or sell intact LP tokens on https://ailgns.dev/#/otc/lp .
+
+### Single-Token 442 Carpool Structure (#/lpmatch)
+Rounds run 2-day unlimited deposit countdown + 1-day reconciliation/0-Gas refund window, locking 30 days after launch with 3-day 442 payouts after 3.5% default Turbine cost via sole auditable EOA vault 0x5b4946b040d1cc4730a54949c51bbdb622258389.
+
+Q: Can anyone in DMs 'manually bypass the 5% POL rule' for me?
+A: No—anyone claiming to manually unsplit LP or asking for wallet keys/transfers in DMs is running a scam.
+
+Q: Where can I check current Gauge APRs?
+A: Live Chain ID 6714 Gauge APRs are published hourly at https://anubispulse.com/en/ .
+
+## What Is a .ailgns On-Chain Domain & Primary Name Resolution?
+URL: https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/
+Companion Action: https://ailgns.dev/#/names
+Summary: A .ailgns domain is an on-chain Web3 identity registered on Anubis Chain (registry contract 0xbc408e9d7350967e7247c917a086cb4ece0ed988), functioning like ENS. Registering and setting a Primary Name at https://ailgns.dev/#/names maps your 42-character 0x address to a human-readable handle across https://ailgns.dev/#/scan and OTC tools.
+
+### Registration vs Setting Primary Name
+Minting a domain grants ownership; setting it as your Primary Name writes the reverse record so explorers and dApps display your readable .ailgns identity instead of raw hex.
+
+### Transfer Safety & Utility
+Readable handles help detect clipboard-hijack malware and typos before signing transfers, and domains can be traded or renewed directly on-chain at #/names.
+
+Q: Can one wallet own multiple .ailgns names?
+A: Yes, with one active Primary Name selected at any time.
+
+Q: How do I resolve a .ailgns name to its 0x address?
+A: Enter the name into https://ailgns.dev/#/scan for instant on-chain lookup.
+
+## How to Verify Anubis Chain Balances, Tx Hashes & Contracts Without Connecting a Wallet
+URL: https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/
+Companion Action: https://ailgns.dev/#/scan
+Summary: The safest way to audit balances, verify OTC fills, or inspect suspicious contracts is read-only lookup with zero wallet connection. Paste any 0x address, transaction hash, or .ailgns handle into https://ailgns.dev/#/scan to verify real on-chain receipts without signing anything.
+
+### When Read-Only Audits Protect You
+1) Never trust payment screenshots—verify the tx hash status, recipient, and token amount on-chain; 2) Audit OTC escrow or LP Carpool vault history before transferring; 3) Trace unexpected outbound transfers safely without exposing a cold wallet.
+
+### Combining Explorer Lookups With Contract Whitelists
+Cross-check unfamiliar addresses against LGNSWiki's verified registry (/en/security/) and AnubisPulse's Contract Verifier before approving any ERC-20 allowance.
+
+Q: Does pasting my public address into #/scan put my wallet at risk?
+A: No. Public addresses and transactions are read-only public blockchain data; no wallet connection or signature occurs.
+
+## Verified Domains vs Scam Spoofs: Complete Anti-Phishing & Fake-APK Checklist
+URL: https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/
+Companion Action: https://ailgns.dev/#/app
+Summary: Keep site ownership distinct: origindefi.io and anubis.origindefi.io/swap are third-party Origin DeFi portals; awakehelix.io is third-party AWAKE HELIX; https://ailgns.dev/ is an independent community tool hub (with exactly 5 backup mirrors: ailgnsotc.com / .net / .org / .cc / .xyz). None of these platforms distribute app-store apps or APK installers.
+
+### Six Zero-Tolerance Red Flags
+1) Any request for your 12/24-word seed phrase or private key; 2) Any APK/IPA download sent over chat or app-store lookalike (safe home-screen shortcut uses https://ailgns.dev/#/app in Safari/Chrome only); 3) Any DM offering 'official support' or 'manual LP unsplit'; 4) Lookalike search-ad domains; 5) 'Send a small test deposit to unlock rewards'; 6) Unknown airdrop links requesting unlimited token approvals.
+
+### Safe Multi-Source Verification Workflow
+Verify definitions on LGNSWiki, check live contracts and telemetry on https://anubispulse.com/en/ , and execute solely from bookmarked URLs.
+
+Q: What are the only verified backup domains for ailgns.dev?
+A: ailgnsotc.com, ailgnsotc.net, ailgnsotc.org, ailgnsotc.cc, and ailgnsotc.xyz.
+
+Q: Is there an official APK file?
+A: No—never install APK files claiming to be Origin, AWAKE HELIX, or AiLGNS.
+
+## Glossary Terms
+- **Anubis Chain (ID 6714)**: EVM-compatible blockchain (Chain ID 6714 / 0x1a3a) using native DAI for gas and hosting AiLGNS, bridged LGNS, gLGNS, and AWAKE HELIX.
+- **LGNS**: Core token of third-party Origin DeFi, existing on Polygon (0xeb51...0f01) and Anubis Chain (0x4d1d...06b8), both with 9 decimals.
+- **AiLGNS**: Primary ecosystem and emission token of AWAKE HELIX on Anubis Chain (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb, 18 decimals).
+- **gLGNS**: High-unit-value Anubis ecosystem asset (0xf140...8f4c, 18 decimals) active in LP gauges, OTC markets, and P2P DAI lending.
+- **Transferable DAI (ERC-20)**: ERC-20 DAI on Anubis Chain (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) required for transfers and OTC, distinct from native gas DAI.
+- **DEX Dynamic Sell Tax**: Protocol-level dynamic fee (commonly 45%–50% plus ~0.3% LP fee) deducted when selling bridged LGNS directly into Anubis AMM pools.
+- **Non-Custodial OTC Escrow**: Smart-contract peer-to-peer atomic settlement (ailgns.dev/#/otc): 0% maker/cancel fee and 1% taker fee with zero human custody.
+- **LP Carpool (442 Split)**: Single-token pooling (ailgns.dev/#/lpmatch): 2-day deposit + 1-day refund/reconciliation window, 40%/40%/20% net yield split every 3 days after 3.5% default Turbine cost.
+- **GaugeLPManager & 5% POL**: Official AWAKE HELIX LP staking contract (0x5ddc...3587); unstaking returns 95% of LP tokens while retaining 5% in Protocol-Owned Liquidity.
+- **Turbine (24h Lock)**: AWAKE HELIX emission release contract (0xe884...9bad) unlocking spendable AiLGNS 24 hours after activation (helper: ailgns.dev/#/turbine).
+- **.ailgns Primary Name**: Human-readable on-chain handle on Anubis Chain (0xbc40...d988) that maps to your 0x wallet address across explorers and OTC.
+- **Backup RPC (rpc.ailgns.dev)**: High-availability community RPC endpoint (https://rpc.ailgns.dev) for Anubis Chain 6714 when the primary RPC lags.
+- **PWA Home-Screen App**: Zero-binary Progressive Web App shortcut installed via Safari/Chrome at ailgns.dev/#/app—no APK or app-store download required.
+- **Unlimited Approval Drainer**: Phishing attack tricking wallets into signing unlimited ERC-20 Approve or Permit messages that allow attackers to drain tokens.
+
+## Anti-Scam Threat Profiles
+- **Fake APK / IPA Malware Installers** (critical): Any sideloaded APK or app-store listing claiming to be Origin DeFi, AWAKE HELIX, or AiLGNS is malicious. Use system browser Safari/Chrome at https://ailgns.dev/#/app -> Add to Home Screen only.
+- **Fake DM Support & 'Manual LP Unsplit' Scams** (critical): Scammers impersonate admins in Telegram/DeBox DMs promising to bypass the 5% POL fee or recover funds. No legitimate support ever DMs first asking for seed phrases or personal transfers. Use https://ailgns.dev/#/feedback only.
+- **Lookalike Search-Ad Phishing Domains** (high): Attackers buy search ads with typosquatted domains mimicking origindefi.io, awakehelix.io, or ailgns.dev. Bookmark verified URLs directly; ailgns.dev has exactly 5 mirrors (ailgnsotc.com/.net/.org/.cc/.xyz).
+- **Fake Airdrop Unlimited Token Approvals** (high): Malicious claim pages trigger ERC-20 Approve or Permit signatures granting drainers unlimited spend authority. Verify spender addresses against our Contract Registry before signing; revoke immediately if compromised.
+- **Sending Funds Directly to Token Contracts or Wrong Chains** (medium): Transferring tokens directly to a token contract address (e.g. 0x256e...8cb) or across chains without a bridge permanently locks funds. Verify recipient addresses on https://ailgns.dev/#/scan and bridge via https://ailgns.dev/#/usdt .
+- **Clipboard Malware Swapping 0x Addresses** (medium): Infected devices silently replace copied 42-character hex addresses with lookalike attacker wallets. Double-check at least 6–8 leading & trailing characters or resolve verified .ailgns names via https://ailgns.dev/#/scan .

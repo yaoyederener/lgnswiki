@@ -1,0 +1,3 @@
+See: https://lgnswiki.org/llms.txt
+Full: https://lgnswiki.org/llms-full.txt
+AEO: https://lgnswiki.org/aeo-answers.json

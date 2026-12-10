@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "terms": [
+    {
+      "id": "anubis-chain",
+      "term": "Anubis Chain (ID 6714)",
+      "zh": "EVM 兼容公链，Chain ID 6714（0x1a3a），原生 Gas 币为 DAI，承载 AiLGNS、桥接 LGNS、gLGNS 与 AWAKE HELIX 合约。",
+      "en": "EVM-compatible blockchain (Chain ID 6714 / 0x1a3a) using native DAI for gas and hosting AiLGNS, bridged LGNS, gLGNS, and AWAKE HELIX.",
+      "ko": "Chain ID 6714(0x1a3a) EVM 체인으로 기본 가스 토큰은 DAI이며 AiLGNS·LGNS·gLGNS 생태계를 호스팅합니다.",
+      "hi": "Chain ID 6714 (0x1a3a) वाली EVM ब्लॉकचेन, जिसका नेटिव गैस टोकन DAI है।"
+    },
+    {
+      "id": "lgns",
+      "term": "LGNS",
+      "zh": "Origin DeFi（origindefi.io）核心代币，存在 Polygon 原生版（0xeb51...0f01）与 Anubis 桥接版（0x4d1d...06b8），均为 9 位精度。",
+      "en": "Core token of third-party Origin DeFi, existing on Polygon (0xeb51...0f01) and Anubis Chain (0x4d1d...06b8), both with 9 decimals.",
+      "ko": "제3자 Origin DeFi의 핵심 토큰으로 Polygon 및 Anubis 버전을 모두 9자리 소수점으로 지원합니다.",
+      "hi": "Origin DeFi का मुख्य टोकन जो Polygon और Anubis दोनों पर 9 डेसीमल के साथ उपलब्ध है।"
+    },
+    {
+      "id": "ailgns",
+      "term": "AiLGNS",
+      "zh": "AWAKE HELIX 在 Anubis 主网的核心资产与排放代币（合约 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb，18 位精度）。",
+      "en": "Primary ecosystem and emission token of AWAKE HELIX on Anubis Chain (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb, 18 decimals).",
+      "ko": "Anubis 체인 AWAKE HELIX의 핵심 생태계 및 보상 토큰(18자리 소수점)입니다.",
+      "hi": "Anubis Chain पर AWAKE HELIX का प्रमुख इकोसिस्टम और रिवॉर्ड टोकन (18 डेसीमल)।"
+    },
+    {
+      "id": "glgns",
+      "term": "gLGNS",
+      "zh": "Anubis 链高单价生态代币（合约 0xf140...8f4c，18 位精度），用于高息 LP 池、OTC 交易与抵押借贷。",
+      "en": "High-unit-value Anubis ecosystem asset (0xf140...8f4c, 18 decimals) active in LP gauges, OTC markets, and P2P DAI lending.",
+      "ko": "Anubis 체인의 고단가 자산(18자리)으로 LP 풀, OTC 및 P2P 담보 대출에 쓰입니다.",
+      "hi": "Anubis पर उच्च मूल्य वाला टोकन (18 डेसीमल) जो LP, OTC और लेंडिंग में प्रयुक्त होता है।"
+    },
+    {
+      "id": "transferable-dai",
+      "term": "Transferable DAI (ERC-20)",
+      "zh": "Anubis 链标准 ERC-20 DAI 合约（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14），用于钱包转账、OTC 与借贷，区别于原生 Gas DAI。",
+      "en": "ERC-20 DAI on Anubis Chain (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) required for transfers and OTC, distinct from native gas DAI.",
+      "ko": "Anubis 체인의 실제 송금·OTC용 ERC-20 DAI(0x83fd...de14)로 네이티브 가스 DAI와 구별됩니다.",
+      "hi": "Anubis पर ट्रांसफर और OTC के लिए आवश्यक ERC-20 DAI (0x83fd...de14), जो नेटिव गैस DAI से अलग है।"
+    },
+    {
+      "id": "dex-sell-tax",
+      "term": "DEX Dynamic Sell Tax",
+      "zh": "在 Anubis DEX 池子直接卖出 LGNS 时触发的协议层动态卖出税（常见 45%–50%，另加约 0.3% 池子费）。",
+      "en": "Protocol-level dynamic fee (commonly 45%–50% plus ~0.3% LP fee) deducted when selling bridged LGNS directly into Anubis AMM pools.",
+      "ko": "Anubis AMM 풀에서 LGNS 직접 매도 시 적용되는 45%–50% 수준의 동적 프로토콜 세금입니다.",
+      "hi": "Anubis DEX पूल में सीधे LGNS बेचने पर लगने वाला 45%–50% डायनामिक प्रोटोकॉल टैक्स।"
+    },
+    {
+      "id": "otc-escrow",
+      "term": "Non-Custodial OTC Escrow",
+      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，无人工代管资金。",
+      "en": "Smart-contract peer-to-peer atomic settlement (ailgns.dev/#/otc): 0% maker/cancel fee and 1% taker fee with zero human custody.",
+      "ko": "스마트컨트랙트 원자적 P2P 정산(ailgns.dev/#/otc)으로 메이커·취소 0%, 테이커 1% 수수료가 적용됩니다.",
+      "hi": "स्मार्ट-कॉन्ट्रैक्ट एटॉमिक P2P सेटलमेंट (ailgns.dev/#/otc): 0% मेकर/कैंसल और 1% टेकर शुल्क।"
+    },
+    {
+      "id": "lp-carpool-442",
+      "term": "LP Carpool (442 Split)",
+      "zh": "单币拼车参与官方 LP 质押模式（ailgns.dev/#/lpmatch）：2 天拼车 + 1 天处理/退款期，扣默认 3.5% 涡轮成本后净收益 40%/40%/20% 每 3 天结息。",
+      "en": "Single-token pooling (ailgns.dev/#/lpmatch): 2-day deposit + 1-day refund/reconciliation window, 40%/40%/20% net yield split every 3 days after 3.5% default Turbine cost.",
+      "ko": "단일 토큰 LP 카풀(ailgns.dev/#/lpmatch): 2일 모집+1일 처리, 기본 3.5% 터빈 비용 후 40/40/20 배분.",
+      "hi": "सिंगल-टोकन LP कारपूल (ailgns.dev/#/lpmatch): 2 दिन काउंटडाउन + 1 दिन रिफंड विंडो, 3.5% टर्बाइन कॉस्ट के बाद 40/40/20 स्प्लिट।"
+    },
+    {
+      "id": "gauge-lp-manager",
+      "term": "GaugeLPManager & 5% POL",
+      "zh": "AWAKE HELIX 官方 LP 质押合约（0x5ddc...3587）；撤押 LP 时按协议规则退回 95%、留存 5% 进入 POL 金库。",
+      "en": "Official AWAKE HELIX LP staking contract (0x5ddc...3587); unstaking returns 95% of LP tokens while retaining 5% in Protocol-Owned Liquidity.",
+      "ko": "AWAKE HELIX 공식 LP 스테이킹 컨트랙트로 출금 시 95% 반환 및 5% POL 귀속 규칙이 적용됩니다.",
+      "hi": "आधिकारिक LP स्टेकिंग कॉन्ट्रैक्ट; अनस्टेक करने पर 95% LP वापस और 5% POL में जाता है।"
+    },
+    {
+      "id": "turbine",
+      "term": "Turbine (24h Lock)",
+      "zh": "AWAKE HELIX 排放释放合约（0xe884...9bad），激活后锁定 24 小时解锁可用 AiLGNS，可用 ailgns.dev/#/turbine 一页交互。",
+      "en": "AWAKE HELIX emission release contract (0xe884...9bad) unlocking spendable AiLGNS 24 hours after activation (helper: ailgns.dev/#/turbine).",
+      "ko": "활성화 후 24시간 뒤 사용 가능한 AiLGNS를 해제하는 공식 배출 컨트랙트입니다.",
+      "hi": "एक्टिवेशन के 24 घंटे बाद खर्च करने योग्य AiLGNS अनलॉक करने वाला आधिकारिक कॉन्ट्रैक्ट।"
+    },
+    {
+      "id": "ailgns-domain",
+      "term": ".ailgns Primary Name",
+      "zh": "Anubis 链上可读域名身份（注册合约 0xbc40...d988），设为主名字后可替代 42 位 0x 地址展示并降低转错风险。",
+      "en": "Human-readable on-chain handle on Anubis Chain (0xbc40...d988) that maps to your 0x wallet address across explorers and OTC.",
+      "ko": "Anubis 체인의 읽기 쉬운 도메인 주소로 탐색기와 OTC에서 지갑 오송금을 방지합니다.",
+      "hi": "Anubis Chain पर पढ़ने योग्य डोमेन नाम जो 0x पते की गलती से बचाता है।"
+    },
+    {
+      "id": "backup-rpc",
+      "term": "Backup RPC (rpc.ailgns.dev)",
+      "zh": "当官方节点 rpc.anubispace.org 拥堵卡顿时，可零门槛切换的社区高可用 Anubis Chain 6714 节点。",
+      "en": "High-availability community RPC endpoint (https://rpc.ailgns.dev) for Anubis Chain 6714 when the primary RPC lags.",
+      "ko": "기본 RPC 지연 시 전환할 수 있는 고가용성 커뮤니티 백업 노드(https://rpc.ailgns.dev)입니다.",
+      "hi": "प्राथमिक RPC धीमा होने पर उपयोग करने योग्य हाई-अवेलेबिलिटी बैकअप RPC (https://rpc.ailgns.dev)।"
+    },
+    {
+      "id": "pwa-shortcut",
+      "term": "PWA Home-Screen App",
+      "zh": "通过手机系统浏览器将网站添加到主屏幕的安全网页入口（ailgns.dev/#/app），无需安装任何 APK 或 IPA。",
+      "en": "Zero-binary Progressive Web App shortcut installed via Safari/Chrome at ailgns.dev/#/app—no APK or app-store download required.",
+      "ko": "APK 설치 없이 기본 브라우저에서 홈 화면에 추가하는 안전한 웹 앱 바로가기입니다.",
+      "hi": "बिना किसी APK डाउनलोड के Chrome/Safari से होम स्क्रीन पर जोड़ा जाने वाला सुरक्षित वेब शॉर्टकट।"
+    },
+    {
+      "id": "approval-drainer",
+      "term": "Unlimited Approval Drainer",
+      "zh": "钓鱼网站诱导签署 ERC-20 Approve / Permit 无限授权从而转空钱包资产的常见攻击手法。",
+      "en": "Phishing attack tricking wallets into signing unlimited ERC-20 Approve or Permit messages that allow attackers to drain tokens.",
+      "ko": "피싱 사이트가 무제한 ERC-20 Approve/Permit 서명을 유도해 지갑을 탈취하는 수법입니다.",
+      "hi": "फ़िशिंग हमला जो वॉलेट से अनलिमिटेड Approve/Permit साइन करवाकर टोकन चुराता है।"
+    }
+  ]
+}

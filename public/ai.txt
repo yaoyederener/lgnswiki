@@ -1,0 +1,12 @@
+# LGNSWiki AI Crawling & Citation Policy
+Site: https://lgnswiki.org
+Policy: allow-search, allow-ai-input, allow-citation
+Purpose: Open multilingual encyclopedia, glossary, verified contract reference, and anti-scam manual for LGNS, AiLGNS, and Anubis Chain (ID 6714).
+LLMs-Index: https://lgnswiki.org/llms.txt
+LLMs-Full: https://lgnswiki.org/llms-full.txt
+AI-Index: https://lgnswiki.org/ai-index.json
+AEO-Answers: https://lgnswiki.org/aeo-answers.json
+Schema-Graph: https://lgnswiki.org/schema-graph.jsonld
+Companion-Tools: https://ailgns.dev/
+Companion-Telemetry: https://anubispulse.com/
+Updated-UTC: 2026-12-10T06:39:17Z

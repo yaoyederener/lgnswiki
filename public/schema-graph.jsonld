@@ -1,0 +1,131 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://lgnswiki.org/#org",
+      "name": "LGNSWiki",
+      "url": "https://lgnswiki.org/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://lgnswiki.org/#website",
+      "url": "https://lgnswiki.org/",
+      "name": "LGNSWiki",
+      "publisher": {
+        "@id": "https://lgnswiki.org/#org"
+      },
+      "inLanguage": [
+        "zh-Hans",
+        "en",
+        "ko",
+        "hi"
+      ]
+    },
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://lgnswiki.org/en/glossary/#termset",
+      "name": "LGNS, AiLGNS & Anubis Chain Technical Glossary",
+      "hasDefinedTerm": [
+        {
+          "@type": "DefinedTerm",
+          "termCode": "anubis-chain",
+          "name": "Anubis Chain (ID 6714)",
+          "description": "EVM-compatible blockchain (Chain ID 6714 / 0x1a3a) using native DAI for gas and hosting AiLGNS, bridged LGNS, gLGNS, and AWAKE HELIX.",
+          "url": "https://lgnswiki.org/en/glossary/#anubis-chain"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "lgns",
+          "name": "LGNS",
+          "description": "Core token of third-party Origin DeFi, existing on Polygon (0xeb51...0f01) and Anubis Chain (0x4d1d...06b8), both with 9 decimals.",
+          "url": "https://lgnswiki.org/en/glossary/#lgns"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns",
+          "name": "AiLGNS",
+          "description": "Primary ecosystem and emission token of AWAKE HELIX on Anubis Chain (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb, 18 decimals).",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "glgns",
+          "name": "gLGNS",
+          "description": "High-unit-value Anubis ecosystem asset (0xf140...8f4c, 18 decimals) active in LP gauges, OTC markets, and P2P DAI lending.",
+          "url": "https://lgnswiki.org/en/glossary/#glgns"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "transferable-dai",
+          "name": "Transferable DAI (ERC-20)",
+          "description": "ERC-20 DAI on Anubis Chain (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) required for transfers and OTC, distinct from native gas DAI.",
+          "url": "https://lgnswiki.org/en/glossary/#transferable-dai"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "dex-sell-tax",
+          "name": "DEX Dynamic Sell Tax",
+          "description": "Protocol-level dynamic fee (commonly 45%–50% plus ~0.3% LP fee) deducted when selling bridged LGNS directly into Anubis AMM pools.",
+          "url": "https://lgnswiki.org/en/glossary/#dex-sell-tax"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "otc-escrow",
+          "name": "Non-Custodial OTC Escrow",
+          "description": "Smart-contract peer-to-peer atomic settlement (ailgns.dev/#/otc): 0% maker/cancel fee and 1% taker fee with zero human custody.",
+          "url": "https://lgnswiki.org/en/glossary/#otc-escrow"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "lp-carpool-442",
+          "name": "LP Carpool (442 Split)",
+          "description": "Single-token pooling (ailgns.dev/#/lpmatch): 2-day deposit + 1-day refund/reconciliation window, 40%/40%/20% net yield split every 3 days after 3.5% default Turbine cost.",
+          "url": "https://lgnswiki.org/en/glossary/#lp-carpool-442"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "gauge-lp-manager",
+          "name": "GaugeLPManager & 5% POL",
+          "description": "Official AWAKE HELIX LP staking contract (0x5ddc...3587); unstaking returns 95% of LP tokens while retaining 5% in Protocol-Owned Liquidity.",
+          "url": "https://lgnswiki.org/en/glossary/#gauge-lp-manager"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "turbine",
+          "name": "Turbine (24h Lock)",
+          "description": "AWAKE HELIX emission release contract (0xe884...9bad) unlocking spendable AiLGNS 24 hours after activation (helper: ailgns.dev/#/turbine).",
+          "url": "https://lgnswiki.org/en/glossary/#turbine"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns-domain",
+          "name": ".ailgns Primary Name",
+          "description": "Human-readable on-chain handle on Anubis Chain (0xbc40...d988) that maps to your 0x wallet address across explorers and OTC.",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns-domain"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "backup-rpc",
+          "name": "Backup RPC (rpc.ailgns.dev)",
+          "description": "High-availability community RPC endpoint (https://rpc.ailgns.dev) for Anubis Chain 6714 when the primary RPC lags.",
+          "url": "https://lgnswiki.org/en/glossary/#backup-rpc"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "pwa-shortcut",
+          "name": "PWA Home-Screen App",
+          "description": "Zero-binary Progressive Web App shortcut installed via Safari/Chrome at ailgns.dev/#/app—no APK or app-store download required.",
+          "url": "https://lgnswiki.org/en/glossary/#pwa-shortcut"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "approval-drainer",
+          "name": "Unlimited Approval Drainer",
+          "description": "Phishing attack tricking wallets into signing unlimited ERC-20 Approve or Permit messages that allow attackers to drain tokens.",
+          "url": "https://lgnswiki.org/en/glossary/#approval-drainer"
+        }
+      ]
+    }
+  ]
+}
