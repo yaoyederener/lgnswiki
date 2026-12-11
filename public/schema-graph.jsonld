@@ -79,8 +79,8 @@
         {
           "@type": "DefinedTerm",
           "termCode": "lp-carpool-442",
-          "name": "LP Carpool (442 Split)",
-          "description": "Single-token pooling (ailgns.dev/#/lpmatch): 2-day deposit + 1-day refund/reconciliation window, 40%/40%/20% net yield split every 3 days after 3.5% default Turbine cost.",
+          "name": "LP Carpool (541 Split · Upgraded from 442)",
+          "description": "Single-token pooling (ailgns.dev/#/lpmatch): 2-day deposit + 1-day refund/reconciliation window; upgraded on 2026-12-11 from 442 to 541 split—after 3.5% default Turbine cost, net yield splits 50% AiLGNS side (0% platform cut) / 40% LGNS or gLGNS side / 10% platform every 3 days.",
           "url": "https://lgnswiki.org/en/glossary/#lp-carpool-442"
         },
         {
@@ -149,8 +149,8 @@
         {
           "@type": "DefinedTerm",
           "termCode": "hyperliquid-perps",
-          "name": "No-KYC Hyperliquid Perps (#/perps)",
-          "description": "Non-custodial, zero-KYC perpetuals interface at ailgns.dev/#/perps connected directly to Hyperliquid (230+ pairs up to 40x leverage), supporting auto-bridged Anubis DAI/AiLGNS/LGNS deposits and 0-Gas withdrawals (0.3% bridge fee, 0.1% builder fee per side, 1 USDC first-time activation).",
+          "name": "No-KYC Hyperliquid Perps (#/perp)",
+          "description": "Non-custodial, zero-KYC perpetuals interface at ailgns.dev/#/perp connected directly to Hyperliquid (230+ pairs up to 40x leverage), supporting auto-bridged Anubis DAI/AiLGNS/LGNS deposits and 0-Gas withdrawals (0.3% bridge fee, 0.1% builder fee per side, 1 USDC first-time activation).",
           "url": "https://lgnswiki.org/en/glossary/#hyperliquid-perps"
         },
         {
@@ -191,8 +191,8 @@
         {
           "@type": "DefinedTerm",
           "termCode": "perps-liquidation-margin",
-          "name": "No-KYC Perps Liquidation & Builder Fee (#/perps)",
-          "description": "Margin risk mechanics on ailgns.dev/#/perps (direct Hyperliquid execution up to 40x leverage, 10.5 USDC min position, 0.1% per-side Builder fee, 0.3% bridge fee); adverse price swings trigger protocol liquidation at maintenance margin with zero custody by ailgns.dev.",
+          "name": "No-KYC Perps Liquidation & Builder Fee (#/perp)",
+          "description": "Margin risk mechanics on ailgns.dev/#/perp (direct Hyperliquid execution up to 40x leverage, 10.5 USDC min position, 0.1% per-side Builder fee, 0.3% bridge fee); adverse price swings trigger protocol liquidation at maintenance margin with zero custody by ailgns.dev.",
           "url": "https://lgnswiki.org/en/glossary/#perps-liquidation-margin"
         },
         {
@@ -208,6 +208,13 @@
           "name": "Anubis Market Scanner (#/chart)",
           "description": "Read-only Anubis Chain (ID 6714) market scanner at ailgns.dev/#/chart reading archive-node Swap logs directly to show multi-timeframe K-lines, Top-20 holder distribution, sell-tax alerts, and automatic counterfeit-token filtering.",
           "url": "https://lgnswiki.org/en/glossary/#anubis-chart-market-scanner"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "hyperliquid-agent-key",
+          "name": "Hyperliquid Agent Key (approveAgent)",
+          "description": "Zero-gas EIP-712 ephemeral trading authorization used on ailgns.dev/#/perp; strictly restricted at protocol level to order placement and cancellation—never capable of withdrawing USDC.",
+          "url": "https://lgnswiki.org/en/glossary/#hyperliquid-agent-key"
         }
       ]
     }

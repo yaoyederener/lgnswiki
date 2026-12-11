@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-perps-agent-withdraw-phishing",
+      "severity": "critical",
+      "zh": [
+        "高仿永续合约站点诱导签署「withdraw3 / usdSend 盗币签名」与 Arbitrum 小额充值卡单骗局",
+        "钓鱼站仿冒 Hyperliquid 或 #/perp 界面，将弹窗签名伪装为「开启免密交易（approveAgent）」，实则诱导用户签署 usdSend / withdraw3 将保证金转给黑客地址；另有骗子针对误向 Arbitrum Bridge2（< 5 USDC）转币未入账的用户私聊索要费用「代解冻」。",
+        "核实防线：正版免密签名仅含 approveAgent（及净值 >=100 USDC 时的 0.1% approveBuilderFee），绝不出现 usdSend / 收款钱包地址；Arbitrum 官方桥 0x2df1c51e09aecf9cacb7bc98cb1742757f163df7 硬门槛 >= 5 USDC，仅认准 https://ailgns.dev/#/perp 。"
+      ],
+      "en": [
+        "Spoof Perps Sites Tricking Users into Signing 'usdSend / withdraw3' Drains",
+        "Phishing portals impersonating Hyperliquid or #/perp disguise malicious EIP-712 usdSend or withdraw3 transfers as 'gasless trading setup' (approveAgent), or DM users whose <5 USDC Arbitrum Bridge2 deposits failed to credit.",
+        "Verified defense: Genuine gasless setup on https://ailgns.dev/#/perp only requests approveAgent (and optional 0.1% approveBuilderFee when equity >= 100 USDC), never a recipient wallet transfer; official Bridge2 (0x2df1c51e09aecf9cacb7bc98cb1742757f163df7) strictly requires >= 5 USDC."
+      ],
+      "ko": [
+        "가짜 무기한 선물 사이트의 'usdSend·withdraw3' 탈취 서명 유도 피싱",
+        "Hyperliquid 또는 #/perp 를 사칭한 피싱 사이트가 EIP-712 출금·이체(usdSend/withdraw3) 서명을 '무가스 거래 승인(approveAgent)'으로 위장하거나 5 USDC 미만 Arbitrum 입금 누락 피해자에게 DM으로 수수료를 요구합니다.",
+        "검증된 대응: 공식 https://ailgns.dev/#/perp 는 approveAgent(및 순자산 100 USDC 이상 시 0.1% approveBuilderFee)만 요청하며 수신 지갑 송금을 요구하지 않습니다. Arbitrum Bridge2(0x2df1...3df7) 최소 입금은 >= 5 USDC입니다."
+      ],
+      "hi": [
+        "नकली पर्पेचुअल साइटों द्वारा 'usdSend / withdraw3' सिग्नेचर फिशिंग",
+        "Hyperliquid या #/perp की नकल करने वाली फिशिंग साइटें EIP-712 फंड ट्रांसफर (usdSend/withdraw3) को 'गैसलेस ट्रेडिंग सेटअप (approveAgent)' बताकर साइन करवाती हैं, या <5 USDC Arbitrum जमा अटकने पर DM में शुल्क मांगती हैं।",
+        "सत्यापित बचाव: असली https://ailgns.dev/#/perp केवल approveAgent (और >=100 USDC इक्विटी पर 0.1% approveBuilderFee) मांगता है, कभी प्राप्तकर्ता पता ट्रांसफर नहीं। Bridge2 (0x2df1...3df7) पर न्यूनतम >= 5 USDC अनिवार्य है।"
+      ]
+    },
+    {
       "id": "malicious-eip7702-sweeper",
       "severity": "critical",
       "zh": [

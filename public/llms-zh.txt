@@ -1,5 +1,34 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-11T01:18:33Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-11T07:19:14Z
+
+## 无 KYC 永续合约强平价格计算、Builder 费率与 Anubis 链直充提现机制百科
+URL: https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
+Companion Action: https://ailgns.dev/#/perp
+Summary: 社区工具站 ailgns.dev/#/perp 提供非托管、免 KYC 的 Hyperliquid 主网永续合约前端（支持 BTC、ETH、SOL、HYPE、PAXG 等 230+ 币种最高 40 倍杠杆，最低开仓名义价值 10.5 USDC）。开仓强平估算按维持保证金率 MMR = max(0.5%, 1 / (2 × 币种最大杠杆)) 计算：做多参考强平价 = 开仓价 × (1 - 1/杠杆 + MMR)，做空参考强平价 = 开仓价 × (1 + 1/杠杆 - MMR)。用户可直接用 Anubis 链 DAI（>=15）、AiLGNS 或 LGNS 经 OTC 零卖税自动扫单、GaleBridge 与 Relay 跨链直充（0.3% 服务费），并支持 0 Gas 提现回 Anubis DAI（>=10.5 USDC）。独立开放百科 lgnswiki.org 负责机制与防骗科普，实时链上指标由 anubispulse.com 发布，执行终端位于 ailgns.dev。
+
+### 一、强平价格计算公式与维持保证金率（MMR）推演
+在 https://ailgns.dev/#/perp 下单面板中，开仓名义价值 = 投入保证金 × 杠杆倍数（须 >= 10.5 USDC，满足 Hyperliquid 协议最低 10 USDC 门槛）。系统显示的参考强平价按币种最大允许杠杆（maxLev）计算维持保证金率 MMR = max(0.005, 0.5 / max(2, maxLev))（即 1 / (2 × maxLev) 且不低于 0.5%）：做多参考强平价为 refPx × (1 - 1 / 杠杆 + MMR)，做空参考强平价为 refPx × (1 + 1 / 杠杆 - MMR)。举例说明：若某币种最高支持 40 倍杠杆，则其 MMR = 1 / 80 = 1.25%；当用户以 $50,000 价格开立 10 倍多单（保证金 100 USDC、名义价值 1,000 USDC）时，参考强平价约为 50,000 × (1 - 0.10 + 0.0125) = $45,625（下跌约 8.75% 触发强平）。实际强平还受资金费率（Funding Rate）、全仓（Cross）模式下多仓位共用净值波动以及下单手续费影响，最终清算一律以 Hyperliquid 链上撮合引擎为准。
+
+### 二、费率结构、1 USDC 开户费与免密交易密钥安全
+永续合约页面费用完全透明且无隐藏托管抽成：1）首次开户激活：未在 Hyperliquid 发生过充值的地址首次入账时，Hyperliquid 协议固定扣除 1 USDC 账户激活费；2）交易手续费：Hyperliquid 基础吃单费参考约 0.045%，当账户净值达到 >= 100 USDC 时，页面会请求签署单边 0.1% Builder 费率授权（双边开平合计 0.2%，Builder 地址 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6）；3）跨链服务费：经本站集成的跨链充提路径统一包含 0.3% 平台服务费。签署「开启免密交易」时，钱包仅执行 0 Gas EIP-712 approveAgent 签名生成本地临时交易代理密钥（只能下单、撤单、平仓与设置止盈止损，协议层面不具备提现或划转主账户 USDC 的权限），资金始终保存在用户自己的 Hyperliquid 链上账户中。
+
+### 三、Anubis 链 DAI / AiLGNS / LGNS 自动直充与 0 Gas 提现路线
+无需手动准备 Arbitrum ETH 或切换多链钱包，#/perp 提供三条入金与三条出金路线：入金方面，1）「Anubis 链直充（默认）」支持用 DAI（最低 15 DAI，自动保留 0.05 DAI 作 Gas）经 GaleBridge 合约（0xd1a5c8492ed1773ca0f1a97abad71afb122a750a）转 Relay 约 30–45 秒直入合约账户；若持有 AiLGNS 或 LGNS，系统先调用 OTC 批量扫单合约（0x4e730be6d46be71223ded5a32dc45799f6d4bc15 / 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818）按最优买单 0 卖税换成 DAI（1% OTC 费，避开 DEX 高卖税），再自动过桥（异常自动退回同地址 Polygon/BSC 钱包）；2）「多链一键充」支持 BSC USDT、Polygon USDT、Arbitrum USDC、Base USDC（最低 5）及 Polygon LGNS（最低 25）约 10–30 秒直充；3）「Arbitrum 官方 0 费桥」直连 0x2df1c51e09aecf9cacb7bc98cb1742757f163df7（硬性门槛 >= 5 USDC，低于 5 USDC 协议不入账）。出金方面，全部免 Gas 签名：提回 Anubis DAI 最低 10.5 USDC（25–45 秒，含 0.3% 服务费）、秒提 BSC/Polygon USDT 最低 2 USDC（约 5 秒，含 0.3%）、Arbitrum 官方直提 USDC 最低 2 USDC（固定收 1 USDC 官方跨链费，约 3–4 分钟）。
+
+### 四、高杠杆风险与只读链上核验规范
+高倍杠杆永续合约在剧烈插针行情下可能在数秒内损失全部逐仓或全仓保证金，请务必配合止盈止损（TP/SL）与合理仓位控制，受限司法辖区用户请勿使用。进行 Anubis 链上直充后，请勿相信任何私聊「人工补单/加速到账」客服；任何 Anubis 侧 OTC 成交与 GaleBridge 发出哈希均应直接粘贴至 https://ailgns.dev/#/scan 只读核验，跨链全网与协议参数亦可在 https://anubispulse.com/zh/ 交叉对比。
+
+Q: 为什么在 #/perp 用 10 USDC 开 1 倍多单会提示不能低于 10.5 USDC？
+A: Hyperliquid 底层撮合协议硬性要求单笔开仓名义价值（保证金 × 杠杆）不得低于 10 USDC；为避免因市价盘口滑点导致下单被拒，前端校验门槛设为 10.5 USDC。
+
+Q: 签署「免密交易（approveAgent）」后，网站能不能把我的 USDC 提走？
+A: 不能。Hyperliquid 的 Agent Key 在协议层面仅获准发送下单、改价与撤单指令，不具备发起提现（withdraw3）或内部转账（usdSend）的签名权限，主账户资产控制权始终归你主钱包私钥。
+
+Q: 用 Arbitrum 官方桥充了 4.5 USDC 为什么没有到账？
+A: Hyperliquid Arbitrum 官方 Bridge2 合约（0x2df1c51e09aecf9cacb7bc98cb1742757f163df7）强制规定单笔充值必须 >= 5 USDC，低于 5 USDC 的转账不会被协议计入合约账户余额。
+
+Q: 为什么用 Anubis 链 LGNS 直充永续合约比在 DEX 卖出更划算？
+A: Anubis 链 LGNS 在 DEX 直接卖出通常触发约 45%–50% 动态协议卖税；#/perp 内置的 Anubis 直充路径会先自动走 OTC 扫单合约以 1% 费率零卖税换成 DAI，再自动过桥进入合约账户。
 
 ## Anubis RPC 节点排障、EIP-7702 智能账户与抢算力（PowerLedger）机制百科
 URL: https://lgnswiki.org/zh/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/
@@ -59,10 +88,10 @@ A: 不能立刻更换。一个持币/LP 的主钱包同一时间只能为 1 个�
 ## LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科
 URL: https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/
 Companion Action: https://ailgns.dev/#/lpmatch
-Summary: 单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期），参与资金须为钱包内可转账的活期代币；客观风险包括协议市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存。veAiLGNS 一次锁仓后可在每个投票周期持续参与投票分配排放权重；创世域名与普通 .ailgns 域名则在编号标识与社区分红权益上存在明确区分。
+Summary: 单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期）；自 2026-12-11 起分账比例重磅让利升级为「541 分账」（扣默认 3.5% 涡轮成本后：AiLGNS 端享 50% 零平台抽成 · 对手单币端 40% · 平台 10%）。客观风险包括市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存；veAiLGNS 一次锁仓可在每个周期持续投票。
 
 ### 一、单边 LP 拼车的客观风险与托管机制
-理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（如 2026-12-10 链上快照：LGNS 池 442 预估约 53.5%、gLGNS 池约 183.9%，均随 TVL 实时浮动）。
+理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-11 链上快照，旧 442 口径下 LGNS 池预估约 53.5%、gLGNS 池约 183.9%，541 最新按币种测算请以页面实时为准）。
 
 ### 二、客户最高频 5 个规则疑问逐条核实
 ① 要不要手填 30 天或 60 天？不用，系统统一为发车后最少锁定 30 天，到期不撤自动续期继续生息（不触发 5% 留存）；② 需不需要提前注册 .ailgns 域名？不需要，任意 Anubis 链钱包直接可参与；③ 必须用领出来的活期币吗？是的，需要钱包内可自由转账的 LGNS、gLGNS 或 AiLGNS 现货代币（已锁仓状态无法转出），注意顶部选币卡与进度区标注的「全池已拼」代表全站汇总规模，个人记录请下滑到「我的份额」查看（支持「链上同步我的转账」一键核验补录）；④ 拼车中和发车后撤回区别？发车前（含 2 天倒计时与 1 天处理期）随时可 0 Gas 申请免费退回原钱包，打款核验前还能一键「撤销退款，恢复拼车」（最多支持 5 次切换，并配双向链上对账防重退）；发车上池后须满 30 天方可排队撤出；⑤ 分红何时领、用不用自己涡轮？发车后每 3 天统一收割结算已解锁的 AiLGNS，直接 0 Gas 签名领取到钱包，无需个人再跑涡轮。 此外，自 2026-12-10 起新增两项资金安全保护：① 发车前（含 2 天拼车期与 1 天处理期）申请退款后，在专户打款前可随时点击「撤销退款，恢复拼车」（0 Gas 签名），系统执行链上双向流水与防重账本对账后再恢复队列；② 上线「被盗钱包防盗黑名单 + EIP-7702 恶意扫币合约实时拦截」，经工单核实助记词泄露或被植入恶意 7702 扫币合约的钱包，系统立即禁止自动原路退款、领分红或自助撤出，确保失主资金安全留在官方专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）待人工核验处置。
@@ -205,22 +234,22 @@ A: 不会。https://ailgns.dev/#/turbine 仅作为直连官方 Turbine 合约的
 Q: 涡轮激活后多久可以解锁？
 A: 按官方合约锁定时间（通常 24 小时）到期后即可一键解锁到钱包。
 
-## Helix LP Gauge 质押、5% POL 撤池规则、0 税拆原币与 442 单币拼车百科
+## Helix LP Gauge 质押、5% POL 撤池规则、0 税拆原币与 541 单币拼车百科
 URL: https://lgnswiki.org/zh/wiki/how-helix-lp-gauges-and-pol-work/
 Companion Action: https://ailgns.dev/#/lpmatch
-Summary: 在 AWAKE HELIX 官方 GaugeLPManager 合约（0x5ddc8a13eabda89593beb885ab8b2afda26a3587）中撤出质押 LP 时，协议按规则退回 95% LP 凭证、留存 5% 进入 POL 金库；拿回钱包的 LP 凭证可通过 https://ailgns.dev/#/earn 直连官方 HelixRouter 零税拆回两种原币。手里只有单币的用户则可在 https://ailgns.dev/#/lpmatch 参与 442 单币拼车（满 30 天不撤原地续期免扣 5% POL）。
+Summary: 在 AWAKE HELIX 官方 GaugeLPManager 合约（0x5ddc8a13eabda89593beb885ab8b2afda26a3587）中撤出质押 LP 时，协议按规则退回 95% LP 凭证、留存 5% 进入 POL 金库；拿回钱包的 LP 凭证可通过 https://ailgns.dev/#/earn 直连官方 HelixRouter 零税拆回两种原币。手里只有单币的用户则可在 https://ailgns.dev/#/lpmatch 参与 541 单币拼车（2026-12-11 由原 442 让利升级，AiLGNS 端 50% 零抽成 · 对手单币端 40% · 平台 10%，满 30 天不撤原地续期免扣 5% POL）。
 
 ### 自助撤押与 0 税拆原币（#/earn）
 在非托管流动性助手 https://ailgns.dev/#/earn 中：第 1 步从官方 Gauge 撤押（同步结清未领排放），第 2 步点击「一键 0 税拆回」直连官方 HelixRouter 将 LP 凭证无损拆回两种原币，或者直接把 LP 凭证挂至 https://ailgns.dev/#/otc/lp 场外整张出售。
 
-### 单币拼车（#/lpmatch）3 天一期与 442 规则
-每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL），扣默认 3.5% 涡轮成本后净收益按 40% / 40% / 20% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。
+### 单币拼车（#/lpmatch）3 天一期与 541 让利规则
+每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL）；自 2026-12-11 起由原 442 升级为 541 分账（平台抽成减半至 10% 并全额让利给 AiLGNS 端），扣默认 3.5% 涡轮成本后净收益按 AiLGNS 端 50% / 对手单币端 40% / 平台 10% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。
 
 Q: 有人私聊说能帮我「无损代拆 LP」可信吗？
 A: 100% 是骗子。拆 LP 只需在 https://ailgns.dev/#/earn 用自己钱包直连官方 HelixRouter 合约，绝不把私钥或 LP 转给陌生人。
 
 Q: 在哪里能看到两个 LP 池实时年化？
-A: 独立数据站 https://anubispulse.com/zh/ 每小时直连 Anubis RPC 公示最新 Gauge 年化与 442 推演工具。
+A: 独立数据站 https://anubispulse.com/zh/ 每小时直连 Anubis RPC 公示最新 Gauge 年化与净收益推演工具。
 
 ## .ailgns 链上域名与主名字解析（Primary Name）百科教程
 URL: https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/
@@ -327,7 +356,7 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Transferable DAI (ERC-20)**: Anubis 链标准 ERC-20 DAI 合约（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14），用于钱包转账、OTC 与借贷，区别于原生 Gas DAI。
 - **DEX Dynamic Sell Tax**: 在 Anubis DEX 池子直接卖出 LGNS 时触发的协议层动态卖出税（常见 45%–50%，另加约 0.3% 池子费）。
 - **Non-Custodial OTC Escrow**: 链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，无人工代管资金。
-- **LP Carpool (442 Split)**: 单币拼车参与官方 LP 质押模式（ailgns.dev/#/lpmatch）：2 天拼车 + 1 天处理/退款期，扣默认 3.5% 涡轮成本后净收益 40%/40%/20% 每 3 天结息。
+- **LP Carpool (541 Split · Upgraded from 442)**: 单币拼车参与官方 LP 质押模式（ailgns.dev/#/lpmatch）：2 天拼车 + 1 天处理/退款期；2026-12-11 起由原 442 升级为 541 分账，扣默认 3.5% 涡轮成本后净收益按 AiLGNS 端 50%（0 抽成）· 对手单币端 40% · 平台 10% 每 3 天结息。
 - **GaugeLPManager & 5% POL**: AWAKE HELIX 官方 LP 质押合约（0x5ddc...3587）；撤押 LP 时按协议规则退回 95%、留存 5% 进入 POL 金库。
 - **Turbine (24h Lock)**: AWAKE HELIX 排放释放合约（0xe884...9bad），激活后锁定 24 小时解锁可用 AiLGNS，可用 ailgns.dev/#/turbine 一页交互。
 - **.ailgns Primary Name**: Anubis 链上可读域名身份（注册合约 0xbc40...d988），设为主名字后可替代 42 位 0x 地址展示并降低转错风险。
@@ -337,17 +366,19 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Anubis USDT Cross-Chain Bridge**: 连接 Polygon / BSC USDT 与 Anubis 链 DAI 的跨链通道（ailgns.dev/#/usdt）：官方桥 0 平台费（进链约 2 分钟、出链等 7,200 区块约 2 小时 10 分钟），另有第三方 GaleBridge 秒到通道约 20 秒出链，不支持波场 TRC20。
 - **GlgnsInstantMM & 2% Sell Tax**: 部署于 Anubis 链的无管理员 gLGNS 即时做市合约（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，ailgns.dev/#/otc/glgns），支持 1 DAI 起原子秒买秒卖（1% OTC 手续费），卖出时另需计入 gLGNS 合约 2% 卖出币税。
 - **GaleBridge Instant Exit**: 第三方快速出链桥（galebridge.net，集成于 ailgns.dev/#/usdt 第二通道）：支持从 Anubis 链单笔 10–50,000 DAI/USDT 约 20 秒转出至 Polygon 或 BSC，GaleBridge 收费约 0.3%–0.4% + 0.1，社区前端另收 0.05% 路由费。
-- **No-KYC Hyperliquid Perps (#/perps)**: 集成于 ailgns.dev/#/perps 的非托管免 KYC 永续合约入口：直连 Hyperliquid 协议 230+ 币种最高 40 倍杠杆，支持 Anubis DAI/AiLGNS/LGNS 自动过桥充提（0.3% 跨链服务费，单边 0.1% Builder 费，首次开户扣 1 USDC 激活费）。
+- **No-KYC Hyperliquid Perps (#/perp)**: 集成于 ailgns.dev/#/perp 的非托管免 KYC 永续合约入口：直连 Hyperliquid 协议 230+ 币种最高 40 倍杠杆，支持 Anubis DAI/AiLGNS/LGNS 自动过桥充提（0.3% 跨链服务费，单边 0.1% Builder 费，首次开户扣 1 USDC 激活费）。
 - **veAiLGNS Voting (锁仓投票)**: 将 AiLGNS 锁仓生成的治理投票凭证，在锁仓有效期内可在每个 Epoch 重复投票，为 AiLGNS/LGNS、AiLGNS/gLGNS 等流动性池分配下一周期 DAO 排放权重，投票记录可在 https://ailgns.dev/#/scan 链上查验。
 - **Genesis vs Standard .ailgns Domain (创世与普通域名)**: 普通 .ailgns 域名用于 Anubis 链可读身份与转账防错（5 位以上英数或 3 字以上中文 5 DAI/年）；创世域名（Genesis #编号）为早期限量铸造批次，额外对应社区签到分红与特定活动资格（被盗报失名单内的域名不再享有创世权益）。
 - **Oracle Reward Domain Burn**: 每日预言家（#/oracle）领奖链上核验机制：每日前三（20 DAI）须在 3 天内将 1 枚创世域名转入黑洞地址 0x000…dEaD 永久销毁；神算子大奖须销毁开奖后新注册的价值 >= 奖金 30% 的 .ailgns 域名。
 - **Cross-Wallet Guarantor Binding**: 创世域名分红（#/bonus）跨钱包作保机制：由持有 >=1 AiLGNS 或 >=10,000 LGNS/LP 的主钱包免费签名绑定持创世域名的小号钱包，改绑须等待 7 天冷却期，资产不发生转移。
 - **Ondo RWA US Stock Tokens (#/stocks)**: Anubis 链上 15 只 Ondo 映射美股代币（如 NVDAon、TSLAon、AAPLon 等），可通过 ailgns.dev/#/stocks 聚合路由闪兑（0.3% 路由费）；属链上价格映射资产，非券商股票账户，不享有股息分红或股东投票权。
-- **No-KYC Perps Liquidation & Builder Fee (#/perps)**: ailgns.dev/#/perps 直连 Hyperliquid 永续合约（最高 40 倍杠杆、10.5 USDC 起开仓、0.1% 单边 Builder 费与 0.3% 跨链服务费）；全仓/逐仓保证金率触及协议维持阈值时由 Hyperliquid 自动强平，ailgns.dev 不托管资金。
+- **No-KYC Perps Liquidation & Builder Fee (#/perp)**: ailgns.dev/#/perp 直连 Hyperliquid 永续合约（最高 40 倍杠杆、10.5 USDC 起开仓、0.1% 单边 Builder 费与 0.3% 跨链服务费）；全仓/逐仓保证金率触及协议维持阈值时由 Hyperliquid 自动强平，ailgns.dev 不托管资金。
 - **EIP-7702 Sweeper Delegation & Wallet Freeze**: 恶意 EIP-7702 委托扫币合约（如 0xdd849b61783dec0c669c4448b5ae23546f7763c3）可在数秒内自动转走受害地址新收到的 Gas 与代币；LP 拼车（#/lpmatch）已于 2026-12-10 上线实时 7702 恶意合约拦截与被盗钱包退款冻结保护。
 - **Anubis Market Scanner (#/chart)**: 专注于 Anubis 公链（Chain 6714）的只读行情看盘工具（ailgns.dev/#/chart）：直连归档节点与全链 Swap 日志，展示多周期 K 线、持币 Top 20 筹码分布、合约卖税提醒并自动过滤同名仿冒假盘。
+- **Hyperliquid Agent Key (approveAgent)**: ailgns.dev/#/perp 使用的 0 Gas EIP-712 临时交易授权签名，仅允许发送下单、改价、平仓指令，协议层面不可执行提现或资金划转。
 
 ## Anti-Scam Threat Profiles
+- **高仿永续合约站点诱导签署「withdraw3 / usdSend 盗币签名」与 Arbitrum 小额充值卡单骗局** (critical): 钓鱼站仿冒 Hyperliquid 或 #/perp 界面，将弹窗签名伪装为「开启免密交易（approveAgent）」，实则诱导用户签署 usdSend / withdraw3 将保证金转给黑客地址；另有骗子针对误向 Arbitrum Bridge2（< 5 USDC）转币未入账的用户私聊索要费用「代解冻」。 核实防线：正版免密签名仅含 approveAgent（及净值 >=100 USDC 时的 0.1% approveBuilderFee），绝不出现 usdSend / 收款钱包地址；Arbitrum 官方桥 0x2df1c51e09aecf9cacb7bc98cb1742757f163df7 硬门槛 >= 5 USDC，仅认准 https://ailgns.dev/#/perp 。
 - **恶意 EIP-7702 自动扫币合约与「充 Gas 取消授权」二次损失陷阱** (critical): 黑客利用泄露私钥或钓鱼签名给普通 EOA 钱包植入恶意 EIP-7702 委托合约（例如已核实的 0xdd849b61783dec0c669c4448b5ae23546f7763c3，曾在 12 秒内盗走 25,000 LGNS），任何后续充入钱包的 DAI Gas 或空投/退款会被秒级转空。 核实防线：发现钱包被盗或触发 7702 扫币后，严禁再往该钱包充入 DAI 或任何代币；若您在 LP 拼车（#/lpmatch）尚有未结份额，请立即到 https://ailgns.dev/#/feedback 提交工单触发「被盗钱包防盗黑名单」冻结自动原路退款，防止黑客套走资金，并将未受损资产转移至全新助记词钱包。
 - **假冒「LP 拼车官方专户」私聊收款与非拼车误转账风险** (critical): 骗子通过群私聊发送个人 0x 地址冒充「新期 LP 拼车撮合专户」，或诱导客户把普通 OTC/域名款项误转入撮合地址。 核实防线：为防止误转，官方撮合专户已从全站页脚移除；唯一真实撮合 EOA 地址 0x5b4946b040d1cc4730a54949c51bbdb622258389（官方撮合地址.ailgns）仅在 https://ailgns.dev/#/lpmatch 与 https://ailgns.dev/#/scan 公示核验，任何私聊发来的收款地址一律为诈骗。
 - **冒充预言家领奖客服与假冒创世分红「作保解冻」骗局** (high): 部分骗子盯上每日预言家开奖榜或群内询问「创世域名分红作保弄错了」的用户，私聊声称可代为销毁域名、代领 20 DAI 或通过第三方网页「即时重置 7 天作保冷却期」，索要助记词或引导向个人地址转账。 核实事实：所有预言家与创世分红领奖均在 https://ailgns.dev 自助提交（<=20 DAI 填 DeBox 二群昵称后自动秒过）；跨钱包作保仅为 0 Gas 免费签名（换绑固定冷却 7 天，任何私聊无法跳过），绝不收费也绝不会让用户把币或域名转给陌生人。

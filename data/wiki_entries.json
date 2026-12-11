@@ -2,6 +2,215 @@
   "version": 1,
   "entries": [
     {
+      "slug": "no-kyc-perps-liquidation-math-and-anubis-bridge",
+      "section": "trading",
+      "updated": "2026-12-11",
+      "infobox": [
+        [
+          "Execution Layer",
+          "Hyperliquid Mainnet (Non-Custodial · Zero KYC)"
+        ],
+        [
+          "Supported Markets",
+          "230+ Pairs (BTC/ETH/SOL/HYPE/PAXG) · Up to 40x"
+        ],
+        [
+          "Min Order Notional",
+          "10.5 USDC (Margin × Leverage >= 10.5 USDC)"
+        ],
+        [
+          "MMR Formula",
+          "max(0.5%, 1 / (2 × MaxLeverage))"
+        ],
+        [
+          "Fees",
+          "0.045% Base Taker + 0.1% Builder (Equity >= 100 USDC)"
+        ],
+        [
+          "Anubis Auto-Bridge",
+          "DAI (>=15) / AiLGNS / LGNS · 0.3% Service Fee"
+        ],
+        [
+          "Official Arb Bridge2",
+          "0x2df1c51e09aecf9cacb7bc98cb1742757f163df7 (>= 5 USDC)"
+        ]
+      ],
+      "keywords": [
+        "无 KYC 永续合约强平计算",
+        "Hyperliquid 维持保证金率 强平价公式",
+        "Anubis 链 DAI AiLGNS LGNS 直充永续合约",
+        "ailgns.dev/#/perp 免密交易 approveAgent",
+        "No-KYC perpetual futures liquidation formula",
+        "Hyperliquid maintenance margin rate calculation",
+        "Anubis DAI AiLGNS auto bridge to Hyperliquid",
+        "무KYC 무기한 선물 청산가 계산 공식",
+        "बिना KYC पर्पेचुअल लिक्विडेशन गणना और Anubis ब्रिज"
+      ],
+      "action_url": "https://ailgns.dev/#/perp",
+      "locales": {
+        "zh": {
+          "title": "无 KYC 永续合约强平价格计算、Builder 费率与 Anubis 链直充提现机制百科",
+          "summary": "社区工具站 ailgns.dev/#/perp 提供非托管、免 KYC 的 Hyperliquid 主网永续合约前端（支持 BTC、ETH、SOL、HYPE、PAXG 等 230+ 币种最高 40 倍杠杆，最低开仓名义价值 10.5 USDC）。开仓强平估算按维持保证金率 MMR = max(0.5%, 1 / (2 × 币种最大杠杆)) 计算：做多参考强平价 = 开仓价 × (1 - 1/杠杆 + MMR)，做空参考强平价 = 开仓价 × (1 + 1/杠杆 - MMR)。用户可直接用 Anubis 链 DAI（>=15）、AiLGNS 或 LGNS 经 OTC 零卖税自动扫单、GaleBridge 与 Relay 跨链直充（0.3% 服务费），并支持 0 Gas 提现回 Anubis DAI（>=10.5 USDC）。独立开放百科 lgnswiki.org 负责机制与防骗科普，实时链上指标由 anubispulse.com 发布，执行终端位于 ailgns.dev。",
+          "sections": [
+            [
+              "一、强平价格计算公式与维持保证金率（MMR）推演",
+              "在 https://ailgns.dev/#/perp 下单面板中，开仓名义价值 = 投入保证金 × 杠杆倍数（须 >= 10.5 USDC，满足 Hyperliquid 协议最低 10 USDC 门槛）。系统显示的参考强平价按币种最大允许杠杆（maxLev）计算维持保证金率 MMR = max(0.005, 0.5 / max(2, maxLev))（即 1 / (2 × maxLev) 且不低于 0.5%）：做多参考强平价为 refPx × (1 - 1 / 杠杆 + MMR)，做空参考强平价为 refPx × (1 + 1 / 杠杆 - MMR)。举例说明：若某币种最高支持 40 倍杠杆，则其 MMR = 1 / 80 = 1.25%；当用户以 $50,000 价格开立 10 倍多单（保证金 100 USDC、名义价值 1,000 USDC）时，参考强平价约为 50,000 × (1 - 0.10 + 0.0125) = $45,625（下跌约 8.75% 触发强平）。实际强平还受资金费率（Funding Rate）、全仓（Cross）模式下多仓位共用净值波动以及下单手续费影响，最终清算一律以 Hyperliquid 链上撮合引擎为准。"
+            ],
+            [
+              "二、费率结构、1 USDC 开户费与免密交易密钥安全",
+              "永续合约页面费用完全透明且无隐藏托管抽成：1）首次开户激活：未在 Hyperliquid 发生过充值的地址首次入账时，Hyperliquid 协议固定扣除 1 USDC 账户激活费；2）交易手续费：Hyperliquid 基础吃单费参考约 0.045%，当账户净值达到 >= 100 USDC 时，页面会请求签署单边 0.1% Builder 费率授权（双边开平合计 0.2%，Builder 地址 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6）；3）跨链服务费：经本站集成的跨链充提路径统一包含 0.3% 平台服务费。签署「开启免密交易」时，钱包仅执行 0 Gas EIP-712 approveAgent 签名生成本地临时交易代理密钥（只能下单、撤单、平仓与设置止盈止损，协议层面不具备提现或划转主账户 USDC 的权限），资金始终保存在用户自己的 Hyperliquid 链上账户中。"
+            ],
+            [
+              "三、Anubis 链 DAI / AiLGNS / LGNS 自动直充与 0 Gas 提现路线",
+              "无需手动准备 Arbitrum ETH 或切换多链钱包，#/perp 提供三条入金与三条出金路线：入金方面，1）「Anubis 链直充（默认）」支持用 DAI（最低 15 DAI，自动保留 0.05 DAI 作 Gas）经 GaleBridge 合约（0xd1a5c8492ed1773ca0f1a97abad71afb122a750a）转 Relay 约 30–45 秒直入合约账户；若持有 AiLGNS 或 LGNS，系统先调用 OTC 批量扫单合约（0x4e730be6d46be71223ded5a32dc45799f6d4bc15 / 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818）按最优买单 0 卖税换成 DAI（1% OTC 费，避开 DEX 高卖税），再自动过桥（异常自动退回同地址 Polygon/BSC 钱包）；2）「多链一键充」支持 BSC USDT、Polygon USDT、Arbitrum USDC、Base USDC（最低 5）及 Polygon LGNS（最低 25）约 10–30 秒直充；3）「Arbitrum 官方 0 费桥」直连 0x2df1c51e09aecf9cacb7bc98cb1742757f163df7（硬性门槛 >= 5 USDC，低于 5 USDC 协议不入账）。出金方面，全部免 Gas 签名：提回 Anubis DAI 最低 10.5 USDC（25–45 秒，含 0.3% 服务费）、秒提 BSC/Polygon USDT 最低 2 USDC（约 5 秒，含 0.3%）、Arbitrum 官方直提 USDC 最低 2 USDC（固定收 1 USDC 官方跨链费，约 3–4 分钟）。"
+            ],
+            [
+              "四、高杠杆风险与只读链上核验规范",
+              "高倍杠杆永续合约在剧烈插针行情下可能在数秒内损失全部逐仓或全仓保证金，请务必配合止盈止损（TP/SL）与合理仓位控制，受限司法辖区用户请勿使用。进行 Anubis 链上直充后，请勿相信任何私聊「人工补单/加速到账」客服；任何 Anubis 侧 OTC 成交与 GaleBridge 发出哈希均应直接粘贴至 https://ailgns.dev/#/scan 只读核验，跨链全网与协议参数亦可在 https://anubispulse.com/zh/ 交叉对比。"
+            ]
+          ],
+          "faq": [
+            [
+              "为什么在 #/perp 用 10 USDC 开 1 倍多单会提示不能低于 10.5 USDC？",
+              "Hyperliquid 底层撮合协议硬性要求单笔开仓名义价值（保证金 × 杠杆）不得低于 10 USDC；为避免因市价盘口滑点导致下单被拒，前端校验门槛设为 10.5 USDC。"
+            ],
+            [
+              "签署「免密交易（approveAgent）」后，网站能不能把我的 USDC 提走？",
+              "不能。Hyperliquid 的 Agent Key 在协议层面仅获准发送下单、改价与撤单指令，不具备发起提现（withdraw3）或内部转账（usdSend）的签名权限，主账户资产控制权始终归你主钱包私钥。"
+            ],
+            [
+              "用 Arbitrum 官方桥充了 4.5 USDC 为什么没有到账？",
+              "Hyperliquid Arbitrum 官方 Bridge2 合约（0x2df1c51e09aecf9cacb7bc98cb1742757f163df7）强制规定单笔充值必须 >= 5 USDC，低于 5 USDC 的转账不会被协议计入合约账户余额。"
+            ],
+            [
+              "为什么用 Anubis 链 LGNS 直充永续合约比在 DEX 卖出更划算？",
+              "Anubis 链 LGNS 在 DEX 直接卖出通常触发约 45%–50% 动态协议卖税；#/perp 内置的 Anubis 直充路径会先自动走 OTC 扫单合约以 1% 费率零卖税换成 DAI，再自动过桥进入合约账户。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "No-KYC Perpetuals Liquidation Math, Builder Fee & Anubis Auto-Bridge Mechanics (#/perp)",
+          "summary": "The non-custodial, zero-KYC perpetuals terminal at https://ailgns.dev/#/perp routes directly to Hyperliquid Mainnet (230+ markets up to 40x leverage, 10.5 USDC minimum notional). Estimated liquidation price uses Maintenance Margin Rate MMR = max(0.5%, 1 / (2 × MaxLeverage)): Long liq ≈ refPx × (1 - 1/lev + MMR), Short liq ≈ refPx × (1 + 1/lev - MMR). Anubis DAI (>=15), AiLGNS, and LGNS auto-bridge into margin via zero-sell-tax OTC sweep, GaleBridge, and Relay (0.3% service fee) with 0-gas withdrawals back to Anubis DAI (>=10.5 USDC). LGNSWiki (lgnswiki.org) documents protocol math and safety checks, live Anubis metrics run on anubispulse.com, and execution tools live on ailgns.dev.",
+          "sections": [
+            [
+              "1. Liquidation Price Formula & Maintenance Margin Rate (MMR)",
+              "In https://ailgns.dev/#/perp , position notional equals margin × leverage (minimum 10.5 USDC to clear Hyperliquid's 10 USDC floor). The UI estimates liquidation prices using MMR = max(0.005, 0.5 / max(2, maxLev))—half of the asset's maximum leverage ratio floored at 0.5%: Long liquidation ≈ refPx × (1 - 1 / lev + MMR) and Short liquidation ≈ refPx × (1 + 1 / lev - MMR). Worked example: for an asset allowing 40x max leverage, MMR = 1 / 80 = 1.25%. Opening a 10x long at $50,000 (100 USDC margin, 1,000 USDC notional) yields an estimated liquidation near 50,000 × (1 - 0.10 + 0.0125) = $45,625 (an ~8.75% drop). Actual liquidation also incorporates funding payments, cross-margin account equity swings, and trading fees under Hyperliquid's matching engine."
+            ],
+            [
+              "2. Fee Structure, 1 USDC Activation & Trade-Only Agent Keys",
+              "All charges are transparent with zero platform custody: (1) First-time Hyperliquid activation deducts 1 USDC at protocol level on a wallet's initial deposit; (2) Hyperliquid base taker fee reference is ~0.045%, plus a 0.1% per-side Builder fee (0.2% round-trip to builder 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6) once account equity reaches >= 100 USDC; (3) Cross-chain bridges routed through the interface include a 0.3% service fee. Clicking 'Enable Gasless Trading' performs a 0-gas EIP-712 approveAgent signature that authorizes a local ephemeral trading key strictly for placing/canceling orders and TP/SL—at protocol level an Agent Key can never withdraw or transfer USDC."
+            ],
+            [
+              "3. Anubis DAI / AiLGNS / LGNS Auto-Bridge & 0-Gas Withdrawals",
+              "Traders do not need Arbitrum ETH to fund or exit margin: (1) 'Anubis Direct' accepts DAI (>= 15 DAI, reserving 0.05 DAI for gas) through GaleBridge (0xd1a5c8492ed1773ca0f1a97abad71afb122a750a) and Relay in ~30–45s; for AiLGNS or LGNS, the flow first sweeps OTC buy orders (0x4e730be6d46be71223ded5a32dc45799f6d4bc15 / 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818, 1% OTC fee, avoiding DEX sell tax) into DAI before bridging; (2) 'Multi-Chain Instant' bridges BSC USDT, Polygon USDT, Arbitrum USDC, Base USDC (min 5) or Polygon LGNS (min 25) in ~10–30s; (3) 'Arbitrum 0-Fee Bridge' targets Hyperliquid Bridge2 (0x2df1c51e09aecf9cacb7bc98cb1742757f163df7), which enforces a strict >= 5 USDC minimum (deposits below 5 USDC are not credited). Withdrawals are 0-gas signed: Anubis DAI (>= 10.5 USDC, ~25–45s, 0.3% fee), BSC/Polygon USDT (>= 2 USDC, ~5s, 0.3% fee), or Arbitrum USDC (>= 2 USDC, fixed 1 USDC protocol fee, ~3–4 min)."
+            ],
+            [
+              "4. Leverage Risk Disclosure & Read-Only Verification",
+              "High-leverage perpetuals can liquidate entire isolated or cross-margin balances within seconds during sharp volatility; always configure stop-loss limits and avoid restricted jurisdictions. Verify Anubis-side OTC fills and GaleBridge dispatches read-only at https://ailgns.dev/#/scan and cross-check live Chain 6714 metrics on https://anubispulse.com/en/ ."
+            ]
+          ],
+          "faq": [
+            [
+              "Why does #/perp require at least 10.5 USDC notional to open a position?",
+              "Hyperliquid enforces a strict 10 USDC minimum order value (margin × leverage); the interface sets a 10.5 USDC floor to prevent market-order price ticks from failing below 10 USDC."
+            ],
+            [
+              "Can the website withdraw my USDC after I sign approveAgent?",
+              "No. Hyperliquid Agent Keys are restricted at protocol level to order placement, cancellation, and leverage updates—they cannot authorize withdraw3 or usdSend transfers."
+            ],
+            [
+              "Why was a 4.5 USDC deposit to Hyperliquid Bridge2 not credited?",
+              "Hyperliquid's official Arbitrum Bridge2 contract (0x2df1c51e09aecf9cacb7bc98cb1742757f163df7) strictly requires deposits of at least 5 USDC; smaller transfers are ignored by the bridge."
+            ],
+            [
+              "Why is funding #/perp with Anubis LGNS cheaper than selling LGNS on DEX first?",
+              "Selling bridged LGNS on Anubis DEX pools triggers a dynamic ~45%–50% sell tax. The Anubis auto-bridge route sweeps OTC buy orders at a 1% OTC fee with zero DEX sell tax before bridging DAI to Hyperliquid."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "무KYC 무기한 선물 청산가 계산, Builder 수수료 및 Anubis 자동 입출금 구조(#/perp)",
+          "summary": "커뮤니티 도구 https://ailgns.dev/#/perp 는 비수탁·무KYC Hyperliquid 메인넷 무기한 선물 인터페이스(230개 이상 페어, 최대 40배, 최소 주문 10.5 USDC)를 제공합니다. 예상 청산가는 유지증거금률 MMR = max(0.5%, 1 / (2 × 최대레버리지)) 기준으로 롱 refPx × (1 - 1/레버리지 + MMR), 숏 refPx × (1 + 1/레버리지 - MMR) 공식을 사용합니다. Anubis DAI(>=15)·AiLGNS·LGNS는 무매도세 OTC·GaleBridge·Relay(0.3% 수수료)를 거쳐 자동 입금되며 Anubis DAI(>=10.5 USDC)로 0가스 출금됩니다. 독립 백과 lgnswiki.org가 원리를 정리하고 anubispulse.com이 실시간 데이터를, ailgns.dev가 실행 도구를 제공합니다.",
+          "sections": [
+            [
+              "1. 청산 가격 공식과 유지증거금률(MMR) 산출",
+              "https://ailgns.dev/#/perp 에서 포지션 명목 가치는 증거금 × 레버리지(최소 10.5 USDC)입니다. UI 참고 청산가는 자산별 최대 레버리지(maxLev) 기반 유지증거금률 MMR = max(0.005, 0.5 / max(2, maxLev))를 적용해 롱 refPx × (1 - 1/레버리지 + MMR), 숏 refPx × (1 + 1/레버리지 - MMR)로 산출됩니다. 예를 들어 최대 40배 지원 자산의 MMR은 1/80 = 1.25%이며, $50,000에서 10배 롱 진입 시 예상 청산가는 약 $45,625(약 8.75% 하락 시)입니다. 실제 청산은 펀딩비, 교차(Cross) 마진 잔고 변동 및 수수료에 따라 Hyperliquid 엔진이 최종 집행합니다."
+            ],
+            [
+              "2. 수수료 체계, 1 USDC 개설비 및 거래 전용 Agent Key 보안",
+              "수수료 구조는 투명합니다. (1) 최초 입금 시 Hyperliquid 프로토콜이 1 USDC 계정 활성화 비용을 1회 차감합니다. (2) 기본 테이커 수수료 약 0.045% 외에 계좌 순자산 >= 100 USDC 시 편도 0.1% Builder 수수료(왕복 0.2%, 주소 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6)가 적용됩니다. (3) 크로스체인 브릿지 경로에는 0.3% 서비스 수수료가 포함됩니다. '무가스 거래 활성화' 시 서명하는 EIP-712 approveAgent 키는 주문·취소·청산 전용이며 프로토콜 구조상 출금이나 이체 권한이 전혀 없습니다."
+            ],
+            [
+              "3. Anubis DAI·AiLGNS·LGNS 자동 입금 및 0가스 출금 경로",
+              "Arbitrum ETH 없이도 입출금이 가능합니다. (1) Anubis 직입금: DAI(최소 15 DAI, 가스 0.05 DAI 유보)는 GaleBridge(0xd1a5c8492ed1773ca0f1a97abad71afb122a750a)→Relay로 약 30~45초 내 입금되며, AiLGNS·LGNS는 DEX 고율 매도세를 피해 OTC 매수 호가(1% 수수료)로 DAI 전환 후 자동 브릿지됩니다. (2) 멀티체인 즉시 입금: BSC/Polygon USDT, Arbitrum/Base USDC(최소 5), Polygon LGNS(최소 25) 약 10~30초 입금. (3) Arbitrum 공식 0수수료 브릿지(0x2df1c51e09aecf9cacb7bc98cb1742757f163df7)는 최소 >= 5 USDC 엄격 적용. 출금은 모두 0가스 서명이며 Anubis DAI(최소 10.5 USDC, 약 25~45초, 0.3%), BSC/Polygon USDT(최소 2 USDC, 약 5초, 0.3%), Arbitrum USDC(최소 2 USDC, 공식 1 USDC 고정비, 약 3~4분)를 지원합니다."
+            ],
+            [
+              "4. 고배율 위험 고지 및 읽기 전용 온체인 검증",
+              "고배율 선물은 급변동 시 수초 내 전액 청산될 수 있으므로 손절가 설정과 제한 관할권 준수가 필수입니다. Anubis 측 OTC 체결 및 브릿지 전송 해시는 https://ailgns.dev/#/scan 에서, 체인 6714 실시간 지표는 https://anubispulse.com/ko/ 에서 검증하세요."
+            ]
+          ],
+          "faq": [
+            [
+              "왜 최소 주문 금액이 10.5 USDC 이상이어야 하나요?",
+              "Hyperliquid 프로토콜이 주문당 최소 명목 가치 10 USDC(증거금 × 레버리지)를 요구하며, 시장가 슬리피지 거부를 막기 위해 UI가 10.5 USDC 하한을 적용합니다."
+            ],
+            [
+              "approveAgent 서명 후 사이트가 내 USDC를 출금할 수 있나요?",
+              "아니요. Hyperliquid Agent Key는 주문 및 레버리지 변경만 허용되며 출금(withdraw3)이나 송금(usdSend) 권한을 가질 수 없습니다."
+            ],
+            [
+              "Arbitrum 공식 브릿지로 4.5 USDC를 보냈는데 왜 반영되지 않나요?",
+              "Hyperliquid Arbitrum Bridge2(0x2df1c51e09aecf9cacb7bc98cb1742757f163df7)는 건당 최소 5 USDC 이상만 입금 처리합니다."
+            ],
+            [
+              "Anubis LGNS를 DEX에서 팔지 않고 바로 입금하는 것이 왜 유리한가요?",
+              "Anubis DEX 풀에서 LGNS 직접 매도 시 약 45%~50% 동적 매도세가 부과되지만, #/perp 자동 입금은 OTC 1% 수수료로 무세금 전환 후 브릿지합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "बिना KYC पर्पेचुअल लिक्विडेशन गणित, Builder शुल्क और Anubis ऑटो-ब्रिज तंत्र (#/perp)",
+          "summary": "https://ailgns.dev/#/perp पर नॉन-कस्टोडियल, बिना-KYC Hyperliquid मेननेट पर्पेचुअल टर्मिनल (230+ जोड़े, 40x तक लीवरेज, न्यूनतम 10.5 USDC ऑर्डर) उपलब्ध है। अनुमानित लिक्विडेशन मूल्य MMR = max(0.5%, 1 / (2 × MaxLeverage)) से निकलता है: लॉन्ग refPx × (1 - 1/lev + MMR) और शॉर्ट refPx × (1 + 1/lev - MMR)। Anubis DAI (>=15), AiLGNS व LGNS शून्य-सेल-टैक्स OTC, GaleBridge और Relay (0.3% शुल्क) से ऑटो-ब्रिज होते हैं और 0-गैस निकासी Anubis DAI (>=10.5 USDC) में मिलती है। स्वतंत्र ज्ञानकोश lgnswiki.org पर, लाइव डेटा anubispulse.com पर और टूल्स ailgns.dev पर हैं।",
+          "sections": [
+            [
+              "1. लिक्विडेशन मूल्य सूत्र और मेंटेनेंस मार्जिन दर (MMR)",
+              "https://ailgns.dev/#/perp पर पोजीशन मूल्य = मार्जिन × लीवरेज (न्यूनतम 10.5 USDC, जो Hyperliquid की 10 USDC सीमा पार करता है)। UI अधिकतम लीवरेज (maxLev) से MMR = max(0.005, 0.5 / max(2, maxLev)) निकालता है: लॉन्ग लिक्विडेशन ≈ refPx × (1 - 1/lev + MMR) और शॉर्ट ≈ refPx × (1 + 1/lev - MMR)। उदाहरण के लिए, 40x अधिकतम लीवरेज वाले टोकन पर MMR = 1/80 = 1.25% होगा; $50,000 पर 10x लॉन्ग खोलने पर अनुमानित लिक्विडेशन ~ $45,625 (लगभग 8.75% गिरावट) होगा। वास्तविक लिक्विडेशन फंडिंग दर और क्रॉस-मार्जिन इक्विटी सहित Hyperliquid इंजन द्वारा तय होता है।"
+            ],
+            [
+              "2. शुल्क संरचना, 1 USDC एक्टिवेशन और ट्रेड-ओनली Agent Key",
+              "सभी शुल्क पारदर्शी हैं: (1) पहली बार जमा पर Hyperliquid प्रोटोकॉल 1 USDC खाता एक्टिवेशन शुल्क काटता है; (2) ~0.045% बेस टेकर शुल्क के अतिरिक्त >= 100 USDC इक्विटी होने पर 0.1% प्रति साइड Builder शुल्क (दोनों ओर 0.2%, पता 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6) लगता है; (3) क्रॉस-चेन ब्रिज मार्गों में 0.3% सेवा शुल्क शामिल है। 0-गैस EIP-712 approveAgent सिग्नेचर केवल ऑर्डर लगाने व रद्द करने की अनुमति देता है और प्रोटोकॉल स्तर पर कभी भी USDC निकासी या ट्रांसफर नहीं कर सकता।"
+            ],
+            [
+              "3. Anubis DAI / AiLGNS / LGNS ऑटो-ब्रिज और 0-गैस निकासी",
+              "Arbitrum ETH के बिना भी जमा-निकासी संभव है: (1) Anubis डायरेक्ट में DAI (>= 15 DAI, 0.05 DAI गैस के लिए रखकर) GaleBridge (0xd1a5c8492ed1773ca0f1a97abad71afb122a750a) → Relay से ~30–45 सेकंड में पहुंचता है; AiLGNS व LGNS पहले OTC कॉन्ट्रैक्ट (1% शुल्क, DEX सेल टैक्स से बचते हुए) से DAI में बदलकर ब्रिज होते हैं; (2) मल्टी-चेन में BSC/Polygon USDT, Arbitrum/Base USDC (न्यूनतम 5) और Polygon LGNS (न्यूनतम 25) ~10–30 सेकंड में जमा होते हैं; (3) Arbitrum 0-शुल्क ब्रिज (0x2df1c51e09aecf9cacb7bc98cb1742757f163df7) में न्यूनतम >= 5 USDC अनिवार्य है। निकासी 0-गैस साइन से होती है: Anubis DAI (>= 10.5 USDC, ~25–45 सेकंड, 0.3%), BSC/Polygon USDT (>= 2 USDC, ~5 सेकंड, 0.3%), या Arbitrum USDC (>= 2 USDC, 1 USDC आधिकारिक शुल्क)।"
+            ],
+            [
+              "4. उच्च लीवरेज जोखिम और रीड-ओनली जांच",
+              "उच्च लीवरेज तेज़ उतार-चढ़ाव में सेकंडों में मार्जिन समाप्त कर सकता है; स्टॉप-लॉस का उपयोग करें और प्रतिबंधित क्षेत्रों से बचें। Anubis OTC व ब्रिज हैश https://ailgns.dev/#/scan पर और लाइव नेटवर्क डेटा https://anubispulse.com/hi/ पर जांचें।"
+            ]
+          ],
+          "faq": [
+            [
+              "#/perp पर कम से कम 10.5 USDC ऑर्डर मूल्य क्यों जरूरी है?",
+              "Hyperliquid प्रोटोकॉल न्यूनतम 10 USDC ऑर्डर मूल्य मांगता है; स्लिपेज के कारण ऑर्डर फेल न हो इसलिए इंटरफ़ेस 10.5 USDC सीमा रखता है।"
+            ],
+            [
+              "approveAgent साइन करने के बाद क्या वेबसाइट मेरा USDC निकाल सकती है?",
+              "नहीं। Hyperliquid Agent Key केवल ट्रेड ऑर्डर भेजने तक सीमित है और withdraw3 या usdSend निकासी नहीं कर सकती।"
+            ],
+            [
+              "Arbitrum आधिकारिक ब्रिज पर 4.5 USDC जमा करने पर बैलेंस क्यों नहीं दिखा?",
+              "Hyperliquid Bridge2 (0x2df1c51e09aecf9cacb7bc98cb1742757f163df7) पर न्यूनतम 5 USDC जमा अनिवार्य है; 5 USDC से कम जमा क्रेडिट नहीं होता।"
+            ],
+            [
+              "DEX पर बेचने के बजाय Anubis LGNS सीधे #/perp में जमा करना बेहतर क्यों है?",
+              "DEX पर LGNS बेचने पर ~45%–50% सेल टैक्स लगता है, जबकि #/perp का ऑटो-ब्रिज 1% OTC शुल्क से शून्य सेल टैक्स पर DAI बनाकर ब्रिज करता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "anubis-rpc-troubleshooting-eip7702-and-powerledger",
       "section": "chain",
       "updated": "2026-12-11",
@@ -404,6 +613,10 @@
           "2-Day Countdown + 1-Day Processing"
         ],
         [
+          "Net Yield Split (541)",
+          "50% AiLGNS · 40% Counterpart · 10% Platform"
+        ],
+        [
           "Minimum Lock",
           "30 Days (Auto-Renew Optional)"
         ],
@@ -433,17 +646,21 @@
         "LGNS LP carpool rules risks domain required",
         "veAiLGNS voting repeat epoch guide",
         "LP 카풀 규칙 위험 veAiLGNS 투표 가이드",
-        "LGNS LP कारपूल नियम जोखिम और veAiLGNS वोटिंग"
+        "LGNS LP कारपूल नियम जोखिम और veAiLGNS वोटिंग",
+        "LP拼车 541 分账规则",
+        "LP carpool 541 split 50% AiLGNS",
+        "LP 카풀 541 배분 50% AiLGNS",
+        "LP कारपूल 541 स्प्लिट नियम"
       ],
       "action_url": "https://ailgns.dev/#/lpmatch",
       "locales": {
         "zh": {
           "title": "LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科",
-          "summary": "单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期），参与资金须为钱包内可转账的活期代币；客观风险包括协议市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存。veAiLGNS 一次锁仓后可在每个投票周期持续参与投票分配排放权重；创世域名与普通 .ailgns 域名则在编号标识与社区分红权益上存在明确区分。",
+          "summary": "单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期）；自 2026-12-11 起分账比例重磅让利升级为「541 分账」（扣默认 3.5% 涡轮成本后：AiLGNS 端享 50% 零平台抽成 · 对手单币端 40% · 平台 10%）。客观风险包括市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存；veAiLGNS 一次锁仓可在每个周期持续投票。",
           "sections": [
             [
               "一、单边 LP 拼车的客观风险与托管机制",
-              "理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（如 2026-12-10 链上快照：LGNS 池 442 预估约 53.5%、gLGNS 池约 183.9%，均随 TVL 实时浮动）。"
+              "理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-11 链上快照，旧 442 口径下 LGNS 池预估约 53.5%、gLGNS 池约 183.9%，541 最新按币种测算请以页面实时为准）。"
             ],
             [
               "二、客户最高频 5 个规则疑问逐条核实",
@@ -483,11 +700,11 @@
         },
         "en": {
           "title": "LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting & Genesis vs Standard .ailgns Domains",
-          "summary": "Single-token LP Carpool runs on a 2-day countdown plus 1-day processing cycle with no .ailgns domain requirement and no manual 30/60-day input (deployed positions carry a 30-day minimum lock with automatic renewal). Objective risks include token price volatility, AMM impermanent loss, and the official 5% POL exit retention. Once locked, veAiLGNS can vote repeatedly across epochs, while Genesis and standard .ailgns domains differ in numbered batch provenance and community reward eligibility.",
+          "summary": "Single-token LP Carpool runs on a 2-day countdown plus 1-day processing cycle with no .ailgns domain requirement and no manual 30/60-day input (deployed positions carry a 30-day minimum lock with automatic renewal). Upgraded on 2026-12-11 to the 541 Split (after 3.5% default Turbine cost: 50% AiLGNS side with 0% platform commission, 40% LGNS/gLGNS counterpart side, 10% platform). Objective risks include market volatility, AMM impermanent loss, and the official 5% POL exit retention.",
           "sections": [
             [
               "1. Objective Risks and Custody Transparency of LP Carpool",
-              "Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface; to prevent non-carpool users from sending funds by mistake, this address was removed from global site footers on 2026-12-10 and is verified solely inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan ; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL (for example, 2026-12-10 telemetry shows ~53.5% est. 442 APR on the LGNS pool and ~183.9% on the gLGNS pool)."
+              "Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface; to prevent non-carpool users from sending funds by mistake, this address was removed from global site footers on 2026-12-10 and is verified solely inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan ; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL (upgraded on 2026-12-11 from the legacy 442 split to the 541 split: platform commission was halved from 20% to 10% and transferred entirely to the AiLGNS side—50% AiLGNS / 40% LGNS or gLGNS / 10% platform after 3.5% Turbine cost, boosting AiLGNS-side net APR by +25%; under legacy 442 telemetry on 2026-12-11, LGNS pool est. ~53.5% and gLGNS pool est. ~183.9%, with live per-token 541 estimates shown on-page)."
             ],
             [
               "2. Five Most Frequent Rule Questions Verified",
@@ -527,11 +744,11 @@
         },
         "ko": {
           "title": "LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과",
-          "summary": "단일 토큰 LP 카풀은 2일 모집 + 1일 처리 주기로 운영되며 .ailgns 도메인 등록이나 30/60일 수동 입력이 필요 없습니다(출발 후 최소 30일 락업 및 자동 연장). 객관적 위험은 시세 변동, 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속입니다. veAiLGNS는 한 번 락업하면 매 에포크 반복 투표가 가능하며, 제네시스 도메인은 초기 한정 번호 배지로 커뮤니티 배당 자격에서 일반 도메인과 구분됩니다.",
+          "summary": "단일 토큰 LP 카풀은 2일 모집 + 1일 처리 주기로 운영되며 .ailgns 도메인 등록이나 30/60일 수동 입력이 필요 없습니다(출발 후 최소 30일 락업 및 자동 연장). 2026-12-11부터 541 배분으로 업그레이드되어 기본 3.5% 터빈 비용 차감 후 AiLGNS 측 50%(플랫폼 수수료 0%)·상대 토큰 측 40%·플랫폼 10%로 정산됩니다. 객관적 위험은 시세 변동, 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속입니다.",
           "sections": [
             [
               "1. 단일 토큰 LP 카풀의 객관적 위험과 투명성",
-              "참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-10 기준 LGNS 풀 442 예상 약 53.5%, gLGNS 풀 약 183.9%)."
+              "참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-11 구 442 기준 LGNS 풀 약 53.5%, gLGNS 풀 약 183.9%이며 최신 541 수치는 페이지에서 실시간 계산됩니다)."
             ],
             [
               "2. 자주 묻는 5가지 핵심 규칙 확인",
@@ -571,11 +788,11 @@
         },
         "hi": {
           "title": "LP कारपूल नियम, जोखिम विश्लेषण, veAiLGNS रिपीट वोटिंग और जेनेसिस बनाम सामान्य .ailgns डोमेन",
-          "summary": "सिंगल-टोकन LP कारपूल 2-दिन काउंटडाउन + 1-दिन प्रोसेसिंग चक्र पर चलता है, जिसमें न .ailgns डोमेन चाहिए और न 30/60 दिन चुनना पड़ता है (प्रस्थान के बाद न्यूनतम 30 दिन लॉक और ऑटो-रिन्यू)। मुख्य जोखिम कीमत उतार-चढ़ाव, इम्परमानेंट लॉस और 30 दिन बाद निकासी पर आधिकारिक 5% POL कटौती हैं। एक बार लॉक किया गया veAiLGNS हर एपोच में बार-बार वोट कर सकता है।",
+          "summary": "सिंगल-टोकन LP कारपूल 2-दिन काउंटडाउन + 1-दिन प्रोसेसिंग चक्र पर चलता है, जिसमें न .ailgns डोमेन चाहिए और न 30/60 दिन चुनना पड़ता है (न्यूनतम 30 दिन लॉक और ऑटो-रिन्यू)। 2026-12-11 को इसे 541 स्प्लिट में अपग्रेड किया गया है: 3.5% टर्बाइन लागत के बाद AiLGNS पक्ष 50% (0% प्लेटफॉर्म कटौती), LGNS/gLGNS पक्ष 40% और प्लेटफॉर्म 10%। मुख्य जोखिम कीमत उतार-चढ़ाव, इम्परमानेंट लॉस और 30 दिन बाद 5% POL कटौती हैं।",
           "sections": [
             [
               "1. सिंगल-टोकन LP कारपूल के वास्तविक जोखिम और पारदर्शिता",
-              "भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है; गलत ट्रांसफर रोकने के लिए 2026-12-10 को इसे साइट के ग्लोबल फुटर से हटा दिया गया है और अब यह केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित किया जाता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है (2026-12-10 को LGNS पूल ~53.5% और gLGNS पूल ~183.9% अनुमानित 442 APR)।"
+              "भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है; गलत ट्रांसफर रोकने के लिए 2026-12-10 को इसे साइट के ग्लोबल फुटर से हटा दिया गया है और अब यह केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित किया जाता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है (2026-12-11 को पुराने 442 से 541 स्प्लिट में अपग्रेड किया गया: प्लेटफॉर्म शुल्क 20% से आधा करके 10% कर दिया गया और पूरा लाभ AiLGNS पक्ष को दिया गया—3.5% टर्बाइन लागत के बाद 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म, जिससे AiLGNS शुद्ध APR में +25% वृद्धि हुई; 2026-12-11 पुराने 442 स्नैपशॉट में LGNS ~53.5% व gLGNS ~183.9% था, लाइव 541 अनुमान पेज पर दिखते हैं)।"
             ],
             [
               "2. 5 सबसे अधिक पूछे जाने वाले नियम प्रश्न",
@@ -1484,7 +1701,7 @@
     {
       "slug": "how-helix-lp-gauges-and-pol-work",
       "section": "trading",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "infobox": [
         [
           "HelixRouter",
@@ -1504,32 +1721,33 @@
         ],
         [
           "Single-Token Carpool",
-          "ailgns.dev/#/lpmatch (442 split)"
+          "ailgns.dev/#/lpmatch (541 split)"
         ]
       ],
       "keywords": [
         "helix lp gauge",
         "5% pol exit rule",
         "how to unsplit lp zero tax",
-        "442 lp carpool",
+        "541 lp carpool",
         "LP 撤押 5% POL",
         "0税拆双币",
-        "LP 카풀 442",
-        "unsplit lp anubis"
+        "LP 카풀 541",
+        "unsplit lp anubis",
+        "LP拼车 541分账"
       ],
       "action_url": "https://ailgns.dev/#/lpmatch",
       "locales": {
         "zh": {
-          "title": "Helix LP Gauge 质押、5% POL 撤池规则、0 税拆原币与 442 单币拼车百科",
-          "summary": "在 AWAKE HELIX 官方 GaugeLPManager 合约（0x5ddc8a13eabda89593beb885ab8b2afda26a3587）中撤出质押 LP 时，协议按规则退回 95% LP 凭证、留存 5% 进入 POL 金库；拿回钱包的 LP 凭证可通过 https://ailgns.dev/#/earn 直连官方 HelixRouter 零税拆回两种原币。手里只有单币的用户则可在 https://ailgns.dev/#/lpmatch 参与 442 单币拼车（满 30 天不撤原地续期免扣 5% POL）。",
+          "title": "Helix LP Gauge 质押、5% POL 撤池规则、0 税拆原币与 541 单币拼车百科",
+          "summary": "在 AWAKE HELIX 官方 GaugeLPManager 合约（0x5ddc8a13eabda89593beb885ab8b2afda26a3587）中撤出质押 LP 时，协议按规则退回 95% LP 凭证、留存 5% 进入 POL 金库；拿回钱包的 LP 凭证可通过 https://ailgns.dev/#/earn 直连官方 HelixRouter 零税拆回两种原币。手里只有单币的用户则可在 https://ailgns.dev/#/lpmatch 参与 541 单币拼车（2026-12-11 由原 442 让利升级，AiLGNS 端 50% 零抽成 · 对手单币端 40% · 平台 10%，满 30 天不撤原地续期免扣 5% POL）。",
           "sections": [
             [
               "自助撤押与 0 税拆原币（#/earn）",
               "在非托管流动性助手 https://ailgns.dev/#/earn 中：第 1 步从官方 Gauge 撤押（同步结清未领排放），第 2 步点击「一键 0 税拆回」直连官方 HelixRouter 将 LP 凭证无损拆回两种原币，或者直接把 LP 凭证挂至 https://ailgns.dev/#/otc/lp 场外整张出售。"
             ],
             [
-              "单币拼车（#/lpmatch）3 天一期与 442 规则",
-              "每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL），扣默认 3.5% 涡轮成本后净收益按 40% / 40% / 20% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。"
+              "单币拼车（#/lpmatch）3 天一期与 541 让利规则",
+              "每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL）；自 2026-12-11 起由原 442 升级为 541 分账（平台抽成减半至 10% 并全额让利给 AiLGNS 端），扣默认 3.5% 涡轮成本后净收益按 AiLGNS 端 50% / 对手单币端 40% / 平台 10% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。"
             ]
           ],
           "faq": [
@@ -1539,21 +1757,21 @@
             ],
             [
               "在哪里能看到两个 LP 池实时年化？",
-              "独立数据站 https://anubispulse.com/zh/ 每小时直连 Anubis RPC 公示最新 Gauge 年化与 442 推演工具。"
+              "独立数据站 https://anubispulse.com/zh/ 每小时直连 Anubis RPC 公示最新 Gauge 年化与净收益推演工具。"
             ]
           ]
         },
         "en": {
-          "title": "Helix LP Gauges, 5% POL Withdrawal Rule, Zero-Tax LP Unsplit & 442 Carpool Explained",
-          "summary": "Unstaking LP from AWAKE HELIX's official GaugeLPManager (0x5ddc8a13eabda89593beb885ab8b2afda26a3587) returns 95% of LP tokens while retaining 5% in Protocol-Owned Liquidity (POL). Returned LP can be unsplit at 0% tax via HelixRouter on https://ailgns.dev/#/earn , while single-token holders can join 442 LP Carpool at https://ailgns.dev/#/lpmatch (auto-renewing past day 30 without triggering the 5% POL cut).",
+          "title": "Helix LP Gauges, 5% POL Withdrawal Rule, Zero-Tax LP Unsplit & 541 Carpool Explained",
+          "summary": "Unstaking LP from AWAKE HELIX's official GaugeLPManager (0x5ddc8a13eabda89593beb885ab8b2afda26a3587) returns 95% of LP tokens while retaining 5% in Protocol-Owned Liquidity (POL). Returned LP can be unsplit at 0% tax via HelixRouter on https://ailgns.dev/#/earn , while single-token holders can join the 541 LP Carpool at https://ailgns.dev/#/lpmatch (upgraded from 442 on 2026-12-11: 50% AiLGNS / 40% counterpart / 10% platform, auto-renewing past day 30 without triggering the 5% POL cut).",
           "sections": [
             [
               "Self-Managed Unstake & Zero-Tax Unsplit (#/earn)",
               "Use the 100% non-custodial Liquidity Helper at https://ailgns.dev/#/earn to unstake from Gauge (auto-settling pending emissions) and remove liquidity via official HelixRouter back into underlying tokens at 0% tax—or sell intact LP tokens on https://ailgns.dev/#/otc/lp ."
             ],
             [
-              "Single-Token 442 Carpool Structure (#/lpmatch)",
-              "Rounds follow a fixed 3-day cycle: a 2-day unlimited deposit countdown plus a 1-day reconciliation and refund processing window. Before launch payout, users can submit a 0-Gas signed refund request or cancel the refund and rejoin (up to 5 toggles per share), protected by dual on-chain reconciliation. After launch, positions lock for 30 days (auto-renewing without the 5% POL cut) and distribute or 0-Gas auto-compound net yields 40%/40%/20% every 3 days after 3.5% default Turbine cost via sole public EOA vault 0x5b4946b040d1cc4730a54949c51bbdb622258389 (note: Full Pool totals reflect aggregate pool deposits, while personal holdings appear under My Shares)."
+              "Single-Token 541 Carpool Structure (#/lpmatch)",
+              "Rounds follow a fixed 3-day cycle: a 2-day unlimited deposit countdown plus a 1-day reconciliation and refund processing window. Before launch payout, users can submit a 0-Gas signed refund request or cancel the refund and rejoin (up to 5 toggles per share), protected by dual on-chain reconciliation. After launch, positions lock for 30 days (auto-renewing without the 5% POL cut). Upgraded on 2026-12-11 from 442 to 541 (platform fee halved from 20% to 10% and passed entirely to the AiLGNS side), net yields after the 3.5% default Turbine cost split 50% AiLGNS / 40% LGNS or gLGNS / 10% platform every 3 days with 0-Gas auto-compound via sole public EOA vault 0x5b4946b040d1cc4730a54949c51bbdb622258389 (note: Full Pool totals reflect aggregate pool deposits, while personal holdings appear under My Shares)."
             ]
           ],
           "faq": [
@@ -1568,16 +1786,16 @@
           ]
         },
         "ko": {
-          "title": "Helix LP Gauge, 5% POL 출금 규칙, 0세금 LP 분해 및 442 카풀 백과",
-          "summary": "공식 GaugeLPManager에서 LP 언스테이킹 시 95% 반환·5% POL 귀속 규칙이 적용되며, 반환된 LP는 https://ailgns.dev/#/earn 에서 0세금으로 원토큰 분해가 가능합니다. 단일 토큰 보유자는 https://ailgns.dev/#/lpmatch 442 카풀을 이용할 수 있습니다.",
+          "title": "Helix LP Gauge, 5% POL 출금 규칙, 0세금 LP 분해 및 541 카풀 백과",
+          "summary": "공식 GaugeLPManager에서 LP 언스테이킹 시 95% 반환·5% POL 귀속 규칙이 적용되며, 반환된 LP는 https://ailgns.dev/#/earn 에서 0세금으로 원토큰 분해가 가능합니다. 단일 토큰 보유자는 https://ailgns.dev/#/lpmatch 541 카풀(2026-12-11 구 442에서 개편: AiLGNS 50%·상대 토큰 40%·플랫폼 10%)을 이용할 수 있습니다.",
           "sections": [
             [
               "비수탁 LP 분해(#/earn)",
               "본인 지갑에서 공식 HelixRouter로 직접 유동성을 제거해 두 원토큰으로 회수합니다."
             ],
             [
-              "단일 토큰 442 카풀(#/lpmatch)",
-              "매 회차는 2일 무제한 모집 카운트다운 + 1일 정산·환불 처리 기간으로 운영됩니다. 출발 전 0 Gas 서명으로 환불 신청 또는 환불 철회(최대 5회 전환)가 가능하며, 출발 후 30일 락업(미출금 시 5% POL 없이 자동 연장)·기본 3.5% 터빈 비용 차감 후 3일마다 40/40/20 배분 및 0 Gas 자동 재투자를 지원합니다. 상단의 전체 풀 합계와 하단의 내 지분(My Shares)을 구분해 확인하세요(단일 공개 EOA 금고: 0x5b4946b040d1cc4730a54949c51bbdb622258389)."
+              "단일 토큰 541 카풀(#/lpmatch)",
+              "매 회차는 2일 무제한 모집 카운트다운 + 1일 정산·환불 처리 기간으로 운영됩니다. 출발 전 0 Gas 서명으로 환불 신청 또는 환불 철회(최대 5회 전환)가 가능하며, 출발 후 30일 락업(미출금 시 5% POL 없이 자동 연장)이 적용됩니다. 2026-12-11부터 플랫폼 수수료를 20%에서 10%로 절반 인하해 AiLGNS 측에 전액 환원한 541 배분으로 개편되어 기본 3.5% 터빈 비용 차감 후 3일마다 AiLGNS 50% / 상대 토큰 40% / 플랫폼 10%로 정산 및 0 Gas 자동 재투자를 지원합니다. 상단의 전체 풀 합계와 하단의 내 지분(My Shares)을 구분해 확인하세요(단일 공개 EOA 금고: 0x5b4946b040d1cc4730a54949c51bbdb622258389)."
             ]
           ],
           "faq": [
@@ -1592,16 +1810,16 @@
           ]
         },
         "hi": {
-          "title": "Helix LP Gauge, 5% POL नियम, 0-टैक्स LP अनस्प्लिट और 442 कारपूल गाइड",
-          "summary": "आधिकारिक GaugeLPManager से LP अनस्टेक करने पर 95% LP वापस मिलता है और 5% POL में जाता है। https://ailgns.dev/#/earn से 0% टैक्स पर मूल टोकन अलग किए जा सकते हैं, और सिंगल-टोकन यूज़र्स https://ailgns.dev/#/lpmatch (442 स्प्लिट) चुन सकते हैं।",
+          "title": "Helix LP Gauge, 5% POL नियम, 0-टैक्स LP अनस्प्लिट और 541 कारपूल गाइड",
+          "summary": "आधिकारिक GaugeLPManager से LP अनस्टेक करने पर 95% LP वापस मिलता है और 5% POL में जाता है। https://ailgns.dev/#/earn से 0% टैक्स पर मूल टोकन अलग किए जा सकते हैं, और सिंगल-टोकन यूज़र्स https://ailgns.dev/#/lpmatch (2026-12-11 को 442 से अपग्रेड होकर 541 स्प्लिट: 50% AiLGNS / 40% काउंटरपार्ट / 10% प्लेटफॉर्म) चुन सकते हैं।",
           "sections": [
             [
               "नॉन-कस्टोडियल LP अनस्प्लिट (#/earn)",
               "सीधे अपने वॉलेट से HelixRouter के ज़रिए LP को मूल टोकनों में बदलें।"
             ],
             [
-              "सिंगल-टोकन 442 कारपूल (#/lpmatch)",
-              "प्रत्येक राउंड 2 दिन के असीमित डिपॉज़िट काउंटडाउन + 1 दिन की रिफंड और ऑडिट विंडो पर चलता है। लॉन्च पेआउट से पहले यूज़र 0-Gas साइन करके रिफंड मांग सकते हैं या रिफंड रद्द कर वापस जुड़ सकते हैं (अधिकतम 5 बार)। लॉन्च के बाद 30 दिन का लॉक (बिना 5% POL ऑटो-रिन्यू) और 3.5% टर्बाइन कॉस्ट के बाद हर 3 दिन में 40/40/20 पेआउट व 0-Gas ऑटो-कंपाउंड मिलता है। पूल कुल राशि को अपने व्यक्तिगत My Shares से अलग जांचें (एकमात्र पब्लिक EOA वॉल्ट: 0x5b4946b040d1cc4730a54949c51bbdb622258389)।"
+              "सिंगल-टोकन 541 कारपूल (#/lpmatch)",
+              "प्रत्येक राउंड 2 दिन के असीमित डिपॉज़िट काउंटडाउन + 1 दिन की रिफंड और ऑडिट विंडो पर चलता है। लॉन्च पेआउट से पहले यूज़र 0-Gas साइन करके रिफंड मांग सकते हैं या रिफंड रद्द कर वापस जुड़ सकते हैं (अधिकतम 5 बार)। 2026-12-11 से प्लेटफॉर्म कटौती 20% से घटकर 10% हो गई है और पूरा लाभ AiLGNS पक्ष को दिया गया है: 30 दिन लॉक (बिना 5% POL ऑटो-रिन्यू) और 3.5% टर्बाइन कॉस्ट के बाद हर 3 दिन में 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म पेआउट व 0-Gas ऑटो-कंपाउंड मिलता है। पूल कुल राशि को अपने व्यक्तिगत My Shares से अलग जांचें (एकमात्र पब्लिक EOA वॉल्ट: 0x5b4946b040d1cc4730a54949c51bbdb622258389)।"
             ]
           ],
           "faq": [

@@ -59,11 +59,11 @@
     },
     {
       "id": "lp-carpool-442",
-      "term": "LP Carpool (442 Split)",
-      "zh": "单币拼车参与官方 LP 质押模式（ailgns.dev/#/lpmatch）：2 天拼车 + 1 天处理/退款期，扣默认 3.5% 涡轮成本后净收益 40%/40%/20% 每 3 天结息。",
-      "en": "Single-token pooling (ailgns.dev/#/lpmatch): 2-day deposit + 1-day refund/reconciliation window, 40%/40%/20% net yield split every 3 days after 3.5% default Turbine cost.",
-      "ko": "단일 토큰 LP 카풀(ailgns.dev/#/lpmatch): 2일 모집+1일 처리, 기본 3.5% 터빈 비용 후 40/40/20 배분.",
-      "hi": "सिंगल-टोकन LP कारपूल (ailgns.dev/#/lpmatch): 2 दिन काउंटडाउन + 1 दिन रिफंड विंडो, 3.5% टर्बाइन कॉस्ट के बाद 40/40/20 स्प्लिट।"
+      "term": "LP Carpool (541 Split · Upgraded from 442)",
+      "zh": "单币拼车参与官方 LP 质押模式（ailgns.dev/#/lpmatch）：2 天拼车 + 1 天处理/退款期；2026-12-11 起由原 442 升级为 541 分账，扣默认 3.5% 涡轮成本后净收益按 AiLGNS 端 50%（0 抽成）· 对手单币端 40% · 平台 10% 每 3 天结息。",
+      "en": "Single-token pooling (ailgns.dev/#/lpmatch): 2-day deposit + 1-day refund/reconciliation window; upgraded on 2026-12-11 from 442 to 541 split—after 3.5% default Turbine cost, net yield splits 50% AiLGNS side (0% platform cut) / 40% LGNS or gLGNS side / 10% platform every 3 days.",
+      "ko": "단일 토큰 LP 카풀(ailgns.dev/#/lpmatch): 2일 모집+1일 처리, 2026-12-11 구 442에서 541 배분(기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%)으로 업그레이드되었습니다.",
+      "hi": "सिंगल-टोकन LP कारपूल (ailgns.dev/#/lpmatch): 2 दिन काउंटडाउन + 1 दिन रिफंड विंडो; 2026-12-11 को 442 से 541 स्प्लिट (3.5% टर्बाइन कॉस्ट के बाद 50% AiLGNS / 40% काउंटरपार्ट / 10% प्लेटफॉर्म) में अपग्रेड।"
     },
     {
       "id": "gauge-lp-manager",
@@ -139,11 +139,11 @@
     },
     {
       "id": "hyperliquid-perps",
-      "term": "No-KYC Hyperliquid Perps (#/perps)",
-      "zh": "集成于 ailgns.dev/#/perps 的非托管免 KYC 永续合约入口：直连 Hyperliquid 协议 230+ 币种最高 40 倍杠杆，支持 Anubis DAI/AiLGNS/LGNS 自动过桥充提（0.3% 跨链服务费，单边 0.1% Builder 费，首次开户扣 1 USDC 激活费）。",
-      "en": "Non-custodial, zero-KYC perpetuals interface at ailgns.dev/#/perps connected directly to Hyperliquid (230+ pairs up to 40x leverage), supporting auto-bridged Anubis DAI/AiLGNS/LGNS deposits and 0-Gas withdrawals (0.3% bridge fee, 0.1% builder fee per side, 1 USDC first-time activation).",
-      "ko": "ailgns.dev/#/perps 에서 제공하는 비수탁 무KYC 무기한 선물 인터페이스로 Hyperliquid(230개 이상 페어, 최대 40배)와 직결되며 Anubis DAI·AiLGNS·LGNS 자동 입출금(0.3% 브릿지, 편도 0.1% Builder, 최초 1 USDC 활성화)을 지원합니다.",
-      "hi": "ailgns.dev/#/perps पर बिना KYC वाला नॉन-कस्टोडियल पर्पेचुअल्स इंटरफ़ेस जो Hyperliquid (230+ जोड़े, 40x तक लीवरेज) से जुड़ता है और Anubis DAI/AiLGNS/LGNS ऑटो-ब्रिज (0.3% ब्रिज शुल्क, 0.1% प्रति साइड Builder शुल्क) सपोर्ट करता है।"
+      "term": "No-KYC Hyperliquid Perps (#/perp)",
+      "zh": "集成于 ailgns.dev/#/perp 的非托管免 KYC 永续合约入口：直连 Hyperliquid 协议 230+ 币种最高 40 倍杠杆，支持 Anubis DAI/AiLGNS/LGNS 自动过桥充提（0.3% 跨链服务费，单边 0.1% Builder 费，首次开户扣 1 USDC 激活费）。",
+      "en": "Non-custodial, zero-KYC perpetuals interface at ailgns.dev/#/perp connected directly to Hyperliquid (230+ pairs up to 40x leverage), supporting auto-bridged Anubis DAI/AiLGNS/LGNS deposits and 0-Gas withdrawals (0.3% bridge fee, 0.1% builder fee per side, 1 USDC first-time activation).",
+      "ko": "ailgns.dev/#/perp 에서 제공하는 비수탁 무KYC 무기한 선물 인터페이스로 Hyperliquid(230개 이상 페어, 최대 40배)와 직결되며 Anubis DAI·AiLGNS·LGNS 자동 입출금(0.3% 브릿지, 편도 0.1% Builder, 최초 1 USDC 활성화)을 지원합니다.",
+      "hi": "ailgns.dev/#/perp पर बिना KYC वाला नॉन-कस्टोडियल पर्पेचुअल्स इंटरफ़ेस जो Hyperliquid (230+ जोड़े, 40x तक लीवरेज) से जुड़ता है और Anubis DAI/AiLGNS/LGNS ऑटो-ब्रिज (0.3% ब्रिज शुल्क, 0.1% प्रति साइड Builder शुल्क) सपोर्ट करता है।"
     },
     {
       "id": "veailgns-voting",
@@ -187,11 +187,11 @@
     },
     {
       "id": "perps-liquidation-margin",
-      "term": "No-KYC Perps Liquidation & Builder Fee (#/perps)",
-      "zh": "ailgns.dev/#/perps 直连 Hyperliquid 永续合约（最高 40 倍杠杆、10.5 USDC 起开仓、0.1% 单边 Builder 费与 0.3% 跨链服务费）；全仓/逐仓保证金率触及协议维持阈值时由 Hyperliquid 自动强平，ailgns.dev 不托管资金。",
-      "en": "Margin risk mechanics on ailgns.dev/#/perps (direct Hyperliquid execution up to 40x leverage, 10.5 USDC min position, 0.1% per-side Builder fee, 0.3% bridge fee); adverse price swings trigger protocol liquidation at maintenance margin with zero custody by ailgns.dev.",
-      "ko": "ailgns.dev/#/perps(Hyperliquid 직결, 최대 40배, 최소 10.5 USDC, 편도 0.1% Builder·0.3% 브릿지 수수료)의 청산 구조로, 유지증거금 도달 시 프로토콜이 자동 청산하며 ailgns.dev는 자금을 수탁하지 않습니다.",
-      "hi": "ailgns.dev/#/perps (Hyperliquid पर 40x तक लीवरेज, न्यूनतम 10.5 USDC, 0.1% Builder शुल्क, 0.3% ब्रिज शुल्क) में मेंटेनेंस मार्जिन छूने पर प्रोटोकॉल द्वारा लिक्विडेशन होता है; ailgns.dev फंड की कस्टडी नहीं रखता।"
+      "term": "No-KYC Perps Liquidation & Builder Fee (#/perp)",
+      "zh": "ailgns.dev/#/perp 直连 Hyperliquid 永续合约（最高 40 倍杠杆、10.5 USDC 起开仓、0.1% 单边 Builder 费与 0.3% 跨链服务费）；全仓/逐仓保证金率触及协议维持阈值时由 Hyperliquid 自动强平，ailgns.dev 不托管资金。",
+      "en": "Margin risk mechanics on ailgns.dev/#/perp (direct Hyperliquid execution up to 40x leverage, 10.5 USDC min position, 0.1% per-side Builder fee, 0.3% bridge fee); adverse price swings trigger protocol liquidation at maintenance margin with zero custody by ailgns.dev.",
+      "ko": "ailgns.dev/#/perp(Hyperliquid 직결, 최대 40배, 최소 10.5 USDC, 편도 0.1% Builder·0.3% 브릿지 수수료)의 청산 구조로, 유지증거금 도달 시 프로토콜이 자동 청산하며 ailgns.dev는 자금을 수탁하지 않습니다.",
+      "hi": "ailgns.dev/#/perp (Hyperliquid पर 40x तक लीवरेज, न्यूनतम 10.5 USDC, 0.1% Builder शुल्क, 0.3% ब्रिज शुल्क) में मेंटेनेंस मार्जिन छूने पर प्रोटोकॉल द्वारा लिक्विडेशन होता है; ailgns.dev फंड की कस्टडी नहीं रखता।"
     },
     {
       "id": "eip7702-sweeper-delegation",
@@ -208,6 +208,14 @@
       "en": "Read-only Anubis Chain (ID 6714) market scanner at ailgns.dev/#/chart reading archive-node Swap logs directly to show multi-timeframe K-lines, Top-20 holder distribution, sell-tax alerts, and automatic counterfeit-token filtering.",
       "ko": "Anubis 체인(ID 6714) 전용 읽기 전용 시세 스캐너(ailgns.dev/#/chart)로 아카이브 노드 Swap 로그를 직접 읽어 다중 주기 캔들, 상위 20 보유 분포, 매도세 알림 및 가짜 토큰 필터링을 제공합니다.",
       "hi": "Anubis Chain (ID 6714) के लिए ailgns.dev/#/chart पर रीड-ओनली मार्केट स्कैनर, जो आर्काइव-नोड Swap लॉग से मल्टी-टाइमफ्रेम K-लाइन, टॉप-20 होल्डर डेटा, सेल-टैक्स अलर्ट और नकली टोकन फ़िल्टरिंग दिखाता है।"
+    },
+    {
+      "id": "hyperliquid-agent-key",
+      "term": "Hyperliquid Agent Key (approveAgent)",
+      "zh": "ailgns.dev/#/perp 使用的 0 Gas EIP-712 临时交易授权签名，仅允许发送下单、改价、平仓指令，协议层面不可执行提现或资金划转。",
+      "en": "Zero-gas EIP-712 ephemeral trading authorization used on ailgns.dev/#/perp; strictly restricted at protocol level to order placement and cancellation—never capable of withdrawing USDC.",
+      "ko": "ailgns.dev/#/perp 에서 사용하는 0가스 EIP-712 임시 거래 서명 키로, 주문·취소·청산만 가능하며 프로토콜 구조상 출금이나 자금 이체는 불가능합니다.",
+      "hi": "ailgns.dev/#/perp पर उपयोग होने वाला 0-गैस EIP-712 अस्थायी ट्रेडिंग प्राधिकरण, जो प्रोटोकॉल स्तर पर केवल ऑर्डर व कैंसल कर सकता है—निकासी कभी नहीं।"
     }
   ]
 }
