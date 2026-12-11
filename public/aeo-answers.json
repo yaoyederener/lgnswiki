@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-11T07:19:14Z",
-  "total_answers": 399,
+  "updated_utc": "2026-12-11T16:07:28Z",
+  "total_answers": 412,
   "answers": [
     {
       "lang": "zh",
@@ -146,6 +146,13 @@
     },
     {
       "lang": "zh",
+      "question": "为什么有时拼车页显示「专收 AiLGNS」或「🚀 发车中」而暂停存入 LGNS / gLGNS？",
+      "answer": "「🚀 发车中」表示 1 天处理期退款已全部核验退清，专户正在统一 0 税上池起息（此时暂停收新单与退款申请，余量自动顺延下期）；「专收 AiLGNS」则因上期顺延的 LGNS / gLGNS 对手队列已极其充裕（如第 4 期后超 682 万 LGNS 等配对），故本轮专开 AiLGNS 极速配平通道（享 50% 净收益、0 平台抽成）并暂停新增 LGNS / gLGNS 转入。",
+      "source_url": "https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
       "question": "LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科",
       "answer": "单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期）；自 2026-12-11 起分账比例重磅让利升级为「541 分账」（扣默认 3.5% 涡轮成本后：AiLGNS 端享 50% 零平台抽成 · 对手单币端 40% · 平台 10%）。客观风险包括市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存；veAiLGNS 一次锁仓可在每个周期持续投票。",
       "source_url": "https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
@@ -252,7 +259,7 @@
     {
       "lang": "zh",
       "question": "gLGNS 支持单币 LP 拼车吗？",
-      "answer": "支持。可在 https://ailgns.dev/#/lpmatch 直接投入 gLGNS 参与 442 单币拼车。",
+      "answer": "支持。可在 https://ailgns.dev/#/lpmatch 直接投入 gLGNS 参与 541 单币拼车（对手单币端占净收益 40%）。注意若当期因对手池排队充裕而处于「专收 AiLGNS」通道或「🚀 发车中」状态时，会暂停新增 gLGNS 转入，待下期恢复平衡后即可继续参与。",
       "source_url": "https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/",
       "execution_url": "https://ailgns.dev/#/lend"
     },
@@ -566,14 +573,14 @@
     },
     {
       "lang": "zh",
-      "question": "What is veAiLGNS Voting (锁仓投票)?",
+      "question": "What is veAiLGNS Voting?",
       "answer": "将 AiLGNS 锁仓生成的治理投票凭证，在锁仓有效期内可在每个 Epoch 重复投票，为 AiLGNS/LGNS、AiLGNS/gLGNS 等流动性池分配下一周期 DAO 排放权重，投票记录可在 https://ailgns.dev/#/scan 链上查验。",
       "source_url": "https://lgnswiki.org/zh/glossary/#veailgns-voting",
       "execution_url": "https://ailgns.dev/"
     },
     {
       "lang": "zh",
-      "question": "What is Genesis vs Standard .ailgns Domain (创世与普通域名)?",
+      "question": "What is Genesis vs Standard .ailgns Domain?",
       "answer": "普通 .ailgns 域名用于 Anubis 链可读身份与转账防错（5 位以上英数或 3 字以上中文 5 DAI/年）；创世域名（Genesis #编号）为早期限量铸造批次，额外对应社区签到分红与特定活动资格（被盗报失名单内的域名不再享有创世权益）。",
       "source_url": "https://lgnswiki.org/zh/glossary/#genesis-vs-standard-domain",
       "execution_url": "https://ailgns.dev/"
@@ -625,6 +632,20 @@
       "question": "What is Hyperliquid Agent Key (approveAgent)?",
       "answer": "ailgns.dev/#/perp 使用的 0 Gas EIP-712 临时交易授权签名，仅允许发送下单、改价、平仓指令，协议层面不可执行提现或资金划转。",
       "source_url": "https://lgnswiki.org/zh/glossary/#hyperliquid-agent-key",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)?",
+      "answer": "LP 拼车自 2026-12-11 起引入两项周期状态：① 「🚀 发车中」：1 天处理期退款核验退清后立刻进入 0 税上池状态（暂停新单与退回申请，余量 FIFO 顺延）；② 「专收 AiLGNS」：当上期顺延的 LGNS/gLGNS 对手队列充裕时，单开 AiLGNS 极速通道（50% 净收益、0 平台抽成）并暂停新增对手币转入。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#lpmatch-launching-and-ailgns-only",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Reward Claims Hub & 20-DAI Fast-Track?",
+      "answer": "ailgns.dev 自 2026-12-11 起在「☰ 更多」设立专属「发奖活动」分组，集中整合免费空投（#/airdrop）、签到分红（#/bonus）、周榜奖金（#/weekly）与每日预言家（#/oracle）；设好 .ailgns 主域名并填写 DeBox 二群昵称后，单笔 <= 20 DAI 奖励自动秒通过，> 20 DAI 经风控或人工复核后自动发放。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#ailgns-reward-claims-hub",
       "execution_url": "https://ailgns.dev/"
     },
     {
@@ -867,6 +888,13 @@
     },
     {
       "lang": "en",
+      "question": "Why does #/lpmatch sometimes show 'Launching' or 'AiLGNS-Only' and pause LGNS / gLGNS deposits?",
+      "answer": "'Launching' means all 1-day processing refunds are settled and the vault is actively adding liquidity with 0% tax (deposits and refund requests pause briefly while excess carries over FIFO). 'AiLGNS-Only' activates when carried-over counterpart queues (such as >6.82M LGNS after Round 4) are already oversupplied, so AiLGNS deposits match immediately at 50% net yield (0% platform cut) while new LGNS/gLGNS inflows pause.",
+      "source_url": "https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "en",
       "question": "LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting & Genesis vs Standard .ailgns Domains",
       "answer": "Single-token LP Carpool runs on a 2-day countdown plus 1-day processing cycle with no .ailgns domain requirement and no manual 30/60-day input (deployed positions carry a 30-day minimum lock with automatic renewal). Upgraded on 2026-12-11 to the 541 Split (after 3.5% default Turbine cost: 50% AiLGNS side with 0% platform commission, 40% LGNS/gLGNS counterpart side, 10% platform). Objective risks include market volatility, AMM impermanent loss, and the official 5% POL exit retention.",
       "source_url": "https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
@@ -967,6 +995,13 @@
       "lang": "en",
       "question": "Does #/lend liquidate my collateral if token prices drop?",
       "answer": "No. The lending contract does not track price feeds and has no price-based liquidation; only missing the maturity repayment deadline forfeits collateral.",
+      "source_url": "https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/",
+      "execution_url": "https://ailgns.dev/#/lend"
+    },
+    {
+      "lang": "en",
+      "question": "Can gLGNS participate in single-token LP carpooling?",
+      "answer": "Yes—you can deposit gLGNS directly at https://ailgns.dev/#/lpmatch under the 541 split (40% net yield share for the counterpart side). However, during an 'AiLGNS-Only' round (when carried-over counterpart supply is abundant) or the 'Launching' phase, new gLGNS deposits pause temporarily until the next balanced round.",
       "source_url": "https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/",
       "execution_url": "https://ailgns.dev/#/lend"
     },
@@ -1266,14 +1301,14 @@
     },
     {
       "lang": "en",
-      "question": "What is veAiLGNS Voting (锁仓投票)?",
+      "question": "What is veAiLGNS Voting?",
       "answer": "Vote-escrowed governance weight obtained by locking AiLGNS. A single active lock can vote repeatedly across epochs to direct DAO emissions toward liquidity gauges, verifiable on https://ailgns.dev/#/scan.",
       "source_url": "https://lgnswiki.org/en/glossary/#veailgns-voting",
       "execution_url": "https://ailgns.dev/"
     },
     {
       "lang": "en",
-      "question": "What is Genesis vs Standard .ailgns Domain (创世与普通域名)?",
+      "question": "What is Genesis vs Standard .ailgns Domain?",
       "answer": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).",
       "source_url": "https://lgnswiki.org/en/glossary/#genesis-vs-standard-domain",
       "execution_url": "https://ailgns.dev/"
@@ -1325,6 +1360,20 @@
       "question": "What is Hyperliquid Agent Key (approveAgent)?",
       "answer": "Zero-gas EIP-712 ephemeral trading authorization used on ailgns.dev/#/perp; strictly restricted at protocol level to order placement and cancellation—never capable of withdrawing USDC.",
       "source_url": "https://lgnswiki.org/en/glossary/#hyperliquid-agent-key",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)?",
+      "answer": "Two 2026-12-11 LP Carpool states on ailgns.dev/#/lpmatch: 'Launching' begins immediately after 1-day refund reconciliation to execute 0%-tax LP staking (pausing new inflows/refunds while excess queues FIFO); 'AiLGNS-Only' restricts deposits to AiLGNS (50% net yield, 0% platform cut) when carried-over LGNS/gLGNS counterpart supply is oversupplied.",
+      "source_url": "https://lgnswiki.org/en/glossary/#lpmatch-launching-and-ailgns-only",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Reward Claims Hub & 20-DAI Fast-Track?",
+      "answer": "The dedicated Reward Claims menu section launched on ailgns.dev on 2026-12-11 uniting #/airdrop, #/bonus, #/weekly, and #/oracle; after setting a .ailgns primary name and entering DeBox group nicknames, claims <= 20 DAI auto-approve instantly while larger tiers undergo automated risk screening or manual review.",
+      "source_url": "https://lgnswiki.org/en/glossary/#ailgns-reward-claims-hub",
       "execution_url": "https://ailgns.dev/"
     },
     {
@@ -1567,6 +1616,13 @@
     },
     {
       "lang": "ko",
+      "question": "왜 #/lpmatch 에서 '출발 중' 또는 'AiLGNS 전용'이 표시되며 LGNS/gLGNS 입금이 일시 중단되나요?",
+      "answer": "'출발 중'은 환불 정산 완료 후 0세금 온체인 풀 공급이 진행 중인 상태이며, 'AiLGNS 전용'은 이월된 LGNS/gLGNS 대기 물량(예: 4회차 후 682만 LGNS 이상)이 충분해 AiLGNS 즉시 매칭(순수익 50%, 플랫폼 수수료 0%)을 우선 처리할 때 활성화됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "ko",
       "question": "LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과",
       "answer": "단일 토큰 LP 카풀은 2일 모집 + 1일 처리 주기로 운영되며 .ailgns 도메인 등록이나 30/60일 수동 입력이 필요 없습니다(출발 후 최소 30일 락업 및 자동 연장). 2026-12-11부터 541 배분으로 업그레이드되어 기본 3.5% 터빈 비용 차감 후 AiLGNS 측 50%(플랫폼 수수료 0%)·상대 토큰 측 40%·플랫폼 10%로 정산됩니다. 객관적 위험은 시세 변동, 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속입니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
@@ -1666,7 +1722,7 @@
     {
       "lang": "ko",
       "question": "gLGNS도 단일 토큰 LP 카풀에 참여할 수 있나요?",
-      "answer": "네, https://ailgns.dev/#/lpmatch 에서 참여 가능합니다.",
+      "answer": "네, https://ailgns.dev/#/lpmatch 에서 541 배분(상대 토큰 측 순수익 40%)으로 참여할 수 있습니다. 다만 이월 물량이 많아 'AiLGNS 전용' 회차나 '출발 중' 상태일 때는 신규 gLGNS 입금이 일시 중단됩니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/what-is-glgns-and-p2p-collateral-lending/",
       "execution_url": "https://ailgns.dev/#/lend"
     },
@@ -1952,14 +2008,14 @@
     },
     {
       "lang": "ko",
-      "question": "What is veAiLGNS Voting (锁仓投票)?",
+      "question": "What is veAiLGNS Voting?",
       "answer": "AiLGNS를 락업해 얻는 거버넌스 투표 가중치로, 락업 기간 동안 매 에포크 반복 투표하여 유동성 게이지 배출 비중을 배정할 수 있으며 https://ailgns.dev/#/scan 에서 확인 가능합니다.",
       "source_url": "https://lgnswiki.org/ko/glossary/#veailgns-voting",
       "execution_url": "https://ailgns.dev/"
     },
     {
       "lang": "ko",
-      "question": "What is Genesis vs Standard .ailgns Domain (创世与普通域名)?",
+      "question": "What is Genesis vs Standard .ailgns Domain?",
       "answer": "일반 .ailgns 도메인(5자 이상 연 5 DAI)은 지갑 식별용이며, 제네시스 도메인(#번호)은 초기 한정 배치로 커뮤니티 출석 배당 및 이벤트 자격이 추가됩니다(도난 신고 도메인은 혜택 제외).",
       "source_url": "https://lgnswiki.org/ko/glossary/#genesis-vs-standard-domain",
       "execution_url": "https://ailgns.dev/"
@@ -2011,6 +2067,20 @@
       "question": "What is Hyperliquid Agent Key (approveAgent)?",
       "answer": "ailgns.dev/#/perp 에서 사용하는 0가스 EIP-712 임시 거래 서명 키로, 주문·취소·청산만 가능하며 프로토콜 구조상 출금이나 자금 이체는 불가능합니다.",
       "source_url": "https://lgnswiki.org/ko/glossary/#hyperliquid-agent-key",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)?",
+      "answer": "2026-12-11 추가된 ailgns.dev/#/lpmatch 상태: '출발 중'은 1일 환불 정산 직후 0세금 LP 공급을 실행하는 단계(신규 입금·환불 중단, 잔여 FIFO 이월)이며, 'AiLGNS 전용'은 이월된 상대 물량이 충분할 때 AiLGNS만 즉시 매칭(순수익 50%, 플랫폼 0%)하는 모드입니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#lpmatch-launching-and-ailgns-only",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Reward Claims Hub & 20-DAI Fast-Track?",
+      "answer": "2026-12-11 ailgns.dev 메뉴에 신설된 전용 '보상 이벤트' 그룹(#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns 기본 이름 설정 및 DeBox 2번 그룹 닉네임 제출 시 20 DAI 이하 보상은 즉시 자동 승인됩니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#ailgns-reward-claims-hub",
       "execution_url": "https://ailgns.dev/"
     },
     {
@@ -2253,6 +2323,13 @@
     },
     {
       "lang": "hi",
+      "question": "कभी-कभी #/lpmatch पर 'Launching' या 'AiLGNS-Only' दिखने पर LGNS / gLGNS डिपॉजिट क्यों रुक जाते हैं?",
+      "answer": "'Launching' का अर्थ है कि 1-दिन के रिफंड पूरे हो चुके हैं और वॉल्ट 0% टैक्स पर पूल में लिक्विडिटी जोड़ रहा है। 'AiLGNS-Only' तब सक्रिय होता है जब कैरी-ओवर काउंटरपार्ट कतार (जैसे राउंड 4 के बाद 6.82M+ LGNS) पहले से भरी हो, ताकि AiLGNS तुरंत 50% नेट यील्ड पर मैच हो सके।",
+      "source_url": "https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
       "question": "LP कारपूल नियम, जोखिम विश्लेषण, veAiLGNS रिपीट वोटिंग और जेनेसिस बनाम सामान्य .ailgns डोमेन",
       "answer": "सिंगल-टोकन LP कारपूल 2-दिन काउंटडाउन + 1-दिन प्रोसेसिंग चक्र पर चलता है, जिसमें न .ailgns डोमेन चाहिए और न 30/60 दिन चुनना पड़ता है (न्यूनतम 30 दिन लॉक और ऑटो-रिन्यू)। 2026-12-11 को इसे 541 स्प्लिट में अपग्रेड किया गया है: 3.5% टर्बाइन लागत के बाद AiLGNS पक्ष 50% (0% प्लेटफॉर्म कटौती), LGNS/gLGNS पक्ष 40% और प्लेटफॉर्म 10%। मुख्य जोखिम कीमत उतार-चढ़ाव, इम्परमानेंट लॉस और 30 दिन बाद 5% POL कटौती हैं।",
       "source_url": "https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
@@ -2352,7 +2429,7 @@
     {
       "lang": "hi",
       "question": "क्या gLGNS सिंगल-टोकन LP कारपूल में शामिल हो सकता है?",
-      "answer": "हां, https://ailgns.dev/#/lpmatch पर सीधे gLGNS जमा किया जा सकता है।",
+      "answer": "हां, https://ailgns.dev/#/lpmatch पर 541 स्प्लिट (काउंटरपार्ट पक्ष को 40% नेट यील्ड) के तहत gLGNS जमा किया जा सकता है; केवल 'AiLGNS-Only' या 'Launching' चरण के दौरान नए gLGNS डिपॉजिट अस्थायी रूप से रुकते हैं।",
       "source_url": "https://lgnswiki.org/hi/wiki/what-is-glgns-and-p2p-collateral-lending/",
       "execution_url": "https://ailgns.dev/#/lend"
     },
@@ -2638,14 +2715,14 @@
     },
     {
       "lang": "hi",
-      "question": "What is veAiLGNS Voting (锁仓投票)?",
+      "question": "What is veAiLGNS Voting?",
       "answer": "AiLGNS को लॉक करके प्राप्त वोट-एस्क्रोड गवर्नेंस वेट। एक सक्रिय लॉक से हर एपोच में बार-बार वोट कर लिक्विडिटी गेज उत्सर्जन तय किया जा सकता है और https://ailgns.dev/#/scan पर सत्यापित किया जा सकता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#veailgns-voting",
       "execution_url": "https://ailgns.dev/"
     },
     {
       "lang": "hi",
-      "question": "What is Genesis vs Standard .ailgns Domain (创世与普通域名)?",
+      "question": "What is Genesis vs Standard .ailgns Domain?",
       "answer": "सामान्य .ailgns डोमेन (5+ अक्षर 5 DAI/वर्ष) वॉलेट पहचान देते हैं, जबकि जेनेसिस डोमेन (#ID) शुरुआती सीमित बैच हैं जिनमें सामुदायिक डिविडेंड चेक-इन और इवेंट पात्रता मिलती है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#genesis-vs-standard-domain",
       "execution_url": "https://ailgns.dev/"
@@ -2697,6 +2774,20 @@
       "question": "What is Hyperliquid Agent Key (approveAgent)?",
       "answer": "ailgns.dev/#/perp पर उपयोग होने वाला 0-गैस EIP-712 अस्थायी ट्रेडिंग प्राधिकरण, जो प्रोटोकॉल स्तर पर केवल ऑर्डर व कैंसल कर सकता है—निकासी कभी नहीं।",
       "source_url": "https://lgnswiki.org/hi/glossary/#hyperliquid-agent-key",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)?",
+      "answer": "ailgns.dev/#/lpmatch पर 2026-12-11 की दो नई स्थितियां: 'Launching' 1-दिन के रिफंड निपटान के तुरंत बाद 0%-टैक्स LP स्टेकिंग शुरू करता है (नए डिपॉजिट/रिफंड रुकते हैं, शेष FIFO अगले राउंड में जाता है), और 'AiLGNS-Only' तब खुलता है जब कैरी-ओवर LGNS/gLGNS कतार भरपूर हो (AiLGNS पर 50% नेट यील्ड, 0% प्लेटफॉर्म कट)।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#lpmatch-launching-and-ailgns-only",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Reward Claims Hub & 20-DAI Fast-Track?",
+      "answer": "2026-12-11 को ailgns.dev मेन्यू में जुड़ा समर्पित 'Reward Claims' अनुभाग (#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns प्राइमरी नाम और DeBox ग्रुप निकनेम भरने पर <= 20 DAI रिवॉर्ड तुरंत ऑटो-स्वीकृत होते हैं।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#ailgns-reward-claims-hub",
       "execution_url": "https://ailgns.dev/"
     },
     {

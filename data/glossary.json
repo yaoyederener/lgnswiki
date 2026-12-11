@@ -147,7 +147,7 @@
     },
     {
       "id": "veailgns-voting",
-      "term": "veAiLGNS Voting (锁仓投票)",
+      "term": "veAiLGNS Voting",
       "zh": "将 AiLGNS 锁仓生成的治理投票凭证，在锁仓有效期内可在每个 Epoch 重复投票，为 AiLGNS/LGNS、AiLGNS/gLGNS 等流动性池分配下一周期 DAO 排放权重，投票记录可在 https://ailgns.dev/#/scan 链上查验。",
       "en": "Vote-escrowed governance weight obtained by locking AiLGNS. A single active lock can vote repeatedly across epochs to direct DAO emissions toward liquidity gauges, verifiable on https://ailgns.dev/#/scan.",
       "ko": "AiLGNS를 락업해 얻는 거버넌스 투표 가중치로, 락업 기간 동안 매 에포크 반복 투표하여 유동성 게이지 배출 비중을 배정할 수 있으며 https://ailgns.dev/#/scan 에서 확인 가능합니다.",
@@ -155,7 +155,7 @@
     },
     {
       "id": "genesis-vs-standard-domain",
-      "term": "Genesis vs Standard .ailgns Domain (创世与普通域名)",
+      "term": "Genesis vs Standard .ailgns Domain",
       "zh": "普通 .ailgns 域名用于 Anubis 链可读身份与转账防错（5 位以上英数或 3 字以上中文 5 DAI/年）；创世域名（Genesis #编号）为早期限量铸造批次，额外对应社区签到分红与特定活动资格（被盗报失名单内的域名不再享有创世权益）。",
       "en": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).",
       "ko": "일반 .ailgns 도메인(5자 이상 연 5 DAI)은 지갑 식별용이며, 제네시스 도메인(#번호)은 초기 한정 배치로 커뮤니티 출석 배당 및 이벤트 자격이 추가됩니다(도난 신고 도메인은 혜택 제외).",
@@ -216,6 +216,22 @@
       "en": "Zero-gas EIP-712 ephemeral trading authorization used on ailgns.dev/#/perp; strictly restricted at protocol level to order placement and cancellation—never capable of withdrawing USDC.",
       "ko": "ailgns.dev/#/perp 에서 사용하는 0가스 EIP-712 임시 거래 서명 키로, 주문·취소·청산만 가능하며 프로토콜 구조상 출금이나 자금 이체는 불가능합니다.",
       "hi": "ailgns.dev/#/perp पर उपयोग होने वाला 0-गैस EIP-712 अस्थायी ट्रेडिंग प्राधिकरण, जो प्रोटोकॉल स्तर पर केवल ऑर्डर व कैंसल कर सकता है—निकासी कभी नहीं।"
+    },
+    {
+      "id": "lpmatch-launching-and-ailgns-only",
+      "term": "LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)",
+      "zh": "LP 拼车自 2026-12-11 起引入两项周期状态：① 「🚀 发车中」：1 天处理期退款核验退清后立刻进入 0 税上池状态（暂停新单与退回申请，余量 FIFO 顺延）；② 「专收 AiLGNS」：当上期顺延的 LGNS/gLGNS 对手队列充裕时，单开 AiLGNS 极速通道（50% 净收益、0 平台抽成）并暂停新增对手币转入。",
+      "en": "Two 2026-12-11 LP Carpool states on ailgns.dev/#/lpmatch: 'Launching' begins immediately after 1-day refund reconciliation to execute 0%-tax LP staking (pausing new inflows/refunds while excess queues FIFO); 'AiLGNS-Only' restricts deposits to AiLGNS (50% net yield, 0% platform cut) when carried-over LGNS/gLGNS counterpart supply is oversupplied.",
+      "ko": "2026-12-11 추가된 ailgns.dev/#/lpmatch 상태: '출발 중'은 1일 환불 정산 직후 0세금 LP 공급을 실행하는 단계(신규 입금·환불 중단, 잔여 FIFO 이월)이며, 'AiLGNS 전용'은 이월된 상대 물량이 충분할 때 AiLGNS만 즉시 매칭(순수익 50%, 플랫폼 0%)하는 모드입니다.",
+      "hi": "ailgns.dev/#/lpmatch पर 2026-12-11 की दो नई स्थितियां: 'Launching' 1-दिन के रिफंड निपटान के तुरंत बाद 0%-टैक्स LP स्टेकिंग शुरू करता है (नए डिपॉजिट/रिफंड रुकते हैं, शेष FIFO अगले राउंड में जाता है), और 'AiLGNS-Only' तब खुलता है जब कैरी-ओवर LGNS/gLGNS कतार भरपूर हो (AiLGNS पर 50% नेट यील्ड, 0% प्लेटफॉर्म कट)।"
+    },
+    {
+      "id": "ailgns-reward-claims-hub",
+      "term": "Reward Claims Hub & 20-DAI Fast-Track",
+      "zh": "ailgns.dev 自 2026-12-11 起在「☰ 更多」设立专属「发奖活动」分组，集中整合免费空投（#/airdrop）、签到分红（#/bonus）、周榜奖金（#/weekly）与每日预言家（#/oracle）；设好 .ailgns 主域名并填写 DeBox 二群昵称后，单笔 <= 20 DAI 奖励自动秒通过，> 20 DAI 经风控或人工复核后自动发放。",
+      "en": "The dedicated Reward Claims menu section launched on ailgns.dev on 2026-12-11 uniting #/airdrop, #/bonus, #/weekly, and #/oracle; after setting a .ailgns primary name and entering DeBox group nicknames, claims <= 20 DAI auto-approve instantly while larger tiers undergo automated risk screening or manual review.",
+      "ko": "2026-12-11 ailgns.dev 메뉴에 신설된 전용 '보상 이벤트' 그룹(#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns 기본 이름 설정 및 DeBox 2번 그룹 닉네임 제출 시 20 DAI 이하 보상은 즉시 자동 승인됩니다.",
+      "hi": "2026-12-11 को ailgns.dev मेन्यू में जुड़ा समर्पित 'Reward Claims' अनुभाग (#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns प्राइमरी नाम और DeBox ग्रुप निकनेम भरने पर <= 20 DAI रिवॉर्ड तुरंत ऑटो-स्वीकृत होते हैं।"
     }
   ]
 }

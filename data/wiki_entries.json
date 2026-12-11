@@ -650,7 +650,11 @@
         "LP拼车 541 分账规则",
         "LP carpool 541 split 50% AiLGNS",
         "LP 카풀 541 배분 50% AiLGNS",
-        "LP कारपूल 541 स्प्लिट नियम"
+        "LP कारपूल 541 स्प्लिट नियम",
+        "LP拼车 专收AiLGNS 发车中",
+        "LP carpool Launching phase AiLGNS-only",
+        "LP 카풀 출발 중 AiLGNS 전용 채널",
+        "LP कारपूल लॉन्चिंग और AiLGNS-ओनली चैनल"
       ],
       "action_url": "https://ailgns.dev/#/lpmatch",
       "locales": {
@@ -664,7 +668,7 @@
             ],
             [
               "二、客户最高频 5 个规则疑问逐条核实",
-              "① 要不要手填 30 天或 60 天？不用，系统统一为发车后最少锁定 30 天，到期不撤自动续期继续生息（不触发 5% 留存）；② 需不需要提前注册 .ailgns 域名？不需要，任意 Anubis 链钱包直接可参与；③ 必须用领出来的活期币吗？是的，需要钱包内可自由转账的 LGNS、gLGNS 或 AiLGNS 现货代币（已锁仓状态无法转出），注意顶部选币卡与进度区标注的「全池已拼」代表全站汇总规模，个人记录请下滑到「我的份额」查看（支持「链上同步我的转账」一键核验补录）；④ 拼车中和发车后撤回区别？发车前（含 2 天倒计时与 1 天处理期）随时可 0 Gas 申请免费退回原钱包，打款核验前还能一键「撤销退款，恢复拼车」（最多支持 5 次切换，并配双向链上对账防重退）；发车上池后须满 30 天方可排队撤出；⑤ 分红何时领、用不用自己涡轮？发车后每 3 天统一收割结算已解锁的 AiLGNS，直接 0 Gas 签名领取到钱包，无需个人再跑涡轮。 此外，自 2026-12-10 起新增两项资金安全保护：① 发车前（含 2 天拼车期与 1 天处理期）申请退款后，在专户打款前可随时点击「撤销退款，恢复拼车」（0 Gas 签名），系统执行链上双向流水与防重账本对账后再恢复队列；② 上线「被盗钱包防盗黑名单 + EIP-7702 恶意扫币合约实时拦截」，经工单核实助记词泄露或被植入恶意 7702 扫币合约的钱包，系统立即禁止自动原路退款、领分红或自助撤出，确保失主资金安全留在官方专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）待人工核验处置。"
+              "① 要不要手填 30 天或 60 天？不用，系统统一为发车后最少锁定 30 天，到期不撤自动续期继续生息（不触发 5% 留存）；② 需不需要提前注册 .ailgns 域名？不需要，任意 Anubis 链钱包直接可参与；③ 必须用领出来的活期币吗？是的，需要钱包内可自由转账的 LGNS、gLGNS 或 AiLGNS 现货代币（已锁仓状态无法转出），注意顶部选币卡与进度区标注的「全池已拼」代表全站汇总规模，个人记录请下滑到「我的份额」查看（支持「链上同步我的转账」一键核验补录）；④ 拼车中和发车后撤回区别？发车前（含 2 天倒计时与 1 天处理期）随时可 0 Gas 申请免费退回原钱包，打款核验前还能一键「撤销退款，恢复拼车」（最多支持 5 次切换，并配双向链上对账防重退）；发车上池后须满 30 天方可排队撤出；⑤ 分红何时领、用不用自己涡轮？发车后每 3 天统一收割结算已解锁的 AiLGNS，直接 0 Gas 签名领取到钱包，无需个人再跑涡轮。 此外，自 2026-12-10 起新增两项资金安全保护：① 发车前（含 2 天拼车期与 1 天处理期）申请退款后，在专户打款前可随时点击「撤销退款，恢复拼车」（0 Gas 签名），系统执行链上双向流水与防重账本对账后再恢复队列；② 上线「被盗钱包防盗黑名单 + EIP-7702 恶意扫币合约实时拦截」，经工单核实助记词泄露或被植入恶意 7702 扫币合约的钱包，系统立即禁止自动原路退款、领分红或自助撤出，确保失主资金安全留在官方专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）待人工核验处置。 2026-12-11 新增两项发车状态与单边通道机制：① 「🚀 发车中」状态：每期 1 天处理期内的退款核验并退清后，倒计时立即结束并切换为「🚀 发车中」，专户同步推进 0 税上池起息（发车中暂停接收新单与新退回申请，未配满余量按先到先得自动顺延下期）；② 「专收 AiLGNS」极速通道：当上期顺延的对手池（如第 4 期发车后顺延超 682 万 LGNS）排队极其充裕时，新一期 3 天倒计时可开启单币「专收 AiLGNS」通道——存入 AiLGNS 即可立即配平、独享 50% 净收益（0 平台抽成），并暂停新增 LGNS / gLGNS 转入直至队列恢复平衡。"
             ],
             [
               "三、veAiLGNS 投票机制：一次质押后可以重复投票吗？",
@@ -695,6 +699,10 @@
             [
               "创世域名和普通 .ailgns 域名有什么区别？",
               "普通 .ailgns 域名提供链上可读身份与转账防错；创世域名是早期限量编号批次，额外对应社区创世签到分红及特定活动门槛资格（涉嫌被盗报失的名单域名会被站内拦截，不再享有创世权益）。"
+            ],
+            [
+              "为什么有时拼车页显示「专收 AiLGNS」或「🚀 发车中」而暂停存入 LGNS / gLGNS？",
+              "「🚀 发车中」表示 1 天处理期退款已全部核验退清，专户正在统一 0 税上池起息（此时暂停收新单与退款申请，余量自动顺延下期）；「专收 AiLGNS」则因上期顺延的 LGNS / gLGNS 对手队列已极其充裕（如第 4 期后超 682 万 LGNS 等配对），故本轮专开 AiLGNS 极速配平通道（享 50% 净收益、0 平台抽成）并暂停新增 LGNS / gLGNS 转入。"
             ]
           ]
         },
@@ -708,7 +716,7 @@
             ],
             [
               "2. Five Most Frequent Rule Questions Verified",
-              "(1) Do you manually pick 30 or 60 days? No—minimum lock after deployment is 30 days and auto-renews without triggering the 5% exit retention if left active. (2) Is a .ailgns domain required? No. (3) Must deposited LGNS be liquid in wallet? Yes, transferable ERC-20 tokens are required; note that top progress bars show Total Pool Joined rather than personal balance, while personal deposits appear under My Shares (with one-click on-chain transfer sync). (4) Can you withdraw before deployment? Yes—during both the 2-day countdown and 1-day processing period, users can sign a free 0-gas refund request or cancel the refund to rejoin the queue (up to 5 toggles prior to payout audit, guarded by bi-directional on-chain reconciliation). (5) Do 3-day AiLGNS payouts require manual Turbine activation? No, payouts arrive unlocked. Additionally, two safeguards launched on 2026-12-10: (1) before dispatch and prior to payout execution, users who requested a refund can click 'Revoke Refund & Rejoin Carpool' (0-gas signature) after on-chain dual reconciliation confirms no prior payout; (2) a Stolen-Wallet Anti-Theft Blacklist and real-time malicious EIP-7702 sweeper check block automated refunds, dividends, or withdrawals to verified compromised addresses so funds remain safely in 0x5b4946b040d1cc4730a54949c51bbdb622258389 pending manual ticket verification."
+              "(1) Do you manually pick 30 or 60 days? No—minimum lock after deployment is 30 days and auto-renews without triggering the 5% exit retention if left active. (2) Is a .ailgns domain required? No. (3) Must deposited LGNS be liquid in wallet? Yes, transferable ERC-20 tokens are required; note that top progress bars show Total Pool Joined rather than personal balance, while personal deposits appear under My Shares (with one-click on-chain transfer sync). (4) Can you withdraw before deployment? Yes—during both the 2-day countdown and 1-day processing period, users can sign a free 0-gas refund request or cancel the refund to rejoin the queue (up to 5 toggles prior to payout audit, guarded by bi-directional on-chain reconciliation). (5) Do 3-day AiLGNS payouts require manual Turbine activation? No, payouts arrive unlocked. Additionally, two safeguards launched on 2026-12-10: (1) before dispatch and prior to payout execution, users who requested a refund can click 'Revoke Refund & Rejoin Carpool' (0-gas signature) after on-chain dual reconciliation confirms no prior payout; (2) a Stolen-Wallet Anti-Theft Blacklist and real-time malicious EIP-7702 sweeper check block automated refunds, dividends, or withdrawals to verified compromised addresses so funds remain safely in 0x5b4946b040d1cc4730a54949c51bbdb622258389 pending manual ticket verification. Two 2026-12-11 lifecycle updates apply: (1) 'Launching' (🚀) Phase—as soon as the 1-day processing window audits and clears all pending refunds, the countdown ends immediately and switches to Launching while the vault executes 0%-tax LP staking (new deposits and new refund requests pause during Launching, and unmatched excess queues FIFO into the next round); (2) 'AiLGNS-Only' Fast-Track Mode—when carried-over counterpart supply is abundant (e.g., over 6.82M LGNS queued after Round 4 launched), a new 3-day countdown can restrict new deposits exclusively to AiLGNS for instant matching at 50% net yield (0% platform cut) while temporarily pausing new LGNS / gLGNS deposits."
             ],
             [
               "3. veAiLGNS Governance Voting Across Epochs",
@@ -739,6 +747,10 @@
             [
               "What is the difference between a Genesis .ailgns domain and a standard .ailgns domain?",
               "Standard .ailgns names provide readable wallet identity, while Genesis domains are an early numbered cohort with additional community dividend check-in and event eligibility (stolen/flagged domains lose Genesis perks)."
+            ],
+            [
+              "Why does #/lpmatch sometimes show 'Launching' or 'AiLGNS-Only' and pause LGNS / gLGNS deposits?",
+              "'Launching' means all 1-day processing refunds are settled and the vault is actively adding liquidity with 0% tax (deposits and refund requests pause briefly while excess carries over FIFO). 'AiLGNS-Only' activates when carried-over counterpart queues (such as >6.82M LGNS after Round 4) are already oversupplied, so AiLGNS deposits match immediately at 50% net yield (0% platform cut) while new LGNS/gLGNS inflows pause."
             ]
           ]
         },
@@ -752,7 +764,7 @@
             ],
             [
               "2. 자주 묻는 5가지 핵심 규칙 확인",
-              "(1) 30일/60일 기간을 직접 입력하나요? 아니요, 출발 후 최소 30일 락업이며 미출금 시 5% 차감 없이 자동 연장됩니다. (2) .ailgns 도메인이 필요한가요? 불필요합니다. (3) 지갑의 유동(클레임된) 코인이어야 하나요? 네, 송금 가능한 ERC-20 토큰이어야 하며 상단 '전체 풀 참여량'과 하단 '내 지분(온체인 동기화 지원)'을 구분해 확인하세요. (4) 출발 전 취소 가능한가요? 2일 모집 및 1일 처리 기간 중 0 가스 무료 환불 신청 및 환불 취소(대기열 복귀 최대 5회 전환, 양방향 온체인 대조 적용)가 가능합니다. (5) 3일마다 받는 보상은 터빈이 필요한가요? 이미 언락된 AiLGNS로 지급되어 별도 터빈이 필요 없습니다. 또한 2026-12-10부터 ① 출발·지급 전까지 0가스 서명으로 '환불 철회 및 카풀 복귀'가 가능하며(온체인 양방향 대조 검증), ② 탈취 지갑 블랙리스트 및 악성 EIP-7702 스윕 컨트랙트 실시간 차단이 적용되어 피해 지갑으로의 자동 환불·배당 전송을 동결하고 공식 매칭 계정(0x5b4946b040d1cc4730a54949c51bbdb622258389)에 자산을 안전하게 보존합니다."
+              "(1) 30일/60일 기간을 직접 입력하나요? 아니요, 출발 후 최소 30일 락업이며 미출금 시 5% 차감 없이 자동 연장됩니다. (2) .ailgns 도메인이 필요한가요? 불필요합니다. (3) 지갑의 유동(클레임된) 코인이어야 하나요? 네, 송금 가능한 ERC-20 토큰이어야 하며 상단 '전체 풀 참여량'과 하단 '내 지분(온체인 동기화 지원)'을 구분해 확인하세요. (4) 출발 전 취소 가능한가요? 2일 모집 및 1일 처리 기간 중 0 가스 무료 환불 신청 및 환불 취소(대기열 복귀 최대 5회 전환, 양방향 온체인 대조 적용)가 가능합니다. (5) 3일마다 받는 보상은 터빈이 필요한가요? 이미 언락된 AiLGNS로 지급되어 별도 터빈이 필요 없습니다. 또한 2026-12-10부터 ① 출발·지급 전까지 0가스 서명으로 '환불 철회 및 카풀 복귀'가 가능하며(온체인 양방향 대조 검증), ② 탈취 지갑 블랙리스트 및 악성 EIP-7702 스윕 컨트랙트 실시간 차단이 적용되어 피해 지갑으로의 자동 환불·배당 전송을 동결하고 공식 매칭 계정(0x5b4946b040d1cc4730a54949c51bbdb622258389)에 자산을 안전하게 보존합니다. 또한 2026-12-11부터 두 가지 단계 규칙이 추가되었습니다: ① '출발 중(🚀)' 상태—1일 처리 기간의 환불 정산이 모두 완료되면 카운트다운이 즉시 종료되고 0세금 유동성 공급을 진행하며(신규 입금·환불 신청 일시 중단, 잔여 물량은 선착순 다음 회차 이월), ② 'AiLGNS 전용' 고속 채널—직전 회차 이월 상대 물량이 매우 풍부할 때(예: 4회차 이후 682만 LGNS 이상 대기) 신규 LGNS/gLGNS 입금을 일시 중단하고 AiLGNS 단독 입금 시 즉시 매칭 및 50% 순수익(플랫폼 0% 수수료)을 제공합니다."
             ],
             [
               "3. veAiLGNS 거버넌스 투표: 한 번 락업으로 반복 투표 가능 여부",
@@ -783,6 +795,10 @@
             [
               "제네시스 도메인과 일반 .ailgns 도메인의 차이는 무엇인가요?",
               "일반 도메인은 온체인 지갑 식별 기능에 초점을 맞추며, 제네시스 도메인은 초기 한정 번호 배지로 커뮤니티 배당 출석 및 특정 이벤트 자격이 추가됩니다."
+            ],
+            [
+              "왜 #/lpmatch 에서 '출발 중' 또는 'AiLGNS 전용'이 표시되며 LGNS/gLGNS 입금이 일시 중단되나요?",
+              "'출발 중'은 환불 정산 완료 후 0세금 온체인 풀 공급이 진행 중인 상태이며, 'AiLGNS 전용'은 이월된 LGNS/gLGNS 대기 물량(예: 4회차 후 682만 LGNS 이상)이 충분해 AiLGNS 즉시 매칭(순수익 50%, 플랫폼 수수료 0%)을 우선 처리할 때 활성화됩니다."
             ]
           ]
         },
@@ -796,7 +812,7 @@
             ],
             [
               "2. 5 सबसे अधिक पूछे जाने वाले नियम प्रश्न",
-              "(1) क्या 30 या 60 दिन चुनना पड़ता है? नहीं, न्यूनतम लॉक 30 दिन है और न निकालने पर बिना 5% कटौती के अपने आप बढ़ता है। (2) क्या .ailgns डोमेन जरूरी है? नहीं। (3) क्या वॉलेट में लिक्विड टोकन चाहिए? हाँ, ट्रांसफर करने योग्य ERC-20 टोकन जरूरी हैं; ऊपरी 'कुल पूल राशि' और निचले 'My Shares' (ऑन-चेन सिंक सहित) में अंतर ध्यान रखें। (4) क्या प्रस्थान से पहले रिफंड मिल सकता है? हाँ, 2-दिन काउंटडाउन और 1-दिन प्रोसेसिंग अवधि में 0-गैस रिफंड अनुरोध और पेआउट जांच से पहले रिफंड रद्द करके पुनः कतार में जुड़ने (अधिकतम 5 बार, द्वि-दिशात्मक ऑन-चेन जांच सहित) की सुविधा है। (5) क्या हर 3 दिन मिलने वाले AiLGNS पर टर्बाइन चलाना होगा? नहीं, वह पहले से अनलॉक मिलता है। इसके अलावा 2026-12-10 से दो नई सुरक्षा लागू हैं: (1) डिस्पैच और पेआउट से पहले यूजर 0-गैस सिग्नेचर से 'रिफंड रद्द कर कारपूल में वापस जुड़ें' चुन सकते हैं; (2) चोरी हुए वॉलेट की ब्लैकलिस्ट और रीयल-टाइम दुर्भावनापूर्ण EIP-7702 स्वीपर जांच से सत्यापित हैक पतों पर ऑटोमैटिक रिफंड/लाभांश रुक जाता है और फंड 0x5b4946b040d1cc4730a54949c51bbdb622258389 में सुरक्षित रहता है।"
+              "(1) क्या 30 या 60 दिन चुनना पड़ता है? नहीं, न्यूनतम लॉक 30 दिन है और न निकालने पर बिना 5% कटौती के अपने आप बढ़ता है। (2) क्या .ailgns डोमेन जरूरी है? नहीं। (3) क्या वॉलेट में लिक्विड टोकन चाहिए? हाँ, ट्रांसफर करने योग्य ERC-20 टोकन जरूरी हैं; ऊपरी 'कुल पूल राशि' और निचले 'My Shares' (ऑन-चेन सिंक सहित) में अंतर ध्यान रखें। (4) क्या प्रस्थान से पहले रिफंड मिल सकता है? हाँ, 2-दिन काउंटडाउन और 1-दिन प्रोसेसिंग अवधि में 0-गैस रिफंड अनुरोध और पेआउट जांच से पहले रिफंड रद्द करके पुनः कतार में जुड़ने (अधिकतम 5 बार, द्वि-दिशात्मक ऑन-चेन जांच सहित) की सुविधा है। (5) क्या हर 3 दिन मिलने वाले AiLGNS पर टर्बाइन चलाना होगा? नहीं, वह पहले से अनलॉक मिलता है। इसके अलावा 2026-12-10 से दो नई सुरक्षा लागू हैं: (1) डिस्पैच और पेआउट से पहले यूजर 0-गैस सिग्नेचर से 'रिफंड रद्द कर कारपूल में वापस जुड़ें' चुन सकते हैं; (2) चोरी हुए वॉलेट की ब्लैकलिस्ट और रीयल-टाइम दुर्भावनापूर्ण EIP-7702 स्वीपर जांच से सत्यापित हैक पतों पर ऑटोमैटिक रिफंड/लाभांश रुक जाता है और फंड 0x5b4946b040d1cc4730a54949c51bbdb622258389 में सुरक्षित रहता है। 2026-12-11 से दो नए चरण नियम लागू हैं: (1) 'Launching (🚀)' चरण—1-दिन की प्रोसेसिंग विंडो में सभी रिफंड ऑडिट और सेटल होते ही काउंटडाउन तुरंत समाप्त होकर 0% टैक्स लिक्विडिटी स्टेकिंग शुरू होती है (इस दौरान नए डिपॉजिट और रिफंड अनुरोध रुकते हैं, और शेष राशि FIFO क्रम से अगले राउंड में जाती है); (2) 'AiLGNS-Only' फास्ट-ट्रैक मोड—जब पिछले राउंड से कैरी-ओवर LGNS/gLGNS कतार अत्यधिक भरी हो (जैसे राउंड 4 के बाद 6.82M+ LGNS), तो नया 3-दिन का काउंटडाउन केवल AiLGNS स्वीकार करता है ताकि तुरंत मैचिंग और 50% नेट यील्ड (0% प्लेटफॉर्म कट) मिले, जबकि नए LGNS/gLGNS डिपॉजिट अस्थायी रूप से रोके जाते हैं।"
             ],
             [
               "3. veAiLGNS वोटिंग: क्या एक लॉक से बार-बार वोट कर सकते हैं?",
@@ -827,6 +843,10 @@
             [
               "जेनेसिस और सामान्य .ailgns डोमेन में क्या अंतर है?",
               "सामान्य डोमेन वॉलेट पहचान देता है, जबकि जेनेसिस डोमेन शुरुआती सीमित नंबर बैच है जिसमें सामुदायिक डिविडेंड और विशेष इवेंट पात्रता शामिल है।"
+            ],
+            [
+              "कभी-कभी #/lpmatch पर 'Launching' या 'AiLGNS-Only' दिखने पर LGNS / gLGNS डिपॉजिट क्यों रुक जाते हैं?",
+              "'Launching' का अर्थ है कि 1-दिन के रिफंड पूरे हो चुके हैं और वॉल्ट 0% टैक्स पर पूल में लिक्विडिटी जोड़ रहा है। 'AiLGNS-Only' तब सक्रिय होता है जब कैरी-ओवर काउंटरपार्ट कतार (जैसे राउंड 4 के बाद 6.82M+ LGNS) पहले से भरी हो, ताकि AiLGNS तुरंत 50% नेट यील्ड पर मैच हो सके।"
             ]
           ]
         }
@@ -1264,7 +1284,7 @@
     {
       "slug": "how-lgns-sell-tax-and-otc-escrow-work",
       "section": "trading",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "infobox": [
         [
           "DEX Sell Tax",
@@ -1308,7 +1328,7 @@
             ],
             [
               "撤单与到期取回机制",
-              "挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-10 公开统计已通过 OTC 机制累计成交 7,537 笔、为用户节省超 162 万 DAI 滑点与税损。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。"
+              "挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-11 公开统计已通过 OTC 机制累计成交 7,610 笔（成交额超 592 万 DAI）、为用户节省超 162.8 万 DAI 滑点与税损。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。"
             ]
           ],
           "faq": [
@@ -1332,7 +1352,7 @@
             ],
             [
               "Zero-Fee Cancellations & Cost Modeling",
-              "Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). The AiLGNS orderbook also features 3 parallel non-custodial market-making bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS total auto-renewing capacity); as of 2026-12-10 telemetry, community OTC escrow has settled 7,537 trades and saved over 1.62M DAI compared with AMM sell taxes. Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ ."
+              "Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). The AiLGNS orderbook also features 3 parallel non-custodial market-making bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS total auto-renewing capacity); as of 2026-12-11 telemetry, community OTC escrow has settled 7,610 trades (~5.93M DAI volume) and saved over 1.628M DAI compared with AMM sell taxes. Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ ."
             ]
           ],
           "faq": [
@@ -1399,7 +1419,7 @@
     {
       "slug": "what-is-glgns-and-p2p-collateral-lending",
       "section": "basics",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "infobox": [
         [
           "Asset",
@@ -1457,7 +1477,7 @@
             ],
             [
               "gLGNS 支持单币 LP 拼车吗？",
-              "支持。可在 https://ailgns.dev/#/lpmatch 直接投入 gLGNS 参与 442 单币拼车。"
+              "支持。可在 https://ailgns.dev/#/lpmatch 直接投入 gLGNS 参与 541 单币拼车（对手单币端占净收益 40%）。注意若当期因对手池排队充裕而处于「专收 AiLGNS」通道或「🚀 发车中」状态时，会暂停新增 gLGNS 转入，待下期恢复平衡后即可继续参与。"
             ],
             [
               "质押借贷（#/lend）的入口在哪里？AiLGNS、LGNS、gLGNS 借贷手续费和参考利息是多少？",
@@ -1492,6 +1512,10 @@
               "No. The lending contract does not track price feeds and has no price-based liquidation; only missing the maturity repayment deadline forfeits collateral."
             ],
             [
+              "Can gLGNS participate in single-token LP carpooling?",
+              "Yes—you can deposit gLGNS directly at https://ailgns.dev/#/lpmatch under the 541 split (40% net yield share for the counterpart side). However, during an 'AiLGNS-Only' round (when carried-over counterpart supply is abundant) or the 'Launching' phase, new gLGNS deposits pause temporarily until the next balanced round."
+            ],
+            [
               "Where is collateral lending located, and what are the fees and reference interest rates for AiLGNS, LGNS, and gLGNS?",
               "Open https://ailgns.dev/#/lend (or Menu -> Trade -> Lending) and switch between three dedicated tabs: AiLGNS (#/lend), LGNS (#/lend/lgns), and gLGNS (#/lend/glgns). The lender pays a 1% principal platform fee upon match; posting, cancelling, repaying, and default settlement incur 0% platform fee. Terms (1–90 days) and rates are set freely by makers, with reference guidance of 5% monthly prorated daily (2% floor, e.g. 2% for 7 days, 5% for 30 days, 15% for 90 days) and suggested collateral ratios of 130% (1–7d), 150% (8–30d), and 200% (31–90d)."
             ],
@@ -1521,7 +1545,7 @@
             ],
             [
               "gLGNS도 단일 토큰 LP 카풀에 참여할 수 있나요?",
-              "네, https://ailgns.dev/#/lpmatch 에서 참여 가능합니다."
+              "네, https://ailgns.dev/#/lpmatch 에서 541 배분(상대 토큰 측 순수익 40%)으로 참여할 수 있습니다. 다만 이월 물량이 많아 'AiLGNS 전용' 회차나 '출발 중' 상태일 때는 신규 gLGNS 입금이 일시 중단됩니다."
             ],
             [
               "담보 대출(#/lend)은 어디에 있으며 AiLGNS·LGNS·gLGNS 대출 수수료와 기준 이자는 얼마인가요?",
@@ -1553,7 +1577,7 @@
             ],
             [
               "क्या gLGNS सिंगल-टोकन LP कारपूल में शामिल हो सकता है?",
-              "हां, https://ailgns.dev/#/lpmatch पर सीधे gLGNS जमा किया जा सकता है।"
+              "हां, https://ailgns.dev/#/lpmatch पर 541 स्प्लिट (काउंटरपार्ट पक्ष को 40% नेट यील्ड) के तहत gLGNS जमा किया जा सकता है; केवल 'AiLGNS-Only' या 'Launching' चरण के दौरान नए gLGNS डिपॉजिट अस्थायी रूप से रुकते हैं।"
             ],
             [
               "कोलैटरल लेंडिंग (#/lend) कहां है और AiLGNS, LGNS, gLGNS उधार की फीस व ब्याज दर क्या है?",
@@ -1747,7 +1771,7 @@
             ],
             [
               "单币拼车（#/lpmatch）3 天一期与 541 让利规则",
-              "每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL）；自 2026-12-11 起由原 442 升级为 541 分账（平台抽成减半至 10% 并全额让利给 AiLGNS 端），扣默认 3.5% 涡轮成本后净收益按 AiLGNS 端 50% / 对手单币端 40% / 平台 10% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。"
+              "每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL）；自 2026-12-11 起由原 442 升级为 541 分账（平台抽成减半至 10% 并全额让利给 AiLGNS 端），扣默认 3.5% 涡轮成本后净收益按 AiLGNS 端 50% / 对手单币端 40% / 平台 10% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。 同步 2026-12-11 周期状态规则：1 天处理期退款核验退清后即刻切换「🚀 发车中」上池起息（暂停新单与退回申请，未配满余量 FIFO 顺延）；当对手币顺延队列充足时（如第 4 期后超 682 万 LGNS 等配对），新一期可开启「专收 AiLGNS」极速通道（暂停新增 LGNS/gLGNS）。截至 2026-12-11 链上快照（Epoch 11），LGNS 池 TVL 约 5,655 万 DAI、gLGNS 池 TVL 约 602 万 DAI。"
             ]
           ],
           "faq": [
@@ -1771,7 +1795,7 @@
             ],
             [
               "Single-Token 541 Carpool Structure (#/lpmatch)",
-              "Rounds follow a fixed 3-day cycle: a 2-day unlimited deposit countdown plus a 1-day reconciliation and refund processing window. Before launch payout, users can submit a 0-Gas signed refund request or cancel the refund and rejoin (up to 5 toggles per share), protected by dual on-chain reconciliation. After launch, positions lock for 30 days (auto-renewing without the 5% POL cut). Upgraded on 2026-12-11 from 442 to 541 (platform fee halved from 20% to 10% and passed entirely to the AiLGNS side), net yields after the 3.5% default Turbine cost split 50% AiLGNS / 40% LGNS or gLGNS / 10% platform every 3 days with 0-Gas auto-compound via sole public EOA vault 0x5b4946b040d1cc4730a54949c51bbdb622258389 (note: Full Pool totals reflect aggregate pool deposits, while personal holdings appear under My Shares)."
+              "Rounds follow a fixed 3-day cycle: a 2-day unlimited deposit countdown plus a 1-day reconciliation and refund processing window. Before launch payout, users can submit a 0-Gas signed refund request or cancel the refund and rejoin (up to 5 toggles per share), protected by dual on-chain reconciliation. After launch, positions lock for 30 days (auto-renewing without the 5% POL cut). Upgraded on 2026-12-11 from 442 to 541 (platform fee halved from 20% to 10% and passed entirely to the AiLGNS side), net yields after the 3.5% default Turbine cost split 50% AiLGNS / 40% LGNS or gLGNS / 10% platform every 3 days with 0-Gas auto-compound via sole public EOA vault 0x5b4946b040d1cc4730a54949c51bbdb622258389 (note: Full Pool totals reflect aggregate pool deposits, while personal holdings appear under My Shares). Per 2026-12-11 lifecycle updates, once the 1-day processing window clears all refunds the round switches directly to 'Launching' (pausing new inflows/refunds during 0%-tax LP staking while excess queues FIFO), and rounds with heavy carried-over counterpart queues (>6.82M LGNS after Round 4) open an 'AiLGNS-Only' fast-track window. As of the 2026-12-11 chain snapshot (Epoch 11), LGNS pool TVL sits near 56.55M DAI and gLGNS pool TVL near 6.02M DAI."
             ]
           ],
           "faq": [
@@ -1795,7 +1819,7 @@
             ],
             [
               "단일 토큰 541 카풀(#/lpmatch)",
-              "매 회차는 2일 무제한 모집 카운트다운 + 1일 정산·환불 처리 기간으로 운영됩니다. 출발 전 0 Gas 서명으로 환불 신청 또는 환불 철회(최대 5회 전환)가 가능하며, 출발 후 30일 락업(미출금 시 5% POL 없이 자동 연장)이 적용됩니다. 2026-12-11부터 플랫폼 수수료를 20%에서 10%로 절반 인하해 AiLGNS 측에 전액 환원한 541 배분으로 개편되어 기본 3.5% 터빈 비용 차감 후 3일마다 AiLGNS 50% / 상대 토큰 40% / 플랫폼 10%로 정산 및 0 Gas 자동 재투자를 지원합니다. 상단의 전체 풀 합계와 하단의 내 지분(My Shares)을 구분해 확인하세요(단일 공개 EOA 금고: 0x5b4946b040d1cc4730a54949c51bbdb622258389)."
+              "매 회차는 2일 무제한 모집 카운트다운 + 1일 정산·환불 처리 기간으로 운영됩니다. 출발 전 0 Gas 서명으로 환불 신청 또는 환불 철회(최대 5회 전환)가 가능하며, 출발 후 30일 락업(미출금 시 5% POL 없이 자동 연장)이 적용됩니다. 2026-12-11부터 플랫폼 수수료를 20%에서 10%로 절반 인하해 AiLGNS 측에 전액 환원한 541 배분으로 개편되어 기본 3.5% 터빈 비용 차감 후 3일마다 AiLGNS 50% / 상대 토큰 40% / 플랫폼 10%로 정산 및 0 Gas 자동 재투자를 지원합니다. 상단의 전체 풀 합계와 하단의 내 지분(My Shares)을 구분해 확인하세요(단일 공개 EOA 금고: 0x5b4946b040d1cc4730a54949c51bbdb622258389). 2026-12-11 기준, 환불 정산 완료 시 즉시 '출발 중' 상태로 전환되어 0세금 유동성 추가를 진행하며, 이월된 상대 토큰 대기열이 충분할 경우(예: 4회차 후 682만 LGNS 이상) 'AiLGNS 전용' 고속 채널이 가동됩니다(2026-12-11 Epoch 11 스냅샷: LGNS 풀 TVL 약 5,655만 DAI·gLGNS 풀 TVL 약 602만 DAI)."
             ]
           ],
           "faq": [
@@ -1819,7 +1843,7 @@
             ],
             [
               "सिंगल-टोकन 541 कारपूल (#/lpmatch)",
-              "प्रत्येक राउंड 2 दिन के असीमित डिपॉज़िट काउंटडाउन + 1 दिन की रिफंड और ऑडिट विंडो पर चलता है। लॉन्च पेआउट से पहले यूज़र 0-Gas साइन करके रिफंड मांग सकते हैं या रिफंड रद्द कर वापस जुड़ सकते हैं (अधिकतम 5 बार)। 2026-12-11 से प्लेटफॉर्म कटौती 20% से घटकर 10% हो गई है और पूरा लाभ AiLGNS पक्ष को दिया गया है: 30 दिन लॉक (बिना 5% POL ऑटो-रिन्यू) और 3.5% टर्बाइन कॉस्ट के बाद हर 3 दिन में 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म पेआउट व 0-Gas ऑटो-कंपाउंड मिलता है। पूल कुल राशि को अपने व्यक्तिगत My Shares से अलग जांचें (एकमात्र पब्लिक EOA वॉल्ट: 0x5b4946b040d1cc4730a54949c51bbdb622258389)।"
+              "प्रत्येक राउंड 2 दिन के असीमित डिपॉज़िट काउंटडाउन + 1 दिन की रिफंड और ऑडिट विंडो पर चलता है। लॉन्च पेआउट से पहले यूज़र 0-Gas साइन करके रिफंड मांग सकते हैं या रिफंड रद्द कर वापस जुड़ सकते हैं (अधिकतम 5 बार)। 2026-12-11 से प्लेटफॉर्म कटौती 20% से घटकर 10% हो गई है और पूरा लाभ AiLGNS पक्ष को दिया गया है: 30 दिन लॉक (बिना 5% POL ऑटो-रिन्यू) और 3.5% टर्बाइन कॉस्ट के बाद हर 3 दिन में 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म पेआउट व 0-Gas ऑटो-कंपाउंड मिलता है। पूल कुल राशि को अपने व्यक्तिगत My Shares से अलग जांचें (एकमात्र पब्लिक EOA वॉल्ट: 0x5b4946b040d1cc4730a54949c51bbdb622258389)। 2026-12-11 के अपडेट के अनुसार, रिफंड निपटान पूरा होते ही राउंड 'Launching' चरण में जाकर 0% टैक्स LP स्टेक करता है, और भारी कैरी-ओवर कतार (राउंड 4 के बाद 6.82M+ LGNS) होने पर 'AiLGNS-Only' फास्ट-ट्रैक खुलता है (2026-12-11 Epoch 11 स्नैपशॉट: LGNS पूल TVL ~56.55M DAI और gLGNS पूल TVL ~6.02M DAI)।"
             ]
           ],
           "faq": [
@@ -2064,7 +2088,7 @@
     {
       "slug": "official-vs-community-domains-and-scam-checklist",
       "section": "security",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "infobox": [
         [
           "Origin DeFi (3rd-party)",
@@ -2108,7 +2132,7 @@
             ],
             [
               "独立三方信息交叉核验习惯",
-              "养成「在 LGNSWiki 查百科规则 → 在 AnubisPulse（https://anubispulse.com/zh/ ）核实合约与实时池价 → 在 https://ailgns.dev/ 钱包执行」的三步习惯，不点任何来路不明的群聊短链。"
+              "养成「在 LGNSWiki 查百科规则 → 在 AnubisPulse（https://anubispulse.com/zh/ ）核实合约与实时池价 → 在 https://ailgns.dev/ 钱包执行」的三步习惯，不点任何来路不明的群聊短链。 自 2026-12-11 起，ailgns.dev 左上角「☰ 更多」菜单已精简归并，新增专属「发奖活动」分组集中收录免费空投（#/airdrop）、签到分红（#/bonus）、周榜奖金（#/weekly）与每日预言家（#/oracle），收件箱/App/工单/加群常驻右上角；所有领奖均在站内自助提交，切勿点击任何私聊发送的领奖短链。"
             ]
           ],
           "faq": [
@@ -2132,7 +2156,7 @@
             ],
             [
               "Safe Multi-Source Verification Workflow",
-              "Verify definitions on LGNSWiki, check live contracts and telemetry on https://anubispulse.com/en/ , and execute solely from bookmarked URLs."
+              "Verify definitions on LGNSWiki, check live contracts and telemetry on https://anubispulse.com/en/ , and execute solely from bookmarked URLs. Since 2026-12-11, ailgns.dev consolidated its menu drawer around 5 unfolded groups with a dedicated Reward Claims section (#/airdrop, #/bonus, #/weekly, #/oracle) while keeping Inbox, PWA App, Support Ticket, and Group links pinned top-right—all legitimate reward claims happen solely inside https://ailgns.dev/, never via DM links."
             ]
           ],
           "faq": [
@@ -2152,7 +2176,7 @@
           "sections": [
             [
               "피싱 즉시 차단 6원칙",
-              "시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다."
+              "시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. 2026-12-11부터 ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle)으로 통합 정리되었으며, 모든 정상 보상 청구는 https://ailgns.dev/ 내부 자가 제출로만 진행됩니다."
             ]
           ],
           "faq": [
@@ -2172,7 +2196,7 @@
           "sections": [
             [
               "धोखाधड़ी पहचानने के 6 नियम",
-              "सीड फ्रेज़ मांगना, चैट में APK भेजना, DM सपोर्ट बनना, नकली सर्च विज्ञापन, टेस्ट डिपॉजिट मांगना और अनजान अनलिमिटेड अप्रूवल 100% स्कैम हैं।"
+              "सीड फ्रेज़ मांगना, चैट में APK भेजना, DM सपोर्ट बनना, नकली सर्च विज्ञापन, टेस्ट डिपॉजिट मांगना और अनजान अनलिमिटेड अप्रूवल 100% स्कैम हैं। 2026-12-11 से ailgns.dev ने मेन्यू को 5 स्पष्ट समूहों और समर्पित 'Reward Claims' सेक्शन (#/airdrop, #/bonus, #/weekly, #/oracle) में समेकित किया है—सभी वैध रिवॉर्ड क्लेम केवल https://ailgns.dev/ के भीतर होते हैं, DM लिंक से नहीं।"
             ]
           ],
           "faq": [

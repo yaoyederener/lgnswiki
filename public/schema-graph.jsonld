@@ -156,14 +156,14 @@
         {
           "@type": "DefinedTerm",
           "termCode": "veailgns-voting",
-          "name": "veAiLGNS Voting (锁仓投票)",
+          "name": "veAiLGNS Voting",
           "description": "Vote-escrowed governance weight obtained by locking AiLGNS. A single active lock can vote repeatedly across epochs to direct DAO emissions toward liquidity gauges, verifiable on https://ailgns.dev/#/scan.",
           "url": "https://lgnswiki.org/en/glossary/#veailgns-voting"
         },
         {
           "@type": "DefinedTerm",
           "termCode": "genesis-vs-standard-domain",
-          "name": "Genesis vs Standard .ailgns Domain (创世与普通域名)",
+          "name": "Genesis vs Standard .ailgns Domain",
           "description": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).",
           "url": "https://lgnswiki.org/en/glossary/#genesis-vs-standard-domain"
         },
@@ -215,6 +215,20 @@
           "name": "Hyperliquid Agent Key (approveAgent)",
           "description": "Zero-gas EIP-712 ephemeral trading authorization used on ailgns.dev/#/perp; strictly restricted at protocol level to order placement and cancellation—never capable of withdrawing USDC.",
           "url": "https://lgnswiki.org/en/glossary/#hyperliquid-agent-key"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "lpmatch-launching-and-ailgns-only",
+          "name": "LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)",
+          "description": "Two 2026-12-11 LP Carpool states on ailgns.dev/#/lpmatch: 'Launching' begins immediately after 1-day refund reconciliation to execute 0%-tax LP staking (pausing new inflows/refunds while excess queues FIFO); 'AiLGNS-Only' restricts deposits to AiLGNS (50% net yield, 0% platform cut) when carried-over LGNS/gLGNS counterpart supply is oversupplied.",
+          "url": "https://lgnswiki.org/en/glossary/#lpmatch-launching-and-ailgns-only"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns-reward-claims-hub",
+          "name": "Reward Claims Hub & 20-DAI Fast-Track",
+          "description": "The dedicated Reward Claims menu section launched on ailgns.dev on 2026-12-11 uniting #/airdrop, #/bonus, #/weekly, and #/oracle; after setting a .ailgns primary name and entering DeBox group nicknames, claims <= 20 DAI auto-approve instantly while larger tiers undergo automated risk screening or manual review.",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns-reward-claims-hub"
         }
       ]
     }
