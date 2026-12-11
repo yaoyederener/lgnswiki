@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "malicious-eip7702-sweeper",
+      "severity": "critical",
+      "zh": [
+        "恶意 EIP-7702 自动扫币合约与「充 Gas 取消授权」二次损失陷阱",
+        "黑客利用泄露私钥或钓鱼签名给普通 EOA 钱包植入恶意 EIP-7702 委托合约（例如已核实的 0xdd849b61783dec0c669c4448b5ae23546f7763c3，曾在 12 秒内盗走 25,000 LGNS），任何后续充入钱包的 DAI Gas 或空投/退款会被秒级转空。",
+        "核实防线：发现钱包被盗或触发 7702 扫币后，严禁再往该钱包充入 DAI 或任何代币；若您在 LP 拼车（#/lpmatch）尚有未结份额，请立即到 https://ailgns.dev/#/feedback 提交工单触发「被盗钱包防盗黑名单」冻结自动原路退款，防止黑客套走资金，并将未受损资产转移至全新助记词钱包。"
+      ],
+      "en": [
+        "Malicious EIP-7702 Auto-Sweeper Delegations & 'Gas Rescue' Loss Trap",
+        "Attackers use leaked keys or phishing signatures to attach malicious EIP-7702 delegation code (such as verified contract 0xdd849b61783dec0c669c4448b5ae23546f7763c3, which drained 25,000 LGNS in 12 seconds) so every incoming DAI gas deposit or refund is swept within seconds.",
+        "Verified defense: Never send additional DAI gas or tokens to a compromised 7702 wallet. If you hold pending LP Carpool (#/lpmatch) shares, submit a ticket immediately at https://ailgns.dev/#/feedback to trigger the stolen-wallet refund freeze, and migrate unaffected assets to a newly generated seed wallet."
+      ],
+      "ko": [
+        "악성 EIP-7702 자동 스윕 위임 및 '가스비 충전 복구' 2차 피해 함정",
+        "공격자가 유출된 개인키나 피싱 서명으로 지갑에 악성 EIP-7702 위임 컨트랙트(예: 12초 만에 25,000 LGNS를 탈취한 0xdd849b61783dec0c669c4448b5ae23546f7763c3)를 심으면 새로 입금되는 DAI 가스비와 환불금까지 수초 만에 자동 탈취됩니다.",
+        "검증된 방어: 탈취된 7702 지갑에는 절대 추가 DAI 가스비를 입금하지 마세요. LP 카풀(#/lpmatch) 대기 지분이 있다면 즉시 https://ailgns.dev/#/feedback 에 티켓을 접수해 도난 지갑 환불 동결을 요청하고, 안전 자산은 새 시드 지갑으로 옮기세요."
+      ],
+      "hi": [
+        "दुर्भावनापूर्ण EIP-7702 ऑटो-स्वीपर डेलिगेशन और 'गैस रिस्क्यू' जाल",
+        "हैकर लीक की या फ़िशिंग सिग्नेचर से वॉलेट में दुर्भावनापूर्ण EIP-7702 डेलिगेशन (जैसे 0xdd849b61783dec0c669c4448b5ae23546f7763c3, जिसने 12 सेकंड में 25,000 LGNS निकाले) जोड़ देते हैं, जिससे हर नया DAI गैस या रिफंड तुरंत चोरी हो जाता है।",
+        "सत्यापित बचाव: हैक हुए 7702 वॉलेट में कभी भी अतिरिक्त DAI गैस न भेजें। यदि LP कारपूल (#/lpmatch) में फंड हैं तो तुरंत https://ailgns.dev/#/feedback पर टिकट दर्ज कर रिफंड फ्रीज कराएं और सुरक्षित संपत्ति नए सीड वॉलेट में ले जाएं।"
+      ]
+    },
+    {
       "id": "fake-carpool-address-dm",
       "severity": "critical",
       "zh": [

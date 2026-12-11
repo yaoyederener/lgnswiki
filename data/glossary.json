@@ -192,6 +192,22 @@
       "en": "Margin risk mechanics on ailgns.dev/#/perps (direct Hyperliquid execution up to 40x leverage, 10.5 USDC min position, 0.1% per-side Builder fee, 0.3% bridge fee); adverse price swings trigger protocol liquidation at maintenance margin with zero custody by ailgns.dev.",
       "ko": "ailgns.dev/#/perps(Hyperliquid 직결, 최대 40배, 최소 10.5 USDC, 편도 0.1% Builder·0.3% 브릿지 수수료)의 청산 구조로, 유지증거금 도달 시 프로토콜이 자동 청산하며 ailgns.dev는 자금을 수탁하지 않습니다.",
       "hi": "ailgns.dev/#/perps (Hyperliquid पर 40x तक लीवरेज, न्यूनतम 10.5 USDC, 0.1% Builder शुल्क, 0.3% ब्रिज शुल्क) में मेंटेनेंस मार्जिन छूने पर प्रोटोकॉल द्वारा लिक्विडेशन होता है; ailgns.dev फंड की कस्टडी नहीं रखता।"
+    },
+    {
+      "id": "eip7702-sweeper-delegation",
+      "term": "EIP-7702 Sweeper Delegation & Wallet Freeze",
+      "zh": "恶意 EIP-7702 委托扫币合约（如 0xdd849b61783dec0c669c4448b5ae23546f7763c3）可在数秒内自动转走受害地址新收到的 Gas 与代币；LP 拼车（#/lpmatch）已于 2026-12-10 上线实时 7702 恶意合约拦截与被盗钱包退款冻结保护。",
+      "en": "Malicious EIP-7702 code delegation (e.g., documented sweeper 0xdd849b61783dec0c669c4448b5ae23546f7763c3) that drains incoming DAI gas and tokens within seconds; since 2026-12-10, ailgns.dev/#/lpmatch performs real-time EIP-7702 sweeper checks and freezes refunds to reported stolen wallets.",
+      "ko": "피해 지갑에 유입되는 가스비와 토큰을 수초 만에 탈취하는 악성 EIP-7702 위임 컨트랙트(예: 0xdd849b61783dec0c669c4448b5ae23546f7763c3)로, 2026-12-10부터 ailgns.dev/#/lpmatch 에서 실시간 탐지 및 도난 지갑 환불 동결이 적용됩니다.",
+      "hi": "दुर्भावनापूर्ण EIP-7702 कोड डेलिगेशन (जैसे 0xdd849b61783dec0c669c4448b5ae23546f7763c3) जो सेकंडों में नया DAI गैस और टोकन निकाल लेता है; 2026-12-10 से ailgns.dev/#/lpmatch पर रीयल-टाइम 7702 जांच और रिफंड फ्रीज सक्रिय है।"
+    },
+    {
+      "id": "anubis-chart-market-scanner",
+      "term": "Anubis Market Scanner (#/chart)",
+      "zh": "专注于 Anubis 公链（Chain 6714）的只读行情看盘工具（ailgns.dev/#/chart）：直连归档节点与全链 Swap 日志，展示多周期 K 线、持币 Top 20 筹码分布、合约卖税提醒并自动过滤同名仿冒假盘。",
+      "en": "Read-only Anubis Chain (ID 6714) market scanner at ailgns.dev/#/chart reading archive-node Swap logs directly to show multi-timeframe K-lines, Top-20 holder distribution, sell-tax alerts, and automatic counterfeit-token filtering.",
+      "ko": "Anubis 체인(ID 6714) 전용 읽기 전용 시세 스캐너(ailgns.dev/#/chart)로 아카이브 노드 Swap 로그를 직접 읽어 다중 주기 캔들, 상위 20 보유 분포, 매도세 알림 및 가짜 토큰 필터링을 제공합니다.",
+      "hi": "Anubis Chain (ID 6714) के लिए ailgns.dev/#/chart पर रीड-ओनली मार्केट स्कैनर, जो आर्काइव-नोड Swap लॉग से मल्टी-टाइमफ्रेम K-लाइन, टॉप-20 होल्डर डेटा, सेल-टैक्स अलर्ट और नकली टोकन फ़िल्टरिंग दिखाता है।"
     }
   ]
 }

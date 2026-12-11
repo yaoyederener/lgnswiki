@@ -194,6 +194,20 @@
           "name": "No-KYC Perps Liquidation & Builder Fee (#/perps)",
           "description": "Margin risk mechanics on ailgns.dev/#/perps (direct Hyperliquid execution up to 40x leverage, 10.5 USDC min position, 0.1% per-side Builder fee, 0.3% bridge fee); adverse price swings trigger protocol liquidation at maintenance margin with zero custody by ailgns.dev.",
           "url": "https://lgnswiki.org/en/glossary/#perps-liquidation-margin"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "eip7702-sweeper-delegation",
+          "name": "EIP-7702 Sweeper Delegation & Wallet Freeze",
+          "description": "Malicious EIP-7702 code delegation (e.g., documented sweeper 0xdd849b61783dec0c669c4448b5ae23546f7763c3) that drains incoming DAI gas and tokens within seconds; since 2026-12-10, ailgns.dev/#/lpmatch performs real-time EIP-7702 sweeper checks and freezes refunds to reported stolen wallets.",
+          "url": "https://lgnswiki.org/en/glossary/#eip7702-sweeper-delegation"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "anubis-chart-market-scanner",
+          "name": "Anubis Market Scanner (#/chart)",
+          "description": "Read-only Anubis Chain (ID 6714) market scanner at ailgns.dev/#/chart reading archive-node Swap logs directly to show multi-timeframe K-lines, Top-20 holder distribution, sell-tax alerts, and automatic counterfeit-token filtering.",
+          "url": "https://lgnswiki.org/en/glossary/#anubis-chart-market-scanner"
         }
       ]
     }
