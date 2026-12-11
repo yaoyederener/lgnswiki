@@ -232,6 +232,22 @@
       "en": "The dedicated Reward Claims menu section launched on ailgns.dev on 2026-12-11 uniting #/airdrop, #/bonus, #/weekly, and #/oracle; after setting a .ailgns primary name and entering DeBox group nicknames, claims <= 20 DAI auto-approve instantly while larger tiers undergo automated risk screening or manual review.",
       "ko": "2026-12-11 ailgns.dev 메뉴에 신설된 전용 '보상 이벤트' 그룹(#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns 기본 이름 설정 및 DeBox 2번 그룹 닉네임 제출 시 20 DAI 이하 보상은 즉시 자동 승인됩니다.",
       "hi": "2026-12-11 को ailgns.dev मेन्यू में जुड़ा समर्पित 'Reward Claims' अनुभाग (#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns प्राइमरी नाम और DeBox ग्रुप निकनेम भरने पर <= 20 DAI रिवॉर्ड तुरंत ऑटो-स्वीकृत होते हैं।"
+    },
+    {
+      "id": "lp-carpool-launching-and-ailgns-only",
+      "term": "LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)",
+      "zh": "LP 拼车每期经历「2 天收单 + 1 天对账退款处理期」后进入「发车中」状态推进 0 税上池（暂停新单与退回申请）；当上期顺延 LGNS 对手池极充裕时，新一期可开启「专收 AiLGNS」通道，按 541 分账给 AiLGNS 端 50% 零抽成净收益。",
+      "en": "In LP Carpool, after the 2-day intake and 1-day refund reconciliation period, status switches to 'Launching' for 0-tax Gauge deployment (pausing new orders/refunds). When rolled-over LGNS counterparty supply is abundant, rounds may open an AiLGNS-Only channel yielding 50% net share at 0% platform cut under the 541 split.",
+      "ko": "LP 카풀은 2일 접수 및 1일 환불 정산 기간 후 0% 세금 풀 투입 단계인 '출발 중'으로 전환됩니다. 이월된 LGNS 상대 물량이 충분할 때 열리는 'AiLGNS 전용' 회차는 541 배분에 따라 AiLGNS 측에 수수료 0%의 순수익 50%를 배정합니다.",
+      "hi": "LP कारपूल में 2-दिन जमा व 1-दिन रिफंड प्रोसेसिंग के बाद 0-टैक्स पूल तैनाती हेतु 'Launching' चरण आता है। अतिरिक्त LGNS कतार होने पर 'AiLGNS-Only' दौर खुलता है जो 541 विभाजन में 0% प्लेटफॉर्म शुल्क पर 50% नेट हिस्सा देता है।"
+    },
+    {
+      "id": "dapp-disconnect-vs-approve-revoke",
+      "term": "DApp Wallet Disconnect vs. ERC-20 Approve Revoke",
+      "zh": "在钱包「已连接 DApp」中断开网页仅终止前端读取公开 0x 地址，无法取消已签名的链上花币权限；取消合约划转权必须通过 #/scan「授权检查」发起链上撤权交易。",
+      "en": "Disconnecting a site in your wallet's Connected DApps panel only halts read-only UI access to your public 0x address; cancelling existing on-chain spending rights requires an Approve(0) revocation transaction via #/scan.",
+      "ko": "지갑의 연결된 DApp 목록에서 사이트를 해제하면 읽기 전용 공개 주소 조회만 중단됩니다. 이미 서명한 온체인 토큰 인출 권한을 없애려면 #/scan 승인 검사에서 직접 철회 트랜잭션을 보내야 합니다.",
+      "hi": "वॉलेट के Connected DApps से साइट हटाने पर केवल रीड-ओनली UI कनेक्शन रुकता है; पहले दिए गए ऑन-चेन खर्च अधिकार को खत्म करने के लिए #/scan से Approve(0) रिवोक लेनदेन करना आवश्यक है।"
     }
   ]
 }

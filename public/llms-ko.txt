@@ -1,5 +1,37 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-11T16:07:28Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-11T16:09:02Z
+
+## .ailgns 2차 시장 도메인 가치, AWAKE NFT 카드 거래, 해시레이트·소각 구분 및 지갑 연결 해제 백과
+URL: https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/
+Companion Action: https://ailgns.dev/#/names
+Summary: 일반 .ailgns 도메인은 연 5 DAI부터 등록 가능(DAI/AiLGNS 결제)하지만, 1만 개 한정 제네시스 도메인은 2026-11-21 완판되어 2차 시장에서만 거래되며 제네시스 배당 및 예언가 영구 참여·수령 소각 자격을 가집니다. AWAKE NFT 카드는 OTC 3번째 마켓에서 거래되며(매수자 3% 수수료) 보유 ID는 #/scan 에서 조회합니다. 00:00/12:00 DAI 해시레이트와 11:59 500 LGNS 소각 400슬롯은 별개이며, DApp 연결 해제는 온체인 Approve 철회와 다릅니다.
+
+### 1. 연 5 DAI 직접 등록 대신 2차 시장에서 .ailgns 도메인을 사는 이유
+가격 상승 보장은 없으나 구조적 차이가 분명합니다. (1) 제네시스 한정판: 선착순 1만 개는 2026-11-21 모두 소진되어 https://ailgns.dev/#/names 마켓에서만 구매할 수 있으며(매수자 3% 수수료), 제네시스 출석 배당과 매일 예언가 영구 참여 및 50 DAI 초과 보상 수령 시 요구되는 소각에 필수입니다. (2) 희귀도 등급: 1~3자리 등 희귀 명칭은 2차 거래로만 구할 수 있으며 예언가 회차당 예측 슬롯(1~5회)에 영향을 줍니다. (3) 도난 주의: 2026-11-22 피싱 도난 명단은 거래와 배당이 차단되므로 장외 개인 거래를 피하세요.
+
+### 2. AWAKE NFT 카드 매도 방법과 지갑 미표시 안내
+https://ailgns.dev/#/otc 상단 3번째 AWAKE NFT 마켓에서 장착 해제된 카드를 원하는 DAI 가격에 등록할 수 있습니다(매도자 전액 수령, 매수자 +3% 수수료, 일괄 스윕 및 매수 대기 주문 지원). 모바일 지갑이 카드 이미지를 표시하지 못해도 정상이며, https://ailgns.dev/#/scan '내 카드'에서 온체인 고유 번호를 확인할 수 있습니다.
+
+### 3. PowerLedger DAI 해시레이트 vs 11:59 LGNS 소각 슬롯 vs AiLGNS 확보
+(1) 00:00/12:00(UTC+8) PowerLedger는 회당 100만 DAI 해시레이트 한도입니다(#/power). (2) 매일 11:59(UTC+8)에는 500 LGNS 고정 소각 400슬롯이 열리며 미체결 시 LGNS는 지갑에 그대로 남습니다. (3) AiLGNS는 별도 선착순 시간대가 없으며 OTC, DEX 또는 Gauge LP 배출 후 터빈(#/turbine) 해제로 확보합니다.
+
+### 4. 지갑 연결 안전 해제 vs 온체인 승인(Approve) 취소 및 회의 다시보기
+웹사이트 지갑 연결은 읽기 전용 공개 주소만 조회하며 자금을 이동할 수 없습니다. 사용 후 지갑 앱의 '연결된 DApp 관리'에서 사이트를 해제하세요. 단, 이전에 서명한 ERC-20 Approve 권한은 연결 해제로 사라지지 않으므로 https://ailgns.dev/#/scan '승인 검사'에서 직접 취소해야 합니다. 회의 영상 다시보기는 메뉴 '동영상 튜토리얼'에서 전체화면으로 시청 가능하며 업스트림 서버 정책상 다운로드는 지원되지 않습니다.
+
+Q: 직접 5 DAI에 등록할 수 있는데 왜 남의 .ailgns 도메인을 사나요?
+A: 1만 개 한정 제네시스 도메인이 2026-11-21 완판되어 제네시스 배당·예언가 영구 참여 및 보상 수령용 소각 자격은 2차 마켓 구매(매수자 3% 수수료)로만 얻을 수 있고, 1~3자리 희귀 이름도 마켓에만 있기 때문입니다.
+
+Q: AWAKE NFT 카드는 어디서 팔며 지갑에 안 보이는 이유는?
+A: https://ailgns.dev/#/otc 의 AWAKE NFT 마켓에서 자유 가격으로 판매 등록(매수자 3% 수수료)합니다. 지갑 앱이 표시하지 못해도 https://ailgns.dev/#/scan '내 카드'에서 온체인 번호를 확인할 수 있습니다.
+
+Q: 해시레이트 선점이 LGNS 소각을 뜻하나요? AiLGNS도 선착순 구매가 있나요?
+A: 아닙니다. 00:00/12:00은 회당 100만 DAI 한도이고, 11:59는 500 LGNS 소각 400슬롯입니다. AiLGNS는 고정 선착순 창이 없으며 OTC·DEX 또는 LP 터빈 해제로 얻습니다.
+
+Q: 사용 후 OTC 지갑 연결을 끊으려면 어떻게 하며, 끊으면 토큰 승인도 취소되나요?
+A: 지갑 앱의 '연결된 사이트 관리'에서 연결을 해제하세요. 단, 온체인 Approve 권한은 유지되므로 https://ailgns.dev/#/scan '승인 검사'에서 별도로 취소해야 합니다.
+
+Q: 커뮤니티 회의 다시보기는 어디서 보며 다운로드할 수 있나요?
+A: 메뉴 → 동영상 튜토리얼 → 회의 영상에서 검색 및 전체화면 재생이 가능합니다. 공식 업스트림 서버에서 다운로드를 열지 않아 파일 저장은 불가합니다.
 
 ## 무KYC 무기한 선물 청산가 계산, Builder 수수료 및 Anubis 자동 입출금 구조(#/perp)
 URL: https://lgnswiki.org/ko/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
@@ -354,8 +386,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Hyperliquid Agent Key (approveAgent)**: ailgns.dev/#/perp 에서 사용하는 0가스 EIP-712 임시 거래 서명 키로, 주문·취소·청산만 가능하며 프로토콜 구조상 출금이나 자금 이체는 불가능합니다.
 - **LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)**: 2026-12-11 추가된 ailgns.dev/#/lpmatch 상태: '출발 중'은 1일 환불 정산 직후 0세금 LP 공급을 실행하는 단계(신규 입금·환불 중단, 잔여 FIFO 이월)이며, 'AiLGNS 전용'은 이월된 상대 물량이 충분할 때 AiLGNS만 즉시 매칭(순수익 50%, 플랫폼 0%)하는 모드입니다.
 - **Reward Claims Hub & 20-DAI Fast-Track**: 2026-12-11 ailgns.dev 메뉴에 신설된 전용 '보상 이벤트' 그룹(#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns 기본 이름 설정 및 DeBox 2번 그룹 닉네임 제출 시 20 DAI 이하 보상은 즉시 자동 승인됩니다.
+- **LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)**: LP 카풀은 2일 접수 및 1일 환불 정산 기간 후 0% 세금 풀 투입 단계인 '출발 중'으로 전환됩니다. 이월된 LGNS 상대 물량이 충분할 때 열리는 'AiLGNS 전용' 회차는 541 배분에 따라 AiLGNS 측에 수수료 0%의 순수익 50%를 배정합니다.
+- **DApp Wallet Disconnect vs. ERC-20 Approve Revoke**: 지갑의 연결된 DApp 목록에서 사이트를 해제하면 읽기 전용 공개 주소 조회만 중단됩니다. 이미 서명한 온체인 토큰 인출 권한을 없애려면 #/scan 승인 검사에서 직접 철회 트랜잭션을 보내야 합니다.
 
 ## Anti-Scam Threat Profiles
+- **장외 개인 '제네시스 도메인 / AWAKE NFT' 거래 사기 및 가짜 '연결 해제' 피싱** (high): 사기꾼이 개인 메시지로 저렴한 제네시스 도메인이나 AWAKE NFT를 판매한다며 선입금을 유도하거나(거래·배당이 차단된 도난 블랙리스트 도메인 포함 가능), 가짜 '지갑 연결 해제' 사이트에서 악성 승인을 서명하게 합니다. 도메인 및 AWAKE NFT 거래는 반드시 https://ailgns.dev/#/names 와 https://ailgns.dev/#/otc 온체인 에스크로로만 진행하고, 승인 취소는 https://ailgns.dev/#/scan 에서만 수행하세요.
 - **가짜 무기한 선물 사이트의 'usdSend·withdraw3' 탈취 서명 유도 피싱** (critical): Hyperliquid 또는 #/perp 를 사칭한 피싱 사이트가 EIP-712 출금·이체(usdSend/withdraw3) 서명을 '무가스 거래 승인(approveAgent)'으로 위장하거나 5 USDC 미만 Arbitrum 입금 누락 피해자에게 DM으로 수수료를 요구합니다. 검증된 대응: 공식 https://ailgns.dev/#/perp 는 approveAgent(및 순자산 100 USDC 이상 시 0.1% approveBuilderFee)만 요청하며 수신 지갑 송금을 요구하지 않습니다. Arbitrum Bridge2(0x2df1...3df7) 최소 입금은 >= 5 USDC입니다.
 - **악성 EIP-7702 자동 스윕 위임 및 '가스비 충전 복구' 2차 피해 함정** (critical): 공격자가 유출된 개인키나 피싱 서명으로 지갑에 악성 EIP-7702 위임 컨트랙트(예: 12초 만에 25,000 LGNS를 탈취한 0xdd849b61783dec0c669c4448b5ae23546f7763c3)를 심으면 새로 입금되는 DAI 가스비와 환불금까지 수초 만에 자동 탈취됩니다. 검증된 방어: 탈취된 7702 지갑에는 절대 추가 DAI 가스비를 입금하지 마세요. LP 카풀(#/lpmatch) 대기 지분이 있다면 즉시 https://ailgns.dev/#/feedback 에 티켓을 접수해 도난 지갑 환불 동결을 요청하고, 안전 자산은 새 시드 지갑으로 옮기세요.
 - **가짜 'LP 카풀 공식 매칭 계좌' DM 송금 유도 및 오송금 위험** (critical): 사기꾼이 DM으로 개인 0x 주소를 보내 '신규 회차 LP 카풀 입금 계좌'라고 속이거나 일반 OTC·도메인 자금을 오송금하게 유도합니다. 검증된 대응: 오송금 방지를 위해 2026-12-10부터 매칭 계좌는 전역 푸터에서 제거되었습니다. 유일한 공식 매칭 EOA(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 및 https://ailgns.dev/#/scan 에서만 확인하며 DM 입금 주소는 100% 사기입니다.

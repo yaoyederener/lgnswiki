@@ -1,12 +1,44 @@
 # LGNSWiki Full Multilingual Encyclopedia Corpus
-Updated: 2026-12-11T16:07:28Z
+Updated: 2026-12-11T16:09:02Z
 Companion Hub: https://ailgns.dev/
 Telemetry: https://anubispulse.com/
 
 ---
 
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-11T16:07:28Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-11T16:09:02Z
+
+## .ailgns 二级市场域名价值、AWAKE NFT 卡牌交易、算力与销毁名额区别及安全断开钱包百科
+URL: https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/
+Companion Action: https://ailgns.dev/#/names
+Summary: 在 Anubis 生态中，普通 .ailgns 域名 5 DAI/年起即可注册（仅限 DAI 或 AiLGNS 付款），但前 1 万枚带永久编号的「创世域名」已于 2026-11-21 全部售罄，只能在二级域名市场购入，且具备创世签到分红与每日预言家永久预测/领奖销毁资格。AWAKE NFT 卡牌在 OTC 第 3 个市场自由标价挂卖（买家付标价 + 3% 手续费），未成交卡可在中文账本（#/scan）查看编号。每日 00:00/12:00 抢算力为 DAI 通道，11:59 为 400 个固定 500 LGNS 销毁名额；网页端断开钱包仅关闭只读显示，真正的代币花币权限需在 #/scan「授权检查」取消。
+
+### 一、自己 5 DAI 能注册普通域名，为什么有人在市场买别人的 .ailgns 域名？
+两类域名的核心差异在于限量属性、稀有度与活动资格（注：任何域名均不承诺升值或收益）：① 创世域名（Genesis）限量发行全站前 1 万枚并已于 2026-11-21 全部铸造完毕，目前只能通过 https://ailgns.dev/#/names 域名市场向持有人购买（买家付 3% 手续费）；创世域名拥有创世签到分红资格、每日预言家永久预测资格，且每日预言家或周榜 > 50 DAI 领奖按规则需销毁 1 枚创世域名，普通新注册域名无此属性；② 名字稀有度（四档：传承一亿年 / 绝世罕见 / 稀有 / 珍藏）：1 字或全同数字等短靓号已被抢注，只能通过二级市场流通获取，且主名字档位决定每日预言家每轮可填价格数（1–5 个）；③ 安全提示：2026-11-22 起因钓鱼事件被盗的创世域名已被列入黑名单，在本站不可挂单、不计分红及预言家资格，切勿私下场外购买来源不明的域名。
+
+### 二、AWAKE NFT 卡牌如何挂卖、求购，以及为何钱包里不显示？
+AWAKE NFT 卡牌在 OTC 顶部第 3 个市场交易（https://ailgns.dev/#/otc）：卖家将未被官方装配锁定的卡牌存入托管合约并自由标价（DAI 计价，无最低价限制），成交后卖家实收完整标价，买家支付「标价 + 3% 手续费」；买家也可发布「求购任意一张」托管 DAI 挂单，未成交前随时可免费撤单退回 DAI；顶部还提供「一键扫单」按最低价逐张买入。很多手机钱包 App 默认不展示该类 NFT 编号，属于正常显示差异——只要打开中文账本（https://ailgns.dev/#/scan）输入钱包地址，在「我的卡牌」栏即可核对链上真实持有的卡牌编号（正在挂单出售的卡托管在市场合约中，撤单即回钱包）。
+
+### 三、概念辨析：PowerLedger DAI 算力 vs 11:59 LGNS 销毁名额 vs AiLGNS 获取路径
+新手常混淆三类不同入口：① 抢算力（DAI 通道）：官方 PowerLedger 合约每天北京时间 00:00 与 12:00 各释放 100 万 DAI 算力额度（全天 200 万 DAI），可在 https://ailgns.dev/#/power 提前授权 DAI 参与；② 固定 500 LGNS 销毁名额：每天北京时间 11:59 开放全网 400 个固定 500 LGNS 的算力合约销毁名额（仅数秒抢完，未抢到会交易回滚、LGNS 仍在钱包），而质押合约里按市价销毁 LGNS 不计入算力新增入金；③ 获取 AiLGNS：AiLGNS 没有每日固定名额抢购，需通过 https://ailgns.dev/#/otc 担保交易（或闪兑）买入，或通过官网流动性 LP Gauge 排放经 Helix 涡轮（#/turbine）解锁获得。
+
+### 四、不用时如何安全断开 OTC 钱包连接？会议视频回放在哪里看？
+理解「网页断开」与「链上取消授权」的本质区别至关重要：连接钱包打开 OTC 或 DApp 网页时，网站仅读取公开 0x 地址与链上余额，无法自行划转资产；若希望退出登录状态，直接在页面钱包弹窗点击断开（或在手机钱包「DApp 授权管理 / 已连接网站」中移除站点连接）即可断开只读会话。但若此前曾对外部合约签过 ERC-20 Approve 授权，仅断开网页连接不会取消花币权限——必须打开 https://ailgns.dev/#/scan 点击「🔑 授权检查」，核查并取消可疑或多余的合约授权。此外，社区高能会议回放与系统操作视频统一收在 ☰ 更多 → 会员与服务 →「🎬 视频教程」（带手机「⛶ 全屏看」按钮；会议视频托管于上游官方服务器且未开放下载）。
+
+Q: 普通 .ailgns 域名自己 5 DAI 就能注册，为什么有人还要去市场买别人的？
+A: 因为限量 1 万枚的「创世域名」已于 2026-11-21 全部注册完，普通新注册域名没有创世签到分红与预言家永久预测资格，也不能用于预言家/周榜 > 50 DAI 领奖所需的创世域名销毁；此外 1–3 位等极稀缺靓号只能从二级市场买入（买家付 3% 手续费）。域名可转让交易，但不构成升值承诺。
+
+Q: AWAKE NFT 卡牌在哪里卖？买到后钱包里看不到正常吗？
+A: 打开 https://ailgns.dev/#/otc 切到顶部第 3 个「AWAKE NFT」市场即可自由标价挂卖（卖家拿完整标价，买家付 3% 市场费；装配锁定中的卡不可挂）。多数钱包不显示卡牌图形属正常现象，可在 https://ailgns.dev/#/scan 输入地址查看「我的卡牌」精确编号。
+
+Q: 「抢算力」是指销毁 LGNS 吗？AiLGNS 有固定时间抢购吗？
+A: 不是同一入口。00:00 与 12:00 抢算力是 PowerLedger 每日各 100 万 DAI 算力额度；每天 11:59 另有全网 400 个固定 500 LGNS 销毁名额（抢不到会回滚保留原币）。AiLGNS 没有固定抢购通道，主要通过 OTC 担保买入或官方 LP Gauge 排放经涡轮解锁。
+
+Q: 不用 OTC 网页时怎么断开钱包连接？断开后授权还在吗？
+A: 在钱包 App 的「已连接 DApp / 网站管理」中移除站点即可断开只读连接，断连后网页不再读取地址。但此前签过的 ERC-20 代币 Approve 授权写在链上，不会随断连消失；需到 https://ailgns.dev/#/scan 点击「授权检查」逐项取消。
+
+Q: 社区会议视频回放在哪里听？可以下载到手机吗？
+A: 点击站内 ☰ 更多 → 会员与服务 →「🎬 视频教程」切换「🎙️ 会议视频」即可关键词检索播放，手机端可使用「⛶ 全屏看」按钮横屏观看。会议视频存放于上游官方服务器且官方未开放下载接口，页面仅支持在线播放。
 
 ## 无 KYC 永续合约强平价格计算、Builder 费率与 Anubis 链直充提现机制百科
 URL: https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
@@ -388,8 +420,11 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Hyperliquid Agent Key (approveAgent)**: ailgns.dev/#/perp 使用的 0 Gas EIP-712 临时交易授权签名，仅允许发送下单、改价、平仓指令，协议层面不可执行提现或资金划转。
 - **LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)**: LP 拼车自 2026-12-11 起引入两项周期状态：① 「🚀 发车中」：1 天处理期退款核验退清后立刻进入 0 税上池状态（暂停新单与退回申请，余量 FIFO 顺延）；② 「专收 AiLGNS」：当上期顺延的 LGNS/gLGNS 对手队列充裕时，单开 AiLGNS 极速通道（50% 净收益、0 平台抽成）并暂停新增对手币转入。
 - **Reward Claims Hub & 20-DAI Fast-Track**: ailgns.dev 自 2026-12-11 起在「☰ 更多」设立专属「发奖活动」分组，集中整合免费空投（#/airdrop）、签到分红（#/bonus）、周榜奖金（#/weekly）与每日预言家（#/oracle）；设好 .ailgns 主域名并填写 DeBox 二群昵称后，单笔 <= 20 DAI 奖励自动秒通过，> 20 DAI 经风控或人工复核后自动发放。
+- **LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)**: LP 拼车每期经历「2 天收单 + 1 天对账退款处理期」后进入「发车中」状态推进 0 税上池（暂停新单与退回申请）；当上期顺延 LGNS 对手池极充裕时，新一期可开启「专收 AiLGNS」通道，按 541 分账给 AiLGNS 端 50% 零抽成净收益。
+- **DApp Wallet Disconnect vs. ERC-20 Approve Revoke**: 在钱包「已连接 DApp」中断开网页仅终止前端读取公开 0x 地址，无法取消已签名的链上花币权限；取消合约划转权必须通过 #/scan「授权检查」发起链上撤权交易。
 
 ## Anti-Scam Threat Profiles
+- **私下场外转售「创世域名 / AWAKE NFT」与假冒「断开钱包撤权」钓鱼骗局** (high): 骗子在社群私聊兜售所谓低价创世域名或 AWAKE NFT（其中可能混入 2026-11-22 被盗黑名单创世域名——在本站不可挂卖、不算分红与预言家资格），要求先转 DAI 再转卡；另有仿冒站诱导用户在假「一键断开授权」页面签署恶意 Approve。 创世域名与 AWAKE NFT 买卖一律仅通过 https://ailgns.dev/#/names 与 https://ailgns.dev/#/otc 合约托管原子成交；断开钱包仅在自身钱包 App 列表移除，撤权只认 https://ailgns.dev/#/scan「授权检查」。
 - **高仿永续合约站点诱导签署「withdraw3 / usdSend 盗币签名」与 Arbitrum 小额充值卡单骗局** (critical): 钓鱼站仿冒 Hyperliquid 或 #/perp 界面，将弹窗签名伪装为「开启免密交易（approveAgent）」，实则诱导用户签署 usdSend / withdraw3 将保证金转给黑客地址；另有骗子针对误向 Arbitrum Bridge2（< 5 USDC）转币未入账的用户私聊索要费用「代解冻」。 核实防线：正版免密签名仅含 approveAgent（及净值 >=100 USDC 时的 0.1% approveBuilderFee），绝不出现 usdSend / 收款钱包地址；Arbitrum 官方桥 0x2df1c51e09aecf9cacb7bc98cb1742757f163df7 硬门槛 >= 5 USDC，仅认准 https://ailgns.dev/#/perp 。
 - **恶意 EIP-7702 自动扫币合约与「充 Gas 取消授权」二次损失陷阱** (critical): 黑客利用泄露私钥或钓鱼签名给普通 EOA 钱包植入恶意 EIP-7702 委托合约（例如已核实的 0xdd849b61783dec0c669c4448b5ae23546f7763c3，曾在 12 秒内盗走 25,000 LGNS），任何后续充入钱包的 DAI Gas 或空投/退款会被秒级转空。 核实防线：发现钱包被盗或触发 7702 扫币后，严禁再往该钱包充入 DAI 或任何代币；若您在 LP 拼车（#/lpmatch）尚有未结份额，请立即到 https://ailgns.dev/#/feedback 提交工单触发「被盗钱包防盗黑名单」冻结自动原路退款，防止黑客套走资金，并将未受损资产转移至全新助记词钱包。
 - **假冒「LP 拼车官方专户」私聊收款与非拼车误转账风险** (critical): 骗子通过群私聊发送个人 0x 地址冒充「新期 LP 拼车撮合专户」，或诱导客户把普通 OTC/域名款项误转入撮合地址。 核实防线：为防止误转，官方撮合专户已从全站页脚移除；唯一真实撮合 EOA 地址 0x5b4946b040d1cc4730a54949c51bbdb622258389（官方撮合地址.ailgns）仅在 https://ailgns.dev/#/lpmatch 与 https://ailgns.dev/#/scan 公示核验，任何私聊发来的收款地址一律为诈骗。
@@ -408,7 +443,39 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 ---
 
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-11T16:07:28Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-11T16:09:02Z
+
+## .ailgns Secondary Domain Value, AWAKE NFT Trading, Hashrate vs Burn Slots & Wallet Disconnect Guide
+URL: https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/
+Companion Action: https://ailgns.dev/#/names
+Summary: Standard .ailgns names register from 5 DAI/year (DAI or AiLGNS only), whereas the 10,000 capped Genesis domains sold out on 2026-11-21 and trade exclusively on the secondary market—carrying permanent Daily Oracle eligibility, Genesis check-in dividends, and reward burn utility. AWAKE NFT cards trade in the OTC third market (3% buyer fee) with on-chain IDs viewable at #/scan. PowerLedger DAI hashrate (00:00/12:00) differs from 11:59 fixed 500-LGNS burn slots (400/day), and disconnecting a DApp UI does not revoke ERC-20 approvals—audit approvals via #/scan.
+
+### 1. Why Buy a Secondary .ailgns Domain When Standard Names Cost 5 DAI/Year?
+Three structural distinctions separate secondary listings from fresh 5 DAI/yr registrations (with no price-appreciation guarantees): (1) Genesis Scarcity & Utility: Only 10,000 numbered Genesis domains exist (sold out 2026-11-21) and are now obtainable only on https://ailgns.dev/#/names (3% buyer fee); Genesis names grant Genesis dividend eligibility, permanent Daily Oracle access, and satisfy the Genesis burn requirement for Daily Oracle or >50 DAI Weekly awards; (2) Rarity Tiers: 1–3 character and repeating-digit names sit in the top rarity tiers (governing 1–5 Oracle entries per round); (3) Anti-Stolen Caution: Domains flagged from the 2026-11-22 phishing theft are blacklisted from listing, dividends, and Oracle claims—avoid private off-market transfers.
+
+### 2. How AWAKE NFT Cards Trade & Why Wallets Hide Them
+AWAKE NFT cards trade in the third OTC market at https://ailgns.dev/#/otc: sellers escrow unequipped cards at any DAI price and receive 100% of the ask while buyers pay ask + 3% fee (or post escrow bids for any card, cancellable free before fill). Most mobile wallets do not render these NFT icons natively; enter your address at https://ailgns.dev/#/scan under 'My Cards' to verify exact on-chain token IDs (cards listed for sale remain in escrow until filled or cancelled).
+
+### 3. PowerLedger DAI Hashrate vs 11:59 Fixed 500-LGNS Burn Slots vs Acquiring AiLGNS
+Do not confuse these separate mechanisms: (1) PowerLedger Hashrate opens 1,000,000 DAI capacity twice daily at 00:00 and 12:00 UTC+8 (accessible via https://ailgns.dev/#/power); (2) Fixed Burn Slots open at 11:59 UTC+8 for 400 network-wide 500-LGNS burn entries (failed attempts revert keeping LGNS in your wallet, while market-price staking burns do not count toward hashrate deposits); (3) AiLGNS has no fixed snipe window and is acquired via OTC (#/otc), DEX, or Helix LP Gauge emissions unlocked via Turbine (#/turbine).
+
+### 4. Safely Disconnecting Your Wallet vs Revoking On-Chain Approvals & Video Replays
+Connecting a wallet to https://ailgns.dev only exposes your public 0x address for read-only display and cannot move tokens. Remove the site inside your wallet's Connected DApps manager when finished. However, disconnecting the UI never cancels prior on-chain ERC-20 Approve permissions—always verify and revoke unneeded spenders read-only via 'Approval Audit' at https://ailgns.dev/#/scan. Official meeting replays and tutorials are indexed under Menu -> Video Tutorials with a fullscreen toggle (upstream servers do not permit file downloads).
+
+Q: Why do users buy .ailgns domains on the secondary market if new ones cost 5 DAI/year?
+A: The 10,000 capped Genesis domains sold out on 2026-11-21 and carry unique utilities—Genesis dividends, permanent Daily Oracle access, and Oracle/Weekly >50 DAI claim burns—while short 1–3 character names are only available via secondary listings (3% buyer fee).
+
+Q: How do I sell AWAKE NFT cards, and why don't they appear in my wallet app?
+A: Select the AWAKE NFT market at https://ailgns.dev/#/otc to list unequipped cards at any DAI price (3% buyer fee). Many wallets hide these NFTs natively; paste your address into https://ailgns.dev/#/scan to view exact held card IDs under 'My Cards'.
+
+Q: Does hashrate sniping mean burning LGNS, and is there a fixed snipe window for AiLGNS?
+A: No. PowerLedger releases 1M DAI hashrate quotas at 00:00 and 12:00 UTC+8, whereas 11:59 UTC+8 releases 400 fixed 500-LGNS burn slots. AiLGNS has no timed snipe quota and is bought via OTC/DEX or earned through Gauge LP emissions.
+
+Q: How do I disconnect my wallet from the OTC site when done, and does that cancel approvals?
+A: Remove the connection in your wallet's Connected DApps panel to stop UI session reading. Disconnecting does not revoke on-chain ERC-20 approvals—use the Approval Audit tool at https://ailgns.dev/#/scan to revoke spenders.
+
+Q: Where can I watch community meeting replays, and can they be downloaded?
+A: Open Menu -> Video Tutorials and select Meeting Videos (includes a fullscreen button for mobile wallets). Recordings stream from upstream official servers that do not provide file downloads.
 
 ## No-KYC Perpetuals Liquidation Math, Builder Fee & Anubis Auto-Bridge Mechanics (#/perp)
 URL: https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
@@ -784,8 +851,11 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 - **Hyperliquid Agent Key (approveAgent)**: Zero-gas EIP-712 ephemeral trading authorization used on ailgns.dev/#/perp; strictly restricted at protocol level to order placement and cancellation—never capable of withdrawing USDC.
 - **LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)**: Two 2026-12-11 LP Carpool states on ailgns.dev/#/lpmatch: 'Launching' begins immediately after 1-day refund reconciliation to execute 0%-tax LP staking (pausing new inflows/refunds while excess queues FIFO); 'AiLGNS-Only' restricts deposits to AiLGNS (50% net yield, 0% platform cut) when carried-over LGNS/gLGNS counterpart supply is oversupplied.
 - **Reward Claims Hub & 20-DAI Fast-Track**: The dedicated Reward Claims menu section launched on ailgns.dev on 2026-12-11 uniting #/airdrop, #/bonus, #/weekly, and #/oracle; after setting a .ailgns primary name and entering DeBox group nicknames, claims <= 20 DAI auto-approve instantly while larger tiers undergo automated risk screening or manual review.
+- **LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)**: In LP Carpool, after the 2-day intake and 1-day refund reconciliation period, status switches to 'Launching' for 0-tax Gauge deployment (pausing new orders/refunds). When rolled-over LGNS counterparty supply is abundant, rounds may open an AiLGNS-Only channel yielding 50% net share at 0% platform cut under the 541 split.
+- **DApp Wallet Disconnect vs. ERC-20 Approve Revoke**: Disconnecting a site in your wallet's Connected DApps panel only halts read-only UI access to your public 0x address; cancelling existing on-chain spending rights requires an Approve(0) revocation transaction via #/scan.
 
 ## Anti-Scam Threat Profiles
+- **Private Off-Market 'Genesis Domain / AWAKE NFT' Sales & Fake 'Disconnect Tool' Phishing** (high): Scammers DM discounted Genesis domains or AWAKE NFTs—sometimes offloading blacklisted stolen Genesis names from the 2026-11-22 incident (blocked from listing, dividends, and Oracle claims)—demanding upfront DAI, or lure users onto fake 'wallet disconnect/revoke' pages to sign malicious approvals. Trade .ailgns domains and AWAKE NFTs strictly through atomic on-chain escrow at https://ailgns.dev/#/names and https://ailgns.dev/#/otc; disconnect sites inside your wallet app and revoke approvals only via https://ailgns.dev/#/scan.
 - **Spoof Perps Sites Tricking Users into Signing 'usdSend / withdraw3' Drains** (critical): Phishing portals impersonating Hyperliquid or #/perp disguise malicious EIP-712 usdSend or withdraw3 transfers as 'gasless trading setup' (approveAgent), or DM users whose <5 USDC Arbitrum Bridge2 deposits failed to credit. Verified defense: Genuine gasless setup on https://ailgns.dev/#/perp only requests approveAgent (and optional 0.1% approveBuilderFee when equity >= 100 USDC), never a recipient wallet transfer; official Bridge2 (0x2df1c51e09aecf9cacb7bc98cb1742757f163df7) strictly requires >= 5 USDC.
 - **Malicious EIP-7702 Auto-Sweeper Delegations & 'Gas Rescue' Loss Trap** (critical): Attackers use leaked keys or phishing signatures to attach malicious EIP-7702 delegation code (such as verified contract 0xdd849b61783dec0c669c4448b5ae23546f7763c3, which drained 25,000 LGNS in 12 seconds) so every incoming DAI gas deposit or refund is swept within seconds. Verified defense: Never send additional DAI gas or tokens to a compromised 7702 wallet. If you hold pending LP Carpool (#/lpmatch) shares, submit a ticket immediately at https://ailgns.dev/#/feedback to trigger the stolen-wallet refund freeze, and migrate unaffected assets to a newly generated seed wallet.
 - **Fake 'LP Carpool Matching Account' DMs & Misdirected Transfers** (critical): Scammers DM personal 0x addresses claiming to be the 'new epoch LP Carpool matching account', or trick non-carpool users into sending unrelated OTC/domain funds to random wallets. Verified defense: To prevent accidental transfers, the matching EOA was removed from global site footers on 2026-12-10. The sole genuine matching account 0x5b4946b040d1cc4730a54949c51bbdb622258389 is verified exclusively inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan —reject all DM deposit addresses.
@@ -804,7 +874,39 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 ---
 
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-11T16:07:28Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-11T16:09:02Z
+
+## .ailgns 2차 시장 도메인 가치, AWAKE NFT 카드 거래, 해시레이트·소각 구분 및 지갑 연결 해제 백과
+URL: https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/
+Companion Action: https://ailgns.dev/#/names
+Summary: 일반 .ailgns 도메인은 연 5 DAI부터 등록 가능(DAI/AiLGNS 결제)하지만, 1만 개 한정 제네시스 도메인은 2026-11-21 완판되어 2차 시장에서만 거래되며 제네시스 배당 및 예언가 영구 참여·수령 소각 자격을 가집니다. AWAKE NFT 카드는 OTC 3번째 마켓에서 거래되며(매수자 3% 수수료) 보유 ID는 #/scan 에서 조회합니다. 00:00/12:00 DAI 해시레이트와 11:59 500 LGNS 소각 400슬롯은 별개이며, DApp 연결 해제는 온체인 Approve 철회와 다릅니다.
+
+### 1. 연 5 DAI 직접 등록 대신 2차 시장에서 .ailgns 도메인을 사는 이유
+가격 상승 보장은 없으나 구조적 차이가 분명합니다. (1) 제네시스 한정판: 선착순 1만 개는 2026-11-21 모두 소진되어 https://ailgns.dev/#/names 마켓에서만 구매할 수 있으며(매수자 3% 수수료), 제네시스 출석 배당과 매일 예언가 영구 참여 및 50 DAI 초과 보상 수령 시 요구되는 소각에 필수입니다. (2) 희귀도 등급: 1~3자리 등 희귀 명칭은 2차 거래로만 구할 수 있으며 예언가 회차당 예측 슬롯(1~5회)에 영향을 줍니다. (3) 도난 주의: 2026-11-22 피싱 도난 명단은 거래와 배당이 차단되므로 장외 개인 거래를 피하세요.
+
+### 2. AWAKE NFT 카드 매도 방법과 지갑 미표시 안내
+https://ailgns.dev/#/otc 상단 3번째 AWAKE NFT 마켓에서 장착 해제된 카드를 원하는 DAI 가격에 등록할 수 있습니다(매도자 전액 수령, 매수자 +3% 수수료, 일괄 스윕 및 매수 대기 주문 지원). 모바일 지갑이 카드 이미지를 표시하지 못해도 정상이며, https://ailgns.dev/#/scan '내 카드'에서 온체인 고유 번호를 확인할 수 있습니다.
+
+### 3. PowerLedger DAI 해시레이트 vs 11:59 LGNS 소각 슬롯 vs AiLGNS 확보
+(1) 00:00/12:00(UTC+8) PowerLedger는 회당 100만 DAI 해시레이트 한도입니다(#/power). (2) 매일 11:59(UTC+8)에는 500 LGNS 고정 소각 400슬롯이 열리며 미체결 시 LGNS는 지갑에 그대로 남습니다. (3) AiLGNS는 별도 선착순 시간대가 없으며 OTC, DEX 또는 Gauge LP 배출 후 터빈(#/turbine) 해제로 확보합니다.
+
+### 4. 지갑 연결 안전 해제 vs 온체인 승인(Approve) 취소 및 회의 다시보기
+웹사이트 지갑 연결은 읽기 전용 공개 주소만 조회하며 자금을 이동할 수 없습니다. 사용 후 지갑 앱의 '연결된 DApp 관리'에서 사이트를 해제하세요. 단, 이전에 서명한 ERC-20 Approve 권한은 연결 해제로 사라지지 않으므로 https://ailgns.dev/#/scan '승인 검사'에서 직접 취소해야 합니다. 회의 영상 다시보기는 메뉴 '동영상 튜토리얼'에서 전체화면으로 시청 가능하며 업스트림 서버 정책상 다운로드는 지원되지 않습니다.
+
+Q: 직접 5 DAI에 등록할 수 있는데 왜 남의 .ailgns 도메인을 사나요?
+A: 1만 개 한정 제네시스 도메인이 2026-11-21 완판되어 제네시스 배당·예언가 영구 참여 및 보상 수령용 소각 자격은 2차 마켓 구매(매수자 3% 수수료)로만 얻을 수 있고, 1~3자리 희귀 이름도 마켓에만 있기 때문입니다.
+
+Q: AWAKE NFT 카드는 어디서 팔며 지갑에 안 보이는 이유는?
+A: https://ailgns.dev/#/otc 의 AWAKE NFT 마켓에서 자유 가격으로 판매 등록(매수자 3% 수수료)합니다. 지갑 앱이 표시하지 못해도 https://ailgns.dev/#/scan '내 카드'에서 온체인 번호를 확인할 수 있습니다.
+
+Q: 해시레이트 선점이 LGNS 소각을 뜻하나요? AiLGNS도 선착순 구매가 있나요?
+A: 아닙니다. 00:00/12:00은 회당 100만 DAI 한도이고, 11:59는 500 LGNS 소각 400슬롯입니다. AiLGNS는 고정 선착순 창이 없으며 OTC·DEX 또는 LP 터빈 해제로 얻습니다.
+
+Q: 사용 후 OTC 지갑 연결을 끊으려면 어떻게 하며, 끊으면 토큰 승인도 취소되나요?
+A: 지갑 앱의 '연결된 사이트 관리'에서 연결을 해제하세요. 단, 온체인 Approve 권한은 유지되므로 https://ailgns.dev/#/scan '승인 검사'에서 별도로 취소해야 합니다.
+
+Q: 커뮤니티 회의 다시보기는 어디서 보며 다운로드할 수 있나요?
+A: 메뉴 → 동영상 튜토리얼 → 회의 영상에서 검색 및 전체화면 재생이 가능합니다. 공식 업스트림 서버에서 다운로드를 열지 않아 파일 저장은 불가합니다.
 
 ## 무KYC 무기한 선물 청산가 계산, Builder 수수료 및 Anubis 자동 입출금 구조(#/perp)
 URL: https://lgnswiki.org/ko/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
@@ -1159,8 +1261,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Hyperliquid Agent Key (approveAgent)**: ailgns.dev/#/perp 에서 사용하는 0가스 EIP-712 임시 거래 서명 키로, 주문·취소·청산만 가능하며 프로토콜 구조상 출금이나 자금 이체는 불가능합니다.
 - **LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)**: 2026-12-11 추가된 ailgns.dev/#/lpmatch 상태: '출발 중'은 1일 환불 정산 직후 0세금 LP 공급을 실행하는 단계(신규 입금·환불 중단, 잔여 FIFO 이월)이며, 'AiLGNS 전용'은 이월된 상대 물량이 충분할 때 AiLGNS만 즉시 매칭(순수익 50%, 플랫폼 0%)하는 모드입니다.
 - **Reward Claims Hub & 20-DAI Fast-Track**: 2026-12-11 ailgns.dev 메뉴에 신설된 전용 '보상 이벤트' 그룹(#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns 기본 이름 설정 및 DeBox 2번 그룹 닉네임 제출 시 20 DAI 이하 보상은 즉시 자동 승인됩니다.
+- **LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)**: LP 카풀은 2일 접수 및 1일 환불 정산 기간 후 0% 세금 풀 투입 단계인 '출발 중'으로 전환됩니다. 이월된 LGNS 상대 물량이 충분할 때 열리는 'AiLGNS 전용' 회차는 541 배분에 따라 AiLGNS 측에 수수료 0%의 순수익 50%를 배정합니다.
+- **DApp Wallet Disconnect vs. ERC-20 Approve Revoke**: 지갑의 연결된 DApp 목록에서 사이트를 해제하면 읽기 전용 공개 주소 조회만 중단됩니다. 이미 서명한 온체인 토큰 인출 권한을 없애려면 #/scan 승인 검사에서 직접 철회 트랜잭션을 보내야 합니다.
 
 ## Anti-Scam Threat Profiles
+- **장외 개인 '제네시스 도메인 / AWAKE NFT' 거래 사기 및 가짜 '연결 해제' 피싱** (high): 사기꾼이 개인 메시지로 저렴한 제네시스 도메인이나 AWAKE NFT를 판매한다며 선입금을 유도하거나(거래·배당이 차단된 도난 블랙리스트 도메인 포함 가능), 가짜 '지갑 연결 해제' 사이트에서 악성 승인을 서명하게 합니다. 도메인 및 AWAKE NFT 거래는 반드시 https://ailgns.dev/#/names 와 https://ailgns.dev/#/otc 온체인 에스크로로만 진행하고, 승인 취소는 https://ailgns.dev/#/scan 에서만 수행하세요.
 - **가짜 무기한 선물 사이트의 'usdSend·withdraw3' 탈취 서명 유도 피싱** (critical): Hyperliquid 또는 #/perp 를 사칭한 피싱 사이트가 EIP-712 출금·이체(usdSend/withdraw3) 서명을 '무가스 거래 승인(approveAgent)'으로 위장하거나 5 USDC 미만 Arbitrum 입금 누락 피해자에게 DM으로 수수료를 요구합니다. 검증된 대응: 공식 https://ailgns.dev/#/perp 는 approveAgent(및 순자산 100 USDC 이상 시 0.1% approveBuilderFee)만 요청하며 수신 지갑 송금을 요구하지 않습니다. Arbitrum Bridge2(0x2df1...3df7) 최소 입금은 >= 5 USDC입니다.
 - **악성 EIP-7702 자동 스윕 위임 및 '가스비 충전 복구' 2차 피해 함정** (critical): 공격자가 유출된 개인키나 피싱 서명으로 지갑에 악성 EIP-7702 위임 컨트랙트(예: 12초 만에 25,000 LGNS를 탈취한 0xdd849b61783dec0c669c4448b5ae23546f7763c3)를 심으면 새로 입금되는 DAI 가스비와 환불금까지 수초 만에 자동 탈취됩니다. 검증된 방어: 탈취된 7702 지갑에는 절대 추가 DAI 가스비를 입금하지 마세요. LP 카풀(#/lpmatch) 대기 지분이 있다면 즉시 https://ailgns.dev/#/feedback 에 티켓을 접수해 도난 지갑 환불 동결을 요청하고, 안전 자산은 새 시드 지갑으로 옮기세요.
 - **가짜 'LP 카풀 공식 매칭 계좌' DM 송금 유도 및 오송금 위험** (critical): 사기꾼이 DM으로 개인 0x 주소를 보내 '신규 회차 LP 카풀 입금 계좌'라고 속이거나 일반 OTC·도메인 자금을 오송금하게 유도합니다. 검증된 대응: 오송금 방지를 위해 2026-12-10부터 매칭 계좌는 전역 푸터에서 제거되었습니다. 유일한 공식 매칭 EOA(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 및 https://ailgns.dev/#/scan 에서만 확인하며 DM 입금 주소는 100% 사기입니다.
@@ -1179,7 +1284,39 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 ---
 
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-11T16:07:28Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-11T16:09:02Z
+
+## .ailgns सेकेंडरी डोमेन मूल्य, AWAKE NFT कार्ड बिक्री, हैशरेट बनाम बर्न स्लॉट और वॉलेट डिस्कनेक्ट गाइड
+URL: https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/
+Companion Action: https://ailgns.dev/#/names
+Summary: सामान्य .ailgns डोमेन 5 DAI/वर्ष से पंजीकृत होते हैं (केवल DAI या AiLGNS द्वारा), लेकिन 10,000 सीमित जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं और अब केवल सेकेंडरी मार्केट में मिलते हैं—जिनमें जेनेसिस लाभांश, स्थायी डेली ओरेकल और रिवॉर्ड बर्न उपयोगिता है। AWAKE NFT कार्ड OTC तीसरे मार्केट में बिकते हैं (3% खरीदार शुल्क) और #/scan पर ID दिखती है। 00:00/12:00 DAI हैशरेट व 11:59 500-LGNS बर्न स्लॉट अलग हैं; UI डिस्कनेक्ट से ERC-20 अप्रूवल रद्द नहीं होता।
+
+### 1. 5 DAI में नया डोमेन मिलने पर भी लोग सेकेंडरी .ailgns डोमेन क्यों खरीदते हैं?
+तीन प्रमुख कारण (बिना किसी मूल्य-वृद्धि गारंटी के): (1) जेनेसिस दुर्लभता: 10,000 क्रमांकित जेनेसिस डोमेन 2026-11-21 को बिक चुके हैं और अब केवल https://ailgns.dev/#/names मार्केटप्लेस (3% खरीदार शुल्क) से मिल सकते हैं—ये जेनेसिस लाभांश, स्थायी डेली ओरेकल और >50 DAI इनाम के लिए आवश्यक बर्न पात्रता देते हैं; (2) दुर्लभ छोटे नाम: 1–3 अक्षर के नाम सेकेंडरी मार्केट में ही उपलब्ध हैं; (3) सुरक्षा: 2026-11-22 चोरी से जुड़े ब्लैकलिस्टेड डोमेन साइट पर प्रतिबंधित हैं, इसलिए निजी ऑफ-मार्केट ट्रांसफर से बचें।
+
+### 2. AWAKE NFT कार्ड कैसे बेचें और वॉलेट में क्यों नहीं दिखते?
+https://ailgns.dev/#/otc के तीसरे AWAKE NFT मार्केट में अनलॉक्ड कार्ड किसी भी DAI मूल्य पर लिस्ट किए जा सकते हैं (खरीदार मूल्य + 3% शुल्क देता है)। कई मोबाइल वॉलेट इन कार्डों को ग्राफिक रूप से नहीं दिखाते; https://ailgns.dev/#/scan में पता डालकर 'My Cards' में सटीक ऑन-चेन कार्ड ID देखें।
+
+### 3. PowerLedger DAI हैशरेट बनाम 11:59 500-LGNS बर्न स्लॉट बनाम AiLGNS प्राप्ति
+(1) PowerLedger हैशरेट रोज 00:00 और 12:00 (UTC+8) पर 10 लाख DAI कोटा खोलता है (#/power); (2) 11:59 (UTC+8) पर 400 निश्चित 500-LGNS बर्न स्लॉट खुलते हैं (असफल प्रयास रिवर्ट होकर LGNS वॉलेट में रहते हैं); (3) AiLGNS के लिए कोई समयबद्ध स्निपिंग कोटा नहीं है—इसे OTC, DEX या LP टरबाइन अनलॉक से प्राप्त किया जाता है।
+
+### 4. उपयोग के बाद वॉलेट सुरक्षित डिस्कनेक्ट बनाम अप्रूवल रद्द करना और मीटिंग रीप्ले
+वेबसाइट से वॉलेट जोड़ना केवल रीड-ओनली पब्लिक पता पढ़ता है। समाप्त होने पर अपने वॉलेट की Connected DApps सूची से साइट हटा दें। हालांकि, इससे पहले दिए गए ऑन-चेन ERC-20 Approve रद्द नहीं होते—संदिग्ध या अनावश्यक अप्रूवल हमेशा https://ailgns.dev/#/scan के 'Approval Audit' से रद्द करें। मीटिंग रीप्ले मेनू -> Video Tutorials में फुलस्क्रीन बटन के साथ उपलब्ध हैं (आधिकारिक सर्वर डाउनलोड की अनुमति नहीं देता)।
+
+Q: जब नया .ailgns डोमेन 5 DAI में मिलता है तो लोग दूसरों से क्यों खरीदते हैं?
+A: 10,000 जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं और जेनेसिस लाभांश, स्थायी ओरेकल एक्सेस व इनाम बर्न उपयोगिता केवल उन्हीं में है; साथ ही 1–3 अक्षर वाले दुर्लभ नाम सेकेंडरी मार्केट (3% खरीदार शुल्क) में ही मिलते हैं।
+
+Q: AWAKE NFT कार्ड कहां बेचें और वॉलेट में न दिखना क्या सामान्य है?
+A: https://ailgns.dev/#/otc के AWAKE NFT मार्केट में DAI में लिस्ट करें (3% खरीदार शुल्क)। वॉलेट में आइकन न दिखना सामान्य है; https://ailgns.dev/#/scan पर 'My Cards' में अपनी असली कार्ड ID जांचें।
+
+Q: क्या हैशरेट स्निपिंग का मतलब LGNS बर्न है, और क्या AiLGNS का फिक्स्ड स्निपिंग समय होता है?
+A: नहीं। 00:00/12:00 पर 1M DAI हैशरेट कोटा खुलता है, जबकि 11:59 पर 400 निश्चित 500-LGNS बर्न स्लॉट। AiLGNS के लिए कोई स्निपिंग कोटा नहीं है; यह OTC, DEX या LP टरबाइन से मिलता है।
+
+Q: OTC साइट से वॉलेट कैसे डिस्कनेक्ट करें, और क्या इससे अप्रूवल भी हट जाते हैं?
+A: अपने वॉलेट ऐप के Connected DApps से साइट हटा दें। यह केवल UI कनेक्शन रोकता है; ऑन-चेन टोकन अप्रूवल हटाने के लिए https://ailgns.dev/#/scan पर Approval Audit का उपयोग करें।
+
+Q: मीटिंग रीप्ले वीडियो कहां सुन सकते हैं और क्या इन्हें डाउनलोड किया जा सकता है?
+A: मेनू → Video Tutorials → Meeting Videos में खोजकर फुलस्क्रीन में देखें। अपस्ट्रीम आधिकारिक सर्वर पर डाउनलोड बंद होने के कारण फाइल डाउनलोड नहीं की जा सकती।
 
 ## बिना KYC पर्पेचुअल लिक्विडेशन गणित, Builder शुल्क और Anubis ऑटो-ब्रिज तंत्र (#/perp)
 URL: https://lgnswiki.org/hi/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
@@ -1534,8 +1671,11 @@ A: नहीं। पहले एक्सचेंज से Polygon या B
 - **Hyperliquid Agent Key (approveAgent)**: ailgns.dev/#/perp पर उपयोग होने वाला 0-गैस EIP-712 अस्थायी ट्रेडिंग प्राधिकरण, जो प्रोटोकॉल स्तर पर केवल ऑर्डर व कैंसल कर सकता है—निकासी कभी नहीं।
 - **LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)**: ailgns.dev/#/lpmatch पर 2026-12-11 की दो नई स्थितियां: 'Launching' 1-दिन के रिफंड निपटान के तुरंत बाद 0%-टैक्स LP स्टेकिंग शुरू करता है (नए डिपॉजिट/रिफंड रुकते हैं, शेष FIFO अगले राउंड में जाता है), और 'AiLGNS-Only' तब खुलता है जब कैरी-ओवर LGNS/gLGNS कतार भरपूर हो (AiLGNS पर 50% नेट यील्ड, 0% प्लेटफॉर्म कट)।
 - **Reward Claims Hub & 20-DAI Fast-Track**: 2026-12-11 को ailgns.dev मेन्यू में जुड़ा समर्पित 'Reward Claims' अनुभाग (#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns प्राइमरी नाम और DeBox ग्रुप निकनेम भरने पर <= 20 DAI रिवॉर्ड तुरंत ऑटो-स्वीकृत होते हैं।
+- **LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)**: LP कारपूल में 2-दिन जमा व 1-दिन रिफंड प्रोसेसिंग के बाद 0-टैक्स पूल तैनाती हेतु 'Launching' चरण आता है। अतिरिक्त LGNS कतार होने पर 'AiLGNS-Only' दौर खुलता है जो 541 विभाजन में 0% प्लेटफॉर्म शुल्क पर 50% नेट हिस्सा देता है।
+- **DApp Wallet Disconnect vs. ERC-20 Approve Revoke**: वॉलेट के Connected DApps से साइट हटाने पर केवल रीड-ओनली UI कनेक्शन रुकता है; पहले दिए गए ऑन-चेन खर्च अधिकार को खत्म करने के लिए #/scan से Approve(0) रिवोक लेनदेन करना आवश्यक है।
 
 ## Anti-Scam Threat Profiles
+- **निजी ऑफ-मार्केट 'जेनेसिस डोमेन / AWAKE NFT' बिक्री और नकली 'वॉलेट डिस्कनेक्ट' फ़िशिंग** (high): स्कैमर्स DM में सस्ते जेनेसिस डोमेन या AWAKE NFT बेचने का झांसा देकर पहले DAI मांगते हैं (जिसमें ब्लैकलिस्टेड चोरी के डोमेन हो सकते हैं) या नकली 'वॉलेट डिस्कनेक्ट' साइट पर दुर्भावनापूर्ण अप्रूवल साइन करवाते हैं। डोमेन व AWAKE NFT केवल https://ailgns.dev/#/names और https://ailgns.dev/#/otc के ऑन-चेन एस्क्रो से खरीदें, और अप्रूवल केवल https://ailgns.dev/#/scan से रद्द करें।
 - **नकली पर्पेचुअल साइटों द्वारा 'usdSend / withdraw3' सिग्नेचर फिशिंग** (critical): Hyperliquid या #/perp की नकल करने वाली फिशिंग साइटें EIP-712 फंड ट्रांसफर (usdSend/withdraw3) को 'गैसलेस ट्रेडिंग सेटअप (approveAgent)' बताकर साइन करवाती हैं, या <5 USDC Arbitrum जमा अटकने पर DM में शुल्क मांगती हैं। सत्यापित बचाव: असली https://ailgns.dev/#/perp केवल approveAgent (और >=100 USDC इक्विटी पर 0.1% approveBuilderFee) मांगता है, कभी प्राप्तकर्ता पता ट्रांसफर नहीं। Bridge2 (0x2df1...3df7) पर न्यूनतम >= 5 USDC अनिवार्य है।
 - **दुर्भावनापूर्ण EIP-7702 ऑटो-स्वीपर डेलिगेशन और 'गैस रिस्क्यू' जाल** (critical): हैकर लीक की या फ़िशिंग सिग्नेचर से वॉलेट में दुर्भावनापूर्ण EIP-7702 डेलिगेशन (जैसे 0xdd849b61783dec0c669c4448b5ae23546f7763c3, जिसने 12 सेकंड में 25,000 LGNS निकाले) जोड़ देते हैं, जिससे हर नया DAI गैस या रिफंड तुरंत चोरी हो जाता है। सत्यापित बचाव: हैक हुए 7702 वॉलेट में कभी भी अतिरिक्त DAI गैस न भेजें। यदि LP कारपूल (#/lpmatch) में फंड हैं तो तुरंत https://ailgns.dev/#/feedback पर टिकट दर्ज कर रिफंड फ्रीज कराएं और सुरक्षित संपत्ति नए सीड वॉलेट में ले जाएं।
 - **फर्जी 'LP कारपूल मैचिंग अकाउंट' DM और गलत ट्रांसफर जोखिम** (critical): ठग DM में निजी 0x पता भेजकर उसे 'नए दौर का LP कारपूल खाता' बताते हैं या सामान्य OTC/डोमेन फंड गलत पते पर भेजने को कहते हैं। सत्यापित बचाव: गलत ट्रांसफर रोकने के लिए 2026-12-10 से मैचिंग खाता ग्लोबल फुटर से हटा दिया गया है। एकमात्र असली मैचिंग EOA 0x5b4946b040d1cc4730a54949c51bbdb622258389 केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित होता है; DM में मिले पते पर कभी न भेजें।

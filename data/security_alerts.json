@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-domain-transfer-and-nft-escrow-scam",
+      "severity": "high",
+      "zh": [
+        "私下场外转售「创世域名 / AWAKE NFT」与假冒「断开钱包撤权」钓鱼骗局",
+        "骗子在社群私聊兜售所谓低价创世域名或 AWAKE NFT（其中可能混入 2026-11-22 被盗黑名单创世域名——在本站不可挂卖、不算分红与预言家资格），要求先转 DAI 再转卡；另有仿冒站诱导用户在假「一键断开授权」页面签署恶意 Approve。",
+        "创世域名与 AWAKE NFT 买卖一律仅通过 https://ailgns.dev/#/names 与 https://ailgns.dev/#/otc 合约托管原子成交；断开钱包仅在自身钱包 App 列表移除，撤权只认 https://ailgns.dev/#/scan「授权检查」。"
+      ],
+      "en": [
+        "Private Off-Market 'Genesis Domain / AWAKE NFT' Sales & Fake 'Disconnect Tool' Phishing",
+        "Scammers DM discounted Genesis domains or AWAKE NFTs—sometimes offloading blacklisted stolen Genesis names from the 2026-11-22 incident (blocked from listing, dividends, and Oracle claims)—demanding upfront DAI, or lure users onto fake 'wallet disconnect/revoke' pages to sign malicious approvals.",
+        "Trade .ailgns domains and AWAKE NFTs strictly through atomic on-chain escrow at https://ailgns.dev/#/names and https://ailgns.dev/#/otc; disconnect sites inside your wallet app and revoke approvals only via https://ailgns.dev/#/scan."
+      ],
+      "ko": [
+        "장외 개인 '제네시스 도메인 / AWAKE NFT' 거래 사기 및 가짜 '연결 해제' 피싱",
+        "사기꾼이 개인 메시지로 저렴한 제네시스 도메인이나 AWAKE NFT를 판매한다며 선입금을 유도하거나(거래·배당이 차단된 도난 블랙리스트 도메인 포함 가능), 가짜 '지갑 연결 해제' 사이트에서 악성 승인을 서명하게 합니다.",
+        "도메인 및 AWAKE NFT 거래는 반드시 https://ailgns.dev/#/names 와 https://ailgns.dev/#/otc 온체인 에스크로로만 진행하고, 승인 취소는 https://ailgns.dev/#/scan 에서만 수행하세요."
+      ],
+      "hi": [
+        "निजी ऑफ-मार्केट 'जेनेसिस डोमेन / AWAKE NFT' बिक्री और नकली 'वॉलेट डिस्कनेक्ट' फ़िशिंग",
+        "स्कैमर्स DM में सस्ते जेनेसिस डोमेन या AWAKE NFT बेचने का झांसा देकर पहले DAI मांगते हैं (जिसमें ब्लैकलिस्टेड चोरी के डोमेन हो सकते हैं) या नकली 'वॉलेट डिस्कनेक्ट' साइट पर दुर्भावनापूर्ण अप्रूवल साइन करवाते हैं।",
+        "डोमेन व AWAKE NFT केवल https://ailgns.dev/#/names और https://ailgns.dev/#/otc के ऑन-चेन एस्क्रो से खरीदें, और अप्रूवल केवल https://ailgns.dev/#/scan से रद्द करें।"
+      ]
+    },
+    {
       "id": "fake-perps-agent-withdraw-phishing",
       "severity": "critical",
       "zh": [

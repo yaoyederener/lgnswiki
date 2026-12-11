@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-11T16:07:28Z",
+  "updated_utc": "2026-12-11T16:09:02Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,30 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 64,
-  "total_glossary_terms": 29,
-  "total_security_threats": 14,
+  "total_articles": 68,
+  "total_glossary_terms": 31,
+  "total_security_threats": 15,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
+      "section": "basics",
+      "updated": "2026-12-11",
+      "title": ".ailgns 二级市场域名价值、AWAKE NFT 卡牌交易、算力与销毁名额区别及安全断开钱包百科",
+      "summary": "在 Anubis 生态中，普通 .ailgns 域名 5 DAI/年起即可注册（仅限 DAI 或 AiLGNS 付款），但前 1 万枚带永久编号的「创世域名」已于 2026-11-21 全部售罄，只能在二级域名市场购入，且具备创世签到分红与每日预言家永久预测/领奖销毁资格。AWAKE NFT 卡牌在 OTC 第 3 个市场自由标价挂卖（买家付标价 + 3% 手续费），未成交卡可在中文账本（#/scan）查看编号。每日 00:00/12:00 抢算力为 DAI 通道，11:59 为 400 个固定 500 LGNS 销毁名额；网页端断开钱包仅关闭只读显示，真正的代币花币权限需在 #/scan「授权检查」取消。",
+      "url": "https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        ".ailgns 域名二级市场价值与稀有度",
+        "AWAKE NFT 卡牌怎么卖 账本查看",
+        "抢算力与 11:59 LGNS 销毁名额区别",
+        "怎么断开钱包连接与取消链上授权",
+        "ailgns domain secondary market value genesis rarity",
+        "AWAKE NFT card OTC escrow market guide",
+        "ailgns 도메인 가치 NFT 카드 판매 지갑 연결 해제",
+        "ailgns डोमेन मूल्य AWAKE NFT कार्ड और वॉलेट डिस्कनेक्ट गाइड"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "no-kyc-perps-liquidation-math-and-anubis-bridge",
@@ -338,6 +358,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
+      "section": "basics",
+      "updated": "2026-12-11",
+      "title": ".ailgns Secondary Domain Value, AWAKE NFT Trading, Hashrate vs Burn Slots & Wallet Disconnect Guide",
+      "summary": "Standard .ailgns names register from 5 DAI/year (DAI or AiLGNS only), whereas the 10,000 capped Genesis domains sold out on 2026-11-21 and trade exclusively on the secondary market—carrying permanent Daily Oracle eligibility, Genesis check-in dividends, and reward burn utility. AWAKE NFT cards trade in the OTC third market (3% buyer fee) with on-chain IDs viewable at #/scan. PowerLedger DAI hashrate (00:00/12:00) differs from 11:59 fixed 500-LGNS burn slots (400/day), and disconnecting a DApp UI does not revoke ERC-20 approvals—audit approvals via #/scan.",
+      "url": "https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        ".ailgns 域名二级市场价值与稀有度",
+        "AWAKE NFT 卡牌怎么卖 账本查看",
+        "抢算力与 11:59 LGNS 销毁名额区别",
+        "怎么断开钱包连接与取消链上授权",
+        "ailgns domain secondary market value genesis rarity",
+        "AWAKE NFT card OTC escrow market guide",
+        "ailgns 도메인 가치 NFT 카드 판매 지갑 연결 해제",
+        "ailgns डोमेन मूल्य AWAKE NFT कार्ड और वॉलेट डिस्कनेक्ट गाइड"
       ]
     },
     {
@@ -664,6 +704,26 @@
     },
     {
       "lang": "ko",
+      "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
+      "section": "basics",
+      "updated": "2026-12-11",
+      "title": ".ailgns 2차 시장 도메인 가치, AWAKE NFT 카드 거래, 해시레이트·소각 구분 및 지갑 연결 해제 백과",
+      "summary": "일반 .ailgns 도메인은 연 5 DAI부터 등록 가능(DAI/AiLGNS 결제)하지만, 1만 개 한정 제네시스 도메인은 2026-11-21 완판되어 2차 시장에서만 거래되며 제네시스 배당 및 예언가 영구 참여·수령 소각 자격을 가집니다. AWAKE NFT 카드는 OTC 3번째 마켓에서 거래되며(매수자 3% 수수료) 보유 ID는 #/scan 에서 조회합니다. 00:00/12:00 DAI 해시레이트와 11:59 500 LGNS 소각 400슬롯은 별개이며, DApp 연결 해제는 온체인 Approve 철회와 다릅니다.",
+      "url": "https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        ".ailgns 域名二级市场价值与稀有度",
+        "AWAKE NFT 卡牌怎么卖 账本查看",
+        "抢算力与 11:59 LGNS 销毁名额区别",
+        "怎么断开钱包连接与取消链上授权",
+        "ailgns domain secondary market value genesis rarity",
+        "AWAKE NFT card OTC escrow market guide",
+        "ailgns 도메인 가치 NFT 카드 판매 지갑 연결 해제",
+        "ailgns डोमेन मूल्य AWAKE NFT कार्ड और वॉलेट डिस्कनेक्ट गाइड"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "no-kyc-perps-liquidation-math-and-anubis-bridge",
       "section": "trading",
       "updated": "2026-12-11",
@@ -982,6 +1042,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
+      "section": "basics",
+      "updated": "2026-12-11",
+      "title": ".ailgns सेकेंडरी डोमेन मूल्य, AWAKE NFT कार्ड बिक्री, हैशरेट बनाम बर्न स्लॉट और वॉलेट डिस्कनेक्ट गाइड",
+      "summary": "सामान्य .ailgns डोमेन 5 DAI/वर्ष से पंजीकृत होते हैं (केवल DAI या AiLGNS द्वारा), लेकिन 10,000 सीमित जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं और अब केवल सेकेंडरी मार्केट में मिलते हैं—जिनमें जेनेसिस लाभांश, स्थायी डेली ओरेकल और रिवॉर्ड बर्न उपयोगिता है। AWAKE NFT कार्ड OTC तीसरे मार्केट में बिकते हैं (3% खरीदार शुल्क) और #/scan पर ID दिखती है। 00:00/12:00 DAI हैशरेट व 11:59 500-LGNS बर्न स्लॉट अलग हैं; UI डिस्कनेक्ट से ERC-20 अप्रूवल रद्द नहीं होता।",
+      "url": "https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        ".ailgns 域名二级市场价值与稀有度",
+        "AWAKE NFT 卡牌怎么卖 账本查看",
+        "抢算力与 11:59 LGNS 销毁名额区别",
+        "怎么断开钱包连接与取消链上授权",
+        "ailgns domain secondary market value genesis rarity",
+        "AWAKE NFT card OTC escrow market guide",
+        "ailgns 도메인 가치 NFT 카드 판매 지갑 연결 해제",
+        "ailgns डोमेन मूल्य AWAKE NFT कार्ड और वॉलेट डिस्कनेक्ट गाइड"
       ]
     },
     {

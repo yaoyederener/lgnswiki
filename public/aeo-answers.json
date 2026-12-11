@@ -1,9 +1,51 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-11T16:07:28Z",
-  "total_answers": 412,
+  "updated_utc": "2026-12-11T16:09:02Z",
+  "total_answers": 448,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "普通 .ailgns 域名自己 5 DAI 就能注册，为什么有人还要去市场买别人的？",
+      "answer": "因为限量 1 万枚的「创世域名」已于 2026-11-21 全部注册完，普通新注册域名没有创世签到分红与预言家永久预测资格，也不能用于预言家/周榜 > 50 DAI 领奖所需的创世域名销毁；此外 1–3 位等极稀缺靓号只能从二级市场买入（买家付 3% 手续费）。域名可转让交易，但不构成升值承诺。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "AWAKE NFT 卡牌在哪里卖？买到后钱包里看不到正常吗？",
+      "answer": "打开 https://ailgns.dev/#/otc 切到顶部第 3 个「AWAKE NFT」市场即可自由标价挂卖（卖家拿完整标价，买家付 3% 市场费；装配锁定中的卡不可挂）。多数钱包不显示卡牌图形属正常现象，可在 https://ailgns.dev/#/scan 输入地址查看「我的卡牌」精确编号。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "「抢算力」是指销毁 LGNS 吗？AiLGNS 有固定时间抢购吗？",
+      "answer": "不是同一入口。00:00 与 12:00 抢算力是 PowerLedger 每日各 100 万 DAI 算力额度；每天 11:59 另有全网 400 个固定 500 LGNS 销毁名额（抢不到会回滚保留原币）。AiLGNS 没有固定抢购通道，主要通过 OTC 担保买入或官方 LP Gauge 排放经涡轮解锁。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "不用 OTC 网页时怎么断开钱包连接？断开后授权还在吗？",
+      "answer": "在钱包 App 的「已连接 DApp / 网站管理」中移除站点即可断开只读连接，断连后网页不再读取地址。但此前签过的 ERC-20 代币 Approve 授权写在链上，不会随断连消失；需到 https://ailgns.dev/#/scan 点击「授权检查」逐项取消。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "社区会议视频回放在哪里听？可以下载到手机吗？",
+      "answer": "点击站内 ☰ 更多 → 会员与服务 →「🎬 视频教程」切换「🎙️ 会议视频」即可关键词检索播放，手机端可使用「⛶ 全屏看」按钮横屏观看。会议视频存放于上游官方服务器且官方未开放下载接口，页面仅支持在线播放。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": ".ailgns 二级市场域名价值、AWAKE NFT 卡牌交易、算力与销毁名额区别及安全断开钱包百科",
+      "answer": "在 Anubis 生态中，普通 .ailgns 域名 5 DAI/年起即可注册（仅限 DAI 或 AiLGNS 付款），但前 1 万枚带永久编号的「创世域名」已于 2026-11-21 全部售罄，只能在二级域名市场购入，且具备创世签到分红与每日预言家永久预测/领奖销毁资格。AWAKE NFT 卡牌在 OTC 第 3 个市场自由标价挂卖（买家付标价 + 3% 手续费），未成交卡可在中文账本（#/scan）查看编号。每日 00:00/12:00 抢算力为 DAI 通道，11:59 为 400 个固定 500 LGNS 销毁名额；网页端断开钱包仅关闭只读显示，真正的代币花币权限需在 #/scan「授权检查」取消。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
     {
       "lang": "zh",
       "question": "为什么在 #/perp 用 10 USDC 开 1 倍多单会提示不能低于 10.5 USDC？",
@@ -650,6 +692,27 @@
     },
     {
       "lang": "zh",
+      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)?",
+      "answer": "LP 拼车每期经历「2 天收单 + 1 天对账退款处理期」后进入「发车中」状态推进 0 税上池（暂停新单与退回申请）；当上期顺延 LGNS 对手池极充裕时，新一期可开启「专收 AiLGNS」通道，按 541 分账给 AiLGNS 端 50% 零抽成净收益。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#lp-carpool-launching-and-ailgns-only",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is DApp Wallet Disconnect vs. ERC-20 Approve Revoke?",
+      "answer": "在钱包「已连接 DApp」中断开网页仅终止前端读取公开 0x 地址，无法取消已签名的链上花币权限；取消合约划转权必须通过 #/scan「授权检查」发起链上撤权交易。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#dapp-disconnect-vs-approve-revoke",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "私下场外转售「创世域名 / AWAKE NFT」与假冒「断开钱包撤权」钓鱼骗局",
+      "answer": "骗子在社群私聊兜售所谓低价创世域名或 AWAKE NFT（其中可能混入 2026-11-22 被盗黑名单创世域名——在本站不可挂卖、不算分红与预言家资格），要求先转 DAI 再转卡；另有仿冒站诱导用户在假「一键断开授权」页面签署恶意 Approve。 创世域名与 AWAKE NFT 买卖一律仅通过 https://ailgns.dev/#/names 与 https://ailgns.dev/#/otc 合约托管原子成交；断开钱包仅在自身钱包 App 列表移除，撤权只认 https://ailgns.dev/#/scan「授权检查」。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-domain-transfer-and-nft-escrow-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "高仿永续合约站点诱导签署「withdraw3 / usdSend 盗币签名」与 Arbitrum 小额充值卡单骗局",
       "answer": "钓鱼站仿冒 Hyperliquid 或 #/perp 界面，将弹窗签名伪装为「开启免密交易（approveAgent）」，实则诱导用户签署 usdSend / withdraw3 将保证金转给黑客地址；另有骗子针对误向 Arbitrum Bridge2（< 5 USDC）转币未入账的用户私聊索要费用「代解冻」。 核实防线：正版免密签名仅含 approveAgent（及净值 >=100 USDC 时的 0.1% approveBuilderFee），绝不出现 usdSend / 收款钱包地址；Arbitrum 官方桥 0x2df1c51e09aecf9cacb7bc98cb1742757f163df7 硬门槛 >= 5 USDC，仅认准 https://ailgns.dev/#/perp 。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-perps-agent-withdraw-phishing",
@@ -745,6 +808,48 @@
       "answer": "官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "Why do users buy .ailgns domains on the secondary market if new ones cost 5 DAI/year?",
+      "answer": "The 10,000 capped Genesis domains sold out on 2026-11-21 and carry unique utilities—Genesis dividends, permanent Daily Oracle access, and Oracle/Weekly >50 DAI claim burns—while short 1–3 character names are only available via secondary listings (3% buyer fee).",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "How do I sell AWAKE NFT cards, and why don't they appear in my wallet app?",
+      "answer": "Select the AWAKE NFT market at https://ailgns.dev/#/otc to list unequipped cards at any DAI price (3% buyer fee). Many wallets hide these NFTs natively; paste your address into https://ailgns.dev/#/scan to view exact held card IDs under 'My Cards'.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Does hashrate sniping mean burning LGNS, and is there a fixed snipe window for AiLGNS?",
+      "answer": "No. PowerLedger releases 1M DAI hashrate quotas at 00:00 and 12:00 UTC+8, whereas 11:59 UTC+8 releases 400 fixed 500-LGNS burn slots. AiLGNS has no timed snipe quota and is bought via OTC/DEX or earned through Gauge LP emissions.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "How do I disconnect my wallet from the OTC site when done, and does that cancel approvals?",
+      "answer": "Remove the connection in your wallet's Connected DApps panel to stop UI session reading. Disconnecting does not revoke on-chain ERC-20 approvals—use the Approval Audit tool at https://ailgns.dev/#/scan to revoke spenders.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Where can I watch community meeting replays, and can they be downloaded?",
+      "answer": "Open Menu -> Video Tutorials and select Meeting Videos (includes a fullscreen button for mobile wallets). Recordings stream from upstream official servers that do not provide file downloads.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": ".ailgns Secondary Domain Value, AWAKE NFT Trading, Hashrate vs Burn Slots & Wallet Disconnect Guide",
+      "answer": "Standard .ailgns names register from 5 DAI/year (DAI or AiLGNS only), whereas the 10,000 capped Genesis domains sold out on 2026-11-21 and trade exclusively on the secondary market—carrying permanent Daily Oracle eligibility, Genesis check-in dividends, and reward burn utility. AWAKE NFT cards trade in the OTC third market (3% buyer fee) with on-chain IDs viewable at #/scan. PowerLedger DAI hashrate (00:00/12:00) differs from 11:59 fixed 500-LGNS burn slots (400/day), and disconnecting a DApp UI does not revoke ERC-20 approvals—audit approvals via #/scan.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "en",
@@ -1378,6 +1483,27 @@
     },
     {
       "lang": "en",
+      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)?",
+      "answer": "In LP Carpool, after the 2-day intake and 1-day refund reconciliation period, status switches to 'Launching' for 0-tax Gauge deployment (pausing new orders/refunds). When rolled-over LGNS counterparty supply is abundant, rounds may open an AiLGNS-Only channel yielding 50% net share at 0% platform cut under the 541 split.",
+      "source_url": "https://lgnswiki.org/en/glossary/#lp-carpool-launching-and-ailgns-only",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is DApp Wallet Disconnect vs. ERC-20 Approve Revoke?",
+      "answer": "Disconnecting a site in your wallet's Connected DApps panel only halts read-only UI access to your public 0x address; cancelling existing on-chain spending rights requires an Approve(0) revocation transaction via #/scan.",
+      "source_url": "https://lgnswiki.org/en/glossary/#dapp-disconnect-vs-approve-revoke",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Private Off-Market 'Genesis Domain / AWAKE NFT' Sales & Fake 'Disconnect Tool' Phishing",
+      "answer": "Scammers DM discounted Genesis domains or AWAKE NFTs—sometimes offloading blacklisted stolen Genesis names from the 2026-11-22 incident (blocked from listing, dividends, and Oracle claims)—demanding upfront DAI, or lure users onto fake 'wallet disconnect/revoke' pages to sign malicious approvals. Trade .ailgns domains and AWAKE NFTs strictly through atomic on-chain escrow at https://ailgns.dev/#/names and https://ailgns.dev/#/otc; disconnect sites inside your wallet app and revoke approvals only via https://ailgns.dev/#/scan.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-domain-transfer-and-nft-escrow-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Spoof Perps Sites Tricking Users into Signing 'usdSend / withdraw3' Drains",
       "answer": "Phishing portals impersonating Hyperliquid or #/perp disguise malicious EIP-712 usdSend or withdraw3 transfers as 'gasless trading setup' (approveAgent), or DM users whose <5 USDC Arbitrum Bridge2 deposits failed to credit. Verified defense: Genuine gasless setup on https://ailgns.dev/#/perp only requests approveAgent (and optional 0.1% approveBuilderFee when equity >= 100 USDC), never a recipient wallet transfer; official Bridge2 (0x2df1c51e09aecf9cacb7bc98cb1742757f163df7) strictly requires >= 5 USDC.",
       "source_url": "https://lgnswiki.org/en/security/#fake-perps-agent-withdraw-phishing",
@@ -1473,6 +1599,48 @@
       "answer": "Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT. Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20).",
       "source_url": "https://lgnswiki.org/en/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "직접 5 DAI에 등록할 수 있는데 왜 남의 .ailgns 도메인을 사나요?",
+      "answer": "1만 개 한정 제네시스 도메인이 2026-11-21 완판되어 제네시스 배당·예언가 영구 참여 및 보상 수령용 소각 자격은 2차 마켓 구매(매수자 3% 수수료)로만 얻을 수 있고, 1~3자리 희귀 이름도 마켓에만 있기 때문입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "AWAKE NFT 카드는 어디서 팔며 지갑에 안 보이는 이유는?",
+      "answer": "https://ailgns.dev/#/otc 의 AWAKE NFT 마켓에서 자유 가격으로 판매 등록(매수자 3% 수수료)합니다. 지갑 앱이 표시하지 못해도 https://ailgns.dev/#/scan '내 카드'에서 온체인 번호를 확인할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "해시레이트 선점이 LGNS 소각을 뜻하나요? AiLGNS도 선착순 구매가 있나요?",
+      "answer": "아닙니다. 00:00/12:00은 회당 100만 DAI 한도이고, 11:59는 500 LGNS 소각 400슬롯입니다. AiLGNS는 고정 선착순 창이 없으며 OTC·DEX 또는 LP 터빈 해제로 얻습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "사용 후 OTC 지갑 연결을 끊으려면 어떻게 하며, 끊으면 토큰 승인도 취소되나요?",
+      "answer": "지갑 앱의 '연결된 사이트 관리'에서 연결을 해제하세요. 단, 온체인 Approve 권한은 유지되므로 https://ailgns.dev/#/scan '승인 검사'에서 별도로 취소해야 합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "커뮤니티 회의 다시보기는 어디서 보며 다운로드할 수 있나요?",
+      "answer": "메뉴 → 동영상 튜토리얼 → 회의 영상에서 검색 및 전체화면 재생이 가능합니다. 공식 업스트림 서버에서 다운로드를 열지 않아 파일 저장은 불가합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": ".ailgns 2차 시장 도메인 가치, AWAKE NFT 카드 거래, 해시레이트·소각 구분 및 지갑 연결 해제 백과",
+      "answer": "일반 .ailgns 도메인은 연 5 DAI부터 등록 가능(DAI/AiLGNS 결제)하지만, 1만 개 한정 제네시스 도메인은 2026-11-21 완판되어 2차 시장에서만 거래되며 제네시스 배당 및 예언가 영구 참여·수령 소각 자격을 가집니다. AWAKE NFT 카드는 OTC 3번째 마켓에서 거래되며(매수자 3% 수수료) 보유 ID는 #/scan 에서 조회합니다. 00:00/12:00 DAI 해시레이트와 11:59 500 LGNS 소각 400슬롯은 별개이며, DApp 연결 해제는 온체인 Approve 철회와 다릅니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "ko",
@@ -2085,6 +2253,27 @@
     },
     {
       "lang": "ko",
+      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)?",
+      "answer": "LP 카풀은 2일 접수 및 1일 환불 정산 기간 후 0% 세금 풀 투입 단계인 '출발 중'으로 전환됩니다. 이월된 LGNS 상대 물량이 충분할 때 열리는 'AiLGNS 전용' 회차는 541 배분에 따라 AiLGNS 측에 수수료 0%의 순수익 50%를 배정합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#lp-carpool-launching-and-ailgns-only",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is DApp Wallet Disconnect vs. ERC-20 Approve Revoke?",
+      "answer": "지갑의 연결된 DApp 목록에서 사이트를 해제하면 읽기 전용 공개 주소 조회만 중단됩니다. 이미 서명한 온체인 토큰 인출 권한을 없애려면 #/scan 승인 검사에서 직접 철회 트랜잭션을 보내야 합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#dapp-disconnect-vs-approve-revoke",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "장외 개인 '제네시스 도메인 / AWAKE NFT' 거래 사기 및 가짜 '연결 해제' 피싱",
+      "answer": "사기꾼이 개인 메시지로 저렴한 제네시스 도메인이나 AWAKE NFT를 판매한다며 선입금을 유도하거나(거래·배당이 차단된 도난 블랙리스트 도메인 포함 가능), 가짜 '지갑 연결 해제' 사이트에서 악성 승인을 서명하게 합니다. 도메인 및 AWAKE NFT 거래는 반드시 https://ailgns.dev/#/names 와 https://ailgns.dev/#/otc 온체인 에스크로로만 진행하고, 승인 취소는 https://ailgns.dev/#/scan 에서만 수행하세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-domain-transfer-and-nft-escrow-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "가짜 무기한 선물 사이트의 'usdSend·withdraw3' 탈취 서명 유도 피싱",
       "answer": "Hyperliquid 또는 #/perp 를 사칭한 피싱 사이트가 EIP-712 출금·이체(usdSend/withdraw3) 서명을 '무가스 거래 승인(approveAgent)'으로 위장하거나 5 USDC 미만 Arbitrum 입금 누락 피해자에게 DM으로 수수료를 요구합니다. 검증된 대응: 공식 https://ailgns.dev/#/perp 는 approveAgent(및 순자산 100 USDC 이상 시 0.1% approveBuilderFee)만 요청하며 수신 지갑 송금을 요구하지 않습니다. Arbitrum Bridge2(0x2df1...3df7) 최소 입금은 >= 5 USDC입니다.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-perps-agent-withdraw-phishing",
@@ -2180,6 +2369,48 @@
       "answer": "공식 Anubis→Polygon 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속이나 시드 구문을 요구합니다. 또한 TRON TRC20 USDT는 지원되지 않습니다. 7,200블록 확정은 누구도 앞당길 수 없으며, 진행 상태는 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서만 조회하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "जब नया .ailgns डोमेन 5 DAI में मिलता है तो लोग दूसरों से क्यों खरीदते हैं?",
+      "answer": "10,000 जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं और जेनेसिस लाभांश, स्थायी ओरेकल एक्सेस व इनाम बर्न उपयोगिता केवल उन्हीं में है; साथ ही 1–3 अक्षर वाले दुर्लभ नाम सेकेंडरी मार्केट (3% खरीदार शुल्क) में ही मिलते हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "AWAKE NFT कार्ड कहां बेचें और वॉलेट में न दिखना क्या सामान्य है?",
+      "answer": "https://ailgns.dev/#/otc के AWAKE NFT मार्केट में DAI में लिस्ट करें (3% खरीदार शुल्क)। वॉलेट में आइकन न दिखना सामान्य है; https://ailgns.dev/#/scan पर 'My Cards' में अपनी असली कार्ड ID जांचें।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या हैशरेट स्निपिंग का मतलब LGNS बर्न है, और क्या AiLGNS का फिक्स्ड स्निपिंग समय होता है?",
+      "answer": "नहीं। 00:00/12:00 पर 1M DAI हैशरेट कोटा खुलता है, जबकि 11:59 पर 400 निश्चित 500-LGNS बर्न स्लॉट। AiLGNS के लिए कोई स्निपिंग कोटा नहीं है; यह OTC, DEX या LP टरबाइन से मिलता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "OTC साइट से वॉलेट कैसे डिस्कनेक्ट करें, और क्या इससे अप्रूवल भी हट जाते हैं?",
+      "answer": "अपने वॉलेट ऐप के Connected DApps से साइट हटा दें। यह केवल UI कनेक्शन रोकता है; ऑन-चेन टोकन अप्रूवल हटाने के लिए https://ailgns.dev/#/scan पर Approval Audit का उपयोग करें।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "मीटिंग रीप्ले वीडियो कहां सुन सकते हैं और क्या इन्हें डाउनलोड किया जा सकता है?",
+      "answer": "मेनू → Video Tutorials → Meeting Videos में खोजकर फुलस्क्रीन में देखें। अपस्ट्रीम आधिकारिक सर्वर पर डाउनलोड बंद होने के कारण फाइल डाउनलोड नहीं की जा सकती।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": ".ailgns सेकेंडरी डोमेन मूल्य, AWAKE NFT कार्ड बिक्री, हैशरेट बनाम बर्न स्लॉट और वॉलेट डिस्कनेक्ट गाइड",
+      "answer": "सामान्य .ailgns डोमेन 5 DAI/वर्ष से पंजीकृत होते हैं (केवल DAI या AiLGNS द्वारा), लेकिन 10,000 सीमित जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं और अब केवल सेकेंडरी मार्केट में मिलते हैं—जिनमें जेनेसिस लाभांश, स्थायी डेली ओरेकल और रिवॉर्ड बर्न उपयोगिता है। AWAKE NFT कार्ड OTC तीसरे मार्केट में बिकते हैं (3% खरीदार शुल्क) और #/scan पर ID दिखती है। 00:00/12:00 DAI हैशरेट व 11:59 500-LGNS बर्न स्लॉट अलग हैं; UI डिस्कनेक्ट से ERC-20 अप्रूवल रद्द नहीं होता।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "hi",
@@ -2789,6 +3020,27 @@
       "answer": "2026-12-11 को ailgns.dev मेन्यू में जुड़ा समर्पित 'Reward Claims' अनुभाग (#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns प्राइमरी नाम और DeBox ग्रुप निकनेम भरने पर <= 20 DAI रिवॉर्ड तुरंत ऑटो-स्वीकृत होते हैं।",
       "source_url": "https://lgnswiki.org/hi/glossary/#ailgns-reward-claims-hub",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)?",
+      "answer": "LP कारपूल में 2-दिन जमा व 1-दिन रिफंड प्रोसेसिंग के बाद 0-टैक्स पूल तैनाती हेतु 'Launching' चरण आता है। अतिरिक्त LGNS कतार होने पर 'AiLGNS-Only' दौर खुलता है जो 541 विभाजन में 0% प्लेटफॉर्म शुल्क पर 50% नेट हिस्सा देता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#lp-carpool-launching-and-ailgns-only",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is DApp Wallet Disconnect vs. ERC-20 Approve Revoke?",
+      "answer": "वॉलेट के Connected DApps से साइट हटाने पर केवल रीड-ओनली UI कनेक्शन रुकता है; पहले दिए गए ऑन-चेन खर्च अधिकार को खत्म करने के लिए #/scan से Approve(0) रिवोक लेनदेन करना आवश्यक है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#dapp-disconnect-vs-approve-revoke",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "निजी ऑफ-मार्केट 'जेनेसिस डोमेन / AWAKE NFT' बिक्री और नकली 'वॉलेट डिस्कनेक्ट' फ़िशिंग",
+      "answer": "स्कैमर्स DM में सस्ते जेनेसिस डोमेन या AWAKE NFT बेचने का झांसा देकर पहले DAI मांगते हैं (जिसमें ब्लैकलिस्टेड चोरी के डोमेन हो सकते हैं) या नकली 'वॉलेट डिस्कनेक्ट' साइट पर दुर्भावनापूर्ण अप्रूवल साइन करवाते हैं। डोमेन व AWAKE NFT केवल https://ailgns.dev/#/names और https://ailgns.dev/#/otc के ऑन-चेन एस्क्रो से खरीदें, और अप्रूवल केवल https://ailgns.dev/#/scan से रद्द करें।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-domain-transfer-and-nft-escrow-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

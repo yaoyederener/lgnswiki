@@ -2,6 +2,226 @@
   "version": 1,
   "entries": [
     {
+      "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
+      "section": "basics",
+      "updated": "2026-12-11",
+      "infobox": [
+        [
+          "Domain Registry",
+          "0xbc408e9d7350967e7247c917a086cb4ece0ed988 (.ailgns)"
+        ],
+        [
+          "Genesis Cap",
+          "First 10,000 Paid Names (Sold Out 2026-11-21)"
+        ],
+        [
+          "Standard Name Fee",
+          "5 DAI/yr (5+ alphanum / 3+ Hanzi) · 3% Buyer Market Fee"
+        ],
+        [
+          "AWAKE NFT Market",
+          "OTC Card Market (#/otc) · Read-Only IDs at #/scan"
+        ],
+        [
+          "Hashrate vs Burn",
+          "00:00/12:00 1M DAI vs 11:59 400×500 LGNS Slots"
+        ],
+        [
+          "Wallet Safety",
+          "UI Disconnect ≠ Revoke · Audit Approvals at #/scan"
+        ]
+      ],
+      "keywords": [
+        ".ailgns 域名二级市场价值与稀有度",
+        "AWAKE NFT 卡牌怎么卖 账本查看",
+        "抢算力与 11:59 LGNS 销毁名额区别",
+        "怎么断开钱包连接与取消链上授权",
+        "ailgns domain secondary market value genesis rarity",
+        "AWAKE NFT card OTC escrow market guide",
+        "ailgns 도메인 가치 NFT 카드 판매 지갑 연결 해제",
+        "ailgns डोमेन मूल्य AWAKE NFT कार्ड और वॉलेट डिस्कनेक्ट गाइड"
+      ],
+      "action_url": "https://ailgns.dev/#/names",
+      "locales": {
+        "zh": {
+          "title": ".ailgns 二级市场域名价值、AWAKE NFT 卡牌交易、算力与销毁名额区别及安全断开钱包百科",
+          "summary": "在 Anubis 生态中，普通 .ailgns 域名 5 DAI/年起即可注册（仅限 DAI 或 AiLGNS 付款），但前 1 万枚带永久编号的「创世域名」已于 2026-11-21 全部售罄，只能在二级域名市场购入，且具备创世签到分红与每日预言家永久预测/领奖销毁资格。AWAKE NFT 卡牌在 OTC 第 3 个市场自由标价挂卖（买家付标价 + 3% 手续费），未成交卡可在中文账本（#/scan）查看编号。每日 00:00/12:00 抢算力为 DAI 通道，11:59 为 400 个固定 500 LGNS 销毁名额；网页端断开钱包仅关闭只读显示，真正的代币花币权限需在 #/scan「授权检查」取消。",
+          "sections": [
+            [
+              "一、自己 5 DAI 能注册普通域名，为什么有人在市场买别人的 .ailgns 域名？",
+              "两类域名的核心差异在于限量属性、稀有度与活动资格（注：任何域名均不承诺升值或收益）：① 创世域名（Genesis）限量发行全站前 1 万枚并已于 2026-11-21 全部铸造完毕，目前只能通过 https://ailgns.dev/#/names 域名市场向持有人购买（买家付 3% 手续费）；创世域名拥有创世签到分红资格、每日预言家永久预测资格，且每日预言家或周榜 > 50 DAI 领奖按规则需销毁 1 枚创世域名，普通新注册域名无此属性；② 名字稀有度（四档：传承一亿年 / 绝世罕见 / 稀有 / 珍藏）：1 字或全同数字等短靓号已被抢注，只能通过二级市场流通获取，且主名字档位决定每日预言家每轮可填价格数（1–5 个）；③ 安全提示：2026-11-22 起因钓鱼事件被盗的创世域名已被列入黑名单，在本站不可挂单、不计分红及预言家资格，切勿私下场外购买来源不明的域名。"
+            ],
+            [
+              "二、AWAKE NFT 卡牌如何挂卖、求购，以及为何钱包里不显示？",
+              "AWAKE NFT 卡牌在 OTC 顶部第 3 个市场交易（https://ailgns.dev/#/otc）：卖家将未被官方装配锁定的卡牌存入托管合约并自由标价（DAI 计价，无最低价限制），成交后卖家实收完整标价，买家支付「标价 + 3% 手续费」；买家也可发布「求购任意一张」托管 DAI 挂单，未成交前随时可免费撤单退回 DAI；顶部还提供「一键扫单」按最低价逐张买入。很多手机钱包 App 默认不展示该类 NFT 编号，属于正常显示差异——只要打开中文账本（https://ailgns.dev/#/scan）输入钱包地址，在「我的卡牌」栏即可核对链上真实持有的卡牌编号（正在挂单出售的卡托管在市场合约中，撤单即回钱包）。"
+            ],
+            [
+              "三、概念辨析：PowerLedger DAI 算力 vs 11:59 LGNS 销毁名额 vs AiLGNS 获取路径",
+              "新手常混淆三类不同入口：① 抢算力（DAI 通道）：官方 PowerLedger 合约每天北京时间 00:00 与 12:00 各释放 100 万 DAI 算力额度（全天 200 万 DAI），可在 https://ailgns.dev/#/power 提前授权 DAI 参与；② 固定 500 LGNS 销毁名额：每天北京时间 11:59 开放全网 400 个固定 500 LGNS 的算力合约销毁名额（仅数秒抢完，未抢到会交易回滚、LGNS 仍在钱包），而质押合约里按市价销毁 LGNS 不计入算力新增入金；③ 获取 AiLGNS：AiLGNS 没有每日固定名额抢购，需通过 https://ailgns.dev/#/otc 担保交易（或闪兑）买入，或通过官网流动性 LP Gauge 排放经 Helix 涡轮（#/turbine）解锁获得。"
+            ],
+            [
+              "四、不用时如何安全断开 OTC 钱包连接？会议视频回放在哪里看？",
+              "理解「网页断开」与「链上取消授权」的本质区别至关重要：连接钱包打开 OTC 或 DApp 网页时，网站仅读取公开 0x 地址与链上余额，无法自行划转资产；若希望退出登录状态，直接在页面钱包弹窗点击断开（或在手机钱包「DApp 授权管理 / 已连接网站」中移除站点连接）即可断开只读会话。但若此前曾对外部合约签过 ERC-20 Approve 授权，仅断开网页连接不会取消花币权限——必须打开 https://ailgns.dev/#/scan 点击「🔑 授权检查」，核查并取消可疑或多余的合约授权。此外，社区高能会议回放与系统操作视频统一收在 ☰ 更多 → 会员与服务 →「🎬 视频教程」（带手机「⛶ 全屏看」按钮；会议视频托管于上游官方服务器且未开放下载）。"
+            ]
+          ],
+          "faq": [
+            [
+              "普通 .ailgns 域名自己 5 DAI 就能注册，为什么有人还要去市场买别人的？",
+              "因为限量 1 万枚的「创世域名」已于 2026-11-21 全部注册完，普通新注册域名没有创世签到分红与预言家永久预测资格，也不能用于预言家/周榜 > 50 DAI 领奖所需的创世域名销毁；此外 1–3 位等极稀缺靓号只能从二级市场买入（买家付 3% 手续费）。域名可转让交易，但不构成升值承诺。"
+            ],
+            [
+              "AWAKE NFT 卡牌在哪里卖？买到后钱包里看不到正常吗？",
+              "打开 https://ailgns.dev/#/otc 切到顶部第 3 个「AWAKE NFT」市场即可自由标价挂卖（卖家拿完整标价，买家付 3% 市场费；装配锁定中的卡不可挂）。多数钱包不显示卡牌图形属正常现象，可在 https://ailgns.dev/#/scan 输入地址查看「我的卡牌」精确编号。"
+            ],
+            [
+              "「抢算力」是指销毁 LGNS 吗？AiLGNS 有固定时间抢购吗？",
+              "不是同一入口。00:00 与 12:00 抢算力是 PowerLedger 每日各 100 万 DAI 算力额度；每天 11:59 另有全网 400 个固定 500 LGNS 销毁名额（抢不到会回滚保留原币）。AiLGNS 没有固定抢购通道，主要通过 OTC 担保买入或官方 LP Gauge 排放经涡轮解锁。"
+            ],
+            [
+              "不用 OTC 网页时怎么断开钱包连接？断开后授权还在吗？",
+              "在钱包 App 的「已连接 DApp / 网站管理」中移除站点即可断开只读连接，断连后网页不再读取地址。但此前签过的 ERC-20 代币 Approve 授权写在链上，不会随断连消失；需到 https://ailgns.dev/#/scan 点击「授权检查」逐项取消。"
+            ],
+            [
+              "社区会议视频回放在哪里听？可以下载到手机吗？",
+              "点击站内 ☰ 更多 → 会员与服务 →「🎬 视频教程」切换「🎙️ 会议视频」即可关键词检索播放，手机端可使用「⛶ 全屏看」按钮横屏观看。会议视频存放于上游官方服务器且官方未开放下载接口，页面仅支持在线播放。"
+            ]
+          ]
+        },
+        "en": {
+          "title": ".ailgns Secondary Domain Value, AWAKE NFT Trading, Hashrate vs Burn Slots & Wallet Disconnect Guide",
+          "summary": "Standard .ailgns names register from 5 DAI/year (DAI or AiLGNS only), whereas the 10,000 capped Genesis domains sold out on 2026-11-21 and trade exclusively on the secondary market—carrying permanent Daily Oracle eligibility, Genesis check-in dividends, and reward burn utility. AWAKE NFT cards trade in the OTC third market (3% buyer fee) with on-chain IDs viewable at #/scan. PowerLedger DAI hashrate (00:00/12:00) differs from 11:59 fixed 500-LGNS burn slots (400/day), and disconnecting a DApp UI does not revoke ERC-20 approvals—audit approvals via #/scan.",
+          "sections": [
+            [
+              "1. Why Buy a Secondary .ailgns Domain When Standard Names Cost 5 DAI/Year?",
+              "Three structural distinctions separate secondary listings from fresh 5 DAI/yr registrations (with no price-appreciation guarantees): (1) Genesis Scarcity & Utility: Only 10,000 numbered Genesis domains exist (sold out 2026-11-21) and are now obtainable only on https://ailgns.dev/#/names (3% buyer fee); Genesis names grant Genesis dividend eligibility, permanent Daily Oracle access, and satisfy the Genesis burn requirement for Daily Oracle or >50 DAI Weekly awards; (2) Rarity Tiers: 1–3 character and repeating-digit names sit in the top rarity tiers (governing 1–5 Oracle entries per round); (3) Anti-Stolen Caution: Domains flagged from the 2026-11-22 phishing theft are blacklisted from listing, dividends, and Oracle claims—avoid private off-market transfers."
+            ],
+            [
+              "2. How AWAKE NFT Cards Trade & Why Wallets Hide Them",
+              "AWAKE NFT cards trade in the third OTC market at https://ailgns.dev/#/otc: sellers escrow unequipped cards at any DAI price and receive 100% of the ask while buyers pay ask + 3% fee (or post escrow bids for any card, cancellable free before fill). Most mobile wallets do not render these NFT icons natively; enter your address at https://ailgns.dev/#/scan under 'My Cards' to verify exact on-chain token IDs (cards listed for sale remain in escrow until filled or cancelled)."
+            ],
+            [
+              "3. PowerLedger DAI Hashrate vs 11:59 Fixed 500-LGNS Burn Slots vs Acquiring AiLGNS",
+              "Do not confuse these separate mechanisms: (1) PowerLedger Hashrate opens 1,000,000 DAI capacity twice daily at 00:00 and 12:00 UTC+8 (accessible via https://ailgns.dev/#/power); (2) Fixed Burn Slots open at 11:59 UTC+8 for 400 network-wide 500-LGNS burn entries (failed attempts revert keeping LGNS in your wallet, while market-price staking burns do not count toward hashrate deposits); (3) AiLGNS has no fixed snipe window and is acquired via OTC (#/otc), DEX, or Helix LP Gauge emissions unlocked via Turbine (#/turbine)."
+            ],
+            [
+              "4. Safely Disconnecting Your Wallet vs Revoking On-Chain Approvals & Video Replays",
+              "Connecting a wallet to https://ailgns.dev only exposes your public 0x address for read-only display and cannot move tokens. Remove the site inside your wallet's Connected DApps manager when finished. However, disconnecting the UI never cancels prior on-chain ERC-20 Approve permissions—always verify and revoke unneeded spenders read-only via 'Approval Audit' at https://ailgns.dev/#/scan. Official meeting replays and tutorials are indexed under Menu -> Video Tutorials with a fullscreen toggle (upstream servers do not permit file downloads)."
+            ]
+          ],
+          "faq": [
+            [
+              "Why do users buy .ailgns domains on the secondary market if new ones cost 5 DAI/year?",
+              "The 10,000 capped Genesis domains sold out on 2026-11-21 and carry unique utilities—Genesis dividends, permanent Daily Oracle access, and Oracle/Weekly >50 DAI claim burns—while short 1–3 character names are only available via secondary listings (3% buyer fee)."
+            ],
+            [
+              "How do I sell AWAKE NFT cards, and why don't they appear in my wallet app?",
+              "Select the AWAKE NFT market at https://ailgns.dev/#/otc to list unequipped cards at any DAI price (3% buyer fee). Many wallets hide these NFTs natively; paste your address into https://ailgns.dev/#/scan to view exact held card IDs under 'My Cards'."
+            ],
+            [
+              "Does hashrate sniping mean burning LGNS, and is there a fixed snipe window for AiLGNS?",
+              "No. PowerLedger releases 1M DAI hashrate quotas at 00:00 and 12:00 UTC+8, whereas 11:59 UTC+8 releases 400 fixed 500-LGNS burn slots. AiLGNS has no timed snipe quota and is bought via OTC/DEX or earned through Gauge LP emissions."
+            ],
+            [
+              "How do I disconnect my wallet from the OTC site when done, and does that cancel approvals?",
+              "Remove the connection in your wallet's Connected DApps panel to stop UI session reading. Disconnecting does not revoke on-chain ERC-20 approvals—use the Approval Audit tool at https://ailgns.dev/#/scan to revoke spenders."
+            ],
+            [
+              "Where can I watch community meeting replays, and can they be downloaded?",
+              "Open Menu -> Video Tutorials and select Meeting Videos (includes a fullscreen button for mobile wallets). Recordings stream from upstream official servers that do not provide file downloads."
+            ]
+          ]
+        },
+        "ko": {
+          "title": ".ailgns 2차 시장 도메인 가치, AWAKE NFT 카드 거래, 해시레이트·소각 구분 및 지갑 연결 해제 백과",
+          "summary": "일반 .ailgns 도메인은 연 5 DAI부터 등록 가능(DAI/AiLGNS 결제)하지만, 1만 개 한정 제네시스 도메인은 2026-11-21 완판되어 2차 시장에서만 거래되며 제네시스 배당 및 예언가 영구 참여·수령 소각 자격을 가집니다. AWAKE NFT 카드는 OTC 3번째 마켓에서 거래되며(매수자 3% 수수료) 보유 ID는 #/scan 에서 조회합니다. 00:00/12:00 DAI 해시레이트와 11:59 500 LGNS 소각 400슬롯은 별개이며, DApp 연결 해제는 온체인 Approve 철회와 다릅니다.",
+          "sections": [
+            [
+              "1. 연 5 DAI 직접 등록 대신 2차 시장에서 .ailgns 도메인을 사는 이유",
+              "가격 상승 보장은 없으나 구조적 차이가 분명합니다. (1) 제네시스 한정판: 선착순 1만 개는 2026-11-21 모두 소진되어 https://ailgns.dev/#/names 마켓에서만 구매할 수 있으며(매수자 3% 수수료), 제네시스 출석 배당과 매일 예언가 영구 참여 및 50 DAI 초과 보상 수령 시 요구되는 소각에 필수입니다. (2) 희귀도 등급: 1~3자리 등 희귀 명칭은 2차 거래로만 구할 수 있으며 예언가 회차당 예측 슬롯(1~5회)에 영향을 줍니다. (3) 도난 주의: 2026-11-22 피싱 도난 명단은 거래와 배당이 차단되므로 장외 개인 거래를 피하세요."
+            ],
+            [
+              "2. AWAKE NFT 카드 매도 방법과 지갑 미표시 안내",
+              "https://ailgns.dev/#/otc 상단 3번째 AWAKE NFT 마켓에서 장착 해제된 카드를 원하는 DAI 가격에 등록할 수 있습니다(매도자 전액 수령, 매수자 +3% 수수료, 일괄 스윕 및 매수 대기 주문 지원). 모바일 지갑이 카드 이미지를 표시하지 못해도 정상이며, https://ailgns.dev/#/scan '내 카드'에서 온체인 고유 번호를 확인할 수 있습니다."
+            ],
+            [
+              "3. PowerLedger DAI 해시레이트 vs 11:59 LGNS 소각 슬롯 vs AiLGNS 확보",
+              "(1) 00:00/12:00(UTC+8) PowerLedger는 회당 100만 DAI 해시레이트 한도입니다(#/power). (2) 매일 11:59(UTC+8)에는 500 LGNS 고정 소각 400슬롯이 열리며 미체결 시 LGNS는 지갑에 그대로 남습니다. (3) AiLGNS는 별도 선착순 시간대가 없으며 OTC, DEX 또는 Gauge LP 배출 후 터빈(#/turbine) 해제로 확보합니다."
+            ],
+            [
+              "4. 지갑 연결 안전 해제 vs 온체인 승인(Approve) 취소 및 회의 다시보기",
+              "웹사이트 지갑 연결은 읽기 전용 공개 주소만 조회하며 자금을 이동할 수 없습니다. 사용 후 지갑 앱의 '연결된 DApp 관리'에서 사이트를 해제하세요. 단, 이전에 서명한 ERC-20 Approve 권한은 연결 해제로 사라지지 않으므로 https://ailgns.dev/#/scan '승인 검사'에서 직접 취소해야 합니다. 회의 영상 다시보기는 메뉴 '동영상 튜토리얼'에서 전체화면으로 시청 가능하며 업스트림 서버 정책상 다운로드는 지원되지 않습니다."
+            ]
+          ],
+          "faq": [
+            [
+              "직접 5 DAI에 등록할 수 있는데 왜 남의 .ailgns 도메인을 사나요?",
+              "1만 개 한정 제네시스 도메인이 2026-11-21 완판되어 제네시스 배당·예언가 영구 참여 및 보상 수령용 소각 자격은 2차 마켓 구매(매수자 3% 수수료)로만 얻을 수 있고, 1~3자리 희귀 이름도 마켓에만 있기 때문입니다."
+            ],
+            [
+              "AWAKE NFT 카드는 어디서 팔며 지갑에 안 보이는 이유는?",
+              "https://ailgns.dev/#/otc 의 AWAKE NFT 마켓에서 자유 가격으로 판매 등록(매수자 3% 수수료)합니다. 지갑 앱이 표시하지 못해도 https://ailgns.dev/#/scan '내 카드'에서 온체인 번호를 확인할 수 있습니다."
+            ],
+            [
+              "해시레이트 선점이 LGNS 소각을 뜻하나요? AiLGNS도 선착순 구매가 있나요?",
+              "아닙니다. 00:00/12:00은 회당 100만 DAI 한도이고, 11:59는 500 LGNS 소각 400슬롯입니다. AiLGNS는 고정 선착순 창이 없으며 OTC·DEX 또는 LP 터빈 해제로 얻습니다."
+            ],
+            [
+              "사용 후 OTC 지갑 연결을 끊으려면 어떻게 하며, 끊으면 토큰 승인도 취소되나요?",
+              "지갑 앱의 '연결된 사이트 관리'에서 연결을 해제하세요. 단, 온체인 Approve 권한은 유지되므로 https://ailgns.dev/#/scan '승인 검사'에서 별도로 취소해야 합니다."
+            ],
+            [
+              "커뮤니티 회의 다시보기는 어디서 보며 다운로드할 수 있나요?",
+              "메뉴 → 동영상 튜토리얼 → 회의 영상에서 검색 및 전체화면 재생이 가능합니다. 공식 업스트림 서버에서 다운로드를 열지 않아 파일 저장은 불가합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": ".ailgns सेकेंडरी डोमेन मूल्य, AWAKE NFT कार्ड बिक्री, हैशरेट बनाम बर्न स्लॉट और वॉलेट डिस्कनेक्ट गाइड",
+          "summary": "सामान्य .ailgns डोमेन 5 DAI/वर्ष से पंजीकृत होते हैं (केवल DAI या AiLGNS द्वारा), लेकिन 10,000 सीमित जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं और अब केवल सेकेंडरी मार्केट में मिलते हैं—जिनमें जेनेसिस लाभांश, स्थायी डेली ओरेकल और रिवॉर्ड बर्न उपयोगिता है। AWAKE NFT कार्ड OTC तीसरे मार्केट में बिकते हैं (3% खरीदार शुल्क) और #/scan पर ID दिखती है। 00:00/12:00 DAI हैशरेट व 11:59 500-LGNS बर्न स्लॉट अलग हैं; UI डिस्कनेक्ट से ERC-20 अप्रूवल रद्द नहीं होता।",
+          "sections": [
+            [
+              "1. 5 DAI में नया डोमेन मिलने पर भी लोग सेकेंडरी .ailgns डोमेन क्यों खरीदते हैं?",
+              "तीन प्रमुख कारण (बिना किसी मूल्य-वृद्धि गारंटी के): (1) जेनेसिस दुर्लभता: 10,000 क्रमांकित जेनेसिस डोमेन 2026-11-21 को बिक चुके हैं और अब केवल https://ailgns.dev/#/names मार्केटप्लेस (3% खरीदार शुल्क) से मिल सकते हैं—ये जेनेसिस लाभांश, स्थायी डेली ओरेकल और >50 DAI इनाम के लिए आवश्यक बर्न पात्रता देते हैं; (2) दुर्लभ छोटे नाम: 1–3 अक्षर के नाम सेकेंडरी मार्केट में ही उपलब्ध हैं; (3) सुरक्षा: 2026-11-22 चोरी से जुड़े ब्लैकलिस्टेड डोमेन साइट पर प्रतिबंधित हैं, इसलिए निजी ऑफ-मार्केट ट्रांसफर से बचें।"
+            ],
+            [
+              "2. AWAKE NFT कार्ड कैसे बेचें और वॉलेट में क्यों नहीं दिखते?",
+              "https://ailgns.dev/#/otc के तीसरे AWAKE NFT मार्केट में अनलॉक्ड कार्ड किसी भी DAI मूल्य पर लिस्ट किए जा सकते हैं (खरीदार मूल्य + 3% शुल्क देता है)। कई मोबाइल वॉलेट इन कार्डों को ग्राफिक रूप से नहीं दिखाते; https://ailgns.dev/#/scan में पता डालकर 'My Cards' में सटीक ऑन-चेन कार्ड ID देखें।"
+            ],
+            [
+              "3. PowerLedger DAI हैशरेट बनाम 11:59 500-LGNS बर्न स्लॉट बनाम AiLGNS प्राप्ति",
+              "(1) PowerLedger हैशरेट रोज 00:00 और 12:00 (UTC+8) पर 10 लाख DAI कोटा खोलता है (#/power); (2) 11:59 (UTC+8) पर 400 निश्चित 500-LGNS बर्न स्लॉट खुलते हैं (असफल प्रयास रिवर्ट होकर LGNS वॉलेट में रहते हैं); (3) AiLGNS के लिए कोई समयबद्ध स्निपिंग कोटा नहीं है—इसे OTC, DEX या LP टरबाइन अनलॉक से प्राप्त किया जाता है।"
+            ],
+            [
+              "4. उपयोग के बाद वॉलेट सुरक्षित डिस्कनेक्ट बनाम अप्रूवल रद्द करना और मीटिंग रीप्ले",
+              "वेबसाइट से वॉलेट जोड़ना केवल रीड-ओनली पब्लिक पता पढ़ता है। समाप्त होने पर अपने वॉलेट की Connected DApps सूची से साइट हटा दें। हालांकि, इससे पहले दिए गए ऑन-चेन ERC-20 Approve रद्द नहीं होते—संदिग्ध या अनावश्यक अप्रूवल हमेशा https://ailgns.dev/#/scan के 'Approval Audit' से रद्द करें। मीटिंग रीप्ले मेनू -> Video Tutorials में फुलस्क्रीन बटन के साथ उपलब्ध हैं (आधिकारिक सर्वर डाउनलोड की अनुमति नहीं देता)।"
+            ]
+          ],
+          "faq": [
+            [
+              "जब नया .ailgns डोमेन 5 DAI में मिलता है तो लोग दूसरों से क्यों खरीदते हैं?",
+              "10,000 जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं और जेनेसिस लाभांश, स्थायी ओरेकल एक्सेस व इनाम बर्न उपयोगिता केवल उन्हीं में है; साथ ही 1–3 अक्षर वाले दुर्लभ नाम सेकेंडरी मार्केट (3% खरीदार शुल्क) में ही मिलते हैं।"
+            ],
+            [
+              "AWAKE NFT कार्ड कहां बेचें और वॉलेट में न दिखना क्या सामान्य है?",
+              "https://ailgns.dev/#/otc के AWAKE NFT मार्केट में DAI में लिस्ट करें (3% खरीदार शुल्क)। वॉलेट में आइकन न दिखना सामान्य है; https://ailgns.dev/#/scan पर 'My Cards' में अपनी असली कार्ड ID जांचें।"
+            ],
+            [
+              "क्या हैशरेट स्निपिंग का मतलब LGNS बर्न है, और क्या AiLGNS का फिक्स्ड स्निपिंग समय होता है?",
+              "नहीं। 00:00/12:00 पर 1M DAI हैशरेट कोटा खुलता है, जबकि 11:59 पर 400 निश्चित 500-LGNS बर्न स्लॉट। AiLGNS के लिए कोई स्निपिंग कोटा नहीं है; यह OTC, DEX या LP टरबाइन से मिलता है।"
+            ],
+            [
+              "OTC साइट से वॉलेट कैसे डिस्कनेक्ट करें, और क्या इससे अप्रूवल भी हट जाते हैं?",
+              "अपने वॉलेट ऐप के Connected DApps से साइट हटा दें। यह केवल UI कनेक्शन रोकता है; ऑन-चेन टोकन अप्रूवल हटाने के लिए https://ailgns.dev/#/scan पर Approval Audit का उपयोग करें।"
+            ],
+            [
+              "मीटिंग रीप्ले वीडियो कहां सुन सकते हैं और क्या इन्हें डाउनलोड किया जा सकता है?",
+              "मेनू → Video Tutorials → Meeting Videos में खोजकर फुलस्क्रीन में देखें। अपस्ट्रीम आधिकारिक सर्वर पर डाउनलोड बंद होने के कारण फाइल डाउनलोड नहीं की जा सकती।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "no-kyc-perps-liquidation-math-and-anubis-bridge",
       "section": "trading",
       "updated": "2026-12-11",

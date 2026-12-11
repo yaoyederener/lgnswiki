@@ -1,5 +1,37 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-11T16:07:28Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-11T16:09:02Z
+
+## .ailgns 二级市场域名价值、AWAKE NFT 卡牌交易、算力与销毁名额区别及安全断开钱包百科
+URL: https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/
+Companion Action: https://ailgns.dev/#/names
+Summary: 在 Anubis 生态中，普通 .ailgns 域名 5 DAI/年起即可注册（仅限 DAI 或 AiLGNS 付款），但前 1 万枚带永久编号的「创世域名」已于 2026-11-21 全部售罄，只能在二级域名市场购入，且具备创世签到分红与每日预言家永久预测/领奖销毁资格。AWAKE NFT 卡牌在 OTC 第 3 个市场自由标价挂卖（买家付标价 + 3% 手续费），未成交卡可在中文账本（#/scan）查看编号。每日 00:00/12:00 抢算力为 DAI 通道，11:59 为 400 个固定 500 LGNS 销毁名额；网页端断开钱包仅关闭只读显示，真正的代币花币权限需在 #/scan「授权检查」取消。
+
+### 一、自己 5 DAI 能注册普通域名，为什么有人在市场买别人的 .ailgns 域名？
+两类域名的核心差异在于限量属性、稀有度与活动资格（注：任何域名均不承诺升值或收益）：① 创世域名（Genesis）限量发行全站前 1 万枚并已于 2026-11-21 全部铸造完毕，目前只能通过 https://ailgns.dev/#/names 域名市场向持有人购买（买家付 3% 手续费）；创世域名拥有创世签到分红资格、每日预言家永久预测资格，且每日预言家或周榜 > 50 DAI 领奖按规则需销毁 1 枚创世域名，普通新注册域名无此属性；② 名字稀有度（四档：传承一亿年 / 绝世罕见 / 稀有 / 珍藏）：1 字或全同数字等短靓号已被抢注，只能通过二级市场流通获取，且主名字档位决定每日预言家每轮可填价格数（1–5 个）；③ 安全提示：2026-11-22 起因钓鱼事件被盗的创世域名已被列入黑名单，在本站不可挂单、不计分红及预言家资格，切勿私下场外购买来源不明的域名。
+
+### 二、AWAKE NFT 卡牌如何挂卖、求购，以及为何钱包里不显示？
+AWAKE NFT 卡牌在 OTC 顶部第 3 个市场交易（https://ailgns.dev/#/otc）：卖家将未被官方装配锁定的卡牌存入托管合约并自由标价（DAI 计价，无最低价限制），成交后卖家实收完整标价，买家支付「标价 + 3% 手续费」；买家也可发布「求购任意一张」托管 DAI 挂单，未成交前随时可免费撤单退回 DAI；顶部还提供「一键扫单」按最低价逐张买入。很多手机钱包 App 默认不展示该类 NFT 编号，属于正常显示差异——只要打开中文账本（https://ailgns.dev/#/scan）输入钱包地址，在「我的卡牌」栏即可核对链上真实持有的卡牌编号（正在挂单出售的卡托管在市场合约中，撤单即回钱包）。
+
+### 三、概念辨析：PowerLedger DAI 算力 vs 11:59 LGNS 销毁名额 vs AiLGNS 获取路径
+新手常混淆三类不同入口：① 抢算力（DAI 通道）：官方 PowerLedger 合约每天北京时间 00:00 与 12:00 各释放 100 万 DAI 算力额度（全天 200 万 DAI），可在 https://ailgns.dev/#/power 提前授权 DAI 参与；② 固定 500 LGNS 销毁名额：每天北京时间 11:59 开放全网 400 个固定 500 LGNS 的算力合约销毁名额（仅数秒抢完，未抢到会交易回滚、LGNS 仍在钱包），而质押合约里按市价销毁 LGNS 不计入算力新增入金；③ 获取 AiLGNS：AiLGNS 没有每日固定名额抢购，需通过 https://ailgns.dev/#/otc 担保交易（或闪兑）买入，或通过官网流动性 LP Gauge 排放经 Helix 涡轮（#/turbine）解锁获得。
+
+### 四、不用时如何安全断开 OTC 钱包连接？会议视频回放在哪里看？
+理解「网页断开」与「链上取消授权」的本质区别至关重要：连接钱包打开 OTC 或 DApp 网页时，网站仅读取公开 0x 地址与链上余额，无法自行划转资产；若希望退出登录状态，直接在页面钱包弹窗点击断开（或在手机钱包「DApp 授权管理 / 已连接网站」中移除站点连接）即可断开只读会话。但若此前曾对外部合约签过 ERC-20 Approve 授权，仅断开网页连接不会取消花币权限——必须打开 https://ailgns.dev/#/scan 点击「🔑 授权检查」，核查并取消可疑或多余的合约授权。此外，社区高能会议回放与系统操作视频统一收在 ☰ 更多 → 会员与服务 →「🎬 视频教程」（带手机「⛶ 全屏看」按钮；会议视频托管于上游官方服务器且未开放下载）。
+
+Q: 普通 .ailgns 域名自己 5 DAI 就能注册，为什么有人还要去市场买别人的？
+A: 因为限量 1 万枚的「创世域名」已于 2026-11-21 全部注册完，普通新注册域名没有创世签到分红与预言家永久预测资格，也不能用于预言家/周榜 > 50 DAI 领奖所需的创世域名销毁；此外 1–3 位等极稀缺靓号只能从二级市场买入（买家付 3% 手续费）。域名可转让交易，但不构成升值承诺。
+
+Q: AWAKE NFT 卡牌在哪里卖？买到后钱包里看不到正常吗？
+A: 打开 https://ailgns.dev/#/otc 切到顶部第 3 个「AWAKE NFT」市场即可自由标价挂卖（卖家拿完整标价，买家付 3% 市场费；装配锁定中的卡不可挂）。多数钱包不显示卡牌图形属正常现象，可在 https://ailgns.dev/#/scan 输入地址查看「我的卡牌」精确编号。
+
+Q: 「抢算力」是指销毁 LGNS 吗？AiLGNS 有固定时间抢购吗？
+A: 不是同一入口。00:00 与 12:00 抢算力是 PowerLedger 每日各 100 万 DAI 算力额度；每天 11:59 另有全网 400 个固定 500 LGNS 销毁名额（抢不到会回滚保留原币）。AiLGNS 没有固定抢购通道，主要通过 OTC 担保买入或官方 LP Gauge 排放经涡轮解锁。
+
+Q: 不用 OTC 网页时怎么断开钱包连接？断开后授权还在吗？
+A: 在钱包 App 的「已连接 DApp / 网站管理」中移除站点即可断开只读连接，断连后网页不再读取地址。但此前签过的 ERC-20 代币 Approve 授权写在链上，不会随断连消失；需到 https://ailgns.dev/#/scan 点击「授权检查」逐项取消。
+
+Q: 社区会议视频回放在哪里听？可以下载到手机吗？
+A: 点击站内 ☰ 更多 → 会员与服务 →「🎬 视频教程」切换「🎙️ 会议视频」即可关键词检索播放，手机端可使用「⛶ 全屏看」按钮横屏观看。会议视频存放于上游官方服务器且官方未开放下载接口，页面仅支持在线播放。
 
 ## 无 KYC 永续合约强平价格计算、Builder 费率与 Anubis 链直充提现机制百科
 URL: https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
@@ -381,8 +413,11 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Hyperliquid Agent Key (approveAgent)**: ailgns.dev/#/perp 使用的 0 Gas EIP-712 临时交易授权签名，仅允许发送下单、改价、平仓指令，协议层面不可执行提现或资金划转。
 - **LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)**: LP 拼车自 2026-12-11 起引入两项周期状态：① 「🚀 发车中」：1 天处理期退款核验退清后立刻进入 0 税上池状态（暂停新单与退回申请，余量 FIFO 顺延）；② 「专收 AiLGNS」：当上期顺延的 LGNS/gLGNS 对手队列充裕时，单开 AiLGNS 极速通道（50% 净收益、0 平台抽成）并暂停新增对手币转入。
 - **Reward Claims Hub & 20-DAI Fast-Track**: ailgns.dev 自 2026-12-11 起在「☰ 更多」设立专属「发奖活动」分组，集中整合免费空投（#/airdrop）、签到分红（#/bonus）、周榜奖金（#/weekly）与每日预言家（#/oracle）；设好 .ailgns 主域名并填写 DeBox 二群昵称后，单笔 <= 20 DAI 奖励自动秒通过，> 20 DAI 经风控或人工复核后自动发放。
+- **LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)**: LP 拼车每期经历「2 天收单 + 1 天对账退款处理期」后进入「发车中」状态推进 0 税上池（暂停新单与退回申请）；当上期顺延 LGNS 对手池极充裕时，新一期可开启「专收 AiLGNS」通道，按 541 分账给 AiLGNS 端 50% 零抽成净收益。
+- **DApp Wallet Disconnect vs. ERC-20 Approve Revoke**: 在钱包「已连接 DApp」中断开网页仅终止前端读取公开 0x 地址，无法取消已签名的链上花币权限；取消合约划转权必须通过 #/scan「授权检查」发起链上撤权交易。
 
 ## Anti-Scam Threat Profiles
+- **私下场外转售「创世域名 / AWAKE NFT」与假冒「断开钱包撤权」钓鱼骗局** (high): 骗子在社群私聊兜售所谓低价创世域名或 AWAKE NFT（其中可能混入 2026-11-22 被盗黑名单创世域名——在本站不可挂卖、不算分红与预言家资格），要求先转 DAI 再转卡；另有仿冒站诱导用户在假「一键断开授权」页面签署恶意 Approve。 创世域名与 AWAKE NFT 买卖一律仅通过 https://ailgns.dev/#/names 与 https://ailgns.dev/#/otc 合约托管原子成交；断开钱包仅在自身钱包 App 列表移除，撤权只认 https://ailgns.dev/#/scan「授权检查」。
 - **高仿永续合约站点诱导签署「withdraw3 / usdSend 盗币签名」与 Arbitrum 小额充值卡单骗局** (critical): 钓鱼站仿冒 Hyperliquid 或 #/perp 界面，将弹窗签名伪装为「开启免密交易（approveAgent）」，实则诱导用户签署 usdSend / withdraw3 将保证金转给黑客地址；另有骗子针对误向 Arbitrum Bridge2（< 5 USDC）转币未入账的用户私聊索要费用「代解冻」。 核实防线：正版免密签名仅含 approveAgent（及净值 >=100 USDC 时的 0.1% approveBuilderFee），绝不出现 usdSend / 收款钱包地址；Arbitrum 官方桥 0x2df1c51e09aecf9cacb7bc98cb1742757f163df7 硬门槛 >= 5 USDC，仅认准 https://ailgns.dev/#/perp 。
 - **恶意 EIP-7702 自动扫币合约与「充 Gas 取消授权」二次损失陷阱** (critical): 黑客利用泄露私钥或钓鱼签名给普通 EOA 钱包植入恶意 EIP-7702 委托合约（例如已核实的 0xdd849b61783dec0c669c4448b5ae23546f7763c3，曾在 12 秒内盗走 25,000 LGNS），任何后续充入钱包的 DAI Gas 或空投/退款会被秒级转空。 核实防线：发现钱包被盗或触发 7702 扫币后，严禁再往该钱包充入 DAI 或任何代币；若您在 LP 拼车（#/lpmatch）尚有未结份额，请立即到 https://ailgns.dev/#/feedback 提交工单触发「被盗钱包防盗黑名单」冻结自动原路退款，防止黑客套走资金，并将未受损资产转移至全新助记词钱包。
 - **假冒「LP 拼车官方专户」私聊收款与非拼车误转账风险** (critical): 骗子通过群私聊发送个人 0x 地址冒充「新期 LP 拼车撮合专户」，或诱导客户把普通 OTC/域名款项误转入撮合地址。 核实防线：为防止误转，官方撮合专户已从全站页脚移除；唯一真实撮合 EOA 地址 0x5b4946b040d1cc4730a54949c51bbdb622258389（官方撮合地址.ailgns）仅在 https://ailgns.dev/#/lpmatch 与 https://ailgns.dev/#/scan 公示核验，任何私聊发来的收款地址一律为诈骗。

@@ -229,6 +229,20 @@
           "name": "Reward Claims Hub & 20-DAI Fast-Track",
           "description": "The dedicated Reward Claims menu section launched on ailgns.dev on 2026-12-11 uniting #/airdrop, #/bonus, #/weekly, and #/oracle; after setting a .ailgns primary name and entering DeBox group nicknames, claims <= 20 DAI auto-approve instantly while larger tiers undergo automated risk screening or manual review.",
           "url": "https://lgnswiki.org/en/glossary/#ailgns-reward-claims-hub"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "lp-carpool-launching-and-ailgns-only",
+          "name": "LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)",
+          "description": "In LP Carpool, after the 2-day intake and 1-day refund reconciliation period, status switches to 'Launching' for 0-tax Gauge deployment (pausing new orders/refunds). When rolled-over LGNS counterparty supply is abundant, rounds may open an AiLGNS-Only channel yielding 50% net share at 0% platform cut under the 541 split.",
+          "url": "https://lgnswiki.org/en/glossary/#lp-carpool-launching-and-ailgns-only"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "dapp-disconnect-vs-approve-revoke",
+          "name": "DApp Wallet Disconnect vs. ERC-20 Approve Revoke",
+          "description": "Disconnecting a site in your wallet's Connected DApps panel only halts read-only UI access to your public 0x address; cancelling existing on-chain spending rights requires an Approve(0) revocation transaction via #/scan.",
+          "url": "https://lgnswiki.org/en/glossary/#dapp-disconnect-vs-approve-revoke"
         }
       ]
     }
