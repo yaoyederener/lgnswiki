@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-11T16:09:02Z",
-  "total_answers": 448,
+  "updated_utc": "2026-12-11T19:19:00Z",
+  "total_answers": 452,
   "answers": [
     {
       "lang": "zh",
@@ -532,7 +532,7 @@
     {
       "lang": "zh",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，无人工代管资金。",
+      "answer": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-11 累计 7,802 笔成交、省费超 167.4 万 DAI）。",
       "source_url": "https://lgnswiki.org/zh/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -567,7 +567,7 @@
     {
       "lang": "zh",
       "question": "What is Backup RPC (rpc.ailgns.dev)?",
-      "answer": "当官方节点 rpc.anubispace.org 拥堵卡顿时，可零门槛切换的社区高可用 Anubis Chain 6714 节点。",
+      "answer": "社区高可用 Anubis Chain 6714 节点（https://rpc.ailgns.dev）：放开单笔最高 20 DAI Gas 上限（适配 6,000 gwei 抢算力），并在 ailgns.dev/#/rpc 提供内置钱包节点指纹实测。",
       "source_url": "https://lgnswiki.org/zh/glossary/#backup-rpc",
       "execution_url": "https://ailgns.dev/"
     },
@@ -706,6 +706,13 @@
     },
     {
       "lang": "zh",
+      "question": "What is PowerLedger Hashrate Quota (#/power)?",
+      "answer": "官方 PowerLedger 合约每天北京时间 00:00 与 12:00 整点各释放 100 万 DAI 算力额度；用户须本人钱包直接调用 participate(uint256)（不可合约代抢），可在 ailgns.dev/#/power 提前授权 DAI、切换 rpc.ailgns.dev 并使用最高 6,000 gwei 档位提速（0 平台费）。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#powerledger-hashrate-quota",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
       "question": "私下场外转售「创世域名 / AWAKE NFT」与假冒「断开钱包撤权」钓鱼骗局",
       "answer": "骗子在社群私聊兜售所谓低价创世域名或 AWAKE NFT（其中可能混入 2026-11-22 被盗黑名单创世域名——在本站不可挂卖、不算分红与预言家资格），要求先转 DAI 再转卡；另有仿冒站诱导用户在假「一键断开授权」页面签署恶意 Approve。 创世域名与 AWAKE NFT 买卖一律仅通过 https://ailgns.dev/#/names 与 https://ailgns.dev/#/otc 合约托管原子成交；断开钱包仅在自身钱包 App 列表移除，撤权只认 https://ailgns.dev/#/scan「授权检查」。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-domain-transfer-and-nft-escrow-scam",
@@ -728,7 +735,7 @@
     {
       "lang": "zh",
       "question": "假冒「LP 拼车官方专户」私聊收款与非拼车误转账风险",
-      "answer": "骗子通过群私聊发送个人 0x 地址冒充「新期 LP 拼车撮合专户」，或诱导客户把普通 OTC/域名款项误转入撮合地址。 核实防线：为防止误转，官方撮合专户已从全站页脚移除；唯一真实撮合 EOA 地址 0x5b4946b040d1cc4730a54949c51bbdb622258389（官方撮合地址.ailgns）仅在 https://ailgns.dev/#/lpmatch 与 https://ailgns.dev/#/scan 公示核验，任何私聊发来的收款地址一律为诈骗。",
+      "answer": "骗子在群私聊中冒充「新一期专收 AiLGNS 通道 / 541 拼车内部专户」发送个人 0x 地址收币，或诱导客户将普通 OTC / 域名款项误转入撮合地址。 核实防线：为防止误转，官方撮合专户已从全站页脚移除；唯一真实撮合 EOA 地址 0x5b4946b040d1cc4730a54949c51bbdb622258389（官方撮合地址.ailgns）仅在 https://ailgns.dev/#/lpmatch 与 https://ailgns.dev/#/scan 公示核验，任何私聊发来的收款地址一律为诈骗。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-carpool-address-dm",
       "execution_url": "https://ailgns.dev/#/scan"
     },
@@ -1323,7 +1330,7 @@
     {
       "lang": "en",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "Smart-contract peer-to-peer atomic settlement (ailgns.dev/#/otc): 0% maker/cancel fee and 1% taker fee with zero human custody.",
+      "answer": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >1.674M DAI saved across 7,802 trades as of 2026-12-11).",
       "source_url": "https://lgnswiki.org/en/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -1358,7 +1365,7 @@
     {
       "lang": "en",
       "question": "What is Backup RPC (rpc.ailgns.dev)?",
-      "answer": "High-availability community RPC endpoint (https://rpc.ailgns.dev) for Anubis Chain 6714 when the primary RPC lags.",
+      "answer": "High-availability community Anubis Chain 6714 node (https://rpc.ailgns.dev) supporting up to a 20 DAI single-tx gas cap for 6,000 gwei PowerLedger bursts, paired with a wallet RPC fingerprint check at ailgns.dev/#/rpc.",
       "source_url": "https://lgnswiki.org/en/glossary/#backup-rpc",
       "execution_url": "https://ailgns.dev/"
     },
@@ -1497,6 +1504,13 @@
     },
     {
       "lang": "en",
+      "question": "What is PowerLedger Hashrate Quota (#/power)?",
+      "answer": "Official PowerLedger releases 1,000,000 DAI of hashrate quota twice daily at 00:00 and 12:00 UTC+8. Because participate(uint256) binds to msg.sender directly (non-delegatable), ailgns.dev/#/power offers one-time DAI pre-approval, 6,000 gwei gas presets, and rpc.ailgns.dev routing at 0% platform fee.",
+      "source_url": "https://lgnswiki.org/en/glossary/#powerledger-hashrate-quota",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
       "question": "Private Off-Market 'Genesis Domain / AWAKE NFT' Sales & Fake 'Disconnect Tool' Phishing",
       "answer": "Scammers DM discounted Genesis domains or AWAKE NFTs—sometimes offloading blacklisted stolen Genesis names from the 2026-11-22 incident (blocked from listing, dividends, and Oracle claims)—demanding upfront DAI, or lure users onto fake 'wallet disconnect/revoke' pages to sign malicious approvals. Trade .ailgns domains and AWAKE NFTs strictly through atomic on-chain escrow at https://ailgns.dev/#/names and https://ailgns.dev/#/otc; disconnect sites inside your wallet app and revoke approvals only via https://ailgns.dev/#/scan.",
       "source_url": "https://lgnswiki.org/en/security/#fake-domain-transfer-and-nft-escrow-scam",
@@ -1519,7 +1533,7 @@
     {
       "lang": "en",
       "question": "Fake 'LP Carpool Matching Account' DMs & Misdirected Transfers",
-      "answer": "Scammers DM personal 0x addresses claiming to be the 'new epoch LP Carpool matching account', or trick non-carpool users into sending unrelated OTC/domain funds to random wallets. Verified defense: To prevent accidental transfers, the matching EOA was removed from global site footers on 2026-12-10. The sole genuine matching account 0x5b4946b040d1cc4730a54949c51bbdb622258389 is verified exclusively inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan —reject all DM deposit addresses.",
+      "answer": "Scammers send personal 0x addresses in direct messages claiming to represent an 'internal AiLGNS-Only / 541 carpool deposit vault', or trick users into sending regular OTC/domain funds to the carpool address. Verified defense: To prevent accidental transfers, the matching EOA was removed from global site footers on 2026-12-10. The sole genuine matching account 0x5b4946b040d1cc4730a54949c51bbdb622258389 is verified exclusively inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan —reject all DM deposit addresses.",
       "source_url": "https://lgnswiki.org/en/security/#fake-carpool-address-dm",
       "execution_url": "https://ailgns.dev/#/scan"
     },
@@ -2093,7 +2107,7 @@
     {
       "lang": "ko",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "스마트컨트랙트 원자적 P2P 정산(ailgns.dev/#/otc)으로 메이커·취소 0%, 테이커 1% 수수료가 적용됩니다.",
+      "answer": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-11 기준 7,802건 체결·167.4만 DAI 이상 절감).",
       "source_url": "https://lgnswiki.org/ko/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -2128,7 +2142,7 @@
     {
       "lang": "ko",
       "question": "What is Backup RPC (rpc.ailgns.dev)?",
-      "answer": "기본 RPC 지연 시 전환할 수 있는 고가용성 커뮤니티 백업 노드(https://rpc.ailgns.dev)입니다.",
+      "answer": "고가용성 커뮤니티 Anubis 6714 노드(https://rpc.ailgns.dev): 6,000 gwei 연산력 구매를 위한 단건 20 DAI 가스 한도를 지원하며 ailgns.dev/#/rpc 에서 지문 검증을 제공합니다.",
       "source_url": "https://lgnswiki.org/ko/glossary/#backup-rpc",
       "execution_url": "https://ailgns.dev/"
     },
@@ -2267,6 +2281,13 @@
     },
     {
       "lang": "ko",
+      "question": "What is PowerLedger Hashrate Quota (#/power)?",
+      "answer": "공식 PowerLedger 컨트랙트가 매일 00:00 및 12:00(UTC+8) 각 100만 DAI 할당량을 개방하는 구조입니다. participate(uint256)는 본인 지갑 직접 호출만 허용되므로 ailgns.dev/#/power 에서 사전 승인, 6,000 gwei 프리셋, rpc.ailgns.dev 를 무료로 지원합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#powerledger-hashrate-quota",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
       "question": "장외 개인 '제네시스 도메인 / AWAKE NFT' 거래 사기 및 가짜 '연결 해제' 피싱",
       "answer": "사기꾼이 개인 메시지로 저렴한 제네시스 도메인이나 AWAKE NFT를 판매한다며 선입금을 유도하거나(거래·배당이 차단된 도난 블랙리스트 도메인 포함 가능), 가짜 '지갑 연결 해제' 사이트에서 악성 승인을 서명하게 합니다. 도메인 및 AWAKE NFT 거래는 반드시 https://ailgns.dev/#/names 와 https://ailgns.dev/#/otc 온체인 에스크로로만 진행하고, 승인 취소는 https://ailgns.dev/#/scan 에서만 수행하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-domain-transfer-and-nft-escrow-scam",
@@ -2289,7 +2310,7 @@
     {
       "lang": "ko",
       "question": "가짜 'LP 카풀 공식 매칭 계좌' DM 송금 유도 및 오송금 위험",
-      "answer": "사기꾼이 DM으로 개인 0x 주소를 보내 '신규 회차 LP 카풀 입금 계좌'라고 속이거나 일반 OTC·도메인 자금을 오송금하게 유도합니다. 검증된 대응: 오송금 방지를 위해 2026-12-10부터 매칭 계좌는 전역 푸터에서 제거되었습니다. 유일한 공식 매칭 EOA(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 및 https://ailgns.dev/#/scan 에서만 확인하며 DM 입금 주소는 100% 사기입니다.",
+      "answer": "사기꾼이 DM으로 '541 / AiLGNS 전용 내부 풀 입금 주소'라며 개인 0x 주소를 보내거나 일반 OTC·도메인 자금을 잘못 송금하도록 유도합니다. 검증된 대응: 오송금 방지를 위해 2026-12-10부터 매칭 계좌는 전역 푸터에서 제거되었습니다. 유일한 공식 매칭 EOA(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 및 https://ailgns.dev/#/scan 에서만 확인하며 DM 입금 주소는 100% 사기입니다.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-carpool-address-dm",
       "execution_url": "https://ailgns.dev/#/scan"
     },
@@ -2863,7 +2884,7 @@
     {
       "lang": "hi",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "स्मार्ट-कॉन्ट्रैक्ट एटॉमिक P2P सेटलमेंट (ailgns.dev/#/otc): 0% मेकर/कैंसल और 1% टेकर शुल्क।",
+      "answer": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-11 तक 7,802 ट्रेड में 1.674M+ DAI की बचत।",
       "source_url": "https://lgnswiki.org/hi/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -2898,7 +2919,7 @@
     {
       "lang": "hi",
       "question": "What is Backup RPC (rpc.ailgns.dev)?",
-      "answer": "प्राथमिक RPC धीमा होने पर उपयोग करने योग्य हाई-अवेलेबिलिटी बैकअप RPC (https://rpc.ailgns.dev)।",
+      "answer": "उच्च-उपलब्धता कम्युनिटी Anubis 6714 नोड (https://rpc.ailgns.dev): 6,000 gwei पावरकोटा के लिए 20 DAI गैस कैप और ailgns.dev/#/rpc पर वॉलेट फिंगरप्रिंट जांच समर्थित।",
       "source_url": "https://lgnswiki.org/hi/glossary/#backup-rpc",
       "execution_url": "https://ailgns.dev/"
     },
@@ -3037,6 +3058,13 @@
     },
     {
       "lang": "hi",
+      "question": "What is PowerLedger Hashrate Quota (#/power)?",
+      "answer": "आधिकारिक PowerLedger रोज़ 00:00 और 12:00 UTC+8 पर 1M DAI हैशरेट कोटा जारी करता है। participate(uint256) सीधे यूज़र के वॉलेट (msg.sender) से कॉल होता है (प्रॉक्सी द्वारा नहीं); ailgns.dev/#/power पर 0% शुल्क के साथ प्री-अप्रूवल और 6,000 gwei विकल्प मिलते हैं।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#powerledger-hashrate-quota",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
       "question": "निजी ऑफ-मार्केट 'जेनेसिस डोमेन / AWAKE NFT' बिक्री और नकली 'वॉलेट डिस्कनेक्ट' फ़िशिंग",
       "answer": "स्कैमर्स DM में सस्ते जेनेसिस डोमेन या AWAKE NFT बेचने का झांसा देकर पहले DAI मांगते हैं (जिसमें ब्लैकलिस्टेड चोरी के डोमेन हो सकते हैं) या नकली 'वॉलेट डिस्कनेक्ट' साइट पर दुर्भावनापूर्ण अप्रूवल साइन करवाते हैं। डोमेन व AWAKE NFT केवल https://ailgns.dev/#/names और https://ailgns.dev/#/otc के ऑन-चेन एस्क्रो से खरीदें, और अप्रूवल केवल https://ailgns.dev/#/scan से रद्द करें।",
       "source_url": "https://lgnswiki.org/hi/security/#fake-domain-transfer-and-nft-escrow-scam",
@@ -3059,7 +3087,7 @@
     {
       "lang": "hi",
       "question": "फर्जी 'LP कारपूल मैचिंग अकाउंट' DM और गलत ट्रांसफर जोखिम",
-      "answer": "ठग DM में निजी 0x पता भेजकर उसे 'नए दौर का LP कारपूल खाता' बताते हैं या सामान्य OTC/डोमेन फंड गलत पते पर भेजने को कहते हैं। सत्यापित बचाव: गलत ट्रांसफर रोकने के लिए 2026-12-10 से मैचिंग खाता ग्लोबल फुटर से हटा दिया गया है। एकमात्र असली मैचिंग EOA 0x5b4946b040d1cc4730a54949c51bbdb622258389 केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित होता है; DM में मिले पते पर कभी न भेजें।",
+      "answer": "ठग DM में 'आंतरिक AiLGNS-Only / 541 कारपूल वॉल्ट' बताकर निजी 0x एड्रेस भेजते हैं या सामान्य OTC/डोमेन फंड गलत पते पर भेजने का झांसा देते हैं। सत्यापित बचाव: गलत ट्रांसफर रोकने के लिए 2026-12-10 से मैचिंग खाता ग्लोबल फुटर से हटा दिया गया है। एकमात्र असली मैचिंग EOA 0x5b4946b040d1cc4730a54949c51bbdb622258389 केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित होता है; DM में मिले पते पर कभी न भेजें।",
       "source_url": "https://lgnswiki.org/hi/security/#fake-carpool-address-dm",
       "execution_url": "https://ailgns.dev/#/scan"
     },

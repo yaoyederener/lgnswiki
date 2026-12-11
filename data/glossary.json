@@ -52,10 +52,10 @@
     {
       "id": "otc-escrow",
       "term": "Non-Custodial OTC Escrow",
-      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，无人工代管资金。",
-      "en": "Smart-contract peer-to-peer atomic settlement (ailgns.dev/#/otc): 0% maker/cancel fee and 1% taker fee with zero human custody.",
-      "ko": "스마트컨트랙트 원자적 P2P 정산(ailgns.dev/#/otc)으로 메이커·취소 0%, 테이커 1% 수수료가 적용됩니다.",
-      "hi": "स्मार्ट-कॉन्ट्रैक्ट एटॉमिक P2P सेटलमेंट (ailgns.dev/#/otc): 0% मेकर/कैंसल और 1% टेकर शुल्क।"
+      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-11 累计 7,802 笔成交、省费超 167.4 万 DAI）。",
+      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >1.674M DAI saved across 7,802 trades as of 2026-12-11).",
+      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-11 기준 7,802건 체결·167.4만 DAI 이상 절감).",
+      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-11 तक 7,802 ट्रेड में 1.674M+ DAI की बचत।"
     },
     {
       "id": "lp-carpool-442",
@@ -92,10 +92,10 @@
     {
       "id": "backup-rpc",
       "term": "Backup RPC (rpc.ailgns.dev)",
-      "zh": "当官方节点 rpc.anubispace.org 拥堵卡顿时，可零门槛切换的社区高可用 Anubis Chain 6714 节点。",
-      "en": "High-availability community RPC endpoint (https://rpc.ailgns.dev) for Anubis Chain 6714 when the primary RPC lags.",
-      "ko": "기본 RPC 지연 시 전환할 수 있는 고가용성 커뮤니티 백업 노드(https://rpc.ailgns.dev)입니다.",
-      "hi": "प्राथमिक RPC धीमा होने पर उपयोग करने योग्य हाई-अवेलेबिलिटी बैकअप RPC (https://rpc.ailgns.dev)।"
+      "zh": "社区高可用 Anubis Chain 6714 节点（https://rpc.ailgns.dev）：放开单笔最高 20 DAI Gas 上限（适配 6,000 gwei 抢算力），并在 ailgns.dev/#/rpc 提供内置钱包节点指纹实测。",
+      "en": "High-availability community Anubis Chain 6714 node (https://rpc.ailgns.dev) supporting up to a 20 DAI single-tx gas cap for 6,000 gwei PowerLedger bursts, paired with a wallet RPC fingerprint check at ailgns.dev/#/rpc.",
+      "ko": "고가용성 커뮤니티 Anubis 6714 노드(https://rpc.ailgns.dev): 6,000 gwei 연산력 구매를 위한 단건 20 DAI 가스 한도를 지원하며 ailgns.dev/#/rpc 에서 지문 검증을 제공합니다.",
+      "hi": "उच्च-उपलब्धता कम्युनिटी Anubis 6714 नोड (https://rpc.ailgns.dev): 6,000 gwei पावरकोटा के लिए 20 DAI गैस कैप और ailgns.dev/#/rpc पर वॉलेट फिंगरप्रिंट जांच समर्थित।"
     },
     {
       "id": "pwa-shortcut",
@@ -248,6 +248,14 @@
       "en": "Disconnecting a site in your wallet's Connected DApps panel only halts read-only UI access to your public 0x address; cancelling existing on-chain spending rights requires an Approve(0) revocation transaction via #/scan.",
       "ko": "지갑의 연결된 DApp 목록에서 사이트를 해제하면 읽기 전용 공개 주소 조회만 중단됩니다. 이미 서명한 온체인 토큰 인출 권한을 없애려면 #/scan 승인 검사에서 직접 철회 트랜잭션을 보내야 합니다.",
       "hi": "वॉलेट के Connected DApps से साइट हटाने पर केवल रीड-ओनली UI कनेक्शन रुकता है; पहले दिए गए ऑन-चेन खर्च अधिकार को खत्म करने के लिए #/scan से Approve(0) रिवोक लेनदेन करना आवश्यक है।"
+    },
+    {
+      "id": "powerledger-hashrate-quota",
+      "term": "PowerLedger Hashrate Quota (#/power)",
+      "zh": "官方 PowerLedger 合约每天北京时间 00:00 与 12:00 整点各释放 100 万 DAI 算力额度；用户须本人钱包直接调用 participate(uint256)（不可合约代抢），可在 ailgns.dev/#/power 提前授权 DAI、切换 rpc.ailgns.dev 并使用最高 6,000 gwei 档位提速（0 平台费）。",
+      "en": "Official PowerLedger releases 1,000,000 DAI of hashrate quota twice daily at 00:00 and 12:00 UTC+8. Because participate(uint256) binds to msg.sender directly (non-delegatable), ailgns.dev/#/power offers one-time DAI pre-approval, 6,000 gwei gas presets, and rpc.ailgns.dev routing at 0% platform fee.",
+      "ko": "공식 PowerLedger 컨트랙트가 매일 00:00 및 12:00(UTC+8) 각 100만 DAI 할당량을 개방하는 구조입니다. participate(uint256)는 본인 지갑 직접 호출만 허용되므로 ailgns.dev/#/power 에서 사전 승인, 6,000 gwei 프리셋, rpc.ailgns.dev 를 무료로 지원합니다.",
+      "hi": "आधिकारिक PowerLedger रोज़ 00:00 और 12:00 UTC+8 पर 1M DAI हैशरेट कोटा जारी करता है। participate(uint256) सीधे यूज़र के वॉलेट (msg.sender) से कॉल होता है (प्रॉक्सी द्वारा नहीं); ailgns.dev/#/power पर 0% शुल्क के साथ प्री-अप्रूवल और 6,000 gwei विकल्प मिलते हैं।"
     }
   ]
 }
