@@ -1,5 +1,37 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-12T13:18:09Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-12T14:50:16Z
+
+## AiLGNS VIP 등급(50 DAI 기준), 온체인 실적 조회, 해피 팜 골드 및 소각 한도·카풀 수확 백과
+URL: https://lgnswiki.org/ko/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/
+Companion Action: https://ailgns.dev/#/member
+Summary: 이 백과 항목은 ailgns.dev 이용자가 자주 혼동하는 4가지 메커니즘을 객관적으로 정리합니다: ① OTC·카드 단건 50 DAI 이상 체결 시 초급 VIP 부여 및 #/member 팀·터빈 실적 조회 권한; ② 해피 팜 게임 골드의 출금·환전 불가 원칙; ③ 매일 11:59(BJT) 400개 소각 슬롯 실패 시 지갑 반환 구조(이삭줍기 불가); ④ LP 카풀 '수확(Harvest)'의 공식 GaugeLPManager 배출 출처.
+
+### 1. 단건 50 DAI VIP 기준, 3단계 등급 및 온체인 실적 조회(#/member)
+OTC 거래 시 '단건 체결 50 DAI 미만은 회원 미제공' 문구는 어뷰징 방지를 위한 기준입니다: ① 등급 기준: 초급 VIP는 20달러 상당 직접 결제 또는 OTC/카드 단건 50 DAI 이상 체결 시 무료 부여되며, 고급 VIP는 누적 10,000 DAI(또는 1,000달러), 최고 VIP는 누적 1,000,000 DAI 및 명예의 전당 등재가 주어집니다. 50 DAI 미만 주문도 정상 거래되지만 VIP와 명예 랭킹에는 합산되지 않습니다; ② 실적 조회 기능: https://ailgns.dev/#/member 에서 팀 등급, 신규 입금·소각 실적(오늘/어제/7일), 공식 Helix 터빈(0xe884...9bad) 활성화 주소별 내역 및 1,825일 수익 계산기를 확인할 수 있으며 고급 VIP는 CSV 내보내기와 주소 레이더를 제공합니다.
+
+### 2. 해피 팜(#/farm) 게임 골드 용도 및 환전 불가 원칙
+해피 팜에서 작물 수확이나 서리로 얻는 골드는 온체인 토큰과 무관한 순수 게임 내 점수입니다. 상점에서 씨앗, 경비견, 경찰(3일 5,000 골드·벌금 150 골드), 수확 로봇(3일 3,000 골드) 구매에만 쓰이며, 충전(1 LGNS = 100 골드, 첫 충전 2배) 이후에도 LGNS·AiLGNS·DAI로 출금하거나 타인에게 전송할 수 없습니다.
+
+### 3. 소각 슬롯(11:59 BJT) vs DAI 연산력 한도(00:00/12:00 BJT) 구조
+매일 11:59(BJT) 열리는 400개 고정 500-LGNS 소각 슬롯은 1~2초 만에 마감되며, 선착순 탈락 트랜잭션은 온체인에서 실패 처리되어 500 LGNS가 본인 지갑에 그대로 남습니다. 따라서 '타인이 소각에서 방출한 코인을 대신 줍는' 기능은 존재하지 않습니다. 00:00·12:00(BJT) 각 1,000,000 DAI 한도 역시 본인 지갑이 직접 participate(uint256)를 호출해야 합니다.
+
+### 4. LP 카풀 '수확(Harvest)' 출처와 Origin 단독 스테이킹 구분
+LP 카풀(#/lpmatch)의 '수확'은 매 3일마다 공식 AWAKE HELIX GaugeLPManager(0x5ddc...3587) 풀에서 실제 발생한 AiLGNS 배출 보상을 수령해 공식 Turbine(0xe884...9bad)으로 잠금 해제(기본 3.5% 비용 선공제 후 50/40/10 배분)하는 과정입니다. 커뮤니티 프론트엔드가 자체 발행하는 것이 아니며, Origin DeFi(origindefi.io)의 단독 LGNS 스테이킹 주기와도 별개입니다.
+
+Q: 단건 50 DAI 미만 체결 시 VIP가 지급되지 않는 이유와 VIP 혜택은 무엇인가요?
+A: 초급 VIP는 OTC/카드 단건 50 DAI 이상 체결 시(또는 20달러 직접 결제 시) 지급됩니다. VIP 회원은 https://ailgns.dev/#/member 에서 팀 신규 실적, Helix 터빈 활성화 상세 및 수익 계산기 기능을 이용할 수 있으며 고급 VIP는 CSV 내보내기를 지원합니다.
+
+Q: 해피 팜에서 모은 골드를 LGNS나 DAI로 출금할 수 있나요?
+A: 불가능합니다. 농장 골드는 게임 내부에서만 소비되는 점수이며 어떤 암호화폐로도 출금·교환되지 않습니다.
+
+Q: 실패한 소각 채권에서 방출되는 코인을 따로 선점 구매할 수 있나요?
+A: 존재하지 않는 구조입니다. 11:59(BJT) 400개 소각 슬롯에 들지 못한 트랜잭션은 리버트되어 원 소유자 지갑에 토큰이 그대로 남습니다.
+
+Q: 카풀에서 말하는 '수확(Harvest)'은 무엇이고 AiLGNS 보상은 어디서 나오나요?
+A: 공식 GaugeLPManager 컨트랙트가 3일마다 지급하는 DAO 배출 보상을 수령해 터빈 해제 후 541 비율로 분배하는 절차로, 보상은 모두 공식 프로토콜 풀에서 나옵니다.
+
+Q: 회원 페이지에서 팀 실적 조회가 가능한가요?
+A: 네. https://ailgns.dev/#/member 에서 오늘·어제·최근 7일 기준 팀 신규 입금, 소각 및 Helix 터빈 활성화 실적을 주소 단위로 조회할 수 있습니다.
 
 ## Helix 비수탁 유동성 도우미(#/earn), 0% 세금 LP 분리 및 6종 수익 계산기 백과
 URL: https://lgnswiki.org/ko/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/
@@ -450,8 +482,13 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Left vs Right Spiral 6-Strategy Calculator**: ailgns.dev/#/member 내장 6종 수익 시뮬레이터로 좌측 나선(체감 방출), 우측 나선 LP(고정 산출), 교차 재투자를 최대 1,825일까지 비교하며 VIP CSV 내보내기를 지원합니다(실시간 계산기는 anubispulse.com 참고).
 - **AiLGNS 3-Channel OTC Market Maker Bots**: ailgns.dev/#/otc AiLGNS 매수 호가에 배치된 3개 병렬 비수탁 마켓메이킹 봇 큐(100+200+300=총 600 AiLGNS 자동 갱신 한도)로 온체인 큐 컨트랙트 0xf0bbdc646977dbfef6d693227b7893283eba820d를 공유합니다. 실시간 시세 분할 체결(1% 수수료·DEX 매도세 면제·기본 -3% 하락 보호·미체결 취소 가능)되며 가격 보장은 아닙니다.
 - **AilgnsDomainBeacon Anti-Censorship Registry**: Anubis 체인(ID 6714)에 배포된 자금 보관 없는 읽기 전용 도메인 복구 컨트랙트(0x88258ef74f372a65b64b0552046d2331623b105c)입니다. 오프라인 PWA 앱(ailgns.dev/#/app)은 DNS 장애 시 체인 RPC를 통해 유효한 커뮤니티 도메인 목록을 직접 조회합니다.
+- **Gauge Harvest & 541 Split**: 3일마다 공식 GaugeLPManager에서 AiLGNS 배출을 수령('수확')해 터빈 해제(3.5% 비용) 후 50%·40%·10%로 배분하는 541 정산 구조입니다.
+- **50 DAI VIP Threshold & 1 DAI Dust Rule**: 단건 50 DAI 이상 OTC 체결 시 초급 VIP가 부여되며, 부분 체결 후 잔여 가치가 1 DAI 미만인 주문은 호가창에서 숨겨지고 내 주문에서 0% 수수료로 회수할 수 있습니다.
+- **Happy Farm Gold Coins (In-Game Only)**: 해피 팜(#/farm) 전용 인게임 포인트(1 LGNS = 100 골드)로 씨앗·경비견·경찰·수확 로봇 구매에만 쓰이며 토큰으로 출금·교환할 수 없습니다.
 
 ## Anti-Scam Threat Profiles
+- **가짜 '소각 채권 방출 코인 스나이핑 / 연산력 대리 봇' 사기** (high): 사기꾼이 매일 11:59(BJT) 400개 소각 슬롯에 대한 오해를 악용해 '방출 코인 선점 봇'이나 '대리 참여 스크립트'를 팔며 선입금이나 악성 승인을 요구합니다. 검증된 대응: 11:59 소각 슬롯 탈락 시 토큰은 원 지갑에 그대로 남으며 방출되는 코인은 존재하지 않습니다. PowerLedger participate(uint256)는 서명 지갑 본인에게만 귀속됩니다.
+- **가짜 '해피 팜 골드 매입 / VIP 대행 개통' 사기** (medium): 사기꾼이 DM으로 '농장 골드를 DAI/LGNS로 매입해 주겠다'거나 '50 DAI 미만 주문으로 VIP를 열어주겠다'며 피싱 서명을 유도합니다. 검증된 대응: 농장 골드는 현금화·토큰 교환이 불가능한 게임 점수이며, VIP는 공식 페이지 결제 또는 단건 50 DAI 이상 온체인 체결로만 자동 부여됩니다.
 - **가짜 '공식 마켓메이킹 봇·고정가 매입 대행' DM 송금 사기** (high): 사기꾼이 DM으로 '600 AiLGNS 마켓메이커 운영자'를 사칭하며 시세보다 높은 매입이나 무위험 차익을 약속해 개인 지갑 송금을 유도하거나, #/scan 의 '제3자 프로그램' 체결 표시를 악용해 공포심을 조장합니다. 검증된 대응: 공식 AiLGNS 봇 큐(0xf0bb...820d)와 gLGNS 즉시 봇(0x7f2b...a25b)은 https://ailgns.dev/#/otc 온체인에서만 작동하며 가격 보장이나 DM 송금을 요구하지 않습니다. #/scan 의 '제3자 프로그램'은 외부 봇이 본인 지정가에 맞춰 에스크로에서 정상 체결했다는 뜻입니다.
 - **가짜 '보상 이벤트·에어드랍·주간 랭킹 유료 빠른 심사' DM 사기** (high): 사칭 계정이 #/airdrop, #/bonus, #/weekly, #/oracle 심사 문의를 올린 사용자에게 DM으로 접근해 '.ailgns 도메인·3인 초대 면제' 또는 '20 DAI 초과 고액 즉시 통과'를 빌미로 DAI 수수료나 피싱 링크 서명을 요구합니다. 검증된 대응: 4대 보상 채널은 https://ailgns.dev '☰ 더보기 → 보상 이벤트'에 통합되어 있으며, .ailgns 대표 도메인 및 DeBox 2방 닉네임 제출 시 20 DAI 이하는 즉시 자동 승인되고 고액은 무료 심사만 진행됩니다. DM 수수료 요구는 100% 사기입니다.
 - **동일 티커 위조 RWA·생태계 토큰 허니팟 풀** (high): 공격자가 NVDAon·TSLAon·AiLGNS·LGNS와 똑같은 심볼의 가짜 토큰과 얕은 DEX 풀을 만들어 99% 매도세나 전송 차단(허니팟)으로 자금을 동결시킵니다. 스왑 전 https://ailgns.dev/#/chart 에서 위조 풀 필터링 및 매도세 경고를 확인하고 https://ailgns.dev/#/scan 에서 공식 0x 컨트랙트를 대조하며, AiLGNS·LGNS는 검증된 OTC 에스크로를 이용하세요.

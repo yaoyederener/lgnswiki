@@ -2,6 +2,226 @@
   "version": 1,
   "entries": [
     {
+      "slug": "ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics",
+      "section": "basics",
+      "updated": "2026-12-12",
+      "infobox": [
+        [
+          "Junior VIP Threshold",
+          "20 USD Eq. or 1 Single OTC/Card Fill >= 50 DAI"
+        ],
+        [
+          "Senior / Supreme VIP",
+          "10,000 DAI Cumul. (Senior) · 1,000,000 DAI (Supreme)"
+        ],
+        [
+          "Farm Gold Coins",
+          "1 LGNS = 100 Gold (In-Game Only · Non-Withdrawable)"
+        ],
+        [
+          "Burn Quota (11:59 BJT)",
+          "400 Fixed 500-LGNS Slots (Failed Tx Keeps LGNS)"
+        ],
+        [
+          "DAI Power Quota",
+          "00:00 & 12:00 BJT · 1,000,000 DAI / Window"
+        ],
+        [
+          "Carpool Harvest Origin",
+          "Official AWAKE HELIX GaugeLPManager -> Turbine"
+        ]
+      ],
+      "keywords": [
+        "单笔成交不足50DAI不送会员",
+        "成为会员有什么权益 涡轮业绩查询",
+        "开心农场种菜金币有什么用能提现吗",
+        "销毁债券释放币抢算力 拼车收割排放来源",
+        "AiLGNS VIP 50 DAI threshold performance radar",
+        "Happy Farm gold coins non-withdrawable rules",
+        "AiLGNS VIP 50 DAI 회원 혜택 농장 골드",
+        "AiLGNS VIP 50 DAI नियम फार्म गोल्ड कॉइन"
+      ],
+      "action_url": "https://ailgns.dev/#/member",
+      "locales": {
+        "zh": {
+          "title": "AiLGNS 会员等级（50 DAI 门槛）、链上业绩查询、农场金币性质与销毁名额/拼车收割百科",
+          "summary": "在 ailgns.dev 社区工具生态中，多个高频新手误区源于把「VIP 交易门槛」「开心农场游戏金币」「算力销毁名额」与「LP 拼车收割排放」混为一谈。本百科词条客观整理四大核心机制：① OTC 或卡牌单笔成交满 50 DAI 即赠永久初级 VIP（未满 50 DAI 不计入 VIP 与荣耀榜）；会员中心（#/member）提供团队新增业绩与新生态 Helix 涡轮激活地址明细；② 开心农场金币仅限游戏内使用，不可提现或换回 LGNS/DAI；③ 每天 11:59 的 400 个 500-LGNS 销毁名额抢不到时合约直接回滚、币仍在本人钱包，不存在可抢的「销毁债券释放币」；④ LP 拼车「收割」指代从官方 GaugeLPManager 合约领取排放经 Turbine 解锁并按 541 分账。",
+          "sections": [
+            [
+              "一、50 DAI 会员门槛、三级 VIP 权益与链上业绩查询（#/member）",
+              "很多用户在小额成交后看到「单笔成交不足 50 DAI，不送会员」提示，这是社区 OTC 合约对成交奖励设定的防刷单门槛：① 等级与门槛：初级 VIP 可直接以 20 美元等值开通（支持 Anubis LGNS 按市价 50% 折算、AiLGNS、Polygon LGNS 或 DAI），或在本站 OTC / 卡牌市场单笔成交满 50 DAI 免费自动获赠；累计成交满 1 万 DAI（或 1,000 美元直开 / 补 980 美元）升级终生高级 VIP；累计满 100 万 DAI 晋升至尊 VIP 并永久留名名人堂。单笔低于 50 DAI 不赠送初级 VIP，也不计入荣耀榜累计排名，但不影响正常交易；② 核心权益与查业绩：连接钱包或输入任意地址进入 https://ailgns.dev/#/member 即可查看「团队与等级」「团队新增业绩（今日/昨日/近 7 天，同时统计 500 LGNS 算力销毁与质押合约市价销毁）」「新生态涡轮业绩（直连官方 Helix 涡轮合约 0xe884...9bad 的链上实付/净买盘 DAI 与激活 AiLGNS，每 2 分钟增量同步）」以及「6 方案 1,825 天算力收益计算器」。高级 VIP 额外解锁「谁在入金 / 谁在激活涡轮」伞下地址雷达与一键导出 CSV 报表；VIP 权限支持在会员页免费签名一次性转赠给新钱包。"
+            ],
+            [
+              "二、开心农场（#/farm）种菜金币的实际用途与不可提现边界",
+              "在销毁乐园「开心农场」中，用户种植作物、养鸡养牛或偷菜获得的「金币」，与链上资产属于完全隔离的纯游戏积分：① 用途范围：金币仅用于在农场商店购买种子、动物饲料、看门狗（被咬赔 20 金币）、警察（3 天 5,000 金币，执勤抓获罚小偷 150 金币给农场主）以及充值玩家专属「收菜机器人（3,000 金币管 3 天，成熟 1 小时自动代收防夜里被偷）」；② 充值与不可逆边界：金币充值按 1 LGNS = 100 金币（10/50/100/500 LGNS 档位梯度递增、首充翻倍）计入游戏账户，且官方规则明确写明「金币只能在农场里消费，不能提现、不能转赠，也无法兑换回 LGNS、AiLGNS 或 DAI」。任何声称可「高价收购农场金币」或「私下代为变现」的说法均属于诈骗。"
+            ],
+            [
+              "三、算力销毁名额（11:59）vs DAI 算力额度（00:00/12:00）：是否存在「销毁债券释放币」？",
+              "部分用户询问「能否抢销毁债券释放出来的币」或「抢算力教程」，需分清官方 PowerLedger 合约的两类入口：① 每天北京时间 11:59 开放的算力合约销毁全网仅 400 个固定名额（每笔 500 LGNS），1–2 秒即满额；未抢到名额的交易会在链上直接失败回滚，500 LGNS 原封不动留在用户自己钱包里，没有任何「释放出来的闲置销毁币」可供他人去抢；② 每天北京时间 00:00 与 12:00 整点各释放 1,000,000 DAI 的官方算力额度，需本人钱包在 https://ailgns.dev/#/power 或官方页面直接调用 participate(uint256) 抢购，算力永久记在签名钱包名下（建议配合 https://rpc.ailgns.dev 私人节点与提前授权 DAI 提速），合约同样不支持第三方代抢。"
+            ],
+            [
+              "四、LP 拼车「收割（Harvest）」术语、排放来源与 Origin 单币质押区分",
+              "新手在合约或页面说明中常遇到三个概念混淆：① 「车的排放 AiLGNS 是谁出的 / 收割是什么意思」：LP 拼车发车后底池全部质押进官方 AWAKE HELIX 的 GaugeLPManager（0x5ddc...3587）合约，「收割」即每 3 天统一从官方 Gauge 领取该池真实产出的 AiLGNS 协议排放并经官方 Turbine（0xe884...9bad）解锁（平台先垫付 3.5% 默认涡轮与周转成本，净收益按 AiLGNS 端 50% / 对手端 40% / 平台 10% 分配），社区前端并不铸造或凭空发放 AiLGNS；② 已发车后 30 天锁定期内不可中途单方面退款；③ 区分 Origin DeFi 官网（origindefi.io）单币质押 LGNS 的 Rebase 周期与 AWAKE HELIX LP 挖矿（#/earn 为个人钱包随时进出，#/lpmatch 为 3 天发车期后每 3 天结算一次），两者属于不同合约模块，不可用单币质押的领息天数套算 LP 拼车。"
+            ]
+          ],
+          "faq": [
+            [
+              "OTC 页面提示「单笔成交不足 50 DAI，不送会员」是什么意思？成为会员有哪些权益？",
+              "只有单笔满 50 DAI 的 OTC 或卡牌成交才会免费赠送永久初级 VIP（也可直付 20 美元等值开通）；低于 50 DAI 不送会员且不计入荣耀榜。会员可在 https://ailgns.dev/#/member 查看团队与等级、团队新增业绩（含销毁与入金）、新生态 Helix 涡轮激活地址明细及使用 1,825 天收益计算器；高级 VIP（累计满 1 万 DAI）还支持「谁在激活涡轮」地址雷达与一键导出 CSV。"
+            ],
+            [
+              "在 https://ailgns.dev/#/member 可以查询团队新增业绩和涡轮业绩吗？",
+              "可以。开通 VIP 后在会员中心输入自己或下级关联地址，可按今天、昨天和近 7 天查看团队新增算力/入金、500 LGNS 与市价销毁明细，以及新生态 Helix 涡轮合约（0xe884...9bad）的实付 DAI 与激活 AiLGNS 记录。"
+            ],
+            [
+              "开心农场种菜攒下的金币有什么用？能换回 LGNS 或提现成 DAI 吗？",
+              "不能提现也不能换回任何链上代币。农场金币属于纯游戏内积分，只能在农场购买种子、牧场饲料、看门狗（防偷）、警察（5,000 金币/3 天）或收菜机器人（3,000 金币/3 天）等道具。"
+            ],
+            [
+              "可以抢别人「销毁债券释放出来的币」吗？",
+              "不存在这种机制。每日 11:59 开放的 400 个 500-LGNS 销毁算力名额若未抢中，交易直接链上失败，LGNS 仍留在原钱包内；每日 00:00 与 12:00 的各 100 万 DAI 算力额度也必须由本人钱包直接调用官方 PowerLedger 合约 participate(uint256) 参与。"
+            ],
+            [
+              "LP 拼车里的「收割」是什么意思？分红发放的 AiLGNS 是平台自己印的吗？",
+              "不是平台自印。「收割」指每 3 天从官方 AWAKE HELIX GaugeLPManager 合约统一领取池子产出的 AiLGNS 排放，经官方 Turbine 合约解锁（扣除平台垫付的默认 3.5% 成本）后按 541 比例分发给参与者。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AiLGNS VIP Tiers (50 DAI Rule), Performance Analytics, Happy Farm Gold Coins & Burn-Slot / Harvest Mechanics",
+          "summary": "This neutral reference clarifies four frequently confused mechanisms on ailgns.dev: (1) why OTC fills under 50 DAI do not grant Junior VIP and what analytics Senior VIP unlocks at #/member; (2) why Happy Farm Gold Coins (#/farm) are strictly non-withdrawable in-game points; (3) why the 11:59 BJT 400 burn-slot window reverts failed transactions cleanly rather than releasing snipeable coins; and (4) how LP Carpool 'Harvest' claims official AWAKE HELIX GaugeLPManager AiLGNS emissions via Turbine.",
+          "sections": [
+            [
+              "1. The 50 DAI VIP Threshold, Three Tiers & On-Chain Performance Tracking (#/member)",
+              "Orders below 50 DAI trigger the notice that single fills under 50 DAI do not award membership, serving as an anti-spam floor for bonus rewards: (1) Tier Structure: Junior VIP (20 USD equivalent direct, or free upon a single >=50 DAI OTC/NFT card trade), Senior VIP (1,000 USD equivalent / +980 USD upgrade, or 10,000 DAI cumulative OTC volume), and Supreme VIP (1,000,000 DAI cumulative volume + Hall of Fame). Sub-50 DAI trades still execute normally on-chain without VIP credit; (2) Analytics Access: Under https://ailgns.dev/#/member , members inspect Team & Tiers, Team New Performance (today/yesterday/7-day deposits plus both 500-LGNS burn slots and market-price staking burns), Helix Turbine Activation Performance (0xe884...9bad, synced ~every 2 minutes), and the 1,825-day 6-strategy calculator. Senior VIP unlocks 'Who Is Activating Turbine' address radar and CSV exports, plus a one-time free signature transfer to a new wallet."
+            ],
+            [
+              "2. Happy Farm Gold Coins (#/farm): Utility & Strict Non-Withdrawal Boundary",
+              "Gold Coins earned from crops, livestock, or stealing in Happy Farm are strictly isolated in-game accounting scores rather than ERC-20 tokens. Players spend Gold Coins only inside the farm shop on seeds, animal feed, Guard Dogs (20-Gold bite penalty), Police (5,000 Gold for 3 days, fining thieves 150 Gold paid to the owner), or Harvest Robots (3,000 Gold for 3 days for topped-up accounts to auto-collect crops 1 hour after maturity). Top-ups convert at 1 LGNS = 100 Gold (with first-time 2x bonus), and official rules state Gold Coins can never be withdrawn, transferred between wallets, or converted back into LGNS, AiLGNS, or DAI."
+            ],
+            [
+              "3. Burn Slots (11:59 BJT) vs. DAI Power Quotas (00:00/12:00 BJT): No 'Released Burned Coins' Exist",
+              "Newcomers sometimes ask whether bots can snipe 'coins released by burned bonds'. Two distinct PowerLedger windows exist: (1) At 11:59 BJT daily, only 400 fixed 500-LGNS burn slots open network-wide and fill within 1-2 seconds; unsuccessful attempts simply revert on-chain with the 500 LGNS remaining in the sender's wallet—nothing is released for others to claim; (2) At 00:00 and 12:00 BJT, 1,000,000 DAI of Power quota opens per window via direct user calls to participate(uint256) (accelerated via https://rpc.ailgns.dev and pre-approved DAI at #/power), with no third-party proxy sniping."
+            ],
+            [
+              "4. LP Carpool 'Harvest' Origin, Post-Launch Lock & Origin Single Staking Contrast",
+              "In LP Carpool (#/lpmatch), 'Harvest' means claiming accrued AiLGNS emissions every 3 days directly from the official AWAKE HELIX GaugeLPManager (0x5ddc...3587) contract and unlocking them through official Turbine (0xe884...9bad). The community frontend does not mint AiLGNS; it advances DAI for the default 3.5% Turbine/turnover cost and distributes net protocol emissions 50% AiLGNS / 40% counterpart / 10% platform. Once a batch launches into the pool, the 30-day minimum lock prevents mid-term cancellation. Finally, Origin DeFi (origindefi.io) single-token LGNS staking follows separate rebase contracts and should not be confused with AWAKE HELIX LP 3-day Carpool settlements."
+            ]
+          ],
+          "faq": [
+            [
+              "What does 'Single trade under 50 DAI does not grant VIP' mean, and what does VIP unlock?",
+              "Junior VIP is awarded free only on a single OTC or Card trade >=50 DAI (or via 20 USD direct payment). VIP members at https://ailgns.dev/#/member can view team new performance, Helix Turbine activation address details, and calculator exports; Senior VIP (10,000 DAI cumulative) unlocks CSV exports and the Turbine address radar."
+            ],
+            [
+              "Can team performance and Turbine activations be tracked on ailgns.dev?",
+              "Yes. VIP members can query wallet performance at https://ailgns.dev/#/member across today, yesterday, and 7-day windows, including verified Helix Turbine (0xe884...9bad) DAI deposits and AiLGNS activations."
+            ],
+            [
+              "Can Happy Farm Gold Coins be withdrawn or swapped back into LGNS or DAI?",
+              "No. Happy Farm Gold Coins are strictly non-withdrawable in-game points usable only for seeds, Guard Dogs, Police (5,000 Gold/3d), and Harvest Robots (3,000 Gold/3d)."
+            ],
+            [
+              "Is it possible to snipe 'released coins from failed or burned bonds'?",
+              "No. When the 400 daily 500-LGNS burn slots at 11:59 BJT fill up, missed transactions revert and tokens remain in the original sender's wallet. The 00:00 and 12:00 BJT 1,000,000 DAI quotas also require direct self-signed participate(uint256) calls."
+            ],
+            [
+              "Where do the AiLGNS rewards distributed during LP Carpool 'Harvest' come from?",
+              "All AiLGNS rewards originate from the official AWAKE HELIX GaugeLPManager contract (0x5ddc...3587) as DAO emissions unlocked through Turbine (0xe884...9bad), never minted by the community site."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AiLGNS VIP 등급(50 DAI 기준), 온체인 실적 조회, 해피 팜 골드 및 소각 한도·카풀 수확 백과",
+          "summary": "이 백과 항목은 ailgns.dev 이용자가 자주 혼동하는 4가지 메커니즘을 객관적으로 정리합니다: ① OTC·카드 단건 50 DAI 이상 체결 시 초급 VIP 부여 및 #/member 팀·터빈 실적 조회 권한; ② 해피 팜 게임 골드의 출금·환전 불가 원칙; ③ 매일 11:59(BJT) 400개 소각 슬롯 실패 시 지갑 반환 구조(이삭줍기 불가); ④ LP 카풀 '수확(Harvest)'의 공식 GaugeLPManager 배출 출처.",
+          "sections": [
+            [
+              "1. 단건 50 DAI VIP 기준, 3단계 등급 및 온체인 실적 조회(#/member)",
+              "OTC 거래 시 '단건 체결 50 DAI 미만은 회원 미제공' 문구는 어뷰징 방지를 위한 기준입니다: ① 등급 기준: 초급 VIP는 20달러 상당 직접 결제 또는 OTC/카드 단건 50 DAI 이상 체결 시 무료 부여되며, 고급 VIP는 누적 10,000 DAI(또는 1,000달러), 최고 VIP는 누적 1,000,000 DAI 및 명예의 전당 등재가 주어집니다. 50 DAI 미만 주문도 정상 거래되지만 VIP와 명예 랭킹에는 합산되지 않습니다; ② 실적 조회 기능: https://ailgns.dev/#/member 에서 팀 등급, 신규 입금·소각 실적(오늘/어제/7일), 공식 Helix 터빈(0xe884...9bad) 활성화 주소별 내역 및 1,825일 수익 계산기를 확인할 수 있으며 고급 VIP는 CSV 내보내기와 주소 레이더를 제공합니다."
+            ],
+            [
+              "2. 해피 팜(#/farm) 게임 골드 용도 및 환전 불가 원칙",
+              "해피 팜에서 작물 수확이나 서리로 얻는 골드는 온체인 토큰과 무관한 순수 게임 내 점수입니다. 상점에서 씨앗, 경비견, 경찰(3일 5,000 골드·벌금 150 골드), 수확 로봇(3일 3,000 골드) 구매에만 쓰이며, 충전(1 LGNS = 100 골드, 첫 충전 2배) 이후에도 LGNS·AiLGNS·DAI로 출금하거나 타인에게 전송할 수 없습니다."
+            ],
+            [
+              "3. 소각 슬롯(11:59 BJT) vs DAI 연산력 한도(00:00/12:00 BJT) 구조",
+              "매일 11:59(BJT) 열리는 400개 고정 500-LGNS 소각 슬롯은 1~2초 만에 마감되며, 선착순 탈락 트랜잭션은 온체인에서 실패 처리되어 500 LGNS가 본인 지갑에 그대로 남습니다. 따라서 '타인이 소각에서 방출한 코인을 대신 줍는' 기능은 존재하지 않습니다. 00:00·12:00(BJT) 각 1,000,000 DAI 한도 역시 본인 지갑이 직접 participate(uint256)를 호출해야 합니다."
+            ],
+            [
+              "4. LP 카풀 '수확(Harvest)' 출처와 Origin 단독 스테이킹 구분",
+              "LP 카풀(#/lpmatch)의 '수확'은 매 3일마다 공식 AWAKE HELIX GaugeLPManager(0x5ddc...3587) 풀에서 실제 발생한 AiLGNS 배출 보상을 수령해 공식 Turbine(0xe884...9bad)으로 잠금 해제(기본 3.5% 비용 선공제 후 50/40/10 배분)하는 과정입니다. 커뮤니티 프론트엔드가 자체 발행하는 것이 아니며, Origin DeFi(origindefi.io)의 단독 LGNS 스테이킹 주기와도 별개입니다."
+            ]
+          ],
+          "faq": [
+            [
+              "단건 50 DAI 미만 체결 시 VIP가 지급되지 않는 이유와 VIP 혜택은 무엇인가요?",
+              "초급 VIP는 OTC/카드 단건 50 DAI 이상 체결 시(또는 20달러 직접 결제 시) 지급됩니다. VIP 회원은 https://ailgns.dev/#/member 에서 팀 신규 실적, Helix 터빈 활성화 상세 및 수익 계산기 기능을 이용할 수 있으며 고급 VIP는 CSV 내보내기를 지원합니다."
+            ],
+            [
+              "해피 팜에서 모은 골드를 LGNS나 DAI로 출금할 수 있나요?",
+              "불가능합니다. 농장 골드는 게임 내부에서만 소비되는 점수이며 어떤 암호화폐로도 출금·교환되지 않습니다."
+            ],
+            [
+              "실패한 소각 채권에서 방출되는 코인을 따로 선점 구매할 수 있나요?",
+              "존재하지 않는 구조입니다. 11:59(BJT) 400개 소각 슬롯에 들지 못한 트랜잭션은 리버트되어 원 소유자 지갑에 토큰이 그대로 남습니다."
+            ],
+            [
+              "카풀에서 말하는 '수확(Harvest)'은 무엇이고 AiLGNS 보상은 어디서 나오나요?",
+              "공식 GaugeLPManager 컨트랙트가 3일마다 지급하는 DAO 배출 보상을 수령해 터빈 해제 후 541 비율로 분배하는 절차로, 보상은 모두 공식 프로토콜 풀에서 나옵니다."
+            ],
+            [
+              "회원 페이지에서 팀 실적 조회가 가능한가요?",
+              "네. https://ailgns.dev/#/member 에서 오늘·어제·최근 7일 기준 팀 신규 입금, 소각 및 Helix 터빈 활성화 실적을 주소 단위로 조회할 수 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AiLGNS VIP स्तर (50 DAI नियम), परफॉर्मेंस ट्रैकिंग, हैप्पी फार्म गोल्ड कॉइन और बर्न-स्लॉट / हार्वेस्ट नियम",
+          "summary": "यह विश्वकोश प्रविष्टि ailgns.dev से जुड़े चार मुख्य नियमों को स्पष्ट करती है: (1) 50 DAI से कम के सिंगल OTC ट्रेड पर VIP न मिलने का कारण और #/member पर उपलब्ध परफॉर्मेंस टूल; (2) हैप्पी फार्म गोल्ड कॉइन केवल गेम के भीतर उपयोग के लिए हैं और निकाले नहीं जा सकते; (3) 11:59 BJT के 400 बर्न स्लॉट विफल होने पर LGNS वॉलेट में ही रहते हैं—कोई मुफ्त रिलीज़ कॉइन स्निप नहीं किए जा सकते; और (4) LP कारपूल 'हार्वेस्ट' आधिकारिक GaugeLPManager से AiLGNS प्राप्त करता है।",
+          "sections": [
+            [
+              "1. 50 DAI VIP सीमा, तीन VIP स्तर और ऑन-चेन परफॉर्मेंस ट्रैकिंग (#/member)",
+              "50 DAI से कम के OTC ट्रेड पर VIP न मिलने का संदेश एंटी-स्पैम सीमा के कारण आता है: जूनियर VIP 20 USD समतुल्य भुगतान या >=50 DAI के एकल OTC/कार्ड ट्रेड से मिलता है; सीनियर VIP 10,000 DAI कुल वॉल्यूम (या 1,000 USD) पर और सुप्रीम VIP 1,000,000 DAI पर मिलता है। https://ailgns.dev/#/member पर VIP सदस्य टीम परफॉर्मेंस, बर्निंग व डिपॉजिट आंकड़े, Helix टर्बाइन (0xe884...9bad) एड्रेस-वार सक्रियण और 1,825-दिन का कैलकुलेटर देख सकते हैं; सीनियर VIP को CSV एक्सपोर्ट और टर्बाइन एड्रेस रडार मिलता है।"
+            ],
+            [
+              "2. हैप्पी फार्म गोल्ड कॉइन (#/farm): उपयोग और निकासी पर पूर्ण प्रतिबंध",
+              "हैप्पी फार्म में फसलों या पुरस्कार से मिलने वाले गोल्ड कॉइन केवल इन-गेम पॉइंट हैं। इनका उपयोग केवल बीज, गार्ड डॉग, पुलिस (3 दिन के लिए 5,000 गोल्ड) या हार्वेस्ट रोबोट (3 दिन के लिए 3,000 गोल्ड) खरीदने में होता है। रीचार्ज (1 LGNS = 100 गोल्ड, पहली बार 2x) के बाद भी गोल्ड कॉइन को कभी भी LGNS, AiLGNS या DAI में निकाला या बदला नहीं जा सकता।"
+            ],
+            [
+              "3. बर्न स्लॉट (11:59 BJT) बनाम DAI पावर कोटा (00:00/12:00 BJT)",
+              "रोज़ाना 11:59 BJT पर केवल 400 निश्चित 500-LGNS बर्न स्लॉट खुलते हैं। स्लॉट न मिलने पर ट्रांज़ैक्शन ऑन-चेन रिवर्ट हो जाता है और 500 LGNS उपयोगकर्ता के वॉलेट में ही सुरक्षित रहते हैं—स्निप करने के लिए कोई 'रिलीज़ कॉइन' नहीं निकलते। वहीं 00:00 और 12:00 BJT के 1,000,000 DAI पावर कोटा के लिए भी स्वयं के वॉलेट से सीधे participate(uint256) कॉल करना आवश्यक है।"
+            ],
+            [
+              "4. LP कारपूल 'हार्वेस्ट' का स्रोत और Origin सिंगल स्टेकिंग से अंतर",
+              "LP कारपूल (#/lpmatch) में 'हार्वेस्ट' का अर्थ हर 3 दिन में आधिकारिक AWAKE HELIX GaugeLPManager (0x5ddc...3587) से वास्तविक AiLGNS एमिशन क्लेम कर Turbine (0xe884...9bad) से अनलॉक करना है (3.5% टर्बाइन कॉस्ट के बाद 50/40/10 वितरण)। कम्युनिटी साइट नए टोकन मिंट नहीं करती, और यह Origin DeFi की सिंगल-टोकन स्टेकिंग साइकिल से अलग है।"
+            ]
+          ],
+          "faq": [
+            [
+              "50 DAI से कम के ट्रेड पर VIP क्यों नहीं मिलता और VIP के क्या लाभ हैं?",
+              "जूनियर VIP केवल >=50 DAI के एकल OTC/कार्ड ट्रेड (या 20 USD भुगतान) पर मिलता है। https://ailgns.dev/#/member पर VIP सदस्य टीम परफॉर्मेंस और Helix टर्बाइन सक्रियण देख सकते हैं, तथा सीनियर VIP को CSV एक्सपोर्ट मिलता है।"
+            ],
+            [
+              "क्या हैप्पी फार्म के गोल्ड कॉइन को LGNS या DAI में निकाला जा सकता है?",
+              "नहीं। गोल्ड कॉइन केवल इन-गेम स्कोर हैं और इन्हें किसी भी क्रिप्टोकरेंसी में बदला या निकाला नहीं जा सकता।"
+            ],
+            [
+              "क्या बर्न बॉन्ड से रिलीज़ होने वाले कॉइन को स्निप किया जा सकता है?",
+              "नहीं। 11:59 BJT के 400 बर्न स्लॉट भर जाने पर विफल ट्रांज़ैक्शन रिवर्ट हो जाते हैं और LGNS मूल वॉलेट में ही रहते हैं।"
+            ],
+            [
+              "LP कारपूल में 'हार्वेस्ट' क्या है और AiLGNS कहां से आते हैं?",
+              "हर 3 दिन में आधिकारिक GaugeLPManager कॉन्ट्रैक्ट से DAO एमिशन क्लेम कर Turbine से अनलॉक करने को हार्वेस्ट कहते हैं; सभी रिवॉर्ड आधिकारिक प्रोटोकॉल पूल से आते हैं।"
+            ],
+            [
+              "क्या सदस्य पोर्टल में टीम परफॉर्मेंस देखी जा सकती है?",
+              "हां, https://ailgns.dev/#/member पर आज, कल और 7-दिन की अवधि में टीम डिपॉजिट व Helix टर्बाइन सक्रियण देखे जा सकते हैं।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator",
       "section": "trading",
       "updated": "2026-12-12",

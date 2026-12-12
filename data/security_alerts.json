@@ -2,6 +2,54 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-burned-bond-release-sniping-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「内部抢销毁债券释放币 / 代抢 11:59 算力分红」诈骗",
+        "骗子利用新手对每日 11:59 算力销毁名额的误解，兜售所谓「捡漏销毁债券释放币外挂」或「代抢算力返利脚本」，要求转入 LGNS/DAI 到私人地址或授权未知合约。",
+        "核实防线：每日 11:59 的 400 个 500-LGNS 销毁名额若未抢中，合约直接失败回滚且币仍在用户自己钱包，根本不存在可抢的「释放币」；00:00/12:00 的 DAI 算力必须本人钱包直接调用 participate(uint256)，所有「代抢/外挂」均是盗币骗局。"
+      ],
+      "en": [
+        "Fake 'Burned-Bond Released Coin Sniping / Proxy Power Bot' Scams",
+        "Attackers exploit confusion over the 11:59 BJT 400-slot burn quota by selling 'burned-bond sniping bots' or 'guaranteed PowerLedger proxy scripts' requiring upfront LGNS/DAI transfers or malicious contract approvals.",
+        "Verified defense: Missed 11:59 BJT 500-LGNS burn transactions revert cleanly with funds staying in the sender's wallet—no 'released coins' exist to snipe, and PowerLedger participate(uint256) only credits the direct signing wallet."
+      ],
+      "ko": [
+        "가짜 '소각 채권 방출 코인 스나이핑 / 연산력 대리 봇' 사기",
+        "사기꾼이 매일 11:59(BJT) 400개 소각 슬롯에 대한 오해를 악용해 '방출 코인 선점 봇'이나 '대리 참여 스크립트'를 팔며 선입금이나 악성 승인을 요구합니다.",
+        "검증된 대응: 11:59 소각 슬롯 탈락 시 토큰은 원 지갑에 그대로 남으며 방출되는 코인은 존재하지 않습니다. PowerLedger participate(uint256)는 서명 지갑 본인에게만 귀속됩니다."
+      ],
+      "hi": [
+        "फर्जी 'बर्न बॉन्ड रिलीज़ कॉइन स्निपिंग / प्रॉक्सी पावर बॉट' धोखाधड़ी",
+        "ठग 11:59 BJT के 400 बर्न स्लॉट को लेकर भ्रम फैलाते हैं और 'रिलीज़ कॉइन स्निपिंग बॉट' या 'प्रॉक्सी पावर स्क्रिप्ट' बेचकर पहले LGNS/DAI या मालिशियस अप्रूवल मांगते हैं।",
+        "सत्यापित बचाव: 11:59 BJT का स्लॉट चूकने पर टोकन भेजने वाले के वॉलेट में ही रहते हैं—कोई रिलीज़ कॉइन मौजूद नहीं होता, और participate(uint256) केवल सीधे साइन करने वाले वॉलेट को ही क्रेडिट देता है।"
+      ]
+    },
+    {
+      "id": "fake-farm-gold-cashout-and-vip-unlock-scam",
+      "severity": "medium",
+      "zh": [
+        "假冒「开心农场金币高价回收 / 低价代开 VIP 业绩」诈骗",
+        "骗子在群聊私信声称可按比例「收购开心农场种菜金币换 DAI/LGNS」，或收取服务费「代刷 <50 DAI 小单凑满 VIP」，诱导玩家连接钓鱼站签名授权钱包。",
+        "核实事实：农场金币为纯游戏内消费积分（https://ailgns.dev/#/farm），永不支持提现或兑换任何币种；初级 VIP 仅由官方页面 20 美元直开或单笔 >=50 DAI 真实链上成交自动触发，绝无私下代刷通道。"
+      ],
+      "en": [
+        "Fake 'Happy Farm Gold Buyback / Discount VIP Unlock' Scams",
+        "Scammers DM players offering to 'buy Happy Farm Gold Coins for DAI/LGNS' or 'manually credit VIP from <50 DAI orders' for a service fee, luring victims onto phishing approval sites.",
+        "Verified defense: Happy Farm Gold Coins (#/farm) are non-withdrawable in-game scores that can never be swapped for tokens. Junior VIP activates solely on-chain via 20 USD direct payment or a single >=50 DAI OTC/Card trade."
+      ],
+      "ko": [
+        "가짜 '해피 팜 골드 매입 / VIP 대행 개통' 사기",
+        "사기꾼이 DM으로 '농장 골드를 DAI/LGNS로 매입해 주겠다'거나 '50 DAI 미만 주문으로 VIP를 열어주겠다'며 피싱 서명을 유도합니다.",
+        "검증된 대응: 농장 골드는 현금화·토큰 교환이 불가능한 게임 점수이며, VIP는 공식 페이지 결제 또는 단건 50 DAI 이상 온체인 체결로만 자동 부여됩니다."
+      ],
+      "hi": [
+        "फर्जी 'हैप्पी फार्म गोल्ड बायबैक / सस्ते VIP अनलॉक' धोखाधड़ी",
+        "ठग DM में 'फार्म गोल्ड कॉइन के बदले DAI/LGNS देने' या '<50 DAI ऑर्डर से VIP चालू करने' का झांसा देकर फ़िशिंग साइट पर साइन करवाते हैं।",
+        "सत्यापित बचाव: फार्म गोल्ड कॉइन कभी भी टोकन में नहीं बदले जा सकते, और VIP केवल आधिकारिक 20 USD भुगतान या >=50 DAI के एकल ऑन-चेन ट्रेड से ही सक्रिय होता है।"
+      ]
+    },
+    {
       "id": "fake-market-maker-proxy-dm",
       "severity": "high",
       "zh": [

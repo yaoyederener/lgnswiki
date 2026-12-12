@@ -292,6 +292,27 @@
           "name": "AilgnsDomainBeacon Anti-Censorship Registry",
           "description": "A zero-fund, read-only domain-recovery smart contract on Anubis Chain (ID 6714) at 0x88258ef74f372a65b64b0552046d2331623b105c. The offline PWA shell at ailgns.dev/#/app queries this beacon directly over chain RPCs to recover verified community domains and emergency notices during DNS disruptions.",
           "url": "https://lgnswiki.org/en/glossary/#ailgns-domain-beacon"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "gauge-harvest-and-541-split",
+          "name": "Gauge Harvest & 541 Split",
+          "description": "Claiming accrued DAO AiLGNS emissions every 3 days from official GaugeLPManager ('Harvest'), unlocking via Turbine (3.5% default cost), and splitting net yield 50% AiLGNS / 40% counterpart / 10% platform.",
+          "url": "https://lgnswiki.org/en/glossary/#gauge-harvest-and-541-split"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "otc-50-dai-vip-threshold",
+          "name": "50 DAI VIP Threshold & 1 DAI Dust Rule",
+          "description": "Single OTC/Card fills >=50 DAI award permanent Junior VIP and Honor Rank credit; partially filled orders with <1 DAI remaining auto-hide from the public book and can be reclaimed at 0% fee in My Orders.",
+          "url": "https://lgnswiki.org/en/glossary/#otc-50-dai-vip-threshold"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "happy-farm-gold-coins",
+          "name": "Happy Farm Gold Coins (In-Game Only)",
+          "description": "Strictly non-withdrawable in-game points inside Happy Farm (#/farm; 1 LGNS = 100 Gold, 2x first top-up) usable only for seeds, Guard Dogs, Police, and Harvest Robots.",
+          "url": "https://lgnswiki.org/en/glossary/#happy-farm-gold-coins"
         }
       ]
     }

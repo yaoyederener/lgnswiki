@@ -1,9 +1,51 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-12T13:18:09Z",
-  "total_answers": 520,
+  "updated_utc": "2026-12-12T14:50:16Z",
+  "total_answers": 564,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "OTC 页面提示「单笔成交不足 50 DAI，不送会员」是什么意思？成为会员有哪些权益？",
+      "answer": "只有单笔满 50 DAI 的 OTC 或卡牌成交才会免费赠送永久初级 VIP（也可直付 20 美元等值开通）；低于 50 DAI 不送会员且不计入荣耀榜。会员可在 https://ailgns.dev/#/member 查看团队与等级、团队新增业绩（含销毁与入金）、新生态 Helix 涡轮激活地址明细及使用 1,825 天收益计算器；高级 VIP（累计满 1 万 DAI）还支持「谁在激活涡轮」地址雷达与一键导出 CSV。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "zh",
+      "question": "在 https://ailgns.dev/#/member 可以查询团队新增业绩和涡轮业绩吗？",
+      "answer": "可以。开通 VIP 后在会员中心输入自己或下级关联地址，可按今天、昨天和近 7 天查看团队新增算力/入金、500 LGNS 与市价销毁明细，以及新生态 Helix 涡轮合约（0xe884...9bad）的实付 DAI 与激活 AiLGNS 记录。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "zh",
+      "question": "开心农场种菜攒下的金币有什么用？能换回 LGNS 或提现成 DAI 吗？",
+      "answer": "不能提现也不能换回任何链上代币。农场金币属于纯游戏内积分，只能在农场购买种子、牧场饲料、看门狗（防偷）、警察（5,000 金币/3 天）或收菜机器人（3,000 金币/3 天）等道具。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "zh",
+      "question": "可以抢别人「销毁债券释放出来的币」吗？",
+      "answer": "不存在这种机制。每日 11:59 开放的 400 个 500-LGNS 销毁算力名额若未抢中，交易直接链上失败，LGNS 仍留在原钱包内；每日 00:00 与 12:00 的各 100 万 DAI 算力额度也必须由本人钱包直接调用官方 PowerLedger 合约 participate(uint256) 参与。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "zh",
+      "question": "LP 拼车里的「收割」是什么意思？分红发放的 AiLGNS 是平台自己印的吗？",
+      "answer": "不是平台自印。「收割」指每 3 天从官方 AWAKE HELIX GaugeLPManager 合约统一领取池子产出的 AiLGNS 排放，经官方 Turbine 合约解锁（扣除平台垫付的默认 3.5% 成本）后按 541 比例分发给参与者。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "zh",
+      "question": "AiLGNS 会员等级（50 DAI 门槛）、链上业绩查询、农场金币性质与销毁名额/拼车收割百科",
+      "answer": "在 ailgns.dev 社区工具生态中，多个高频新手误区源于把「VIP 交易门槛」「开心农场游戏金币」「算力销毁名额」与「LP 拼车收割排放」混为一谈。本百科词条客观整理四大核心机制：① OTC 或卡牌单笔成交满 50 DAI 即赠永久初级 VIP（未满 50 DAI 不计入 VIP 与荣耀榜）；会员中心（#/member）提供团队新增业绩与新生态 Helix 涡轮激活地址明细；② 开心农场金币仅限游戏内使用，不可提现或换回 LGNS/DAI；③ 每天 11:59 的 400 个 500-LGNS 销毁名额抢不到时合约直接回滚、币仍在本人钱包，不存在可抢的「销毁债券释放币」；④ LP 拼车「收割」指代从官方 GaugeLPManager 合约领取排放经 Turbine 解锁并按 541 分账。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
     {
       "lang": "zh",
       "question": "在 ailgns.dev/#/earn 操作加减流动性，资金会托管给第三方钱包吗？",
@@ -811,6 +853,41 @@
     },
     {
       "lang": "zh",
+      "question": "What is Gauge Harvest & 541 Split?",
+      "answer": "LP 拼车每 3 天从官方 GaugeLPManager 合约领取协议产出的 AiLGNS 排放（称作「收割」），经 Turbine 解锁并先扣 3.5% 默认涡轮成本后，净收益按 AiLGNS 端 50% · 对手端 40% · 平台 10% 分配。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#gauge-harvest-and-541-split",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is 50 DAI VIP Threshold & 1 DAI Dust Rule?",
+      "answer": "OTC 或卡牌单笔成交满 50 DAI 免费赠送永久初级 VIP 且计入荣耀榜；部分成交后剩余不足 1 DAI 的挂单自动从公开盘口隐藏防碎单，挂单人可在「我的挂单」免费取回。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#otc-50-dai-vip-threshold",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Happy Farm Gold Coins (In-Game Only)?",
+      "answer": "销毁乐园「开心农场」（#/farm）专用游戏积分（1 LGNS = 100 金币，首充翻倍），仅限购买种子、看门狗、警察或收菜机器人等道具，不可提现或兑换回任何链上代币。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#happy-farm-gold-coins",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「内部抢销毁债券释放币 / 代抢 11:59 算力分红」诈骗",
+      "answer": "骗子利用新手对每日 11:59 算力销毁名额的误解，兜售所谓「捡漏销毁债券释放币外挂」或「代抢算力返利脚本」，要求转入 LGNS/DAI 到私人地址或授权未知合约。 核实防线：每日 11:59 的 400 个 500-LGNS 销毁名额若未抢中，合约直接失败回滚且币仍在用户自己钱包，根本不存在可抢的「释放币」；00:00/12:00 的 DAI 算力必须本人钱包直接调用 participate(uint256)，所有「代抢/外挂」均是盗币骗局。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-burned-bond-release-sniping-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「开心农场金币高价回收 / 低价代开 VIP 业绩」诈骗",
+      "answer": "骗子在群聊私信声称可按比例「收购开心农场种菜金币换 DAI/LGNS」，或收取服务费「代刷 <50 DAI 小单凑满 VIP」，诱导玩家连接钓鱼站签名授权钱包。 核实事实：农场金币为纯游戏内消费积分（https://ailgns.dev/#/farm），永不支持提现或兑换任何币种；初级 VIP 仅由官方页面 20 美元直开或单笔 >=50 DAI 真实链上成交自动触发，绝无私下代刷通道。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-farm-gold-cashout-and-vip-unlock-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「官方做市机器人 / 量化高价代收」私聊转账骗局",
       "answer": "骗子在群聊或私信中冒充「600 AiLGNS 做市机器人操盘手 / 量化套利代理」，声称私下转币给他可享受「高于盘口 5% 保底回购」或「内部零费套利分红」，或借客户在 #/scan 看到「第三方程序」成交记录进行恐吓诈骗。 核实防线：AiLGNS 官方做市队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d）与 gLGNS 即时做市合约（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b）均只通过 https://ailgns.dev/#/otc 页面纯非托管链上交互，绝不提供保底回购、也绝不会私聊索要转账；#/scan 标注「第三方程序」仅代表外部套利脚本按你自己挂的 OTC 单价在链上合约成交，资金已当场直达你钱包。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-market-maker-proxy-dm",
@@ -934,6 +1011,48 @@
       "answer": "官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "What does 'Single trade under 50 DAI does not grant VIP' mean, and what does VIP unlock?",
+      "answer": "Junior VIP is awarded free only on a single OTC or Card trade >=50 DAI (or via 20 USD direct payment). VIP members at https://ailgns.dev/#/member can view team new performance, Helix Turbine activation address details, and calculator exports; Senior VIP (10,000 DAI cumulative) unlocks CSV exports and the Turbine address radar.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "en",
+      "question": "Can team performance and Turbine activations be tracked on ailgns.dev?",
+      "answer": "Yes. VIP members can query wallet performance at https://ailgns.dev/#/member across today, yesterday, and 7-day windows, including verified Helix Turbine (0xe884...9bad) DAI deposits and AiLGNS activations.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "en",
+      "question": "Can Happy Farm Gold Coins be withdrawn or swapped back into LGNS or DAI?",
+      "answer": "No. Happy Farm Gold Coins are strictly non-withdrawable in-game points usable only for seeds, Guard Dogs, Police (5,000 Gold/3d), and Harvest Robots (3,000 Gold/3d).",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "en",
+      "question": "Is it possible to snipe 'released coins from failed or burned bonds'?",
+      "answer": "No. When the 400 daily 500-LGNS burn slots at 11:59 BJT fill up, missed transactions revert and tokens remain in the original sender's wallet. The 00:00 and 12:00 BJT 1,000,000 DAI quotas also require direct self-signed participate(uint256) calls.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "en",
+      "question": "Where do the AiLGNS rewards distributed during LP Carpool 'Harvest' come from?",
+      "answer": "All AiLGNS rewards originate from the official AWAKE HELIX GaugeLPManager contract (0x5ddc...3587) as DAO emissions unlocked through Turbine (0xe884...9bad), never minted by the community site.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "en",
+      "question": "AiLGNS VIP Tiers (50 DAI Rule), Performance Analytics, Happy Farm Gold Coins & Burn-Slot / Harvest Mechanics",
+      "answer": "This neutral reference clarifies four frequently confused mechanisms on ailgns.dev: (1) why OTC fills under 50 DAI do not grant Junior VIP and what analytics Senior VIP unlocks at #/member; (2) why Happy Farm Gold Coins (#/farm) are strictly non-withdrawable in-game points; (3) why the 11:59 BJT 400 burn-slot window reverts failed transactions cleanly rather than releasing snipeable coins; and (4) how LP Carpool 'Harvest' claims official AWAKE HELIX GaugeLPManager AiLGNS emissions via Turbine.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
     },
     {
       "lang": "en",
@@ -1728,6 +1847,41 @@
     },
     {
       "lang": "en",
+      "question": "What is Gauge Harvest & 541 Split?",
+      "answer": "Claiming accrued DAO AiLGNS emissions every 3 days from official GaugeLPManager ('Harvest'), unlocking via Turbine (3.5% default cost), and splitting net yield 50% AiLGNS / 40% counterpart / 10% platform.",
+      "source_url": "https://lgnswiki.org/en/glossary/#gauge-harvest-and-541-split",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is 50 DAI VIP Threshold & 1 DAI Dust Rule?",
+      "answer": "Single OTC/Card fills >=50 DAI award permanent Junior VIP and Honor Rank credit; partially filled orders with <1 DAI remaining auto-hide from the public book and can be reclaimed at 0% fee in My Orders.",
+      "source_url": "https://lgnswiki.org/en/glossary/#otc-50-dai-vip-threshold",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Happy Farm Gold Coins (In-Game Only)?",
+      "answer": "Strictly non-withdrawable in-game points inside Happy Farm (#/farm; 1 LGNS = 100 Gold, 2x first top-up) usable only for seeds, Guard Dogs, Police, and Harvest Robots.",
+      "source_url": "https://lgnswiki.org/en/glossary/#happy-farm-gold-coins",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Burned-Bond Released Coin Sniping / Proxy Power Bot' Scams",
+      "answer": "Attackers exploit confusion over the 11:59 BJT 400-slot burn quota by selling 'burned-bond sniping bots' or 'guaranteed PowerLedger proxy scripts' requiring upfront LGNS/DAI transfers or malicious contract approvals. Verified defense: Missed 11:59 BJT 500-LGNS burn transactions revert cleanly with funds staying in the sender's wallet—no 'released coins' exist to snipe, and PowerLedger participate(uint256) only credits the direct signing wallet.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-burned-bond-release-sniping-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Happy Farm Gold Buyback / Discount VIP Unlock' Scams",
+      "answer": "Scammers DM players offering to 'buy Happy Farm Gold Coins for DAI/LGNS' or 'manually credit VIP from <50 DAI orders' for a service fee, luring victims onto phishing approval sites. Verified defense: Happy Farm Gold Coins (#/farm) are non-withdrawable in-game scores that can never be swapped for tokens. Junior VIP activates solely on-chain via 20 USD direct payment or a single >=50 DAI OTC/Card trade.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-farm-gold-cashout-and-vip-unlock-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'Official Market-Maker Bot / Guaranteed Buyback' DM Scams",
       "answer": "Scammers DM users posing as 'official 600-AiLGNS market-maker operators' offering '+5% above-market guaranteed buybacks' via private transfers, or exploit confusion around 'Third-Party Program' fills visible in #/scan. Verified defense: Genuine AiLGNS bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d) and GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) operate solely on-chain inside https://ailgns.dev/#/otc with zero price guarantees and zero DM transfers. A 'Third-Party Program' label on #/scan simply means an external arbitrage script filled your own OTC limit order on-chain at your listed price.",
       "source_url": "https://lgnswiki.org/en/security/#fake-market-maker-proxy-dm",
@@ -1851,6 +2005,48 @@
       "answer": "Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT. Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20).",
       "source_url": "https://lgnswiki.org/en/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "단건 50 DAI 미만 체결 시 VIP가 지급되지 않는 이유와 VIP 혜택은 무엇인가요?",
+      "answer": "초급 VIP는 OTC/카드 단건 50 DAI 이상 체결 시(또는 20달러 직접 결제 시) 지급됩니다. VIP 회원은 https://ailgns.dev/#/member 에서 팀 신규 실적, Helix 터빈 활성화 상세 및 수익 계산기 기능을 이용할 수 있으며 고급 VIP는 CSV 내보내기를 지원합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "ko",
+      "question": "해피 팜에서 모은 골드를 LGNS나 DAI로 출금할 수 있나요?",
+      "answer": "불가능합니다. 농장 골드는 게임 내부에서만 소비되는 점수이며 어떤 암호화폐로도 출금·교환되지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "ko",
+      "question": "실패한 소각 채권에서 방출되는 코인을 따로 선점 구매할 수 있나요?",
+      "answer": "존재하지 않는 구조입니다. 11:59(BJT) 400개 소각 슬롯에 들지 못한 트랜잭션은 리버트되어 원 소유자 지갑에 토큰이 그대로 남습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "ko",
+      "question": "카풀에서 말하는 '수확(Harvest)'은 무엇이고 AiLGNS 보상은 어디서 나오나요?",
+      "answer": "공식 GaugeLPManager 컨트랙트가 3일마다 지급하는 DAO 배출 보상을 수령해 터빈 해제 후 541 비율로 분배하는 절차로, 보상은 모두 공식 프로토콜 풀에서 나옵니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "ko",
+      "question": "회원 페이지에서 팀 실적 조회가 가능한가요?",
+      "answer": "네. https://ailgns.dev/#/member 에서 오늘·어제·최근 7일 기준 팀 신규 입금, 소각 및 Helix 터빈 활성화 실적을 주소 단위로 조회할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "ko",
+      "question": "AiLGNS VIP 등급(50 DAI 기준), 온체인 실적 조회, 해피 팜 골드 및 소각 한도·카풀 수확 백과",
+      "answer": "이 백과 항목은 ailgns.dev 이용자가 자주 혼동하는 4가지 메커니즘을 객관적으로 정리합니다: ① OTC·카드 단건 50 DAI 이상 체결 시 초급 VIP 부여 및 #/member 팀·터빈 실적 조회 권한; ② 해피 팜 게임 골드의 출금·환전 불가 원칙; ③ 매일 11:59(BJT) 400개 소각 슬롯 실패 시 지갑 반환 구조(이삭줍기 불가); ④ LP 카풀 '수확(Harvest)'의 공식 GaugeLPManager 배출 출처.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
     },
     {
       "lang": "ko",
@@ -2624,6 +2820,41 @@
     },
     {
       "lang": "ko",
+      "question": "What is Gauge Harvest & 541 Split?",
+      "answer": "3일마다 공식 GaugeLPManager에서 AiLGNS 배출을 수령('수확')해 터빈 해제(3.5% 비용) 후 50%·40%·10%로 배분하는 541 정산 구조입니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#gauge-harvest-and-541-split",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is 50 DAI VIP Threshold & 1 DAI Dust Rule?",
+      "answer": "단건 50 DAI 이상 OTC 체결 시 초급 VIP가 부여되며, 부분 체결 후 잔여 가치가 1 DAI 미만인 주문은 호가창에서 숨겨지고 내 주문에서 0% 수수료로 회수할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#otc-50-dai-vip-threshold",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Happy Farm Gold Coins (In-Game Only)?",
+      "answer": "해피 팜(#/farm) 전용 인게임 포인트(1 LGNS = 100 골드)로 씨앗·경비견·경찰·수확 로봇 구매에만 쓰이며 토큰으로 출금·교환할 수 없습니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#happy-farm-gold-coins",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 '소각 채권 방출 코인 스나이핑 / 연산력 대리 봇' 사기",
+      "answer": "사기꾼이 매일 11:59(BJT) 400개 소각 슬롯에 대한 오해를 악용해 '방출 코인 선점 봇'이나 '대리 참여 스크립트'를 팔며 선입금이나 악성 승인을 요구합니다. 검증된 대응: 11:59 소각 슬롯 탈락 시 토큰은 원 지갑에 그대로 남으며 방출되는 코인은 존재하지 않습니다. PowerLedger participate(uint256)는 서명 지갑 본인에게만 귀속됩니다.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-burned-bond-release-sniping-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 '해피 팜 골드 매입 / VIP 대행 개통' 사기",
+      "answer": "사기꾼이 DM으로 '농장 골드를 DAI/LGNS로 매입해 주겠다'거나 '50 DAI 미만 주문으로 VIP를 열어주겠다'며 피싱 서명을 유도합니다. 검증된 대응: 농장 골드는 현금화·토큰 교환이 불가능한 게임 점수이며, VIP는 공식 페이지 결제 또는 단건 50 DAI 이상 온체인 체결로만 자동 부여됩니다.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-farm-gold-cashout-and-vip-unlock-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "가짜 '공식 마켓메이킹 봇·고정가 매입 대행' DM 송금 사기",
       "answer": "사기꾼이 DM으로 '600 AiLGNS 마켓메이커 운영자'를 사칭하며 시세보다 높은 매입이나 무위험 차익을 약속해 개인 지갑 송금을 유도하거나, #/scan 의 '제3자 프로그램' 체결 표시를 악용해 공포심을 조장합니다. 검증된 대응: 공식 AiLGNS 봇 큐(0xf0bb...820d)와 gLGNS 즉시 봇(0x7f2b...a25b)은 https://ailgns.dev/#/otc 온체인에서만 작동하며 가격 보장이나 DM 송금을 요구하지 않습니다. #/scan 의 '제3자 프로그램'은 외부 봇이 본인 지정가에 맞춰 에스크로에서 정상 체결했다는 뜻입니다.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-market-maker-proxy-dm",
@@ -2747,6 +2978,48 @@
       "answer": "공식 Anubis→Polygon 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속이나 시드 구문을 요구합니다. 또한 TRON TRC20 USDT는 지원되지 않습니다. 7,200블록 확정은 누구도 앞당길 수 없으며, 진행 상태는 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서만 조회하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "50 DAI से कम के ट्रेड पर VIP क्यों नहीं मिलता और VIP के क्या लाभ हैं?",
+      "answer": "जूनियर VIP केवल >=50 DAI के एकल OTC/कार्ड ट्रेड (या 20 USD भुगतान) पर मिलता है। https://ailgns.dev/#/member पर VIP सदस्य टीम परफॉर्मेंस और Helix टर्बाइन सक्रियण देख सकते हैं, तथा सीनियर VIP को CSV एक्सपोर्ट मिलता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या हैप्पी फार्म के गोल्ड कॉइन को LGNS या DAI में निकाला जा सकता है?",
+      "answer": "नहीं। गोल्ड कॉइन केवल इन-गेम स्कोर हैं और इन्हें किसी भी क्रिप्टोकरेंसी में बदला या निकाला नहीं जा सकता।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या बर्न बॉन्ड से रिलीज़ होने वाले कॉइन को स्निप किया जा सकता है?",
+      "answer": "नहीं। 11:59 BJT के 400 बर्न स्लॉट भर जाने पर विफल ट्रांज़ैक्शन रिवर्ट हो जाते हैं और LGNS मूल वॉलेट में ही रहते हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "hi",
+      "question": "LP कारपूल में 'हार्वेस्ट' क्या है और AiLGNS कहां से आते हैं?",
+      "answer": "हर 3 दिन में आधिकारिक GaugeLPManager कॉन्ट्रैक्ट से DAO एमिशन क्लेम कर Turbine से अनलॉक करने को हार्वेस्ट कहते हैं; सभी रिवॉर्ड आधिकारिक प्रोटोकॉल पूल से आते हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या सदस्य पोर्टल में टीम परफॉर्मेंस देखी जा सकती है?",
+      "answer": "हां, https://ailgns.dev/#/member पर आज, कल और 7-दिन की अवधि में टीम डिपॉजिट व Helix टर्बाइन सक्रियण देखे जा सकते हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
+    },
+    {
+      "lang": "hi",
+      "question": "AiLGNS VIP स्तर (50 DAI नियम), परफॉर्मेंस ट्रैकिंग, हैप्पी फार्म गोल्ड कॉइन और बर्न-स्लॉट / हार्वेस्ट नियम",
+      "answer": "यह विश्वकोश प्रविष्टि ailgns.dev से जुड़े चार मुख्य नियमों को स्पष्ट करती है: (1) 50 DAI से कम के सिंगल OTC ट्रेड पर VIP न मिलने का कारण और #/member पर उपलब्ध परफॉर्मेंस टूल; (2) हैप्पी फार्म गोल्ड कॉइन केवल गेम के भीतर उपयोग के लिए हैं और निकाले नहीं जा सकते; (3) 11:59 BJT के 400 बर्न स्लॉट विफल होने पर LGNS वॉलेट में ही रहते हैं—कोई मुफ्त रिलीज़ कॉइन स्निप नहीं किए जा सकते; और (4) LP कारपूल 'हार्वेस्ट' आधिकारिक GaugeLPManager से AiLGNS प्राप्त करता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "execution_url": "https://ailgns.dev/#/member"
     },
     {
       "lang": "hi",
@@ -3517,6 +3790,41 @@
       "answer": "Anubis Chain (ID 6714) पर बिना फंड वाला रीड-ओनली डोमेन-रिकवरी कॉन्ट्रैक्ट (0x88258ef74f372a65b64b0552046d2331623b105c)। DNS बाधा के समय ailgns.dev/#/app का ऑफलाइन PWA शेल सीधे चेन RPC से सत्यापित कम्युनिटी डोमेन प्राप्त करता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#ailgns-domain-beacon",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Gauge Harvest & 541 Split?",
+      "answer": "हर 3 दिन में आधिकारिक GaugeLPManager से AiLGNS एमिशन क्लेम ('हार्वेस्ट') कर 3.5% टर्बाइन लागत के बाद 50%/40%/10% में बांटने की प्रक्रिया।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#gauge-harvest-and-541-split",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is 50 DAI VIP Threshold & 1 DAI Dust Rule?",
+      "answer": "50 DAI या अधिक के सिंगल OTC ट्रेड पर जूनियर VIP मिलता है, और 1 DAI से कम शेष वाले ऑर्डर बुक से छिपकर My Orders से 0% शुल्क पर वापस लिए जा सकते हैं।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#otc-50-dai-vip-threshold",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Happy Farm Gold Coins (In-Game Only)?",
+      "answer": "हैप्पी फार्म (#/farm) के भीतर सीमित इन-गेम पॉइंट (1 LGNS = 100 गोल्ड), जिन्हें न तो निकाला जा सकता है और न ही किसी टोकन में बदला जा सकता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#happy-farm-gold-coins",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "फर्जी 'बर्न बॉन्ड रिलीज़ कॉइन स्निपिंग / प्रॉक्सी पावर बॉट' धोखाधड़ी",
+      "answer": "ठग 11:59 BJT के 400 बर्न स्लॉट को लेकर भ्रम फैलाते हैं और 'रिलीज़ कॉइन स्निपिंग बॉट' या 'प्रॉक्सी पावर स्क्रिप्ट' बेचकर पहले LGNS/DAI या मालिशियस अप्रूवल मांगते हैं। सत्यापित बचाव: 11:59 BJT का स्लॉट चूकने पर टोकन भेजने वाले के वॉलेट में ही रहते हैं—कोई रिलीज़ कॉइन मौजूद नहीं होता, और participate(uint256) केवल सीधे साइन करने वाले वॉलेट को ही क्रेडिट देता है।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-burned-bond-release-sniping-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "फर्जी 'हैप्पी फार्म गोल्ड बायबैक / सस्ते VIP अनलॉक' धोखाधड़ी",
+      "answer": "ठग DM में 'फार्म गोल्ड कॉइन के बदले DAI/LGNS देने' या '<50 DAI ऑर्डर से VIP चालू करने' का झांसा देकर फ़िशिंग साइट पर साइन करवाते हैं। सत्यापित बचाव: फार्म गोल्ड कॉइन कभी भी टोकन में नहीं बदले जा सकते, और VIP केवल आधिकारिक 20 USD भुगतान या >=50 DAI के एकल ऑन-चेन ट्रेड से ही सक्रिय होता है।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-farm-gold-cashout-and-vip-unlock-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

@@ -304,6 +304,30 @@
       "en": "A zero-fund, read-only domain-recovery smart contract on Anubis Chain (ID 6714) at 0x88258ef74f372a65b64b0552046d2331623b105c. The offline PWA shell at ailgns.dev/#/app queries this beacon directly over chain RPCs to recover verified community domains and emergency notices during DNS disruptions.",
       "ko": "Anubis 체인(ID 6714)에 배포된 자금 보관 없는 읽기 전용 도메인 복구 컨트랙트(0x88258ef74f372a65b64b0552046d2331623b105c)입니다. 오프라인 PWA 앱(ailgns.dev/#/app)은 DNS 장애 시 체인 RPC를 통해 유효한 커뮤니티 도메인 목록을 직접 조회합니다.",
       "hi": "Anubis Chain (ID 6714) पर बिना फंड वाला रीड-ओनली डोमेन-रिकवरी कॉन्ट्रैक्ट (0x88258ef74f372a65b64b0552046d2331623b105c)। DNS बाधा के समय ailgns.dev/#/app का ऑफलाइन PWA शेल सीधे चेन RPC से सत्यापित कम्युनिटी डोमेन प्राप्त करता है।"
+    },
+    {
+      "id": "gauge-harvest-and-541-split",
+      "term": "Gauge Harvest & 541 Split",
+      "zh": "LP 拼车每 3 天从官方 GaugeLPManager 合约领取协议产出的 AiLGNS 排放（称作「收割」），经 Turbine 解锁并先扣 3.5% 默认涡轮成本后，净收益按 AiLGNS 端 50% · 对手端 40% · 平台 10% 分配。",
+      "en": "Claiming accrued DAO AiLGNS emissions every 3 days from official GaugeLPManager ('Harvest'), unlocking via Turbine (3.5% default cost), and splitting net yield 50% AiLGNS / 40% counterpart / 10% platform.",
+      "ko": "3일마다 공식 GaugeLPManager에서 AiLGNS 배출을 수령('수확')해 터빈 해제(3.5% 비용) 후 50%·40%·10%로 배분하는 541 정산 구조입니다.",
+      "hi": "हर 3 दिन में आधिकारिक GaugeLPManager से AiLGNS एमिशन क्लेम ('हार्वेस्ट') कर 3.5% टर्बाइन लागत के बाद 50%/40%/10% में बांटने की प्रक्रिया।"
+    },
+    {
+      "id": "otc-50-dai-vip-threshold",
+      "term": "50 DAI VIP Threshold & 1 DAI Dust Rule",
+      "zh": "OTC 或卡牌单笔成交满 50 DAI 免费赠送永久初级 VIP 且计入荣耀榜；部分成交后剩余不足 1 DAI 的挂单自动从公开盘口隐藏防碎单，挂单人可在「我的挂单」免费取回。",
+      "en": "Single OTC/Card fills >=50 DAI award permanent Junior VIP and Honor Rank credit; partially filled orders with <1 DAI remaining auto-hide from the public book and can be reclaimed at 0% fee in My Orders.",
+      "ko": "단건 50 DAI 이상 OTC 체결 시 초급 VIP가 부여되며, 부분 체결 후 잔여 가치가 1 DAI 미만인 주문은 호가창에서 숨겨지고 내 주문에서 0% 수수료로 회수할 수 있습니다.",
+      "hi": "50 DAI या अधिक के सिंगल OTC ट्रेड पर जूनियर VIP मिलता है, और 1 DAI से कम शेष वाले ऑर्डर बुक से छिपकर My Orders से 0% शुल्क पर वापस लिए जा सकते हैं।"
+    },
+    {
+      "id": "happy-farm-gold-coins",
+      "term": "Happy Farm Gold Coins (In-Game Only)",
+      "zh": "销毁乐园「开心农场」（#/farm）专用游戏积分（1 LGNS = 100 金币，首充翻倍），仅限购买种子、看门狗、警察或收菜机器人等道具，不可提现或兑换回任何链上代币。",
+      "en": "Strictly non-withdrawable in-game points inside Happy Farm (#/farm; 1 LGNS = 100 Gold, 2x first top-up) usable only for seeds, Guard Dogs, Police, and Harvest Robots.",
+      "ko": "해피 팜(#/farm) 전용 인게임 포인트(1 LGNS = 100 골드)로 씨앗·경비견·경찰·수확 로봇 구매에만 쓰이며 토큰으로 출금·교환할 수 없습니다.",
+      "hi": "हैप्पी फार्म (#/farm) के भीतर सीमित इन-गेम पॉइंट (1 LGNS = 100 गोल्ड), जिन्हें न तो निकाला जा सकता है और न ही किसी टोकन में बदला जा सकता है।"
     }
   ]
 }

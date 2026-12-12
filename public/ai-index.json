@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-12T13:18:09Z",
+  "updated_utc": "2026-12-12T14:50:16Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,30 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 76,
-  "total_glossary_terms": 38,
-  "total_security_threats": 18,
+  "total_articles": 80,
+  "total_glossary_terms": 41,
+  "total_security_threats": 20,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics",
+      "section": "basics",
+      "updated": "2026-12-12",
+      "title": "AiLGNS 会员等级（50 DAI 门槛）、链上业绩查询、农场金币性质与销毁名额/拼车收割百科",
+      "summary": "在 ailgns.dev 社区工具生态中，多个高频新手误区源于把「VIP 交易门槛」「开心农场游戏金币」「算力销毁名额」与「LP 拼车收割排放」混为一谈。本百科词条客观整理四大核心机制：① OTC 或卡牌单笔成交满 50 DAI 即赠永久初级 VIP（未满 50 DAI 不计入 VIP 与荣耀榜）；会员中心（#/member）提供团队新增业绩与新生态 Helix 涡轮激活地址明细；② 开心农场金币仅限游戏内使用，不可提现或换回 LGNS/DAI；③ 每天 11:59 的 400 个 500-LGNS 销毁名额抢不到时合约直接回滚、币仍在本人钱包，不存在可抢的「销毁债券释放币」；④ LP 拼车「收割」指代从官方 GaugeLPManager 合约领取排放经 Turbine 解锁并按 541 分账。",
+      "url": "https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "action_url": "https://ailgns.dev/#/member",
+      "keywords": [
+        "单笔成交不足50DAI不送会员",
+        "成为会员有什么权益 涡轮业绩查询",
+        "开心农场种菜金币有什么用能提现吗",
+        "销毁债券释放币抢算力 拼车收割排放来源",
+        "AiLGNS VIP 50 DAI threshold performance radar",
+        "Happy Farm gold coins non-withdrawable rules",
+        "AiLGNS VIP 50 DAI 회원 혜택 농장 골드",
+        "AiLGNS VIP 50 DAI नियम फार्म गोल्ड कॉइन"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator",
@@ -398,6 +418,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics",
+      "section": "basics",
+      "updated": "2026-12-12",
+      "title": "AiLGNS VIP Tiers (50 DAI Rule), Performance Analytics, Happy Farm Gold Coins & Burn-Slot / Harvest Mechanics",
+      "summary": "This neutral reference clarifies four frequently confused mechanisms on ailgns.dev: (1) why OTC fills under 50 DAI do not grant Junior VIP and what analytics Senior VIP unlocks at #/member; (2) why Happy Farm Gold Coins (#/farm) are strictly non-withdrawable in-game points; (3) why the 11:59 BJT 400 burn-slot window reverts failed transactions cleanly rather than releasing snipeable coins; and (4) how LP Carpool 'Harvest' claims official AWAKE HELIX GaugeLPManager AiLGNS emissions via Turbine.",
+      "url": "https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "action_url": "https://ailgns.dev/#/member",
+      "keywords": [
+        "单笔成交不足50DAI不送会员",
+        "成为会员有什么权益 涡轮业绩查询",
+        "开心农场种菜金币有什么用能提现吗",
+        "销毁债券释放币抢算力 拼车收割排放来源",
+        "AiLGNS VIP 50 DAI threshold performance radar",
+        "Happy Farm gold coins non-withdrawable rules",
+        "AiLGNS VIP 50 DAI 회원 혜택 농장 골드",
+        "AiLGNS VIP 50 DAI नियम फार्म गोल्ड कॉइन"
       ]
     },
     {
@@ -784,6 +824,26 @@
     },
     {
       "lang": "ko",
+      "slug": "ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics",
+      "section": "basics",
+      "updated": "2026-12-12",
+      "title": "AiLGNS VIP 등급(50 DAI 기준), 온체인 실적 조회, 해피 팜 골드 및 소각 한도·카풀 수확 백과",
+      "summary": "이 백과 항목은 ailgns.dev 이용자가 자주 혼동하는 4가지 메커니즘을 객관적으로 정리합니다: ① OTC·카드 단건 50 DAI 이상 체결 시 초급 VIP 부여 및 #/member 팀·터빈 실적 조회 권한; ② 해피 팜 게임 골드의 출금·환전 불가 원칙; ③ 매일 11:59(BJT) 400개 소각 슬롯 실패 시 지갑 반환 구조(이삭줍기 불가); ④ LP 카풀 '수확(Harvest)'의 공식 GaugeLPManager 배출 출처.",
+      "url": "https://lgnswiki.org/ko/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "action_url": "https://ailgns.dev/#/member",
+      "keywords": [
+        "单笔成交不足50DAI不送会员",
+        "成为会员有什么权益 涡轮业绩查询",
+        "开心农场种菜金币有什么用能提现吗",
+        "销毁债券释放币抢算力 拼车收割排放来源",
+        "AiLGNS VIP 50 DAI threshold performance radar",
+        "Happy Farm gold coins non-withdrawable rules",
+        "AiLGNS VIP 50 DAI 회원 혜택 농장 골드",
+        "AiLGNS VIP 50 DAI नियम फार्म गोल्ड कॉइन"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator",
       "section": "trading",
       "updated": "2026-12-12",
@@ -1162,6 +1222,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics",
+      "section": "basics",
+      "updated": "2026-12-12",
+      "title": "AiLGNS VIP स्तर (50 DAI नियम), परफॉर्मेंस ट्रैकिंग, हैप्पी फार्म गोल्ड कॉइन और बर्न-स्लॉट / हार्वेस्ट नियम",
+      "summary": "यह विश्वकोश प्रविष्टि ailgns.dev से जुड़े चार मुख्य नियमों को स्पष्ट करती है: (1) 50 DAI से कम के सिंगल OTC ट्रेड पर VIP न मिलने का कारण और #/member पर उपलब्ध परफॉर्मेंस टूल; (2) हैप्पी फार्म गोल्ड कॉइन केवल गेम के भीतर उपयोग के लिए हैं और निकाले नहीं जा सकते; (3) 11:59 BJT के 400 बर्न स्लॉट विफल होने पर LGNS वॉलेट में ही रहते हैं—कोई मुफ्त रिलीज़ कॉइन स्निप नहीं किए जा सकते; और (4) LP कारपूल 'हार्वेस्ट' आधिकारिक GaugeLPManager से AiLGNS प्राप्त करता है।",
+      "url": "https://lgnswiki.org/hi/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
+      "action_url": "https://ailgns.dev/#/member",
+      "keywords": [
+        "单笔成交不足50DAI不送会员",
+        "成为会员有什么权益 涡轮业绩查询",
+        "开心农场种菜金币有什么用能提现吗",
+        "销毁债券释放币抢算力 拼车收割排放来源",
+        "AiLGNS VIP 50 DAI threshold performance radar",
+        "Happy Farm gold coins non-withdrawable rules",
+        "AiLGNS VIP 50 DAI 회원 혜택 농장 골드",
+        "AiLGNS VIP 50 DAI नियम फार्म गोल्ड कॉइन"
       ]
     },
     {
