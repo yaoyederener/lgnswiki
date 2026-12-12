@@ -313,6 +313,13 @@
           "name": "Happy Farm Gold Coins (In-Game Only)",
           "description": "Strictly non-withdrawable in-game points inside Happy Farm (#/farm; 1 LGNS = 100 Gold, 2x first top-up) usable only for seeds, Guard Dogs, Police, and Harvest Robots.",
           "url": "https://lgnswiki.org/en/glossary/#happy-farm-gold-coins"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "cloud-ticket-inbox-push",
+          "name": "24/7 Cloud Ticket & Inbox Push (#/feedback · #/inbox)",
+          "description": "Upgraded on 2026-12-12 on ailgns.dev: per-ticket 24/7 cloud triage typically answers standard on-chain checks within 1–2 minutes and pushes real-time status updates to site Inbox (#/inbox) and bound DeBox DMs.",
+          "url": "https://lgnswiki.org/en/glossary/#cloud-ticket-inbox-push"
         }
       ]
     }

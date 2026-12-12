@@ -273,7 +273,7 @@
             ],
             [
               "二、5 大池状态、95%/5% POL 撤押规则与 0 税拆原币路径",
-              "截至 2026-12-12 链上第 11 周期（Epoch 11）快照，官方 5 个流动性池中仅 AiLGNS/gLGNS（0xbfaae809c1803ec4ae73a506309b3036c48d65a8，TVL 约 621 万 DAI，粗算年化约 229.1%）与 AiLGNS/LGNS（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2，TVL 约 5,954 万 DAI，粗算年化约 65.6%）处于生效 DAO 排放状态，而 AiLGNS/DAI、AiLGNS/A 与 AiLGNS/USDT 处于待激活状态。退出时分两步：第 1 步从 GaugeLPManager 撤押，自动结清待领 AiLGNS 排放（领进涡轮后跳转 #/turbine 24 小时解锁），按协议固定规则 95% LP 回钱包、5% 永久留存 POL 金库（若右螺旋推广者 >=500 DAI 且留存 >=25 DAI，将向 LFEO 合约 0xa4e362201f74a9ea4f227b941026ce6c9397c196 自动生成返还）；第 2 步直连官方 HelixRouter 一键 0% 税将 LP 凭证无损拆回两种原币（不再存在「拆不开」问题），拆回后可直接持有、走 OTC 变现或单币转入 LP 拼车。"
+              "截至 2026-12-12 链上第 11 周期（Epoch 11）快照，官方 5 个流动性池中仅 AiLGNS/gLGNS（0xbfaae809c1803ec4ae73a506309b3036c48d65a8，TVL 约 631 万 DAI，粗算年化约 229.1%）与 AiLGNS/LGNS（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2，TVL 约 6,056 万 DAI，粗算年化约 65.6%）处于生效 DAO 排放状态，而 AiLGNS/DAI、AiLGNS/A 与 AiLGNS/USDT 处于待激活状态。退出时分两步：第 1 步从 GaugeLPManager 撤押，自动结清待领 AiLGNS 排放（领进涡轮后跳转 #/turbine 24 小时解锁），按协议固定规则 95% LP 回钱包、5% 永久留存 POL 金库（若右螺旋推广者 >=500 DAI 且留存 >=25 DAI，将向 LFEO 合约 0xa4e362201f74a9ea4f227b941026ce6c9397c196 自动生成返还）；第 2 步直连官方 HelixRouter 一键 0% 税将 LP 凭证无损拆回两种原币（不再存在「拆不开」问题），拆回后可直接持有、走 OTC 变现或单币转入 LP 拼车。"
             ],
             [
               "三、流动性助手（#/earn）vs LP 拼车（#/lpmatch）核心差异",
@@ -309,7 +309,7 @@
             ],
             [
               "2. Active Gauge Pools, 95%/5% POL Exit Rule & Zero-Tax LP Unsplitting",
-              "Per the 2026-12-12 Epoch 11 chain snapshot, two pools carry active DAO emissions: AiLGNS/gLGNS (0xbfaae809c1803ec4ae73a506309b3036c48d65a8, ~6.21M DAI TVL, ~229.1% gross APR) and AiLGNS/LGNS (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2, ~59.54M DAI TVL, ~65.6% gross APR), while AiLGNS/DAI, AiLGNS/A, and AiLGNS/USDT remain pending. Exiting follows two steps: (1) Unstake from GaugeLPManager—settling pending AiLGNS emissions into Turbine (#/turbine, 24h lock), returning 95% of LP tokens to your wallet, and retaining 5% in permanent POL (right-spiral referrers with >=500 DAI and >=25 DAI retained accrue rebates via LFEO 0xa4e362201f74a9ea4f227b941026ce6c9397c196); (2) Click Zero-Tax Unsplit to invoke official HelixRouter and convert LP tokens cleanly back into both underlying assets at 0% sell tax."
+              "Per the 2026-12-12 Epoch 11 chain snapshot, two pools carry active DAO emissions: AiLGNS/gLGNS (0xbfaae809c1803ec4ae73a506309b3036c48d65a8, ~6.31M DAI TVL, ~229.1% gross APR) and AiLGNS/LGNS (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2, ~60.56M DAI TVL, ~65.6% gross APR), while AiLGNS/DAI, AiLGNS/A, and AiLGNS/USDT remain pending. Exiting follows two steps: (1) Unstake from GaugeLPManager—settling pending AiLGNS emissions into Turbine (#/turbine, 24h lock), returning 95% of LP tokens to your wallet, and retaining 5% in permanent POL (right-spiral referrers with >=500 DAI and >=25 DAI retained accrue rebates via LFEO 0xa4e362201f74a9ea4f227b941026ce6c9397c196); (2) Click Zero-Tax Unsplit to invoke official HelixRouter and convert LP tokens cleanly back into both underlying assets at 0% sell tax."
             ],
             [
               "3. Liquidity Helper (#/earn) vs. 541 LP Carpool (#/lpmatch)",
@@ -345,7 +345,7 @@
             ],
             [
               "2. 활성 풀 현황, 95%/5% POL 규칙 및 0% 세금 원토큰 분리",
-              "2026-12-12 Epoch 11 스냅샷 기준 AiLGNS/gLGNS(0xbfaae809c1803ec4ae73a506309b3036c48d65a8, TVL 약 621만 DAI·총 연이율 약 229.1%)와 AiLGNS/LGNS(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2, TVL 약 5,954만 DAI·총 연이율 약 65.6%)가 DAO 배출 활성 풀이며 AiLGNS/DAI·A·USDT 풀은 대기 상태입니다. 출금 시 1단계 GaugeLPManager 언스테이킹에서 95% LP가 반환되고 5%가 영구 POL로 남으며(우측 나선 추천인 500 DAI 이상 및 잔류 25 DAI 이상 시 LFEO 0xa4e3...c196 리베이트 발생), 2단계 HelixRouter를 통해 0% 세금으로 두 원토큰으로 분리됩니다."
+              "2026-12-12 Epoch 11 스냅샷 기준 AiLGNS/gLGNS(0xbfaae809c1803ec4ae73a506309b3036c48d65a8, TVL 약 631만 DAI·총 연이율 약 229.1%)와 AiLGNS/LGNS(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2, TVL 약 6,056만 DAI·총 연이율 약 65.6%)가 DAO 배출 활성 풀이며 AiLGNS/DAI·A·USDT 풀은 대기 상태입니다. 출금 시 1단계 GaugeLPManager 언스테이킹에서 95% LP가 반환되고 5%가 영구 POL로 남으며(우측 나선 추천인 500 DAI 이상 및 잔류 25 DAI 이상 시 LFEO 0xa4e3...c196 리베이트 발생), 2단계 HelixRouter를 통해 0% 세금으로 두 원토큰으로 분리됩니다."
             ],
             [
               "3. 유동성 도우미(#/earn) vs 541 LP 카풀(#/lpmatch) 핵심 비교",
@@ -381,7 +381,7 @@
             ],
             [
               "2. सक्रिय पूल, 95%/5% POL निकासी नियम और 0% टैक्स अनस्प्लिट",
-              "2026-12-12 Epoch 11 स्नैपशॉट के अनुसार दो पूलों में सक्रिय DAO उत्सर्जन है: AiLGNS/gLGNS (0xbfaae809c1803ec4ae73a506309b3036c48d65a8, ~6.21M DAI TVL, ~229.1% ग्रॉस APR) और AiLGNS/LGNS (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2, ~59.54M DAI TVL, ~65.6% ग्रॉस APR), जबकि AiLGNS/DAI, AiLGNS/A और AiLGNS/USDT प्रतीक्षारत हैं। निकासी के दो चरण हैं: (1) GaugeLPManager से अनस्टेक (95% LP वॉलेट में वापस, 5% स्थायी POL में; राइट-स्पाइरल >=500 DAI व >=25 DAI पर LFEO 0xa4e3...c196 रिबेट); (2) HelixRouter से 0% टैक्स पर LP को दोनों मूल टोकन में वापस तोड़ना।"
+              "2026-12-12 Epoch 11 स्नैपशॉट के अनुसार दो पूलों में सक्रिय DAO उत्सर्जन है: AiLGNS/gLGNS (0xbfaae809c1803ec4ae73a506309b3036c48d65a8, ~6.31M DAI TVL, ~229.1% ग्रॉस APR) और AiLGNS/LGNS (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2, ~60.56M DAI TVL, ~65.6% ग्रॉस APR), जबकि AiLGNS/DAI, AiLGNS/A और AiLGNS/USDT प्रतीक्षारत हैं। निकासी के दो चरण हैं: (1) GaugeLPManager से अनस्टेक (95% LP वॉलेट में वापस, 5% स्थायी POL में; राइट-स्पाइरल >=500 DAI व >=25 DAI पर LFEO 0xa4e3...c196 रिबेट); (2) HelixRouter से 0% टैक्स पर LP को दोनों मूल टोकन में वापस तोड़ना।"
             ],
             [
               "3. लिक्विडिटी हेल्पर (#/earn) बनाम 541 LP कारपूल (#/lpmatch)",
@@ -1029,7 +1029,7 @@
     {
       "slug": "anubis-rpc-troubleshooting-eip7702-and-powerledger",
       "section": "chain",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "infobox": [
         [
           "Chain ID",
@@ -1079,7 +1079,7 @@
             ],
             [
               "二、区分正常 EIP-7702 智能账户与恶意 EIP-7702 自动扫币合约",
-              "部分钱包 App 在更新后会自动将普通 EOA 地址升级为 EIP-7702 智能账户，导致不能直接向自身发送带附加数据的 0 DAI 转账（例如每日预言家链上提交会提示交易被拒绝）；此时在 https://ailgns.dev/#/oracle 切换「0 Gas 签名提交」即可正常参评。与之截然不同的是恶意 EIP-7702 扫币委托：一旦助记词泄露或被钓鱼站诱导签署恶意 7702 委托（例如已被安全档案标记的合约 0xdd849b61783dec0c669c4448b5ae23546f7763c3，曾导致受害钱包在 12 秒内被自动扫走 25,000 LGNS），任何后续转入该钱包的 DAI Gas 或代币都会被脚本瞬间转空。遇到此类情况切勿再往旧钱包转入 Gas 自救；自 2026-12-10 起，ailgns.dev/#/lpmatch 已上线被盗钱包防盗黑名单与 EIP-7702 恶意扫币合约实时拦截，在退款核验阶段检测到异常即冻结自动原路退币并保留资产待工单核实处置。"
+              "部分钱包 App 在更新后会自动将普通 EOA 地址升级为 EIP-7702 智能账户，导致不能直接向自身发送带附加数据的 0 DAI 转账（例如每日预言家链上提交会提示交易被拒绝）；此时在 https://ailgns.dev/#/oracle 切换「0 Gas 签名提交」即可正常参评。与之截然不同的是恶意 EIP-7702 扫币委托：一旦助记词泄露或被钓鱼站诱导签署恶意 7702 委托（例如已被安全档案标记的合约 0xdd849b61783dec0c669c4448b5ae23546f7763c3，曾导致受害钱包在 12 秒内被自动扫走 25,000 LGNS），任何后续转入该钱包的 DAI Gas 或代币都会被脚本瞬间转空。遇到此类情况切勿再往旧钱包转入 Gas 自救；自 2026-12-10 起，ailgns.dev/#/lpmatch 已上线被盗钱包防盗黑名单与 EIP-7702 恶意扫币合约实时拦截，在退款核验阶段检测到异常即冻结自动原路退币并保留资产待工单核实处置。 自 2026-12-12 起，#/feedback 工单与右上角 #/inbox 站内信已全面升级为「24×7 全云端一单一结 + 进展实时推送」（常规咨询与链上核查约 1–2 分钟内回复，状态变更实时推送站内信与已绑定 DeBox 私信）。"
             ],
             [
               "三、PowerLedger 官方算力放额与抢算力（#/power）链上规则",
@@ -1119,7 +1119,7 @@
             ],
             [
               "2. Benign EIP-7702 Smart Accounts vs. Malicious EIP-7702 Sweeper Contracts",
-              "Some wallet upgrades automatically convert standard EOAs into EIP-7702 smart accounts, which can cause raw 0-DAI self-transfer transactions (such as on-chain Daily Oracle entries) to revert; switching to 0-gas cryptographic signature submission on https://ailgns.dev/#/oracle resolves this cleanly. By contrast, malicious EIP-7702 delegation attacks—triggered by leaked keys or phishing signatures—attach automated sweeper logic (e.g., documented contract 0xdd849b61783dec0c669c4448b5ae23546f7763c3, which drained 25,000 LGNS in 12 seconds) that immediately drains any incoming DAI gas or tokens. Never send extra DAI gas to a compromised 7702 address; since 2026-12-10, ailgns.dev/#/lpmatch enforces a stolen-wallet freeze and real-time EIP-7702 sweeper check before any refund or payout is dispatched."
+              "Some wallet upgrades automatically convert standard EOAs into EIP-7702 smart accounts, which can cause raw 0-DAI self-transfer transactions (such as on-chain Daily Oracle entries) to revert; switching to 0-gas cryptographic signature submission on https://ailgns.dev/#/oracle resolves this cleanly. By contrast, malicious EIP-7702 delegation attacks—triggered by leaked keys or phishing signatures—attach automated sweeper logic (e.g., documented contract 0xdd849b61783dec0c669c4448b5ae23546f7763c3, which drained 25,000 LGNS in 12 seconds) that immediately drains any incoming DAI gas or tokens. Never send extra DAI gas to a compromised 7702 address; since 2026-12-10, ailgns.dev/#/lpmatch enforces a stolen-wallet freeze and real-time EIP-7702 sweeper check before any refund or payout is dispatched. Since 2026-12-12, ticket handling on #/feedback and #/inbox replies run 24/7 on cloud per-ticket dispatch (typical on-chain checks answered in ~1–2 minutes) with real-time Inbox and bound DeBox DM status pushes."
             ],
             [
               "3. PowerLedger Daily Quota Releases & Priority Gas Mechanics",
@@ -1159,7 +1159,7 @@
             ],
             [
               "2. 정상 EIP-7702 스마트 계정과 악성 EIP-7702 자동 스윕 컨트랙트 구분",
-              "일부 지갑 업데이트로 EOA가 EIP-7702 스마트 계정으로 전환되면 자기 자신에게 0 DAI 데이터를 보내는 트랜잭션(예: 데일리 오라클 온체인 제출)이 거부될 수 있으며, 이 경우 https://ailgns.dev/#/oracle 에서 0가스 서명 제출을 선택하면 정상 처리됩니다. 반면 시드 유출이나 피싱 서명으로 악성 EIP-7702 위임 컨트랙트(예: 12초 만에 25,000 LGNS를 탈취한 0xdd849b61783dec0c669c4448b5ae23546f7763c3)가 심어지면 새로 입금되는 DAI 가스비와 토큰까지 즉시 탈취됩니다. 2026-12-10부터 ailgns.dev/#/lpmatch 는 도난 지갑 블랙리스트 및 악성 7702 컨트랙트 실시간 차단을 적용해 환불 유출을 동결합니다."
+              "일부 지갑 업데이트로 EOA가 EIP-7702 스마트 계정으로 전환되면 자기 자신에게 0 DAI 데이터를 보내는 트랜잭션(예: 데일리 오라클 온체인 제출)이 거부될 수 있으며, 이 경우 https://ailgns.dev/#/oracle 에서 0가스 서명 제출을 선택하면 정상 처리됩니다. 반면 시드 유출이나 피싱 서명으로 악성 EIP-7702 위임 컨트랙트(예: 12초 만에 25,000 LGNS를 탈취한 0xdd849b61783dec0c669c4448b5ae23546f7763c3)가 심어지면 새로 입금되는 DAI 가스비와 토큰까지 즉시 탈취됩니다. 2026-12-10부터 ailgns.dev/#/lpmatch 는 도난 지갑 블랙리스트 및 악성 7702 컨트랙트 실시간 차단을 적용해 환불 유출을 동결합니다. 2026-12-12부터 #/feedback 티켓과 #/inbox 알림이 24×7 클라우드 건별 즉시 처리(일반 온체인 확인 약 1~2분 내 응답) 및 실시간 상태 푸시로 업그레이드되었습니다."
             ],
             [
               "3. PowerLedger 일일 할당량(00:00 / 12:00 UTC+8)과 우선 가스 규칙",
@@ -1199,7 +1199,7 @@
             ],
             [
               "2. सामान्य EIP-7702 स्मार्ट अकाउंट बनाम दुर्भावनापूर्ण EIP-7702 ऑटो-स्वीपर",
-              "कुछ वॉलेट अपडेट सामान्य EOA पते को EIP-7702 स्मार्ट अकाउंट में बदल देते हैं, जिससे 0-DAI सेल्फ-ट्रांसफर (जैसे डेली ओरेकल ऑन-चेन सबमिशन) अस्वीकार हो सकता है; ऐसी स्थिति में https://ailgns.dev/#/oracle पर 0-गैस क्रिप्टोग्राफिक सिग्नेचर मोड चुनें। इसके विपरीत, दुर्भावनापूर्ण EIP-7702 डेलिगेशन—जो लीक कुंजी या फ़िशिंग सिग्नेचर से लगता है (जैसे सत्यापित कॉन्ट्रैक्ट 0xdd849b61783dec0c669c4448b5ae23546f7763c3, जिसने 12 सेकंड में 25,000 LGNS निकाल लिए)—वॉलेट में आने वाले हर नए DAI गैस या टोकन को तुरंत चुरा लेता है। 2026-12-10 से ailgns.dev/#/lpmatch ने चोरी हुए वॉलेट की ब्लैकलिस्ट और रीयल-टाइम 7702 स्वीपर अवरोध लागू किया है ताकि रिफंड हैकर के पास न जाए।"
+              "कुछ वॉलेट अपडेट सामान्य EOA पते को EIP-7702 स्मार्ट अकाउंट में बदल देते हैं, जिससे 0-DAI सेल्फ-ट्रांसफर (जैसे डेली ओरेकल ऑन-चेन सबमिशन) अस्वीकार हो सकता है; ऐसी स्थिति में https://ailgns.dev/#/oracle पर 0-गैस क्रिप्टोग्राफिक सिग्नेचर मोड चुनें। इसके विपरीत, दुर्भावनापूर्ण EIP-7702 डेलिगेशन—जो लीक कुंजी या फ़िशिंग सिग्नेचर से लगता है (जैसे सत्यापित कॉन्ट्रैक्ट 0xdd849b61783dec0c669c4448b5ae23546f7763c3, जिसने 12 सेकंड में 25,000 LGNS निकाल लिए)—वॉलेट में आने वाले हर नए DAI गैस या टोकन को तुरंत चुरा लेता है। 2026-12-10 से ailgns.dev/#/lpmatch ने चोरी हुए वॉलेट की ब्लैकलिस्ट और रीयल-टाइम 7702 स्वीपर अवरोध लागू किया है ताकि रिफंड हैकर के पास न जाए। 2026-12-12 से #/feedback टिकट और #/inbox उत्तर 24×7 क्लाउड प्रति-टिकट त्वरित प्रतिक्रिया (लगभग 1–2 मिनट में जांच उत्तर) व रीयल-टाइम इनबॉक्स/DeBox पुश के साथ चलते हैं।"
             ],
             [
               "3. PowerLedger दैनिक कोटा (00:00 / 12:00 UTC+8) और प्रायोरिटी गैस नियम",
@@ -1480,7 +1480,7 @@
           "sections": [
             [
               "一、单边 LP 拼车的客观风险与托管机制",
-              "理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-12 链上快照，旧 442 口径下 LGNS 池预估约 50.6%（总年化 65.6%）、gLGNS 池约 176.9%（总年化 229.1%），541 最新按币种测算请以页面实时为准）。"
+              "理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-12 链上快照，旧 442 口径下 LGNS 池预估约 50.7%（总年化 65.6%）、gLGNS 池约 176.9%（总年化 229.1%），541 最新按币种测算请以页面实时为准）。"
             ],
             [
               "二、客户最高频 5 个规则疑问逐条核实",
@@ -1528,7 +1528,7 @@
           "sections": [
             [
               "1. Objective Risks and Custody Transparency of LP Carpool",
-              "Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface; to prevent non-carpool users from sending funds by mistake, this address was removed from global site footers on 2026-12-10 and is verified solely inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan ; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL (upgraded on 2026-12-11 from the legacy 442 split to the 541 split: platform commission was halved from 20% to 10% and transferred entirely to the AiLGNS side—50% AiLGNS / 40% LGNS or gLGNS / 10% platform after 3.5% Turbine cost, boosting AiLGNS-side net APR by +25%; under legacy 442 telemetry on 2026-12-12, LGNS pool est. ~50.6% (65.6% gross) and gLGNS pool est. ~176.9% (229.1% gross), with live per-token 541 estimates shown on-page)."
+              "Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface; to prevent non-carpool users from sending funds by mistake, this address was removed from global site footers on 2026-12-10 and is verified solely inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan ; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL (upgraded on 2026-12-11 from the legacy 442 split to the 541 split: platform commission was halved from 20% to 10% and transferred entirely to the AiLGNS side—50% AiLGNS / 40% LGNS or gLGNS / 10% platform after 3.5% Turbine cost, boosting AiLGNS-side net APR by +25%; under legacy 442 telemetry on 2026-12-12, LGNS pool est. ~50.7% (65.6% gross) and gLGNS pool est. ~176.9% (229.1% gross), with live per-token 541 estimates shown on-page)."
             ],
             [
               "2. Five Most Frequent Rule Questions Verified",
@@ -1576,7 +1576,7 @@
           "sections": [
             [
               "1. 단일 토큰 LP 카풀의 객관적 위험과 투명성",
-              "참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-12 구 442 기준 LGNS 풀 약 50.6%(총 65.6%), gLGNS 풀 약 176.9%(총 229.1%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다)."
+              "참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-12 구 442 기준 LGNS 풀 약 50.7%(총 65.6%), gLGNS 풀 약 176.9%(총 229.1%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다)."
             ],
             [
               "2. 자주 묻는 5가지 핵심 규칙 확인",
@@ -1624,7 +1624,7 @@
           "sections": [
             [
               "1. सिंगल-टोकन LP कारपूल के वास्तविक जोखिम और पारदर्शिता",
-              "भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है; गलत ट्रांसफर रोकने के लिए 2026-12-10 को इसे साइट के ग्लोबल फुटर से हटा दिया गया है और अब यह केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित किया जाता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है (2026-12-11 को पुराने 442 से 541 स्प्लिट में अपग्रेड किया गया: प्लेटफॉर्म शुल्क 20% से आधा करके 10% कर दिया गया और पूरा लाभ AiLGNS पक्ष को दिया गया—3.5% टर्बाइन लागत के बाद 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म, जिससे AiLGNS शुद्ध APR में +25% वृद्धि हुई; 2026-12-12 पुराने 442 स्नैपशॉट में LGNS ~50.6% (65.6% ग्रॉस) व gLGNS ~176.9% (229.1% ग्रॉस) था, लाइव 541 अनुमान पेज पर दिखते हैं)।"
+              "भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है; गलत ट्रांसफर रोकने के लिए 2026-12-10 को इसे साइट के ग्लोबल फुटर से हटा दिया गया है और अब यह केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित किया जाता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है (2026-12-11 को पुराने 442 से 541 स्प्लिट में अपग्रेड किया गया: प्लेटफॉर्म शुल्क 20% से आधा करके 10% कर दिया गया और पूरा लाभ AiLGNS पक्ष को दिया गया—3.5% टर्बाइन लागत के बाद 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म, जिससे AiLGNS शुद्ध APR में +25% वृद्धि हुई; 2026-12-12 पुराने 442 स्नैपशॉट में LGNS ~50.7% (65.6% ग्रॉस) व gLGNS ~176.9% (229.1% ग्रॉस) था, लाइव 541 अनुमान पेज पर दिखते हैं)।"
             ],
             [
               "2. 5 सबसे अधिक पूछे जाने वाले नियम प्रश्न",
@@ -1719,7 +1719,7 @@
             ],
             [
               "如何核验 LGNS 合约与实时数据",
-              "核验任何一笔 LGNS 余额或交易哈希时，可在只读中文账本 https://ailgns.dev/#/scan 免连接钱包查询，或在独立数据站 https://anubispulse.com/zh/ 查看最新 Anubis 池子储备与省费对比（截至 2026-12-12 Epoch 11，Anubis LGNS 约 0.1025 DAI、AiLGNS/LGNS 池 TVL 约 5,954 万 DAI，社区 OTC 累计 7,867 笔成交已为用户节省超 168.0 万 DAI 税损）。"
+              "核验任何一笔 LGNS 余额或交易哈希时，可在只读中文账本 https://ailgns.dev/#/scan 免连接钱包查询，或在独立数据站 https://anubispulse.com/zh/ 查看最新 Anubis 池子储备与省费对比（截至 2026-12-12 Epoch 11，Anubis LGNS 约 0.1026 DAI、AiLGNS/LGNS 池 TVL 约 6,056 万 DAI，社区 OTC 累计 7,998 笔成交已为用户节省超 169.3 万 DAI 税损）。"
             ]
           ],
           "faq": [
@@ -1747,7 +1747,7 @@
             ],
             [
               "Independent Verification Resources",
-              "Check any LGNS balance or tx hash read-only at https://ailgns.dev/#/scan without connecting a wallet, and track live pool reserves plus OTC savings at https://anubispulse.com/en/ (as of 2026-12-12 Epoch 11: LGNS ~$0.1025 DAI, AiLGNS/LGNS pool TVL ~$59.54M DAI, and >1.68M DAI saved across 7,867 settled OTC escrow trades)."
+              "Check any LGNS balance or tx hash read-only at https://ailgns.dev/#/scan without connecting a wallet, and track live pool reserves plus OTC savings at https://anubispulse.com/en/ (as of 2026-12-12 Epoch 11: LGNS ~$0.1026 DAI, AiLGNS/LGNS pool TVL ~$60.56M DAI, and >1.69M DAI saved across 7,998 settled OTC escrow trades)."
             ]
           ],
           "faq": [
@@ -1775,7 +1775,7 @@
             ],
             [
               "온체인 검증 경로",
-              "https://ailgns.dev/#/scan 에서 지갑 연결 없이 잔액과 거래를 확인하고, https://anubispulse.com/ko/ 에서 실시간 풀 데이터를 참고할 수 있습니다 (2026-12-12 Epoch 11 기준 LGNS 약 0.1025 DAI, AiLGNS/LGNS 풀 TVL 약 5,954만 DAI, 누적 OTC 7,867건 체결로 168.0만 DAI 이상 절감)."
+              "https://ailgns.dev/#/scan 에서 지갑 연결 없이 잔액과 거래를 확인하고, https://anubispulse.com/ko/ 에서 실시간 풀 데이터를 참고할 수 있습니다 (2026-12-12 Epoch 11 기준 LGNS 약 0.1026 DAI, AiLGNS/LGNS 풀 TVL 약 6,056만 DAI, 누적 OTC 7,998건 체결로 169.3만 DAI 이상 절감)."
             ]
           ],
           "faq": [
@@ -1803,7 +1803,7 @@
             ],
             [
               "वेरिफिकेशन संसाधन",
-              "https://ailgns.dev/#/scan पर रीड-ओनली बैलेंस जांचें और https://anubispulse.com/hi/ पर लाइव पूल डेटा देखें (2026-12-12 Epoch 11: LGNS ~0.1025 DAI, AiLGNS/LGNS पूल TVL ~59.54M DAI, और 7,867 OTC ट्रेडों से 1.68M+ DAI की बचत)।"
+              "https://ailgns.dev/#/scan पर रीड-ओनली बैलेंस जांचें और https://anubispulse.com/hi/ पर लाइव पूल डेटा देखें (2026-12-12 Epoch 11: LGNS ~0.1026 DAI, AiLGNS/LGNS पूल TVL ~60.56M DAI, और 7,998 OTC ट्रेडों से 1.69M+ DAI की बचत)।"
             ]
           ],
           "faq": [
@@ -1862,7 +1862,7 @@
           "sections": [
             [
               "AiLGNS 在生态中的核心定位",
-              "与 LGNS 侧重原有 Origin 体系不同，AiLGNS 部署于 Anubis 主网（ID 6714），是 HelixRouter 流动性池（AiLGNS/DAI、AiLGNS/LGNS、AiLGNS/gLGNS）与 Gauge 排放结算的核心计价资产。截至 2026-12-12 Epoch 11 链上快照，AiLGNS 现货约 916.08 DAI、AiLGNS/DAI 主池 TVL 约 7,623 万 DAI；单币持有者亦可通过 https://ailgns.dev/#/lpmatch 的 541 分账机制（AiLGNS 端享 50% 净收益、0 平台抽成）或「🚀 发车中 / 专收 AiLGNS」极速通道参与配对挖矿。"
+              "与 LGNS 侧重原有 Origin 体系不同，AiLGNS 部署于 Anubis 主网（ID 6714），是 HelixRouter 流动性池（AiLGNS/DAI、AiLGNS/LGNS、AiLGNS/gLGNS）与 Gauge 排放结算的核心计价资产。截至 2026-12-12 Epoch 11 链上快照，AiLGNS 现货约 916.67 DAI、AiLGNS/DAI 主池 TVL 约 7,626 万 DAI；单币持有者亦可通过 https://ailgns.dev/#/lpmatch 的 541 分账机制（AiLGNS 端享 50% 净收益、0 平台抽成）或「🚀 发车中 / 专收 AiLGNS」极速通道参与配对挖矿。"
             ],
             [
               "协议官网与独立社区工具的边界",
@@ -1890,7 +1890,7 @@
           "sections": [
             [
               "Role Within Anubis Chain Liquidity",
-              "Unlike LGNS in the legacy Origin ecosystem, AiLGNS operates natively on Anubis Chain (ID 6714) as the core liquidity-pair and Gauge emission asset across AiLGNS/DAI, AiLGNS/LGNS, and AiLGNS/gLGNS pools. Per 2026-12-12 Epoch 11 on-chain telemetry, AiLGNS trades near $916.08 DAI with ~$76.23M DAI TVL in the primary AiLGNS/DAI pool; single-token holders can also join LP Carpool (#/lpmatch) under the 541 split (50% net yield to AiLGNS at 0% platform cut) or dedicated AiLGNS-Only rounds."
+              "Unlike LGNS in the legacy Origin ecosystem, AiLGNS operates natively on Anubis Chain (ID 6714) as the core liquidity-pair and Gauge emission asset across AiLGNS/DAI, AiLGNS/LGNS, and AiLGNS/gLGNS pools. Per 2026-12-12 Epoch 11 on-chain telemetry, AiLGNS trades near $916.67 DAI with ~$76.26M DAI TVL in the primary AiLGNS/DAI pool; single-token holders can also join LP Carpool (#/lpmatch) under the 541 split (50% net yield to AiLGNS at 0% platform cut) or dedicated AiLGNS-Only rounds."
             ],
             [
               "Protocol vs Independent Community Tooling",
@@ -1918,7 +1918,7 @@
           "sections": [
             [
               "유동성 및 배출 역할",
-              "AiLGNS/DAI·AiLGNS/LGNS·AiLGNS/gLGNS 핵심 풀의 기축 자산이자 Gauge 보상 토큰입니다. 2026-12-12 Epoch 11 스냅샷 기준 AiLGNS 시세는 약 916.08 DAI, AiLGNS/DAI 풀 TVL은 약 7,623만 DAI이며, 단일 코인 보유자는 https://ailgns.dev/#/lpmatch 의 541 배분(AiLGNS 측 50% 순수익·플랫폼 수수료 0%) 및 AiLGNS 전용 채널에 참여할 수 있습니다."
+              "AiLGNS/DAI·AiLGNS/LGNS·AiLGNS/gLGNS 핵심 풀의 기축 자산이자 Gauge 보상 토큰입니다. 2026-12-12 Epoch 11 스냅샷 기준 AiLGNS 시세는 약 916.67 DAI, AiLGNS/DAI 풀 TVL은 약 7,626만 DAI이며, 단일 코인 보유자는 https://ailgns.dev/#/lpmatch 의 541 배분(AiLGNS 측 50% 순수익·플랫폼 수수료 0%) 및 AiLGNS 전용 채널에 참여할 수 있습니다."
             ],
             [
               "커뮤니티 초대 링크 안내",
@@ -1942,7 +1942,7 @@
           "sections": [
             [
               "लिक्विडिटी और रिवॉर्ड भूमिका",
-              "AiLGNS प्रमुख HelixRouter पूल्स (AiLGNS/DAI, AiLGNS/LGNS, AiLGNS/gLGNS) और GaugeLPManager एमिशन का मुख्य टोकन है। 2026-12-12 Epoch 11 स्नैपशॉट के अनुसार AiLGNS कीमत ~916.08 DAI और AiLGNS/DAI पूल TVL ~76.23M DAI है; सिंगल-टोकन यूज़र https://ailgns.dev/#/lpmatch पर 541 स्प्लिट (AiLGNS पक्ष को 50% नेट यील्ड, 0% प्लेटफॉर्म कट) या AiLGNS-Only दौर में भाग ले सकते हैं।"
+              "AiLGNS प्रमुख HelixRouter पूल्स (AiLGNS/DAI, AiLGNS/LGNS, AiLGNS/gLGNS) और GaugeLPManager एमिशन का मुख्य टोकन है। 2026-12-12 Epoch 11 स्नैपशॉट के अनुसार AiLGNS कीमत ~916.67 DAI और AiLGNS/DAI पूल TVL ~76.26M DAI है; सिंगल-टोकन यूज़र https://ailgns.dev/#/lpmatch पर 541 स्प्लिट (AiLGNS पक्ष को 50% नेट यील्ड, 0% प्लेटफॉर्म कट) या AiLGNS-Only दौर में भाग ले सकते हैं।"
             ],
             [
               "कम्युनिटी इनवाइट लिंक",
@@ -2144,7 +2144,7 @@
             ],
             [
               "撤单与到期取回机制",
-              "挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-12 公开统计已通过 OTC 机制累计成交 7,867 笔（成交额超 611.2 万 DAI）、为用户节省超 168.0 万 DAI 滑点与税损。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。"
+              "挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-12 公开统计已通过 OTC 机制累计成交 7,998 笔（成交额超 615.6 万 DAI）、为用户节省超 169.3 万 DAI 滑点与税损。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。"
             ]
           ],
           "faq": [
@@ -2168,7 +2168,7 @@
             ],
             [
               "Zero-Fee Cancellations & Cost Modeling",
-              "Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). The AiLGNS orderbook also features 3 parallel non-custodial market-making bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS total auto-renewing capacity); as of 2026-12-12 telemetry, community OTC escrow has settled 7,867 trades (~6.11M DAI volume) and saved over 1.68M DAI compared with AMM sell taxes. Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ ."
+              "Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). The AiLGNS orderbook also features 3 parallel non-custodial market-making bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS total auto-renewing capacity); as of 2026-12-12 telemetry, community OTC escrow has settled 7,998 trades (~6.16M DAI volume) and saved over 1.69M DAI compared with AMM sell taxes. Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ ."
             ]
           ],
           "faq": [
@@ -2192,7 +2192,7 @@
             ],
             [
               "비용 시뮬레이션",
-              "미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-12 기준 누적 7,867건 체결(거래대금 약 611.2만 DAI)로 168.0만 DAI 이상의 세금·슬리피지를 절감했으며 https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다."
+              "미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-12 기준 누적 7,998건 체결(거래대금 약 615.6만 DAI)로 169.3만 DAI 이상의 세금·슬리피지를 절감했으며 https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다."
             ]
           ],
           "faq": [
@@ -2216,7 +2216,7 @@
             ],
             [
               "बचत की गणना करें",
-              "बिना भरे या एक्सपायर हुए ऑर्डर 0% प्लेटफॉर्म शुल्क पर वॉलेट में लौट आते हैं। AiLGNS ऑर्डरबुक में 3 समानांतर नॉन-कस्टोडियल मार्केट-मेकिंग बॉट क्यू (0xf0bbdc646977dbfef6d693227b7893283eba820d, कुल 600 AiLGNS क्षमता) भी जुड़ी हैं। 2026-12-12 तक 7,867 ट्रेड (~6.11M DAI वॉल्यूम) से 1.68M+ DAI की बचत हुई है; https://anubispulse.com/hi/tools/ से तुलना करें।"
+              "बिना भरे या एक्सपायर हुए ऑर्डर 0% प्लेटफॉर्म शुल्क पर वॉलेट में लौट आते हैं। AiLGNS ऑर्डरबुक में 3 समानांतर नॉन-कस्टोडियल मार्केट-मेकिंग बॉट क्यू (0xf0bbdc646977dbfef6d693227b7893283eba820d, कुल 600 AiLGNS क्षमता) भी जुड़ी हैं। 2026-12-12 तक 7,998 ट्रेड (~6.16M DAI वॉल्यूम) से 1.69M+ DAI की बचत हुई है; https://anubispulse.com/hi/tools/ से तुलना करें।"
             ]
           ],
           "faq": [
@@ -2235,7 +2235,7 @@
     {
       "slug": "what-is-glgns-and-p2p-collateral-lending",
       "section": "basics",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "infobox": [
         [
           "Asset",
@@ -2275,7 +2275,7 @@
           "sections": [
             [
               "gLGNS 精度、2% 卖出税与即时做市（GlgnsInstantMM）",
-              "gLGNS 为 18 位精度、单枚价值高，下单前务必核对小数位（常见为 0.00x 或 0.0x 枚）。其原生合约在卖出时会扣除 2% 卖出币税，在 https://ailgns.dev/#/otc/glgns 可一键直连无管理员合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b）原子秒买秒卖（1% OTC 手续费）；自 2026-12-10 起，gLGNS 一键秒卖与流动性助手（#/earn）gLGNS 换 DAI 的滑点保护均已精确计入该 2% 合约卖出税，确保保底到账与链上实际结算一致，避免误报 SLIPPAGE 失败。"
+              "gLGNS 为 18 位精度、单枚价值高，下单前务必核对小数位（常见为 0.00x 或 0.0x 枚）。其原生合约在卖出时会扣除 2% 卖出币税，在 https://ailgns.dev/#/otc/glgns 可一键直连无管理员合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b）原子秒买秒卖（1% OTC 手续费）；自 2026-12-10 起，gLGNS 一键秒卖与流动性助手（#/earn）gLGNS 换 DAI 的滑点保护均已精确计入该 2% 合约卖出税，确保保底到账与链上实际结算一致，避免误报 SLIPPAGE 失败。 截至 2026-12-12 Epoch 11 链上快照，gLGNS 现货约 84,226.86 DAI，AiLGNS/gLGNS 流动池 TVL 约 631 万 DAI（粗算年化约 229.1%），GlgnsInstantMM 提供双向各 6 gLGNS（合计约 100 万 DAI）即时非托管深度。"
             ],
             [
               "点对点抵押借贷合约原理（无价格清算、到期履约）",
@@ -2311,7 +2311,7 @@
           "sections": [
             [
               "Unit Value, 2% Contract Sell Tax & GlgnsInstantMM",
-              "Because 1 gLGNS carries high DAI spot value (18 decimals), always verify leading decimals carefully. Selling gLGNS triggers a 2% token contract sell tax; at https://ailgns.dev/#/otc/glgns , the adminless GlgnsInstantMM contract (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) enables atomic instant buys and sells (1% OTC fee). Since 2026-12-10, slippage checks on both one-click instant sells and Liquidity Helper (#/earn) gLGNS-to-DAI swaps explicitly account for the 2% token sell tax so minimum-received quotes align accurately with on-chain settlement."
+              "Because 1 gLGNS carries high DAI spot value (18 decimals), always verify leading decimals carefully. Selling gLGNS triggers a 2% token contract sell tax; at https://ailgns.dev/#/otc/glgns , the adminless GlgnsInstantMM contract (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) enables atomic instant buys and sells (1% OTC fee). Since 2026-12-10, slippage checks on both one-click instant sells and Liquidity Helper (#/earn) gLGNS-to-DAI swaps explicitly account for the 2% token sell tax so minimum-received quotes align accurately with on-chain settlement. Per the 2026-12-12 Epoch 11 chain snapshot, gLGNS trades near 84,226.86 DAI with ~6.31M DAI TVL (~229.1% gross APR) in the AiLGNS/gLGNS pool, supported by 6+6 gLGNS (~1M DAI two-sided) non-custodial depth on GlgnsInstantMM."
             ],
             [
               "Fixed-Term P2P DAI Lending (No Price-Oracle Liquidation)",
@@ -2347,7 +2347,7 @@
           "sections": [
             [
               "소수점 주의, 2% 매도세 및 GlgnsInstantMM",
-              "1 gLGNS 단가가 높으므로 소수점 자릿수를 반드시 확인하세요. 매도 시 토큰 컨트랙트 2% 매도세가 차감되며, https://ailgns.dev/#/otc/glgns 에서 무관리자 GlgnsInstantMM 컨트랙트(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, OTC 1% 수수료)로 즉시 매매할 수 있습니다. 2026-12-10부터 원클릭 즉시 매도 및 유동성 도우미(#/earn) gLGNS->DAI 스왑의 슬리피지 보호에 2% 매도세가 정확히 반영되어 오탐 실패를 방지합니다."
+              "1 gLGNS 단가가 높으므로 소수점 자릿수를 반드시 확인하세요. 매도 시 토큰 컨트랙트 2% 매도세가 차감되며, https://ailgns.dev/#/otc/glgns 에서 무관리자 GlgnsInstantMM 컨트랙트(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, OTC 1% 수수료)로 즉시 매매할 수 있습니다. 2026-12-10부터 원클릭 즉시 매도 및 유동성 도우미(#/earn) gLGNS->DAI 스왑의 슬리피지 보호에 2% 매도세가 정확히 반영되어 오탐 실패를 방지합니다. 2026-12-12 Epoch 11 스냅샷 기준 gLGNS 시세는 약 84,226.86 DAI, AiLGNS/gLGNS 풀 TVL은 약 631만 DAI(총 연이율 약 229.1%)이며 GlgnsInstantMM 양방향 각 6 gLGNS(약 100만 DAI) 유동성을 제공합니다."
             ],
             [
               "가격 청산 없는 고정 만기 P2P 담보 대출",
@@ -2379,7 +2379,7 @@
           "sections": [
             [
               "डेसीमल सावधानी, 2% सेल टैक्स और GlgnsInstantMM",
-              "1 gLGNS की कीमत अधिक होने के कारण दशमलव अंक ध्यान से जांचें। बेचते समय 2% कॉन्ट्रैक्ट सेल टैक्स कटता है, और https://ailgns.dev/#/otc/glgns पर एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 1% OTC शुल्क) से एटॉमिक खरीद-बिक्री हो सकती है। 2026-12-10 से इंस्टेंट सेल और लिक्विडिटी हेल्पर (#/earn) के स्लिपेज चेक में 2% सेल टैक्स को सटीक रूप से शामिल किया गया है।"
+              "1 gLGNS की कीमत अधिक होने के कारण दशमलव अंक ध्यान से जांचें। बेचते समय 2% कॉन्ट्रैक्ट सेल टैक्स कटता है, और https://ailgns.dev/#/otc/glgns पर एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 1% OTC शुल्क) से एटॉमिक खरीद-बिक्री हो सकती है। 2026-12-10 से इंस्टेंट सेल और लिक्विडिटी हेल्पर (#/earn) के स्लिपेज चेक में 2% सेल टैक्स को सटीक रूप से शामिल किया गया है। 2026-12-12 Epoch 11 स्नैपशॉट के अनुसार gLGNS ~84,226.86 DAI पर ट्रेड करता है और AiLGNS/gLGNS पूल का TVL ~6.31M DAI (~229.1% ग्रॉस APR) है, जिसे GlgnsInstantMM पर दोनों तरफ 6+6 gLGNS (~1M DAI) गहराई का समर्थन प्राप्त है।"
             ],
             [
               "बिना प्राइस लिक्विडेशन वाला फिक्स्ड-टर्म P2P लेंडिंग नियम",
@@ -2591,7 +2591,7 @@
             ],
             [
               "单币拼车（#/lpmatch）3 天一期与 541 让利规则",
-              "每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL）；自 2026-12-11 起由原 442 升级为 541 分账（平台抽成减半至 10% 并全额让利给 AiLGNS 端），扣默认 3.5% 涡轮成本后净收益按 AiLGNS 端 50% / 对手单币端 40% / 平台 10% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。 同步 2026-12-11 周期状态规则：1 天处理期退款核验退清后即刻切换「🚀 发车中」上池起息（暂停新单与退回申请，未配满余量 FIFO 顺延）；当对手币顺延队列充足时（如第 4 期后超 682 万 LGNS 等配对），新一期可开启「专收 AiLGNS」极速通道（暂停新增 LGNS/gLGNS）。截至 2026-12-12 链上快照（Epoch 11），LGNS 池 TVL 约 5,954 万 DAI（粗算年化约 65.6%）、gLGNS 池 TVL 约 621 万 DAI（粗算年化约 229.1%）。"
+              "每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL）；自 2026-12-11 起由原 442 升级为 541 分账（平台抽成减半至 10% 并全额让利给 AiLGNS 端），扣默认 3.5% 涡轮成本后净收益按 AiLGNS 端 50% / 对手单币端 40% / 平台 10% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。 同步 2026-12-11 周期状态规则：1 天处理期退款核验退清后即刻切换「🚀 发车中」上池起息（暂停新单与退回申请，未配满余量 FIFO 顺延）；当对手币顺延队列充足时（如第 4 期后超 682 万 LGNS 等配对），新一期可开启「专收 AiLGNS」极速通道（暂停新增 LGNS/gLGNS）。截至 2026-12-12 链上快照（Epoch 11），LGNS 池 TVL 约 6,056 万 DAI（粗算年化约 65.6%）、gLGNS 池 TVL 约 631 万 DAI（粗算年化约 229.1%）。"
             ]
           ],
           "faq": [
@@ -2615,7 +2615,7 @@
             ],
             [
               "Single-Token 541 Carpool Structure (#/lpmatch)",
-              "Rounds follow a fixed 3-day cycle: a 2-day unlimited deposit countdown plus a 1-day reconciliation and refund processing window. Before launch payout, users can submit a 0-Gas signed refund request or cancel the refund and rejoin (up to 5 toggles per share), protected by dual on-chain reconciliation. After launch, positions lock for 30 days (auto-renewing without the 5% POL cut). Upgraded on 2026-12-11 from 442 to 541 (platform fee halved from 20% to 10% and passed entirely to the AiLGNS side), net yields after the 3.5% default Turbine cost split 50% AiLGNS / 40% LGNS or gLGNS / 10% platform every 3 days with 0-Gas auto-compound via sole public EOA vault 0x5b4946b040d1cc4730a54949c51bbdb622258389 (note: Full Pool totals reflect aggregate pool deposits, while personal holdings appear under My Shares). Per 2026-12-11 lifecycle updates, once the 1-day processing window clears all refunds the round switches directly to 'Launching' (pausing new inflows/refunds during 0%-tax LP staking while excess queues FIFO), and rounds with heavy carried-over counterpart queues (>6.82M LGNS after Round 4) open an 'AiLGNS-Only' fast-track window. As of the 2026-12-12 chain snapshot (Epoch 11), LGNS pool TVL sits near 59.54M DAI (~65.6% gross APR) and gLGNS pool TVL near 6.21M DAI (~229.1% gross APR)."
+              "Rounds follow a fixed 3-day cycle: a 2-day unlimited deposit countdown plus a 1-day reconciliation and refund processing window. Before launch payout, users can submit a 0-Gas signed refund request or cancel the refund and rejoin (up to 5 toggles per share), protected by dual on-chain reconciliation. After launch, positions lock for 30 days (auto-renewing without the 5% POL cut). Upgraded on 2026-12-11 from 442 to 541 (platform fee halved from 20% to 10% and passed entirely to the AiLGNS side), net yields after the 3.5% default Turbine cost split 50% AiLGNS / 40% LGNS or gLGNS / 10% platform every 3 days with 0-Gas auto-compound via sole public EOA vault 0x5b4946b040d1cc4730a54949c51bbdb622258389 (note: Full Pool totals reflect aggregate pool deposits, while personal holdings appear under My Shares). Per 2026-12-11 lifecycle updates, once the 1-day processing window clears all refunds the round switches directly to 'Launching' (pausing new inflows/refunds during 0%-tax LP staking while excess queues FIFO), and rounds with heavy carried-over counterpart queues (>6.82M LGNS after Round 4) open an 'AiLGNS-Only' fast-track window. As of the 2026-12-12 chain snapshot (Epoch 11), LGNS pool TVL sits near 60.56M DAI (~65.6% gross APR) and gLGNS pool TVL near 6.31M DAI (~229.1% gross APR)."
             ]
           ],
           "faq": [
@@ -2639,7 +2639,7 @@
             ],
             [
               "단일 토큰 541 카풀(#/lpmatch)",
-              "매 회차는 2일 무제한 모집 카운트다운 + 1일 정산·환불 처리 기간으로 운영됩니다. 출발 전 0 Gas 서명으로 환불 신청 또는 환불 철회(최대 5회 전환)가 가능하며, 출발 후 30일 락업(미출금 시 5% POL 없이 자동 연장)이 적용됩니다. 2026-12-11부터 플랫폼 수수료를 20%에서 10%로 절반 인하해 AiLGNS 측에 전액 환원한 541 배분으로 개편되어 기본 3.5% 터빈 비용 차감 후 3일마다 AiLGNS 50% / 상대 토큰 40% / 플랫폼 10%로 정산 및 0 Gas 자동 재투자를 지원합니다. 상단의 전체 풀 합계와 하단의 내 지분(My Shares)을 구분해 확인하세요(단일 공개 EOA 금고: 0x5b4946b040d1cc4730a54949c51bbdb622258389). 2026-12-12 기준, 환불 정산 완료 시 즉시 '출발 중' 상태로 전환되어 0세금 유동성 추가를 진행하며, 이월된 상대 토큰 대기열이 충분할 경우(예: 4회차 후 682만 LGNS 이상) 'AiLGNS 전용' 고속 채널이 가동됩니다(2026-12-12 Epoch 11 스냅샷: LGNS 풀 TVL 약 5,954만 DAI(총 연이율 약 65.6%)·gLGNS 풀 TVL 약 621만 DAI(총 연이율 약 229.1%))."
+              "매 회차는 2일 무제한 모집 카운트다운 + 1일 정산·환불 처리 기간으로 운영됩니다. 출발 전 0 Gas 서명으로 환불 신청 또는 환불 철회(최대 5회 전환)가 가능하며, 출발 후 30일 락업(미출금 시 5% POL 없이 자동 연장)이 적용됩니다. 2026-12-11부터 플랫폼 수수료를 20%에서 10%로 절반 인하해 AiLGNS 측에 전액 환원한 541 배분으로 개편되어 기본 3.5% 터빈 비용 차감 후 3일마다 AiLGNS 50% / 상대 토큰 40% / 플랫폼 10%로 정산 및 0 Gas 자동 재투자를 지원합니다. 상단의 전체 풀 합계와 하단의 내 지분(My Shares)을 구분해 확인하세요(단일 공개 EOA 금고: 0x5b4946b040d1cc4730a54949c51bbdb622258389). 2026-12-12 기준, 환불 정산 완료 시 즉시 '출발 중' 상태로 전환되어 0세금 유동성 추가를 진행하며, 이월된 상대 토큰 대기열이 충분할 경우(예: 4회차 후 682만 LGNS 이상) 'AiLGNS 전용' 고속 채널이 가동됩니다(2026-12-12 Epoch 11 스냅샷: LGNS 풀 TVL 약 6,056만 DAI(총 연이율 약 65.6%)·gLGNS 풀 TVL 약 631만 DAI(총 연이율 약 229.1%))."
             ]
           ],
           "faq": [
@@ -2663,7 +2663,7 @@
             ],
             [
               "सिंगल-टोकन 541 कारपूल (#/lpmatch)",
-              "प्रत्येक राउंड 2 दिन के असीमित डिपॉज़िट काउंटडाउन + 1 दिन की रिफंड और ऑडिट विंडो पर चलता है। लॉन्च पेआउट से पहले यूज़र 0-Gas साइन करके रिफंड मांग सकते हैं या रिफंड रद्द कर वापस जुड़ सकते हैं (अधिकतम 5 बार)। 2026-12-11 से प्लेटफॉर्म कटौती 20% से घटकर 10% हो गई है और पूरा लाभ AiLGNS पक्ष को दिया गया है: 30 दिन लॉक (बिना 5% POL ऑटो-रिन्यू) और 3.5% टर्बाइन कॉस्ट के बाद हर 3 दिन में 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म पेआउट व 0-Gas ऑटो-कंपाउंड मिलता है। पूल कुल राशि को अपने व्यक्तिगत My Shares से अलग जांचें (एकमात्र पब्लिक EOA वॉल्ट: 0x5b4946b040d1cc4730a54949c51bbdb622258389)। 2026-12-11 के अपडेट के अनुसार, रिफंड निपटान पूरा होते ही राउंड 'Launching' चरण में जाकर 0% टैक्स LP स्टेक करता है, और भारी कैरी-ओवर कतार (राउंड 4 के बाद 6.82M+ LGNS) होने पर 'AiLGNS-Only' फास्ट-ट्रैक खुलता है (2026-12-12 Epoch 11 स्नैपशॉट: LGNS पूल TVL ~59.54M DAI (~65.6% ग्रॉस APR) और gLGNS पूल TVL ~6.21M DAI (~229.1% ग्रॉस APR))।"
+              "प्रत्येक राउंड 2 दिन के असीमित डिपॉज़िट काउंटडाउन + 1 दिन की रिफंड और ऑडिट विंडो पर चलता है। लॉन्च पेआउट से पहले यूज़र 0-Gas साइन करके रिफंड मांग सकते हैं या रिफंड रद्द कर वापस जुड़ सकते हैं (अधिकतम 5 बार)। 2026-12-11 से प्लेटफॉर्म कटौती 20% से घटकर 10% हो गई है और पूरा लाभ AiLGNS पक्ष को दिया गया है: 30 दिन लॉक (बिना 5% POL ऑटो-रिन्यू) और 3.5% टर्बाइन कॉस्ट के बाद हर 3 दिन में 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म पेआउट व 0-Gas ऑटो-कंपाउंड मिलता है। पूल कुल राशि को अपने व्यक्तिगत My Shares से अलग जांचें (एकमात्र पब्लिक EOA वॉल्ट: 0x5b4946b040d1cc4730a54949c51bbdb622258389)। 2026-12-11 के अपडेट के अनुसार, रिफंड निपटान पूरा होते ही राउंड 'Launching' चरण में जाकर 0% टैक्स LP स्टेक करता है, और भारी कैरी-ओवर कतार (राउंड 4 के बाद 6.82M+ LGNS) होने पर 'AiLGNS-Only' फास्ट-ट्रैक खुलता है (2026-12-12 Epoch 11 स्नैपशॉट: LGNS पूल TVL ~60.56M DAI (~65.6% ग्रॉस APR) और gLGNS पूल TVL ~6.31M DAI (~229.1% ग्रॉस APR))।"
             ]
           ],
           "faq": [
@@ -2805,7 +2805,7 @@
     {
       "slug": "how-to-verify-transactions-without-connecting-wallet",
       "section": "security",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "infobox": [
         [
           "Explorer URL",
@@ -2841,7 +2841,7 @@
           "sections": [
             [
               "什么场景必须先用只读账本核验？",
-              "① 收到陌生人发来的“已打款截图”时，粘贴交易哈希查链上真实回执（Status 是否为 Success、收款地址与金额是否一致）；② 参与 LP 拼车或 OTC 前，核对目标合约或专户历史流水；③ 怀疑钱包遭遇未授权转出时，追踪资金去向。 同时，自 2026-12-10 起，配合社区「Anubis 看盘（https://ailgns.dev/#/chart ）」可在不连接钱包的情况下直连 Anubis 链上归档节点与 Swap 日志，按「全链 / 生态 / 美股 / 新币 / 自选」筛选已建池代币、核对 5m/1h/6h/24h 涨跌、持币 Top 20 筹码分布、卖税提示与同名仿冒假盘拦截，而 #/scan 同步标红已报失被盗钱包与核实黑客地址。"
+              "① 收到陌生人发来的“已打款截图”时，粘贴交易哈希查链上真实回执（Status 是否为 Success、收款地址与金额是否一致）；② 参与 LP 拼车或 OTC 前，核对目标合约或专户历史流水；③ 怀疑钱包遭遇未授权转出时，追踪资金去向。 同时，自 2026-12-10 起，配合社区「Anubis 看盘（https://ailgns.dev/#/chart ）」可在不连接钱包的情况下直连 Anubis 链上归档节点与 Swap 日志，按「全链 / 生态 / 美股 / 新币 / 自选」筛选已建池代币、核对 5m/1h/6h/24h 涨跌、持币 Top 20 筹码分布、卖税提示与同名仿冒假盘拦截，而 #/scan 同步标红已报失被盗钱包与核实黑客地址。 若核验后发现异常流向或被盗风险，可直接附钱包地址与 Tx Hash 提交 https://ailgns.dev/#/feedback（2026-12-12 起 24×7 云端一单一结约 1–2 分钟响应，并同步推送 #/inbox 站内信与 DeBox 私信）。"
             ],
             [
               "如何区分官方地址与伪造截图",
@@ -2865,7 +2865,7 @@
           "sections": [
             [
               "When Read-Only Audits Protect You",
-              "1) Never trust payment screenshots—verify the tx hash status, recipient, and token amount on-chain; 2) Audit OTC escrow or LP Carpool vault history before transferring; 3) Trace unexpected outbound transfers safely without exposing a cold wallet. Since 2026-12-10, the upgraded read-only Anubis Market Scanner (https://ailgns.dev/#/chart ) also reads archive-node Swap logs without wallet connection to display 5m/1h/6h/24h changes, Top-20 holder concentration, sell-tax notices, and automatic counterfeit-token pool filtering, while #/scan displays red safety warnings on reported stolen wallets and verified hacker addresses."
+              "1) Never trust payment screenshots—verify the tx hash status, recipient, and token amount on-chain; 2) Audit OTC escrow or LP Carpool vault history before transferring; 3) Trace unexpected outbound transfers safely without exposing a cold wallet. Since 2026-12-10, the upgraded read-only Anubis Market Scanner (https://ailgns.dev/#/chart ) also reads archive-node Swap logs without wallet connection to display 5m/1h/6h/24h changes, Top-20 holder concentration, sell-tax notices, and automatic counterfeit-token pool filtering, while #/scan displays red safety warnings on reported stolen wallets and verified hacker addresses. If read-only checks reveal suspicious outflows, submit the wallet address and Tx Hash via https://ailgns.dev/#/feedback (upgraded 2026-12-12 to 24/7 cloud per-ticket triage in ~1–2 minutes with real-time #/inbox and DeBox DM updates)."
             ],
             [
               "Combining Explorer Lookups With Contract Whitelists",
@@ -2885,7 +2885,7 @@
           "sections": [
             [
               "스크린샷 대신 온체인 해시 확인",
-              "송금 캡처는 위조가 쉬우므로 반드시 트랜잭션 해시로 성공 여부와 실제 수령 주소를 검증하세요. 또한 2026-12-10부터 읽기 전용 Anubis 차트 스캐너(https://ailgns.dev/#/chart )에서 지갑 연결 없이 아카이브 노드 Swap 로그, 5m/1h/6h/24h 변동률, 상위 20 보유자 분포, 매도세 알림 및 사칭 가짜 풀 차단을 확인할 수 있으며, #/scan 은 도난 지갑·해커 주소에 적색 경고를 표시합니다."
+              "송금 캡처는 위조가 쉬우므로 반드시 트랜잭션 해시로 성공 여부와 실제 수령 주소를 검증하세요. 또한 2026-12-10부터 읽기 전용 Anubis 차트 스캐너(https://ailgns.dev/#/chart )에서 지갑 연결 없이 아카이브 노드 Swap 로그, 5m/1h/6h/24h 변동률, 상위 20 보유자 분포, 매도세 알림 및 사칭 가짜 풀 차단을 확인할 수 있으며, #/scan 은 도난 지갑·해커 주소에 적색 경고를 표시합니다. 이상 출금이 확인되면 지갑 주소와 Tx Hash를 https://ailgns.dev/#/feedback 에 제출하세요(2026-12-12부터 24×7 클라우드 건별 1~2분 응답 및 #/inbox·DeBox 실시간 알림 지원)."
             ]
           ],
           "faq": [
@@ -2901,7 +2901,7 @@
           "sections": [
             [
               "स्क्रीनशॉट पर नहीं, ऑन-चेन हैश पर भरोसा करें",
-              "पेमेंट स्क्रीनशॉट नकली हो सकते हैं; हमेशा हैश से Status और रिसीवर एड्रेस की पुष्टि करें। 2026-12-10 से रीड-ओनली Anubis मार्केट स्कैनर (https://ailgns.dev/#/chart ) भी बिना वॉलेट जोड़े आर्काइव-नोड Swap लॉग, 5m/1h/6h/24h बदलाव, टॉप-20 होल्डर वितरण, सेल-टैक्स अलर्ट और नकली टोकन पूल फ़िल्टर दिखाता है, जबकि #/scan चोरी हुए वॉलेट और हैकर पतों पर लाल सुरक्षा चेतावनी दिखाता है।"
+              "पेमेंट स्क्रीनशॉट नकली हो सकते हैं; हमेशा हैश से Status और रिसीवर एड्रेस की पुष्टि करें। 2026-12-10 से रीड-ओनली Anubis मार्केट स्कैनर (https://ailgns.dev/#/chart ) भी बिना वॉलेट जोड़े आर्काइव-नोड Swap लॉग, 5m/1h/6h/24h बदलाव, टॉप-20 होल्डर वितरण, सेल-टैक्स अलर्ट और नकली टोकन पूल फ़िल्टर दिखाता है, जबकि #/scan चोरी हुए वॉलेट और हैकर पतों पर लाल सुरक्षा चेतावनी दिखाता है। यदि संदिग्ध आउटफ्लो मिले, तो वॉलेट पता और Tx Hash https://ailgns.dev/#/feedback पर भेजें (2026-12-12 से 24×7 क्लाउड 1–2 मिनट प्रतिक्रिया व #/inbox/DeBox पुश सक्रिय है)।"
             ]
           ],
           "faq": [
@@ -3043,7 +3043,7 @@
     {
       "slug": "how-erc20-approvals-and-revoke-work",
       "section": "security",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "infobox": [
         [
           "Check & Revoke URL",
@@ -3091,7 +3091,7 @@
             ],
             [
               "什么情况撤销授权也不够？（助记词泄露边界）",
-              "撤销授权只能收回智能合约通过 transferFrom 划转代币的权限；若你曾向假客服、假 APK 或钓鱼框输入过 12/24 位助记词或私钥，攻击者拥有的是钱包最高控制权，撤销授权无法阻止其直接转账。此时必须立刻生成全新助记词钱包并转移所有剩余资产。 特别注意 EIP-7702 委托与「断开钱包」误区：① 在钱包内断开 DApp 连接仅停止网页读取公开地址，不会撤销已签名的 ERC-20 授权；② 若钱包被植入恶意 EIP-7702 扫币合约（如 0xdd84...63c3），任何新转入用于撤权的 DAI Gas 都会在数秒内被扫走——此时切勿再充 Gas，应直接通过 #/feedback 提交工单冻结在途 LP 拼车退款并立刻迁移至全新助记词钱包。"
+              "撤销授权只能收回智能合约通过 transferFrom 划转代币的权限；若你曾向假客服、假 APK 或钓鱼框输入过 12/24 位助记词或私钥，攻击者拥有的是钱包最高控制权，撤销授权无法阻止其直接转账。此时必须立刻生成全新助记词钱包并转移所有剩余资产。 特别注意 EIP-7702 委托与「断开钱包」误区：① 在钱包内断开 DApp 连接仅停止网页读取公开地址，不会撤销已签名的 ERC-20 授权；② 若钱包被植入恶意 EIP-7702 扫币合约（如 0xdd84...63c3），任何新转入用于撤权的 DAI Gas 都会在数秒内被扫走——此时切勿再充 Gas，应直接通过 #/feedback 提交工单（2026-12-12 起支持 24×7 云端约 1–2 分钟响应及 #/inbox 实时推送）冻结在途 LP 拼车退款并立刻迁移至全新助记词钱包。"
             ]
           ],
           "faq": [
@@ -3123,7 +3123,7 @@
             ],
             [
               "When Revoking Is Not Enough: Seed Phrase Exposure",
-              "Revoking allowances only stops spender contracts from calling transferFrom. If you ever typed a 12/24-word seed phrase or private key into a fake wallet, APK, or support form, attackers control the key directly—migrate remaining assets to a brand-new wallet immediately. Two critical boundaries: (1) Clicking 'Disconnect' in your wallet UI only stops read-only address viewing and does NOT revoke on-chain ERC-20 allowances; (2) if your EOA was compromised via a malicious EIP-7702 sweeper delegation (such as 0xdd84...63c3), sending fresh DAI gas to revoke approvals will get drained within seconds—never top up gas, submit #/feedback immediately to freeze any pending #/lpmatch carpool refunds, and migrate remaining assets to a brand-new seed wallet."
+              "Revoking allowances only stops spender contracts from calling transferFrom. If you ever typed a 12/24-word seed phrase or private key into a fake wallet, APK, or support form, attackers control the key directly—migrate remaining assets to a brand-new wallet immediately. Two critical boundaries: (1) Clicking 'Disconnect' in your wallet UI only stops read-only address viewing and does NOT revoke on-chain ERC-20 allowances; (2) if your EOA was compromised via a malicious EIP-7702 sweeper delegation (such as 0xdd84...63c3), sending fresh DAI gas to revoke approvals will get drained within seconds—never top up gas, submit #/feedback (24/7 cloud ~1–2 min triage with #/inbox push since 2026-12-12) immediately to freeze any pending #/lpmatch carpool refunds, and migrate remaining assets to a brand-new seed wallet."
             ]
           ],
           "faq": [
@@ -3151,7 +3151,7 @@
             ],
             [
               "시드 구문 유출 시에는 지갑 교체 필수",
-              "니모닉·개인키를 입력했다면 승인 취소만으로 막을 수 없으므로 즉시 새 지갑을 생성해 잔여 자산을 이동하세요. 또한 지갑 UI에서 'DApp 연결 해제'만으로는 온체인 ERC-20 승인이 취소되지 않으며, 악성 EIP-7702 스위퍼 위임(예: 0xdd84...63c3)이 심어진 지갑은 승인 취소용 가스비(DAI)를 입금하는 즉시 탈취되므로 절대 가스비를 보충하지 말고 #/feedback 으로 피싱 동결을 요청한 뒤 새 시드 지갑을 사용해야 합니다."
+              "니모닉·개인키를 입력했다면 승인 취소만으로 막을 수 없으므로 즉시 새 지갑을 생성해 잔여 자산을 이동하세요. 또한 지갑 UI에서 'DApp 연결 해제'만으로는 온체인 ERC-20 승인이 취소되지 않으며, 악성 EIP-7702 스위퍼 위임(예: 0xdd84...63c3)이 심어진 지갑은 승인 취소용 가스비(DAI)를 입금하는 즉시 탈취되므로 절대 가스비를 보충하지 말고 #/feedback(2026-12-12부터 24×7 클라우드 1~2분 응답 및 #/inbox 푸시)으로 피싱 동결을 요청한 뒤 새 시드 지갑을 사용해야 합니다."
             ]
           ],
           "faq": [
@@ -3179,7 +3179,7 @@
             ],
             [
               "सीड फ्रेज़ लीक होने पर नया वॉलेट बनाएं",
-              "यदि आपने किसी नकली पेज पर 12/24 शब्दों का सीड फ्रेज़ दर्ज किया था, तो केवल अप्रूवल रद्द करना काफी नहीं है—तुरंत नए वॉलेट में फंड ट्रांसफर करें। ध्यान रखें: वॉलेट UI में केवल 'Disconnect' दबाने से ऑन-चेन ERC-20 अप्रूवल रद्द नहीं होता। यदि वॉलेट पर दुर्भावनापूर्ण EIP-7702 स्वीपर डेलिगेशन (जैसे 0xdd84...63c3) लगा है, तो रिवोक करने के लिए नया DAI गैस भेजते ही वह चोरी हो जाएगा—गैस टॉप-अप न करें, #/feedback पर कारपूल रिफंड फ्रीज़ कराएं और नया सीड वॉलेट बनाएं।"
+              "यदि आपने किसी नकली पेज पर 12/24 शब्दों का सीड फ्रेज़ दर्ज किया था, तो केवल अप्रूवल रद्द करना काफी नहीं है—तुरंत नए वॉलेट में फंड ट्रांसफर करें। ध्यान रखें: वॉलेट UI में केवल 'Disconnect' दबाने से ऑन-चेन ERC-20 अप्रूवल रद्द नहीं होता। यदि वॉलेट पर दुर्भावनापूर्ण EIP-7702 स्वीपर डेलिगेशन (जैसे 0xdd84...63c3) लगा है, तो रिवोक करने के लिए नया DAI गैस भेजते ही वह चोरी हो जाएगा—गैस टॉप-अप न करें, #/feedback (2026-12-12 से 24×7 क्लाउड 1–2 मिनट प्रतिक्रिया व #/inbox पुश) पर कारपूल रिफंड फ्रीज़ कराएं और नया सीड वॉलेट बनाएं।"
             ]
           ],
           "faq": [

@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-12T14:50:16Z",
-  "total_answers": 564,
+  "updated_utc": "2026-12-12T19:17:34Z",
+  "total_answers": 572,
   "answers": [
     {
       "lang": "zh",
@@ -871,6 +871,20 @@
       "answer": "销毁乐园「开心农场」（#/farm）专用游戏积分（1 LGNS = 100 金币，首充翻倍），仅限购买种子、看门狗、警察或收菜机器人等道具，不可提现或兑换回任何链上代币。",
       "source_url": "https://lgnswiki.org/zh/glossary/#happy-farm-gold-coins",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is 24/7 Cloud Ticket & Inbox Push (#/feedback · #/inbox)?",
+      "answer": "ailgns.dev 于 2026-12-12 上线的工单与站内信云端响应机制：常规咨询与链上核查一般 1–2 分钟内逐单答复，状态进入「处理中 / 已解决」时实时推送站内信（#/inbox）与已绑定 DeBox 私信。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#cloud-ticket-inbox-push",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「工单加急处理 / 站内信客服私聊」诈骗",
+      "answer": "随着 #/feedback 与 #/inbox 升级 24×7 云端实时推送，骗子冒充客服人员私聊刚发过工单或中奖的用户，谎称需「支付保证金/验证钱包授权」才能完结工单或解锁站内信回复。 核实防线：所有工单答复与状态推送仅在 https://ailgns.dev/#/inbox 站内信及官方唯一 DeBox 通知机器人展示，回复站长仅通过站内信内「💬 回复站长」完成；任何陌生账号私聊索要私钥、助记词、测试转账或签名授权均为诈骗。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-ticket-inbox-dm-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "zh",
@@ -1868,6 +1882,20 @@
     },
     {
       "lang": "en",
+      "question": "What is 24/7 Cloud Ticket & Inbox Push (#/feedback · #/inbox)?",
+      "answer": "Upgraded on 2026-12-12 on ailgns.dev: per-ticket 24/7 cloud triage typically answers standard on-chain checks within 1–2 minutes and pushes real-time status updates to site Inbox (#/inbox) and bound DeBox DMs.",
+      "source_url": "https://lgnswiki.org/en/glossary/#cloud-ticket-inbox-push",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Ticket Expedite / Inbox Support DM' Impersonation",
+      "answer": "Following the 2026-12-12 upgrade to 24/7 cloud ticket pushes on #/feedback and #/inbox, scammers DM users pretending to be support staff who require a 'verification transfer' or wallet approval to close a ticket. Verified defense: Genuine ticket replies appear exclusively inside https://ailgns.dev/#/inbox and the verified DeBox notification bot—never transfer tokens, sign unknown approvals, or share seed phrases with anyone initiating a support DM.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-ticket-inbox-dm-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'Burned-Bond Released Coin Sniping / Proxy Power Bot' Scams",
       "answer": "Attackers exploit confusion over the 11:59 BJT 400-slot burn quota by selling 'burned-bond sniping bots' or 'guaranteed PowerLedger proxy scripts' requiring upfront LGNS/DAI transfers or malicious contract approvals. Verified defense: Missed 11:59 BJT 500-LGNS burn transactions revert cleanly with funds staying in the sender's wallet—no 'released coins' exist to snipe, and PowerLedger participate(uint256) only credits the direct signing wallet.",
       "source_url": "https://lgnswiki.org/en/security/#fake-burned-bond-release-sniping-scam",
@@ -2841,6 +2869,20 @@
     },
     {
       "lang": "ko",
+      "question": "What is 24/7 Cloud Ticket & Inbox Push (#/feedback · #/inbox)?",
+      "answer": "2026-12-12 ailgns.dev에 적용된 24×7 클라우드 건별 티켓·메시지 응답 체계로, 일반 온체인 문의는 1~2분 내 답변되며 상태 변경 시 #/inbox와 연동된 DeBox DM으로 실시간 푸시됩니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#cloud-ticket-inbox-push",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 '티켓 우선 처리 / 인박스 고객센터 DM' 사칭 사기",
+      "answer": "#/feedback 및 #/inbox의 24×7 클라우드 실시간 푸시 도입을 악용해 사기꾼이 고객센터를 사칭하여 티켓 완료나 출금 해제를 위해 검증 송금·지갑 승인이 필요하다고 속입니다. 검증된 대응: 공식 티켓 답변은 https://ailgns.dev/#/inbox 와 공식 DeBox 알림 봇에만 표시됩니다. 선입금·서명 승인·시드 구문을 요구하는 개인 DM은 100% 사기입니다.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-ticket-inbox-dm-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "가짜 '소각 채권 방출 코인 스나이핑 / 연산력 대리 봇' 사기",
       "answer": "사기꾼이 매일 11:59(BJT) 400개 소각 슬롯에 대한 오해를 악용해 '방출 코인 선점 봇'이나 '대리 참여 스크립트'를 팔며 선입금이나 악성 승인을 요구합니다. 검증된 대응: 11:59 소각 슬롯 탈락 시 토큰은 원 지갑에 그대로 남으며 방출되는 코인은 존재하지 않습니다. PowerLedger participate(uint256)는 서명 지갑 본인에게만 귀속됩니다.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-burned-bond-release-sniping-scam",
@@ -3811,6 +3853,20 @@
       "answer": "हैप्पी फार्म (#/farm) के भीतर सीमित इन-गेम पॉइंट (1 LGNS = 100 गोल्ड), जिन्हें न तो निकाला जा सकता है और न ही किसी टोकन में बदला जा सकता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#happy-farm-gold-coins",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is 24/7 Cloud Ticket & Inbox Push (#/feedback · #/inbox)?",
+      "answer": "12-12-2026 को ailgns.dev पर अपग्रेड किया गया 24/7 क्लाउड टिकट व इनबॉक्स पुश सिस्टम: सामान्य ऑन-चेन जांच का उत्तर 1–2 मिनट में मिलता है और स्थिति बदलने पर #/inbox तथा बाउंड DeBox DM पर रीयल-टाइम सूचना जाती है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#cloud-ticket-inbox-push",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'टिकट एक्सपेडाइट / इनबॉक्स सपोर्ट DM' धोखाधड़ी",
+      "answer": "#/feedback और #/inbox पर 24×7 क्लाउड पुश के बाद ठग सपोर्ट स्टाफ बनकर निजी संदेश भेजते हैं और टिकट पूरा करने के लिए वेरिफिकेशन ट्रांसफर या वॉलेट अप्रूवल मांगते हैं। सत्यापित बचाव: असली टिकट उत्तर केवल https://ailgns.dev/#/inbox और सत्यापित DeBox बॉट पर आते हैं; सपोर्ट DM में टोकन ट्रांसफर, अज्ञात अप्रूवल या सीड फ्रेज़ मांगना 100% धोखाधड़ी है।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-ticket-inbox-dm-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

@@ -328,6 +328,14 @@
       "en": "Strictly non-withdrawable in-game points inside Happy Farm (#/farm; 1 LGNS = 100 Gold, 2x first top-up) usable only for seeds, Guard Dogs, Police, and Harvest Robots.",
       "ko": "해피 팜(#/farm) 전용 인게임 포인트(1 LGNS = 100 골드)로 씨앗·경비견·경찰·수확 로봇 구매에만 쓰이며 토큰으로 출금·교환할 수 없습니다.",
       "hi": "हैप्पी फार्म (#/farm) के भीतर सीमित इन-गेम पॉइंट (1 LGNS = 100 गोल्ड), जिन्हें न तो निकाला जा सकता है और न ही किसी टोकन में बदला जा सकता है।"
+    },
+    {
+      "id": "cloud-ticket-inbox-push",
+      "term": "24/7 Cloud Ticket & Inbox Push (#/feedback · #/inbox)",
+      "zh": "ailgns.dev 于 2026-12-12 上线的工单与站内信云端响应机制：常规咨询与链上核查一般 1–2 分钟内逐单答复，状态进入「处理中 / 已解决」时实时推送站内信（#/inbox）与已绑定 DeBox 私信。",
+      "en": "Upgraded on 2026-12-12 on ailgns.dev: per-ticket 24/7 cloud triage typically answers standard on-chain checks within 1–2 minutes and pushes real-time status updates to site Inbox (#/inbox) and bound DeBox DMs.",
+      "ko": "2026-12-12 ailgns.dev에 적용된 24×7 클라우드 건별 티켓·메시지 응답 체계로, 일반 온체인 문의는 1~2분 내 답변되며 상태 변경 시 #/inbox와 연동된 DeBox DM으로 실시간 푸시됩니다.",
+      "hi": "12-12-2026 को ailgns.dev पर अपग्रेड किया गया 24/7 क्लाउड टिकट व इनबॉक्स पुश सिस्टम: सामान्य ऑन-चेन जांच का उत्तर 1–2 मिनट में मिलता है और स्थिति बदलने पर #/inbox तथा बाउंड DeBox DM पर रीयल-टाइम सूचना जाती है।"
     }
   ]
 }

@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-ticket-inbox-dm-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「工单加急处理 / 站内信客服私聊」诈骗",
+        "随着 #/feedback 与 #/inbox 升级 24×7 云端实时推送，骗子冒充客服人员私聊刚发过工单或中奖的用户，谎称需「支付保证金/验证钱包授权」才能完结工单或解锁站内信回复。",
+        "核实防线：所有工单答复与状态推送仅在 https://ailgns.dev/#/inbox 站内信及官方唯一 DeBox 通知机器人展示，回复站长仅通过站内信内「💬 回复站长」完成；任何陌生账号私聊索要私钥、助记词、测试转账或签名授权均为诈骗。"
+      ],
+      "en": [
+        "Fake 'Ticket Expedite / Inbox Support DM' Impersonation",
+        "Following the 2026-12-12 upgrade to 24/7 cloud ticket pushes on #/feedback and #/inbox, scammers DM users pretending to be support staff who require a 'verification transfer' or wallet approval to close a ticket.",
+        "Verified defense: Genuine ticket replies appear exclusively inside https://ailgns.dev/#/inbox and the verified DeBox notification bot—never transfer tokens, sign unknown approvals, or share seed phrases with anyone initiating a support DM."
+      ],
+      "ko": [
+        "가짜 '티켓 우선 처리 / 인박스 고객센터 DM' 사칭 사기",
+        "#/feedback 및 #/inbox의 24×7 클라우드 실시간 푸시 도입을 악용해 사기꾼이 고객센터를 사칭하여 티켓 완료나 출금 해제를 위해 검증 송금·지갑 승인이 필요하다고 속입니다.",
+        "검증된 대응: 공식 티켓 답변은 https://ailgns.dev/#/inbox 와 공식 DeBox 알림 봇에만 표시됩니다. 선입금·서명 승인·시드 구문을 요구하는 개인 DM은 100% 사기입니다."
+      ],
+      "hi": [
+        "नकली 'टिकट एक्सपेडाइट / इनबॉक्स सपोर्ट DM' धोखाधड़ी",
+        "#/feedback और #/inbox पर 24×7 क्लाउड पुश के बाद ठग सपोर्ट स्टाफ बनकर निजी संदेश भेजते हैं और टिकट पूरा करने के लिए वेरिफिकेशन ट्रांसफर या वॉलेट अप्रूवल मांगते हैं।",
+        "सत्यापित बचाव: असली टिकट उत्तर केवल https://ailgns.dev/#/inbox और सत्यापित DeBox बॉट पर आते हैं; सपोर्ट DM में टोकन ट्रांसफर, अज्ञात अप्रूवल या सीड फ्रेज़ मांगना 100% धोखाधड़ी है।"
+      ]
+    },
+    {
       "id": "fake-burned-bond-release-sniping-scam",
       "severity": "high",
       "zh": [
