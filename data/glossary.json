@@ -52,10 +52,10 @@
     {
       "id": "otc-escrow",
       "term": "Non-Custodial OTC Escrow",
-      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-11 累计 7,802 笔成交、省费超 167.4 万 DAI）。",
-      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >1.674M DAI saved across 7,802 trades as of 2026-12-11).",
-      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-11 기준 7,802건 체결·167.4만 DAI 이상 절감).",
-      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-11 तक 7,802 ट्रेड में 1.674M+ DAI की बचत।"
+      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-12 累计 7,867 笔成交、省费超 168.0 万 DAI）。",
+      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >1.68M DAI saved across 7,867 trades as of 2026-12-12).",
+      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-12 기준 7,867건 체결·168.0만 DAI 이상 절감).",
+      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-12 तक 7,867 ट्रेड में 1.68M+ DAI की बचत।"
     },
     {
       "id": "lp-carpool-442",
@@ -272,6 +272,22 @@
       "en": "Scoped allowance pattern used by Anubis Chain DEX aggregator swaps via Permit2 (0x6efe5f61af18fde03d0058f98d4f2bea060748a4): caps approval strictly to the exact single-trade input amount with a hard 1,800-second (30-minute) expiry instead of permanent unlimited ERC-20 allowances.",
       "ko": "Anubis 체인 스왑 애그리게이터가 사용하는 제한적 승인 방식(Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4): 영구 무제한 승인 대신 단일 거래 수량과 1,800초(30분) 만료 시간을 강제해 장기 잔액 노출 위험을 줄입니다.",
       "hi": "Anubis चेन DEX एग्रीगेटर द्वारा उपयोग की जाने वाली सीमित अप्रूवल प्रणाली (Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4): स्थायी अनलिमिटेड अप्रूवल के बजाय केवल एक ट्रेड की सटीक राशि और 1,800 सेकंड (30 मिनट) की एक्सपायरी तय करती है।"
+    },
+    {
+      "id": "helix-router-and-lfeo",
+      "term": "HelixRouter (0% Tax) & LFEO Rebate",
+      "zh": "AWAKE HELIX 官方加/拆流动性路由合约（0x0527935979d10685b8571fa02a8dedbd6f3024e3），通过 ailgns.dev/#/earn 直连可 0% 税合成或无损拆回两种原币；右螺旋撤押 >=500 DAI 且留存 >=25 DAI 时触发 LFEO 合约（0xa4e362201f74a9ea4f227b941026ce6c9397c196）推广返还。",
+      "en": "Official AWAKE HELIX LP router (0x0527935979d10685b8571fa02a8dedbd6f3024e3) callable via ailgns.dev/#/earn to add or unsplit LP at 0% tax; right-spiral Gauge exits >=500 DAI with >=25 DAI retained accrue referrer rebates in LFEO (0xa4e362201f74a9ea4f227b941026ce6c9397c196).",
+      "ko": "공식 AWAKE HELIX 유동성 라우터(0x0527935979d10685b8571fa02a8dedbd6f3024e3, ailgns.dev/#/earn 직결)로 0% 세금 LP 합성·해제를 처리하며, 우측 나선 500 DAI 이상 출금·25 DAI 이상 유보 시 LFEO(0xa4e3...c196) 리베이트가 적립됩니다.",
+      "hi": "आधिकारिक AWAKE HELIX LP राउटर (0x0527935979d10685b8571fa02a8dedbd6f3024e3) जो ailgns.dev/#/earn से 0% टैक्स पर LP जोड़ता/तोड़ता है; >=500 DAI व >=25 DAI निकासी पर LFEO (0xa4e3...c196) रिबेट मिलता है।"
+    },
+    {
+      "id": "mining-yield-calculator",
+      "term": "Left vs Right Spiral 6-Strategy Calculator",
+      "zh": "ailgns.dev/#/member 会员区内置的多方案数学推演器，对比左螺旋（递减释放）、右螺旋 LP（固定日产出）与跨产品复投共 6 套方案最长 1,825 天净实得并支持 VIP 一键导出 CSV；实时参数看板另见 anubispulse.com。",
+      "en": "Multi-strategy simulator inside ailgns.dev/#/member modeling Left-Spiral (declining release), Right-Spiral LP (fixed daily yield), and cross-product compounding across 6 scenarios up to 1,825 days with VIP CSV export; live telemetry calculators also run on anubispulse.com.",
+      "ko": "ailgns.dev/#/member 내장 6종 수익 시뮬레이터로 좌측 나선(체감 방출), 우측 나선 LP(고정 산출), 교차 재투자를 최대 1,825일까지 비교하며 VIP CSV 내보내기를 지원합니다(실시간 계산기는 anubispulse.com 참고).",
+      "hi": "ailgns.dev/#/member में 6-रणनीति कैलकुलेटर जो लेफ्ट-स्पाइरल, राइट-स्पाइरल LP और क्रॉस-कम्पाउंडिंग की 1,825 दिनों तक तुलना करता है तथा VIP CSV एक्सपोर्ट देता है; लाइव कैलकुलेटर anubispulse.com पर भी उपलब्ध हैं।"
     }
   ]
 }

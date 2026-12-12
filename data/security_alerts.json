@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-reward-claim-expedite-dm",
+      "severity": "high",
+      "zh": [
+        "假冒「发奖活动 / 空投 / 周榜人工代审收费」私聊骗局",
+        "骗子紧盯在 DeBox 社群询问免费空投（#/airdrop）、签到分红（#/bonus）、周榜奖金（#/weekly）或每日预言家（#/oracle）审核进度的用户，私聊自称管理员可「付费秒过 >20 DAI 大额审核」或「免除主域名与 3 人进群要求」，索要 DAI 手续费或诱导点击假审核链接。",
+        "核实事实：四大领奖通道已于 2026-12-11 集中收编至 https://ailgns.dev「☰ 更多 → 发奖活动」；设好 .ailgns 主域名并填完 DeBox 二群昵称后，<=20 DAI 自动秒通过，大额仅走系统风控与站长免费人工复核，任何要求私下转费、代领或索要助记词的私聊均为诈骗。"
+      ],
+      "en": [
+        "Fake 'Reward Claim / Airdrop / Weekly Review Expedite Fee' DM Scams",
+        "Impersonators monitor users asking about #/airdrop, #/bonus, #/weekly, or #/oracle review queues in chats, DMing offers to 'bypass the .ailgns primary domain / 3-friend rule' or 'fast-track >20 DAI approvals' for an upfront DAI fee or phishing signature.",
+        "Verified defense: All four claim channels live under '☰ More → Reward Claims' at https://ailgns.dev . Once your .ailgns primary name and DeBox Group 2 nicknames are submitted, claims <=20 DAI auto-approve instantly and larger claims undergo free automated or admin review—never pay a review fee or click DM claim links."
+      ],
+      "ko": [
+        "가짜 '보상 이벤트·에어드랍·주간 랭킹 유료 빠른 심사' DM 사기",
+        "사칭 계정이 #/airdrop, #/bonus, #/weekly, #/oracle 심사 문의를 올린 사용자에게 DM으로 접근해 '.ailgns 도메인·3인 초대 면제' 또는 '20 DAI 초과 고액 즉시 통과'를 빌미로 DAI 수수료나 피싱 링크 서명을 요구합니다.",
+        "검증된 대응: 4대 보상 채널은 https://ailgns.dev '☰ 더보기 → 보상 이벤트'에 통합되어 있으며, .ailgns 대표 도메인 및 DeBox 2방 닉네임 제출 시 20 DAI 이하는 즉시 자동 승인되고 고액은 무료 심사만 진행됩니다. DM 수수료 요구는 100% 사기입니다."
+      ],
+      "hi": [
+        "फर्जी 'रिवॉर्ड क्लेम / एयरड्रॉप तेज़ स्वीकृति शुल्क' DM धोखाधड़ी",
+        "ठग चैट में #/airdrop, #/bonus, #/weekly या #/oracle रिव्यू के बारे में पूछने वाले उपयोगकर्ताओं को DM करके '.ailgns डोमेन / 3-दोस्त नियम हटाने' या '>20 DAI क्लेम तुरंत पास करने' के नाम पर DAI शुल्क या फ़िशिंग लिंक मांगते हैं।",
+        "सत्यापित बचाव: चारों क्लेम चैनल https://ailgns.dev पर '☰ More → Reward Claims' में हैं। .ailgns प्राइमरी नाम और DeBox ग्रुप 2 निकनेम सबमिट करने पर <=20 DAI स्वतः स्वीकृत होते हैं और बड़े क्लेम की समीक्षा पूरी तरह मुफ्त होती है—DM में कोई शुल्क न दें।"
+      ]
+    },
+    {
       "id": "fake-same-ticker-rwa-clone-pool",
       "severity": "high",
       "zh": [

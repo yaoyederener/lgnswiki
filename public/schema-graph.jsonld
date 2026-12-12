@@ -73,7 +73,7 @@
           "@type": "DefinedTerm",
           "termCode": "otc-escrow",
           "name": "Non-Custodial OTC Escrow",
-          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >1.674M DAI saved across 7,802 trades as of 2026-12-11).",
+          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >1.68M DAI saved across 7,867 trades as of 2026-12-12).",
           "url": "https://lgnswiki.org/en/glossary/#otc-escrow"
         },
         {
@@ -264,6 +264,20 @@
           "name": "Permit2 30-Minute Scoped Approval",
           "description": "Scoped allowance pattern used by Anubis Chain DEX aggregator swaps via Permit2 (0x6efe5f61af18fde03d0058f98d4f2bea060748a4): caps approval strictly to the exact single-trade input amount with a hard 1,800-second (30-minute) expiry instead of permanent unlimited ERC-20 allowances.",
           "url": "https://lgnswiki.org/en/glossary/#permit2-scoped-approval"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "helix-router-and-lfeo",
+          "name": "HelixRouter (0% Tax) & LFEO Rebate",
+          "description": "Official AWAKE HELIX LP router (0x0527935979d10685b8571fa02a8dedbd6f3024e3) callable via ailgns.dev/#/earn to add or unsplit LP at 0% tax; right-spiral Gauge exits >=500 DAI with >=25 DAI retained accrue referrer rebates in LFEO (0xa4e362201f74a9ea4f227b941026ce6c9397c196).",
+          "url": "https://lgnswiki.org/en/glossary/#helix-router-and-lfeo"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "mining-yield-calculator",
+          "name": "Left vs Right Spiral 6-Strategy Calculator",
+          "description": "Multi-strategy simulator inside ailgns.dev/#/member modeling Left-Spiral (declining release), Right-Spiral LP (fixed daily yield), and cross-product compounding across 6 scenarios up to 1,825 days with VIP CSV export; live telemetry calculators also run on anubispulse.com.",
+          "url": "https://lgnswiki.org/en/glossary/#mining-yield-calculator"
         }
       ]
     }

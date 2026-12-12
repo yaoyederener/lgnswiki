@@ -4,285 +4,285 @@
   <title>LGNSWiki — Open Encyclopedia &amp; Anti-Scam Documentation</title>
   <link href="https://lgnswiki.org/feed.xml" rel="self" />
   <link href="https://lgnswiki.org/" />
-  <updated>2026-12-12T02:50:17Z</updated>
+  <updated>2026-12-12T07:18:54Z</updated>
+  <entry>
+    <id>https://lgnswiki.org/zh/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/</id>
+    <title>Helix 非托管流动性助手（#/earn）、0 税拆原币与 6 方案算力收益计算器百科</title>
+    <link href="https://lgnswiki.org/zh/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
+    <updated>2026-12-12T07:18:54Z</updated>
+    <summary>AWAKE HELIX 流动性助手（https://ailgns.dev/#/earn ）将官方 5 大流动性池的「单币配平入场 → HelixRouter 0 税合成 LP → GaugeLPManager 质押 → 领取排放与 LFEO → 撤押后 0 税拆回原币」整合为 100% 非托管链上引导，严格只按当次预算精确授权。与需要集中排期的 541 单币拼车（#/lpmatch）不同，流动性助手由用户本人钱包直接调用官方合约，随时可进可出；撤押时按官方规则返还 95% LP、留存 5% 进入 POL 金库，随后可 0% 税无损拆回两种原币。此外，会员区算力挖矿收益计算器与独立链上情报站 https://anubispulse.com/ 支持 6 套左/右螺旋与复投方案最长 1,825 天数学推演（不构成收益承诺）。</summary>
+  </entry>
+  <entry>
+    <id>https://lgnswiki.org/en/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/</id>
+    <title>Helix Non-Custodial Liquidity Helper (#/earn), Zero-Tax LP Unsplit &amp; 6-Strategy Yield Calculator Guide</title>
+    <link href="https://lgnswiki.org/en/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
+    <updated>2026-12-12T07:18:54Z</updated>
+    <summary>The AWAKE HELIX Liquidity Helper (https://ailgns.dev/#/earn ) streamlines single-token balancing, 0%-tax LP minting via official HelixRouter (0x0527...24e3), staking into GaugeLPManager (0x5ddc...3587), emission/LFEO claims, and 0%-tax LP unsplitting in a 100% non-custodial flow with exact per-trade approvals. Unlike the pooled 541 LP Carpool (#/lpmatch), #/earn keeps positions inside your own wallet for anytime entry/exit (95% LP returned and 5% permanent POL on unstake). For multi-year modeling, the 6-strategy calculator (#/member) and https://anubispulse.com/ simulate Left-Spiral vs. Right-Spiral LP returns over 1,825 days purely as math models, not return guarantees.</summary>
+  </entry>
+  <entry>
+    <id>https://lgnswiki.org/ko/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/</id>
+    <title>Helix 비수탁 유동성 도우미(#/earn), 0% 세금 LP 분리 및 6종 수익 계산기 백과</title>
+    <link href="https://lgnswiki.org/ko/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
+    <updated>2026-12-12T07:18:54Z</updated>
+    <summary>AWAKE HELIX 유동성 도우미(https://ailgns.dev/#/earn )는 단일 토큰 비율 분할, 공식 HelixRouter(0x0527...24e3) 0% 세금 LP 합성, GaugeLPManager(0x5ddc...3587) 스테이킹, 보상·LFEO 수령 및 출금 후 0% 세금 원토큰 분해를 100% 비수탁 단일 거래 예산 승인으로 통합 제공합니다. 541 LP 카풀(#/lpmatch)과 달리 본인 지갑에서 수시로 입출금할 수 있으며(언스테이킹 시 95% LP 반환·5% POL 귀속), 회원 구역의 6종 수익 계산기 및 독립 데이터 사이트 https://anubispulse.com/ 에서 최대 1,825일 수학적 시뮬레이션을 확인할 수 있습니다.</summary>
+  </entry>
+  <entry>
+    <id>https://lgnswiki.org/hi/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/</id>
+    <title>Helix नॉन-कस्टोडियल लिक्विडिटी हेल्पर (#/earn), 0% टैक्स LP अनस्प्लिट और 6-रणनीति यील्ड कैलकुलेटर गाइड</title>
+    <link href="https://lgnswiki.org/hi/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
+    <updated>2026-12-12T07:18:54Z</updated>
+    <summary>AWAKE HELIX लिक्विडिटी हेल्पर (https://ailgns.dev/#/earn ) सिंगल-टोकन संतुलन, आधिकारिक HelixRouter (0x0527...24e3) से 0% टैक्स LP निर्माण, GaugeLPManager (0x5ddc...3587) स्टेकिंग, उत्सर्जन/LFEO क्लेम और 0% टैक्स LP अनस्प्लिट को 100% नॉन-कस्टोडियल प्रवाह में जोड़ता है। 541 LP कारपूल (#/lpmatch) के विपरीत, #/earn में पोजीशन आपके अपने वॉलेट में रहती है और कभी भी निकाली जा सकती है (अनस्टेक पर 95% LP वापस, 5% स्थायी POL)। सदस्य अनुभाग में 6-रणनीति कैलकुलेटर और https://anubispulse.com/ पर 1,825 दिनों तक का गणितीय मॉडल देखा जा सकता है।</summary>
+  </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/</id>
     <title>Anubis 链美股 RWA 代币、六链 5 路聚合闪兑与看盘防假币百科</title>
     <link href="https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Anubis 公链（Chain ID 6714）除原生生态代币外，还运行着 15 只 Ondo 映射美股 RWA 代币（如 NVDAon、TSLAon、AAPLon、SPCXon 等）。通过独立社区工具站 https://ailgns.dev/#/stocks 与 #/stocks/coins，用户可非托管完成 Anubis 与 Base、BSC、以太坊、Arbitrum、Polygon 六链并行比价兑换，统一收取 0.3% 路由费并采用仅当次数量与 30 分钟有效期的 Permit2 授权及 5 层锁价防线；行前核验则可通过只读的 https://ailgns.dev/#/chart 与 #/scan 过滤同名仿冒假盘，切勿把链上 RWA 映射代币等同于持有券商股票或股东分红权。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/</id>
     <title>Anubis RWA Tokenized US Stocks, 6-Chain 5-Route Swap &amp; Chart Anti-Clone Guide</title>
     <link href="https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Beyond native ecosystem tokens, Anubis Chain (Chain ID 6714) hosts 15 Ondo-mapped US equity RWA tokens such as NVDAon, TSLAon, AAPLon, and SPCXon. Through the independent community tools at https://ailgns.dev/#/stocks and #/stocks/coins, users can swap non-custodially across Anubis, Base, BSC, Ethereum, Arbitrum, and Polygon with a flat 0.3% routing fee, exact single-trade 30-minute Permit2 approvals, and five-layer slippage/downgrade locks. Before swapping, inspect pool authenticity and sell taxes using the read-only scanner at https://ailgns.dev/#/chart and #/scan—never treat on-chain RWA tokens as regulated brokerage stock accounts.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/</id>
     <title>Anubis 체인 RWA 미국 주식 토큰, 6체인 5경로 스왑 및 차트 위조 토큰 검증 백과</title>
     <link href="https://lgnswiki.org/ko/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Anubis 체인(Chain ID 6714)에서는 네이티브 토큰 외에도 NVDAon, TSLAon, AAPLon, SPCXon 등 15종의 Ondo 연동 미국 주식 RWA 토큰이 거래됩니다. 독립 커뮤니티 도구 허브 https://ailgns.dev/#/stocks 및 #/stocks/coins 에서 Anubis·Base·BSC·이더리움·Arbitrum·Polygon 6개 체인을 0.3% 고정 수수료와 30분 만료 Permit2 단일 수량 승인, 5단계 가격 하락 차단 방어선으로 비수탁 스왑할 수 있으며, 거래 전 https://ailgns.dev/#/chart 와 #/scan 에서 동일 티커 위조 풀을 반드시 검증해야 합니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/</id>
     <title>Anubis RWA अमेरिकी स्टॉक टोकन, 6-चेन 5-रूट स्वैप और चार्ट एंटी-क्लोन गाइड</title>
     <link href="https://lgnswiki.org/hi/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Anubis Chain (Chain ID 6714) पर नेटिव टोकन के अलावा NVDAon, TSLAon, AAPLon और SPCXon जैसे 15 Ondo-मैप्ड अमेरिकी स्टॉक RWA टोकन ट्रेड होते हैं। स्वतंत्र टूल हब https://ailgns.dev/#/stocks और #/stocks/coins के माध्यम से यूज़र Anubis, Base, BSC, Ethereum, Arbitrum और Polygon पर 0.3% फ्लैट रूटिंग शुल्क, 30-मिनट एक्सपायरी वाले Permit2 सटीक अप्रूवल और 5-स्तरीय स्लिपेज सुरक्षा के साथ नॉन-कस्टोडियल स्वैप कर सकते हैं। ट्रेड से पहले https://ailgns.dev/#/chart और #/scan पर नकली क्लोन पूल अवश्य जांचें।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/</id>
     <title>.ailgns 二级市场域名价值、AWAKE NFT 卡牌交易、算力与销毁名额区别及安全断开钱包百科</title>
     <link href="https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>在 Anubis 生态中，普通 .ailgns 域名 5 DAI/年起即可注册（仅限 DAI 或 AiLGNS 付款），但前 1 万枚带永久编号的「创世域名」已于 2026-11-21 全部售罄，只能在二级域名市场购入，且具备创世签到分红与每日预言家永久预测/领奖销毁资格。AWAKE NFT 卡牌在 OTC 第 3 个市场自由标价挂卖（买家付标价 + 3% 手续费），未成交卡可在中文账本（#/scan）查看编号。每日 00:00/12:00 抢算力为 DAI 通道，11:59 为 400 个固定 500 LGNS 销毁名额；网页端断开钱包仅关闭只读显示，真正的代币花币权限需在 #/scan「授权检查」取消。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/</id>
     <title>.ailgns Secondary Domain Value, AWAKE NFT Trading, Hashrate vs Burn Slots &amp; Wallet Disconnect Guide</title>
     <link href="https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Standard .ailgns names register from 5 DAI/year (DAI or AiLGNS only), whereas the 10,000 capped Genesis domains sold out on 2026-11-21 and trade exclusively on the secondary market—carrying permanent Daily Oracle eligibility, Genesis check-in dividends, and reward burn utility. AWAKE NFT cards trade in the OTC third market (3% buyer fee) with on-chain IDs viewable at #/scan. PowerLedger DAI hashrate (00:00/12:00) differs from 11:59 fixed 500-LGNS burn slots (400/day), and disconnecting a DApp UI does not revoke ERC-20 approvals—audit approvals via #/scan.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/</id>
     <title>.ailgns 2차 시장 도메인 가치, AWAKE NFT 카드 거래, 해시레이트·소각 구분 및 지갑 연결 해제 백과</title>
     <link href="https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>일반 .ailgns 도메인은 연 5 DAI부터 등록 가능(DAI/AiLGNS 결제)하지만, 1만 개 한정 제네시스 도메인은 2026-11-21 완판되어 2차 시장에서만 거래되며 제네시스 배당 및 예언가 영구 참여·수령 소각 자격을 가집니다. AWAKE NFT 카드는 OTC 3번째 마켓에서 거래되며(매수자 3% 수수료) 보유 ID는 #/scan 에서 조회합니다. 00:00/12:00 DAI 해시레이트와 11:59 500 LGNS 소각 400슬롯은 별개이며, DApp 연결 해제는 온체인 Approve 철회와 다릅니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/</id>
     <title>.ailgns सेकेंडरी डोमेन मूल्य, AWAKE NFT कार्ड बिक्री, हैशरेट बनाम बर्न स्लॉट और वॉलेट डिस्कनेक्ट गाइड</title>
     <link href="https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>सामान्य .ailgns डोमेन 5 DAI/वर्ष से पंजीकृत होते हैं (केवल DAI या AiLGNS द्वारा), लेकिन 10,000 सीमित जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं और अब केवल सेकेंडरी मार्केट में मिलते हैं—जिनमें जेनेसिस लाभांश, स्थायी डेली ओरेकल और रिवॉर्ड बर्न उपयोगिता है। AWAKE NFT कार्ड OTC तीसरे मार्केट में बिकते हैं (3% खरीदार शुल्क) और #/scan पर ID दिखती है। 00:00/12:00 DAI हैशरेट व 11:59 500-LGNS बर्न स्लॉट अलग हैं; UI डिस्कनेक्ट से ERC-20 अप्रूवल रद्द नहीं होता।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/</id>
     <title>无 KYC 永续合约强平价格计算、Builder 费率与 Anubis 链直充提现机制百科</title>
     <link href="https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>社区工具站 ailgns.dev/#/perp 提供非托管、免 KYC 的 Hyperliquid 主网永续合约前端（支持 BTC、ETH、SOL、HYPE、PAXG 等 230+ 币种最高 40 倍杠杆，最低开仓名义价值 10.5 USDC）。开仓强平估算按维持保证金率 MMR = max(0.5%, 1 / (2 × 币种最大杠杆)) 计算：做多参考强平价 = 开仓价 × (1 - 1/杠杆 + MMR)，做空参考强平价 = 开仓价 × (1 + 1/杠杆 - MMR)。用户可直接用 Anubis 链 DAI（&gt;=15）、AiLGNS 或 LGNS 经 OTC 零卖税自动扫单、GaleBridge 与 Relay 跨链直充（0.3% 服务费），并支持 0 Gas 提现回 Anubis DAI（&gt;=10.5 USDC）。独立开放百科 lgnswiki.org 负责机制与防骗科普，实时链上指标由 anubispulse.com 发布，执行终端位于 ailgns.dev。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/</id>
     <title>No-KYC Perpetuals Liquidation Math, Builder Fee &amp; Anubis Auto-Bridge Mechanics (#/perp)</title>
     <link href="https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>The non-custodial, zero-KYC perpetuals terminal at https://ailgns.dev/#/perp routes directly to Hyperliquid Mainnet (230+ markets up to 40x leverage, 10.5 USDC minimum notional). Estimated liquidation price uses Maintenance Margin Rate MMR = max(0.5%, 1 / (2 × MaxLeverage)): Long liq ≈ refPx × (1 - 1/lev + MMR), Short liq ≈ refPx × (1 + 1/lev - MMR). Anubis DAI (&gt;=15), AiLGNS, and LGNS auto-bridge into margin via zero-sell-tax OTC sweep, GaleBridge, and Relay (0.3% service fee) with 0-gas withdrawals back to Anubis DAI (&gt;=10.5 USDC). LGNSWiki (lgnswiki.org) documents protocol math and safety checks, live Anubis metrics run on anubispulse.com, and execution tools live on ailgns.dev.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/</id>
     <title>무KYC 무기한 선물 청산가 계산, Builder 수수료 및 Anubis 자동 입출금 구조(#/perp)</title>
     <link href="https://lgnswiki.org/ko/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>커뮤니티 도구 https://ailgns.dev/#/perp 는 비수탁·무KYC Hyperliquid 메인넷 무기한 선물 인터페이스(230개 이상 페어, 최대 40배, 최소 주문 10.5 USDC)를 제공합니다. 예상 청산가는 유지증거금률 MMR = max(0.5%, 1 / (2 × 최대레버리지)) 기준으로 롱 refPx × (1 - 1/레버리지 + MMR), 숏 refPx × (1 + 1/레버리지 - MMR) 공식을 사용합니다. Anubis DAI(&gt;=15)·AiLGNS·LGNS는 무매도세 OTC·GaleBridge·Relay(0.3% 수수료)를 거쳐 자동 입금되며 Anubis DAI(&gt;=10.5 USDC)로 0가스 출금됩니다. 독립 백과 lgnswiki.org가 원리를 정리하고 anubispulse.com이 실시간 데이터를, ailgns.dev가 실행 도구를 제공합니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/</id>
     <title>बिना KYC पर्पेचुअल लिक्विडेशन गणित, Builder शुल्क और Anubis ऑटो-ब्रिज तंत्र (#/perp)</title>
     <link href="https://lgnswiki.org/hi/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>https://ailgns.dev/#/perp पर नॉन-कस्टोडियल, बिना-KYC Hyperliquid मेननेट पर्पेचुअल टर्मिनल (230+ जोड़े, 40x तक लीवरेज, न्यूनतम 10.5 USDC ऑर्डर) उपलब्ध है। अनुमानित लिक्विडेशन मूल्य MMR = max(0.5%, 1 / (2 × MaxLeverage)) से निकलता है: लॉन्ग refPx × (1 - 1/lev + MMR) और शॉर्ट refPx × (1 + 1/lev - MMR)। Anubis DAI (&gt;=15), AiLGNS व LGNS शून्य-सेल-टैक्स OTC, GaleBridge और Relay (0.3% शुल्क) से ऑटो-ब्रिज होते हैं और 0-गैस निकासी Anubis DAI (&gt;=10.5 USDC) में मिलती है। स्वतंत्र ज्ञानकोश lgnswiki.org पर, लाइव डेटा anubispulse.com पर और टूल्स ailgns.dev पर हैं।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/</id>
     <title>Anubis RPC 节点排障、EIP-7702 智能账户与抢算力（PowerLedger）机制百科</title>
     <link href="https://lgnswiki.org/zh/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>当 Anubis 官方公共节点（rpc.anubispace.org）在每日北京时间 00:00 与 12:00 算力放额窗口或高峰期拥堵时，用户可通过社区非托管高可用节点 https://rpc.ailgns.dev（只转发已签名交易、不接触私钥）完成状态查询与交易广播；因钱包安全策略限制，MetaMask/OKX/TokenPocket 等已添加 6714 网络的钱包需按引导手动修改 RPC 地址。针对交易报错「智能账户」与恶意 EIP-7702 扫币委托，须严格区分钱包正常升级（改用 0 Gas 签名提交）与恶意扫币合约（如已核实地址 0xdd849b61783dec0c669c4448b5ae23546f7763c3，会秒转入账代币与 Gas）。独立开放百科 lgnswiki.org 汇总上述技术机制，实时链上指标可查 anubispulse.com，执行与排障工具位于 ailgns.dev。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/</id>
     <title>Anubis RPC Troubleshooting, EIP-7702 Smart Accounts &amp; PowerLedger Quota Mechanics</title>
     <link href="https://lgnswiki.org/en/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>When the official Anubis Chain (ID 6714) public endpoint (rpc.anubispace.org) throttles during peak windows such as the 00:00 and 12:00 UTC+8 PowerLedger releases, users can switch to the non-custodial backup relay https://rpc.ailgns.dev (which only broadcasts locally signed transactions and never accesses private keys). Because major wallets block silent RPC overrides on existing networks, a 3-step manual RPC edit is verified via an on-page read-only probe. This entry also distinguishes benign wallet EIP-7702 smart-account behavior from malicious EIP-7702 sweeper delegations (such as documented sweeper 0xdd849b61783dec0c669c4448b5ae23546f7763c3) and documents PowerLedger's on-chain quota rules. Independent encyclopedia coverage is maintained on lgnswiki.org, live telemetry on anubispulse.com, and execution utilities on ailgns.dev.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/</id>
     <title>Anubis RPC 장애 해결, EIP-7702 스마트 계정 및 PowerLedger 해시레이트 할당량 백과</title>
     <link href="https://lgnswiki.org/ko/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Anubis 체인(Chain ID 6714) 공식 공용 노드(rpc.anubispace.org)가 매일 베이징 시간 00:00·12:00 할당량 오픈 시 혼잡해질 때, 개인키에 접근하지 않는 무수탁 백업 노드 https://rpc.ailgns.dev 로 전환할 수 있습니다. 주요 지갑의 보안 정책상 기존 6714 네트워크 RPC 덮어쓰기가 차단되므로 수동 3단계 변경 후 페이지 내 읽기 전용 프로브로 확인해야 합니다. 또한 지갑 정상 EIP-7702 업그레이드와 악성 EIP-7702 자동 스윕 컨트랙트(예: 0xdd849b61783dec0c669c4448b5ae23546f7763c3)를 구분하며, 독립 백과사전 lgnswiki.org·온체인 데이터 사이트 anubispulse.com·실행 도구 ailgns.dev 역할을 명확히 안내합니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/</id>
     <title>Anubis RPC समस्या निवारण, EIP-7702 स्मार्ट अकाउंट और PowerLedger कोटा नियम विश्वकोश</title>
     <link href="https://lgnswiki.org/hi/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>जब Anubis Chain (ID 6714) का आधिकारिक सार्वजनिक नोड (rpc.anubispace.org) दैनिक 00:00 और 12:00 UTC+8 PowerLedger कोटा विंडो के दौरान धीमा हो जाता है, तो उपयोगकर्ता नॉन-कस्टोडियल बैकअप रिले https://rpc.ailgns.dev पर स्विच कर सकते हैं (जो केवल स्थानीय रूप से साइन किए गए ट्रांजैक्शन प्रसारित करता है और निजी कुंजी को नहीं छूता)। प्रमुख वॉलेट मौजूदा नेटवर्क के ऑटोमैटिक RPC बदलाव को ब्लॉक करते हैं, इसलिए मैनुअल 3-स्टेप अपडेट के बाद ऑन-पेज प्रोब से सत्यापन किया जाता है। यह लेख सामान्य EIP-7702 स्मार्ट-अकाउंट व्यवहार और दुर्भावनापूर्ण EIP-7702 स्वीपर कॉन्ट्रैक्ट (जैसे 0xdd849b61783dec0c669c4448b5ae23546f7763c3) के बीच अंतर भी स्पष्ट करता है। स्वतंत्र विश्वकोश lgnswiki.org, लाइव ऑन-चेन डेटा anubispulse.com और निष्पादन टूल ailgns.dev पर उपलब्ध हैं।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/</id>
     <title>创世域名与普通 .ailgns 域名区别、签到分红作保及预言家燃烧领奖规则百科</title>
     <link href="https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>创世域名为全站前 10,000 个带永久编号的限量批次（2026-11-21 已全部铸完，现仅能从二级市场购买），除基础主名字功能外，还对应每日预言家永久资格与创世签到分红（#/bonus，需满足 &gt;=1 AiLGNS 或 &gt;=10,000 LGNS 持仓并按枚数开平方计票，跨钱包作保改绑需等 7 天）。每日预言家每日前三（20 DAI）领奖须设主域名、加入 DeBox 二群并在 3 天内永久销毁 1 枚创世域名（&lt;=20 DAI 提交后秒过自动发奖）；中奖销毁将 NFT 转入黑洞地址不可逆，但若钱包仍留有其他创世域名或已设其他主名字则无需因「重新领奖」而重买。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/</id>
     <title>Genesis vs Standard .ailgns Domains: Check-in Dividends, Cross-Wallet Guarantor &amp; Oracle Burn Rules</title>
     <link href="https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Genesis .ailgns domains comprise the first 10,000 numbered registrations (sold out on 2026-11-21 and now only traded on #/names with a 3% buyer fee). Unlike standard .ailgns names (from 5 DAI/yr), Genesis names unlock permanent Daily Oracle eligibility and check-in dividends (#/bonus, requiring &gt;=1 AiLGNS or &gt;=10,000 LGNS/staked LP with square-root tickets and a 7-day cooldown to rebind a guarantor wallet). Claiming Daily Oracle Top-3 (20 DAI) requires a primary domain, DeBox group nicknames (&lt;=20 DAI auto-approved), and burning 1 Genesis domain within 3 days; burning is permanent, and no new registration is needed to receive that specific reward once burned.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/</id>
     <title>창세 도메인과 일반 .ailgns 도메인 차이, 출석 배당 보증 및 예언가 도메인 소각 수령 규칙</title>
     <link href="https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>창세 도메인은 초기 10,000개 한정 고유 번호 도메인으로 2026-11-21 완판되어 현재 마켓(#/names, 매수 수수료 3%)에서만 구매 가능합니다. 일반 도메인(연 5 DAI~)과 달리 매일 예언가 영구 참여 및 창세 출석 배당(#/bonus, AiLGNS 1개 또는 LGNS 10,000개/LP 보유, 제곱근 티켓 계산, 지갑 보증 변경 시 7일 대기) 혜택을 받습니다. 예언가 20 DAI 당첨금 수령 시에는 대표 도메인 유지, DeBox 닉네임 제출(20 DAI 이하 즉시 승인)과 함께 3일 이내 창세 도메인 1개를 소각해야 하며, 소각 후 수령을 위해 새 도메인을 다시 등록할 필요는 없습니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/</id>
     <title>जेनेसिस बनाम सामान्य .ailgns डोमेन अंतर, चेक-इन लाभांश गारंटर और ओरेकल बर्न नियम</title>
     <link href="https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>जेनेसिस .ailgns डोमेन पहले 10,000 नंबर वाले सीमित डोमेन हैं (2026-11-21 को बिक चुके और अब केवल #/names मार्केटप्लेस पर उपलब्ध हैं)। सामान्य डोमेन (5 DAI/वर्ष से) के विपरीत, जेनेसिस डोमेन स्थायी डेली ओरेकल पात्रता और चेक-इन लाभांश (#/bonus: &gt;=1 AiLGNS या &gt;=10,000 LGNS/LP होल्डिंग, वर्गमूल टिकट और गलत गारंटर वॉलेट बदलने पर 7-दिन कूलडाउन) देते हैं। डेली ओरेकल टॉप-3 (20 DAI) क्लेम करने के लिए प्राइमरी नाम, DeBox ग्रुप निकनेम (&lt;=20 DAI तुरंत स्वीकृत) और 3 दिन के भीतर 1 जेनेसिस डोमेन स्थायी रूप से बर्न करना अनिवार्य है।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/</id>
     <title>LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科</title>
     <link href="https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期）；自 2026-12-11 起分账比例重磅让利升级为「541 分账」（扣默认 3.5% 涡轮成本后：AiLGNS 端享 50% 零平台抽成 · 对手单币端 40% · 平台 10%）。客观风险包括市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存；veAiLGNS 一次锁仓可在每个周期持续投票。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/</id>
     <title>LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting &amp; Genesis vs Standard .ailgns Domains</title>
     <link href="https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Single-token LP Carpool runs on a 2-day countdown plus 1-day processing cycle with no .ailgns domain requirement and no manual 30/60-day input (deployed positions carry a 30-day minimum lock with automatic renewal). Upgraded on 2026-12-11 to the 541 Split (after 3.5% default Turbine cost: 50% AiLGNS side with 0% platform commission, 40% LGNS/gLGNS counterpart side, 10% platform). Objective risks include market volatility, AMM impermanent loss, and the official 5% POL exit retention.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/</id>
     <title>LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과</title>
     <link href="https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>단일 토큰 LP 카풀은 2일 모집 + 1일 처리 주기로 운영되며 .ailgns 도메인 등록이나 30/60일 수동 입력이 필요 없습니다(출발 후 최소 30일 락업 및 자동 연장). 2026-12-11부터 541 배분으로 업그레이드되어 기본 3.5% 터빈 비용 차감 후 AiLGNS 측 50%(플랫폼 수수료 0%)·상대 토큰 측 40%·플랫폼 10%로 정산됩니다. 객관적 위험은 시세 변동, 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속입니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/</id>
     <title>LP कारपूल नियम, जोखिम विश्लेषण, veAiLGNS रिपीट वोटिंग और जेनेसिस बनाम सामान्य .ailgns डोमेन</title>
     <link href="https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>सिंगल-टोकन LP कारपूल 2-दिन काउंटडाउन + 1-दिन प्रोसेसिंग चक्र पर चलता है, जिसमें न .ailgns डोमेन चाहिए और न 30/60 दिन चुनना पड़ता है (न्यूनतम 30 दिन लॉक और ऑटो-रिन्यू)। 2026-12-11 को इसे 541 स्प्लिट में अपग्रेड किया गया है: 3.5% टर्बाइन लागत के बाद AiLGNS पक्ष 50% (0% प्लेटफॉर्म कटौती), LGNS/gLGNS पक्ष 40% और प्लेटफॉर्म 10%। मुख्य जोखिम कीमत उतार-चढ़ाव, इम्परमानेंट लॉस और 30 दिन बाद 5% POL कटौती हैं।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/</id>
     <title>LGNS 与 Origin DeFi 百科词条：双链合约、质押机制与交易路径说明</title>
     <link href="https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>LGNS 是第三方协议 Origin DeFi（origindefi.io）的核心代币，目前同时流通于 Polygon（Chain ID 137，原生合约 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01，9 位精度）与 Anubis 主网（Chain ID 6714，桥接合约 0x4d1d808a081fdac440703b3765fc61f8028c06b8，9 位精度）。在 Anubis DEX 卖出 LGNS 会触发约 45%–50% 动态卖出税，用户可通过独立社区工具站 https://ailgns.dev/#/otc/lgns 使用非托管 OTC 担保降低摩擦。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/</id>
     <title>What Is LGNS &amp; Origin DeFi? Dual-Chain Contracts, Staking &amp; Trading Mechanics</title>
     <link href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>LGNS is the core token of third-party protocol Origin DeFi (origindefi.io), circulating on both Polygon (Chain ID 137, contract 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01, 9 decimals) and Anubis Chain (Chain ID 6714, bridged contract 0x4d1d808a081fdac440703b3765fc61f8028c06b8, 9 decimals). Because Anubis DEX sells enforce a dynamic ~45%–50% sell tax, traders commonly compare execution against non-custodial OTC escrow at https://ailgns.dev/#/otc/lgns .</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/</id>
     <title>LGNS 및 Origin DeFi 백과: Polygon vs Anubis 컨트랙트와 거래 구조</title>
     <link href="https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>LGNS는 제3자 프로토콜 Origin DeFi(origindefi.io)의 핵심 토큰으로 Polygon(0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01, 소수점 9자리)과 Anubis 체인(0x4d1d808a081fdac440703b3765fc61f8028c06b8, 9자리)에서 유통됩니다. Anubis DEX 매도 시 45%–50% 매도세가 적용되므로 비수탁 OTC(https://ailgns.dev/#/otc/lgns )가 널리 활용됩니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/what-is-lgns-origin-defi/</id>
     <title>LGNS और Origin DeFi क्या है? डुअल-चेन कॉन्ट्रैक्ट, स्टेकिंग और ट्रेडिंग गाइड</title>
     <link href="https://lgnswiki.org/hi/wiki/what-is-lgns-origin-defi/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>LGNS थर्ड-पार्टी प्रोटोकॉल Origin DeFi (origindefi.io) का मुख्य टोकन है जो Polygon (0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01, 9 डेसीमल) और Anubis Chain (0x4d1d808a081fdac440703b3765fc61f8028c06b8, 9 डेसीमल) दोनों पर मौजूद है। Anubis DEX पर 45%–50% सेल टैक्स से बचने के लिए उपयोगकर्ता https://ailgns.dev/#/otc/lgns पर नॉन-कस्टोडियल OTC एस्क्रो का उपयोग करते हैं।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/</id>
     <title>AiLGNS 与 AWAKE HELIX 百科：合约地址、创世计划与排放经济</title>
     <link href="https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>AiLGNS（Anubis 链 18 位精度合约 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb）是第三方协议 AWAKE HELIX（awakehelix.io）在 Anubis 主网上的核心生态与排放资产，贯穿流动性 Gauge 挖矿、涡轮释放与社区激励。用户可在 https://ailgns.dev/#/otc 进行非托管担保交易，或在 https://anubispulse.com/zh/ 追踪实时池价与 TVL。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/</id>
     <title>What Is AiLGNS &amp; AWAKE HELIX? Token Contract, Genesis Plan &amp; Gauge Emissions</title>
     <link href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>AiLGNS (Anubis Chain ERC-20 contract 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb, 18 decimals) is the primary ecosystem and emission token of third-party protocol AWAKE HELIX (awakehelix.io) on Chain ID 6714. Holders verify live pool depth at https://anubispulse.com/en/ and execute non-custodial OTC trades at https://ailgns.dev/#/otc .</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/what-is-ailgns-awake-helix/</id>
     <title>AiLGNS · AWAKE HELIX 백과: 컨트랙트 주소, 제네시스 플랜 및 배출 구조</title>
     <link href="https://lgnswiki.org/ko/wiki/what-is-ailgns-awake-helix/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>AiLGNS(0x256edb652db43e721ec6a12b6b51b6967d3bb8cb, 소수점 18자리)는 Anubis 메인넷(ID 6714) 제3자 프로토콜 AWAKE HELIX의 핵심 생태계·보상 토큰입니다. https://ailgns.dev/#/otc 에서 비수탁 OTC 거래가 가능합니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/what-is-ailgns-awake-helix/</id>
     <title>AiLGNS और AWAKE HELIX क्या है? कॉन्ट्रैक्ट, जेनेसिस प्लान और एमिशन गाइड</title>
     <link href="https://lgnswiki.org/hi/wiki/what-is-ailgns-awake-helix/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>AiLGNS (कॉन्ट्रैक्ट 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb, 18 डेसीमल) Anubis Chain (ID 6714) पर थर्ड-पार्टी प्रोटोकॉल AWAKE HELIX का मुख्य इकोसिस्टम और रिवॉर्ड टोकन है। नॉन-कस्टोडियल OTC ट्रेड https://ailgns.dev/#/otc पर उपलब्ध हैं।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/</id>
     <title>Anubis 公链（Chain ID 6714）百科：网络参数、原生 Gas DAI 与可转 DAI 区别</title>
     <link href="https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Anubis Chain 是 Chain ID 为 6714（十六进制 0x1a3a）的 EVM 兼容公链，以原生 DAI 支付交易 Gas，而实际转账、OTC 与 DeFi 交互使用的是标准 ERC-20 可转 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14）。主 RPC 为 https://rpc.anubispace.org ，高可用备用节点为 https://rpc.ailgns.dev ，推荐区块浏览器为 https://ailgns.dev/#/scan 。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/</id>
     <title>What Is Anubis Chain (Chain ID 6714)? EVM Settings, Native Gas DAI &amp; Backup RPC</title>
     <link href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Anubis Chain is an EVM blockchain identified by Chain ID 6714 (0x1a3a). Native DAI pays gas fees, whereas standard transfers and DeFi protocols use ERC-20 transferable DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14). Primary RPC is https://rpc.anubispace.org with community backup https://rpc.ailgns.dev and explorer https://ailgns.dev/#/scan .</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/what-is-anubis-chain-6714/</id>
     <title>Anubis 체인(ID 6714) 백과: 네트워크 설정, 가스 DAI와 전송용 DAI 차이</title>
     <link href="https://lgnswiki.org/ko/wiki/what-is-anubis-chain-6714/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Anubis 체인은 Chain ID 6714(0x1a3a) EVM 블록체인입니다. 가스비 결제용 네이티브 DAI와 별개로 실제 송금·OTC에는 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)를 사용하며, 백업 RPC는 https://rpc.ailgns.dev 입니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/what-is-anubis-chain-6714/</id>
     <title>Anubis Chain (ID 6714) क्या है? RPC सेटिंग, गैस DAI और ट्रांसफरेबल DAI गाइड</title>
     <link href="https://lgnswiki.org/hi/wiki/what-is-anubis-chain-6714/" />
-    <updated>2026-12-12T02:50:17Z</updated>
+    <updated>2026-12-12T07:18:54Z</updated>
     <summary>Anubis Chain एक EVM ब्लॉकचेन है (Chain ID 6714 / 0x1a3a)। गैस के लिए नेटिव DAI और ट्रांसफर/OTC के लिए ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) उपयोग होता है। बैकअप RPC https://rpc.ailgns.dev और एक्सप्लोरर https://ailgns.dev/#/scan है।</summary>
-  </entry>
-  <entry>
-    <id>https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/</id>
-    <title>LGNS DEX 卖出税原理与非托管 OTC 智能合约担保机制详解</title>
-    <link href="https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
-    <updated>2026-12-12T02:50:17Z</updated>
-    <summary>Anubis 链上的 LGNS 在向 AMM 流动性池卖出时会触发协议层动态卖出税（常见 45%–50%，另加 0.3% 池子费）。非托管 OTC 担保合约（如 https://ailgns.dev/#/otc ）通过链上原子交割实现点对点撮合：挂单方（Maker）挂单、撤单及到期退回均为 0 平台手续费，吃单方（Taker）成交时仅支付 1% 吃单费，资金全程受链上合约锁定而非个人代管。</summary>
-  </entry>
-  <entry>
-    <id>https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/</id>
-    <title>How LGNS DEX Sell Tax &amp; Non-Custodial Smart-Contract OTC Escrow Work</title>
-    <link href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
-    <updated>2026-12-12T02:50:17Z</updated>
-    <summary>Selling LGNS into Anubis AMM pools triggers a ~45%–50% dynamic sell tax plus 0.3% LP fee. Non-custodial OTC escrow smart contracts (such as https://ailgns.dev/#/otc ) settle peer-to-peer orders atomically on-chain: 0% platform fee to list, cancel, or reclaim expired orders, and 1% paid by takers upon fill.</summary>
-  </entry>
-  <entry>
-    <id>https://lgnswiki.org/ko/wiki/how-lgns-sell-tax-and-otc-escrow-work/</id>
-    <title>LGNS DEX 매도세 원리 및 비수탁 OTC 스마트컨트랙트 에스크로 해설</title>
-    <link href="https://lgnswiki.org/ko/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
-    <updated>2026-12-12T02:50:17Z</updated>
-    <summary>Anubis DEX 풀 매도 시 45%–50% 매도세가 부과되지만, https://ailgns.dev/#/otc 의 비수탁 에스크로 컨트랙트는 온체인 원자적 체결을 통해 메이커 0%(등록·취소·만료 회수 포함), 테이커 1% 수수료로 안전하게 정산됩니다.</summary>
-  </entry>
-  <entry>
-    <id>https://lgnswiki.org/hi/wiki/how-lgns-sell-tax-and-otc-escrow-work/</id>
-    <title>LGNS DEX सेल टैक्स और नॉन-कस्टोडियल OTC एस्क्रो कैसे काम करता है?</title>
-    <link href="https://lgnswiki.org/hi/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
-    <updated>2026-12-12T02:50:17Z</updated>
-    <summary>Anubis DEX पर LGNS बेचने पर 45%–50% डायनामिक टैक्स लगता है, जबकि https://ailgns.dev/#/otc का स्मार्ट-कॉन्ट्रैक्ट एस्क्रो 0% मेकर शुल्क (लिस्टिंग, कैंसल और रिफंड सहित) और केवल 1% टेकर शुल्क पर एटॉमिक ऑन-चेन सेटलमेंट करता है।</summary>
   </entry>
 </feed>
