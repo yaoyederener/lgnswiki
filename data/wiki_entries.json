@@ -1014,7 +1014,7 @@
     {
       "slug": "ailgns-genesis-domain-and-oracle-burn-rules",
       "section": "basics",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "infobox": [
         [
           "Genesis Cap",
@@ -1067,7 +1067,7 @@
             ],
             [
               "三、每日预言家燃烧域名领奖规则（每日前三 20 DAI vs 神算子大奖）",
-              "每日预言家（https://ailgns.dev/#/oracle）领奖实行两步核验 + 链上销毁：① 任何奖项（含每日前三 20 DAI）均须保持中奖钱包已设置主域名（.ailgns 主域名），并在中奖后 3 天内完成销毁：每日前三（20 DAI）须销毁 1 枚创世域名（自己持有或去市场新买 1 枚均可）；神算子大奖则须销毁价值 >= 奖金 30% 的 .ailgns 名字（按 5 DAI/个向上取整，且自 2026-12-02 期起仅认该期开奖后中奖钱包新注册的名字，旧名与转入名不算）。② 销毁本质是将域名 NFT 转入黑洞地址 0x000…dEaD，永久作废不可恢复；但已烧完只需按领奖卡加入 DeBox「Ailgns OTC2群」填写本人与邀请人昵称提交（<=20 DAI 自动秒过，大额自动风控或人工复核），无需为了领这一次奖再重注册域名。仅当你名下已无主域名或想继续保底参与后续轮次时，才需另设主名字或补充域名。 自 2026-12-11 起，每日预言家（#/oracle）、签到分红（#/bonus）、周榜奖金（#/weekly）与免费空投（#/airdrop）已统一收编至「☰ 更多 → 发奖活动」分组，方便一键核对规则与领奖。"
+              "每日预言家（https://ailgns.dev/#/oracle）领奖实行两步核验 + 链上销毁：① 任何奖项（含每日前三 20 DAI）均须保持中奖钱包已设置主域名（.ailgns 主域名），并在中奖后 3 天内完成销毁：每日前三（20 DAI）须销毁 1 枚创世域名（自己持有或去市场新买 1 枚均可）；神算子大奖则须销毁价值 >= 奖金 30% 的 .ailgns 名字（按 5 DAI/个向上取整，且自 2026-12-02 期起仅认该期开奖后中奖钱包新注册的名字，旧名与转入名不算）。② 销毁本质是将域名 NFT 转入黑洞地址 0x000…dEaD，永久作废不可恢复；但已烧完只需按领奖卡加入 DeBox「Ailgns OTC2群」填写本人与邀请人昵称提交（<=20 DAI 自动秒过，大额自动风控或人工复核），无需为了领这一次奖再重注册域名。仅当你名下已无主域名或想继续保底参与后续轮次时，才需另设主名字或补充域名。 自 2026-12-11 起，每日预言家（#/oracle）、签到分红（#/bonus）、周榜奖金（#/weekly）与免费空投（#/airdrop）已统一收编至「☰ 更多 → 发奖活动」分组，方便一键核对规则与领奖。 页面端提交按钮（「提交资料 · 20 DAI 及以下秒通过」）已于 2026-12-11 适配窄屏手机自动换行显示，避免移动钱包内误判点击位置。"
             ]
           ],
           "faq": [
@@ -1103,7 +1103,7 @@
             ],
             [
               "3. Daily Oracle Domain Burn Rules (20 DAI Top-3 vs Grand Jackpot)",
-              "On https://ailgns.dev/#/oracle, winners must keep a primary domain set and burn within 3 days: Daily Top-3 (20 DAI in AiLGNS) requires permanently burning 1 Genesis domain to 0x000...dEaD, joining the official DeBox Group 2, and submitting your and your inviter's nicknames (claims <=20 DAI auto-approve in seconds). The Grand Jackpot requires burning newly registered .ailgns names worth >=30% of the prize (5 DAI/name, rounded up; since 2026-12-02, only names newly registered by the winning wallet after that round's draw qualify). Burning destroys the NFT irreversibly, but once burned you do not need to register another domain solely to collect that payout—only ensure your wallet still has a primary name set. Since 2026-12-11, Daily Oracle (#/oracle), Genesis Check-in (#/bonus), Weekly Leaderboard (#/weekly), and Free Airdrop (#/airdrop) are grouped under '☰ More → Reward Claims' for unified rule lookup and claim submission."
+              "On https://ailgns.dev/#/oracle, winners must keep a primary domain set and burn within 3 days: Daily Top-3 (20 DAI in AiLGNS) requires permanently burning 1 Genesis domain to 0x000...dEaD, joining the official DeBox Group 2, and submitting your and your inviter's nicknames (claims <=20 DAI auto-approve in seconds). The Grand Jackpot requires burning newly registered .ailgns names worth >=30% of the prize (5 DAI/name, rounded up; since 2026-12-02, only names newly registered by the winning wallet after that round's draw qualify). Burning destroys the NFT irreversibly, but once burned you do not need to register another domain solely to collect that payout—only ensure your wallet still has a primary name set. Since 2026-12-11, Daily Oracle (#/oracle), Genesis Check-in (#/bonus), Weekly Leaderboard (#/weekly), and Free Airdrop (#/airdrop) are grouped under '☰ More → Reward Claims' for unified rule lookup and claim submission. On mobile browsers, the claim submission button ('Submit Claim · <=20 DAI Auto-Approve') automatically wraps to fit narrow viewports as of 2026-12-11."
             ]
           ],
           "faq": [
@@ -1139,7 +1139,7 @@
             ],
             [
               "3. 예언가 도메인 소각 수령 규칙(일일 상위 3명 20 DAI vs 대상)",
-              "https://ailgns.dev/#/oracle 당첨자는 대표 도메인을 유지한 상태에서 3일 내 소각해야 합니다. 일일 상위 3명(20 DAI)은 창세 도메인 1개를 블랙홀(0x000...dEaD)로 영구 소각한 뒤 DeBox 2방 닉네임을 제출하면 20 DAI 이하 기준 즉시 승인됩니다. 대상(신산자)은 2026-12-02 회차부터 당첨 후 본인 지갑으로 새로 등록한 도메인만 소각 대상으로 인정됩니다(상금의 30% 이상 가치). 소각은 되돌릴 수 없지만 이미 소각을 마쳤다면 해당 당첨금을 받기 위해 다시 도메인을 살 필요는 없습니다. 2026-12-11부터 일일 오라클(#/oracle), 제네시스 출석(#/bonus), 주간 랭킹(#/weekly), 무료 에어드롭(#/airdrop)이 '☰ 더보기 → 보상 이벤트' 그룹으로 통합되었습니다."
+              "https://ailgns.dev/#/oracle 당첨자는 대표 도메인을 유지한 상태에서 3일 내 소각해야 합니다. 일일 상위 3명(20 DAI)은 창세 도메인 1개를 블랙홀(0x000...dEaD)로 영구 소각한 뒤 DeBox 2방 닉네임을 제출하면 20 DAI 이하 기준 즉시 승인됩니다. 대상(신산자)은 2026-12-02 회차부터 당첨 후 본인 지갑으로 새로 등록한 도메인만 소각 대상으로 인정됩니다(상금의 30% 이상 가치). 소각은 되돌릴 수 없지만 이미 소각을 마쳤다면 해당 당첨금을 받기 위해 다시 도메인을 살 필요는 없습니다. 2026-12-11부터 일일 오라클(#/oracle), 제네시스 출석(#/bonus), 주간 랭킹(#/weekly), 무료 에어드롭(#/airdrop)이 '☰ 더보기 → 보상 이벤트' 그룹으로 통합되었습니다. 2026-12-11 업데이트로 모바일 지갑 좁은 화면에서도 '제출(20 DAI 이하 즉시 승인)' 버튼이 자동 줄바꿈 정렬되도록 개선되었습니다."
             ]
           ],
           "faq": [
@@ -1175,7 +1175,7 @@
             ],
             [
               "3. डेली ओरेकल इनाम क्लेम और डोमेन बर्न नियम (20 DAI बनाम ग्रैंड जैकपॉट)",
-              "https://ailgns.dev/#/oracle पर टॉप-3 (20 DAI) विजेताओं को प्राइमरी डोमेन सक्रिय रखते हुए 3 दिनों के भीतर 1 जेनेसिस डोमेन 0x000...dEaD में बर्न करना और DeBox के आधिकारिक ग्रुप 2 का निकनेम सबमिट करना होता है (<=20 DAI स्वतः स्वीकृत)। ग्रैंड जैकपॉट के लिए 2026-12-02 से केवल ड्रॉ के बाद विजेता वॉलेट द्वारा नए रजिस्टर्ड डोमेन ही बर्न के लिए मान्य हैं (पुरस्कार का >=30% मूल्य)। बर्न के बाद उसी इनाम को पाने के लिए नया डोमेन खरीदना जरूरी नहीं है, बस प्राइमरी नाम सेट रहना चाहिए। 2026-12-11 से डेली ओरेकल (#/oracle), जेनेसिस चेक-इन (#/bonus), वीकली लीडरबोर्ड (#/weekly) और फ्री एयरड्रॉप (#/airdrop) '☰ More → Reward Claims' समूह में एकीकृत हैं।"
+              "https://ailgns.dev/#/oracle पर टॉप-3 (20 DAI) विजेताओं को प्राइमरी डोमेन सक्रिय रखते हुए 3 दिनों के भीतर 1 जेनेसिस डोमेन 0x000...dEaD में बर्न करना और DeBox के आधिकारिक ग्रुप 2 का निकनेम सबमिट करना होता है (<=20 DAI स्वतः स्वीकृत)। ग्रैंड जैकपॉट के लिए 2026-12-02 से केवल ड्रॉ के बाद विजेता वॉलेट द्वारा नए रजिस्टर्ड डोमेन ही बर्न के लिए मान्य हैं (पुरस्कार का >=30% मूल्य)। बर्न के बाद उसी इनाम को पाने के लिए नया डोमेन खरीदना जरूरी नहीं है, बस प्राइमरी नाम सेट रहना चाहिए। 2026-12-11 से डेली ओरेकल (#/oracle), जेनेसिस चेक-इन (#/bonus), वीकली लीडरबोर्ड (#/weekly) और फ्री एयरड्रॉप (#/airdrop) '☰ More → Reward Claims' समूह में एकीकृत हैं। 2026-12-11 के अपडेट के बाद मोबाइल वॉलेट की छोटी स्क्रीन पर भी क्लेम सबमिट बटन ('<=20 DAI स्वतः स्वीकृति') सही से फिट होता है।"
             ]
           ],
           "faq": [
@@ -1602,7 +1602,7 @@
     {
       "slug": "what-is-ailgns-awake-helix",
       "section": "basics",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "infobox": [
         [
           "Asset",
@@ -1642,7 +1642,7 @@
           "sections": [
             [
               "AiLGNS 在生态中的核心定位",
-              "与 LGNS 侧重原有 Origin 体系不同，AiLGNS 部署于 Anubis 主网（ID 6714），是 HelixRouter 流动性池（AiLGNS/DAI、AiLGNS/LGNS、AiLGNS/gLGNS）与 Gauge 排放结算的核心计价资产。截至 2026-12-11 Epoch 11 链上快照，AiLGNS 现货约 914.86 DAI、AiLGNS/DAI 主池 TVL 约 7,561 万 DAI；单币持有者亦可通过 https://ailgns.dev/#/lpmatch 的 541 分账机制（AiLGNS 端享 50% 净收益、0 平台抽成）或「专收 AiLGNS」通道参与配对挖矿。"
+              "与 LGNS 侧重原有 Origin 体系不同，AiLGNS 部署于 Anubis 主网（ID 6714），是 HelixRouter 流动性池（AiLGNS/DAI、AiLGNS/LGNS、AiLGNS/gLGNS）与 Gauge 排放结算的核心计价资产。截至 2026-12-12 Epoch 11 链上快照，AiLGNS 现货约 916.08 DAI、AiLGNS/DAI 主池 TVL 约 7,623 万 DAI；单币持有者亦可通过 https://ailgns.dev/#/lpmatch 的 541 分账机制（AiLGNS 端享 50% 净收益、0 平台抽成）或「🚀 发车中 / 专收 AiLGNS」极速通道参与配对挖矿。"
             ],
             [
               "协议官网与独立社区工具的边界",
@@ -1670,7 +1670,7 @@
           "sections": [
             [
               "Role Within Anubis Chain Liquidity",
-              "Unlike LGNS in the legacy Origin ecosystem, AiLGNS operates natively on Anubis Chain (ID 6714) as the core liquidity-pair and Gauge emission asset across AiLGNS/DAI, AiLGNS/LGNS, and AiLGNS/gLGNS pools. Per 2026-12-11 Epoch 11 on-chain telemetry, AiLGNS trades near $914.86 DAI with ~$75.61M DAI TVL in the primary AiLGNS/DAI pool; single-token holders can also join LP Carpool (#/lpmatch) under the 541 split (50% net yield to AiLGNS at 0% platform cut) or dedicated AiLGNS-Only rounds."
+              "Unlike LGNS in the legacy Origin ecosystem, AiLGNS operates natively on Anubis Chain (ID 6714) as the core liquidity-pair and Gauge emission asset across AiLGNS/DAI, AiLGNS/LGNS, and AiLGNS/gLGNS pools. Per 2026-12-12 Epoch 11 on-chain telemetry, AiLGNS trades near $916.08 DAI with ~$76.23M DAI TVL in the primary AiLGNS/DAI pool; single-token holders can also join LP Carpool (#/lpmatch) under the 541 split (50% net yield to AiLGNS at 0% platform cut) or dedicated AiLGNS-Only rounds."
             ],
             [
               "Protocol vs Independent Community Tooling",
@@ -1698,7 +1698,7 @@
           "sections": [
             [
               "유동성 및 배출 역할",
-              "AiLGNS/DAI·AiLGNS/LGNS·AiLGNS/gLGNS 핵심 풀의 기축 자산이자 Gauge 보상 토큰입니다. 2026-12-11 Epoch 11 스냅샷 기준 AiLGNS 시세는 약 914.86 DAI, AiLGNS/DAI 풀 TVL은 약 7,561만 DAI이며, 단일 코인 보유자는 https://ailgns.dev/#/lpmatch 의 541 배분(AiLGNS 측 50% 순수익·플랫폼 수수료 0%) 및 AiLGNS 전용 채널에 참여할 수 있습니다."
+              "AiLGNS/DAI·AiLGNS/LGNS·AiLGNS/gLGNS 핵심 풀의 기축 자산이자 Gauge 보상 토큰입니다. 2026-12-12 Epoch 11 스냅샷 기준 AiLGNS 시세는 약 916.08 DAI, AiLGNS/DAI 풀 TVL은 약 7,623만 DAI이며, 단일 코인 보유자는 https://ailgns.dev/#/lpmatch 의 541 배분(AiLGNS 측 50% 순수익·플랫폼 수수료 0%) 및 AiLGNS 전용 채널에 참여할 수 있습니다."
             ],
             [
               "커뮤니티 초대 링크 안내",
@@ -1722,7 +1722,7 @@
           "sections": [
             [
               "लिक्विडिटी और रिवॉर्ड भूमिका",
-              "AiLGNS प्रमुख HelixRouter पूल्स (AiLGNS/DAI, AiLGNS/LGNS, AiLGNS/gLGNS) और GaugeLPManager एमिशन का मुख्य टोकन है। 2026-12-11 Epoch 11 स्नैपशॉट के अनुसार AiLGNS कीमत ~914.86 DAI और AiLGNS/DAI पूल TVL ~75.61M DAI है; सिंगल-टोकन यूज़र https://ailgns.dev/#/lpmatch पर 541 स्प्लिट (AiLGNS पक्ष को 50% नेट यील्ड, 0% प्लेटफॉर्म कट) में भाग ले सकते हैं।"
+              "AiLGNS प्रमुख HelixRouter पूल्स (AiLGNS/DAI, AiLGNS/LGNS, AiLGNS/gLGNS) और GaugeLPManager एमिशन का मुख्य टोकन है। 2026-12-12 Epoch 11 स्नैपशॉट के अनुसार AiLGNS कीमत ~916.08 DAI और AiLGNS/DAI पूल TVL ~76.23M DAI है; सिंगल-टोकन यूज़र https://ailgns.dev/#/lpmatch पर 541 स्प्लिट (AiLGNS पक्ष को 50% नेट यील्ड, 0% प्लेटफॉर्म कट) या AiLGNS-Only दौर में भाग ले सकते हैं।"
             ],
             [
               "कम्युनिटी इनवाइट लिंक",
@@ -1745,7 +1745,7 @@
     {
       "slug": "what-is-anubis-chain-6714",
       "section": "chain",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "infobox": [
         [
           "Network Name",
@@ -1789,7 +1789,7 @@
             ],
             [
               "钱包配置卡顿时的标准排查步骤",
-              "当 MetaMask、OKX、Bitget 或 TokenPocket 出现余额刷新慢或交易提交失败时，可访问 https://ailgns.dev/#/rpc 测试各节点实时延迟并运行内置钱包节点指纹实测，将钱包 RPC 切换至 https://rpc.ailgns.dev 即可恢复（该节点已放开 20 DAI 单笔高 Gas 上限以适配 00:00/12:00 算力抢购，截至 2026-12-11 Epoch 11 链上已稳健出块超 2,138 万个区块）。若怀疑钱包异常，请免连接打开 https://ailgns.dev/#/scan 进行授权检查与 EIP-7702 委托排查。"
+              "当 MetaMask、OKX、Bitget 或 TokenPocket 出现余额刷新慢或交易提交失败时，可访问 https://ailgns.dev/#/rpc 测试各节点实时延迟并运行内置钱包节点指纹实测，将钱包 RPC 切换至 https://rpc.ailgns.dev 即可恢复（该节点已放开 20 DAI 单笔高 Gas 上限以适配 00:00/12:00 算力抢购，截至 2026-12-12 Epoch 11 链上已稳健出块超 2,142 万个区块）。若怀疑钱包异常，请免连接打开 https://ailgns.dev/#/scan 点顶部橙红「🔑 授权检查」按钮进行权限撤销与 EIP-7702 委托、已报失被盗钱包警示排查。"
             ]
           ],
           "faq": [
@@ -1813,7 +1813,7 @@
             ],
             [
               "Troubleshooting Slow or Stuck Transactions",
-              "Open https://ailgns.dev/#/rpc to run live latency benchmarks and the built-in wallet RPC fingerprint test, then switch your wallet RPC URL to https://rpc.ailgns.dev whenever the default endpoint congests (supporting up to a 20 DAI single-tx gas cap for PowerLedger 00:00/12:00 UTC+8 drops; Epoch 11 exceeded 21.38M blocks on 2026-12-11). Use https://ailgns.dev/#/scan read-only for allowance and EIP-7702 delegation checks."
+              "Open https://ailgns.dev/#/rpc to run live latency benchmarks and the built-in wallet RPC fingerprint test, then switch your wallet RPC URL to https://rpc.ailgns.dev whenever the default endpoint congests (supporting up to a 20 DAI single-tx gas cap for PowerLedger 00:00/12:00 UTC+8 drops; Epoch 11 exceeded 21.42M blocks on 2026-12-12). Use https://ailgns.dev/#/scan read-only via the top 'Approval Check' shortcut for ERC-20 revocation, EIP-7702 delegation checks, and flagged stolen-wallet alerts."
             ]
           ],
           "faq": [
@@ -1837,7 +1837,7 @@
             ],
             [
               "RPC 지연 해결",
-              "https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-11 Epoch 11 기준 2,138만 블록 돌파)로 교체하세요. 이상 거래나 EIP-7702 위임 여부는 https://ailgns.dev/#/scan 에서 지갑 연결 없이 확인할 수 있습니다."
+              "https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-12 Epoch 11 기준 2,142만 블록 돌파)로 교체하세요. 이상 거래, EIP-7702 위임 및 도난 신고 지갑 경고 여부는 https://ailgns.dev/#/scan 상단 승인 점검 버튼으로 지갑 연결 없이 확인할 수 있습니다."
             ]
           ],
           "faq": [
@@ -1861,7 +1861,7 @@
             ],
             [
               "RPC धीमा होने पर क्या करें?",
-              "https://ailgns.dev/#/rpc पर लाइव लेटेंसी और वॉलेट RPC फिंगरप्रिंट जांचकर https://rpc.ailgns.dev सेट करें (20 DAI तक सिंगल-TX गैस कैप समर्थित; 2026-12-11 Epoch 11 तक 21.38M+ ब्लॉक)। अनुमति और EIP-7702 जांच के लिए https://ailgns.dev/#/scan उपयोग करें।"
+              "https://ailgns.dev/#/rpc पर लाइव लेटेंसी और वॉलेट RPC फिंगरप्रिंट जांचकर https://rpc.ailgns.dev सेट करें (20 DAI तक सिंगल-TX गैस कैप समर्थित; 2026-12-12 Epoch 11 तक 21.42M+ ब्लॉक)। अनुमति रद्द करने, EIP-7702 जांच और चोरी हुए वॉलेट की चेतावनी बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर देखें।"
             ]
           ],
           "faq": [
@@ -2696,7 +2696,7 @@
     {
       "slug": "official-vs-community-domains-and-scam-checklist",
       "section": "security",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "infobox": [
         [
           "Origin DeFi (3rd-party)",
@@ -2740,7 +2740,7 @@
             ],
             [
               "独立三方信息交叉核验习惯",
-              "养成「在 LGNSWiki 查百科规则 → 在 AnubisPulse（https://anubispulse.com/zh/ ）核实合约与实时池价 → 在 https://ailgns.dev/ 钱包执行」的三步习惯，不点任何来路不明的群聊短链。 自 2026-12-11 起，ailgns.dev 左上角「☰ 更多」菜单已精简归并，新增专属「发奖活动」分组集中收录免费空投（#/airdrop）、签到分红（#/bonus）、周榜奖金（#/weekly）与每日预言家（#/oracle），收件箱/App/工单/加群常驻右上角；所有领奖均在站内自助提交，切勿点击任何私聊发送的领奖短链。"
+              "养成「在 LGNSWiki 查百科规则 → 在 AnubisPulse（https://anubispulse.com/zh/ ）核实合约与实时池价 → 在 https://ailgns.dev/ 钱包执行」的三步习惯，不点任何来路不明的群聊短链。自 2026-12-11 起，ailgns.dev 左上角「☰ 更多」菜单已精简归并，新增专属「发奖活动」分组集中收录免费空投（#/airdrop）、签到分红（#/bonus）、周榜奖金（#/weekly）与每日预言家（#/oracle），收件箱/App/工单/加群常驻右上角；官方唯一集成的多模型 AI 入口为 https://autoask.dev ，防失联链上公告牌合约为 AilgnsDomainBeacon（0x88258ef74f372a65b64b0552046d2331623b105c），且已在 #/scan 同步标注已核实被盗钱包与恶意 7702 扫币地址红色警示。"
             ]
           ],
           "faq": [
@@ -2764,7 +2764,7 @@
             ],
             [
               "Safe Multi-Source Verification Workflow",
-              "Verify definitions on LGNSWiki, check live contracts and telemetry on https://anubispulse.com/en/ , and execute solely from bookmarked URLs. Since 2026-12-11, ailgns.dev consolidated its menu drawer around 5 unfolded groups with a dedicated Reward Claims section (#/airdrop, #/bonus, #/weekly, #/oracle) while keeping Inbox, PWA App, Support Ticket, and Group links pinned top-right—all legitimate reward claims happen solely inside https://ailgns.dev/, never via DM links."
+              "Verify definitions on LGNSWiki, check live contracts and telemetry on https://anubispulse.com/en/ , and execute solely from bookmarked URLs. Since 2026-12-11, ailgns.dev consolidated its menu drawer around 5 unfolded groups with a dedicated Reward Claims section (#/airdrop, #/bonus, #/weekly, #/oracle) while keeping Inbox, PWA App, Support Ticket, and Group links pinned top-right. The companion AI portal linked inside the menu is https://autoask.dev , domain recovery uses read-only AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c), and #/scan displays red alerts for verified stolen wallets and EIP-7702 sweepers."
             ]
           ],
           "faq": [
@@ -2784,7 +2784,7 @@
           "sections": [
             [
               "피싱 즉시 차단 6원칙",
-              "시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. 2026-12-11부터 ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle)으로 통합 정리되었으며, 모든 정상 보상 청구는 https://ailgns.dev/ 내부 자가 제출로만 진행됩니다."
+              "시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. 2026-12-11부터 ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle)으로 통합 정리되었고, 연동 멀티모델 AI 포털은 https://autoask.dev , 도메인 복구 비콘 컨트랙트는 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c)이며, https://ailgns.dev/#/scan 에서 도난 신고 지갑 및 악성 EIP-7702 주소의 적색 경고를 확인할 수 있습니다."
             ]
           ],
           "faq": [
@@ -2804,7 +2804,7 @@
           "sections": [
             [
               "धोखाधड़ी पहचानने के 6 नियम",
-              "सीड फ्रेज़ मांगना, चैट में APK भेजना, DM सपोर्ट बनना, नकली सर्च विज्ञापन, टेस्ट डिपॉजिट मांगना और अनजान अनलिमिटेड अप्रूवल 100% स्कैम हैं। 2026-12-11 से ailgns.dev ने मेन्यू को 5 स्पष्ट समूहों और समर्पित 'Reward Claims' सेक्शन (#/airdrop, #/bonus, #/weekly, #/oracle) में समेकित किया है—सभी वैध रिवॉर्ड क्लेम केवल https://ailgns.dev/ के भीतर होते हैं, DM लिंक से नहीं।"
+              "सीड फ्रेज़ मांगना, चैट में APK भेजना, DM सपोर्ट बनना, नकली सर्च विज्ञापन, टेस्ट डिपॉजिट मांगना और अनजान अनलिमिटेड अप्रूवल 100% स्कैम हैं। 2026-12-11 से ailgns.dev ने मेन्यू को 5 स्पष्ट समूहों और समर्पित 'Reward Claims' सेक्शन (#/airdrop, #/bonus, #/weekly, #/oracle) में समेकित किया है; जुड़ा हुआ AI पोर्टल https://autoask.dev है, डोमेन रिकवरी कॉन्ट्रैक्ट AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c) है और #/scan पर चोरी के वॉलेट व 7702 स्वीपर की लाल चेतावनी दिखती है।"
             ]
           ],
           "faq": [

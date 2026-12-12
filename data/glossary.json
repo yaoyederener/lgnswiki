@@ -235,7 +235,7 @@
     },
     {
       "id": "lp-carpool-launching-and-ailgns-only",
-      "term": "LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)",
+      "term": "LP Carpool 'Launching' & AiLGNS-Only Phase",
       "zh": "LP 拼车每期经历「2 天收单 + 1 天对账退款处理期」后进入「发车中」状态推进 0 税上池（暂停新单与退回申请）；当上期顺延 LGNS 对手池极充裕时，新一期可开启「专收 AiLGNS」通道，按 541 分账给 AiLGNS 端 50% 零抽成净收益。",
       "en": "In LP Carpool, after the 2-day intake and 1-day refund reconciliation period, status switches to 'Launching' for 0-tax Gauge deployment (pausing new orders/refunds). When rolled-over LGNS counterparty supply is abundant, rounds may open an AiLGNS-Only channel yielding 50% net share at 0% platform cut under the 541 split.",
       "ko": "LP 카풀은 2일 접수 및 1일 환불 정산 기간 후 0% 세금 풀 투입 단계인 '출발 중'으로 전환됩니다. 이월된 LGNS 상대 물량이 충분할 때 열리는 'AiLGNS 전용' 회차는 541 배분에 따라 AiLGNS 측에 수수료 0%의 순수익 50%를 배정합니다.",
@@ -288,6 +288,22 @@
       "en": "Multi-strategy simulator inside ailgns.dev/#/member modeling Left-Spiral (declining release), Right-Spiral LP (fixed daily yield), and cross-product compounding across 6 scenarios up to 1,825 days with VIP CSV export; live telemetry calculators also run on anubispulse.com.",
       "ko": "ailgns.dev/#/member 내장 6종 수익 시뮬레이터로 좌측 나선(체감 방출), 우측 나선 LP(고정 산출), 교차 재투자를 최대 1,825일까지 비교하며 VIP CSV 내보내기를 지원합니다(실시간 계산기는 anubispulse.com 참고).",
       "hi": "ailgns.dev/#/member में 6-रणनीति कैलकुलेटर जो लेफ्ट-स्पाइरल, राइट-स्पाइरल LP और क्रॉस-कम्पाउंडिंग की 1,825 दिनों तक तुलना करता है तथा VIP CSV एक्सपोर्ट देता है; लाइव कैलकुलेटर anubispulse.com पर भी उपलब्ध हैं।"
+    },
+    {
+      "id": "ailgns-market-maker-bots",
+      "term": "AiLGNS 3-Channel OTC Market Maker Bots",
+      "zh": "AiLGNS 市场买盘部署的 3 台并排官方做市机器人（100 + 200 + 300 = 600 AiLGNS 自动续期承接额度），共用非托管链上队列合约 0xf0bbdc646977dbfef6d693227b7893283eba820d：在 ailgns.dev/#/otc 卖出后分批按实时市价自动成交（1% OTC 手续费、免 DEX 卖税、默认 -3% 跌价保护，未成交随时撤回），不构成保价或回购承诺。",
+      "en": "Three parallel non-custodial buy-side market-making queues on the AiLGNS OTC orderbook (100 + 200 + 300 = 600 AiLGNS auto-renewing capacity) sharing on-chain queue contract 0xf0bbdc646977dbfef6d693227b7893283eba820d on ailgns.dev/#/otc. Orders settle in batches at live market rates (1% OTC fee, 0% DEX sell tax, default -3% downside guard, cancelable anytime) without price guarantees.",
+      "ko": "ailgns.dev/#/otc AiLGNS 매수 호가에 배치된 3개 병렬 비수탁 마켓메이킹 봇 큐(100+200+300=총 600 AiLGNS 자동 갱신 한도)로 온체인 큐 컨트랙트 0xf0bbdc646977dbfef6d693227b7893283eba820d를 공유합니다. 실시간 시세 분할 체결(1% 수수료·DEX 매도세 면제·기본 -3% 하락 보호·미체결 취소 가능)되며 가격 보장은 아닙니다.",
+      "hi": "ailgns.dev/#/otc की AiLGNS ऑर्डरबुक पर 3 समानांतर नॉन-कस्टोडियल मार्केट-मेकिंग क्यू (100+200+300 = 600 AiLGNS स्वतः नवीनीकरण क्षमता), जो ऑन-चेन कॉन्ट्रैक्ट 0xf0bbdc646977dbfef6d693227b7893283eba820d साझा करती हैं। ये लाइव मार्केट दर पर बैच सेटलमेंट करती हैं (1% शुल्क, 0% DEX सेल टैक्स, -3% डिफ़ॉल्ट सुरक्षा, बिना किसी मूल्य गारंटी के)।"
+    },
+    {
+      "id": "ailgns-domain-beacon",
+      "term": "AilgnsDomainBeacon Anti-Censorship Registry",
+      "zh": "部署于 Anubis 主网（ID 6714）的只读零资金防失联公告牌合约（0x88258ef74f372a65b64b0552046d2331623b105c，仅维护钱包可更新列表）。社区桌面快捷页 ailgns.dev/#/app 在域名被干扰或解析异常时，可直接通过公链节点读取最新可用社区网址与紧急公告。",
+      "en": "A zero-fund, read-only domain-recovery smart contract on Anubis Chain (ID 6714) at 0x88258ef74f372a65b64b0552046d2331623b105c. The offline PWA shell at ailgns.dev/#/app queries this beacon directly over chain RPCs to recover verified community domains and emergency notices during DNS disruptions.",
+      "ko": "Anubis 체인(ID 6714)에 배포된 자금 보관 없는 읽기 전용 도메인 복구 컨트랙트(0x88258ef74f372a65b64b0552046d2331623b105c)입니다. 오프라인 PWA 앱(ailgns.dev/#/app)은 DNS 장애 시 체인 RPC를 통해 유효한 커뮤니티 도메인 목록을 직접 조회합니다.",
+      "hi": "Anubis Chain (ID 6714) पर बिना फंड वाला रीड-ओनली डोमेन-रिकवरी कॉन्ट्रैक्ट (0x88258ef74f372a65b64b0552046d2331623b105c)। DNS बाधा के समय ailgns.dev/#/app का ऑफलाइन PWA शेल सीधे चेन RPC से सत्यापित कम्युनिटी डोमेन प्राप्त करता है।"
     }
   ]
 }

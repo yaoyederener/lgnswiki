@@ -233,7 +233,7 @@
         {
           "@type": "DefinedTerm",
           "termCode": "lp-carpool-launching-and-ailgns-only",
-          "name": "LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)",
+          "name": "LP Carpool 'Launching' & AiLGNS-Only Phase",
           "description": "In LP Carpool, after the 2-day intake and 1-day refund reconciliation period, status switches to 'Launching' for 0-tax Gauge deployment (pausing new orders/refunds). When rolled-over LGNS counterparty supply is abundant, rounds may open an AiLGNS-Only channel yielding 50% net share at 0% platform cut under the 541 split.",
           "url": "https://lgnswiki.org/en/glossary/#lp-carpool-launching-and-ailgns-only"
         },
@@ -278,6 +278,20 @@
           "name": "Left vs Right Spiral 6-Strategy Calculator",
           "description": "Multi-strategy simulator inside ailgns.dev/#/member modeling Left-Spiral (declining release), Right-Spiral LP (fixed daily yield), and cross-product compounding across 6 scenarios up to 1,825 days with VIP CSV export; live telemetry calculators also run on anubispulse.com.",
           "url": "https://lgnswiki.org/en/glossary/#mining-yield-calculator"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns-market-maker-bots",
+          "name": "AiLGNS 3-Channel OTC Market Maker Bots",
+          "description": "Three parallel non-custodial buy-side market-making queues on the AiLGNS OTC orderbook (100 + 200 + 300 = 600 AiLGNS auto-renewing capacity) sharing on-chain queue contract 0xf0bbdc646977dbfef6d693227b7893283eba820d on ailgns.dev/#/otc. Orders settle in batches at live market rates (1% OTC fee, 0% DEX sell tax, default -3% downside guard, cancelable anytime) without price guarantees.",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns-market-maker-bots"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns-domain-beacon",
+          "name": "AilgnsDomainBeacon Anti-Censorship Registry",
+          "description": "A zero-fund, read-only domain-recovery smart contract on Anubis Chain (ID 6714) at 0x88258ef74f372a65b64b0552046d2331623b105c. The offline PWA shell at ailgns.dev/#/app queries this beacon directly over chain RPCs to recover verified community domains and emergency notices during DNS disruptions.",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns-domain-beacon"
         }
       ]
     }

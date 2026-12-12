@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-market-maker-proxy-dm",
+      "severity": "high",
+      "zh": [
+        "假冒「官方做市机器人 / 量化高价代收」私聊转账骗局",
+        "骗子在群聊或私信中冒充「600 AiLGNS 做市机器人操盘手 / 量化套利代理」，声称私下转币给他可享受「高于盘口 5% 保底回购」或「内部零费套利分红」，或借客户在 #/scan 看到「第三方程序」成交记录进行恐吓诈骗。",
+        "核实防线：AiLGNS 官方做市队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d）与 gLGNS 即时做市合约（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b）均只通过 https://ailgns.dev/#/otc 页面纯非托管链上交互，绝不提供保底回购、也绝不会私聊索要转账；#/scan 标注「第三方程序」仅代表外部套利脚本按你自己挂的 OTC 单价在链上合约成交，资金已当场直达你钱包。"
+      ],
+      "en": [
+        "Fake 'Official Market-Maker Bot / Guaranteed Buyback' DM Scams",
+        "Scammers DM users posing as 'official 600-AiLGNS market-maker operators' offering '+5% above-market guaranteed buybacks' via private transfers, or exploit confusion around 'Third-Party Program' fills visible in #/scan.",
+        "Verified defense: Genuine AiLGNS bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d) and GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) operate solely on-chain inside https://ailgns.dev/#/otc with zero price guarantees and zero DM transfers. A 'Third-Party Program' label on #/scan simply means an external arbitrage script filled your own OTC limit order on-chain at your listed price."
+      ],
+      "ko": [
+        "가짜 '공식 마켓메이킹 봇·고정가 매입 대행' DM 송금 사기",
+        "사기꾼이 DM으로 '600 AiLGNS 마켓메이커 운영자'를 사칭하며 시세보다 높은 매입이나 무위험 차익을 약속해 개인 지갑 송금을 유도하거나, #/scan 의 '제3자 프로그램' 체결 표시를 악용해 공포심을 조장합니다.",
+        "검증된 대응: 공식 AiLGNS 봇 큐(0xf0bb...820d)와 gLGNS 즉시 봇(0x7f2b...a25b)은 https://ailgns.dev/#/otc 온체인에서만 작동하며 가격 보장이나 DM 송금을 요구하지 않습니다. #/scan 의 '제3자 프로그램'은 외부 봇이 본인 지정가에 맞춰 에스크로에서 정상 체결했다는 뜻입니다."
+      ],
+      "hi": [
+        "नकली 'ऑफिशियल मार्केट-मेकर बॉट / गारंटीड बायबैक' DM धोखाधड़ी",
+        "ठग DM में '600 AiLGNS मार्केट-मेकर ऑपरेटर' बनकर बाजार से ऊंचे दाम पर बायबैक के लिए निजी ट्रांसफर मांगते हैं, या #/scan में दिखने वाले 'Third-Party Program' ट्रेड को लेकर डर फैलाते हैं।",
+        "सत्यापित बचाव: असली AiLGNS बॉट क्यू (0xf0bb...820d) और GlgnsInstantMM (0x7f2b...a25b) केवल https://ailgns.dev/#/otc पर ऑन-चेन काम करते हैं—कोई DM ट्रांसफर या गारंटीड बायबैक नहीं होता। #/scan पर 'Third-Party Program' का अर्थ केवल इतना है कि किसी बाहरी बॉट ने आपके ही तय OTC दाम पर ऑन-चेन ऑर्डर पूरा किया है।"
+      ]
+    },
+    {
       "id": "fake-reward-claim-expedite-dm",
       "severity": "high",
       "zh": [

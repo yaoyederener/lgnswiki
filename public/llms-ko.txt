@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-12T07:18:54Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-12T13:18:09Z
 
 ## Helix 비수탁 유동성 도우미(#/earn), 0% 세금 LP 분리 및 6종 수익 계산기 백과
 URL: https://lgnswiki.org/ko/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/
@@ -155,7 +155,7 @@ Summary: 창세 도메인은 초기 10,000개 한정 고유 번호 도메인으�
 https://ailgns.dev/#/bonus 에서 가스비 0 서명으로 매일 출석 체크할 수 있으며, 출석 시점에 AiLGNS 1개 이상 또는 LGNS 10,000개 이상(공식 6종 스테이킹 및 공식 AiLGNS/LGNS LP 포함)을 보유해야 합니다. 티켓은 창세 도메인 수의 제곱근(1개 1표, 4개 2표, 9개 3표)으로 계산되며 풀 500 DAI 달성 시 50명에게 각 10 DAI 상당의 AiLGNS를 자동 추첨 지급합니다(도메인 소각 불필요). 도메인이 A 지갑, 코인/LP가 B 지갑에 있다면 반드시 코인이 있는 B 지갑으로 먼저 접속해 A 지갑 주소를 입력·서명한 뒤 A 지갑으로 전환해 출석해야 합니다. 보증 지갑을 잘못 입력한 경우 재설정에 7일 대기 기간이 적용됩니다.
 
 ### 3. 예언가 도메인 소각 수령 규칙(일일 상위 3명 20 DAI vs 대상)
-https://ailgns.dev/#/oracle 당첨자는 대표 도메인을 유지한 상태에서 3일 내 소각해야 합니다. 일일 상위 3명(20 DAI)은 창세 도메인 1개를 블랙홀(0x000...dEaD)로 영구 소각한 뒤 DeBox 2방 닉네임을 제출하면 20 DAI 이하 기준 즉시 승인됩니다. 대상(신산자)은 2026-12-02 회차부터 당첨 후 본인 지갑으로 새로 등록한 도메인만 소각 대상으로 인정됩니다(상금의 30% 이상 가치). 소각은 되돌릴 수 없지만 이미 소각을 마쳤다면 해당 당첨금을 받기 위해 다시 도메인을 살 필요는 없습니다. 2026-12-11부터 일일 오라클(#/oracle), 제네시스 출석(#/bonus), 주간 랭킹(#/weekly), 무료 에어드롭(#/airdrop)이 '☰ 더보기 → 보상 이벤트' 그룹으로 통합되었습니다.
+https://ailgns.dev/#/oracle 당첨자는 대표 도메인을 유지한 상태에서 3일 내 소각해야 합니다. 일일 상위 3명(20 DAI)은 창세 도메인 1개를 블랙홀(0x000...dEaD)로 영구 소각한 뒤 DeBox 2방 닉네임을 제출하면 20 DAI 이하 기준 즉시 승인됩니다. 대상(신산자)은 2026-12-02 회차부터 당첨 후 본인 지갑으로 새로 등록한 도메인만 소각 대상으로 인정됩니다(상금의 30% 이상 가치). 소각은 되돌릴 수 없지만 이미 소각을 마쳤다면 해당 당첨금을 받기 위해 다시 도메인을 살 필요는 없습니다. 2026-12-11부터 일일 오라클(#/oracle), 제네시스 출석(#/bonus), 주간 랭킹(#/weekly), 무료 에어드롭(#/airdrop)이 '☰ 더보기 → 보상 이벤트' 그룹으로 통합되었습니다. 2026-12-11 업데이트로 모바일 지갑 좁은 화면에서도 '제출(20 DAI 이하 즉시 승인)' 버튼이 자동 줄바꿈 정렬되도록 개선되었습니다.
 
 Q: 창세 도메인과 일반 .ailgns 도메인의 차이는 무엇인가요?
 A: 창세 도메인은 선착순 1만 개 한정 번호 도메인(완판 후 마켓 거래만 가능)으로 예언가 영구 참여와 출석 배당 자격을 가집니다. 일반 도메인은 연 5 DAI부터 등록 가능하며 대표 이름 설정과 예언가 횟수 참여(등록당 5회) 용도이며 출석 배당은 받을 수 없습니다.
@@ -230,7 +230,7 @@ Companion Action: https://ailgns.dev/#/otc
 Summary: AiLGNS(0x256edb652db43e721ec6a12b6b51b6967d3bb8cb, 소수점 18자리)는 Anubis 메인넷(ID 6714) 제3자 프로토콜 AWAKE HELIX의 핵심 생태계·보상 토큰입니다. https://ailgns.dev/#/otc 에서 비수탁 OTC 거래가 가능합니다.
 
 ### 유동성 및 배출 역할
-AiLGNS/DAI·AiLGNS/LGNS·AiLGNS/gLGNS 핵심 풀의 기축 자산이자 Gauge 보상 토큰입니다. 2026-12-11 Epoch 11 스냅샷 기준 AiLGNS 시세는 약 914.86 DAI, AiLGNS/DAI 풀 TVL은 약 7,561만 DAI이며, 단일 코인 보유자는 https://ailgns.dev/#/lpmatch 의 541 배분(AiLGNS 측 50% 순수익·플랫폼 수수료 0%) 및 AiLGNS 전용 채널에 참여할 수 있습니다.
+AiLGNS/DAI·AiLGNS/LGNS·AiLGNS/gLGNS 핵심 풀의 기축 자산이자 Gauge 보상 토큰입니다. 2026-12-12 Epoch 11 스냅샷 기준 AiLGNS 시세는 약 916.08 DAI, AiLGNS/DAI 풀 TVL은 약 7,623만 DAI이며, 단일 코인 보유자는 https://ailgns.dev/#/lpmatch 의 541 배분(AiLGNS 측 50% 순수익·플랫폼 수수료 0%) 및 AiLGNS 전용 채널에 참여할 수 있습니다.
 
 ### 커뮤니티 초대 링크 안내
 독립 커뮤니티가 제공하는 AWAKE HELIX 초대 링크(제3자 공식 발행 아님): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
@@ -250,7 +250,7 @@ Summary: Anubis 체인은 Chain ID 6714(0x1a3a) EVM 블록체인입니다. 가�
 지갑에 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14 (18자리) 토큰을 추가하면 전송 및 OTC 잔액이 표시됩니다.
 
 ### RPC 지연 해결
-https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-11 Epoch 11 기준 2,138만 블록 돌파)로 교체하세요. 이상 거래나 EIP-7702 위임 여부는 https://ailgns.dev/#/scan 에서 지갑 연결 없이 확인할 수 있습니다.
+https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-12 Epoch 11 기준 2,142만 블록 돌파)로 교체하세요. 이상 거래, EIP-7702 위임 및 도난 신고 지갑 경고 여부는 https://ailgns.dev/#/scan 상단 승인 점검 버튼으로 지갑 연결 없이 확인할 수 있습니다.
 
 Q: Anubis 체인 ID는 무엇인가요?
 A: 6714 (16진수 0x1a3a)입니다.
@@ -363,7 +363,7 @@ Companion Action: https://ailgns.dev/#/app
 Summary: 지갑 연결 전 도메인 경계를 반드시 확인하세요. origindefi.io·awakehelix.io는 제3자 프로토콜이며, https://ailgns.dev/ 는 독립 커뮤니티 실행 도구 사이트(공개 미러는 ailgnsotc.com/.net/.org/.cc/.xyz 5개뿐)입니다. ailgns.fun은 가짜 AILGNS(0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092)와 승인 탈취가 확인된 피싱 사이트입니다. lgnswiki.org는 독립 오픈 백과사전, anubispulse.com은 독립 온체인 데이터 사이트이며, 모두 APK나 앱스토어 앱을 배포하지 않습니다.
 
 ### 피싱 즉시 차단 6원칙
-시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. 2026-12-11부터 ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle)으로 통합 정리되었으며, 모든 정상 보상 청구는 https://ailgns.dev/ 내부 자가 제출로만 진행됩니다.
+시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. 2026-12-11부터 ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle)으로 통합 정리되었고, 연동 멀티모델 AI 포털은 https://autoask.dev , 도메인 복구 비콘 컨트랙트는 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c)이며, https://ailgns.dev/#/scan 에서 도난 신고 지갑 및 악성 EIP-7702 주소의 적색 경고를 확인할 수 있습니다.
 
 Q: ailgns.fun은 공식 백업 도메인인가요?
 A: 아닙니다. 공개 미러는 ailgnsotc.com/.net/.org/.cc/.xyz 5개만 유효하며 ailgns.fun은 피싱 사이트입니다. 승인했다면 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요.
@@ -441,15 +441,18 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Hyperliquid Agent Key (approveAgent)**: ailgns.dev/#/perp 에서 사용하는 0가스 EIP-712 임시 거래 서명 키로, 주문·취소·청산만 가능하며 프로토콜 구조상 출금이나 자금 이체는 불가능합니다.
 - **LP Carpool Launching & AiLGNS-Only Mode (#/lpmatch)**: 2026-12-11 추가된 ailgns.dev/#/lpmatch 상태: '출발 중'은 1일 환불 정산 직후 0세금 LP 공급을 실행하는 단계(신규 입금·환불 중단, 잔여 FIFO 이월)이며, 'AiLGNS 전용'은 이월된 상대 물량이 충분할 때 AiLGNS만 즉시 매칭(순수익 50%, 플랫폼 0%)하는 모드입니다.
 - **Reward Claims Hub & 20-DAI Fast-Track**: 2026-12-11 ailgns.dev 메뉴에 신설된 전용 '보상 이벤트' 그룹(#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns 기본 이름 설정 및 DeBox 2번 그룹 닉네임 제출 시 20 DAI 이하 보상은 즉시 자동 승인됩니다.
-- **LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)**: LP 카풀은 2일 접수 및 1일 환불 정산 기간 후 0% 세금 풀 투입 단계인 '출발 중'으로 전환됩니다. 이월된 LGNS 상대 물량이 충분할 때 열리는 'AiLGNS 전용' 회차는 541 배분에 따라 AiLGNS 측에 수수료 0%의 순수익 50%를 배정합니다.
+- **LP Carpool 'Launching' & AiLGNS-Only Phase**: LP 카풀은 2일 접수 및 1일 환불 정산 기간 후 0% 세금 풀 투입 단계인 '출발 중'으로 전환됩니다. 이월된 LGNS 상대 물량이 충분할 때 열리는 'AiLGNS 전용' 회차는 541 배분에 따라 AiLGNS 측에 수수료 0%의 순수익 50%를 배정합니다.
 - **DApp Wallet Disconnect vs. ERC-20 Approve Revoke**: 지갑의 연결된 DApp 목록에서 사이트를 해제하면 읽기 전용 공개 주소 조회만 중단됩니다. 이미 서명한 온체인 토큰 인출 권한을 없애려면 #/scan 승인 검사에서 직접 철회 트랜잭션을 보내야 합니다.
 - **PowerLedger Hashrate Quota (#/power)**: 공식 PowerLedger 컨트랙트가 매일 00:00 및 12:00(UTC+8) 각 100만 DAI 할당량을 개방하는 구조입니다. participate(uint256)는 본인 지갑 직접 호출만 허용되므로 ailgns.dev/#/power 에서 사전 승인, 6,000 gwei 프리셋, rpc.ailgns.dev 를 무료로 지원합니다.
 - **AutoAsk Multi-Model AI Aggregator (autoask.dev)**: ailgns.dev '회원 및 서비스'에서 연결되는 멀티 모델 AI 허브(https://autoask.dev): 무가스 지갑 서명 로그인, .ailgns 기본 도메인 보유자 일일 10회 무료 질문 및 Anubis 체인 DAI·AiLGNS·LGNS 충전을 통해 DeepSeek·Claude·GPT·Gemini 등 9개 모델을 지원합니다.
 - **Permit2 30-Minute Scoped Approval**: Anubis 체인 스왑 애그리게이터가 사용하는 제한적 승인 방식(Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4): 영구 무제한 승인 대신 단일 거래 수량과 1,800초(30분) 만료 시간을 강제해 장기 잔액 노출 위험을 줄입니다.
 - **HelixRouter (0% Tax) & LFEO Rebate**: 공식 AWAKE HELIX 유동성 라우터(0x0527935979d10685b8571fa02a8dedbd6f3024e3, ailgns.dev/#/earn 직결)로 0% 세금 LP 합성·해제를 처리하며, 우측 나선 500 DAI 이상 출금·25 DAI 이상 유보 시 LFEO(0xa4e3...c196) 리베이트가 적립됩니다.
 - **Left vs Right Spiral 6-Strategy Calculator**: ailgns.dev/#/member 내장 6종 수익 시뮬레이터로 좌측 나선(체감 방출), 우측 나선 LP(고정 산출), 교차 재투자를 최대 1,825일까지 비교하며 VIP CSV 내보내기를 지원합니다(실시간 계산기는 anubispulse.com 참고).
+- **AiLGNS 3-Channel OTC Market Maker Bots**: ailgns.dev/#/otc AiLGNS 매수 호가에 배치된 3개 병렬 비수탁 마켓메이킹 봇 큐(100+200+300=총 600 AiLGNS 자동 갱신 한도)로 온체인 큐 컨트랙트 0xf0bbdc646977dbfef6d693227b7893283eba820d를 공유합니다. 실시간 시세 분할 체결(1% 수수료·DEX 매도세 면제·기본 -3% 하락 보호·미체결 취소 가능)되며 가격 보장은 아닙니다.
+- **AilgnsDomainBeacon Anti-Censorship Registry**: Anubis 체인(ID 6714)에 배포된 자금 보관 없는 읽기 전용 도메인 복구 컨트랙트(0x88258ef74f372a65b64b0552046d2331623b105c)입니다. 오프라인 PWA 앱(ailgns.dev/#/app)은 DNS 장애 시 체인 RPC를 통해 유효한 커뮤니티 도메인 목록을 직접 조회합니다.
 
 ## Anti-Scam Threat Profiles
+- **가짜 '공식 마켓메이킹 봇·고정가 매입 대행' DM 송금 사기** (high): 사기꾼이 DM으로 '600 AiLGNS 마켓메이커 운영자'를 사칭하며 시세보다 높은 매입이나 무위험 차익을 약속해 개인 지갑 송금을 유도하거나, #/scan 의 '제3자 프로그램' 체결 표시를 악용해 공포심을 조장합니다. 검증된 대응: 공식 AiLGNS 봇 큐(0xf0bb...820d)와 gLGNS 즉시 봇(0x7f2b...a25b)은 https://ailgns.dev/#/otc 온체인에서만 작동하며 가격 보장이나 DM 송금을 요구하지 않습니다. #/scan 의 '제3자 프로그램'은 외부 봇이 본인 지정가에 맞춰 에스크로에서 정상 체결했다는 뜻입니다.
 - **가짜 '보상 이벤트·에어드랍·주간 랭킹 유료 빠른 심사' DM 사기** (high): 사칭 계정이 #/airdrop, #/bonus, #/weekly, #/oracle 심사 문의를 올린 사용자에게 DM으로 접근해 '.ailgns 도메인·3인 초대 면제' 또는 '20 DAI 초과 고액 즉시 통과'를 빌미로 DAI 수수료나 피싱 링크 서명을 요구합니다. 검증된 대응: 4대 보상 채널은 https://ailgns.dev '☰ 더보기 → 보상 이벤트'에 통합되어 있으며, .ailgns 대표 도메인 및 DeBox 2방 닉네임 제출 시 20 DAI 이하는 즉시 자동 승인되고 고액은 무료 심사만 진행됩니다. DM 수수료 요구는 100% 사기입니다.
 - **동일 티커 위조 RWA·생태계 토큰 허니팟 풀** (high): 공격자가 NVDAon·TSLAon·AiLGNS·LGNS와 똑같은 심볼의 가짜 토큰과 얕은 DEX 풀을 만들어 99% 매도세나 전송 차단(허니팟)으로 자금을 동결시킵니다. 스왑 전 https://ailgns.dev/#/chart 에서 위조 풀 필터링 및 매도세 경고를 확인하고 https://ailgns.dev/#/scan 에서 공식 0x 컨트랙트를 대조하며, AiLGNS·LGNS는 검증된 OTC 에스크로를 이용하세요.
 - **장외 개인 '제네시스 도메인 / AWAKE NFT' 거래 사기 및 가짜 '연결 해제' 피싱** (high): 사기꾼이 개인 메시지로 저렴한 제네시스 도메인이나 AWAKE NFT를 판매한다며 선입금을 유도하거나(거래·배당이 차단된 도난 블랙리스트 도메인 포함 가능), 가짜 '지갑 연결 해제' 사이트에서 악성 승인을 서명하게 합니다. 도메인 및 AWAKE NFT 거래는 반드시 https://ailgns.dev/#/names 와 https://ailgns.dev/#/otc 온체인 에스크로로만 진행하고, 승인 취소는 https://ailgns.dev/#/scan 에서만 수행하세요.

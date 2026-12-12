@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-12T07:18:54Z",
-  "total_answers": 508,
+  "updated_utc": "2026-12-12T13:18:09Z",
+  "total_answers": 520,
   "answers": [
     {
       "lang": "zh",
@@ -748,7 +748,7 @@
     },
     {
       "lang": "zh",
-      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)?",
+      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase?",
       "answer": "LP 拼车每期经历「2 天收单 + 1 天对账退款处理期」后进入「发车中」状态推进 0 税上池（暂停新单与退回申请）；当上期顺延 LGNS 对手池极充裕时，新一期可开启「专收 AiLGNS」通道，按 541 分账给 AiLGNS 端 50% 零抽成净收益。",
       "source_url": "https://lgnswiki.org/zh/glossary/#lp-carpool-launching-and-ailgns-only",
       "execution_url": "https://ailgns.dev/"
@@ -794,6 +794,27 @@
       "answer": "ailgns.dev/#/member 会员区内置的多方案数学推演器，对比左螺旋（递减释放）、右螺旋 LP（固定日产出）与跨产品复投共 6 套方案最长 1,825 天净实得并支持 VIP 一键导出 CSV；实时参数看板另见 anubispulse.com。",
       "source_url": "https://lgnswiki.org/zh/glossary/#mining-yield-calculator",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is AiLGNS 3-Channel OTC Market Maker Bots?",
+      "answer": "AiLGNS 市场买盘部署的 3 台并排官方做市机器人（100 + 200 + 300 = 600 AiLGNS 自动续期承接额度），共用非托管链上队列合约 0xf0bbdc646977dbfef6d693227b7893283eba820d：在 ailgns.dev/#/otc 卖出后分批按实时市价自动成交（1% OTC 手续费、免 DEX 卖税、默认 -3% 跌价保护，未成交随时撤回），不构成保价或回购承诺。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#ailgns-market-maker-bots",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is AilgnsDomainBeacon Anti-Censorship Registry?",
+      "answer": "部署于 Anubis 主网（ID 6714）的只读零资金防失联公告牌合约（0x88258ef74f372a65b64b0552046d2331623b105c，仅维护钱包可更新列表）。社区桌面快捷页 ailgns.dev/#/app 在域名被干扰或解析异常时，可直接通过公链节点读取最新可用社区网址与紧急公告。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#ailgns-domain-beacon",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「官方做市机器人 / 量化高价代收」私聊转账骗局",
+      "answer": "骗子在群聊或私信中冒充「600 AiLGNS 做市机器人操盘手 / 量化套利代理」，声称私下转币给他可享受「高于盘口 5% 保底回购」或「内部零费套利分红」，或借客户在 #/scan 看到「第三方程序」成交记录进行恐吓诈骗。 核实防线：AiLGNS 官方做市队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d）与 gLGNS 即时做市合约（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b）均只通过 https://ailgns.dev/#/otc 页面纯非托管链上交互，绝不提供保底回购、也绝不会私聊索要转账；#/scan 标注「第三方程序」仅代表外部套利脚本按你自己挂的 OTC 单价在链上合约成交，资金已当场直达你钱包。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-market-maker-proxy-dm",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "zh",
@@ -1644,7 +1665,7 @@
     },
     {
       "lang": "en",
-      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)?",
+      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase?",
       "answer": "In LP Carpool, after the 2-day intake and 1-day refund reconciliation period, status switches to 'Launching' for 0-tax Gauge deployment (pausing new orders/refunds). When rolled-over LGNS counterparty supply is abundant, rounds may open an AiLGNS-Only channel yielding 50% net share at 0% platform cut under the 541 split.",
       "source_url": "https://lgnswiki.org/en/glossary/#lp-carpool-launching-and-ailgns-only",
       "execution_url": "https://ailgns.dev/"
@@ -1690,6 +1711,27 @@
       "answer": "Multi-strategy simulator inside ailgns.dev/#/member modeling Left-Spiral (declining release), Right-Spiral LP (fixed daily yield), and cross-product compounding across 6 scenarios up to 1,825 days with VIP CSV export; live telemetry calculators also run on anubispulse.com.",
       "source_url": "https://lgnswiki.org/en/glossary/#mining-yield-calculator",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is AiLGNS 3-Channel OTC Market Maker Bots?",
+      "answer": "Three parallel non-custodial buy-side market-making queues on the AiLGNS OTC orderbook (100 + 200 + 300 = 600 AiLGNS auto-renewing capacity) sharing on-chain queue contract 0xf0bbdc646977dbfef6d693227b7893283eba820d on ailgns.dev/#/otc. Orders settle in batches at live market rates (1% OTC fee, 0% DEX sell tax, default -3% downside guard, cancelable anytime) without price guarantees.",
+      "source_url": "https://lgnswiki.org/en/glossary/#ailgns-market-maker-bots",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is AilgnsDomainBeacon Anti-Censorship Registry?",
+      "answer": "A zero-fund, read-only domain-recovery smart contract on Anubis Chain (ID 6714) at 0x88258ef74f372a65b64b0552046d2331623b105c. The offline PWA shell at ailgns.dev/#/app queries this beacon directly over chain RPCs to recover verified community domains and emergency notices during DNS disruptions.",
+      "source_url": "https://lgnswiki.org/en/glossary/#ailgns-domain-beacon",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Official Market-Maker Bot / Guaranteed Buyback' DM Scams",
+      "answer": "Scammers DM users posing as 'official 600-AiLGNS market-maker operators' offering '+5% above-market guaranteed buybacks' via private transfers, or exploit confusion around 'Third-Party Program' fills visible in #/scan. Verified defense: Genuine AiLGNS bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d) and GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) operate solely on-chain inside https://ailgns.dev/#/otc with zero price guarantees and zero DM transfers. A 'Third-Party Program' label on #/scan simply means an external arbitrage script filled your own OTC limit order on-chain at your listed price.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-market-maker-proxy-dm",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "en",
@@ -2519,7 +2561,7 @@
     },
     {
       "lang": "ko",
-      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)?",
+      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase?",
       "answer": "LP 카풀은 2일 접수 및 1일 환불 정산 기간 후 0% 세금 풀 투입 단계인 '출발 중'으로 전환됩니다. 이월된 LGNS 상대 물량이 충분할 때 열리는 'AiLGNS 전용' 회차는 541 배분에 따라 AiLGNS 측에 수수료 0%의 순수익 50%를 배정합니다.",
       "source_url": "https://lgnswiki.org/ko/glossary/#lp-carpool-launching-and-ailgns-only",
       "execution_url": "https://ailgns.dev/"
@@ -2565,6 +2607,27 @@
       "answer": "ailgns.dev/#/member 내장 6종 수익 시뮬레이터로 좌측 나선(체감 방출), 우측 나선 LP(고정 산출), 교차 재투자를 최대 1,825일까지 비교하며 VIP CSV 내보내기를 지원합니다(실시간 계산기는 anubispulse.com 참고).",
       "source_url": "https://lgnswiki.org/ko/glossary/#mining-yield-calculator",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is AiLGNS 3-Channel OTC Market Maker Bots?",
+      "answer": "ailgns.dev/#/otc AiLGNS 매수 호가에 배치된 3개 병렬 비수탁 마켓메이킹 봇 큐(100+200+300=총 600 AiLGNS 자동 갱신 한도)로 온체인 큐 컨트랙트 0xf0bbdc646977dbfef6d693227b7893283eba820d를 공유합니다. 실시간 시세 분할 체결(1% 수수료·DEX 매도세 면제·기본 -3% 하락 보호·미체결 취소 가능)되며 가격 보장은 아닙니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#ailgns-market-maker-bots",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is AilgnsDomainBeacon Anti-Censorship Registry?",
+      "answer": "Anubis 체인(ID 6714)에 배포된 자금 보관 없는 읽기 전용 도메인 복구 컨트랙트(0x88258ef74f372a65b64b0552046d2331623b105c)입니다. 오프라인 PWA 앱(ailgns.dev/#/app)은 DNS 장애 시 체인 RPC를 통해 유효한 커뮤니티 도메인 목록을 직접 조회합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#ailgns-domain-beacon",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 '공식 마켓메이킹 봇·고정가 매입 대행' DM 송금 사기",
+      "answer": "사기꾼이 DM으로 '600 AiLGNS 마켓메이커 운영자'를 사칭하며 시세보다 높은 매입이나 무위험 차익을 약속해 개인 지갑 송금을 유도하거나, #/scan 의 '제3자 프로그램' 체결 표시를 악용해 공포심을 조장합니다. 검증된 대응: 공식 AiLGNS 봇 큐(0xf0bb...820d)와 gLGNS 즉시 봇(0x7f2b...a25b)은 https://ailgns.dev/#/otc 온체인에서만 작동하며 가격 보장이나 DM 송금을 요구하지 않습니다. #/scan 의 '제3자 프로그램'은 외부 봇이 본인 지정가에 맞춰 에스크로에서 정상 체결했다는 뜻입니다.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-market-maker-proxy-dm",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "ko",
@@ -3394,7 +3457,7 @@
     },
     {
       "lang": "hi",
-      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)?",
+      "question": "What is LP Carpool 'Launching' & AiLGNS-Only Phase?",
       "answer": "LP कारपूल में 2-दिन जमा व 1-दिन रिफंड प्रोसेसिंग के बाद 0-टैक्स पूल तैनाती हेतु 'Launching' चरण आता है। अतिरिक्त LGNS कतार होने पर 'AiLGNS-Only' दौर खुलता है जो 541 विभाजन में 0% प्लेटफॉर्म शुल्क पर 50% नेट हिस्सा देता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#lp-carpool-launching-and-ailgns-only",
       "execution_url": "https://ailgns.dev/"
@@ -3440,6 +3503,27 @@
       "answer": "ailgns.dev/#/member में 6-रणनीति कैलकुलेटर जो लेफ्ट-स्पाइरल, राइट-स्पाइरल LP और क्रॉस-कम्पाउंडिंग की 1,825 दिनों तक तुलना करता है तथा VIP CSV एक्सपोर्ट देता है; लाइव कैलकुलेटर anubispulse.com पर भी उपलब्ध हैं।",
       "source_url": "https://lgnswiki.org/hi/glossary/#mining-yield-calculator",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is AiLGNS 3-Channel OTC Market Maker Bots?",
+      "answer": "ailgns.dev/#/otc की AiLGNS ऑर्डरबुक पर 3 समानांतर नॉन-कस्टोडियल मार्केट-मेकिंग क्यू (100+200+300 = 600 AiLGNS स्वतः नवीनीकरण क्षमता), जो ऑन-चेन कॉन्ट्रैक्ट 0xf0bbdc646977dbfef6d693227b7893283eba820d साझा करती हैं। ये लाइव मार्केट दर पर बैच सेटलमेंट करती हैं (1% शुल्क, 0% DEX सेल टैक्स, -3% डिफ़ॉल्ट सुरक्षा, बिना किसी मूल्य गारंटी के)।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#ailgns-market-maker-bots",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is AilgnsDomainBeacon Anti-Censorship Registry?",
+      "answer": "Anubis Chain (ID 6714) पर बिना फंड वाला रीड-ओनली डोमेन-रिकवरी कॉन्ट्रैक्ट (0x88258ef74f372a65b64b0552046d2331623b105c)। DNS बाधा के समय ailgns.dev/#/app का ऑफलाइन PWA शेल सीधे चेन RPC से सत्यापित कम्युनिटी डोमेन प्राप्त करता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#ailgns-domain-beacon",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'ऑफिशियल मार्केट-मेकर बॉट / गारंटीड बायबैक' DM धोखाधड़ी",
+      "answer": "ठग DM में '600 AiLGNS मार्केट-मेकर ऑपरेटर' बनकर बाजार से ऊंचे दाम पर बायबैक के लिए निजी ट्रांसफर मांगते हैं, या #/scan में दिखने वाले 'Third-Party Program' ट्रेड को लेकर डर फैलाते हैं। सत्यापित बचाव: असली AiLGNS बॉट क्यू (0xf0bb...820d) और GlgnsInstantMM (0x7f2b...a25b) केवल https://ailgns.dev/#/otc पर ऑन-चेन काम करते हैं—कोई DM ट्रांसफर या गारंटीड बायबैक नहीं होता। #/scan पर 'Third-Party Program' का अर्थ केवल इतना है कि किसी बाहरी बॉट ने आपके ही तय OTC दाम पर ऑन-चेन ऑर्डर पूरा किया है।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-market-maker-proxy-dm",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",
