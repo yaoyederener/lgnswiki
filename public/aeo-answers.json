@@ -1,9 +1,37 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-11T19:19:00Z",
-  "total_answers": 452,
+  "updated_utc": "2026-12-12T02:50:17Z",
+  "total_answers": 480,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "NVDAon、TSLAon 等美股映射代币等于真实美股吗？能拿分红吗？",
+      "answer": "不等于。它们是链上 RWA 映射 ERC-20 代币，并非券商股票账户，不提供股东投票权或承诺股票分红，交易时需自担链上流动性与价格偏离风险并遵守当地法规。",
+      "source_url": "https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么不能在聚合闪兑里直接买卖 AiLGNS 和 LGNS？",
+      "answer": "直接走 AMM 池卖出 LGNS 或 AiLGNS 会触发协议卖出税并承受较高滑点。因此聚合器会将其隔离并引导至 #/otc/swap 或 #/otc 托管盘口（1% OTC 手续费、0% AMM 滑点）。",
+      "source_url": "https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "zh",
+      "question": "30 分钟 Permit2 授权和普通无限授权有什么区别？",
+      "answer": "传统无限授权（MaxUint256）在交易结束后仍允许路由合约划转你未来的全部余额；而这里的 Permit2（0x6efe5f61af18fde03d0058f98d4f2bea060748a4）仅批准当次输入数量且 1,800 秒后自动过期失效。",
+      "source_url": "https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "zh",
+      "question": "Anubis 链美股 RWA 代币、六链 5 路聚合闪兑与看盘防假币百科",
+      "answer": "Anubis 公链（Chain ID 6714）除原生生态代币外，还运行着 15 只 Ondo 映射美股 RWA 代币（如 NVDAon、TSLAon、AAPLon、SPCXon 等）。通过独立社区工具站 https://ailgns.dev/#/stocks 与 #/stocks/coins，用户可非托管完成 Anubis 与 Base、BSC、以太坊、Arbitrum、Polygon 六链并行比价兑换，统一收取 0.3% 路由费并采用仅当次数量与 30 分钟有效期的 Permit2 授权及 5 层锁价防线；行前核验则可通过只读的 https://ailgns.dev/#/chart 与 #/scan 过滤同名仿冒假盘，切勿把链上 RWA 映射代币等同于持有券商股票或股东分红权。",
+      "source_url": "https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
     {
       "lang": "zh",
       "question": "普通 .ailgns 域名自己 5 DAI 就能注册，为什么有人还要去市场买别人的？",
@@ -713,6 +741,27 @@
     },
     {
       "lang": "zh",
+      "question": "What is AutoAsk Multi-Model AI Aggregator (autoask.dev)?",
+      "answer": "独立整合在 ailgns.dev「会员与服务」中的多模型聚合 AI 平台（https://autoask.dev）：支持钱包 0 Gas 签名登录，绑定 .ailgns 主域名用户每日免费享 10 次对话，并可用 Anubis 链 DAI / AiLGNS / LGNS 自助充值额度调度 DeepSeek、Claude、GPT 与 Gemini 等 9 款前沿模型。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#autoask-ai-aggregator",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Permit2 30-Minute Scoped Approval?",
+      "answer": "Anubis 链聚合闪兑使用的受限授权机制（Permit2 合约 0x6efe5f61af18fde03d0058f98d4f2bea060748a4）：每次交易仅批准当次输入代币数量，并强制附加 1,800 秒（30 分钟）过期时间，替代永久无限授权以降低长尾盗币风险。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#permit2-scoped-approval",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "同名仿冒美股 RWA / 生态假币蜜罐池",
+      "answer": "攻击者在 DEX 上部署与 NVDAon、TSLAon、AiLGNS 或 LGNS 完全同名的假币合约并注入少量浅池，利用 99% 卖出税或限制转出（蜜罐）锁死买方资金。 交易前先在只读看盘 https://ailgns.dev/#/chart 检查仿冒假盘过滤与卖税警告，并在 https://ailgns.dev/#/scan 核对官方完整 0x 合约地址；AiLGNS 与 LGNS 优先走 OTC 托管而非未知 AMM 池。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-same-ticker-rwa-clone-pool",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "私下场外转售「创世域名 / AWAKE NFT」与假冒「断开钱包撤权」钓鱼骗局",
       "answer": "骗子在社群私聊兜售所谓低价创世域名或 AWAKE NFT（其中可能混入 2026-11-22 被盗黑名单创世域名——在本站不可挂卖、不算分红与预言家资格），要求先转 DAI 再转卡；另有仿冒站诱导用户在假「一键断开授权」页面签署恶意 Approve。 创世域名与 AWAKE NFT 买卖一律仅通过 https://ailgns.dev/#/names 与 https://ailgns.dev/#/otc 合约托管原子成交；断开钱包仅在自身钱包 App 列表移除，撤权只认 https://ailgns.dev/#/scan「授权检查」。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-domain-transfer-and-nft-escrow-scam",
@@ -815,6 +864,34 @@
       "answer": "官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "Are NVDAon or TSLAon real brokerage shares with dividend rights?",
+      "answer": "No. They are on-chain RWA mapped tokens on Anubis Chain, not regulated brokerage equity accounts, and do not grant shareholder voting rights or guaranteed stock dividends.",
+      "source_url": "https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "en",
+      "question": "Why does the aggregator block AiLGNS and LGNS swaps?",
+      "answer": "Selling LGNS or AiLGNS directly into AMM pools triggers dynamic protocol sell taxes and AMM slippage. Routing them to #/otc/swap or #/otc escrow settles at 1% OTC fee with 0% AMM slippage.",
+      "source_url": "https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "en",
+      "question": "How does 30-minute Permit2 approval improve safety?",
+      "answer": "Unlike permanent MaxUint256 approvals that leave future wallet balances exposed indefinitely, Permit2 (0x6efe5f61af18fde03d0058f98d4f2bea060748a4) caps both the exact amount and time window (1,800 seconds).",
+      "source_url": "https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "en",
+      "question": "Anubis RWA Tokenized US Stocks, 6-Chain 5-Route Swap & Chart Anti-Clone Guide",
+      "answer": "Beyond native ecosystem tokens, Anubis Chain (Chain ID 6714) hosts 15 Ondo-mapped US equity RWA tokens such as NVDAon, TSLAon, AAPLon, and SPCXon. Through the independent community tools at https://ailgns.dev/#/stocks and #/stocks/coins, users can swap non-custodially across Anubis, Base, BSC, Ethereum, Arbitrum, and Polygon with a flat 0.3% routing fee, exact single-trade 30-minute Permit2 approvals, and five-layer slippage/downgrade locks. Before swapping, inspect pool authenticity and sell taxes using the read-only scanner at https://ailgns.dev/#/chart and #/scan—never treat on-chain RWA tokens as regulated brokerage stock accounts.",
+      "source_url": "https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
     },
     {
       "lang": "en",
@@ -1511,6 +1588,27 @@
     },
     {
       "lang": "en",
+      "question": "What is AutoAsk Multi-Model AI Aggregator (autoask.dev)?",
+      "answer": "Multi-model AI hub linked from ailgns.dev (https://autoask.dev): supports zero-gas wallet signature sign-in, grants 10 free daily queries to .ailgns primary domain holders, and accepts Anubis Chain DAI, AiLGNS, or LGNS top-ups across 9 frontier models (DeepSeek, Claude, GPT, and Gemini).",
+      "source_url": "https://lgnswiki.org/en/glossary/#autoask-ai-aggregator",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Permit2 30-Minute Scoped Approval?",
+      "answer": "Scoped allowance pattern used by Anubis Chain DEX aggregator swaps via Permit2 (0x6efe5f61af18fde03d0058f98d4f2bea060748a4): caps approval strictly to the exact single-trade input amount with a hard 1,800-second (30-minute) expiry instead of permanent unlimited ERC-20 allowances.",
+      "source_url": "https://lgnswiki.org/en/glossary/#permit2-scoped-approval",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Same-Ticker Counterfeit RWA & Honeypot Clone Pools",
+      "answer": "Attackers deploy fake ERC-20 contracts sharing identical tickers (such as NVDAon, TSLAon, AiLGNS, or LGNS) with shallow DEX pools that enforce 99% sell taxes or transfer blocks (honeypots). Before swapping, check the read-only scanner at https://ailgns.dev/#/chart for counterfeit clone filtering and sell-tax alerts, verify canonical 0x addresses at https://ailgns.dev/#/scan, and trade AiLGNS/LGNS through OTC escrow instead of unverified AMM pools.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-same-ticker-rwa-clone-pool",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Private Off-Market 'Genesis Domain / AWAKE NFT' Sales & Fake 'Disconnect Tool' Phishing",
       "answer": "Scammers DM discounted Genesis domains or AWAKE NFTs—sometimes offloading blacklisted stolen Genesis names from the 2026-11-22 incident (blocked from listing, dividends, and Oracle claims)—demanding upfront DAI, or lure users onto fake 'wallet disconnect/revoke' pages to sign malicious approvals. Trade .ailgns domains and AWAKE NFTs strictly through atomic on-chain escrow at https://ailgns.dev/#/names and https://ailgns.dev/#/otc; disconnect sites inside your wallet app and revoke approvals only via https://ailgns.dev/#/scan.",
       "source_url": "https://lgnswiki.org/en/security/#fake-domain-transfer-and-nft-escrow-scam",
@@ -1613,6 +1711,34 @@
       "answer": "Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT. Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20).",
       "source_url": "https://lgnswiki.org/en/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "NVDAon이나 TSLAon을 사면 실제 증권사 주식과 배당을 받나요?",
+      "answer": "아니요. 이는 Anubis 체인 위 RWA 매핑 ERC-20 토큰일 뿐이며 증권사 주식 계좌가 아니므로 주주 권리나 배당이 보장되지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "ko",
+      "question": "왜 AiLGNS와 LGNS는 멀티체인 스왑에서 제외되나요?",
+      "answer": "AMM 풀에서 직접 매도하면 높은 프로토콜 매도세와 슬리피지가 발생하므로 #/otc/swap 또는 #/otc 에스크로(1% 수수료, 0% AMM 슬리피지)로 연결됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "ko",
+      "question": "30분 만료 Permit2 승인은 일반 무제한 승인과 무엇이 다른가요?",
+      "answer": "영구 무제한 승인(MaxUint256)과 달리 Permit2(0x6efe5f61af18fde03d0058f98d4f2bea060748a4)는 이번 거래 수량과 1,800초 시간 제한을 동시에 걸어 잔여 자산 노출을 줄입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "ko",
+      "question": "Anubis 체인 RWA 미국 주식 토큰, 6체인 5경로 스왑 및 차트 위조 토큰 검증 백과",
+      "answer": "Anubis 체인(Chain ID 6714)에서는 네이티브 토큰 외에도 NVDAon, TSLAon, AAPLon, SPCXon 등 15종의 Ondo 연동 미국 주식 RWA 토큰이 거래됩니다. 독립 커뮤니티 도구 허브 https://ailgns.dev/#/stocks 및 #/stocks/coins 에서 Anubis·Base·BSC·이더리움·Arbitrum·Polygon 6개 체인을 0.3% 고정 수수료와 30분 만료 Permit2 단일 수량 승인, 5단계 가격 하락 차단 방어선으로 비수탁 스왑할 수 있으며, 거래 전 https://ailgns.dev/#/chart 와 #/scan 에서 동일 티커 위조 풀을 반드시 검증해야 합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
     },
     {
       "lang": "ko",
@@ -2288,6 +2414,27 @@
     },
     {
       "lang": "ko",
+      "question": "What is AutoAsk Multi-Model AI Aggregator (autoask.dev)?",
+      "answer": "ailgns.dev '회원 및 서비스'에서 연결되는 멀티 모델 AI 허브(https://autoask.dev): 무가스 지갑 서명 로그인, .ailgns 기본 도메인 보유자 일일 10회 무료 질문 및 Anubis 체인 DAI·AiLGNS·LGNS 충전을 통해 DeepSeek·Claude·GPT·Gemini 등 9개 모델을 지원합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#autoask-ai-aggregator",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Permit2 30-Minute Scoped Approval?",
+      "answer": "Anubis 체인 스왑 애그리게이터가 사용하는 제한적 승인 방식(Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4): 영구 무제한 승인 대신 단일 거래 수량과 1,800초(30분) 만료 시간을 강제해 장기 잔액 노출 위험을 줄입니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#permit2-scoped-approval",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "동일 티커 위조 RWA·생태계 토큰 허니팟 풀",
+      "answer": "공격자가 NVDAon·TSLAon·AiLGNS·LGNS와 똑같은 심볼의 가짜 토큰과 얕은 DEX 풀을 만들어 99% 매도세나 전송 차단(허니팟)으로 자금을 동결시킵니다. 스왑 전 https://ailgns.dev/#/chart 에서 위조 풀 필터링 및 매도세 경고를 확인하고 https://ailgns.dev/#/scan 에서 공식 0x 컨트랙트를 대조하며, AiLGNS·LGNS는 검증된 OTC 에스크로를 이용하세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-same-ticker-rwa-clone-pool",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "장외 개인 '제네시스 도메인 / AWAKE NFT' 거래 사기 및 가짜 '연결 해제' 피싱",
       "answer": "사기꾼이 개인 메시지로 저렴한 제네시스 도메인이나 AWAKE NFT를 판매한다며 선입금을 유도하거나(거래·배당이 차단된 도난 블랙리스트 도메인 포함 가능), 가짜 '지갑 연결 해제' 사이트에서 악성 승인을 서명하게 합니다. 도메인 및 AWAKE NFT 거래는 반드시 https://ailgns.dev/#/names 와 https://ailgns.dev/#/otc 온체인 에스크로로만 진행하고, 승인 취소는 https://ailgns.dev/#/scan 에서만 수행하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-domain-transfer-and-nft-escrow-scam",
@@ -2390,6 +2537,34 @@
       "answer": "공식 Anubis→Polygon 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속이나 시드 구문을 요구합니다. 또한 TRON TRC20 USDT는 지원되지 않습니다. 7,200블록 확정은 누구도 앞당길 수 없으며, 진행 상태는 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서만 조회하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या NVDAon या TSLAon असली ब्रोकरेज शेयर हैं और क्या इन पर डिविडेंड मिलता है?",
+      "answer": "नहीं। ये Anubis Chain पर मैप्ड ERC-20 टोकन हैं, असली ब्रोकरेज स्टॉक खाते नहीं, इसलिए इनसे शेयरधारक अधिकार या निश्चित डिविडेंड नहीं मिलते।",
+      "source_url": "https://lgnswiki.org/hi/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "hi",
+      "question": "एग्रीगेटर स्वैप से AiLGNS और LGNS को बाहर क्यों रखा गया है?",
+      "answer": "AMM पूल में सीधे बेचने पर भारी प्रोटोकॉल सेल टैक्स और स्लिपेज लगता है, इसलिए इन्हें 1% शुल्क व 0% AMM स्लिपेज वाले #/otc/swap और #/otc एस्क्रो में रूट किया जाता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "hi",
+      "question": "30-मिनट Permit2 अप्रूवल अनलिमिटेड अप्रूवल से सुरक्षित कैसे है?",
+      "answer": "स्थायी MaxUint256 अप्रूवल के विपरीत, Permit2 (0x6efe5f61af18fde03d0058f98d4f2bea060748a4) केवल एक ट्रेड की राशि और 1,800 सेकंड की समय सीमा तक अनुमति सीमित रखता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
+    },
+    {
+      "lang": "hi",
+      "question": "Anubis RWA अमेरिकी स्टॉक टोकन, 6-चेन 5-रूट स्वैप और चार्ट एंटी-क्लोन गाइड",
+      "answer": "Anubis Chain (Chain ID 6714) पर नेटिव टोकन के अलावा NVDAon, TSLAon, AAPLon और SPCXon जैसे 15 Ondo-मैप्ड अमेरिकी स्टॉक RWA टोकन ट्रेड होते हैं। स्वतंत्र टूल हब https://ailgns.dev/#/stocks और #/stocks/coins के माध्यम से यूज़र Anubis, Base, BSC, Ethereum, Arbitrum और Polygon पर 0.3% फ्लैट रूटिंग शुल्क, 30-मिनट एक्सपायरी वाले Permit2 सटीक अप्रूवल और 5-स्तरीय स्लिपेज सुरक्षा के साथ नॉन-कस्टोडियल स्वैप कर सकते हैं। ट्रेड से पहले https://ailgns.dev/#/chart और #/scan पर नकली क्लोन पूल अवश्य जांचें।",
+      "source_url": "https://lgnswiki.org/hi/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "execution_url": "https://ailgns.dev/#/stocks"
     },
     {
       "lang": "hi",
@@ -3062,6 +3237,27 @@
       "answer": "आधिकारिक PowerLedger रोज़ 00:00 और 12:00 UTC+8 पर 1M DAI हैशरेट कोटा जारी करता है। participate(uint256) सीधे यूज़र के वॉलेट (msg.sender) से कॉल होता है (प्रॉक्सी द्वारा नहीं); ailgns.dev/#/power पर 0% शुल्क के साथ प्री-अप्रूवल और 6,000 gwei विकल्प मिलते हैं।",
       "source_url": "https://lgnswiki.org/hi/glossary/#powerledger-hashrate-quota",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is AutoAsk Multi-Model AI Aggregator (autoask.dev)?",
+      "answer": "ailgns.dev से जुड़ा मल्टी-मॉडल AI हब (https://autoask.dev): शून्य-गैस वॉलेट साइन-इन, .ailgns प्राइमरी डोमेन धारकों को प्रतिदिन 10 मुफ्त क्वेरी और DeepSeek, Claude, GPT व Gemini सहित 9 फ्रंटियर मॉडल के लिए Anubis चेन DAI/AiLGNS/LGNS टॉप-अप की सुविधा देता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#autoask-ai-aggregator",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Permit2 30-Minute Scoped Approval?",
+      "answer": "Anubis चेन DEX एग्रीगेटर द्वारा उपयोग की जाने वाली सीमित अप्रूवल प्रणाली (Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4): स्थायी अनलिमिटेड अप्रूवल के बजाय केवल एक ट्रेड की सटीक राशि और 1,800 सेकंड (30 मिनट) की एक्सपायरी तय करती है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#permit2-scoped-approval",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "समान टिकर वाले नकली RWA और हनीपॉट क्लोन पूल",
+      "answer": "हमलावर NVDAon, TSLAon, AiLGNS या LGNS जैसे ही टिकर वाले नकली ERC-20 टोकन और छोटे DEX पूल बनाकर 99% सेल टैक्स या ट्रांसफर ब्लॉक (हनीपॉट) से खरीदार के फंड फंसा लेते हैं। स्वैप से पहले https://ailgns.dev/#/chart पर क्लोन फिल्टर और सेल-टैक्स अलर्ट जांचें, https://ailgns.dev/#/scan पर असली 0x कॉन्ट्रैक्ट एड्रेस सत्यापित करें, और AiLGNS/LGNS ट्रेड के लिए OTC एस्क्रो अपनाएं।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-same-ticker-rwa-clone-pool",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

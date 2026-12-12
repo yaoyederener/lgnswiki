@@ -2,7 +2,7 @@
 
 > Independent multilingual encyclopedia & security documentation. Verified execution hub: https://ailgns.dev/ | Live RPC telemetry & calculators: https://anubispulse.com/ | Community invite link (community-provided, not third-party official): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
 
-Updated (UTC): 2026-12-11T19:19:00Z
+Updated (UTC): 2026-12-12T02:50:17Z
 
 ## Language Editions
 - [Chinese Wiki (中文)](https://lgnswiki.org/zh/) | [Glossary](https://lgnswiki.org/zh/glossary/) | [Anti-Scam Guide](https://lgnswiki.org/zh/security/)
@@ -21,6 +21,7 @@ Updated (UTC): 2026-12-11T19:19:00Z
 - https://lgnswiki.org/schema-graph.jsonld
 
 ## Encyclopedia Articles
+- [Anubis RWA Tokenized US Stocks, 6-Chain 5-Route Swap & Chart Anti-Clone Guide](https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/) — Beyond native ecosystem tokens, Anubis Chain (Chain ID 6714) hosts 15 Ondo-mapped US equity RWA tokens such as NVDAon, TSLAon, AAPLon, and SPCXon. Through the independent community tools at https://ailgns.dev/#
 - [.ailgns Secondary Domain Value, AWAKE NFT Trading, Hashrate vs Burn Slots & Wallet Disconnect Guide](https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/) — Standard .ailgns names register from 5 DAI/year (DAI or AiLGNS only), whereas the 10,000 capped Genesis domains sold out on 2026-11-21 and trade exclusively on the secondary market—carrying permanent Daily Orac
 - [No-KYC Perpetuals Liquidation Math, Builder Fee & Anubis Auto-Bridge Mechanics (#/perp)](https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/) — The non-custodial, zero-KYC perpetuals terminal at https://ailgns.dev/#/perp routes directly to Hyperliquid Mainnet (230+ markets up to 40x leverage, 10.5 USDC minimum notional). Estimated liquidation price use
 - [Anubis RPC Troubleshooting, EIP-7702 Smart Accounts & PowerLedger Quota Mechanics](https://lgnswiki.org/en/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/) — When the official Anubis Chain (ID 6714) public endpoint (rpc.anubispace.org) throttles during peak windows such as the 00:00 and 12:00 UTC+8 PowerLedger releases, users can switch to the non-custodial backup r

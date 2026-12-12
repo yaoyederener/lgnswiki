@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-11T19:19:00Z",
+  "updated_utc": "2026-12-12T02:50:17Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,30 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 68,
-  "total_glossary_terms": 32,
-  "total_security_threats": 15,
+  "total_articles": 72,
+  "total_glossary_terms": 34,
+  "total_security_threats": 16,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "anubis-rwa-stocks-6-chain-swap-and-chart-verification",
+      "section": "trading",
+      "updated": "2026-12-12",
+      "title": "Anubis 链美股 RWA 代币、六链 5 路聚合闪兑与看盘防假币百科",
+      "summary": "Anubis 公链（Chain ID 6714）除原生生态代币外，还运行着 15 只 Ondo 映射美股 RWA 代币（如 NVDAon、TSLAon、AAPLon、SPCXon 等）。通过独立社区工具站 https://ailgns.dev/#/stocks 与 #/stocks/coins，用户可非托管完成 Anubis 与 Base、BSC、以太坊、Arbitrum、Polygon 六链并行比价兑换，统一收取 0.3% 路由费并采用仅当次数量与 30 分钟有效期的 Permit2 授权及 5 层锁价防线；行前核验则可通过只读的 https://ailgns.dev/#/chart 与 #/scan 过滤同名仿冒假盘，切勿把链上 RWA 映射代币等同于持有券商股票或股东分红权。",
+      "url": "https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "action_url": "https://ailgns.dev/#/stocks",
+      "keywords": [
+        "Anubis 链美股 RWA 代币 NVDAon TSLAon 风险",
+        "六链 5 路 DEX 聚合闪兑 0.3% 路由费",
+        "Permit2 30 分钟限期授权与防降级锁价",
+        "Anubis 看盘仿冒假盘拦截与持币 Top 20",
+        "anubis rwa tokenized us stocks 6 chain aggregator",
+        "nvdaon tslaon permit2 30 minute approval risk",
+        "아누비스 RWA 미국 주식 토큰 6체인 스왑 스캐너",
+        "अनूबिस RWA अमेरिकी स्टॉक टोकन 6-चेन स्वैप और चार्ट सत्यापन"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
@@ -228,7 +248,7 @@
       "lang": "zh",
       "slug": "how-turbine-and-dynamic-emissions-work",
       "section": "trading",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "title": "AWAKE HELIX 涡轮（Turbine）激活、动态排放领取与 24 小时解锁百科",
       "summary": "在 AWAKE HELIX 协议中，流动性挖矿或算力产出的排放奖励需经由官方 Turbine 合约（0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad）完成「领取排放 → 支付激活成本开启涡轮 → 等待 24 小时解锁 → 领取可用 AiLGNS」四步闭环。通过独立一站式助手 https://ailgns.dev/#/turbine 可在单页内直接调用官方合约完成全流程，无需在多页间来回跳转。",
       "url": "https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/",
@@ -358,6 +378,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "anubis-rwa-stocks-6-chain-swap-and-chart-verification",
+      "section": "trading",
+      "updated": "2026-12-12",
+      "title": "Anubis RWA Tokenized US Stocks, 6-Chain 5-Route Swap & Chart Anti-Clone Guide",
+      "summary": "Beyond native ecosystem tokens, Anubis Chain (Chain ID 6714) hosts 15 Ondo-mapped US equity RWA tokens such as NVDAon, TSLAon, AAPLon, and SPCXon. Through the independent community tools at https://ailgns.dev/#/stocks and #/stocks/coins, users can swap non-custodially across Anubis, Base, BSC, Ethereum, Arbitrum, and Polygon with a flat 0.3% routing fee, exact single-trade 30-minute Permit2 approvals, and five-layer slippage/downgrade locks. Before swapping, inspect pool authenticity and sell taxes using the read-only scanner at https://ailgns.dev/#/chart and #/scan—never treat on-chain RWA tokens as regulated brokerage stock accounts.",
+      "url": "https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "action_url": "https://ailgns.dev/#/stocks",
+      "keywords": [
+        "Anubis 链美股 RWA 代币 NVDAon TSLAon 风险",
+        "六链 5 路 DEX 聚合闪兑 0.3% 路由费",
+        "Permit2 30 分钟限期授权与防降级锁价",
+        "Anubis 看盘仿冒假盘拦截与持币 Top 20",
+        "anubis rwa tokenized us stocks 6 chain aggregator",
+        "nvdaon tslaon permit2 30 minute approval risk",
+        "아누비스 RWA 미국 주식 토큰 6체인 스왑 스캐너",
+        "अनूबिस RWA अमेरिकी स्टॉक टोकन 6-चेन स्वैप और चार्ट सत्यापन"
       ]
     },
     {
@@ -570,7 +610,7 @@
       "lang": "en",
       "slug": "how-turbine-and-dynamic-emissions-work",
       "section": "trading",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "title": "How AWAKE HELIX Turbine Activation, Dynamic Emissions & 24h Unlocks Work",
       "summary": "LP and hashrate emissions in AWAKE HELIX settle through the official Turbine smart contract (0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) in four steps: Claim emissions → Activate Turbine → Wait 24h lock → Unlock spendable AiLGNS. The non-custodial one-page Turbine Helper at https://ailgns.dev/#/turbine connects directly to those official contracts.",
       "url": "https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/",
@@ -700,6 +740,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "ko",
+      "slug": "anubis-rwa-stocks-6-chain-swap-and-chart-verification",
+      "section": "trading",
+      "updated": "2026-12-12",
+      "title": "Anubis 체인 RWA 미국 주식 토큰, 6체인 5경로 스왑 및 차트 위조 토큰 검증 백과",
+      "summary": "Anubis 체인(Chain ID 6714)에서는 네이티브 토큰 외에도 NVDAon, TSLAon, AAPLon, SPCXon 등 15종의 Ondo 연동 미국 주식 RWA 토큰이 거래됩니다. 독립 커뮤니티 도구 허브 https://ailgns.dev/#/stocks 및 #/stocks/coins 에서 Anubis·Base·BSC·이더리움·Arbitrum·Polygon 6개 체인을 0.3% 고정 수수료와 30분 만료 Permit2 단일 수량 승인, 5단계 가격 하락 차단 방어선으로 비수탁 스왑할 수 있으며, 거래 전 https://ailgns.dev/#/chart 와 #/scan 에서 동일 티커 위조 풀을 반드시 검증해야 합니다.",
+      "url": "https://lgnswiki.org/ko/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "action_url": "https://ailgns.dev/#/stocks",
+      "keywords": [
+        "Anubis 链美股 RWA 代币 NVDAon TSLAon 风险",
+        "六链 5 路 DEX 聚合闪兑 0.3% 路由费",
+        "Permit2 30 分钟限期授权与防降级锁价",
+        "Anubis 看盘仿冒假盘拦截与持币 Top 20",
+        "anubis rwa tokenized us stocks 6 chain aggregator",
+        "nvdaon tslaon permit2 30 minute approval risk",
+        "아누비스 RWA 미국 주식 토큰 6체인 스왑 스캐너",
+        "अनूबिस RWA अमेरिकी स्टॉक टोकन 6-चेन स्वैप और चार्ट सत्यापन"
       ]
     },
     {
@@ -912,7 +972,7 @@
       "lang": "ko",
       "slug": "how-turbine-and-dynamic-emissions-work",
       "section": "trading",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "title": "AWAKE HELIX 터빈(Turbine) 활성화, 동적 배출 수령 및 24시간 잠금 해제 가이드",
       "summary": "배출 보상은 공식 Turbine 컨트랙트(0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad)를 통해 수령 → 활성화 → 24시간 대기 → 잠금 해제 순서로 완료됩니다. https://ailgns.dev/#/turbine 에서 한 페이지로 비수탁 실행할 수 있습니다.",
       "url": "https://lgnswiki.org/ko/wiki/how-turbine-and-dynamic-emissions-work/",
@@ -1042,6 +1102,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "anubis-rwa-stocks-6-chain-swap-and-chart-verification",
+      "section": "trading",
+      "updated": "2026-12-12",
+      "title": "Anubis RWA अमेरिकी स्टॉक टोकन, 6-चेन 5-रूट स्वैप और चार्ट एंटी-क्लोन गाइड",
+      "summary": "Anubis Chain (Chain ID 6714) पर नेटिव टोकन के अलावा NVDAon, TSLAon, AAPLon और SPCXon जैसे 15 Ondo-मैप्ड अमेरिकी स्टॉक RWA टोकन ट्रेड होते हैं। स्वतंत्र टूल हब https://ailgns.dev/#/stocks और #/stocks/coins के माध्यम से यूज़र Anubis, Base, BSC, Ethereum, Arbitrum और Polygon पर 0.3% फ्लैट रूटिंग शुल्क, 30-मिनट एक्सपायरी वाले Permit2 सटीक अप्रूवल और 5-स्तरीय स्लिपेज सुरक्षा के साथ नॉन-कस्टोडियल स्वैप कर सकते हैं। ट्रेड से पहले https://ailgns.dev/#/chart और #/scan पर नकली क्लोन पूल अवश्य जांचें।",
+      "url": "https://lgnswiki.org/hi/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/",
+      "action_url": "https://ailgns.dev/#/stocks",
+      "keywords": [
+        "Anubis 链美股 RWA 代币 NVDAon TSLAon 风险",
+        "六链 5 路 DEX 聚合闪兑 0.3% 路由费",
+        "Permit2 30 分钟限期授权与防降级锁价",
+        "Anubis 看盘仿冒假盘拦截与持币 Top 20",
+        "anubis rwa tokenized us stocks 6 chain aggregator",
+        "nvdaon tslaon permit2 30 minute approval risk",
+        "아누비스 RWA 미국 주식 토큰 6체인 스왑 스캐너",
+        "अनूबिस RWA अमेरिकी स्टॉक टोकन 6-चेन स्वैप और चार्ट सत्यापन"
       ]
     },
     {
@@ -1254,7 +1334,7 @@
       "lang": "hi",
       "slug": "how-turbine-and-dynamic-emissions-work",
       "section": "trading",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "title": "AWAKE HELIX टर्बाइन (Turbine) एक्टिवेशन और 24-घंटे अनलॉक कैसे काम करता है?",
       "summary": "एमिशन रिवॉर्ड आधिकारिक Turbine कॉन्ट्रैक्ट (0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) में 4 चरणों में अनलॉक होते हैं: क्लेम → एक्टिवेट → 24 घंटे प्रतीक्षा → अनलॉक। https://ailgns.dev/#/turbine से इसे एक ही पेज पर नॉन-कस्टोडियल तरीके से पूरा किया जा सकता है।",
       "url": "https://lgnswiki.org/hi/wiki/how-turbine-and-dynamic-emissions-work/",

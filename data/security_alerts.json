@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-same-ticker-rwa-clone-pool",
+      "severity": "high",
+      "zh": [
+        "同名仿冒美股 RWA / 生态假币蜜罐池",
+        "攻击者在 DEX 上部署与 NVDAon、TSLAon、AiLGNS 或 LGNS 完全同名的假币合约并注入少量浅池，利用 99% 卖出税或限制转出（蜜罐）锁死买方资金。",
+        "交易前先在只读看盘 https://ailgns.dev/#/chart 检查仿冒假盘过滤与卖税警告，并在 https://ailgns.dev/#/scan 核对官方完整 0x 合约地址；AiLGNS 与 LGNS 优先走 OTC 托管而非未知 AMM 池。"
+      ],
+      "en": [
+        "Same-Ticker Counterfeit RWA & Honeypot Clone Pools",
+        "Attackers deploy fake ERC-20 contracts sharing identical tickers (such as NVDAon, TSLAon, AiLGNS, or LGNS) with shallow DEX pools that enforce 99% sell taxes or transfer blocks (honeypots).",
+        "Before swapping, check the read-only scanner at https://ailgns.dev/#/chart for counterfeit clone filtering and sell-tax alerts, verify canonical 0x addresses at https://ailgns.dev/#/scan, and trade AiLGNS/LGNS through OTC escrow instead of unverified AMM pools."
+      ],
+      "ko": [
+        "동일 티커 위조 RWA·생태계 토큰 허니팟 풀",
+        "공격자가 NVDAon·TSLAon·AiLGNS·LGNS와 똑같은 심볼의 가짜 토큰과 얕은 DEX 풀을 만들어 99% 매도세나 전송 차단(허니팟)으로 자금을 동결시킵니다.",
+        "스왑 전 https://ailgns.dev/#/chart 에서 위조 풀 필터링 및 매도세 경고를 확인하고 https://ailgns.dev/#/scan 에서 공식 0x 컨트랙트를 대조하며, AiLGNS·LGNS는 검증된 OTC 에스크로를 이용하세요."
+      ],
+      "hi": [
+        "समान टिकर वाले नकली RWA और हनीपॉट क्लोन पूल",
+        "हमलावर NVDAon, TSLAon, AiLGNS या LGNS जैसे ही टिकर वाले नकली ERC-20 टोकन और छोटे DEX पूल बनाकर 99% सेल टैक्स या ट्रांसफर ब्लॉक (हनीपॉट) से खरीदार के फंड फंसा लेते हैं।",
+        "स्वैप से पहले https://ailgns.dev/#/chart पर क्लोन फिल्टर और सेल-टैक्स अलर्ट जांचें, https://ailgns.dev/#/scan पर असली 0x कॉन्ट्रैक्ट एड्रेस सत्यापित करें, और AiLGNS/LGNS ट्रेड के लिए OTC एस्क्रो अपनाएं।"
+      ]
+    },
+    {
       "id": "fake-domain-transfer-and-nft-escrow-scam",
       "severity": "high",
       "zh": [

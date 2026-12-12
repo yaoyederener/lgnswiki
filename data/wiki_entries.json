@@ -2,6 +2,194 @@
   "version": 1,
   "entries": [
     {
+      "slug": "anubis-rwa-stocks-6-chain-swap-and-chart-verification",
+      "section": "trading",
+      "updated": "2026-12-12",
+      "infobox": [
+        [
+          "Supported Chains",
+          "Anubis (6714) · Base (8453) · BSC (56) · ETH (1) · ARB (42161) · POL (137)"
+        ],
+        [
+          "Anubis RWA Stocks",
+          "15 Ondo-Mapped US Stock Tokens (e.g., NVDAon 0xcc1b...0a5d)"
+        ],
+        [
+          "Routing Fee & TTL",
+          "0.3% (30 bps) Flat Fee · 45s Quote Expiry · 1,800s Permit2 Approval"
+        ],
+        [
+          "Permit2 / Router",
+          "Permit2 0x6efe...48a4 · UniversalRouter 0x8df6...0257"
+        ],
+        [
+          "Market Scanner",
+          "ailgns.dev/#/chart (Archive-Node Swap Logs & Anti-Clone Filter)"
+        ],
+        [
+          "OTC Exclusions",
+          "AiLGNS & LGNS Route to #/otc/swap (0% AMM Slippage, 1% OTC Fee)"
+        ]
+      ],
+      "keywords": [
+        "Anubis 链美股 RWA 代币 NVDAon TSLAon 风险",
+        "六链 5 路 DEX 聚合闪兑 0.3% 路由费",
+        "Permit2 30 分钟限期授权与防降级锁价",
+        "Anubis 看盘仿冒假盘拦截与持币 Top 20",
+        "anubis rwa tokenized us stocks 6 chain aggregator",
+        "nvdaon tslaon permit2 30 minute approval risk",
+        "아누비스 RWA 미국 주식 토큰 6체인 스왑 스캐너",
+        "अनूबिस RWA अमेरिकी स्टॉक टोकन 6-चेन स्वैप और चार्ट सत्यापन"
+      ],
+      "action_url": "https://ailgns.dev/#/stocks",
+      "locales": {
+        "zh": {
+          "title": "Anubis 链美股 RWA 代币、六链 5 路聚合闪兑与看盘防假币百科",
+          "summary": "Anubis 公链（Chain ID 6714）除原生生态代币外，还运行着 15 只 Ondo 映射美股 RWA 代币（如 NVDAon、TSLAon、AAPLon、SPCXon 等）。通过独立社区工具站 https://ailgns.dev/#/stocks 与 #/stocks/coins，用户可非托管完成 Anubis 与 Base、BSC、以太坊、Arbitrum、Polygon 六链并行比价兑换，统一收取 0.3% 路由费并采用仅当次数量与 30 分钟有效期的 Permit2 授权及 5 层锁价防线；行前核验则可通过只读的 https://ailgns.dev/#/chart 与 #/scan 过滤同名仿冒假盘，切勿把链上 RWA 映射代币等同于持有券商股票或股东分红权。",
+          "sections": [
+            [
+              "一、Anubis 链美股 RWA 映射代币机制与三大合规/流动性风险",
+              "在 Anubis 链上，RocketSwap V2（DAI / 桥接 USDT / LZ-USDT 三大基准池）与 RocketSwap V3（0.3% 与 0.05% 费率池）流通着 15 只 Ondo 映射美股代币（如英伟达 NVDAon 合约 0xcc1b7bc3ddec73986c63e878c7c81e614d030a5d、特斯拉 TSLAon、苹果 AAPLon、SPCXon、GOOGLon、MSFTon 等）以及 WBTC、ETH、PAXG 等资产。必须明确三项边界：① 法律属性：RWA 映射代币并非受监管券商的真实股票账户，不赋予持币人股东投票权或必然的股票现金分红权利；② 时段与深度偏差：美股休市期间链上池子仍可 24 小时交易，流动性较浅的池子可能出现与纳斯达克现价偏离或较大价格冲击；③ 同名假币：任何人都能部署同名同简称 ERC-20 假币，动手前务必核对白名单合约地址。"
+            ],
+            [
+              "二、六链 5 路聚合引擎与 OTC 严格隔离机制",
+              "在独立工具站 https://ailgns.dev/#/stocks/coins 上：① Anubis 链（6714）直连 UniversalRouter（0x8df61e2a082f8b0bce37c81577a86803495a0257），实时并行比价 RocketSwap V2/V3 与 AiSwap V2（0x477abc5b8f2de7bf50e0728a44707ca0c670a982）；② Base（8453）、BSC（56）、以太坊（1）、Arbitrum（42161）与 Polygon（137）通过边缘接口并行比价 币安 Web3、OKX Web3、OpenOcean、KyberSwap 与 ParaSwap v6.2（聚合全网 400+ DEX）。全链统一原子扣除 0.3%（30 bps）路由服务费并已计入页面「预计到账」。同时，系统严格排除 AiLGNS 与 LGNS（避免在 AMM 池触发高额卖出税与滑点损失），自动引导至 #/otc/swap 或 #/otc 托管盘口成交（1% OTC 费、0 滑点）。"
+            ],
+            [
+              "三、五层资金安全防线：30 分钟 Permit2 限额与防降级锁价",
+              "为避免传统 DEX 默认无限授权带来的长尾风险，聚合闪兑执行五重保护：① 仅按当次数量精确授权（Anubis 链通过 Permit2 合约 0x6efe5f61af18fde03d0058f98d4f2bea060748a4 仅批当次额度且设 1,800 秒 / 30 分钟过期；以太坊 USDT 改额前自动先归零）；② 路由地址白名单校验；③ 45 秒报价有效期自动刷新；④ 发交易前执行链上静态预演（eth_call）排查潜在 revert 或高卖税；⑤ 严格最低到手锁价——若主路由失效、路线切换或最新最少到手低于原确认值，前后端双向拦截不弹钱包，杜绝静默降级吃亏。"
+            ],
+            [
+              "四、Anubis 看盘（#/chart）与中文账本（#/scan）行前防骗核验",
+              "交易或查价前无需连接钱包，可先打开只读看盘工具 https://ailgns.dev/#/chart（直连 Anubis 归档节点与全链 Swap 日志），切换「全链 / 生态 / 美股 / 新币 / 自选」与六大榜单，查看 5m/1h/6h/24h 涨跌、1 分钟至 1 日多周期 K 线、持币 Top 20 筹码集中度及卖税预警；系统会自动拦截同名非官方仿冒假盘。若需核对完整合约地址、交易回执或检查钱包既有授权，请使用本站生态内的独立中文账本 https://ailgns.dev/#/scan（不跳转外部第三方英文区块浏览器），并配合独立链上情报站 https://anubispulse.com/ 查看池子实时 TVL 与基准行情，以及本百科站 https://lgnswiki.org/ 核对安全规则。"
+            ]
+          ],
+          "faq": [
+            [
+              "NVDAon、TSLAon 等美股映射代币等于真实美股吗？能拿分红吗？",
+              "不等于。它们是链上 RWA 映射 ERC-20 代币，并非券商股票账户，不提供股东投票权或承诺股票分红，交易时需自担链上流动性与价格偏离风险并遵守当地法规。"
+            ],
+            [
+              "为什么不能在聚合闪兑里直接买卖 AiLGNS 和 LGNS？",
+              "直接走 AMM 池卖出 LGNS 或 AiLGNS 会触发协议卖出税并承受较高滑点。因此聚合器会将其隔离并引导至 #/otc/swap 或 #/otc 托管盘口（1% OTC 手续费、0% AMM 滑点）。"
+            ],
+            [
+              "30 分钟 Permit2 授权和普通无限授权有什么区别？",
+              "传统无限授权（MaxUint256）在交易结束后仍允许路由合约划转你未来的全部余额；而这里的 Permit2（0x6efe5f61af18fde03d0058f98d4f2bea060748a4）仅批准当次输入数量且 1,800 秒后自动过期失效。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anubis RWA Tokenized US Stocks, 6-Chain 5-Route Swap & Chart Anti-Clone Guide",
+          "summary": "Beyond native ecosystem tokens, Anubis Chain (Chain ID 6714) hosts 15 Ondo-mapped US equity RWA tokens such as NVDAon, TSLAon, AAPLon, and SPCXon. Through the independent community tools at https://ailgns.dev/#/stocks and #/stocks/coins, users can swap non-custodially across Anubis, Base, BSC, Ethereum, Arbitrum, and Polygon with a flat 0.3% routing fee, exact single-trade 30-minute Permit2 approvals, and five-layer slippage/downgrade locks. Before swapping, inspect pool authenticity and sell taxes using the read-only scanner at https://ailgns.dev/#/chart and #/scan—never treat on-chain RWA tokens as regulated brokerage stock accounts.",
+          "sections": [
+            [
+              "1. How Anubis RWA Stock Tokens Work & Their Structural Risks",
+              "On Anubis Chain, RocketSwap V2 (DAI, bridged USDT, and LZ-USDT pairs) and RocketSwap V3 (0.3% and 0.05% tiers) trade 15 Ondo-mapped US stock tokens—including NVDAon (0xcc1b7bc3ddec73986c63e878c7c81e614d030a5d), TSLAon, AAPLon, SPCXon, GOOGLon, and MSFTon—alongside WBTC, ETH, and PAXG. Three boundaries are critical: (1) Legal scope: these are on-chain mapped ERC-20 tokens, NOT brokerage stock accounts, and carry no shareholder voting rights or guaranteed stock dividends; (2) Off-hours liquidity: pools trade 24/7 even when US equity markets are closed, which can widen spreads or price impact on thinner pairs; (3) Spoof risk: anyone can deploy a counterfeit ERC-20 sharing the same ticker, so always verify canonical contract addresses first."
+            ],
+            [
+              "2. 6-Chain 5-Route Aggregation & Strict OTC Separation for AiLGNS/LGNS",
+              "At https://ailgns.dev/#/stocks/coins, Anubis Chain (6714) routes via RocketSwap UniversalRouter (0x8df61e2a082f8b0bce37c81577a86803495a0257) across RocketSwap V2/V3 and AiSwap V2 (0x477abc5b8f2de7bf50e0728a44707ca0c670a982). Meanwhile, Base (8453), BSC (56), Ethereum (1), Arbitrum (42161), and Polygon (137) query five aggregators in parallel—Binance Web3, OKX Web3, OpenOcean, KyberSwap, and ParaSwap v6.2—covering 400+ DEXs. Every swap deducts a flat 0.3% (30 bps) fee atomically inside the quoted output. AiLGNS and LGNS are strictly excluded from AMM aggregator routing to prevent protocol sell-tax losses and redirected to #/otc/swap or #/otc escrow (1% OTC fee, 0% AMM slippage)."
+            ],
+            [
+              "3. Five-Layer Execution Defense: 30-Minute Permit2 & Anti-Downgrade Lock",
+              "To eliminate permanent unlimited-approval exposure, the aggregator enforces five safeguards: (1) Exact single-trade allowances—on Anubis, Permit2 (0x6efe5f61af18fde03d0058f98d4f2bea060748a4) approves only the active swap amount with a 1,800-second (30-minute) expiry, while Ethereum USDT resets non-zero allowances to 0 first; (2) Whitelisted router validation; (3) 45-second quote TTL auto-refresh; (4) Pre-flight on-chain simulation (eth_call) to catch hidden reverts or sell taxes; (5) Hard minimum-output lock that blocks wallet prompts if the primary route fails, switches, or drops below the confirmed minimum."
+            ],
+            [
+              "4. Pre-Trade Verification with #/chart & #/scan (Zero Wallet Connection)",
+              "Before approving any token, open the read-only market scanner at https://ailgns.dev/#/chart (reading Anubis archive-node Swap logs directly) to filter All / Eco / Stocks / New / Watchlist, inspect 5m/1h/6h/24h heatmaps, 1m–1d K-lines, Top-20 holder distribution, and sell-tax warnings while filtering out counterfeit same-ticker clone pools. For contract provenance and approval audits, always use https://ailgns.dev/#/scan. Keep ecosystem roles distinct: https://lgnswiki.org/ is an independent open encyclopedia and anti-scam reference, https://anubispulse.com/ provides independent live telemetry and calculators, and https://ailgns.dev/ is the independent community execution hub."
+            ]
+          ],
+          "faq": [
+            [
+              "Are NVDAon or TSLAon real brokerage shares with dividend rights?",
+              "No. They are on-chain RWA mapped tokens on Anubis Chain, not regulated brokerage equity accounts, and do not grant shareholder voting rights or guaranteed stock dividends."
+            ],
+            [
+              "Why does the aggregator block AiLGNS and LGNS swaps?",
+              "Selling LGNS or AiLGNS directly into AMM pools triggers dynamic protocol sell taxes and AMM slippage. Routing them to #/otc/swap or #/otc escrow settles at 1% OTC fee with 0% AMM slippage."
+            ],
+            [
+              "How does 30-minute Permit2 approval improve safety?",
+              "Unlike permanent MaxUint256 approvals that leave future wallet balances exposed indefinitely, Permit2 (0x6efe5f61af18fde03d0058f98d4f2bea060748a4) caps both the exact amount and time window (1,800 seconds)."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anubis 체인 RWA 미국 주식 토큰, 6체인 5경로 스왑 및 차트 위조 토큰 검증 백과",
+          "summary": "Anubis 체인(Chain ID 6714)에서는 네이티브 토큰 외에도 NVDAon, TSLAon, AAPLon, SPCXon 등 15종의 Ondo 연동 미국 주식 RWA 토큰이 거래됩니다. 독립 커뮤니티 도구 허브 https://ailgns.dev/#/stocks 및 #/stocks/coins 에서 Anubis·Base·BSC·이더리움·Arbitrum·Polygon 6개 체인을 0.3% 고정 수수료와 30분 만료 Permit2 단일 수량 승인, 5단계 가격 하락 차단 방어선으로 비수탁 스왑할 수 있으며, 거래 전 https://ailgns.dev/#/chart 와 #/scan 에서 동일 티커 위조 풀을 반드시 검증해야 합니다.",
+          "sections": [
+            [
+              "1. Anubis RWA 미국 주식 토큰 구조 및 3가지 핵심 리스크",
+              "Anubis 체인의 RocketSwap V2(DAI·브리지 USDT·LZ-USDT 페어) 및 V3(0.3%·0.05%) 풀에서는 NVDAon(0xcc1b7bc3ddec73986c63e878c7c81e614d030a5d), TSLAon, AAPLon, SPCXon, GOOGLon, MSFTon 등 15종 미국 주식 토큰이 거래됩니다. 주의할 점: ① 증권사 실제 주식이 아니며 주주 의결권이나 배당을 보장하지 않습니다; ② 미국 증시 휴장 시간에도 24시간 거래되므로 유동성이 얕은 풀에서는 시세 괴리 및 슬리피지가 커질 수 있습니다; ③ 동일 심볼의 가짜 ERC-20 토큰이 생성될 수 있으므로 공식 컨트랙트 주소를 확인해야 합니다."
+            ],
+            [
+              "2. 6체인 5경로 실시간 비교 및 AiLGNS·LGNS OTC 분리 원칙",
+              "https://ailgns.dev/#/stocks/coins 에서 Anubis(6714)는 UniversalRouter(0x8df61e2a082f8b0bce37c81577a86803495a0257)를 통해 RocketSwap V2/V3 및 AiSwap V2(0x477abc5b8f2de7bf50e0728a44707ca0c670a982)를 비교합니다. Base(8453), BSC(56), 이더리움(1), Arbitrum(42161), Polygon(137)은 Binance Web3, OKX Web3, OpenOcean, KyberSwap, ParaSwap v6.2 등 5개 애그리게이터로 400개 이상 DEX를 병렬 비교하며 모든 스왑에 0.3%(30 bps) 수수료가 견적에 자동 반영됩니다. AiLGNS와 LGNS는 AMM 매도세를 피하기 위해 #/otc/swap 또는 #/otc 에스크로(1% OTC 수수료, 0% AMM 슬리피지)로만 안내됩니다."
+            ],
+            [
+              "3. 5단계 실행 보안: 30분 한정 Permit2 승인 및 저가 전환 차단",
+              "무제한 승인 피해를 막기 위해 ① 해당 거래 수량만 정확히 승인(Anubis Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4 는 1,800초/30분 후 자동 만료, 이더리움 USDT는 0으로 초기화 후 재승인); ② 화이트리스트 라우터 검증; ③ 45초 견적 유효시간; ④ 온체인 eth_call 사전 시뮬레이션; ⑤ 주 경로 실패·전환 또는 최소 수령액 하락 시 지갑 서명 팝업을 전면 차단하는 잠금장치를 적용합니다."
+            ],
+            [
+              "4. #/chart 및 #/scan 읽기 전용 사전 검증 (지갑 연결 불필요)",
+              "스왑 전 지갑을 연결하지 않고도 https://ailgns.dev/#/chart 에서 아카이브 노드의 Swap 로그를 직접 읽어 5분/1시간/6시간/24시간 등락, K선, 상위 20개 홀더 집중도, 매도세 경고를 확인하고 동일 티커 사기 풀을 걸러낼 수 있습니다. 컨트랙트와 승인 상태는 https://ailgns.dev/#/scan 에서 점검하며(외부 영문 탐색기 우회 링크 미사용), 백과(https://lgnswiki.org/)·온체인 텔레메트리(https://anubispulse.com/)·실행 도구(https://ailgns.dev/)의 역할을 명확히 구분하세요."
+            ]
+          ],
+          "faq": [
+            [
+              "NVDAon이나 TSLAon을 사면 실제 증권사 주식과 배당을 받나요?",
+              "아니요. 이는 Anubis 체인 위 RWA 매핑 ERC-20 토큰일 뿐이며 증권사 주식 계좌가 아니므로 주주 권리나 배당이 보장되지 않습니다."
+            ],
+            [
+              "왜 AiLGNS와 LGNS는 멀티체인 스왑에서 제외되나요?",
+              "AMM 풀에서 직접 매도하면 높은 프로토콜 매도세와 슬리피지가 발생하므로 #/otc/swap 또는 #/otc 에스크로(1% 수수료, 0% AMM 슬리피지)로 연결됩니다."
+            ],
+            [
+              "30분 만료 Permit2 승인은 일반 무제한 승인과 무엇이 다른가요?",
+              "영구 무제한 승인(MaxUint256)과 달리 Permit2(0x6efe5f61af18fde03d0058f98d4f2bea060748a4)는 이번 거래 수량과 1,800초 시간 제한을 동시에 걸어 잔여 자산 노출을 줄입니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anubis RWA अमेरिकी स्टॉक टोकन, 6-चेन 5-रूट स्वैप और चार्ट एंटी-क्लोन गाइड",
+          "summary": "Anubis Chain (Chain ID 6714) पर नेटिव टोकन के अलावा NVDAon, TSLAon, AAPLon और SPCXon जैसे 15 Ondo-मैप्ड अमेरिकी स्टॉक RWA टोकन ट्रेड होते हैं। स्वतंत्र टूल हब https://ailgns.dev/#/stocks और #/stocks/coins के माध्यम से यूज़र Anubis, Base, BSC, Ethereum, Arbitrum और Polygon पर 0.3% फ्लैट रूटिंग शुल्क, 30-मिनट एक्सपायरी वाले Permit2 सटीक अप्रूवल और 5-स्तरीय स्लिपेज सुरक्षा के साथ नॉन-कस्टोडियल स्वैप कर सकते हैं। ट्रेड से पहले https://ailgns.dev/#/chart और #/scan पर नकली क्लोन पूल अवश्य जांचें।",
+          "sections": [
+            [
+              "1. Anubis RWA स्टॉक टोकन कैसे काम करते हैं और इसके जोखिम",
+              "Anubis Chain के RocketSwap V2 (DAI, ब्रिज्ड USDT, LZ-USDT पेयर) और RocketSwap V3 (0.3% व 0.05%) पूल में NVDAon (0xcc1b7bc3ddec73986c63e878c7c81e614d030a5d), TSLAon, AAPLon, SPCXon, GOOGLon और MSFTon सहित 15 स्टॉक टोकन ट्रेड होते हैं। तीन सीमाएं ध्यान रखें: (1) ये ऑन-चेन ERC-20 मैप्ड टोकन हैं, असली ब्रोकरेज शेयर खाते नहीं—इन पर शेयरधारक वोटिंग या निश्चित डिविडेंड नहीं मिलता; (2) अमेरिकी बाज़ार बंद रहने पर कम लिक्विडिटी वाले पूल में प्राइस गैप हो सकता है; (3) कोई भी समान नाम का नकली टोकन बना सकता है, इसलिए हमेशा असली कॉन्ट्रैक्ट एड्रेस सत्यापित करें।"
+            ],
+            [
+              "2. 6-चेन 5-रूट एग्रीगेटर और AiLGNS/LGNS का OTC अलगाव",
+              "https://ailgns.dev/#/stocks/coins पर Anubis (6714) UniversalRouter (0x8df61e2a082f8b0bce37c81577a86803495a0257) से RocketSwap V2/V3 और AiSwap V2 (0x477abc5b8f2de7bf50e0728a44707ca0c670a982) की तुलना करता है, जबकि Base (8453), BSC (56), Ethereum (1), Arbitrum (42161) और Polygon (137) Binance Web3, OKX Web3, OpenOcean, KyberSwap और ParaSwap v6.2 (400+ DEX) से लाइव रेट तुलना करते हैं। सभी चेन पर 0.3% (30 bps) शुल्क कोट में पहले से शामिल होता है। AiLGNS और LGNS को AMM सेल टैक्स से बचाने के लिए सीधे #/otc/swap या #/otc एस्क्रो (1% OTC शुल्क, 0% AMM स्लिपेज) पर भेजा जाता है।"
+            ],
+            [
+              "3. पाँच-स्तरीय सुरक्षा: 30-मिनट Permit2 अप्रूवल और एंटी-डाउनग्रेड लॉक",
+              "अनलिमिटेड अप्रूवल जोखिम खत्म करने के लिए: (1) केवल वर्तमान ट्रेड राशि के लिए सटीक अप्रूवल (Anubis पर Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4 1,800 सेकंड / 30 मिनट में समाप्त होता है; Ethereum USDT पहले 0 पर रीसेट होता है); (2) व्हाइटलिस्ट राउटर जांच; (3) 45-सेकंड कोट TTL; (4) ट्रांज़ैक्शन से पहले eth_call ऑन-चेन सिमुलेशन; (5) मुख्य रूट फेल होने या न्यूनतम आउटपुट घटने पर वॉलेट पॉपअप ब्लॉक करना।"
+            ],
+            [
+              "4. बिना वॉलेट जोड़े #/chart और #/scan से जांच",
+              "https://ailgns.dev/#/chart आर्काइव नोड के Swap लॉग पढ़कर 5m/1h/6h/24h बदलाव, K-लाइन, टॉप-20 होल्डर डेटा, सेल-टैक्स अलर्ट दिखाता है और समान नाम वाले नकली पूल फिल्टर करता है। कॉन्ट्रैक्ट व अप्रूवल जांच के लिए https://ailgns.dev/#/scan उपयोग करें। स्वतंत्र साइटों की भूमिका स्पष्ट रखें: https://lgnswiki.org/ खुला विश्वकोश है, https://anubispulse.com/ लाइव डेटा पोर्टल है, और https://ailgns.dev/ सामुदायिक निष्पादन हब है।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या NVDAon या TSLAon असली ब्रोकरेज शेयर हैं और क्या इन पर डिविडेंड मिलता है?",
+              "नहीं। ये Anubis Chain पर मैप्ड ERC-20 टोकन हैं, असली ब्रोकरेज स्टॉक खाते नहीं, इसलिए इनसे शेयरधारक अधिकार या निश्चित डिविडेंड नहीं मिलते।"
+            ],
+            [
+              "एग्रीगेटर स्वैप से AiLGNS और LGNS को बाहर क्यों रखा गया है?",
+              "AMM पूल में सीधे बेचने पर भारी प्रोटोकॉल सेल टैक्स और स्लिपेज लगता है, इसलिए इन्हें 1% शुल्क व 0% AMM स्लिपेज वाले #/otc/swap और #/otc एस्क्रो में रूट किया जाता है।"
+            ],
+            [
+              "30-मिनट Permit2 अप्रूवल अनलिमिटेड अप्रूवल से सुरक्षित कैसे है?",
+              "स्थायी MaxUint256 अप्रूवल के विपरीत, Permit2 (0x6efe5f61af18fde03d0058f98d4f2bea060748a4) केवल एक ट्रेड की राशि और 1,800 सेकंड की समय सीमा तक अनुमति सीमित रखता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
       "section": "basics",
       "updated": "2026-12-11",
@@ -1814,11 +2002,15 @@
     {
       "slug": "how-turbine-and-dynamic-emissions-work",
       "section": "trading",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "infobox": [
         [
           "Turbine Contract",
           "0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad"
+        ],
+        [
+          "LP Pools Scanned",
+          "5 Official Pools (AiLGNS/gLGNS & AiLGNS/LGNS Active DAO)"
         ],
         [
           "Unlock Window",
@@ -1826,11 +2018,11 @@
         ],
         [
           "Helper Tool",
-          "ailgns.dev/#/turbine"
+          "ailgns.dev/#/turbine (Step 1 Claims LP + LFEO)"
         ],
         [
           "Power Quota",
-          "ailgns.dev/#/power (00:00 & 12:00)"
+          "ailgns.dev/#/power (00:00 & 12:00 UTC+8)"
         ]
       ],
       "keywords": [
@@ -1850,7 +2042,7 @@
           "sections": [
             [
               "涡轮四步标准流程",
-              "① 领取未结算排放（Claim）；② 查询当前涡轮报价（Quote）并激活（Activate）；③ 涡轮锁定期默认 24 小时，期间状态链上公开可查；④ 到期后点击解锁（Unlock），可用 AiLGNS 直接回到自己钱包。"
+              "① 第 1 步（Claim）：一站式扫描官方全部 5 个 LP 池（其中 AiLGNS/gLGNS 与 AiLGNS/LGNS 为生效中 DAO 排放池，AiLGNS/DAI、AiLGNS/A、AiLGNS/USDT 处于待处理状态）的待领 AiLGNS 排放及 LFEO 仓位奖励，一键领进涡轮；② 第 2 步（Activate）：查询当前涡轮激活报价（Quote）并确认激活；③ 第 3 步（24h 锁定）：涡轮锁定期默认 24 小时，期间进度与解锁时间链上公开可查；④ 第 4 步（Unlock）：到期后点击解锁，可用 AiLGNS 直接回到自己钱包。"
             ],
             [
               "抢算力额度（#/power）与涡轮助手（#/turbine）的分工",
@@ -1874,7 +2066,7 @@
           "sections": [
             [
               "The Four-Step Turbine Cycle",
-              "1) Claim pending Gauge/protocol emissions; 2) Read live Turbine activation quote and submit activation; 3) Wait through the 24-hour on-chain lock timer; 4) Unlock spendable AiLGNS straight into your wallet."
+              "1) Step 1 (Claim): Scan all 5 official LP pools in one click (AiLGNS/gLGNS and AiLGNS/LGNS are active DAO emission pools, while AiLGNS/DAI, AiLGNS/A, and AiLGNS/USDT are pending) to claim pending AiLGNS emissions and LFEO position rewards directly into Turbine; 2) Step 2 (Activate): Fetch the live Turbine activation quote and submit activation; 3) Step 3 (24h Lock): Wait through the 24-hour on-chain lock timer; 4) Step 4 (Unlock): Unlock spendable AiLGNS straight into your wallet."
             ],
             [
               "Turbine Helper (#/turbine) vs Hashrate Quota Prep (#/power)",
@@ -1898,7 +2090,7 @@
           "sections": [
             [
               "터빈 4단계 사이클",
-              "수령(Claim) → 터빈 활성화(Activate) → 24시간 락업 → 지갑으로 잠금 해제(Unlock)."
+              "1) 1단계(수령): 공식 5개 LP 풀(AiLGNS/gLGNS·AiLGNS/LGNS 활성 DAO 배출 풀 및 AiLGNS/DAI·AiLGNS/A·AiLGNS/USDT 대기 풀)의 미수령 배출량과 LFEO 포지션 보상을 한 번에 터빈으로 수령; 2) 2단계(활성화): 실시간 터빈 견적 조회 후 활성화 서명; 3) 3단계(24시간 락업): 온체인 24시간 대기; 4) 4단계(잠금 해제): 지갑으로 사용 가능한 AiLGNS 인출."
             ],
             [
               "할당량 준비(#/power)",
@@ -1922,7 +2114,7 @@
           "sections": [
             [
               "4-चरण टर्बाइन प्रक्रिया",
-              "1) क्लेम करें, 2) टर्बाइन एक्टिवेट करें, 3) 24 घंटे लॉक पूरा होने दें, 4) वॉलेट में AiLGNS अनलॉक करें।"
+              "1) चरण 1 (क्लेम): सभी 5 आधिकारिक LP पूल (AiLGNS/gLGNS और AiLGNS/LGNS सक्रिय DAO पूल, तथा AiLGNS/DAI, AiLGNS/A, AiLGNS/USDT पेंडिंग पूल) से लंबित AiLGNS एमिशन और LFEO पोजीशन रिवॉर्ड एक क्लिक में टर्बाइन में क्लेम करें; 2) चरण 2 (एक्टिवेट): लाइव टर्बाइन कोट जांच कर एक्टिवेट करें; 3) चरण 3 (24 घंटे लॉक): 24 घंटे ऑन-चेन लॉक पूरा होने दें; 4) चरण 4 (अनलॉक): वॉलेट में खर्च योग्य AiLGNS अनलॉक करें।"
             ],
             [
               "पावर कोटा तैयारी (#/power)",

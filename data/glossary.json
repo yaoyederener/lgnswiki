@@ -256,6 +256,22 @@
       "en": "Official PowerLedger releases 1,000,000 DAI of hashrate quota twice daily at 00:00 and 12:00 UTC+8. Because participate(uint256) binds to msg.sender directly (non-delegatable), ailgns.dev/#/power offers one-time DAI pre-approval, 6,000 gwei gas presets, and rpc.ailgns.dev routing at 0% platform fee.",
       "ko": "공식 PowerLedger 컨트랙트가 매일 00:00 및 12:00(UTC+8) 각 100만 DAI 할당량을 개방하는 구조입니다. participate(uint256)는 본인 지갑 직접 호출만 허용되므로 ailgns.dev/#/power 에서 사전 승인, 6,000 gwei 프리셋, rpc.ailgns.dev 를 무료로 지원합니다.",
       "hi": "आधिकारिक PowerLedger रोज़ 00:00 और 12:00 UTC+8 पर 1M DAI हैशरेट कोटा जारी करता है। participate(uint256) सीधे यूज़र के वॉलेट (msg.sender) से कॉल होता है (प्रॉक्सी द्वारा नहीं); ailgns.dev/#/power पर 0% शुल्क के साथ प्री-अप्रूवल और 6,000 gwei विकल्प मिलते हैं।"
+    },
+    {
+      "id": "autoask-ai-aggregator",
+      "term": "AutoAsk Multi-Model AI Aggregator (autoask.dev)",
+      "zh": "独立整合在 ailgns.dev「会员与服务」中的多模型聚合 AI 平台（https://autoask.dev）：支持钱包 0 Gas 签名登录，绑定 .ailgns 主域名用户每日免费享 10 次对话，并可用 Anubis 链 DAI / AiLGNS / LGNS 自助充值额度调度 DeepSeek、Claude、GPT 与 Gemini 等 9 款前沿模型。",
+      "en": "Multi-model AI hub linked from ailgns.dev (https://autoask.dev): supports zero-gas wallet signature sign-in, grants 10 free daily queries to .ailgns primary domain holders, and accepts Anubis Chain DAI, AiLGNS, or LGNS top-ups across 9 frontier models (DeepSeek, Claude, GPT, and Gemini).",
+      "ko": "ailgns.dev '회원 및 서비스'에서 연결되는 멀티 모델 AI 허브(https://autoask.dev): 무가스 지갑 서명 로그인, .ailgns 기본 도메인 보유자 일일 10회 무료 질문 및 Anubis 체인 DAI·AiLGNS·LGNS 충전을 통해 DeepSeek·Claude·GPT·Gemini 등 9개 모델을 지원합니다.",
+      "hi": "ailgns.dev से जुड़ा मल्टी-मॉडल AI हब (https://autoask.dev): शून्य-गैस वॉलेट साइन-इन, .ailgns प्राइमरी डोमेन धारकों को प्रतिदिन 10 मुफ्त क्वेरी और DeepSeek, Claude, GPT व Gemini सहित 9 फ्रंटियर मॉडल के लिए Anubis चेन DAI/AiLGNS/LGNS टॉप-अप की सुविधा देता है।"
+    },
+    {
+      "id": "permit2-scoped-approval",
+      "term": "Permit2 30-Minute Scoped Approval",
+      "zh": "Anubis 链聚合闪兑使用的受限授权机制（Permit2 合约 0x6efe5f61af18fde03d0058f98d4f2bea060748a4）：每次交易仅批准当次输入代币数量，并强制附加 1,800 秒（30 分钟）过期时间，替代永久无限授权以降低长尾盗币风险。",
+      "en": "Scoped allowance pattern used by Anubis Chain DEX aggregator swaps via Permit2 (0x6efe5f61af18fde03d0058f98d4f2bea060748a4): caps approval strictly to the exact single-trade input amount with a hard 1,800-second (30-minute) expiry instead of permanent unlimited ERC-20 allowances.",
+      "ko": "Anubis 체인 스왑 애그리게이터가 사용하는 제한적 승인 방식(Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4): 영구 무제한 승인 대신 단일 거래 수량과 1,800초(30분) 만료 시간을 강제해 장기 잔액 노출 위험을 줄입니다.",
+      "hi": "Anubis चेन DEX एग्रीगेटर द्वारा उपयोग की जाने वाली सीमित अप्रूवल प्रणाली (Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4): स्थायी अनलिमिटेड अप्रूवल के बजाय केवल एक ट्रेड की सटीक राशि और 1,800 सेकंड (30 मिनट) की एक्सपायरी तय करती है।"
     }
   ]
 }

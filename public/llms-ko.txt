@@ -1,5 +1,31 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-11T19:19:00Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-12T02:50:17Z
+
+## Anubis 체인 RWA 미국 주식 토큰, 6체인 5경로 스왑 및 차트 위조 토큰 검증 백과
+URL: https://lgnswiki.org/ko/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/
+Companion Action: https://ailgns.dev/#/stocks
+Summary: Anubis 체인(Chain ID 6714)에서는 네이티브 토큰 외에도 NVDAon, TSLAon, AAPLon, SPCXon 등 15종의 Ondo 연동 미국 주식 RWA 토큰이 거래됩니다. 독립 커뮤니티 도구 허브 https://ailgns.dev/#/stocks 및 #/stocks/coins 에서 Anubis·Base·BSC·이더리움·Arbitrum·Polygon 6개 체인을 0.3% 고정 수수료와 30분 만료 Permit2 단일 수량 승인, 5단계 가격 하락 차단 방어선으로 비수탁 스왑할 수 있으며, 거래 전 https://ailgns.dev/#/chart 와 #/scan 에서 동일 티커 위조 풀을 반드시 검증해야 합니다.
+
+### 1. Anubis RWA 미국 주식 토큰 구조 및 3가지 핵심 리스크
+Anubis 체인의 RocketSwap V2(DAI·브리지 USDT·LZ-USDT 페어) 및 V3(0.3%·0.05%) 풀에서는 NVDAon(0xcc1b7bc3ddec73986c63e878c7c81e614d030a5d), TSLAon, AAPLon, SPCXon, GOOGLon, MSFTon 등 15종 미국 주식 토큰이 거래됩니다. 주의할 점: ① 증권사 실제 주식이 아니며 주주 의결권이나 배당을 보장하지 않습니다; ② 미국 증시 휴장 시간에도 24시간 거래되므로 유동성이 얕은 풀에서는 시세 괴리 및 슬리피지가 커질 수 있습니다; ③ 동일 심볼의 가짜 ERC-20 토큰이 생성될 수 있으므로 공식 컨트랙트 주소를 확인해야 합니다.
+
+### 2. 6체인 5경로 실시간 비교 및 AiLGNS·LGNS OTC 분리 원칙
+https://ailgns.dev/#/stocks/coins 에서 Anubis(6714)는 UniversalRouter(0x8df61e2a082f8b0bce37c81577a86803495a0257)를 통해 RocketSwap V2/V3 및 AiSwap V2(0x477abc5b8f2de7bf50e0728a44707ca0c670a982)를 비교합니다. Base(8453), BSC(56), 이더리움(1), Arbitrum(42161), Polygon(137)은 Binance Web3, OKX Web3, OpenOcean, KyberSwap, ParaSwap v6.2 등 5개 애그리게이터로 400개 이상 DEX를 병렬 비교하며 모든 스왑에 0.3%(30 bps) 수수료가 견적에 자동 반영됩니다. AiLGNS와 LGNS는 AMM 매도세를 피하기 위해 #/otc/swap 또는 #/otc 에스크로(1% OTC 수수료, 0% AMM 슬리피지)로만 안내됩니다.
+
+### 3. 5단계 실행 보안: 30분 한정 Permit2 승인 및 저가 전환 차단
+무제한 승인 피해를 막기 위해 ① 해당 거래 수량만 정확히 승인(Anubis Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4 는 1,800초/30분 후 자동 만료, 이더리움 USDT는 0으로 초기화 후 재승인); ② 화이트리스트 라우터 검증; ③ 45초 견적 유효시간; ④ 온체인 eth_call 사전 시뮬레이션; ⑤ 주 경로 실패·전환 또는 최소 수령액 하락 시 지갑 서명 팝업을 전면 차단하는 잠금장치를 적용합니다.
+
+### 4. #/chart 및 #/scan 읽기 전용 사전 검증 (지갑 연결 불필요)
+스왑 전 지갑을 연결하지 않고도 https://ailgns.dev/#/chart 에서 아카이브 노드의 Swap 로그를 직접 읽어 5분/1시간/6시간/24시간 등락, K선, 상위 20개 홀더 집중도, 매도세 경고를 확인하고 동일 티커 사기 풀을 걸러낼 수 있습니다. 컨트랙트와 승인 상태는 https://ailgns.dev/#/scan 에서 점검하며(외부 영문 탐색기 우회 링크 미사용), 백과(https://lgnswiki.org/)·온체인 텔레메트리(https://anubispulse.com/)·실행 도구(https://ailgns.dev/)의 역할을 명확히 구분하세요.
+
+Q: NVDAon이나 TSLAon을 사면 실제 증권사 주식과 배당을 받나요?
+A: 아니요. 이는 Anubis 체인 위 RWA 매핑 ERC-20 토큰일 뿐이며 증권사 주식 계좌가 아니므로 주주 권리나 배당이 보장되지 않습니다.
+
+Q: 왜 AiLGNS와 LGNS는 멀티체인 스왑에서 제외되나요?
+A: AMM 풀에서 직접 매도하면 높은 프로토콜 매도세와 슬리피지가 발생하므로 #/otc/swap 또는 #/otc 에스크로(1% 수수료, 0% AMM 슬리피지)로 연결됩니다.
+
+Q: 30분 만료 Permit2 승인은 일반 무제한 승인과 무엇이 다른가요?
+A: 영구 무제한 승인(MaxUint256)과 달리 Permit2(0x6efe5f61af18fde03d0058f98d4f2bea060748a4)는 이번 거래 수량과 1,800초 시간 제한을 동시에 걸어 잔여 자산 노출을 줄입니다.
 
 ## .ailgns 2차 시장 도메인 가치, AWAKE NFT 카드 거래, 해시레이트·소각 구분 및 지갑 연결 해제 백과
 URL: https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/
@@ -252,7 +278,7 @@ Companion Action: https://ailgns.dev/#/turbine
 Summary: 배출 보상은 공식 Turbine 컨트랙트(0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad)를 통해 수령 → 활성화 → 24시간 대기 → 잠금 해제 순서로 완료됩니다. https://ailgns.dev/#/turbine 에서 한 페이지로 비수탁 실행할 수 있습니다.
 
 ### 터빈 4단계 사이클
-수령(Claim) → 터빈 활성화(Activate) → 24시간 락업 → 지갑으로 잠금 해제(Unlock).
+1) 1단계(수령): 공식 5개 LP 풀(AiLGNS/gLGNS·AiLGNS/LGNS 활성 DAO 배출 풀 및 AiLGNS/DAI·AiLGNS/A·AiLGNS/USDT 대기 풀)의 미수령 배출량과 LFEO 포지션 보상을 한 번에 터빈으로 수령; 2) 2단계(활성화): 실시간 터빈 견적 조회 후 활성화 서명; 3) 3단계(24시간 락업): 온체인 24시간 대기; 4) 4단계(잠금 해제): 지갑으로 사용 가능한 AiLGNS 인출.
 
 ### 할당량 준비(#/power)
 00:00 / 12:00 할당량은 https://ailgns.dev/#/power 에서 사전 승인해 준비할 수 있습니다.
@@ -392,8 +418,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **LP Carpool 'Launching' & AiLGNS-Only Phase (发车中与专收 AiLGNS)**: LP 카풀은 2일 접수 및 1일 환불 정산 기간 후 0% 세금 풀 투입 단계인 '출발 중'으로 전환됩니다. 이월된 LGNS 상대 물량이 충분할 때 열리는 'AiLGNS 전용' 회차는 541 배분에 따라 AiLGNS 측에 수수료 0%의 순수익 50%를 배정합니다.
 - **DApp Wallet Disconnect vs. ERC-20 Approve Revoke**: 지갑의 연결된 DApp 목록에서 사이트를 해제하면 읽기 전용 공개 주소 조회만 중단됩니다. 이미 서명한 온체인 토큰 인출 권한을 없애려면 #/scan 승인 검사에서 직접 철회 트랜잭션을 보내야 합니다.
 - **PowerLedger Hashrate Quota (#/power)**: 공식 PowerLedger 컨트랙트가 매일 00:00 및 12:00(UTC+8) 각 100만 DAI 할당량을 개방하는 구조입니다. participate(uint256)는 본인 지갑 직접 호출만 허용되므로 ailgns.dev/#/power 에서 사전 승인, 6,000 gwei 프리셋, rpc.ailgns.dev 를 무료로 지원합니다.
+- **AutoAsk Multi-Model AI Aggregator (autoask.dev)**: ailgns.dev '회원 및 서비스'에서 연결되는 멀티 모델 AI 허브(https://autoask.dev): 무가스 지갑 서명 로그인, .ailgns 기본 도메인 보유자 일일 10회 무료 질문 및 Anubis 체인 DAI·AiLGNS·LGNS 충전을 통해 DeepSeek·Claude·GPT·Gemini 등 9개 모델을 지원합니다.
+- **Permit2 30-Minute Scoped Approval**: Anubis 체인 스왑 애그리게이터가 사용하는 제한적 승인 방식(Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4): 영구 무제한 승인 대신 단일 거래 수량과 1,800초(30분) 만료 시간을 강제해 장기 잔액 노출 위험을 줄입니다.
 
 ## Anti-Scam Threat Profiles
+- **동일 티커 위조 RWA·생태계 토큰 허니팟 풀** (high): 공격자가 NVDAon·TSLAon·AiLGNS·LGNS와 똑같은 심볼의 가짜 토큰과 얕은 DEX 풀을 만들어 99% 매도세나 전송 차단(허니팟)으로 자금을 동결시킵니다. 스왑 전 https://ailgns.dev/#/chart 에서 위조 풀 필터링 및 매도세 경고를 확인하고 https://ailgns.dev/#/scan 에서 공식 0x 컨트랙트를 대조하며, AiLGNS·LGNS는 검증된 OTC 에스크로를 이용하세요.
 - **장외 개인 '제네시스 도메인 / AWAKE NFT' 거래 사기 및 가짜 '연결 해제' 피싱** (high): 사기꾼이 개인 메시지로 저렴한 제네시스 도메인이나 AWAKE NFT를 판매한다며 선입금을 유도하거나(거래·배당이 차단된 도난 블랙리스트 도메인 포함 가능), 가짜 '지갑 연결 해제' 사이트에서 악성 승인을 서명하게 합니다. 도메인 및 AWAKE NFT 거래는 반드시 https://ailgns.dev/#/names 와 https://ailgns.dev/#/otc 온체인 에스크로로만 진행하고, 승인 취소는 https://ailgns.dev/#/scan 에서만 수행하세요.
 - **가짜 무기한 선물 사이트의 'usdSend·withdraw3' 탈취 서명 유도 피싱** (critical): Hyperliquid 또는 #/perp 를 사칭한 피싱 사이트가 EIP-712 출금·이체(usdSend/withdraw3) 서명을 '무가스 거래 승인(approveAgent)'으로 위장하거나 5 USDC 미만 Arbitrum 입금 누락 피해자에게 DM으로 수수료를 요구합니다. 검증된 대응: 공식 https://ailgns.dev/#/perp 는 approveAgent(및 순자산 100 USDC 이상 시 0.1% approveBuilderFee)만 요청하며 수신 지갑 송금을 요구하지 않습니다. Arbitrum Bridge2(0x2df1...3df7) 최소 입금은 >= 5 USDC입니다.
 - **악성 EIP-7702 자동 스윕 위임 및 '가스비 충전 복구' 2차 피해 함정** (critical): 공격자가 유출된 개인키나 피싱 서명으로 지갑에 악성 EIP-7702 위임 컨트랙트(예: 12초 만에 25,000 LGNS를 탈취한 0xdd849b61783dec0c669c4448b5ae23546f7763c3)를 심으면 새로 입금되는 DAI 가스비와 환불금까지 수초 만에 자동 탈취됩니다. 검증된 방어: 탈취된 7702 지갑에는 절대 추가 DAI 가스비를 입금하지 마세요. LP 카풀(#/lpmatch) 대기 지분이 있다면 즉시 https://ailgns.dev/#/feedback 에 티켓을 접수해 도난 지갑 환불 동결을 요청하고, 안전 자산은 새 시드 지갑으로 옮기세요.

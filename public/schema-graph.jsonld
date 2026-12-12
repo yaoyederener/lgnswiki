@@ -250,6 +250,20 @@
           "name": "PowerLedger Hashrate Quota (#/power)",
           "description": "Official PowerLedger releases 1,000,000 DAI of hashrate quota twice daily at 00:00 and 12:00 UTC+8. Because participate(uint256) binds to msg.sender directly (non-delegatable), ailgns.dev/#/power offers one-time DAI pre-approval, 6,000 gwei gas presets, and rpc.ailgns.dev routing at 0% platform fee.",
           "url": "https://lgnswiki.org/en/glossary/#powerledger-hashrate-quota"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "autoask-ai-aggregator",
+          "name": "AutoAsk Multi-Model AI Aggregator (autoask.dev)",
+          "description": "Multi-model AI hub linked from ailgns.dev (https://autoask.dev): supports zero-gas wallet signature sign-in, grants 10 free daily queries to .ailgns primary domain holders, and accepts Anubis Chain DAI, AiLGNS, or LGNS top-ups across 9 frontier models (DeepSeek, Claude, GPT, and Gemini).",
+          "url": "https://lgnswiki.org/en/glossary/#autoask-ai-aggregator"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "permit2-scoped-approval",
+          "name": "Permit2 30-Minute Scoped Approval",
+          "description": "Scoped allowance pattern used by Anubis Chain DEX aggregator swaps via Permit2 (0x6efe5f61af18fde03d0058f98d4f2bea060748a4): caps approval strictly to the exact single-trade input amount with a hard 1,800-second (30-minute) expiry instead of permanent unlimited ERC-20 allowances.",
+          "url": "https://lgnswiki.org/en/glossary/#permit2-scoped-approval"
         }
       ]
     }
