@@ -348,6 +348,27 @@
           "name": "AilgnsNameSweepRouter (1-Tx Batch Domain Sweep)",
           "description": "Ownerless, non-upgradeable batch sweep router on Anubis Chain (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) that purchases 2–20 listed .ailgns/.lgns marketplace domains in one atomic transaction using two-phase exact DAI deduction, skipping stale/sold/over-maxPay/self orders and resetting allowances to zero.",
           "url": "https://lgnswiki.org/en/glossary/#ailgns-name-sweep-router"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns-domain-renewal-pricing",
+          "name": ".ailgns Annual Renewal & 90-Day Grace",
+          "description": "Genesis and ordinary .ailgns domains share identical annual fees (3/4/5+ alphanumeric: 640/160/5 DAI; 2/3+ CJK: 50/5 DAI; payable in DAI or AiLGNS) with a 90-day owner-only renewal grace period after expiry.",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns-domain-renewal-pricing"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "secondary-domain-eligibility-exclusion",
+          "name": "Secondary Ordinary Domain Exclusion",
+          "description": "Since 2026-11-26, ordinary .ailgns domains acquired on the secondary market or via transfer still work as display handles and tradeable NFTs, but are excluded from Happy Farm, Honor Roll, and the 5-name Daily Oracle quota (Genesis domains exempt).",
+          "url": "https://lgnswiki.org/en/glossary/#secondary-domain-eligibility-exclusion"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "direct-line-turbine-performance",
+          "name": "3-Line Team & Helix Turbine Telemetry (#/tgrowth)",
+          "description": "ailgns.dev/#/member aggregates team volume across Direct Lines and Zones 1/2/3 (registered hashrate / 2.5), while #/tgrowth indexes Helix Turbine (0xe884...9bad) every ~2 minutes by direct line for paid DAI, net buy pressure, and activated AiLGNS.",
+          "url": "https://lgnswiki.org/en/glossary/#direct-line-turbine-performance"
         }
       ]
     }

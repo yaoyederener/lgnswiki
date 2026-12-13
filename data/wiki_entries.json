@@ -2,6 +2,226 @@
   "version": 1,
   "entries": [
     {
+      "slug": "ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety",
+      "section": "basics",
+      "updated": "2026-12-13",
+      "infobox": [
+        [
+          "Annual Renewal Fee (All .ailgns)",
+          "EN/Num: 3ch 640 · 4ch 160 · 5+ch 5 DAI | CN: 2ch 50 · 3+ch 5 DAI"
+        ],
+        [
+          "Genesis vs Ordinary Renewal",
+          "Identical Length-Based Fee · 90-Day Grace Period"
+        ],
+        [
+          "Accepted Payment Tokens",
+          "DAI or AiLGNS Only (LGNS Discontinued 2026-11-27)"
+        ],
+        [
+          "Secondary Market Limits",
+          "Ordinary Resale Names Excluded from Farm / Honor / 5-Name Oracle"
+        ],
+        [
+          "Genesis Dividend Threshold",
+          ">=1 Genesis + >=1 AiLGNS or >=10,000 LGNS (or Guarantor Wallet)"
+        ],
+        [
+          "Mobile Access Security",
+          "No App Store / APK · Safari/Chrome PWA -> Add to Home Screen"
+        ]
+      ],
+      "keywords": [
+        "创世域名年费与二手域名风险",
+        "单币质押LGNS边界与PWA桌面添加",
+        "ailgns domain annual renewal fee secondary market risks",
+        "Genesis domain check-in vs Origin LGNS staking PWA safety",
+        "ailgns 도메인 연회비 및 중고 도메인 리스크",
+        "제네시스 출석 배당 및 PWA 홈 화면 추가 안내",
+        "ailgns डोमेन वार्षिक शुल्क व सेकेंडरी मार्केट जोखिम",
+        "जेनेसिस डिविडेंड बनाम LGNS स्टेकिंग व PWA सुरक्षा"
+      ],
+      "action_url": "https://ailgns.dev/#/names",
+      "locales": {
+        "zh": {
+          "title": ".ailgns 域名年费定价（含创世域名）、二级市场买域名风险限制、单币质押边界与 PWA 防假 App 指南",
+          "summary": "本文客观梳理用户高频询问的五类核心机制与边界：① 创世域名与普通 .ailgns 域名的年费及续费查询方法（年费完全相同，仅按字符长度计费）；② 在域名市场买别人域名存在的 4 项资格与过期风险，以及「刚注册两年期域名为何还不能玩」原因；③ 创世域名签到分红门槛与作保机制；④ 第三方 Origin DeFi 单币质押 LGNS 与 ailgns.dev OTC/拼车记录边界；⑤ 为什么应用商店下载不了 AiLGNS App 及手机安全添加 PWA 桌面入口的方法。",
+          "sections": [
+            [
+              "一、创世域名年费是多少？如何在市场查看任何域名的续费年费与到期时间",
+              "很多用户在二级市场选购时不清楚「创世域名是否比普通域名年费更贵」以及「怎么看出挂单域名的年费」。事实规则非常明确：创世域名（全站前 1 万枚已铸完）与普通 .ailgns 域名的年费及续费单价完全一致，仅由名字本身的字符类型与长度决定，与是否带「创世 #编号」无关。公开年费标准（以 DAI 计价/年）：英文或数字 3 位为 640 DAI、4 位为 160 DAI、5 位及以上均为 5 DAI；中文 2 字为 50 DAI、3 字及以上均为 5 DAI。一次可注册或续费 1–100 年，仅支持用 DAI 或 AiLGNS 支付（自 2026-11-27 起已停用 LGNS 付款）。若在域名市场（#/names）准备买别人挂单的域名，只要先在页面「🔍 查询域名」输入该名字，即可直接看到它的当前到期日（以及是否处于 90 天宽限期），再对照上述长度分级即可准确得知每年续费成本（按合约规则，挂卖的域名距到期必须保留「挂单有效期 + 30 天」以上）。"
+            ],
+            [
+              "二、买别人域名的 4 类客观风险限制，以及新注册「两年期域名」为何还不能玩",
+              "从域名市场购买他人域名走的是链上原子托管合约（买家另付 3% 手续费），但不等于可以跳过生态规则限制：① 普通二手域名不计入三大生态资格：自 2026-11-26 起，从市场买来或他人转入的「普通域名」仅可作全站名字展示、转账留言和二次挂卖，不计入「开心农场」「荣耀榜」和「每日预言家 5 枚普通域名资格」（仅创世域名从市场买入仍保留全部创世属性）；② 被盗域名黑名单硬拦截：2026-11-22 钓鱼被盗创世域名已入库拦截，不可在官方市场挂单且丧失分红与预言家资格，切忌私下场外转帐向陌生人买域名；③ 到期宽限期风险：若买下临近到期的域名后忘记在 90 天宽限期内续费，宽限期届满后任何人均可重新抢注（且创世编号随之归新主人）；④ 刚注册两年期为何还不能玩：新注册域名必须再点一步免费「设为我的主名字（Primary Name）」才算激活身份，且自 2026-12-03 起只有从「每日预言家」页专属入口注册的普通域名才送 5 次预测，从顶部「域名」页搜索框注册仅购入名字不送预测次数。"
+            ],
+            [
+              "三、创世域名怎么签到分红？与第三方「单币质押 LGNS」边界辨析",
+              "持有创世域名参加每日签到分红（#/bonus）必须同时满足两项实时校验：① 钱包持有至少 1 枚未挂单、未销毁的创世域名；② 持有至少 1 枚 AiLGNS 或至少 10,000 枚 LGNS（计入官方 6 类质押与官方 AiLGNS/LGNS 池质押 LP，不含 gLGNS / ILO / IDO）。若创世域名在小号而币或 LP 在主钱包，可先用主钱包在 #/bonus 点击「主钱包作保」免费签名绑定小号（更换绑定需间隔 7 天），之后每天切换回有创世域名的小号免费签名签到，票数按持有创世枚数开平方计算（例如 4 枚得 2 票），奖池满 500 DAI 自动按 30 份按票 + 20 份阳光普照（每份 10 DAI）开奖。关于「单币质押了 5,000 个 LGNS 三天为何在站内没看到记录也未收分红」：单币质押 LGNS 属于第三方 Origin DeFi 协议本身的功能，质押凭证、Rebase 分红与解锁状态均在 Origin DeFi 原协议页面查询，不属于 ailgns.dev 的 OTC 挂单或 LP 拼车仓位。"
+            ],
+            [
+              "四、为什么 App 下载不了？无安装包 PWA 安全架构与桌面快捷方式权限排查",
+              "部分用户反馈「在手机或群里点 App 下载不了」，这并非系统故障，而是刻意设计的防盗号架构：Origin DeFi、AWAKE HELIX 与 ailgns.dev 均不在苹果 App Store、Google Play 上架，也绝不分发任何 .apk / .ipa 安装包——任何社群或网盘发来的客户端安装包全部是盗窃助记词或劫持剪贴板的木马。正确方式是打开手机自带浏览器 Safari（iOS）或 Chrome/系统浏览器（Android / 鸿蒙）访问 https://ailgns.dev/#/app，通过「添加到主屏幕」生成轻量 PWA 桌面发布壳，内嵌链上防失联公告牌合约（AilgnsDomainBeacon）与多备用域名探活。在 DeBox、微信或钱包内置浏览器中无法直接建桌面图标，且华为/小米/OPPO/vivo 需在手机「设置 → 应用权限管理 → 桌面快捷方式」为当前浏览器开启允许权限。"
+            ]
+          ],
+          "faq": [
+            [
+              "创世域名年费是多少？在域名市场买别人域名怎么知道年费要交多少？",
+              "创世域名与普通 .ailgns 域名的年费完全相同，不因「创世编号」额外加价：英文/数字 3 位 640 DAI/年、4 位 160 DAI/年、5 位及以上 5 DAI/年；中文 2 字 50 DAI/年、3 字及以上 5 DAI/年（仅支持 DAI 或 AiLGNS 支付）。在 #/names「🔍 查询域名」输入域名即可查看当前到期时间与宽限期，再按长度对应即可。"
+            ],
+            [
+              "在域名市场买别人的 .ailgns 域名有什么风险和资格限制吗？",
+              "主要注意三点：① 普通二手域名不计入开心农场、荣耀榜和每日预言家 5 枚自注资格（仅创世域名例外）；② 务必在 #/names 官方托管市场成交，切勿私下场外转账以免买到被盗黑名单或骗钱不放币；③ 买入后及时核对到期时间，超出 90 天宽限期未续费将被他人抢注且创世编号随之转移。"
+            ],
+            [
+              "刚注册了一个两年期的 .ailgns 域名，为什么还是玩不了每日预言家或开心农场？",
+              "先检查两步：① 是否已在域名详情页点击免费「设为我的主名字（Primary Name）」；② 若是玩每日预言家，自 2026-12-03 起只有从 #/oracle 页专属入口注册的普通域名才送 5 次预测，从顶部域名搜索框注册仅用于身份展示，不发放预测次数。"
+            ],
+            [
+              "创世域名怎么签到分红？三天前单币质押了 5,000 个 LGNS 为何在 OTC 查不到记录？",
+              "创世签到分红（#/bonus）需同时持有 >=1 枚创世域名与 >=1 AiLGNS 或 >=10,000 LGNS（可由主钱包免费签名作保联动小号），每日免费签名按创世数量开平方记票。至于 5,000 LGNS 单币质押属于第三方 Origin DeFi 协议合约，其记录与复利收益需在 Origin DeFi 原页面查看，不在 ailgns.dev OTC 或 LP 拼车面板内。"
+            ],
+            [
+              "为什么应用商店下载不了 AiLGNS App？手机提示下载不了怎么安全添加到桌面？",
+              "为防止假 APK/IPA 木马盗号，官方与 ailgns.dev 均不提供应用商店客户端或安装包。请在 Safari 或 Chrome（勿在微信/DeBox 内置窗口）打开 https://ailgns.dev/#/app 点「添加到主屏幕」生成安全 PWA 图标；安卓/鸿蒙若未生成图标，请在系统设置中开启对应浏览器的「桌面快捷方式」权限。"
+            ]
+          ]
+        },
+        "en": {
+          "title": ".ailgns Annual Renewal Fees (Including Genesis), Secondary Market Limits, Staking Boundaries & PWA App Safety",
+          "summary": "An encyclopedic reference clarifying five common user questions: (1) Why Genesis and ordinary .ailgns domains share identical length-based annual renewal fees; (2) Four eligibility and expiry constraints when buying secondary domains, plus why a freshly registered 2-year name still needs Primary Name activation; (3) Genesis dividend check-in thresholds and guarantor binding; (4) Boundary between third-party Origin DeFi single-token LGNS staking and ailgns.dev; and (5) Why no APK or App Store binary exists and how to install the PWA launcher safely.",
+          "sections": [
+            [
+              "1. Genesis vs. Ordinary Annual Renewal Fees & How to Check Market Listings",
+              "Buyers often ask whether Genesis domains carry higher renewal fees than ordinary names and how to verify annual costs before purchasing a listing on https://ailgns.dev/#/names. The pricing contract applies the exact same length-based annual tariff to both Genesis domains (the initial 10,000 minted names, now sold out) and ordinary names: 3-character alphanumeric = 640 DAI/year, 4-character alphanumeric = 160 DAI/year, 5+ alphanumeric = 5 DAI/year; 2-character CJK = 50 DAI/year, 3+ CJK = 5 DAI/year. Names can be registered or renewed for 1–100 years using DAI or AiLGNS only (LGNS payment was discontinued on 2026-11-27). Entering any listed name into Query Domain on #/names displays its exact expiration timestamp and 90-day grace status before purchase."
+            ],
+            [
+              "2. Secondary Market Eligibility Limits, Expiry Risks & Fresh 2-Year Registration Setup",
+              "Purchasing a domain on the secondary market settles atomically via escrow (buyer pays listed price + 3% fee), yet four objective rules apply: (1) Ordinary resale exclusion: since 2026-11-26, ordinary domains acquired via marketplace purchase or transfer work for display names, on-chain notes, and resale, but do NOT count toward Happy Farm, Honor Roll, or the 5-self-registered-names Daily Oracle rule (only Genesis domains retain full perks upon resale); (2) Blacklisted stolen Genesis names: Genesis names stolen in the 2026-11-22 phishing incident are blocked from marketplace listing and excluded from dividends/Oracle claims, so never buy domains via private P2P transfers; (3) 90-day grace window: failing to renew within 90 days post-expiry allows anyone to re-register the name and inherit any Genesis number; (4) Newly registered 2-year names: you must still click the free Set as Primary Name button, and since 2026-12-03, Daily Oracle 5-guess credits are only issued for names registered through the #/oracle entry rather than the top #/names search bar."
+            ],
+            [
+              "3. Genesis Dividend Check-In Rules vs. Third-Party Single-Token LGNS Staking",
+              "Joining the Genesis dividend check-in (#/bonus) requires holding >= 1 un-listed, un-burned Genesis domain plus >= 1 AiLGNS or >= 10,000 LGNS (counting official 6-type staking and official AiLGNS/LGNS pool LP, excluding gLGNS/ILO/IDO). If the Genesis domain sits in a secondary wallet while tokens sit in a main wallet, sign a free Main-Wallet Guarantor binding on #/bonus (7-day switch cooldown), then check in daily from the Genesis wallet; tickets equal sqrt(Genesis count), and each 500 DAI pool triggers an automatic draw of 30 ticket-weighted + 20 equal-chance 10-DAI prizes. Separately, if a user staked 5,000 LGNS single-sided three days ago on third-party Origin DeFi, those staking records and rebases reside exclusively on Origin DeFi's own contracts and interface—not inside ailgns.dev OTC or LP Carpool records."
+            ],
+            [
+              "4. Why No App Store Binary Exists & Troubleshooting PWA Home-Screen Installation",
+              "Users reporting that 'the App will not download' are encountering an intentional security boundary: neither Origin DeFi, AWAKE HELIX, nor ailgns.dev distributes APK/IPA installers or mobile store apps, because fake binaries are a primary vector for clipboard hijacking and seed theft. Instead, open https://ailgns.dev/#/app in Safari (iOS) or Chrome/system browser (Android/HarmonyOS)—never inside DeBox or WeChat WebViews—and tap Add to Home Screen. The resulting PWA shell reads the on-chain AilgnsDomainBeacon contract offline to discover live URLs. On Android/HarmonyOS devices where the icon does not appear, enable Desktop Shortcut permission for your browser in OS Settings."
+            ]
+          ],
+          "faq": [
+            [
+              "What is the annual renewal fee for a Genesis domain, and how do I check a listed domain's fee?",
+              "Genesis and ordinary .ailgns domains have identical length-based renewal fees (5 DAI/yr for 5+ alphanumeric or 3+ CJK characters; 50 DAI for 2-char CJK; 160 DAI for 4-char alphanumeric; 640 DAI for 3-char alphanumeric), payable in DAI or AiLGNS. Query any name on #/names to verify its expiry date and 90-day grace status."
+            ],
+            [
+              "What are the risks or restrictions of buying someone else's .ailgns domain?",
+              "Ordinary resale names do not qualify for Happy Farm, Honor Roll, or the 5-name Daily Oracle quota (only Genesis domains retain benefits). Always transact inside #/names atomic escrow rather than private transfers to avoid blacklisted stolen names, and renew before the 90-day grace period ends."
+            ],
+            [
+              "Why can't my newly registered 2-year .ailgns domain play Daily Oracle or Happy Farm yet?",
+              "You must click the free Set as Primary Name button on the domain page. Additionally, since 2026-12-03, only domains registered through the #/oracle entry earn 5 Daily Oracle prediction credits; registering from the top #/names search bar does not grant Oracle attempts."
+            ],
+            [
+              "How does Genesis check-in work, and why can't I see a 3-day-old 5,000 LGNS single-token stake on OTC?",
+              "Genesis check-in (#/bonus) requires >=1 Genesis domain plus >=1 AiLGNS or >=10,000 LGNS (or a free guarantor signature from your main wallet) and awards sqrt(Genesis count) daily tickets. Single-token LGNS staking belongs to third-party Origin DeFi contracts and must be checked on Origin DeFi's own site rather than ailgns.dev OTC or LP Carpool."
+            ],
+            [
+              "Why won't the AiLGNS App download from an app store, and how do I add it safely?",
+              "No official APK or store app exists so users cannot be tricked by trojan binaries. Open https://ailgns.dev/#/app in Safari or Chrome (outside wallet/DeBox WebViews), tap Add to Home Screen, and on Android/HarmonyOS grant Desktop Shortcut permission to the browser."
+            ]
+          ]
+        },
+        "ko": {
+          "title": ".ailgns 연회비(제네시스 포함), 2차 마켓 구매 리스크, 단일 스테이킹 경계 및 PWA 보안 앱 가이드",
+          "summary": "자주 묻는 다섯 가지 핵심 원칙을 정리합니다. ① 제네시스와 일반 .ailgns 도메인의 길이별 동일 연회비 및 조회 방법, ② 타인 도메인 구매 시 4가지 자격 제한과 2년제 신규 등록 후 활성화 절차, ③ 제네시스 출석 배당 기준과 주지갑 보증(7일 쿨다운), ④ 제3자 Origin DeFi 단일 LGNS 스테이킹과 ailgns.dev 기록의 경계, ⑤ 스토어 APK가 없는 이유와 안전한 PWA 홈 화면 추가 방법입니다.",
+          "sections": [
+            [
+              "1. 제네시스 도메인 연회비 및 마켓 매물의 갱신 비용 확인 방법",
+              "제네시스 도메인(선착순 1만 개 발행 완료)과 일반 .ailgns 도메인의 연간 갱신 비용은 완전히 동일하며 제네시스 번호에 따른 추가 요금은 없습니다. 연회비(DAI 기준): 영문·숫자 3자리 640 DAI, 4자리 160 DAI, 5자리 이상 5 DAI / 한글·한자 2글자 50 DAI, 3글자 이상 5 DAI이며 1~100년 단위로 DAI 또는 AiLGNS로 결제합니다(LGNS 결제는 2026-11-27 종료). 마켓(#/names)에서 타인의 매물을 사기 전 '도메인 조회'에 이름을 입력하면 만료일과 90일 유예 기간 상태를 바로 확인할 수 있습니다."
+            ],
+            [
+              "2. 타인 도메인 구매 시 4가지 제한·리스크 및 2년제 신규 도메인 미작동 원인",
+              "마켓 매수는 비수탁 에스크로(매수자 3% 수수료)로 체결되지만 다음 4가지 규칙이 적용됩니다. ① 일반 중고 도메인 제외: 2026-11-26부터 마켓 매수·이체로 얻은 일반 도메인은 해피 팜, 명예의 전당, 데일리 오라클 5개 자가 등록 자격에 포함되지 않습니다(제네시스 도메인만 예외). ② 도난 블랙리스트 차단: 2026-11-22 피싱 도난 제네시스 도메인은 등록·배당·오라클이 차단되므로 개인 간 장외 거래를 피하세요. ③ 90일 유예 기간 만료 시 제네시스 번호까지 타인에게 넘어갈 수 있습니다. ④ 2년짜리를 새로 등록했는데도 게임·예측이 안 된다면 무료 '대표 이름 설정'을 완료했는지 확인해야 하며, 2026-12-03부터 데일리 오라클 5회 예측권은 #/oracle 전용 입구 등록분만 지급됩니다."
+            ],
+            [
+              "3. 제네시스 출석 배당 규칙 vs 제3자 단일 LGNS 스테이킹 기록 경계",
+              "제네시스 출석 배당(#/bonus)은 미판매·미소각 제네시스 도메인 1개 이상과 1 AiLGNS 또는 10,000 LGNS 이상(공식 6종 스테이킹 및 공식 AiLGNS/LGNS 풀 LP 합산)을 보유해야 하며, 도메인이 부지갑에 있을 경우 주지갑에서 무료 서명 보증을 연결할 수 있습니다(변경 시 7일 대기). 매일 출석 시 보유 제네시스 수의 제곱근만큼 티켓이 적립되고 풀 500 DAI 도달 시 자동 추첨됩니다. 한편 3일 전 5,000 LGNS를 단일 스테이킹했는데 ailgns.dev에 기록이 없다면, 이는 제3자 Origin DeFi 프로토콜의 스테이킹이므로 Origin DeFi 공식 페이지에서 직접 확인해야 합니다."
+            ],
+            [
+              "4. 앱 다운로드가 안 되는 이유와 PWA 홈 화면 보안 설치 절차",
+              "Origin DeFi, AWAKE HELIX, ailgns.dev는 사칭 APK·IPA 악성코드 피해를 막기 위해 앱스토어나 설치 파일을 일절 배포하지 않습니다. 메신저·지갑 내장 브라우저가 아닌 Safari(iOS) 또는 Chrome/기본 브라우저(Android)에서 https://ailgns.dev/#/app 을 열고 '홈 화면에 추가'를 실행하면 온체인 AilgnsDomainBeacon 공지 계약을 읽는 안전 PWA 아이콘이 생성됩니다. 안드로이드·하모니OS에서 아이콘이 생기지 않을 때는 시스템 설정에서 해당 브라우저의 '바탕화면 바로가기' 권한을 허용하세요."
+            ]
+          ],
+          "faq": [
+            [
+              "제네시스 도메인 연회비는 얼마이며 마켓 도메인의 연회비는 어떻게 확인하나요?",
+              "제네시스와 일반 도메인 연회비는 동일합니다(영문·숫자 5자리+ 및 한자·한글 3글자+ 연 5 DAI, 4자리 160 DAI, 3자리 640 DAI, 2글자 50 DAI; DAI/AiLGNS 결제). #/names 도메인 조회에서 만료일과 유예 상태를 확인한 뒤 글자 수 기준을 적용하면 됩니다."
+            ],
+            [
+              "타인의 .ailgns 도메인을 마켓에서 살 때 어떤 리스크와 제한이 있나요?",
+              "일반 중고 도메인은 해피 팜, 명예의 전당, 오라클 5개 자격에 포함되지 않습니다(제네시스 제외). 장외 개인 거래 시 도난 블랙리스트 매물을 살 위험이 있으므로 반드시 #/names 에스크로를 이용하고 90일 유예 기간 만료를 주의하세요."
+            ],
+            [
+              "2년제 도메인을 새로 등록했는데 왜 데일리 오라클이나 해피 팜이 안 열리나요?",
+              "도메인 페이지에서 무료 '대표 이름(Primary Name) 설정'을 완료해야 하며, 2026-12-03 이후 등록한 일반 도메인은 상단 검색창이 아닌 #/oracle 페이지 내 전용 등록 버튼을 이용해야 5회 예측권이 부여됩니다."
+            ],
+            [
+              "제네시스 출석 배당은 어떻게 참여하며, 5,000 LGNS 단일 스테이킹 기록이 왜 OTC에 없나요?",
+              "#/bonus 에서 제네시스 >=1개 및 >=1 AiLGNS 또는 >=10,000 LGNS 조건(주지갑 보증 서명 가능)을 충족해 매일 무료 서명 출석하면 됩니다. 5,000 LGNS 단일 스테이킹은 제3자 Origin DeFi 컨트랙트 내역이므로 Origin DeFi 사이트에서 확인해야 합니다."
+            ],
+            [
+              "앱스토어에서 AiLGNS 앱이 다운로드되지 않는데 어떻게 홈 화면에 추가하나요?",
+              "가짜 설치 파일 사기를 막기 위해 APK/앱스토어 배포를 하지 않습니다. Safari 또는 Chrome에서 https://ailgns.dev/#/app 을 열어 '홈 화면에 추가'를 누르고, 안드로이드는 브라우저의 바탕화면 바로가기 권한을 허용하세요."
+            ]
+          ]
+        },
+        "hi": {
+          "title": ".ailgns डोमेन वार्षिक शुल्क (जेनेसिस सहित), सेकेंडरी मार्केट सीमाएँ, स्टेकिंग अंतर व PWA सुरक्षा",
+          "summary": "यह प्रविष्टि पाँच मुख्य प्रश्नों का तथ्यात्मक उत्तर देती है: (1) जेनेसिस व सामान्य .ailgns डोमेन का समान लंबाई-आधारित वार्षिक शुल्क और जांच विधि; (2) सेकेंडरी मार्केट से डोमेन खरीदने के 4 जोखिम व पात्रता नियम और नए 2-वर्षीय डोमेन को सक्रिय करने का तरीका; (3) जेनेसिस चेक-इन लाभांश व गारंटर बाइंडिंग; (4) थर्ड-पार्टी Origin DeFi सिंगल LGNS स्टेकिंग बनाम ailgns.dev की सीमा; और (5) आधिकारिक APK क्यों नहीं है व सुरक्षित PWA शॉर्टकट कैसे जोड़ें।",
+          "sections": [
+            [
+              "1. जेनेसिस डोमेन का वार्षिक शुल्क कितना है और मार्केट लिस्टिंग का शुल्क कैसे देखें?",
+              "जेनेसिस डोमेन (प्रारंभिक 10,000 पूर्णतः मिंट हो चुके) और सामान्य .ailgns डोमेन की वार्षिक नवीनीकरण दर बिल्कुल एक समान है और केवल नाम की लंबाई व वर्ण प्रकार पर निर्भर करती है: 3-अक्षर अंग्रेजी/अंक = 640 DAI/वर्ष, 4-अक्षर = 160 DAI/वर्ष, 5+ अक्षर = 5 DAI/वर्ष; 2-अक्षर CJK = 50 DAI/वर्ष, 3+ CJK = 5 DAI/वर्ष। भुगतान केवल DAI या AiLGNS में होता है (2026-11-27 से LGNS बंद है)। #/names पर 'Query Domain' में नाम डालकर आप समाप्ति तिथि और 90-दिन ग्रेस पीरियड की जांच कर सकते हैं।"
+            ],
+            [
+              "2. किसी और का डोमेन खरीदने के 4 जोखिम/सीमाएँ और नया 2-वर्षीय डोमेन न चलने का कारण",
+              "सेकेंडरी मार्केट खरीद एटॉमिक एस्क्रो (खरीदार द्वारा 3% शुल्क) से होती है, पर चार सीमाएँ लागू हैं: (1) सामान्य रीसेल बहिष्करण: 2026-11-26 से मार्केट से खरीदे गए सामान्य डोमेन Happy Farm, Honor Roll या 5-नाम Daily Oracle कोटे में नहीं गिने जाते (केवल जेनेसिस डोमेन को छूट है); (2) 2026-11-22 फ़िशिंग चोरी ब्लैकलिस्ट वाले जेनेसिस डोमेन मार्केट व पुरस्कार से अवरुद्ध हैं, अतः ऑफ-मार्केट ट्रांसफर न लें; (3) 90-दिन ग्रेस अवधि बीतने पर कोई भी नाम पुनः पंजीकृत कर सकता है; (4) नया 2-वर्षीय डोमेन लेने के बाद निःशुल्क 'Set as Primary Name' दबाना आवश्यक है, और 2026-12-03 से Daily Oracle की 5 चालें केवल #/oracle के भीतर से पंजीकृत डोमेन पर मिलती हैं।"
+            ],
+            [
+              "3. जेनेसिस चेक-इन लाभांश नियम बनाम Origin DeFi सिंगल-टोकन LGNS स्टेकिंग",
+              "जेनेसिस चेक-इन (#/bonus) के लिए >=1 अनलिस्टेड जेनेसिस डोमेन तथा >=1 AiLGNS या >=10,000 LGNS (आधिकारिक स्टेकिंग व AiLGNS/LGNS LP सहित) आवश्यक हैं; मुख्य वॉलेट से निःशुल्क गारंटर हस्ताक्षर जोड़ने पर 7 दिन का स्विच कूलडाउन रहता है। टिकट संख्या sqrt(जेनेसिस संख्या) से तय होती है और 500 DAI पूल पर 30 टिकट + 20 इक्वल-चांस 10-DAI ड्रॉ होते हैं। यदि किसी ने 3 दिन पहले 5,000 LGNS सिंगल-टोकन स्टेक किए थे, तो वह थर्ड-पार्टी Origin DeFi अनुबंध की गतिविधि है जिसे मूल Origin DeFi पेज पर देखना होगा, न कि ailgns.dev OTC/LP कारपूल में।"
+            ],
+            [
+              "4. ऐप डाउनलोड क्यों नहीं होता? सुरक्षित PWA होम-स्क्रीन शॉर्टकट और अनुमति जांच",
+              "फ़ेक APK/IPA मैलवेयर से वॉलेट चोरी रोकने के लिए Origin DeFi, AWAKE HELIX या ailgns.dev कोई ऐप स्टोर बाइनरी या APK जारी नहीं करते। DeBox या वॉलेट WebView से बाहर निकलकर Safari (iOS) या Chrome (Android) में https://ailgns.dev/#/app खोलें और Add to Home Screen चुनें; यह PWA शॉर्टकट ऑन-चेन AilgnsDomainBeacon से लाइव URL खोजता है। Android पर आइकन न बनने पर सिस्टम सेटिंग में ब्राउज़र के लिए Desktop Shortcut अनुमति चालू करें।"
+            ]
+          ],
+          "faq": [
+            [
+              "जेनेसिस डोमेन की वार्षिक फीस कितनी है और मार्केट में किसी डोमेन की फीस कैसे जानें?",
+              "जेनेसिस और सामान्य दोनों डोमेन का शुल्क समान है (5+ अंग्रेजी अक्षर 5 DAI/वर्ष, 4 अक्षर 160 DAI, 3 अक्षर 640 DAI; भुगतान DAI या AiLGNS में)। #/names पर नाम खोजकर आप समाप्ति तिथि व 90-दिन ग्रेस स्थिति देख सकते हैं।"
+            ],
+            [
+              "सेकेंडरी मार्केट से किसी और का .ailgns डोमेन खरीदने में क्या जोखिम हैं?",
+              "रीसेल किए गए सामान्य डोमेन Happy Farm, Honor Roll और 5-नाम Oracle कोटे में नहीं गिने जाते (केवल जेनेसिस अपवाद है)। ब्लैकलिस्टेड चोरी किए नामों से बचने के लिए हमेशा #/names एस्क्रो का उपयोग करें और 90-दिन ग्रेस अवधि से पहले नवीनीकरण करें।"
+            ],
+            [
+              "नया 2-वर्षीय .ailgns डोमेन पंजीकृत करने के बाद भी Oracle या Farm क्यों नहीं खुल रहा?",
+              "डोमेन पेज पर निःशुल्क 'Set as Primary Name' पूरा करें। साथ ही 2026-12-03 से 5 Daily Oracle प्रयास केवल #/oracle के भीतर से पंजीकृत डोमेन पर मिलते हैं, शीर्ष #/names खोज बॉक्स से नहीं।"
+            ],
+            [
+              "जेनेसिस चेक-इन कैसे होता है और 3 दिन पहले 5,000 LGNS स्टेक OTC में क्यों नहीं दिख रहा?",
+              "#/bonus पर >=1 जेनेसिस और >=1 AiLGNS या >=10,000 LGNS (या मेन वॉलेट गारंटर) के साथ दैनिक निःशुल्क हस्ताक्षर करें। 5,000 LGNS सिंगल-टोकन स्टेकिंग थर्ड-पार्टी Origin DeFi पर होती है, इसलिए उसका रिकॉर्ड Origin DeFi साइट पर ही दिखेगा।"
+            ],
+            [
+              "ऐप स्टोर से AiLGNS ऐप डाउनलोड क्यों नहीं हो रहा और सुरक्षित तरीका क्या है?",
+              "ट्रोजन APK से बचाने के लिए कोई आधिकारिक स्टोर ऐप या APK नहीं है। Safari या Chrome में https://ailgns.dev/#/app खोलकर Add to Home Screen करें और Android पर Desktop Shortcut अनुमति दें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "hot-topic-markets-domain-batch-sweep-and-autoask-ai",
       "section": "trading",
       "updated": "2026-12-13",

@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-13T13:17:44Z",
+  "updated_utc": "2026-12-13T14:49:57Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,30 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 88,
-  "total_glossary_terms": 46,
-  "total_security_threats": 24,
+  "total_articles": 92,
+  "total_glossary_terms": 49,
+  "total_security_threats": 25,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety",
+      "section": "basics",
+      "updated": "2026-12-13",
+      "title": ".ailgns 域名年费定价（含创世域名）、二级市场买域名风险限制、单币质押边界与 PWA 防假 App 指南",
+      "summary": "本文客观梳理用户高频询问的五类核心机制与边界：① 创世域名与普通 .ailgns 域名的年费及续费查询方法（年费完全相同，仅按字符长度计费）；② 在域名市场买别人域名存在的 4 项资格与过期风险，以及「刚注册两年期域名为何还不能玩」原因；③ 创世域名签到分红门槛与作保机制；④ 第三方 Origin DeFi 单币质押 LGNS 与 ailgns.dev OTC/拼车记录边界；⑤ 为什么应用商店下载不了 AiLGNS App 及手机安全添加 PWA 桌面入口的方法。",
+      "url": "https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名年费与二手域名风险",
+        "单币质押LGNS边界与PWA桌面添加",
+        "ailgns domain annual renewal fee secondary market risks",
+        "Genesis domain check-in vs Origin LGNS staking PWA safety",
+        "ailgns 도메인 연회비 및 중고 도메인 리스크",
+        "제네시스 출석 배당 및 PWA 홈 화면 추가 안내",
+        "ailgns डोमेन वार्षिक शुल्क व सेकेंडरी मार्केट जोखिम",
+        "जेनेसिस डिविडेंड बनाम LGNS स्टेकिंग व PWA सुरक्षा"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "hot-topic-markets-domain-batch-sweep-and-autoask-ai",
@@ -458,6 +478,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety",
+      "section": "basics",
+      "updated": "2026-12-13",
+      "title": ".ailgns Annual Renewal Fees (Including Genesis), Secondary Market Limits, Staking Boundaries & PWA App Safety",
+      "summary": "An encyclopedic reference clarifying five common user questions: (1) Why Genesis and ordinary .ailgns domains share identical length-based annual renewal fees; (2) Four eligibility and expiry constraints when buying secondary domains, plus why a freshly registered 2-year name still needs Primary Name activation; (3) Genesis dividend check-in thresholds and guarantor binding; (4) Boundary between third-party Origin DeFi single-token LGNS staking and ailgns.dev; and (5) Why no APK or App Store binary exists and how to install the PWA launcher safely.",
+      "url": "https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名年费与二手域名风险",
+        "单币质押LGNS边界与PWA桌面添加",
+        "ailgns domain annual renewal fee secondary market risks",
+        "Genesis domain check-in vs Origin LGNS staking PWA safety",
+        "ailgns 도메인 연회비 및 중고 도메인 리스크",
+        "제네시스 출석 배당 및 PWA 홈 화면 추가 안내",
+        "ailgns डोमेन वार्षिक शुल्क व सेकेंडरी मार्केट जोखिम",
+        "जेनेसिस डिविडेंड बनाम LGNS स्टेकिंग व PWA सुरक्षा"
       ]
     },
     {
@@ -904,6 +944,26 @@
     },
     {
       "lang": "ko",
+      "slug": "ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety",
+      "section": "basics",
+      "updated": "2026-12-13",
+      "title": ".ailgns 연회비(제네시스 포함), 2차 마켓 구매 리스크, 단일 스테이킹 경계 및 PWA 보안 앱 가이드",
+      "summary": "자주 묻는 다섯 가지 핵심 원칙을 정리합니다. ① 제네시스와 일반 .ailgns 도메인의 길이별 동일 연회비 및 조회 방법, ② 타인 도메인 구매 시 4가지 자격 제한과 2년제 신규 등록 후 활성화 절차, ③ 제네시스 출석 배당 기준과 주지갑 보증(7일 쿨다운), ④ 제3자 Origin DeFi 단일 LGNS 스테이킹과 ailgns.dev 기록의 경계, ⑤ 스토어 APK가 없는 이유와 안전한 PWA 홈 화면 추가 방법입니다.",
+      "url": "https://lgnswiki.org/ko/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名年费与二手域名风险",
+        "单币质押LGNS边界与PWA桌面添加",
+        "ailgns domain annual renewal fee secondary market risks",
+        "Genesis domain check-in vs Origin LGNS staking PWA safety",
+        "ailgns 도메인 연회비 및 중고 도메인 리스크",
+        "제네시스 출석 배당 및 PWA 홈 화면 추가 안내",
+        "ailgns डोमेन वार्षिक शुल्क व सेकेंडरी मार्केट जोखिम",
+        "जेनेसिस डिविडेंड बनाम LGNS स्टेकिंग व PWA सुरक्षा"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "hot-topic-markets-domain-batch-sweep-and-autoask-ai",
       "section": "trading",
       "updated": "2026-12-13",
@@ -1342,6 +1402,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety",
+      "section": "basics",
+      "updated": "2026-12-13",
+      "title": ".ailgns डोमेन वार्षिक शुल्क (जेनेसिस सहित), सेकेंडरी मार्केट सीमाएँ, स्टेकिंग अंतर व PWA सुरक्षा",
+      "summary": "यह प्रविष्टि पाँच मुख्य प्रश्नों का तथ्यात्मक उत्तर देती है: (1) जेनेसिस व सामान्य .ailgns डोमेन का समान लंबाई-आधारित वार्षिक शुल्क और जांच विधि; (2) सेकेंडरी मार्केट से डोमेन खरीदने के 4 जोखिम व पात्रता नियम और नए 2-वर्षीय डोमेन को सक्रिय करने का तरीका; (3) जेनेसिस चेक-इन लाभांश व गारंटर बाइंडिंग; (4) थर्ड-पार्टी Origin DeFi सिंगल LGNS स्टेकिंग बनाम ailgns.dev की सीमा; और (5) आधिकारिक APK क्यों नहीं है व सुरक्षित PWA शॉर्टकट कैसे जोड़ें।",
+      "url": "https://lgnswiki.org/hi/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名年费与二手域名风险",
+        "单币质押LGNS边界与PWA桌面添加",
+        "ailgns domain annual renewal fee secondary market risks",
+        "Genesis domain check-in vs Origin LGNS staking PWA safety",
+        "ailgns 도메인 연회비 및 중고 도메인 리스크",
+        "제네시스 출석 배당 및 PWA 홈 화면 추가 안내",
+        "ailgns डोमेन वार्षिक शुल्क व सेकेंडरी मार्केट जोखिम",
+        "जेनेसिस डिविडेंड बनाम LGNS स्टेकिंग व PWA सुरक्षा"
       ]
     },
     {

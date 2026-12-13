@@ -1,9 +1,51 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-13T13:17:44Z",
-  "total_answers": 640,
+  "updated_utc": "2026-12-13T14:49:57Z",
+  "total_answers": 680,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "创世域名年费是多少？在域名市场买别人域名怎么知道年费要交多少？",
+      "answer": "创世域名与普通 .ailgns 域名的年费完全相同，不因「创世编号」额外加价：英文/数字 3 位 640 DAI/年、4 位 160 DAI/年、5 位及以上 5 DAI/年；中文 2 字 50 DAI/年、3 字及以上 5 DAI/年（仅支持 DAI 或 AiLGNS 支付）。在 #/names「🔍 查询域名」输入域名即可查看当前到期时间与宽限期，再按长度对应即可。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "在域名市场买别人的 .ailgns 域名有什么风险和资格限制吗？",
+      "answer": "主要注意三点：① 普通二手域名不计入开心农场、荣耀榜和每日预言家 5 枚自注资格（仅创世域名例外）；② 务必在 #/names 官方托管市场成交，切勿私下场外转账以免买到被盗黑名单或骗钱不放币；③ 买入后及时核对到期时间，超出 90 天宽限期未续费将被他人抢注且创世编号随之转移。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "刚注册了一个两年期的 .ailgns 域名，为什么还是玩不了每日预言家或开心农场？",
+      "answer": "先检查两步：① 是否已在域名详情页点击免费「设为我的主名字（Primary Name）」；② 若是玩每日预言家，自 2026-12-03 起只有从 #/oracle 页专属入口注册的普通域名才送 5 次预测，从顶部域名搜索框注册仅用于身份展示，不发放预测次数。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "创世域名怎么签到分红？三天前单币质押了 5,000 个 LGNS 为何在 OTC 查不到记录？",
+      "answer": "创世签到分红（#/bonus）需同时持有 >=1 枚创世域名与 >=1 AiLGNS 或 >=10,000 LGNS（可由主钱包免费签名作保联动小号），每日免费签名按创世数量开平方记票。至于 5,000 LGNS 单币质押属于第三方 Origin DeFi 协议合约，其记录与复利收益需在 Origin DeFi 原页面查看，不在 ailgns.dev OTC 或 LP 拼车面板内。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么应用商店下载不了 AiLGNS App？手机提示下载不了怎么安全添加到桌面？",
+      "answer": "为防止假 APK/IPA 木马盗号，官方与 ailgns.dev 均不提供应用商店客户端或安装包。请在 Safari 或 Chrome（勿在微信/DeBox 内置窗口）打开 https://ailgns.dev/#/app 点「添加到主屏幕」生成安全 PWA 图标；安卓/鸿蒙若未生成图标，请在系统设置中开启对应浏览器的「桌面快捷方式」权限。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": ".ailgns 域名年费定价（含创世域名）、二级市场买域名风险限制、单币质押边界与 PWA 防假 App 指南",
+      "answer": "本文客观梳理用户高频询问的五类核心机制与边界：① 创世域名与普通 .ailgns 域名的年费及续费查询方法（年费完全相同，仅按字符长度计费）；② 在域名市场买别人域名存在的 4 项资格与过期风险，以及「刚注册两年期域名为何还不能玩」原因；③ 创世域名签到分红门槛与作保机制；④ 第三方 Origin DeFi 单币质押 LGNS 与 ailgns.dev OTC/拼车记录边界；⑤ 为什么应用商店下载不了 AiLGNS App 及手机安全添加 PWA 桌面入口的方法。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
     {
       "lang": "zh",
       "question": "热点盘口（#/topics）一边倒时，赢家会因为扣 5% 手续费而亏本金吗？",
@@ -979,6 +1021,34 @@
     },
     {
       "lang": "zh",
+      "question": "What is .ailgns Annual Renewal & 90-Day Grace?",
+      "answer": "创世域名与普通 .ailgns 域名年费完全相同（英文 3/4/5+ 位分别为 640/160/5 DAI，中文 2/3+ 字分别为 50/5 DAI，仅支持 DAI 或 AiLGNS 支付）；到期后设 90 天原主人专属续费宽限期，过期后可被他人抢注。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#ailgns-domain-renewal-pricing",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Secondary Ordinary Domain Exclusion?",
+      "answer": "2026-11-26 起从域名市场买入或他人转入的「普通 .ailgns 域名」仍可用于改名展示、转账留言与再出售，但不计入开心农场、荣耀榜及每日预言家 5 枚普通域名资格（创世域名与 2026-12-03 前已符合的老账户除外）。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#secondary-domain-eligibility-exclusion",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is 3-Line Team & Helix Turbine Telemetry (#/tgrowth)?",
+      "answer": "ailgns.dev 会员中心（#/member）按直推线与一区/二区/三区入金（已登记算力 ÷ 2.5）汇总团队新增业绩，并在 #/tgrowth 每 2 分钟索引 Helix 涡轮合约（0xe884...9bad）实付 DAI、净买盘与激活 AiLGNS。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#direct-line-turbine-performance",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「挂单续期 / 缺额找回 / 单币质押同步」钓鱼链接",
+      "answer": "骗子盯上询问「OTC 挂单快到期怎么续期」「部分成交剩余去哪了」「拼车第 4 天没收益」或「单币质押看不到记录」的用户，私聊发送仿冒网页要求「同步订单」或签署无限授权。 OTC 挂单上限 30 天且无法原单续期，只能自己在「我的挂单」0 费撤单重挂；不足 1 DAI 余量在「我的挂单」取回，所有链上记录只在 https://ailgns.dev/#/scan 核对，绝不点陌生私聊链接。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-order-renew-and-staking-sync-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「热点盘口提前揭晓 / 收费代办超时退款」诈骗",
       "answer": "骗子在群聊或私聊谎称自己是热点盘口运营人员，索要「加急结算费」或发送钓鱼网站诱导用户签名领奖、代领流局退款。 核实防线：AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314）无任何管理员提款后门，不可提前揭晓；若超时 24 小时未揭晓，任何钱包均可在 https://ailgns.dev 免许可 0 费自助触发全额退款，绝无私聊收费通道。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-topic-market-resolve-and-refund-scam",
@@ -1144,6 +1214,48 @@
       "answer": "官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "What is the annual renewal fee for a Genesis domain, and how do I check a listed domain's fee?",
+      "answer": "Genesis and ordinary .ailgns domains have identical length-based renewal fees (5 DAI/yr for 5+ alphanumeric or 3+ CJK characters; 50 DAI for 2-char CJK; 160 DAI for 4-char alphanumeric; 640 DAI for 3-char alphanumeric), payable in DAI or AiLGNS. Query any name on #/names to verify its expiry date and 90-day grace status.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "What are the risks or restrictions of buying someone else's .ailgns domain?",
+      "answer": "Ordinary resale names do not qualify for Happy Farm, Honor Roll, or the 5-name Daily Oracle quota (only Genesis domains retain benefits). Always transact inside #/names atomic escrow rather than private transfers to avoid blacklisted stolen names, and renew before the 90-day grace period ends.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Why can't my newly registered 2-year .ailgns domain play Daily Oracle or Happy Farm yet?",
+      "answer": "You must click the free Set as Primary Name button on the domain page. Additionally, since 2026-12-03, only domains registered through the #/oracle entry earn 5 Daily Oracle prediction credits; registering from the top #/names search bar does not grant Oracle attempts.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "How does Genesis check-in work, and why can't I see a 3-day-old 5,000 LGNS single-token stake on OTC?",
+      "answer": "Genesis check-in (#/bonus) requires >=1 Genesis domain plus >=1 AiLGNS or >=10,000 LGNS (or a free guarantor signature from your main wallet) and awards sqrt(Genesis count) daily tickets. Single-token LGNS staking belongs to third-party Origin DeFi contracts and must be checked on Origin DeFi's own site rather than ailgns.dev OTC or LP Carpool.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Why won't the AiLGNS App download from an app store, and how do I add it safely?",
+      "answer": "No official APK or store app exists so users cannot be tricked by trojan binaries. Open https://ailgns.dev/#/app in Safari or Chrome (outside wallet/DeBox WebViews), tap Add to Home Screen, and on Android/HarmonyOS grant Desktop Shortcut permission to the browser.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": ".ailgns Annual Renewal Fees (Including Genesis), Secondary Market Limits, Staking Boundaries & PWA App Safety",
+      "answer": "An encyclopedic reference clarifying five common user questions: (1) Why Genesis and ordinary .ailgns domains share identical length-based annual renewal fees; (2) Four eligibility and expiry constraints when buying secondary domains, plus why a freshly registered 2-year name still needs Primary Name activation; (3) Genesis dividend check-in thresholds and guarantor binding; (4) Boundary between third-party Origin DeFi single-token LGNS staking and ailgns.dev; and (5) Why no APK or App Store binary exists and how to install the PWA launcher safely.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "en",
@@ -2106,6 +2218,34 @@
     },
     {
       "lang": "en",
+      "question": "What is .ailgns Annual Renewal & 90-Day Grace?",
+      "answer": "Genesis and ordinary .ailgns domains share identical annual fees (3/4/5+ alphanumeric: 640/160/5 DAI; 2/3+ CJK: 50/5 DAI; payable in DAI or AiLGNS) with a 90-day owner-only renewal grace period after expiry.",
+      "source_url": "https://lgnswiki.org/en/glossary/#ailgns-domain-renewal-pricing",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Secondary Ordinary Domain Exclusion?",
+      "answer": "Since 2026-11-26, ordinary .ailgns domains acquired on the secondary market or via transfer still work as display handles and tradeable NFTs, but are excluded from Happy Farm, Honor Roll, and the 5-name Daily Oracle quota (Genesis domains exempt).",
+      "source_url": "https://lgnswiki.org/en/glossary/#secondary-domain-eligibility-exclusion",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is 3-Line Team & Helix Turbine Telemetry (#/tgrowth)?",
+      "answer": "ailgns.dev/#/member aggregates team volume across Direct Lines and Zones 1/2/3 (registered hashrate / 2.5), while #/tgrowth indexes Helix Turbine (0xe884...9bad) every ~2 minutes by direct line for paid DAI, net buy pressure, and activated AiLGNS.",
+      "source_url": "https://lgnswiki.org/en/glossary/#direct-line-turbine-performance",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Order Extension / Partial-Fill Recovery / Staking Sync' Phishing",
+      "answer": "Scammers DM users asking how to extend an expiring OTC order, find a sub-1-DAI partial-fill remainder, or locate Day-4 carpool / external LGNS staking records, sending fake 'sync' sites to harvest unlimited approvals. OTC orders have a hard 30-day cap with no in-place renewal (cancel free in My Orders and relist); verify balances only on https://ailgns.dev/#/scan and never sign DM links.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-order-renew-and-staking-sync-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'Hot Topic Market Early Settlement / Paid Refund' DM Scam",
       "answer": "Scammers impersonate market operators in DMs to sell early resolution or demand fees to release refunds from cancelled or overdue Hot Topic Market pools. Verified defense: AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) has zero admin withdraw functions and blocks early settlement; if 24h overdue, anyone can trigger 0%-fee full refunds permissionlessly on https://ailgns.dev with zero DM intermediaries.",
       "source_url": "https://lgnswiki.org/en/security/#fake-topic-market-resolve-and-refund-scam",
@@ -2271,6 +2411,48 @@
       "answer": "Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT. Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20).",
       "source_url": "https://lgnswiki.org/en/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "제네시스 도메인 연회비는 얼마이며 마켓 도메인의 연회비는 어떻게 확인하나요?",
+      "answer": "제네시스와 일반 도메인 연회비는 동일합니다(영문·숫자 5자리+ 및 한자·한글 3글자+ 연 5 DAI, 4자리 160 DAI, 3자리 640 DAI, 2글자 50 DAI; DAI/AiLGNS 결제). #/names 도메인 조회에서 만료일과 유예 상태를 확인한 뒤 글자 수 기준을 적용하면 됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "타인의 .ailgns 도메인을 마켓에서 살 때 어떤 리스크와 제한이 있나요?",
+      "answer": "일반 중고 도메인은 해피 팜, 명예의 전당, 오라클 5개 자격에 포함되지 않습니다(제네시스 제외). 장외 개인 거래 시 도난 블랙리스트 매물을 살 위험이 있으므로 반드시 #/names 에스크로를 이용하고 90일 유예 기간 만료를 주의하세요.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "2년제 도메인을 새로 등록했는데 왜 데일리 오라클이나 해피 팜이 안 열리나요?",
+      "answer": "도메인 페이지에서 무료 '대표 이름(Primary Name) 설정'을 완료해야 하며, 2026-12-03 이후 등록한 일반 도메인은 상단 검색창이 아닌 #/oracle 페이지 내 전용 등록 버튼을 이용해야 5회 예측권이 부여됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "제네시스 출석 배당은 어떻게 참여하며, 5,000 LGNS 단일 스테이킹 기록이 왜 OTC에 없나요?",
+      "answer": "#/bonus 에서 제네시스 >=1개 및 >=1 AiLGNS 또는 >=10,000 LGNS 조건(주지갑 보증 서명 가능)을 충족해 매일 무료 서명 출석하면 됩니다. 5,000 LGNS 단일 스테이킹은 제3자 Origin DeFi 컨트랙트 내역이므로 Origin DeFi 사이트에서 확인해야 합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "앱스토어에서 AiLGNS 앱이 다운로드되지 않는데 어떻게 홈 화면에 추가하나요?",
+      "answer": "가짜 설치 파일 사기를 막기 위해 APK/앱스토어 배포를 하지 않습니다. Safari 또는 Chrome에서 https://ailgns.dev/#/app 을 열어 '홈 화면에 추가'를 누르고, 안드로이드는 브라우저의 바탕화면 바로가기 권한을 허용하세요.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": ".ailgns 연회비(제네시스 포함), 2차 마켓 구매 리스크, 단일 스테이킹 경계 및 PWA 보안 앱 가이드",
+      "answer": "자주 묻는 다섯 가지 핵심 원칙을 정리합니다. ① 제네시스와 일반 .ailgns 도메인의 길이별 동일 연회비 및 조회 방법, ② 타인 도메인 구매 시 4가지 자격 제한과 2년제 신규 등록 후 활성화 절차, ③ 제네시스 출석 배당 기준과 주지갑 보증(7일 쿨다운), ④ 제3자 Origin DeFi 단일 LGNS 스테이킹과 ailgns.dev 기록의 경계, ⑤ 스토어 APK가 없는 이유와 안전한 PWA 홈 화면 추가 방법입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "ko",
@@ -3212,6 +3394,34 @@
     },
     {
       "lang": "ko",
+      "question": "What is .ailgns Annual Renewal & 90-Day Grace?",
+      "answer": "제네시스와 일반 .ailgns 도메인은 동일한 연회비(영문·숫자 3/4/5+자리 640/160/5 DAI, 한글·한자 2/3+글자 50/5 DAI; DAI·AiLGNS 결제)와 만료 후 90일 원소유자 유예 기간이 적용됩니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#ailgns-domain-renewal-pricing",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Secondary Ordinary Domain Exclusion?",
+      "answer": "2026-11-26부터 마켓 매수·이체로 보유한 일반 .ailgns 도메인은 표시명·메시지·재판매에는 사용 가능하지만 해피 팜, 명예의 전당 및 오라클 5개 자격에서는 제외됩니다(제네시스 도메인 예외).",
+      "source_url": "https://lgnswiki.org/ko/glossary/#secondary-domain-eligibility-exclusion",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is 3-Line Team & Helix Turbine Telemetry (#/tgrowth)?",
+      "answer": "ailgns.dev/#/member 는 직추 라인 및 1·2·3구(등록 해시레이트 / 2.5) 기준 팀 실적을 집계하고, #/tgrowth 는 약 2분마다 Helix 터빈(0xe884...9bad) 실지불 DAI·순매수·활성화 AiLGNS를 라인별로 색인합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#direct-line-turbine-performance",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 '주문 연장 / 미표시 잔여 복구 / 스테이킹 동기화' 피싱",
+      "answer": "사기꾼이 주문 연장, 1 DAI 미만 부분 체결 잔여량 또는 4일 차 카풀·스테이킹 미표시를 묻는 사용자에게 DM으로 가짜 동기화 링크를 보내 무제한 승인을 탈취합니다. OTC 주문은 최대 30일 고정이며 '내 주문'에서 무료 취소 후 재등록해야 합니다. 모든 온체인 확인은 https://ailgns.dev/#/scan 에서만 진행하세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-order-renew-and-staking-sync-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "가짜 '핫 토픽 마켓 조기 정산 / 유료 환불 대행' DM 사기",
       "answer": "사기꾼이 운영자를 사칭해 조기 정산 수수료를 요구하거나 피싱 사이트 서명을 유도해 미정산 풀 환불을 도와주겠다고 속입니다. 검증된 대응: AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314)는 관리자 출금 기능이 없으며 24시간 지연 시 누구나 https://ailgns.dev 에서 수수료 0%로 무허가 원금 환불을 실행할 수 있습니다.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-topic-market-resolve-and-refund-scam",
@@ -3377,6 +3587,48 @@
       "answer": "공식 Anubis→Polygon 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속이나 시드 구문을 요구합니다. 또한 TRON TRC20 USDT는 지원되지 않습니다. 7,200블록 확정은 누구도 앞당길 수 없으며, 진행 상태는 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서만 조회하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "जेनेसिस डोमेन की वार्षिक फीस कितनी है और मार्केट में किसी डोमेन की फीस कैसे जानें?",
+      "answer": "जेनेसिस और सामान्य दोनों डोमेन का शुल्क समान है (5+ अंग्रेजी अक्षर 5 DAI/वर्ष, 4 अक्षर 160 DAI, 3 अक्षर 640 DAI; भुगतान DAI या AiLGNS में)। #/names पर नाम खोजकर आप समाप्ति तिथि व 90-दिन ग्रेस स्थिति देख सकते हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "सेकेंडरी मार्केट से किसी और का .ailgns डोमेन खरीदने में क्या जोखिम हैं?",
+      "answer": "रीसेल किए गए सामान्य डोमेन Happy Farm, Honor Roll और 5-नाम Oracle कोटे में नहीं गिने जाते (केवल जेनेसिस अपवाद है)। ब्लैकलिस्टेड चोरी किए नामों से बचने के लिए हमेशा #/names एस्क्रो का उपयोग करें और 90-दिन ग्रेस अवधि से पहले नवीनीकरण करें।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "नया 2-वर्षीय .ailgns डोमेन पंजीकृत करने के बाद भी Oracle या Farm क्यों नहीं खुल रहा?",
+      "answer": "डोमेन पेज पर निःशुल्क 'Set as Primary Name' पूरा करें। साथ ही 2026-12-03 से 5 Daily Oracle प्रयास केवल #/oracle के भीतर से पंजीकृत डोमेन पर मिलते हैं, शीर्ष #/names खोज बॉक्स से नहीं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "जेनेसिस चेक-इन कैसे होता है और 3 दिन पहले 5,000 LGNS स्टेक OTC में क्यों नहीं दिख रहा?",
+      "answer": "#/bonus पर >=1 जेनेसिस और >=1 AiLGNS या >=10,000 LGNS (या मेन वॉलेट गारंटर) के साथ दैनिक निःशुल्क हस्ताक्षर करें। 5,000 LGNS सिंगल-टोकन स्टेकिंग थर्ड-पार्टी Origin DeFi पर होती है, इसलिए उसका रिकॉर्ड Origin DeFi साइट पर ही दिखेगा।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "ऐप स्टोर से AiLGNS ऐप डाउनलोड क्यों नहीं हो रहा और सुरक्षित तरीका क्या है?",
+      "answer": "ट्रोजन APK से बचाने के लिए कोई आधिकारिक स्टोर ऐप या APK नहीं है। Safari या Chrome में https://ailgns.dev/#/app खोलकर Add to Home Screen करें और Android पर Desktop Shortcut अनुमति दें।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": ".ailgns डोमेन वार्षिक शुल्क (जेनेसिस सहित), सेकेंडरी मार्केट सीमाएँ, स्टेकिंग अंतर व PWA सुरक्षा",
+      "answer": "यह प्रविष्टि पाँच मुख्य प्रश्नों का तथ्यात्मक उत्तर देती है: (1) जेनेसिस व सामान्य .ailgns डोमेन का समान लंबाई-आधारित वार्षिक शुल्क और जांच विधि; (2) सेकेंडरी मार्केट से डोमेन खरीदने के 4 जोखिम व पात्रता नियम और नए 2-वर्षीय डोमेन को सक्रिय करने का तरीका; (3) जेनेसिस चेक-इन लाभांश व गारंटर बाइंडिंग; (4) थर्ड-पार्टी Origin DeFi सिंगल LGNS स्टेकिंग बनाम ailgns.dev की सीमा; और (5) आधिकारिक APK क्यों नहीं है व सुरक्षित PWA शॉर्टकट कैसे जोड़ें।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "hi",
@@ -4315,6 +4567,34 @@
       "answer": "Anubis Chain (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) पर एडमिन-मुक्त बैच स्वीप राउटर जो एक लेनदेन में 2–20 डोमेन ऑर्डर खरीदता है, बिक चुके या रद्द ऑर्डर छोड़कर सटीक DAI काटता है और अतिरिक्त राशि शून्य रखता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#ailgns-name-sweep-router",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is .ailgns Annual Renewal & 90-Day Grace?",
+      "answer": "जेनेसिस और सामान्य .ailgns डोमेन का वार्षिक शुल्क समान है (3/4/5+ अक्षर: 640/160/5 DAI; DAI या AiLGNS में देय) और समाप्ति के बाद 90 दिन की मालिक-विशेष ग्रेस अवधि होती है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#ailgns-domain-renewal-pricing",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Secondary Ordinary Domain Exclusion?",
+      "answer": "2026-11-26 से सेकेंडरी मार्केट या ट्रांसफर से प्राप्त सामान्य .ailgns डोमेन डिस्प्ले नाम के रूप में काम करते हैं, पर Happy Farm, Honor Roll और 5-नाम Daily Oracle कोटे में शामिल नहीं होते (जेनेसिस को छोड़कर)।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#secondary-domain-eligibility-exclusion",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is 3-Line Team & Helix Turbine Telemetry (#/tgrowth)?",
+      "answer": "ailgns.dev/#/member डायरेक्ट लाइनों व ज़ोन 1/2/3 (पंजीकृत हैशरेट / 2.5) के अनुसार टीम वॉल्यूम दिखाता है, जबकि #/tgrowth हर ~2 मिनट में Helix टर्बाइन (0xe884...9bad) से पेड DAI व सक्रिय AiLGNS को ट्रैक करता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#direct-line-turbine-performance",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'ऑर्डर एक्सटेंशन / शेष रिकवरी / स्टेकिंग सिंक' फ़िशिंग",
+      "answer": "ठग उन उपयोगकर्ताओं को DM करते हैं जो ऑर्डर एक्सटेंड करने, आंशिक भरने के बाद शेष राशि या चौथे दिन की आय न दिखने के बारे में पूछते हैं, और नकली सिंक लिंक पर असीमित अप्रूवल मांगते हैं। OTC ऑर्डर 30 दिन पर सीमित हैं (My Orders से 0% शुल्क पर रद्द कर नया लगाएं); केवल https://ailgns.dev/#/scan पर जांचें।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-order-renew-and-staking-sync-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

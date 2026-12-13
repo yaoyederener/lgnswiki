@@ -2,7 +2,7 @@
 
 > Independent multilingual encyclopedia & security documentation. Verified execution hub: https://ailgns.dev/ | Live RPC telemetry & calculators: https://anubispulse.com/ | Community invite link (community-provided, not third-party official): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
 
-Updated (UTC): 2026-12-13T13:17:44Z
+Updated (UTC): 2026-12-13T14:49:57Z
 
 ## Language Editions
 - [Chinese Wiki (中文)](https://lgnswiki.org/zh/) | [Glossary](https://lgnswiki.org/zh/glossary/) | [Anti-Scam Guide](https://lgnswiki.org/zh/security/)
@@ -21,6 +21,7 @@ Updated (UTC): 2026-12-13T13:17:44Z
 - https://lgnswiki.org/schema-graph.jsonld
 
 ## Encyclopedia Articles
+- [.ailgns Annual Renewal Fees (Including Genesis), Secondary Market Limits, Staking Boundaries & PWA App Safety](https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/) — An encyclopedic reference clarifying five common user questions: (1) Why Genesis and ordinary .ailgns domains share identical length-based annual renewal fees; (2) Four eligibility and expiry constraints when b
 - [Hot Topic Markets (#/topics), 1-Tx Batch Domain Sweep & AutoAsk Frontier AI Guide](https://lgnswiki.org/en/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/) — Launched on 2026-12-13, ailgns.dev introduced two ownerless non-custodial contracts and upgraded its companion tools: (1) Hot Topic Markets (#/topics) runs on AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1c
 - [Fast Oracle (9.5 DAI / 20% Pool Cap), Airdrop & Weekly Leaderboard 20-DAI Claims, and 24/7 Android Upload Troubleshooting](https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/) — Three high-frequency workflows on ailgns.dev center on verifiable on-chain rules: (1) Fast Oracle (#/fast) draws every 10 minutes (600 blocks) from blockHash % 10, issuing 1 ticket per 1 DAI on batch registrati
 - [AiLGNS VIP Tiers (50 DAI Rule), Performance Analytics, Happy Farm Gold Coins & Burn-Slot / Harvest Mechanics](https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/) — This neutral reference clarifies four frequently confused mechanisms on ailgns.dev: (1) why OTC fills under 50 DAI do not grant Junior VIP and what analytics Senior VIP unlocks at #/member; (2) why Happy Farm G

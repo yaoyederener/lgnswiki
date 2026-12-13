@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-order-renew-and-staking-sync-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「挂单续期 / 缺额找回 / 单币质押同步」钓鱼链接",
+        "骗子盯上询问「OTC 挂单快到期怎么续期」「部分成交剩余去哪了」「拼车第 4 天没收益」或「单币质押看不到记录」的用户，私聊发送仿冒网页要求「同步订单」或签署无限授权。",
+        "OTC 挂单上限 30 天且无法原单续期，只能自己在「我的挂单」0 费撤单重挂；不足 1 DAI 余量在「我的挂单」取回，所有链上记录只在 https://ailgns.dev/#/scan 核对，绝不点陌生私聊链接。"
+      ],
+      "en": [
+        "Fake 'Order Extension / Partial-Fill Recovery / Staking Sync' Phishing",
+        "Scammers DM users asking how to extend an expiring OTC order, find a sub-1-DAI partial-fill remainder, or locate Day-4 carpool / external LGNS staking records, sending fake 'sync' sites to harvest unlimited approvals.",
+        "OTC orders have a hard 30-day cap with no in-place renewal (cancel free in My Orders and relist); verify balances only on https://ailgns.dev/#/scan and never sign DM links."
+      ],
+      "ko": [
+        "가짜 '주문 연장 / 미표시 잔여 복구 / 스테이킹 동기화' 피싱",
+        "사기꾼이 주문 연장, 1 DAI 미만 부분 체결 잔여량 또는 4일 차 카풀·스테이킹 미표시를 묻는 사용자에게 DM으로 가짜 동기화 링크를 보내 무제한 승인을 탈취합니다.",
+        "OTC 주문은 최대 30일 고정이며 '내 주문'에서 무료 취소 후 재등록해야 합니다. 모든 온체인 확인은 https://ailgns.dev/#/scan 에서만 진행하세요."
+      ],
+      "hi": [
+        "नकली 'ऑर्डर एक्सटेंशन / शेष रिकवरी / स्टेकिंग सिंक' फ़िशिंग",
+        "ठग उन उपयोगकर्ताओं को DM करते हैं जो ऑर्डर एक्सटेंड करने, आंशिक भरने के बाद शेष राशि या चौथे दिन की आय न दिखने के बारे में पूछते हैं, और नकली सिंक लिंक पर असीमित अप्रूवल मांगते हैं।",
+        "OTC ऑर्डर 30 दिन पर सीमित हैं (My Orders से 0% शुल्क पर रद्द कर नया लगाएं); केवल https://ailgns.dev/#/scan पर जांचें।"
+      ]
+    },
+    {
       "id": "fake-topic-market-resolve-and-refund-scam",
       "severity": "high",
       "zh": [

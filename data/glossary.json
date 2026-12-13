@@ -368,6 +368,30 @@
       "en": "Ownerless, non-upgradeable batch sweep router on Anubis Chain (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) that purchases 2–20 listed .ailgns/.lgns marketplace domains in one atomic transaction using two-phase exact DAI deduction, skipping stale/sold/over-maxPay/self orders and resetting allowances to zero.",
       "ko": "Anubis 체인(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)의 무관리자·업그레이드 불가 도메인 일괄 매수 라우터로, 1건의 트랜잭션에서 2–20개 도메인 주문을 2단계 정확 차감으로 체결하고 품절·취소 주문을 건너뛰며 잔여 자금을 남기지 않습니다.",
       "hi": "Anubis Chain (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) पर एडमिन-मुक्त बैच स्वीप राउटर जो एक लेनदेन में 2–20 डोमेन ऑर्डर खरीदता है, बिक चुके या रद्द ऑर्डर छोड़कर सटीक DAI काटता है और अतिरिक्त राशि शून्य रखता है।"
+    },
+    {
+      "id": "ailgns-domain-renewal-pricing",
+      "term": ".ailgns Annual Renewal & 90-Day Grace",
+      "zh": "创世域名与普通 .ailgns 域名年费完全相同（英文 3/4/5+ 位分别为 640/160/5 DAI，中文 2/3+ 字分别为 50/5 DAI，仅支持 DAI 或 AiLGNS 支付）；到期后设 90 天原主人专属续费宽限期，过期后可被他人抢注。",
+      "en": "Genesis and ordinary .ailgns domains share identical annual fees (3/4/5+ alphanumeric: 640/160/5 DAI; 2/3+ CJK: 50/5 DAI; payable in DAI or AiLGNS) with a 90-day owner-only renewal grace period after expiry.",
+      "ko": "제네시스와 일반 .ailgns 도메인은 동일한 연회비(영문·숫자 3/4/5+자리 640/160/5 DAI, 한글·한자 2/3+글자 50/5 DAI; DAI·AiLGNS 결제)와 만료 후 90일 원소유자 유예 기간이 적용됩니다.",
+      "hi": "जेनेसिस और सामान्य .ailgns डोमेन का वार्षिक शुल्क समान है (3/4/5+ अक्षर: 640/160/5 DAI; DAI या AiLGNS में देय) और समाप्ति के बाद 90 दिन की मालिक-विशेष ग्रेस अवधि होती है।"
+    },
+    {
+      "id": "secondary-domain-eligibility-exclusion",
+      "term": "Secondary Ordinary Domain Exclusion",
+      "zh": "2026-11-26 起从域名市场买入或他人转入的「普通 .ailgns 域名」仍可用于改名展示、转账留言与再出售，但不计入开心农场、荣耀榜及每日预言家 5 枚普通域名资格（创世域名与 2026-12-03 前已符合的老账户除外）。",
+      "en": "Since 2026-11-26, ordinary .ailgns domains acquired on the secondary market or via transfer still work as display handles and tradeable NFTs, but are excluded from Happy Farm, Honor Roll, and the 5-name Daily Oracle quota (Genesis domains exempt).",
+      "ko": "2026-11-26부터 마켓 매수·이체로 보유한 일반 .ailgns 도메인은 표시명·메시지·재판매에는 사용 가능하지만 해피 팜, 명예의 전당 및 오라클 5개 자격에서는 제외됩니다(제네시스 도메인 예외).",
+      "hi": "2026-11-26 से सेकेंडरी मार्केट या ट्रांसफर से प्राप्त सामान्य .ailgns डोमेन डिस्प्ले नाम के रूप में काम करते हैं, पर Happy Farm, Honor Roll और 5-नाम Daily Oracle कोटे में शामिल नहीं होते (जेनेसिस को छोड़कर)।"
+    },
+    {
+      "id": "direct-line-turbine-performance",
+      "term": "3-Line Team & Helix Turbine Telemetry (#/tgrowth)",
+      "zh": "ailgns.dev 会员中心（#/member）按直推线与一区/二区/三区入金（已登记算力 ÷ 2.5）汇总团队新增业绩，并在 #/tgrowth 每 2 分钟索引 Helix 涡轮合约（0xe884...9bad）实付 DAI、净买盘与激活 AiLGNS。",
+      "en": "ailgns.dev/#/member aggregates team volume across Direct Lines and Zones 1/2/3 (registered hashrate / 2.5), while #/tgrowth indexes Helix Turbine (0xe884...9bad) every ~2 minutes by direct line for paid DAI, net buy pressure, and activated AiLGNS.",
+      "ko": "ailgns.dev/#/member 는 직추 라인 및 1·2·3구(등록 해시레이트 / 2.5) 기준 팀 실적을 집계하고, #/tgrowth 는 약 2분마다 Helix 터빈(0xe884...9bad) 실지불 DAI·순매수·활성화 AiLGNS를 라인별로 색인합니다.",
+      "hi": "ailgns.dev/#/member डायरेक्ट लाइनों व ज़ोन 1/2/3 (पंजीकृत हैशरेट / 2.5) के अनुसार टीम वॉल्यूम दिखाता है, जबकि #/tgrowth हर ~2 मिनट में Helix टर्बाइन (0xe884...9bad) से पेड DAI व सक्रिय AiLGNS को ट्रैक करता है।"
     }
   ]
 }
