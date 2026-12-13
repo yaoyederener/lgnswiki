@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-12T19:17:34Z",
+  "updated_utc": "2026-12-13T04:31:38Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,30 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 80,
-  "total_glossary_terms": 42,
-  "total_security_threats": 21,
+  "total_articles": 84,
+  "total_glossary_terms": 44,
+  "total_security_threats": 22,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting",
+      "section": "basics",
+      "updated": "2026-12-13",
+      "title": "极速预言家（9.5 DAI/20% 限额）、空投周榜 20 DAI 分层领奖与 24×7 工单安卓传图排查百科",
+      "summary": "ailgns.dev 的「发奖活动」与工具体系包含三大高频业务：① 极速预言家（#/fast）每 10 分钟（600 区块）开奖一次，凭 10 分钟内批量注册 >=2 枚 .ailgns 域名按 1 DAI = 1 张记票，统一赔率为猜中 9.5 DAI/张（折算 AiLGNS），单钱包每期上限 20 张且单数字受资金池 20% 总限额约束，150 期走势仅记录独立随机结果；② 免费空投（#/airdrop）、OTC 周榜（#/weekly）、每日预言家（#/oracle）与签到分红（#/bonus）均要求先设 .ailgns 主域名并加入 DeBox 二群，<= 20 DAI 小额提交即秒通过；③ #/feedback 已升级 24×7 云端 1–2 分钟响应与 #/inbox 实时推送，安卓钱包遇选图卡顿时可使用无格式限制的「备用相册/文件通道」。",
+      "url": "https://lgnswiki.org/zh/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "action_url": "https://ailgns.dev/#/fast",
+      "keywords": [
+        "极速预言家 9.5 DAI 20% 限额 150期走势",
+        "免费空投 5 LGNS 周榜奖金 20 DAI 秒通过",
+        "24小时工单 站内信 安卓钱包传图 备用相册通道",
+        "Fast Oracle 9.5 DAI ticket block hash cap",
+        "AiLGNS airdrop weekly leaderboard 20 DAI auto approve",
+        "Android WebView upload fallback 24/7 cloud ticket",
+        "패스트 오라클 9.5 DAI 에어드랍 주간 리더보드 티켓",
+        "फास्ट ओरेकल 9.5 DAI एयरड्रॉप साप्ताहिक लीडरबोर्ड टिकट"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics",
@@ -418,6 +438,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting",
+      "section": "basics",
+      "updated": "2026-12-13",
+      "title": "Fast Oracle (9.5 DAI / 20% Pool Cap), Airdrop & Weekly Leaderboard 20-DAI Claims, and 24/7 Android Upload Troubleshooting",
+      "summary": "Three high-frequency workflows on ailgns.dev center on verifiable on-chain rules: (1) Fast Oracle (#/fast) draws every 10 minutes (600 blocks) from blockHash % 10, issuing 1 ticket per 1 DAI on batch registrations of >=2 .ailgns domains within 10 minutes with unified 9.5 DAI payouts in AiLGNS, a 20-ticket/wallet cap, and a 20% per-digit pool cap; (2) Free Airdrop (#/airdrop), OTC Fee Weekly Leaderboard (#/weekly), Daily Oracle (#/oracle), and Genesis Bonus (#/bonus) require a Primary .ailgns Name and DeBox group verification, with <= 20 DAI claims auto-approved instantly; (3) #/feedback offers 24/7 cloud ticket replies (1-2 min for routine checks) pushed to #/inbox, plus an unrestricted Fallback Album Channel for Android WebView upload issues.",
+      "url": "https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "action_url": "https://ailgns.dev/#/fast",
+      "keywords": [
+        "极速预言家 9.5 DAI 20% 限额 150期走势",
+        "免费空投 5 LGNS 周榜奖金 20 DAI 秒通过",
+        "24小时工单 站内信 安卓钱包传图 备用相册通道",
+        "Fast Oracle 9.5 DAI ticket block hash cap",
+        "AiLGNS airdrop weekly leaderboard 20 DAI auto approve",
+        "Android WebView upload fallback 24/7 cloud ticket",
+        "패스트 오라클 9.5 DAI 에어드랍 주간 리더보드 티켓",
+        "फास्ट ओरेकल 9.5 DAI एयरड्रॉप साप्ताहिक लीडरबोर्ड टिकट"
       ]
     },
     {
@@ -824,6 +864,26 @@
     },
     {
       "lang": "ko",
+      "slug": "fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting",
+      "section": "basics",
+      "updated": "2026-12-13",
+      "title": "패스트 오라클(9.5 DAI·20% 풀 상한), 에어드랍·주간 랭킹 20 DAI 즉시 승인 및 24/7 티켓 안드로이드 업로드 점검 가이드",
+      "summary": "ailgns.dev의 보상 및 고객지원 체계는 세 가지 검증된 온체인 규칙으로 작동합니다. ① 패스트 오라클(#/fast)은 10분(600블록)마다 blockHash % 10으로 0~9를 추첨하며, 10분 내 2개 이상 일괄 도메인 등록 시 1 DAI당 1티켓이 적립되고 적중 시 장당 9.5 DAI(AiLGNS)를 지급합니다(지갑당 20장, 숫자별 풀 잔액 20% 상한). ② 무료 에어드랍(#/airdrop), OTC 수수료 주간 랭킹(#/weekly), 데일리 오라클(#/oracle), 제네시스 배당(#/bonus)은 기본 .ailgns 도메인 설정 및 DeBox 2번 방 확인이 필수이며 20 DAI 이하는 즉시 자동 승인됩니다. ③ #/feedback은 24×7 클라우드 응답(1~2분) 및 #/inbox 푸시를 지원하며 안드로이드 웹뷰 오류 시 대체 앨범 채널을 제공합니다.",
+      "url": "https://lgnswiki.org/ko/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "action_url": "https://ailgns.dev/#/fast",
+      "keywords": [
+        "极速预言家 9.5 DAI 20% 限额 150期走势",
+        "免费空投 5 LGNS 周榜奖金 20 DAI 秒通过",
+        "24小时工单 站内信 安卓钱包传图 备用相册通道",
+        "Fast Oracle 9.5 DAI ticket block hash cap",
+        "AiLGNS airdrop weekly leaderboard 20 DAI auto approve",
+        "Android WebView upload fallback 24/7 cloud ticket",
+        "패스트 오라클 9.5 DAI 에어드랍 주간 리더보드 티켓",
+        "फास्ट ओरेकल 9.5 DAI एयरड्रॉप साप्ताहिक लीडरबोर्ड टिकट"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics",
       "section": "basics",
       "updated": "2026-12-12",
@@ -1222,6 +1282,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting",
+      "section": "basics",
+      "updated": "2026-12-13",
+      "title": "फास्ट ओरेकल (9.5 DAI / 20% पूल कैप), एयरड्रॉप व साप्ताहिक 20-DAI क्लेम तथा 24/7 एंड्रॉइड अपलोड गाइड",
+      "summary": "ailgns.dev पर तीन प्रमुख ऑन-चेन वर्कफ़्लो स्पष्ट नियमों पर चलते हैं: (1) फास्ट ओरेकल (#/fast) हर 10 मिनट (600 ब्लॉक) में blockHash % 10 से 0-9 अंक निकालता है, जहां 10 मिनट में >=2 .ailgns डोमेन बैच-रजिस्टर करने पर 1 DAI = 1 टिकट मिलता है (9.5 DAI भुगतान AiLGNS में, प्रति वॉलेट 20 टिकट व प्रति अंक पूल का 20% कैप); (2) फ्री एयरड्रॉप (#/airdrop), OTC साप्ताहिक लीडरबोर्ड (#/weekly), डेली ओरेकल (#/oracle) व जेनेसिस बोनस (#/bonus) के लिए प्राइमरी .ailgns नाम व DeBox सत्यापन अनिवार्य है और <= 20 DAI क्लेम तुरंत स्वतः पास होते हैं; (3) #/feedback पर 24×7 क्लाउड जवाब (1–2 मिनट), #/inbox पुश और एंड्रॉइड WebView अपलोड समस्या के लिए वैकल्पिक एल्बम चैनल उपलब्ध है।",
+      "url": "https://lgnswiki.org/hi/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "action_url": "https://ailgns.dev/#/fast",
+      "keywords": [
+        "极速预言家 9.5 DAI 20% 限额 150期走势",
+        "免费空投 5 LGNS 周榜奖金 20 DAI 秒通过",
+        "24小时工单 站内信 安卓钱包传图 备用相册通道",
+        "Fast Oracle 9.5 DAI ticket block hash cap",
+        "AiLGNS airdrop weekly leaderboard 20 DAI auto approve",
+        "Android WebView upload fallback 24/7 cloud ticket",
+        "패스트 오라클 9.5 DAI 에어드랍 주간 리더보드 티켓",
+        "फास्ट ओरेकल 9.5 DAI एयरड्रॉप साप्ताहिक लीडरबोर्ड टिकट"
       ]
     },
     {

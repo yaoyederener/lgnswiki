@@ -2,6 +2,210 @@
   "version": 1,
   "entries": [
     {
+      "slug": "fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting",
+      "section": "basics",
+      "updated": "2026-12-13",
+      "infobox": [
+        [
+          "Fast Oracle (#/fast)",
+          "10-Min Rounds · 9.5 DAI/Ticket · Max 20/Wallet"
+        ],
+        [
+          "Fast Pool & Global Cap",
+          "0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1 · 20% Pool/Digit"
+        ],
+        [
+          "Reward Hub (☰ -> Rewards)",
+          "#/airdrop · #/weekly · #/oracle · #/bonus"
+        ],
+        [
+          "Auto-Approve Tier",
+          "<= 20 DAI Instant Pass (Primary .ailgns + DeBox)"
+        ],
+        [
+          "24/7 Ticket & Inbox",
+          "#/feedback (100MB Video/4 Img) -> #/inbox (1-2m)"
+        ],
+        [
+          "Ecosystem Boundary",
+          "lgnswiki.org (Docs) · anubispulse.com (Data) · ailgns.dev (Tools)"
+        ]
+      ],
+      "keywords": [
+        "极速预言家 9.5 DAI 20% 限额 150期走势",
+        "免费空投 5 LGNS 周榜奖金 20 DAI 秒通过",
+        "24小时工单 站内信 安卓钱包传图 备用相册通道",
+        "Fast Oracle 9.5 DAI ticket block hash cap",
+        "AiLGNS airdrop weekly leaderboard 20 DAI auto approve",
+        "Android WebView upload fallback 24/7 cloud ticket",
+        "패스트 오라클 9.5 DAI 에어드랍 주간 리더보드 티켓",
+        "फास्ट ओरेकल 9.5 DAI एयरड्रॉप साप्ताहिक लीडरबोर्ड टिकट"
+      ],
+      "action_url": "https://ailgns.dev/#/fast",
+      "locales": {
+        "zh": {
+          "title": "极速预言家（9.5 DAI/20% 限额）、空投周榜 20 DAI 分层领奖与 24×7 工单安卓传图排查百科",
+          "summary": "ailgns.dev 的「发奖活动」与工具体系包含三大高频业务：① 极速预言家（#/fast）每 10 分钟（600 区块）开奖一次，凭 10 分钟内批量注册 >=2 枚 .ailgns 域名按 1 DAI = 1 张记票，统一赔率为猜中 9.5 DAI/张（折算 AiLGNS），单钱包每期上限 20 张且单数字受资金池 20% 总限额约束，150 期走势仅记录独立随机结果；② 免费空投（#/airdrop）、OTC 周榜（#/weekly）、每日预言家（#/oracle）与签到分红（#/bonus）均要求先设 .ailgns 主域名并加入 DeBox 二群，<= 20 DAI 小额提交即秒通过；③ #/feedback 已升级 24×7 云端 1–2 分钟响应与 #/inbox 实时推送，安卓钱包遇选图卡顿时可使用无格式限制的「备用相册/文件通道」。",
+          "sections": [
+            [
+              "一、极速预言家（#/fast）：区块哈希开奖、9.5 DAI 新票与 20% 池限额",
+              "极速预言家与「每日预言家（#/oracle）」完全独立：每 10 分钟（600 个 Anubis 区块）为一期，当期结束后第 2 个确认区块的区块哈希对 10 取余数即 0–9 开奖数字。① 极速票来源与旧票作废：同一钱包在 10 分钟（600 区块）内通过「批量注册」连续注册至少 2 个 .ailgns 域名，每 1 DAI 计 1 张极速票（5 DAI 域名得 5 张，95% 票款进入极速池 0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1，5% 为平台服务费）；单域名注册、每日预言家 AILDAILY 专属入口注册及神算子领奖期注册均不计极速票。自第 2992950 期（2026-11-27 17:00 北京时间）起，早年纯数字票与 1.9 DAI 老票已清零作废，全站统一仅保留 9.5 DAI/张新票（95% 理论返还率，开奖后约 1 分钟按 OTC 价自动发放 AiLGNS）。② 双层防挤兑上限：每个钱包每期最多押 20 张；且自第 2993368 期起，每期每个数字全网总下注上限动态等于「极速池开盘区块 DAI 余额 × 20% ÷ 9.5」（向下取整），满额即标「满了」不再扣票。页面展示的最近 150 期走势图与遗漏值仅作历史统计，每次开奖均相互独立，遗漏期数不会改变下一期 1/10 的概率。"
+            ],
+            [
+              "二、发奖活动统一领奖核验：免费空投、OTC 周榜与 20 DAI 分层秒过",
+              "自 2026-12-11 起，ailgns.dev 将四大活动整合在「☰ 更多 → 发奖活动」中。① 局长 OTC 免费空投（#/airdrop）：当前页面展示标准为每份 5 LGNS（具体额度与老号天数门槛以页面实时显示为准，当前要求 DeBox 老号注册满 10 天）。领奖钱包须持有并设置未过期的 .ailgns 主域名，填写本人及 3 位加入 DeBox 官方二群「Ailgns OTC2群」的好友群昵称，并上传 1 张清晰露出个人主页「EVM 0x...」与注册时间的截图，0 Gas 签名提交；每个域名、每组 DeBox EVM 标识与每张截图终身限领 1 次（单 IP 每日限 2 笔），审核通过后由公开热钱包 0xd491da8126ad894e21060148bc97cea4ebf11ca1 自动直发。② OTC 手续费周榜（#/weekly）：每周一 00:00 至周日 24:00（北京时间）仅统计 OTC 吃单支付的 1% 手续费（挂单成交免手续费不计入），前 10 名瓜分周榜池 0xf09b0cd8bd6ed6fa528284f53fc8e9df753b62de 并自动购入 AiLGNS 发放（单人不足 1 DAI 滚存下周；超过 50 DAI 须在 3 天内销毁 1 枚创世域名）。③ 2026-12-09 分层自动审放：设好主域名并加入 DeBox 二群后，<= 20 DAI 奖励填好本人与邀请人/好友群昵称（截图 0–5 张选传）即自动秒过；> 20 且 < 100 DAI 填满 3 位有效好友且无同 IP 多号/串用异常自动放行；>= 100 DAI 或触发风控则转人工复核。"
+            ],
+            [
+              "三、24×7 云端工单（#/feedback）、站内信推送与安卓钱包传图排查",
+              "2026-12-12 起，#/feedback 工单与右上角「🔔 消息」（#/inbox）升级为 24×7 全云端一单一结机制：提交工单或点击站内信「💬 回复站长」后，普通咨询与链上核查一般 1–2 分钟内云端直接答复，状态进入「处理中」或「已解决」时同步推送 #/inbox 与已绑定的 DeBox 私信提醒。每张工单支持逐张添加最多 4 张截图及 1 段不超过 100MB 的分段续传录屏（保留 14 天后自动清理）。若在 TokenPocket、华为或荣耀等安卓系统 WebView 内置浏览器中遇到点击上传无反应、选图后仍为 0 张、或因系统返回空 MIME / application/octet-stream 导致传图异常：① 请直接点击主按钮下方不限制文件类型的「备用相册/文件通道」；② 若仍被钱包 WebView 拦截，可点吞图提示栏复制本页链接，改用手机系统浏览器或 OKX Wallet / Bitget Wallet 打开上传；③ 手机端领奖海报已统一改为「📸 全屏截屏保存」，无需依赖 App 下载权限。"
+            ],
+            [
+              "四、防骗边界与三站独立分工核验",
+              "请严格区分生态内三大独立站点的职能：lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上实时数据与算力测算情报站，ailgns.dev 为独立社区非托管执行工具站（链上只读核验统一使用 https://ailgns.dev/#/scan 中文账本，不使用任何跳转外部英文浏览器的链接）。针对活动与客服的高频诈骗红线包括：① 任何在私聊中声称「掌握极速预言家必中规律、出售选号脚本、可代抢代赔」均为诈骗；② 任何假冒客服私聊催促「先转账验证、点击第三方链接加速空投、提交助记词解锁工单」均为诈骗，所有领奖申请仅在 https://ailgns.dev 网页自助提交。"
+            ]
+          ],
+          "faq": [
+            [
+              "极速预言家最近 150 期走势图里某个数字遗漏很多期，下一期中奖概率会变大吗？",
+              "不会。极速预言家每期开奖数字由当期结束后的独立区块哈希对 10 取余数生成，0–9 每个数字在每一期的理论概率始终严格为 1/10（10%）。150 期走势图与遗漏值仅作历史数据展示，不具有任何预测效力。"
+            ],
+            [
+              "为什么我批量注册了域名却没有拿到极速票，或押注时提示「满了」？",
+              "极速票要求同一钱包在 10 分钟（600 区块）内通过批量注册通道连续注册 >= 2 个 .ailgns 域名，单域名注册、续费、每日预言家入口注册及神算子领奖期注册均不生成极速票。若下单时提示「满了」，说明该数字本期的全网总下注已达到极速池余额 20% ÷ 9.5 的上限，未押出的票仍留在钱包中可改选其他数字或下期使用。"
+            ],
+            [
+              "为什么领奖页面显示「<= 20 DAI 秒通过」，而我提交后却进入人工审核？",
+              "单笔 <= 20 DAI 在已设置 .ailgns 主域名、填妥本人及好友 DeBox 群昵称且无风控异常时自动秒通过；若单笔 > 20 DAI（或 >= 100 DAI）、存在同 IP 多号刷奖、好友昵称重复串用、敷衍词汇或曾有退回记录，系统会自动转入人工复核队列以确保奖池安全。"
+            ],
+            [
+              "安卓手机钱包里工单或空投上传按钮点不动、选完图片没反应怎么办？",
+              "部分安卓钱包内置浏览器会限制标准文件选择器或返回空 MIME 类型。请优先点击主上传按钮下方的无格式限制「备用相册/文件通道」；若仍被当前钱包内核拦截，请复制页面短网址改用系统自带浏览器或 OKX Wallet 打开后再提交。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Fast Oracle (9.5 DAI / 20% Pool Cap), Airdrop & Weekly Leaderboard 20-DAI Claims, and 24/7 Android Upload Troubleshooting",
+          "summary": "Three high-frequency workflows on ailgns.dev center on verifiable on-chain rules: (1) Fast Oracle (#/fast) draws every 10 minutes (600 blocks) from blockHash % 10, issuing 1 ticket per 1 DAI on batch registrations of >=2 .ailgns domains within 10 minutes with unified 9.5 DAI payouts in AiLGNS, a 20-ticket/wallet cap, and a 20% per-digit pool cap; (2) Free Airdrop (#/airdrop), OTC Fee Weekly Leaderboard (#/weekly), Daily Oracle (#/oracle), and Genesis Bonus (#/bonus) require a Primary .ailgns Name and DeBox group verification, with <= 20 DAI claims auto-approved instantly; (3) #/feedback offers 24/7 cloud ticket replies (1-2 min for routine checks) pushed to #/inbox, plus an unrestricted Fallback Album Channel for Android WebView upload issues.",
+          "sections": [
+            [
+              "1. Fast Oracle (#/fast): Block-Hash Draw, 9.5 DAI Payout & 20% Digit Cap",
+              "Fast Oracle operates independently from Daily Oracle (#/oracle), running every 10 minutes (600 Anubis blocks) and resolving digits 0-9 via the confirmed post-round block hash modulo 10. Batch-registering 2 or more .ailgns domains within 10 minutes (600 blocks) mints 1 ticket per 1 DAI spent (95% enters the Fast Pool at 0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1; 5% is platform fee). Single-domain registrations, renewals, AILDAILY-tagged Daily Oracle registrations, and Jackpot-claim registrations do not mint Fast tickets. Since Round 2992950 (2026-11-27 17:00 BJT), legacy 1.9 DAI and older numeric-only tickets were voided, standardizing all active tickets at 9.5 DAI per winning ticket (95% theoretical RTP, settled in AiLGNS via OTC market price ~1 minute after draw). Each wallet is capped at 20 tickets per round, and since Round 2993368 every digit carries a global cap of floor(Fast Pool DAI balance * 20% / 9.5) to guarantee full solvency. The 150-round trend chart records historical misses only; every draw remains an independent 1-in-10 trial."
+            ],
+            [
+              "2. Unified Reward Claims (#/airdrop & #/weekly) & 20-DAI Tiered Auto-Approval",
+              "Following the 2026-12-11 navigation refactor, all four reward programs sit under the Rewards menu group. On Free Airdrop (#/airdrop), the live page currently displays 5 LGNS per claim (requiring an aged DeBox account of >=10 days), a valid Primary .ailgns Name on the receiving wallet, 3 friend nicknames who joined DeBox official group 2 (Ailgns OTC Group 2), and 1 DeBox profile screenshot clearly showing 'EVM 0x...' and account join date, submitted via a 0-gas signature (1 lifetime claim per domain, DeBox EVM ID, and screenshot; max 2 per IP daily; payouts sent from hot wallet 0xd491da8126ad894e21060148bc97cea4ebf11ca1). On OTC Weekly Fee Leaderboard (#/weekly), Monday 00:00 to Sunday 24:00 BJT 1% taker fees (maker fills excluded) rank the Top 10 wallets to share the AiLGNS pool at 0xf09b0cd8bd6ed6fa528284f53fc8e9df753b62de (minimum 1 DAI payout; >50 DAI requires burning 1 Genesis domain within 3 days). Under the 2026-12-09 tiered verification engine, claims <= 20 DAI pass instantly once Primary Name and DeBox nicknames are provided (screenshots optional); claims >20 and <100 DAI auto-pass with 3 valid friends if free of multi-account anomalies; claims >= 100 DAI or flagged entries route to manual review."
+            ],
+            [
+              "3. 24/7 Cloud Tickets (#/feedback), Inbox Push (#/inbox) & Android WebView Upload Fixes",
+              "Upgraded on 2026-12-12, #/feedback and the top-right Inbox (#/inbox) provide 24/7 per-ticket cloud triage that typically answers routine on-chain queries within 1-2 minutes and pushes real-time status updates to #/inbox and bound DeBox DMs. Tickets support up to 4 sequentially added screenshots and 1 resumable video clip up to 100 MB (retained for 14 days). Because some Android wallet WebViews (such as TokenPocket, Huawei, or Honor built-in browsers) block hidden file triggers or emit empty/application/octet-stream MIME types, every upload widget on ailgns.dev uses a direct-tap transparent native file overlay paired with an unrestricted Fallback Album/File Channel below the primary button. If a wallet WebView still blocks file selection, users can copy the page link into a system browser or OKX/Bitget Wallet, and save reward posters via the full-screen screenshot flow rather than blocked file downloads."
+            ],
+            [
+              "4. Anti-Scam Boundaries & Tri-Site Verification",
+              "Maintain strict boundaries across the three independent ecosystem websites: lgnswiki.org serves as the open encyclopedia and anti-scam manual, anubispulse.com provides live on-chain telemetry and calculators, and ailgns.dev serves as the non-custodial community execution hub (with read-only verification on https://ailgns.dev/#/scan rather than external legacy links). Always reject DMs claiming to sell Fast Oracle prediction scripts, expedite airdrop payouts for a fee, or request seed phrases or verification transfers to close a ticket."
+            ]
+          ],
+          "faq": [
+            [
+              "Does a long streak of misses on the 150-round Fast Oracle chart increase the chance of that digit hitting next?",
+              "No. Every Fast Oracle round derives its winning digit (0-9) independently from the confirmed block hash modulo 10. Each digit always has an exact 1/10 (10%) probability regardless of past misses."
+            ],
+            [
+              "Why did my domain registration not mint Fast Oracle tickets, or why does a digit show Full?",
+              "Fast tickets require batch-registering >= 2 .ailgns domains from the same wallet within 10 minutes (600 blocks). Single-domain purchases, renewals, Daily Oracle tagged registrations, and Jackpot-claim registrations do not earn Fast tickets. If a digit shows Full, total global bets on that digit hit floor(Fast Pool DAI * 20% / 9.5); unplaced tickets remain safely in your wallet."
+            ],
+            [
+              "Why did my claim enter manual review instead of passing under the <= 20 DAI instant tier?",
+              "Instant auto-approval applies to claims <= 20 DAI that have an active Primary .ailgns Name, valid DeBox nicknames, and clean anti-Sybil checks. Claims > 20 DAI (especially >= 100 DAI), duplicate friend nicknames across wallets, same-IP bursts, or resubmitted rejected entries automatically trigger human review."
+            ],
+            [
+              "What should I do if the upload button fails or shows 0 files inside an Android wallet browser?",
+              "Tap the unrestricted Fallback Album/File Channel directly below the primary upload button to bypass strict WebView MIME filters. If the wallet container still intercepts the file picker, copy the short URL and open it in your phone's native browser or OKX Wallet."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "패스트 오라클(9.5 DAI·20% 풀 상한), 에어드랍·주간 랭킹 20 DAI 즉시 승인 및 24/7 티켓 안드로이드 업로드 점검 가이드",
+          "summary": "ailgns.dev의 보상 및 고객지원 체계는 세 가지 검증된 온체인 규칙으로 작동합니다. ① 패스트 오라클(#/fast)은 10분(600블록)마다 blockHash % 10으로 0~9를 추첨하며, 10분 내 2개 이상 일괄 도메인 등록 시 1 DAI당 1티켓이 적립되고 적중 시 장당 9.5 DAI(AiLGNS)를 지급합니다(지갑당 20장, 숫자별 풀 잔액 20% 상한). ② 무료 에어드랍(#/airdrop), OTC 수수료 주간 랭킹(#/weekly), 데일리 오라클(#/oracle), 제네시스 배당(#/bonus)은 기본 .ailgns 도메인 설정 및 DeBox 2번 방 확인이 필수이며 20 DAI 이하는 즉시 자동 승인됩니다. ③ #/feedback은 24×7 클라우드 응답(1~2분) 및 #/inbox 푸시를 지원하며 안드로이드 웹뷰 오류 시 대체 앨범 채널을 제공합니다.",
+          "sections": [
+            [
+              "1. 패스트 오라클(#/fast): 블록 해시 추첨, 9.5 DAI 정산 및 20% 상한",
+              "패스트 오라클은 데일리 오라클(#/oracle)과 완전히 분리된 10분(Anubis 600블록) 주기 콘텐츠로, 회차 종료 후 확정 블록 해시를 10으로 나눈 나머지로 0~9 당첨 숫자를 결정합니다. 동일 지갑이 10분(600블록) 이내에 일괄 등록으로 .ailgns 도메인 2개 이상을 등록하면 지불 DAI당 1티켓(5 DAI = 5티켓)이 생성되며 티켓 대금의 95%는 패스트 풀(0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1)로 적립되고 5%는 플랫폼 수수료입니다. 단일 등록, 갱신, 데일리 오라클 전용(AILDAILY 태그) 및 대상 수령 기간 등록은 티켓에서 제외됩니다. 2992950회차(2026-11-27 17:00 BJT)부터 구형 1.9 DAI 티켓은 폐기되어 전량 9.5 DAI 통합 티켓(이론 환급률 95%, 추첨 약 1분 후 OTC 시세 기준 AiLGNS 자동 지급)으로 일원화되었습니다. 지갑당 회차별 최대 20장 제한과 함께, 2993368회차부터 숫자별 전체 베팅 상한이 floor(풀 DAI 잔액 × 20% ÷ 9.5)로 동적 제한됩니다. 최근 150회차 흐름표는 단순 과거 기록이며 매 회차 확률은 독립적(1/10)입니다."
+            ],
+            [
+              "2. 보상 청구 통합 기준(#/airdrop · #/weekly) 및 20 DAI 이하 즉시 승인",
+              "2026-12-11 메뉴 개편으로 4대 보상 이벤트는 보상 그룹에 통합되었습니다. 무료 에어드랍(#/airdrop)은 페이지 실시간 기준 건당 5 LGNS(DeBox 가입 10일 이상 구계정 필요)가 책정되며, 유효한 기본 .ailgns 도메인 보유, DeBox 공식 2번 방('Ailgns OTC 2번 방')에 초대한 친구 3명 닉네임, 'EVM 0x...' 및 가입일이 보이는 프로필 스크린샷 1장을 0 Gas 서명으로 제출하면 됩니다(도메인·EVM ID·스크린샷당 생애 1회, IP당 일 2건 제한, 0xd491da8126ad894e21060148bc97cea4ebf11ca1 핫월렛 자동 지급). OTC 주간 수수료 랭킹(#/weekly)은 월 00:00~일 24:00(BJT) 테이커 1% 수수료 누적 상위 10명에게 풀(0xf09b0cd8bd6ed6fa528284f53fc8e9df753b62de)에서 AiLGNS를 분배합니다(1 DAI 미만 이월, 50 DAI 초과 시 3일 내 제네시스 도메인 1개 소각 필수). 2026-12-09 차등 심사 도입으로 <= 20 DAI는 기본 도메인과 DeBox 닉네임 확인 시 즉시 자동 승인되며, 20 초과~100 미만은 유효 친구 3명 및 어뷰징 미검출 시 자동 통과, 100 DAI 이상 또는 이상 탐지 건은 수동 심사로 전환됩니다."
+            ],
+            [
+              "3. 24×7 클라우드 티켓(#/feedback), 인박스 푸시 및 안드로이드 업로드 복구",
+              "2026-12-12 업그레이드로 #/feedback 및 우측 상단 인박스(#/inbox)는 24×7 건별 클라우드 응답 체계로 전환되어 일반 온체인 확인은 1~2분 내 답변되고 상태 변경 시 #/inbox와 연동된 DeBox DM으로 즉시 푸시됩니다. 티켓당 순차 추가 스크린샷 최대 4장과 이어올리기 지원 100MB 이하 화면 녹화 영상 1개(14일 보관)를 첨부할 수 있습니다. TokenPocket이나 화웨이·아너 등 일부 안드로이드 지갑 웹뷰에서 파일 선택창이 열리지 않거나 빈 MIME(application/octet-stream)을 반환해 업로드가 막힐 경우, 기본 버튼 바로 아래의 파일 형식 제한 없는 '대체 앨범/파일 채널'을 누르거나 짧은 주소를 복사해 기기 기본 브라우저 또는 OKX 월렛에서 진행하시기 바랍니다. 모바일 보상 포스터 역시 파일 다운로드 대신 전체 화면 스크린샷 저장 방식을 사용합니다."
+            ],
+            [
+              "4. 사기 차단 수칙 및 3개 독립 사이트 역할 구분",
+              "세 독립 사이트의 역할을 명확히 구분해야 합니다. lgnswiki.org는 오픈 백과 및 사기 예방 문서 사이트, anubispulse.com은 온체인 데이터·수익 계산기 사이트, ailgns.dev는 비수탁 커뮤니티 실행 도구 사이트(읽기 전용 거래 검증은 https://ailgns.dev/#/scan 사용)입니다. 패스트 오라클 적중 번호 유료 예측 봇 판매, 유료 에어드랍 가속, 티켓 완료를 명목으로 한 시드 구문 또는 검증 송금 요구 DM은 100% 사기입니다."
+            ]
+          ],
+          "faq": [
+            [
+              "패스트 오라클 150회차 흐름표에서 오래 미출현한 숫자가 다음 회차에 나올 확률이 더 높나요?",
+              "아닙니다. 패스트 오라클은 매 회차 종료 후 독립적인 블록 해시를 10으로 나눈 나머지로 당첨 숫자를 정하므로, 모든 숫자(0~9)의 당첨 확률은 항상 1/10(10%)로 동일합니다."
+            ],
+            [
+              "도메인을 등록했는데 티켓이 없거나 베팅 시 '가득 참(Full)'이라고 뜨는 이유는 무엇인가요?",
+              "패스트 티켓은 동일 지갑이 10분(600블록) 내에 2개 이상을 일괄 등록해야 적립됩니다. 단일 등록, 갱신, 데일리 오라클 태그 등록 등은 제외됩니다. '가득 참' 표시는 해당 숫자의 전체 베팅액이 풀 잔액의 20% ÷ 9.5 상한에 도달했음을 뜻하며, 미사용 티켓은 지갑에 그대로 남습니다."
+            ],
+            [
+              "<= 20 DAI 즉시 승인 대상인데 수동 심사로 넘어가는 경우는 언제인가요?",
+              "20 DAI 이하라도 기본 .ailgns 도메인이 미설정되었거나 동일 IP 다중 계정, 중복 친구 닉네임 사용, 이전 반려 재제출 등 이상 패턴이 감지되면 풀 보호를 위해 수동 심사로 전환됩니다."
+            ],
+            [
+              "안드로이드 지갑 브라우저에서 사진·영상 업로드 버튼이 작동하지 않으면 어떻게 하나요?",
+              "기본 업로드 버튼 아래의 제한 없는 대체 앨범/파일 채널을 이용하세요. 지갑 내장 브라우저가 자체적으로 파일 접근을 차단할 경우 링크를 복사해 기본 브라우저나 OKX 월렛으로 열어 제출하면 해결됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "फास्ट ओरेकल (9.5 DAI / 20% पूल कैप), एयरड्रॉप व साप्ताहिक 20-DAI क्लेम तथा 24/7 एंड्रॉइड अपलोड गाइड",
+          "summary": "ailgns.dev पर तीन प्रमुख ऑन-चेन वर्कफ़्लो स्पष्ट नियमों पर चलते हैं: (1) फास्ट ओरेकल (#/fast) हर 10 मिनट (600 ब्लॉक) में blockHash % 10 से 0-9 अंक निकालता है, जहां 10 मिनट में >=2 .ailgns डोमेन बैच-रजिस्टर करने पर 1 DAI = 1 टिकट मिलता है (9.5 DAI भुगतान AiLGNS में, प्रति वॉलेट 20 टिकट व प्रति अंक पूल का 20% कैप); (2) फ्री एयरड्रॉप (#/airdrop), OTC साप्ताहिक लीडरबोर्ड (#/weekly), डेली ओरेकल (#/oracle) व जेनेसिस बोनस (#/bonus) के लिए प्राइमरी .ailgns नाम व DeBox सत्यापन अनिवार्य है और <= 20 DAI क्लेम तुरंत स्वतः पास होते हैं; (3) #/feedback पर 24×7 क्लाउड जवाब (1–2 मिनट), #/inbox पुश और एंड्रॉइड WebView अपलोड समस्या के लिए वैकल्पिक एल्बम चैनल उपलब्ध है।",
+          "sections": [
+            [
+              "1. फास्ट ओरेकल (#/fast): ब्लॉक-हैश ड्रॉ, 9.5 DAI भुगतान और 20% अंक कैप",
+              "फास्ट ओरेकल, डेली ओरेकल (#/oracle) से अलग 10-मिनट (600 Anubis ब्लॉक) चक्र पर चलता है और राउंड समाप्ति के बाद पुष्टि हुए ब्लॉक हैश का मॉड्यूलो 10 लेकर 0-9 विजेता अंक तय करता है। एक ही वॉलेट से 10 मिनट (600 ब्लॉक) के भीतर बैच-रजिस्ट्रेशन से कम से कम 2 .ailgns डोमेन पंजीकृत करने पर प्रति 1 DAI 1 टिकट मिलता है (95% राशि फास्ट पूल 0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1 में और 5% प्लेटफॉर्म शुल्क में जाती है)। सिंगल पंजीकरण, नवीनीकरण, AILDAILY टैग वाले डेली ओरेकल पंजीकरण और जैकपॉट-क्लेम पंजीकरण पर फास्ट टिकट नहीं मिलते। राउंड 2992950 (27-11-2026 17:00 BJT) से पुराने 1.9 DAI टिकट समाप्त कर सभी सक्रिय टिकट 9.5 DAI प्रति विजेता टिकट (95% सैद्धांतिक RTP, ड्रॉ के लगभग 1 मिनट बाद OTC दर पर AiLGNS में भुगतान) कर दिए गए हैं। प्रति वॉलेट सीमा 20 टिकट/राउंड है, और राउंड 2993368 से प्रति अंक वैश्विक सीमा floor(फ्लैश पूल DAI बैलेंस × 20% ÷ 9.5) है। 150-राउंड चार्ट केवल पिछला रिकॉर्ड दिखाता है; प्रत्येक ड्रॉ की संभावना स्वतंत्र रूप से 1/10 रहती है।"
+            ],
+            [
+              "2. एकीकृत रिवॉर्ड क्लेम (#/airdrop व #/weekly) और 20-DAI स्वतः स्वीकृति",
+              "11-12-2026 के मेनू अपडेट के बाद चारों इनाम कार्यक्रम रिवॉर्ड्स समूह में एकत्र किए गए हैं। फ्री एयरड्रॉप (#/airdrop) में लाइव पृष्ठ के अनुसार वर्तमान पुरस्कार 5 LGNS है (कम से कम 10 दिन पुराना DeBox खाता आवश्यक), जिसके लिए वैध प्राइमरी .ailgns डोमेन, DeBox समूह 'Ailgns OTC ग्रुप 2' में जुड़े 3 मित्रों के निकनेम, और 'EVM 0x...' व जॉइन तिथि दिखाने वाला 1 प्रोफ़ाइल स्क्रीनशॉट 0-गैस हस्ताक्षर से जमा करना होता है (प्रति डोमेन, EVM ID व स्क्रीनशॉट जीवन में 1 बार; प्रति IP प्रतिदिन अधिकतम 2; भुगतान 0xd491da8126ad894e21060148bc97cea4ebf11ca1 से)। OTC साप्ताहिक शुल्क लीडरबोर्ड (#/weekly) में सोमवार 00:00 से रविवार 24:00 BJT तक केवल 1% टेकर शुल्क (मेकर ऑर्डर छोड़कर) के आधार पर शीर्ष 10 वॉलेट पूल (0xf09b0cd8bd6ed6fa528284f53fc8e9df753b62de) से AiLGNS साझा करते हैं (न्यूनतम 1 DAI भुगतान; >50 DAI पर 3 दिन के भीतर 1 जेनेसिस डोमेन बर्न आवश्यक)। 09-12-2026 से <= 20 DAI क्लेम प्राइमरी नाम और DeBox निकनेम भरते ही तुरंत पास होते हैं, जबकि >20 से <100 DAI 3 वैध मित्रों व स्वच्छ रिकॉर्ड पर पास होते हैं और >=100 DAI या जोखिम-चिह्नित प्रविष्टियां मैनुअल समीक्षा में जाती हैं।"
+            ],
+            [
+              "3. 24×7 क्लाउड टिकट (#/feedback), इनबॉक्स पुश और एंड्रॉइड अपलोड समाधान",
+              "12-12-2026 को अपग्रेड हुए #/feedback और शीर्ष-दाएं इनबॉक्स (#/inbox) में 24×7 क्लाउड सहायता सामान्य ऑन-चेन जांच का उत्तर 1–2 मिनट में देती है और स्थिति बदलने पर #/inbox तथा बाउंड DeBox DM पर सूचना भेजती है। प्रत्येक टिकट में 4 स्क्रीनशॉट (क्रमवार) और 100MB तक का रिज्यूम-सक्षम वीडियो (14 दिन संग्रहण) जोड़ा जा सकता है। यदि TokenPocket, Huawei या Honor जैसे एंड्रॉइड वॉलेट WebView में अपलोड बटन काम न करे या खाली/application/octet-stream MIME के कारण 0 फाइल दिखे, तो मुख्य बटन के नीचे बिना MIME प्रतिबंध वाले 'वैकल्पिक एल्बम/फाइल चैनल' का उपयोग करें; यदि वॉलेट WebView फिर भी रोके, तो लिंक कॉपी कर सिस्टम ब्राउज़र या OKX Wallet में खोलें। मोबाइल पर पोस्टर डाउनलोड के बजाय फुल-स्क्रीन स्क्रीनशॉट सेव करें।"
+            ],
+            [
+              "4. धोखाधड़ी-रोधी सीमाएं और तीन स्वतंत्र साइटों की भूमिका",
+              "तीनों स्वतंत्र वेबसाइटों का अंतर स्पष्ट रखें: lgnswiki.org खुला विश्वकोश व सुरक्षा गाइड है, anubispulse.com ऑन-चेन डेटा व कैलकुलेटर प्रदान करता है, और ailgns.dev नॉन-कस्टोडियल कम्युनिटी निष्पादन केंद्र है (रीड-ओनली जांच हेतु https://ailgns.dev/#/scan का उपयोग करें)। फास्ट ओरेकल विजेता अंक स्क्रिप्ट बेचने, शुल्क लेकर एयरड्रॉप तेज करने या टिकट बंद करने के नाम पर सीड फ्रेज़/सत्यापन ट्रांसफर मांगने वाला कोई भी निजी संदेश 100% धोखाधड़ी है।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या 150-राउंड फास्ट ओरेकल चार्ट में किसी अंक के लंबे समय तक न आने से अगली बार उसके आने की संभावना बढ़ती है?",
+              "नहीं। प्रत्येक राउंड का परिणाम अगले स्वतंत्र ब्लॉक हैश के मॉड्यूलो 10 से निकलता है, इसलिए हर अंक (0-9) की संभावना हमेशा 1/10 (10%) रहती है।"
+            ],
+            [
+              "डोमेन रजिस्टर करने के बाद भी फास्ट टिकट क्यों नहीं मिले या 'Full' क्यों दिख रहा है?",
+              "फास्ट टिकट के लिए एक ही वॉलेट से 10 मिनट (600 ब्लॉक) में बैच-रजिस्ट्रेशन से >= 2 .ailgns डोमेन पंजीकृत करना आवश्यक है। सिंगल पंजीकरण, नवीनीकरण या डेली ओरेकल टैग पंजीकरण पर टिकट नहीं मिलते। 'Full' का अर्थ है कि उस अंक की कुल बाजी पूल के 20% ÷ 9.5 की सीमा पर पहुंच गई है; आपके अप्रयुक्त टिकट सुरक्षित रहते हैं।"
+            ],
+            [
+              "<= 20 DAI क्लेम के बावजूद मेरा आवेदन मैनुअल समीक्षा में क्यों गया?",
+              "यदि प्राइमरी .ailgns नाम सेट नहीं है, या समान IP से कई आवेदन, दोहराए गए मित्र निकनेम अथवा पूर्व में अस्वीकृत प्रविष्टि जैसी विसंगति पाई जाती है, तो सिस्टम स्वतः मानव समीक्षा में भेज देता है।"
+            ],
+            [
+              "एंड्रॉइड वॉलेट ब्राउज़र में फोटो या वीडियो अपलोड न हो तो क्या करें?",
+              "मुख्य अपलोड बटन के नीचे दिए गए बिना प्रारूप सीमा वाले वैकल्पिक एल्बम/फाइल चैनल पर टैप करें। यदि वॉलेट ऐप फिर भी फाइल पिकर को ब्लॉक करे, तो शॉर्ट URL कॉपी कर फोन के सिस्टम ब्राउज़र या OKX Wallet में खोलें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics",
       "section": "basics",
       "updated": "2026-12-12",

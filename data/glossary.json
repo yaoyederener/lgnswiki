@@ -336,6 +336,22 @@
       "en": "Upgraded on 2026-12-12 on ailgns.dev: per-ticket 24/7 cloud triage typically answers standard on-chain checks within 1–2 minutes and pushes real-time status updates to site Inbox (#/inbox) and bound DeBox DMs.",
       "ko": "2026-12-12 ailgns.dev에 적용된 24×7 클라우드 건별 티켓·메시지 응답 체계로, 일반 온체인 문의는 1~2분 내 답변되며 상태 변경 시 #/inbox와 연동된 DeBox DM으로 실시간 푸시됩니다.",
       "hi": "12-12-2026 को ailgns.dev पर अपग्रेड किया गया 24/7 क्लाउड टिकट व इनबॉक्स पुश सिस्टम: सामान्य ऑन-चेन जांच का उत्तर 1–2 मिनट में मिलता है और स्थिति बदलने पर #/inbox तथा बाउंड DeBox DM पर रीयल-टाइम सूचना जाती है।"
+    },
+    {
+      "id": "fast-oracle-95-dai",
+      "term": "Fast Oracle (#/fast · 9.5 DAI Ticket & 20% Pool Cap)",
+      "zh": "ailgns.dev 每 10 分钟（600 区块）一期的独立链上随机开奖机制（#/fast）：同一钱包 10 分钟内批量注册 >=2 枚 .ailgns 域名按 1 DAI = 1 张记票，统一猜中每张发 9.5 DAI 等值 AiLGNS（2992950 期起旧 1.9 DAI 票作废），单钱包限 20 张且单数字全球总押注封顶极速池（0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1）余额的 20% ÷ 9.5。",
+      "en": "10-minute (600-block) on-chain block-hash modulo 10 draw on ailgns.dev (#/fast): batch-registering >=2 .ailgns domains within 10 minutes mints 1 ticket/DAI; unified 9.5 DAI payout in AiLGNS (legacy 1.9 DAI tickets voided from round 2992950), capped at 20 tickets/wallet and floor(20% of Fast Pool 0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1 / 9.5) per digit.",
+      "ko": "ailgns.dev의 10분(600블록) 주기 온체인 블록 해시(% 10) 추첨(#/fast): 10분 내 .ailgns 도메인 2개 이상 일괄 등록 시 1 DAI당 1티켓이 적립되며 적중 시 장당 9.5 DAI(AiLGNS)를 지급하고 지갑당 20장 및 숫자별 풀(0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1) 20% 상한이 적용됩니다.",
+      "hi": "ailgns.dev पर 10-मिनट (600 ब्लॉक) ऑन-चेन ब्लॉक-हैश मॉड्यूलो 10 ड्रॉ (#/fast): 10 मिनट में >=2 .ailgns डोमेन बैच-पंजीकरण पर 1 DAI = 1 टिकट मिलता है, विजेता टिकट पर 9.5 DAI (AiLGNS में) मिलते हैं तथा प्रति वॉलेट 20 टिकट और प्रति अंक पूल (0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1) के 20% की सीमा लागू होती है।"
+    },
+    {
+      "id": "android-webview-upload-fallback",
+      "term": "Fallback Album Channel & 100MB Ticket Upload (#/feedback)",
+      "zh": "ailgns.dev 为破解 TokenPocket / 华为 / 荣耀等安卓钱包 WebView 拦截隐藏 file 控件或返回空 MIME 推出的全站上传硬规范：全部上传区采用透明原生直触覆盖层，并在主按钮下方配备无 accept 限制的「备用相册/文件通道」，工单支持 4 图与 100MB 分段续传录屏。",
+      "en": "Site-wide upload standard on ailgns.dev preventing Android WebView file-picker blocks (e.g., TokenPocket/Huawei/Honor): every uploader uses a direct-tap transparent native file input overlay plus an unrestricted Fallback Album/File Channel below the primary button, supporting 4 screenshots and 100MB resumable video on #/feedback.",
+      "ko": "TokenPocket·화웨이·아너 등 안드로이드 지갑 웹뷰의 파일 선택 차단 및 빈 MIME 오류를 해결하기 위해 ailgns.dev 전 구간에 적용된 업로드 표준으로, 투명 네이티브 오버레이와 제한 없는 대체 앨범/파일 채널을 제공하며 티켓당 사진 4장·100MB 이어올리기 영상을 지원합니다.",
+      "hi": "TokenPocket, Huawei व Honor जैसे एंड्रॉइड वॉलेट WebView में फाइल अपलोड अवरोध रोकने हेतु ailgns.dev का मानक: हर अपलोडर में पारदर्शी नेटिव ओवरले और मुख्य बटन के नीचे बिना प्रारूप सीमा वाला वैकल्पिक एल्बम/फाइल चैनल शामिल है, जो #/feedback पर 4 चित्र व 100MB रिज्यूम वीडियो समर्थित करता है।"
     }
   ]
 }

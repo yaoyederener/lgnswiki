@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-fast-oracle-and-airdrop-bot-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「极速预言家必中脚本 / 付费加急空投」诈骗",
+        "骗子利用极速预言家 150 期走势图或空投审核排队心理，在群聊或私聊兜售所谓「区块哈希预测软件」「包中选号内部群」，或谎称代交费即可优先直发空投。",
+        "核实防线：极速预言家开奖由当期结束后的未来区块哈希决定（每数字独立 1/10 概率），无人能提前计算；所有空投与周榜均在 https://ailgns.dev 网页 0 收费自助提交，私聊收费脚本或代领均属诈骗。"
+      ],
+      "en": [
+        "Fake 'Fast Oracle Prediction Script / Paid Airdrop Expedite' Scam",
+        "Scammers exploit the 150-round Fast Oracle chart or airdrop review wait times to sell fake 'block-hash prediction bots' in DMs or demand upfront fees to expedite 5-LGNS airdrop payouts.",
+        "Verified defense: Fast Oracle results derive from future block hashes (independent 1-in-10 odds) and cannot be predicted; all claims on https://ailgns.dev are self-submitted with zero service fee and zero DM agents."
+      ],
+      "ko": [
+        "가짜 '패스트 오라클 적중 예측 봇 / 유료 에어드랍 가속' 사기",
+        "사기꾼이 150회차 흐름표나 에어드랍 심사 대기를 악용해 '블록 해시 예측 프로그램'을 판매하거나 선입금을 내면 에어드랍을 즉시 출금해 준다고 속입니다.",
+        "검증된 대응: 패스트 오라클은 미래 블록 해시로 결정되어(독립 확률 1/10) 예측이 불가능하며, 모든 보상은 https://ailgns.dev 에서 무료 자가 신청으로만 처리됩니다."
+      ],
+      "hi": [
+        "नकली 'फास्ट ओरेकल प्रेडिक्शन बॉट / पेड एयरड्रॉप एक्सपेडाइट' धोखाधड़ी",
+        "ठग 150-राउंड चार्ट या एयरड्रॉप समीक्षा समय का फायदा उठाकर फर्जी 'ब्लॉक-हैश प्रेडिक्शन सॉफ्टवेयर' बेचते हैं या जल्दी एयरड्रॉप दिलाने के नाम पर शुल्क मांगते हैं।",
+        "सत्यापित बचाव: फास्ट ओरेकल परिणाम भविष्य के ब्लॉक हैश (स्वतंत्र 1/10 संभावना) से तय होते हैं और कोई पूर्वानुमान संभव नहीं है; https://ailgns.dev पर सभी क्लेम निःशुल्क और स्वयं जमा होते हैं।"
+      ]
+    },
+    {
       "id": "fake-ticket-inbox-dm-scam",
       "severity": "high",
       "zh": [

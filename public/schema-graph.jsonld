@@ -320,6 +320,20 @@
           "name": "24/7 Cloud Ticket & Inbox Push (#/feedback · #/inbox)",
           "description": "Upgraded on 2026-12-12 on ailgns.dev: per-ticket 24/7 cloud triage typically answers standard on-chain checks within 1–2 minutes and pushes real-time status updates to site Inbox (#/inbox) and bound DeBox DMs.",
           "url": "https://lgnswiki.org/en/glossary/#cloud-ticket-inbox-push"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "fast-oracle-95-dai",
+          "name": "Fast Oracle (#/fast · 9.5 DAI Ticket & 20% Pool Cap)",
+          "description": "10-minute (600-block) on-chain block-hash modulo 10 draw on ailgns.dev (#/fast): batch-registering >=2 .ailgns domains within 10 minutes mints 1 ticket/DAI; unified 9.5 DAI payout in AiLGNS (legacy 1.9 DAI tickets voided from round 2992950), capped at 20 tickets/wallet and floor(20% of Fast Pool 0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1 / 9.5) per digit.",
+          "url": "https://lgnswiki.org/en/glossary/#fast-oracle-95-dai"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "android-webview-upload-fallback",
+          "name": "Fallback Album Channel & 100MB Ticket Upload (#/feedback)",
+          "description": "Site-wide upload standard on ailgns.dev preventing Android WebView file-picker blocks (e.g., TokenPocket/Huawei/Honor): every uploader uses a direct-tap transparent native file input overlay plus an unrestricted Fallback Album/File Channel below the primary button, supporting 4 screenshots and 100MB resumable video on #/feedback.",
+          "url": "https://lgnswiki.org/en/glossary/#android-webview-upload-fallback"
         }
       ]
     }

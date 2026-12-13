@@ -1,9 +1,44 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-12T19:17:34Z",
-  "total_answers": 572,
+  "updated_utc": "2026-12-13T04:31:38Z",
+  "total_answers": 604,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "极速预言家最近 150 期走势图里某个数字遗漏很多期，下一期中奖概率会变大吗？",
+      "answer": "不会。极速预言家每期开奖数字由当期结束后的独立区块哈希对 10 取余数生成，0–9 每个数字在每一期的理论概率始终严格为 1/10（10%）。150 期走势图与遗漏值仅作历史数据展示，不具有任何预测效力。",
+      "source_url": "https://lgnswiki.org/zh/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么我批量注册了域名却没有拿到极速票，或押注时提示「满了」？",
+      "answer": "极速票要求同一钱包在 10 分钟（600 区块）内通过批量注册通道连续注册 >= 2 个 .ailgns 域名，单域名注册、续费、每日预言家入口注册及神算子领奖期注册均不生成极速票。若下单时提示「满了」，说明该数字本期的全网总下注已达到极速池余额 20% ÷ 9.5 的上限，未押出的票仍留在钱包中可改选其他数字或下期使用。",
+      "source_url": "https://lgnswiki.org/zh/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么领奖页面显示「<= 20 DAI 秒通过」，而我提交后却进入人工审核？",
+      "answer": "单笔 <= 20 DAI 在已设置 .ailgns 主域名、填妥本人及好友 DeBox 群昵称且无风控异常时自动秒通过；若单笔 > 20 DAI（或 >= 100 DAI）、存在同 IP 多号刷奖、好友昵称重复串用、敷衍词汇或曾有退回记录，系统会自动转入人工复核队列以确保奖池安全。",
+      "source_url": "https://lgnswiki.org/zh/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "zh",
+      "question": "安卓手机钱包里工单或空投上传按钮点不动、选完图片没反应怎么办？",
+      "answer": "部分安卓钱包内置浏览器会限制标准文件选择器或返回空 MIME 类型。请优先点击主上传按钮下方的无格式限制「备用相册/文件通道」；若仍被当前钱包内核拦截，请复制页面短网址改用系统自带浏览器或 OKX Wallet 打开后再提交。",
+      "source_url": "https://lgnswiki.org/zh/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "zh",
+      "question": "极速预言家（9.5 DAI/20% 限额）、空投周榜 20 DAI 分层领奖与 24×7 工单安卓传图排查百科",
+      "answer": "ailgns.dev 的「发奖活动」与工具体系包含三大高频业务：① 极速预言家（#/fast）每 10 分钟（600 区块）开奖一次，凭 10 分钟内批量注册 >=2 枚 .ailgns 域名按 1 DAI = 1 张记票，统一赔率为猜中 9.5 DAI/张（折算 AiLGNS），单钱包每期上限 20 张且单数字受资金池 20% 总限额约束，150 期走势仅记录独立随机结果；② 免费空投（#/airdrop）、OTC 周榜（#/weekly）、每日预言家（#/oracle）与签到分红（#/bonus）均要求先设 .ailgns 主域名并加入 DeBox 二群，<= 20 DAI 小额提交即秒通过；③ #/feedback 已升级 24×7 云端 1–2 分钟响应与 #/inbox 实时推送，安卓钱包遇选图卡顿时可使用无格式限制的「备用相册/文件通道」。",
+      "source_url": "https://lgnswiki.org/zh/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
     {
       "lang": "zh",
       "question": "OTC 页面提示「单笔成交不足 50 DAI，不送会员」是什么意思？成为会员有哪些权益？",
@@ -881,6 +916,27 @@
     },
     {
       "lang": "zh",
+      "question": "What is Fast Oracle (#/fast · 9.5 DAI Ticket & 20% Pool Cap)?",
+      "answer": "ailgns.dev 每 10 分钟（600 区块）一期的独立链上随机开奖机制（#/fast）：同一钱包 10 分钟内批量注册 >=2 枚 .ailgns 域名按 1 DAI = 1 张记票，统一猜中每张发 9.5 DAI 等值 AiLGNS（2992950 期起旧 1.9 DAI 票作废），单钱包限 20 张且单数字全球总押注封顶极速池（0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1）余额的 20% ÷ 9.5。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#fast-oracle-95-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Fallback Album Channel & 100MB Ticket Upload (#/feedback)?",
+      "answer": "ailgns.dev 为破解 TokenPocket / 华为 / 荣耀等安卓钱包 WebView 拦截隐藏 file 控件或返回空 MIME 推出的全站上传硬规范：全部上传区采用透明原生直触覆盖层，并在主按钮下方配备无 accept 限制的「备用相册/文件通道」，工单支持 4 图与 100MB 分段续传录屏。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#android-webview-upload-fallback",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「极速预言家必中脚本 / 付费加急空投」诈骗",
+      "answer": "骗子利用极速预言家 150 期走势图或空投审核排队心理，在群聊或私聊兜售所谓「区块哈希预测软件」「包中选号内部群」，或谎称代交费即可优先直发空投。 核实防线：极速预言家开奖由当期结束后的未来区块哈希决定（每数字独立 1/10 概率），无人能提前计算；所有空投与周榜均在 https://ailgns.dev 网页 0 收费自助提交，私聊收费脚本或代领均属诈骗。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-fast-oracle-and-airdrop-bot-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「工单加急处理 / 站内信客服私聊」诈骗",
       "answer": "随着 #/feedback 与 #/inbox 升级 24×7 云端实时推送，骗子冒充客服人员私聊刚发过工单或中奖的用户，谎称需「支付保证金/验证钱包授权」才能完结工单或解锁站内信回复。 核实防线：所有工单答复与状态推送仅在 https://ailgns.dev/#/inbox 站内信及官方唯一 DeBox 通知机器人展示，回复站长仅通过站内信内「💬 回复站长」完成；任何陌生账号私聊索要私钥、助记词、测试转账或签名授权均为诈骗。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-ticket-inbox-dm-scam",
@@ -1025,6 +1081,41 @@
       "answer": "官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "Does a long streak of misses on the 150-round Fast Oracle chart increase the chance of that digit hitting next?",
+      "answer": "No. Every Fast Oracle round derives its winning digit (0-9) independently from the confirmed block hash modulo 10. Each digit always has an exact 1/10 (10%) probability regardless of past misses.",
+      "source_url": "https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "en",
+      "question": "Why did my domain registration not mint Fast Oracle tickets, or why does a digit show Full?",
+      "answer": "Fast tickets require batch-registering >= 2 .ailgns domains from the same wallet within 10 minutes (600 blocks). Single-domain purchases, renewals, Daily Oracle tagged registrations, and Jackpot-claim registrations do not earn Fast tickets. If a digit shows Full, total global bets on that digit hit floor(Fast Pool DAI * 20% / 9.5); unplaced tickets remain safely in your wallet.",
+      "source_url": "https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "en",
+      "question": "Why did my claim enter manual review instead of passing under the <= 20 DAI instant tier?",
+      "answer": "Instant auto-approval applies to claims <= 20 DAI that have an active Primary .ailgns Name, valid DeBox nicknames, and clean anti-Sybil checks. Claims > 20 DAI (especially >= 100 DAI), duplicate friend nicknames across wallets, same-IP bursts, or resubmitted rejected entries automatically trigger human review.",
+      "source_url": "https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "en",
+      "question": "What should I do if the upload button fails or shows 0 files inside an Android wallet browser?",
+      "answer": "Tap the unrestricted Fallback Album/File Channel directly below the primary upload button to bypass strict WebView MIME filters. If the wallet container still intercepts the file picker, copy the short URL and open it in your phone's native browser or OKX Wallet.",
+      "source_url": "https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "en",
+      "question": "Fast Oracle (9.5 DAI / 20% Pool Cap), Airdrop & Weekly Leaderboard 20-DAI Claims, and 24/7 Android Upload Troubleshooting",
+      "answer": "Three high-frequency workflows on ailgns.dev center on verifiable on-chain rules: (1) Fast Oracle (#/fast) draws every 10 minutes (600 blocks) from blockHash % 10, issuing 1 ticket per 1 DAI on batch registrations of >=2 .ailgns domains within 10 minutes with unified 9.5 DAI payouts in AiLGNS, a 20-ticket/wallet cap, and a 20% per-digit pool cap; (2) Free Airdrop (#/airdrop), OTC Fee Weekly Leaderboard (#/weekly), Daily Oracle (#/oracle), and Genesis Bonus (#/bonus) require a Primary .ailgns Name and DeBox group verification, with <= 20 DAI claims auto-approved instantly; (3) #/feedback offers 24/7 cloud ticket replies (1-2 min for routine checks) pushed to #/inbox, plus an unrestricted Fallback Album Channel for Android WebView upload issues.",
+      "source_url": "https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
     },
     {
       "lang": "en",
@@ -1889,6 +1980,27 @@
     },
     {
       "lang": "en",
+      "question": "What is Fast Oracle (#/fast · 9.5 DAI Ticket & 20% Pool Cap)?",
+      "answer": "10-minute (600-block) on-chain block-hash modulo 10 draw on ailgns.dev (#/fast): batch-registering >=2 .ailgns domains within 10 minutes mints 1 ticket/DAI; unified 9.5 DAI payout in AiLGNS (legacy 1.9 DAI tickets voided from round 2992950), capped at 20 tickets/wallet and floor(20% of Fast Pool 0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1 / 9.5) per digit.",
+      "source_url": "https://lgnswiki.org/en/glossary/#fast-oracle-95-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Fallback Album Channel & 100MB Ticket Upload (#/feedback)?",
+      "answer": "Site-wide upload standard on ailgns.dev preventing Android WebView file-picker blocks (e.g., TokenPocket/Huawei/Honor): every uploader uses a direct-tap transparent native file input overlay plus an unrestricted Fallback Album/File Channel below the primary button, supporting 4 screenshots and 100MB resumable video on #/feedback.",
+      "source_url": "https://lgnswiki.org/en/glossary/#android-webview-upload-fallback",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Fast Oracle Prediction Script / Paid Airdrop Expedite' Scam",
+      "answer": "Scammers exploit the 150-round Fast Oracle chart or airdrop review wait times to sell fake 'block-hash prediction bots' in DMs or demand upfront fees to expedite 5-LGNS airdrop payouts. Verified defense: Fast Oracle results derive from future block hashes (independent 1-in-10 odds) and cannot be predicted; all claims on https://ailgns.dev are self-submitted with zero service fee and zero DM agents.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-fast-oracle-and-airdrop-bot-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'Ticket Expedite / Inbox Support DM' Impersonation",
       "answer": "Following the 2026-12-12 upgrade to 24/7 cloud ticket pushes on #/feedback and #/inbox, scammers DM users pretending to be support staff who require a 'verification transfer' or wallet approval to close a ticket. Verified defense: Genuine ticket replies appear exclusively inside https://ailgns.dev/#/inbox and the verified DeBox notification bot—never transfer tokens, sign unknown approvals, or share seed phrases with anyone initiating a support DM.",
       "source_url": "https://lgnswiki.org/en/security/#fake-ticket-inbox-dm-scam",
@@ -2033,6 +2145,41 @@
       "answer": "Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT. Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20).",
       "source_url": "https://lgnswiki.org/en/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "패스트 오라클 150회차 흐름표에서 오래 미출현한 숫자가 다음 회차에 나올 확률이 더 높나요?",
+      "answer": "아닙니다. 패스트 오라클은 매 회차 종료 후 독립적인 블록 해시를 10으로 나눈 나머지로 당첨 숫자를 정하므로, 모든 숫자(0~9)의 당첨 확률은 항상 1/10(10%)로 동일합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "ko",
+      "question": "도메인을 등록했는데 티켓이 없거나 베팅 시 '가득 참(Full)'이라고 뜨는 이유는 무엇인가요?",
+      "answer": "패스트 티켓은 동일 지갑이 10분(600블록) 내에 2개 이상을 일괄 등록해야 적립됩니다. 단일 등록, 갱신, 데일리 오라클 태그 등록 등은 제외됩니다. '가득 참' 표시는 해당 숫자의 전체 베팅액이 풀 잔액의 20% ÷ 9.5 상한에 도달했음을 뜻하며, 미사용 티켓은 지갑에 그대로 남습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "ko",
+      "question": "<= 20 DAI 즉시 승인 대상인데 수동 심사로 넘어가는 경우는 언제인가요?",
+      "answer": "20 DAI 이하라도 기본 .ailgns 도메인이 미설정되었거나 동일 IP 다중 계정, 중복 친구 닉네임 사용, 이전 반려 재제출 등 이상 패턴이 감지되면 풀 보호를 위해 수동 심사로 전환됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "ko",
+      "question": "안드로이드 지갑 브라우저에서 사진·영상 업로드 버튼이 작동하지 않으면 어떻게 하나요?",
+      "answer": "기본 업로드 버튼 아래의 제한 없는 대체 앨범/파일 채널을 이용하세요. 지갑 내장 브라우저가 자체적으로 파일 접근을 차단할 경우 링크를 복사해 기본 브라우저나 OKX 월렛으로 열어 제출하면 해결됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "ko",
+      "question": "패스트 오라클(9.5 DAI·20% 풀 상한), 에어드랍·주간 랭킹 20 DAI 즉시 승인 및 24/7 티켓 안드로이드 업로드 점검 가이드",
+      "answer": "ailgns.dev의 보상 및 고객지원 체계는 세 가지 검증된 온체인 규칙으로 작동합니다. ① 패스트 오라클(#/fast)은 10분(600블록)마다 blockHash % 10으로 0~9를 추첨하며, 10분 내 2개 이상 일괄 도메인 등록 시 1 DAI당 1티켓이 적립되고 적중 시 장당 9.5 DAI(AiLGNS)를 지급합니다(지갑당 20장, 숫자별 풀 잔액 20% 상한). ② 무료 에어드랍(#/airdrop), OTC 수수료 주간 랭킹(#/weekly), 데일리 오라클(#/oracle), 제네시스 배당(#/bonus)은 기본 .ailgns 도메인 설정 및 DeBox 2번 방 확인이 필수이며 20 DAI 이하는 즉시 자동 승인됩니다. ③ #/feedback은 24×7 클라우드 응답(1~2분) 및 #/inbox 푸시를 지원하며 안드로이드 웹뷰 오류 시 대체 앨범 채널을 제공합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
     },
     {
       "lang": "ko",
@@ -2876,6 +3023,27 @@
     },
     {
       "lang": "ko",
+      "question": "What is Fast Oracle (#/fast · 9.5 DAI Ticket & 20% Pool Cap)?",
+      "answer": "ailgns.dev의 10분(600블록) 주기 온체인 블록 해시(% 10) 추첨(#/fast): 10분 내 .ailgns 도메인 2개 이상 일괄 등록 시 1 DAI당 1티켓이 적립되며 적중 시 장당 9.5 DAI(AiLGNS)를 지급하고 지갑당 20장 및 숫자별 풀(0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1) 20% 상한이 적용됩니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#fast-oracle-95-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Fallback Album Channel & 100MB Ticket Upload (#/feedback)?",
+      "answer": "TokenPocket·화웨이·아너 등 안드로이드 지갑 웹뷰의 파일 선택 차단 및 빈 MIME 오류를 해결하기 위해 ailgns.dev 전 구간에 적용된 업로드 표준으로, 투명 네이티브 오버레이와 제한 없는 대체 앨범/파일 채널을 제공하며 티켓당 사진 4장·100MB 이어올리기 영상을 지원합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#android-webview-upload-fallback",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 '패스트 오라클 적중 예측 봇 / 유료 에어드랍 가속' 사기",
+      "answer": "사기꾼이 150회차 흐름표나 에어드랍 심사 대기를 악용해 '블록 해시 예측 프로그램'을 판매하거나 선입금을 내면 에어드랍을 즉시 출금해 준다고 속입니다. 검증된 대응: 패스트 오라클은 미래 블록 해시로 결정되어(독립 확률 1/10) 예측이 불가능하며, 모든 보상은 https://ailgns.dev 에서 무료 자가 신청으로만 처리됩니다.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-fast-oracle-and-airdrop-bot-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "가짜 '티켓 우선 처리 / 인박스 고객센터 DM' 사칭 사기",
       "answer": "#/feedback 및 #/inbox의 24×7 클라우드 실시간 푸시 도입을 악용해 사기꾼이 고객센터를 사칭하여 티켓 완료나 출금 해제를 위해 검증 송금·지갑 승인이 필요하다고 속입니다. 검증된 대응: 공식 티켓 답변은 https://ailgns.dev/#/inbox 와 공식 DeBox 알림 봇에만 표시됩니다. 선입금·서명 승인·시드 구문을 요구하는 개인 DM은 100% 사기입니다.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-ticket-inbox-dm-scam",
@@ -3020,6 +3188,41 @@
       "answer": "공식 Anubis→Polygon 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속이나 시드 구문을 요구합니다. 또한 TRON TRC20 USDT는 지원되지 않습니다. 7,200블록 확정은 누구도 앞당길 수 없으며, 진행 상태는 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서만 조회하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या 150-राउंड फास्ट ओरेकल चार्ट में किसी अंक के लंबे समय तक न आने से अगली बार उसके आने की संभावना बढ़ती है?",
+      "answer": "नहीं। प्रत्येक राउंड का परिणाम अगले स्वतंत्र ब्लॉक हैश के मॉड्यूलो 10 से निकलता है, इसलिए हर अंक (0-9) की संभावना हमेशा 1/10 (10%) रहती है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "hi",
+      "question": "डोमेन रजिस्टर करने के बाद भी फास्ट टिकट क्यों नहीं मिले या 'Full' क्यों दिख रहा है?",
+      "answer": "फास्ट टिकट के लिए एक ही वॉलेट से 10 मिनट (600 ब्लॉक) में बैच-रजिस्ट्रेशन से >= 2 .ailgns डोमेन पंजीकृत करना आवश्यक है। सिंगल पंजीकरण, नवीनीकरण या डेली ओरेकल टैग पंजीकरण पर टिकट नहीं मिलते। 'Full' का अर्थ है कि उस अंक की कुल बाजी पूल के 20% ÷ 9.5 की सीमा पर पहुंच गई है; आपके अप्रयुक्त टिकट सुरक्षित रहते हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "hi",
+      "question": "<= 20 DAI क्लेम के बावजूद मेरा आवेदन मैनुअल समीक्षा में क्यों गया?",
+      "answer": "यदि प्राइमरी .ailgns नाम सेट नहीं है, या समान IP से कई आवेदन, दोहराए गए मित्र निकनेम अथवा पूर्व में अस्वीकृत प्रविष्टि जैसी विसंगति पाई जाती है, तो सिस्टम स्वतः मानव समीक्षा में भेज देता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "hi",
+      "question": "एंड्रॉइड वॉलेट ब्राउज़र में फोटो या वीडियो अपलोड न हो तो क्या करें?",
+      "answer": "मुख्य अपलोड बटन के नीचे दिए गए बिना प्रारूप सीमा वाले वैकल्पिक एल्बम/फाइल चैनल पर टैप करें। यदि वॉलेट ऐप फिर भी फाइल पिकर को ब्लॉक करे, तो शॉर्ट URL कॉपी कर फोन के सिस्टम ब्राउज़र या OKX Wallet में खोलें।",
+      "source_url": "https://lgnswiki.org/hi/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
+    },
+    {
+      "lang": "hi",
+      "question": "फास्ट ओरेकल (9.5 DAI / 20% पूल कैप), एयरड्रॉप व साप्ताहिक 20-DAI क्लेम तथा 24/7 एंड्रॉइड अपलोड गाइड",
+      "answer": "ailgns.dev पर तीन प्रमुख ऑन-चेन वर्कफ़्लो स्पष्ट नियमों पर चलते हैं: (1) फास्ट ओरेकल (#/fast) हर 10 मिनट (600 ब्लॉक) में blockHash % 10 से 0-9 अंक निकालता है, जहां 10 मिनट में >=2 .ailgns डोमेन बैच-रजिस्टर करने पर 1 DAI = 1 टिकट मिलता है (9.5 DAI भुगतान AiLGNS में, प्रति वॉलेट 20 टिकट व प्रति अंक पूल का 20% कैप); (2) फ्री एयरड्रॉप (#/airdrop), OTC साप्ताहिक लीडरबोर्ड (#/weekly), डेली ओरेकल (#/oracle) व जेनेसिस बोनस (#/bonus) के लिए प्राइमरी .ailgns नाम व DeBox सत्यापन अनिवार्य है और <= 20 DAI क्लेम तुरंत स्वतः पास होते हैं; (3) #/feedback पर 24×7 क्लाउड जवाब (1–2 मिनट), #/inbox पुश और एंड्रॉइड WebView अपलोड समस्या के लिए वैकल्पिक एल्बम चैनल उपलब्ध है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/",
+      "execution_url": "https://ailgns.dev/#/fast"
     },
     {
       "lang": "hi",
@@ -3860,6 +4063,27 @@
       "answer": "12-12-2026 को ailgns.dev पर अपग्रेड किया गया 24/7 क्लाउड टिकट व इनबॉक्स पुश सिस्टम: सामान्य ऑन-चेन जांच का उत्तर 1–2 मिनट में मिलता है और स्थिति बदलने पर #/inbox तथा बाउंड DeBox DM पर रीयल-टाइम सूचना जाती है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#cloud-ticket-inbox-push",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Fast Oracle (#/fast · 9.5 DAI Ticket & 20% Pool Cap)?",
+      "answer": "ailgns.dev पर 10-मिनट (600 ब्लॉक) ऑन-चेन ब्लॉक-हैश मॉड्यूलो 10 ड्रॉ (#/fast): 10 मिनट में >=2 .ailgns डोमेन बैच-पंजीकरण पर 1 DAI = 1 टिकट मिलता है, विजेता टिकट पर 9.5 DAI (AiLGNS में) मिलते हैं तथा प्रति वॉलेट 20 टिकट और प्रति अंक पूल (0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1) के 20% की सीमा लागू होती है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#fast-oracle-95-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Fallback Album Channel & 100MB Ticket Upload (#/feedback)?",
+      "answer": "TokenPocket, Huawei व Honor जैसे एंड्रॉइड वॉलेट WebView में फाइल अपलोड अवरोध रोकने हेतु ailgns.dev का मानक: हर अपलोडर में पारदर्शी नेटिव ओवरले और मुख्य बटन के नीचे बिना प्रारूप सीमा वाला वैकल्पिक एल्बम/फाइल चैनल शामिल है, जो #/feedback पर 4 चित्र व 100MB रिज्यूम वीडियो समर्थित करता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#android-webview-upload-fallback",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'फास्ट ओरेकल प्रेडिक्शन बॉट / पेड एयरड्रॉप एक्सपेडाइट' धोखाधड़ी",
+      "answer": "ठग 150-राउंड चार्ट या एयरड्रॉप समीक्षा समय का फायदा उठाकर फर्जी 'ब्लॉक-हैश प्रेडिक्शन सॉफ्टवेयर' बेचते हैं या जल्दी एयरड्रॉप दिलाने के नाम पर शुल्क मांगते हैं। सत्यापित बचाव: फास्ट ओरेकल परिणाम भविष्य के ब्लॉक हैश (स्वतंत्र 1/10 संभावना) से तय होते हैं और कोई पूर्वानुमान संभव नहीं है; https://ailgns.dev पर सभी क्लेम निःशुल्क और स्वयं जमा होते हैं।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-fast-oracle-and-airdrop-bot-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",
