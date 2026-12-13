@@ -73,7 +73,7 @@
           "@type": "DefinedTerm",
           "termCode": "otc-escrow",
           "name": "Non-Custodial OTC Escrow",
-          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >$1.698M DAI saved across 8,059 trades as of 2026-12-13).",
+          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >$1.72M DAI saved across 8,131 trades as of 2026-12-13).",
           "url": "https://lgnswiki.org/en/glossary/#otc-escrow"
         },
         {
@@ -339,7 +339,7 @@
           "@type": "DefinedTerm",
           "termCode": "ailgns-topic-markets",
           "name": "AilgnsTopicMarkets (#/topics · 3-Token Prediction & Losing-Pool Cap)",
-          "description": "Non-custodial 3-token Pari-Mutuel binary prediction contract on Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314): enforces same-token settlement in DAI (1–2,000), AiLGNS (0.001–5), or LGNS (5–50,000), caps the 5% platform fee at the losing pool so winners never lose principal, and allows permissionless 0%-fee full refunds via refundExpired if one-sided or 24h overdue, with zero admin withdraw function.",
+          "description": "Non-custodial 3-token Pari-Mutuel binary prediction contract on Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314): focuses exclusively on 7-day K-line calibrated AiLGNS (DAI 1–2,000 / AiLGNS 0.001–5) and LGNS (5–50,000) native pools (BTC/ETH retired), verifies 12-minute 5-block reserve medians, caps the 5% fee at the losing pool so winners never lose principal, and unlocks permissionless 0%-fee refunds via refundExpired if one-sided or 24h overdue.",
           "url": "https://lgnswiki.org/en/glossary/#ailgns-topic-markets"
         },
         {
@@ -369,6 +369,13 @@
           "name": "3-Line Team & Helix Turbine Telemetry (#/tgrowth)",
           "description": "ailgns.dev/#/member aggregates team volume across Direct Lines and Zones 1/2/3 (registered hashrate / 2.5), while #/tgrowth indexes Helix Turbine (0xe884...9bad) every ~2 minutes by direct line for paid DAI, net buy pressure, and activated AiLGNS.",
           "url": "https://lgnswiki.org/en/glossary/#direct-line-turbine-performance"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "meeting-replay-dual-sync",
+          "name": "Meeting Replay Dual-Source Sync (#/tutorials)",
+          "description": "Upgraded on 2026-12-13 under Menu -> Video Tutorials -> Meeting Replay on ailgns.dev: syncs every 10 minutes with daily community morning/noon/evening MP3 audio recordings (from Dec 7 onward) plus 280+ historical HD meeting videos, supporting inline background MP3 playback and offline 'Download Audio' saves (historical videos stream online only).",
+          "url": "https://lgnswiki.org/en/glossary/#meeting-replay-dual-sync"
         }
       ]
     }

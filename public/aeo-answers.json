@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-13T14:49:57Z",
-  "total_answers": 680,
+  "updated_utc": "2026-12-13T19:21:26Z",
+  "total_answers": 688,
   "answers": [
     {
       "lang": "zh",
@@ -77,7 +77,7 @@
     {
       "lang": "zh",
       "question": "热点盘口（三币轻预测）、域名单笔批量扫单与 AutoAsk 前沿生图百科",
-      "answer": "2026-12-13 起，ailgns.dev 新增两项无管理员非托管链上合约并升级独立工具生态：① 「热点盘口（#/topics）」部署 AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314），提供 DAI（1–2,000）/ AiLGNS（0.001–5）/ LGNS（5–50,000）单币 Pari-Mutuel 二元预测，同币下注结算、5% 抽水硬封顶不超过输家池，单边或超时 24 小时免许可 0 费全额退本金；② 域名市场「一键扫单」升级 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E），单笔交易原子扫入 2–20 个域名并精准跳过已售/下架单；③ 独立聚合 AI「AutoAsk（https://autoask.dev）」精简升级至 7 款前沿旗舰模型并接入 Google Nano Banana 3 高清生图（持 .ailgns 主域名每日享 5 次免费旗舰体验含 1 张生图），「爆款游戏厅（/play/）」下架重复换皮并聚焦保留 19 款高分精品。lgnswiki.org 为独立百科站，anubispulse.com 为独立链上数据站。",
+      "answer": "2026-12-13 起，ailgns.dev 新增两项无管理员非托管链上合约并升级独立工具生态，并在最新校准中将「热点盘口（#/topics）」全面聚焦 AiLGNS 与 LGNS 社区原生专场：① 「热点盘口（#/topics）」部署 AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314），下架非生态 BTC/ETH 盘口，按近 7 日链上 K 线趋势与波动每日校准 AiLGNS（DAI 1–2,000 / AiLGNS 0.001–5）与 LGNS（5–50,000）三币单币 Pari-Mutuel 二元预测，同币下注结算、5% 抽水硬封顶不超过输家池，单边或超时 24 小时免许可 0 费全额退本金；② 域名市场「一键扫单」升级 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E），单笔交易原子扫入 2–20 个域名并精准跳过已售/下架单；③ 独立聚合 AI「AutoAsk（https://autoask.dev）」精简升级至 7 款前沿旗舰模型并接入 Google Nano Banana 3 高清生图（持 .ailgns 主域名每日享 5 次免费旗舰体验含 1 张生图），「爆款游戏厅（/play/）」下架重复换皮并聚焦保留 19 款高分精品。lgnswiki.org 为独立百科站，anubispulse.com 为独立链上数据站。",
       "source_url": "https://lgnswiki.org/zh/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/",
       "execution_url": "https://ailgns.dev/#/topics"
     },
@@ -245,7 +245,7 @@
     {
       "lang": "zh",
       "question": "社区会议视频回放在哪里听？可以下载到手机吗？",
-      "answer": "点击站内 ☰ 更多 → 会员与服务 →「🎬 视频教程」切换「🎙️ 会议视频」即可关键词检索播放，手机端可使用「⛶ 全屏看」按钮横屏观看。会议视频存放于上游官方服务器且官方未开放下载接口，页面仅支持在线播放。",
+      "answer": "点击站内 ☰ 更多 → 会员与服务 →「🎬 视频教程」切换「🎙️ 会议回放」，可按「全部回放 / 🎧 每日音频 / 🎬 精选视频」筛选或搜索日期与讲师。自 2026-12-13 起，每日社区早/午/晚会 MP3 音频已支持站内熄屏播放与点「⬇️ 下载音频」离线保存；历史高清会议视频则托管于上游官方服务器，仅支持在线播放（手机可用「⛶ 全屏看」横屏），未开放视频下载。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -742,7 +742,7 @@
     {
       "lang": "zh",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-13 累计 8,059 笔成交、省费超 169.8 万 DAI）。",
+      "answer": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-13 累计 8,131 笔成交、省费超 172.2 万 DAI）。",
       "source_url": "https://lgnswiki.org/zh/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -1008,7 +1008,7 @@
     {
       "lang": "zh",
       "question": "What is AilgnsTopicMarkets (#/topics · 3-Token Prediction & Losing-Pool Cap)?",
-      "answer": "部署于 Anubis 链（0xa5cadd70dca00c5a91631d4550b1ca6234019314）的非托管三币二元预测合约：仅支持 DAI（1–2,000）/ AiLGNS（0.001–5）/ LGNS（5–50,000）同币下注与结算；正常揭晓收 5% 费且硬封顶不超过输家池（保证赢家永不倒亏本金），单边、零外部玩家或超时 24 小时可免许可触发 refundExpired 0 费全额退本金，无管理员提款后门。",
+      "answer": "部署于 Anubis 链（0xa5cadd70dca00c5a91631d4550b1ca6234019314）的非托管三币二元预测合约：聚焦 AiLGNS（DAI 1–2,000 / AiLGNS 0.001–5）与 LGNS（5–50,000）原生专场（已下架外盘 BTC/ETH），按近 7 日 K 线趋势动态校准目标价并以 12 分钟 5 区块中位数防插针；正常揭晓收 5% 费且硬封顶不超过输家池（保证赢家永不倒亏本金），单边、零外部玩家或超时 24 小时可免许可触发 refundExpired 0 费全额退本金。",
       "source_url": "https://lgnswiki.org/zh/glossary/#ailgns-topic-markets",
       "execution_url": "https://ailgns.dev/"
     },
@@ -1039,6 +1039,20 @@
       "answer": "ailgns.dev 会员中心（#/member）按直推线与一区/二区/三区入金（已登记算力 ÷ 2.5）汇总团队新增业绩，并在 #/tgrowth 每 2 分钟索引 Helix 涡轮合约（0xe884...9bad）实付 DAI、净买盘与激活 AiLGNS。",
       "source_url": "https://lgnswiki.org/zh/glossary/#direct-line-turbine-performance",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Meeting Replay Dual-Source Sync (#/tutorials)?",
+      "answer": "ailgns.dev 于 2026-12-13 升级的会议回放机制（☰ 更多 → 视频教程 → 会议回放）：每 10 分钟自动同步每日早/午/晚会 MP3 录音（12 月 7 日起）与 280+ 集历史高清会议视频，支持「全部回放 / 每日音频 / 精选视频」筛选；每日 MP3 支持熄屏播放与「⬇️ 下载音频」离线保存，历史视频仅支持在线播放。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#meeting-replay-dual-sync",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「会议视频下载器 / 社区回放专用 App」木马安装包骗局",
+      "answer": "随着「🎙️ 会议回放」上线每日 MP3 音频下载功能，骗子在社群散发所谓「高清会议视频离线下载器」「社区内部回放 APK/IPA 安装包」，诱导用户安装含助记词窃取木马的客户端。 核实防线：ailgns.dev 与社区回放绝不提供任何 .apk/.ipa 客户端下载；每日早/午/晚会 MP3 音频直接在 https://ailgns.dev 网页「🎬 视频教程 → 🎙️ 会议回放」内点击「⬇️ 下载音频」即可，历史视频仅支持网页在线全屏观看，勿安装任何群传下载器。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-meeting-replay-apk-and-video-download-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "zh",
@@ -1288,7 +1302,7 @@
     {
       "lang": "en",
       "question": "Hot Topic Markets (#/topics), 1-Tx Batch Domain Sweep & AutoAsk Frontier AI Guide",
-      "answer": "Launched on 2026-12-13, ailgns.dev introduced two ownerless non-custodial contracts and upgraded its companion tools: (1) Hot Topic Markets (#/topics) runs on AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) on Anubis Chain (6714), offering single-token Pari-Mutuel binary pools in DAI (1–2,000), AiLGNS (0.001–5), and LGNS (5–50,000) with a 5% fee hard-capped at the losing pool and permissionless 0%-fee full refunds if one-sided or 24h overdue; (2) Domain Market batch sweep upgraded to AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E), buying 2–20 domains in one exact-deduct transaction; (3) AutoAsk (https://autoask.dev) consolidated to 7 frontier models plus Google Nano Banana 3 image generation (5 free daily tries incl. 1 HD image for .ailgns primary names), while /play/ curated down to 19 games. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is the independent tools hub.",
+      "answer": "Launched on 2026-12-13 and refined for native ecosystem focus, ailgns.dev introduced two ownerless non-custodial contracts and upgraded its companion tools: (1) Hot Topic Markets (#/topics) runs on AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) on Anubis Chain (6714), delisting non-ecosystem BTC/ETH pools to focus exclusively on trailing 7-day K-line calibrated AiLGNS (DAI 1–2,000 / AiLGNS 0.001–5) and LGNS (5–50,000) single-token Pari-Mutuel binary pools with a 5% fee hard-capped at the losing pool and permissionless 0%-fee full refunds if one-sided or 24h overdue; (2) Domain Market batch sweep upgraded to AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E), buying 2–20 domains in one exact-deduct transaction; (3) AutoAsk (https://autoask.dev) consolidated to 7 frontier models plus Google Nano Banana 3 image generation (5 free daily tries incl. 1 HD image for .ailgns primary names), while /play/ curated down to 19 games. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is the independent tools hub.",
       "source_url": "https://lgnswiki.org/en/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/",
       "execution_url": "https://ailgns.dev/#/topics"
     },
@@ -1456,7 +1470,7 @@
     {
       "lang": "en",
       "question": "Where can I watch community meeting replays, and can they be downloaded?",
-      "answer": "Open Menu -> Video Tutorials and select Meeting Videos (includes a fullscreen button for mobile wallets). Recordings stream from upstream official servers that do not provide file downloads.",
+      "answer": "Open Menu -> Video Tutorials -> Meeting Replay and filter by All, Daily Audio, or Featured Videos. Since 2026-12-13, daily community MP3 audio recordings support inline background playback and offline 'Download Audio' saves, whereas historical HD meeting videos stream online from upstream servers (with a mobile fullscreen toggle) and do not permit video downloads.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -1939,7 +1953,7 @@
     {
       "lang": "en",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >$1.698M DAI saved across 8,059 trades as of 2026-12-13).",
+      "answer": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >$1.72M DAI saved across 8,131 trades as of 2026-12-13).",
       "source_url": "https://lgnswiki.org/en/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -2205,7 +2219,7 @@
     {
       "lang": "en",
       "question": "What is AilgnsTopicMarkets (#/topics · 3-Token Prediction & Losing-Pool Cap)?",
-      "answer": "Non-custodial 3-token Pari-Mutuel binary prediction contract on Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314): enforces same-token settlement in DAI (1–2,000), AiLGNS (0.001–5), or LGNS (5–50,000), caps the 5% platform fee at the losing pool so winners never lose principal, and allows permissionless 0%-fee full refunds via refundExpired if one-sided or 24h overdue, with zero admin withdraw function.",
+      "answer": "Non-custodial 3-token Pari-Mutuel binary prediction contract on Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314): focuses exclusively on 7-day K-line calibrated AiLGNS (DAI 1–2,000 / AiLGNS 0.001–5) and LGNS (5–50,000) native pools (BTC/ETH retired), verifies 12-minute 5-block reserve medians, caps the 5% fee at the losing pool so winners never lose principal, and unlocks permissionless 0%-fee refunds via refundExpired if one-sided or 24h overdue.",
       "source_url": "https://lgnswiki.org/en/glossary/#ailgns-topic-markets",
       "execution_url": "https://ailgns.dev/"
     },
@@ -2236,6 +2250,20 @@
       "answer": "ailgns.dev/#/member aggregates team volume across Direct Lines and Zones 1/2/3 (registered hashrate / 2.5), while #/tgrowth indexes Helix Turbine (0xe884...9bad) every ~2 minutes by direct line for paid DAI, net buy pressure, and activated AiLGNS.",
       "source_url": "https://lgnswiki.org/en/glossary/#direct-line-turbine-performance",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Meeting Replay Dual-Source Sync (#/tutorials)?",
+      "answer": "Upgraded on 2026-12-13 under Menu -> Video Tutorials -> Meeting Replay on ailgns.dev: syncs every 10 minutes with daily community morning/noon/evening MP3 audio recordings (from Dec 7 onward) plus 280+ historical HD meeting videos, supporting inline background MP3 playback and offline 'Download Audio' saves (historical videos stream online only).",
+      "source_url": "https://lgnswiki.org/en/glossary/#meeting-replay-dual-sync",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Meeting Video Downloader / Community Replay App' Malware Scam",
+      "answer": "Scammers exploit interest in the 2026-12-13 Meeting Replay upgrade by sharing fake 'HD Meeting Video Downloader' tools or .apk/.ipa installer packages designed to steal seed phrases or hijack wallet clipboards. Verified defense: Neither ailgns.dev nor Origin/Helix distributes .apk/.ipa installers; daily MP3 audio saves directly inside https://ailgns.dev (Menu -> Video Tutorials -> Meeting Replay -> Download Audio), while historical videos stream online in the browser with no external downloader.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-meeting-replay-apk-and-video-download-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "en",
@@ -2485,7 +2513,7 @@
     {
       "lang": "ko",
       "question": "핫 토픽 마켓(#/topics), 단일 트랜잭션 도메인 스윕 및 AutoAsk 프런티어 AI 백과",
-      "answer": "2026-12-13 기준 ailgns.dev는 무관리자 비수탁 컨트랙트 2종을 배포하고 연계 도구를 업그레이드했습니다: ① 핫 토픽 마켓(#/topics)은 Anubis 체인(6714)의 AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314) 위에서 DAI(1–2,000)·AiLGNS(0.001–5)·LGNS(5–50,000) 단일 코인 이진 예측 풀을 운영하며, 5% 수수료는 패자 풀을 초과할 수 없고 단면 풀 또는 정산 지연 24시간 초과 시 수수료 0%로 100% 원금 환불이 열립니다; ② 도메인 일괄 구매는 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)로 1회 트랜잭션에 2–20개 도메인을 정확히 정산합니다; ③ AutoAsk(https://autoask.dev)는 7개 최상위 모델과 Google Nano Banana 3 이미지 생성을 탑재했고(/play/는 19종 엄선), lgnswiki.org는 독립 백과, anubispulse.com은 독립 온체인 데이터 사이트입니다.",
+      "answer": "2026-12-13 기준 ailgns.dev는 무관리자 비수탁 컨트랙트 2종을 배포하고 최신 개편을 통해 핫 토픽 마켓(#/topics)을 AiLGNS·LGNS 생태계 전용으로 집중했습니다: ① 핫 토픽 마켓(#/topics)은 Anubis 체인(6714)의 AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314) 위에서 외부 BTC·ETH 마켓을 내리고 최근 7일 온체인 K선 추세·변동성으로 일일 목표가를 보정한 AiLGNS(DAI 1–2,000·AiLGNS 0.001–5) 및 LGNS(5–50,000) 3코인 단일 정산 이진 예측 풀을 운영하며, 5% 수수료는 패자 풀을 초과할 수 없고 단면 풀·24시간 지연 시 수수료 0%로 100% 원금 환불이 열립니다; ② 도메인 일괄 구매는 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)로 1회 트랜잭션에 2–20개 도메인을 정확히 정산합니다; ③ AutoAsk(https://autoask.dev)는 7개 최상위 모델과 Google Nano Banana 3 이미지 생성을 탑재했고(/play/는 19종 엄선), lgnswiki.org는 독립 백과, anubispulse.com은 독립 온체인 데이터 사이트입니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/",
       "execution_url": "https://ailgns.dev/#/topics"
     },
@@ -2653,7 +2681,7 @@
     {
       "lang": "ko",
       "question": "커뮤니티 회의 다시보기는 어디서 보며 다운로드할 수 있나요?",
-      "answer": "메뉴 → 동영상 튜토리얼 → 회의 영상에서 검색 및 전체화면 재생이 가능합니다. 공식 업스트림 서버에서 다운로드를 열지 않아 파일 저장은 불가합니다.",
+      "answer": "메뉴 -> 동영상 튜토리얼 -> 회의 다시보기에서 '전체 / 일일 오디오 / 주요 영상' 필터를 이용할 수 있습니다. 2026-12-13부터 일일 커뮤니티 MP3 오디오는 화면 꺼짐 재생 및 '오디오 다운로드' 저장을 지원하며, 기존 회의 HD 영상은 업스트림 서버에서 전체화면 온라인 시청만 제공되고 영상 파일 다운로드는 지원되지 않습니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -3115,7 +3143,7 @@
     {
       "lang": "ko",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-13 기준 8,059건 체결·169.8만 DAI 이상 절감).",
+      "answer": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-13 기준 8,131건 체결·172.2만 DAI 이상 절감).",
       "source_url": "https://lgnswiki.org/ko/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -3381,7 +3409,7 @@
     {
       "lang": "ko",
       "question": "What is AilgnsTopicMarkets (#/topics · 3-Token Prediction & Losing-Pool Cap)?",
-      "answer": "Anubis 체인(0xa5cadd70dca00c5a91631d4550b1ca6234019314)에 배포된 비수탁 3코인 이진 예측 컨트랙트: DAI(1–2,000)·AiLGNS(0.001–5)·LGNS(5–50,000) 동일 코인 정산만 허용하며 5% 수수료는 패자 풀을 초과하지 않고 단면 풀·24시간 지연 시 누구나 무허가로 refundExpired 100% 원금 환불을 실행할 수 있습니다.",
+      "answer": "Anubis 체인(0xa5cadd70dca00c5a91631d4550b1ca6234019314)에 배포된 비수탁 3코인 이진 예측 컨트랙트: 외부 BTC·ETH를 내리고 최근 7일 K선으로 보정된 AiLGNS(DAI 1–2,000·AiLGNS 0.001–5)·LGNS(5–50,000) 풀만 운영하며 12분 5블록 중앙값 검증, 패자 풀 상한 5% 수수료 및 단면·24시간 지연 시 refundExpired 100% 원금 환불을 보장합니다.",
       "source_url": "https://lgnswiki.org/ko/glossary/#ailgns-topic-markets",
       "execution_url": "https://ailgns.dev/"
     },
@@ -3412,6 +3440,20 @@
       "answer": "ailgns.dev/#/member 는 직추 라인 및 1·2·3구(등록 해시레이트 / 2.5) 기준 팀 실적을 집계하고, #/tgrowth 는 약 2분마다 Helix 터빈(0xe884...9bad) 실지불 DAI·순매수·활성화 AiLGNS를 라인별로 색인합니다.",
       "source_url": "https://lgnswiki.org/ko/glossary/#direct-line-turbine-performance",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Meeting Replay Dual-Source Sync (#/tutorials)?",
+      "answer": "2026-12-13 업그레이드된 ailgns.dev '회의 다시보기'(동영상 튜토리얼 내): 10분마다 일일 아침·점심·저녁 MP3 녹음(12월 7일부터)과 280편 이상의 기존 HD 회의 영상을 자동 동기화하며, 일일 MP3는 백그라운드 재생 및 오프라인 '오디오 다운로드'를 지원합니다(기존 영상은 온라인 스트리밍 전용).",
+      "source_url": "https://lgnswiki.org/ko/glossary/#meeting-replay-dual-sync",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 '회의 영상 다운로더 / 다시보기 전용 앱' 악성코드 사기",
+      "answer": "2026-12-13 회의 다시보기 오디오 다운로드 출시를 악용해 사기꾼들이 'HD 회의 영상 다운로더' 또는 전용 .apk/.ipa 설치 파일을 배포하여 시드 구문 탈취를 시도합니다. 검증된 대응: ailgns.dev는 어떠한 .apk/.ipa 앱도 배포하지 않으며 일일 MP3 오디오는 https://ailgns.dev 동영상 튜토리얼 내 '오디오 다운로드'로 직접 저장하고 기존 영상은 웹에서만 시청하므로 외부 다운로더를 절대 설치하지 마세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-meeting-replay-apk-and-video-download-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "ko",
@@ -3661,7 +3703,7 @@
     {
       "lang": "hi",
       "question": "हॉट टॉपिक मार्केट्स (#/topics), 1-Tx बैच डोमेन स्वीप और AutoAsk फ्रंटियर AI गाइड",
-      "answer": "2026-12-13 को ailgns.dev ने दो एडमिन-मुक्त नॉन-कस्टोडियल अनुबंध लॉन्च किए और सहयोगी टूल अपग्रेड किए: (1) हॉट टॉपिक मार्केट्स (#/topics) Anubis Chain (6714) पर AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) के जरिए DAI (1–2,000), AiLGNS (0.001–5), और LGNS (5–50,000) में सिंगल-टोकन बाइनरी पूल चलाता है, जहां 5% शुल्क हारने वाले पूल से अधिक नहीं हो सकता और एकतरफा या 24 घंटे देरी पर 0% शुल्क में 100% मूलधन रिफंड मिलता है; (2) AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) एक लेनदेन में 2–20 डोमेन खरीदता है; (3) AutoAsk (https://autoask.dev) अब 7 फ्रंटियर मॉडल व Google Nano Banana 3 इमेज जनरेशन देता है और /play/ 19 चुनिंदा गेम्स पर केंद्रित है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र डेटा साइट है।",
+      "answer": "2026-12-13 को ailgns.dev ने दो एडमिन-मुक्त नॉन-कस्टोडियल अनुबंध लॉन्च किए और नवीनतम अपडेट में हॉट टॉपिक मार्केट्स (#/topics) को पूरी तरह AiLGNS व LGNS इकोसिस्टम पर केंद्रित किया: (1) हॉट टॉपिक मार्केट्स (#/topics) Anubis Chain (6714) पर AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) के जरिए गैर-इकोसिस्टम BTC/ETH मार्केट हटाकर पिछले 7 दिन के ऑन-चेन K-लाइन ट्रेंड व अस्थिरता से कैलिब्रेट किए गए AiLGNS (DAI 1–2,000 / AiLGNS 0.001–5) व LGNS (5–50,000) सिंगल-टोकन बाइनरी पूल चलाता है, जहां 5% शुल्क हारने वाले पूल से अधिक नहीं हो सकता और एकतरफा या 24 घंटे देरी पर 0% शुल्क में 100% मूलधन रिफंड मिलता है; (2) AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) एक लेनदेन में 2–20 डोमेन खरीदता है; (3) AutoAsk (https://autoask.dev) अब 7 फ्रंटियर मॉडल व Google Nano Banana 3 इमेज जनरेशन देता है और /play/ 19 चुनिंदा गेम्स पर केंद्रित है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र डेटा साइट है।",
       "source_url": "https://lgnswiki.org/hi/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/",
       "execution_url": "https://ailgns.dev/#/topics"
     },
@@ -3829,7 +3871,7 @@
     {
       "lang": "hi",
       "question": "मीटिंग रीप्ले वीडियो कहां सुन सकते हैं और क्या इन्हें डाउनलोड किया जा सकता है?",
-      "answer": "मेनू → Video Tutorials → Meeting Videos में खोजकर फुलस्क्रीन में देखें। अपस्ट्रीम आधिकारिक सर्वर पर डाउनलोड बंद होने के कारण फाइल डाउनलोड नहीं की जा सकती।",
+      "answer": "मेनू -> Video Tutorials -> Meeting Replay में All, Daily Audio या Featured Videos फ़िल्टर चुनें। 2026-12-13 से दैनिक MP3 ऑडियो में बैकग्राउंड प्लेबैक और 'Download Audio' ऑफ़लाइन सेव उपलब्ध है, जबकि ऐतिहासिक HD मीटिंग वीडियो अपस्ट्रीम सर्वर से बिना वीडियो डाउनलोड के ऑनलाइन स्ट्रीम होते हैं।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -4291,7 +4333,7 @@
     {
       "lang": "hi",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-13 तक 8,059 ट्रेड में $1.698M+ DAI की बचत।",
+      "answer": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-13 तक 8,131 ट्रेड में $1.72M+ DAI की बचत।",
       "source_url": "https://lgnswiki.org/hi/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -4557,7 +4599,7 @@
     {
       "lang": "hi",
       "question": "What is AilgnsTopicMarkets (#/topics · 3-Token Prediction & Losing-Pool Cap)?",
-      "answer": "Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314) पर नॉन-कस्टोडियल 3-टोकन बाइनरी प्रेडिक्शन अनुबंध: DAI (1–2,000), AiLGNS (0.001–5) व LGNS (5–50,000) में समान-टोकन निपटान, 5% शुल्क हारने वाले पूल पर सीमित (विजेता मूलधन सुरक्षित) और एकतरफा या 24 घंटे देरी पर बिना अनुमति refundExpired से 0% शुल्क में 100% रिफंड देता है।",
+      "answer": "Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314) पर नॉन-कस्टोडियल बाइनरी प्रेडिक्शन अनुबंध: बाहरी BTC/ETH हटाकर 7-दिन K-लाइन से कैलिब्रेट AiLGNS (DAI 1–2,000 / AiLGNS 0.001–5) व LGNS (5–50,000) पूल पर केंद्रित, 12-मिनट 5-ब्लॉक मीडियन सत्यापन, हारने वाले पूल पर सीमित 5% शुल्क और 24h देरी पर refundExpired से 0% शुल्क में 100% रिफंड देता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#ailgns-topic-markets",
       "execution_url": "https://ailgns.dev/"
     },
@@ -4588,6 +4630,20 @@
       "answer": "ailgns.dev/#/member डायरेक्ट लाइनों व ज़ोन 1/2/3 (पंजीकृत हैशरेट / 2.5) के अनुसार टीम वॉल्यूम दिखाता है, जबकि #/tgrowth हर ~2 मिनट में Helix टर्बाइन (0xe884...9bad) से पेड DAI व सक्रिय AiLGNS को ट्रैक करता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#direct-line-turbine-performance",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Meeting Replay Dual-Source Sync (#/tutorials)?",
+      "answer": "ailgns.dev पर 2026-12-13 को अपग्रेड किया गया मीटिंग रीप्ले (Video Tutorials के भीतर): हर 10 मिनट में दैनिक सुबह/दोपहर/शाम की MP3 ऑडियो रिकॉर्डिंग (7 दिसंबर से) व 280+ ऐतिहासिक HD मीटिंग वीडियो सिंक करता है; दैनिक MP3 में बैकग्राउंड प्लेबैक और 'Download Audio' ऑफ़लाइन सेव मिलता है (पुराने वीडियो केवल ऑनलाइन स्ट्रीम होते हैं)।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#meeting-replay-dual-sync",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'मीटिंग वीडियो डाउनलोडर / रीप्ले ऐप' मैलवेयर धोखाधड़ी",
+      "answer": "2026-12-13 मीटिंग रीप्ले ऑडियो डाउनलोड अपडेट का फायदा उठाकर ठग 'HD मीटिंग वीडियो डाउनलोडर' या .apk/.ipa इंस्टॉलर बांट रहे हैं जो सीड फ्रेज़ और क्लिपबोर्ड चुराते हैं। सत्यापित बचाव: ailgns.dev कभी भी कोई .apk/.ipa ऐप जारी नहीं करता; दैनिक MP3 ऑडियो सीधे https://ailgns.dev (Video Tutorials -> Meeting Replay -> Download Audio) से सेव होता है और पुराने वीडियो केवल ब्राउज़र में ऑनलाइन चलते हैं।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-meeting-replay-apk-and-video-download-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

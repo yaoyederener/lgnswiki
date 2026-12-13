@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-meeting-replay-apk-and-video-download-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「会议视频下载器 / 社区回放专用 App」木马安装包骗局",
+        "随着「🎙️ 会议回放」上线每日 MP3 音频下载功能，骗子在社群散发所谓「高清会议视频离线下载器」「社区内部回放 APK/IPA 安装包」，诱导用户安装含助记词窃取木马的客户端。",
+        "核实防线：ailgns.dev 与社区回放绝不提供任何 .apk/.ipa 客户端下载；每日早/午/晚会 MP3 音频直接在 https://ailgns.dev 网页「🎬 视频教程 → 🎙️ 会议回放」内点击「⬇️ 下载音频」即可，历史视频仅支持网页在线全屏观看，勿安装任何群传下载器。"
+      ],
+      "en": [
+        "Fake 'Meeting Video Downloader / Community Replay App' Malware Scam",
+        "Scammers exploit interest in the 2026-12-13 Meeting Replay upgrade by sharing fake 'HD Meeting Video Downloader' tools or .apk/.ipa installer packages designed to steal seed phrases or hijack wallet clipboards.",
+        "Verified defense: Neither ailgns.dev nor Origin/Helix distributes .apk/.ipa installers; daily MP3 audio saves directly inside https://ailgns.dev (Menu -> Video Tutorials -> Meeting Replay -> Download Audio), while historical videos stream online in the browser with no external downloader."
+      ],
+      "ko": [
+        "가짜 '회의 영상 다운로더 / 다시보기 전용 앱' 악성코드 사기",
+        "2026-12-13 회의 다시보기 오디오 다운로드 출시를 악용해 사기꾼들이 'HD 회의 영상 다운로더' 또는 전용 .apk/.ipa 설치 파일을 배포하여 시드 구문 탈취를 시도합니다.",
+        "검증된 대응: ailgns.dev는 어떠한 .apk/.ipa 앱도 배포하지 않으며 일일 MP3 오디오는 https://ailgns.dev 동영상 튜토리얼 내 '오디오 다운로드'로 직접 저장하고 기존 영상은 웹에서만 시청하므로 외부 다운로더를 절대 설치하지 마세요."
+      ],
+      "hi": [
+        "नकली 'मीटिंग वीडियो डाउनलोडर / रीप्ले ऐप' मैलवेयर धोखाधड़ी",
+        "2026-12-13 मीटिंग रीप्ले ऑडियो डाउनलोड अपडेट का फायदा उठाकर ठग 'HD मीटिंग वीडियो डाउनलोडर' या .apk/.ipa इंस्टॉलर बांट रहे हैं जो सीड फ्रेज़ और क्लिपबोर्ड चुराते हैं।",
+        "सत्यापित बचाव: ailgns.dev कभी भी कोई .apk/.ipa ऐप जारी नहीं करता; दैनिक MP3 ऑडियो सीधे https://ailgns.dev (Video Tutorials -> Meeting Replay -> Download Audio) से सेव होता है और पुराने वीडियो केवल ब्राउज़र में ऑनलाइन चलते हैं।"
+      ]
+    },
+    {
       "id": "fake-order-renew-and-staking-sync-scam",
       "severity": "high",
       "zh": [

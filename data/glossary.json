@@ -52,10 +52,10 @@
     {
       "id": "otc-escrow",
       "term": "Non-Custodial OTC Escrow",
-      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-13 累计 8,059 笔成交、省费超 169.8 万 DAI）。",
-      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >$1.698M DAI saved across 8,059 trades as of 2026-12-13).",
-      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-13 기준 8,059건 체결·169.8만 DAI 이상 절감).",
-      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-13 तक 8,059 ट्रेड में $1.698M+ DAI की बचत।"
+      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-13 累计 8,131 笔成交、省费超 172.2 万 DAI）。",
+      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >$1.72M DAI saved across 8,131 trades as of 2026-12-13).",
+      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-13 기준 8,131건 체결·172.2만 DAI 이상 절감).",
+      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-13 तक 8,131 ट्रेड में $1.72M+ DAI की बचत।"
     },
     {
       "id": "lp-carpool-442",
@@ -356,10 +356,10 @@
     {
       "id": "ailgns-topic-markets",
       "term": "AilgnsTopicMarkets (#/topics · 3-Token Prediction & Losing-Pool Cap)",
-      "zh": "部署于 Anubis 链（0xa5cadd70dca00c5a91631d4550b1ca6234019314）的非托管三币二元预测合约：仅支持 DAI（1–2,000）/ AiLGNS（0.001–5）/ LGNS（5–50,000）同币下注与结算；正常揭晓收 5% 费且硬封顶不超过输家池（保证赢家永不倒亏本金），单边、零外部玩家或超时 24 小时可免许可触发 refundExpired 0 费全额退本金，无管理员提款后门。",
-      "en": "Non-custodial 3-token Pari-Mutuel binary prediction contract on Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314): enforces same-token settlement in DAI (1–2,000), AiLGNS (0.001–5), or LGNS (5–50,000), caps the 5% platform fee at the losing pool so winners never lose principal, and allows permissionless 0%-fee full refunds via refundExpired if one-sided or 24h overdue, with zero admin withdraw function.",
-      "ko": "Anubis 체인(0xa5cadd70dca00c5a91631d4550b1ca6234019314)에 배포된 비수탁 3코인 이진 예측 컨트랙트: DAI(1–2,000)·AiLGNS(0.001–5)·LGNS(5–50,000) 동일 코인 정산만 허용하며 5% 수수료는 패자 풀을 초과하지 않고 단면 풀·24시간 지연 시 누구나 무허가로 refundExpired 100% 원금 환불을 실행할 수 있습니다.",
-      "hi": "Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314) पर नॉन-कस्टोडियल 3-टोकन बाइनरी प्रेडिक्शन अनुबंध: DAI (1–2,000), AiLGNS (0.001–5) व LGNS (5–50,000) में समान-टोकन निपटान, 5% शुल्क हारने वाले पूल पर सीमित (विजेता मूलधन सुरक्षित) और एकतरफा या 24 घंटे देरी पर बिना अनुमति refundExpired से 0% शुल्क में 100% रिफंड देता है।"
+      "zh": "部署于 Anubis 链（0xa5cadd70dca00c5a91631d4550b1ca6234019314）的非托管三币二元预测合约：聚焦 AiLGNS（DAI 1–2,000 / AiLGNS 0.001–5）与 LGNS（5–50,000）原生专场（已下架外盘 BTC/ETH），按近 7 日 K 线趋势动态校准目标价并以 12 分钟 5 区块中位数防插针；正常揭晓收 5% 费且硬封顶不超过输家池（保证赢家永不倒亏本金），单边、零外部玩家或超时 24 小时可免许可触发 refundExpired 0 费全额退本金。",
+      "en": "Non-custodial 3-token Pari-Mutuel binary prediction contract on Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314): focuses exclusively on 7-day K-line calibrated AiLGNS (DAI 1–2,000 / AiLGNS 0.001–5) and LGNS (5–50,000) native pools (BTC/ETH retired), verifies 12-minute 5-block reserve medians, caps the 5% fee at the losing pool so winners never lose principal, and unlocks permissionless 0%-fee refunds via refundExpired if one-sided or 24h overdue.",
+      "ko": "Anubis 체인(0xa5cadd70dca00c5a91631d4550b1ca6234019314)에 배포된 비수탁 3코인 이진 예측 컨트랙트: 외부 BTC·ETH를 내리고 최근 7일 K선으로 보정된 AiLGNS(DAI 1–2,000·AiLGNS 0.001–5)·LGNS(5–50,000) 풀만 운영하며 12분 5블록 중앙값 검증, 패자 풀 상한 5% 수수료 및 단면·24시간 지연 시 refundExpired 100% 원금 환불을 보장합니다.",
+      "hi": "Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314) पर नॉन-कस्टोडियल बाइनरी प्रेडिक्शन अनुबंध: बाहरी BTC/ETH हटाकर 7-दिन K-लाइन से कैलिब्रेट AiLGNS (DAI 1–2,000 / AiLGNS 0.001–5) व LGNS (5–50,000) पूल पर केंद्रित, 12-मिनट 5-ब्लॉक मीडियन सत्यापन, हारने वाले पूल पर सीमित 5% शुल्क और 24h देरी पर refundExpired से 0% शुल्क में 100% रिफंड देता है।"
     },
     {
       "id": "ailgns-name-sweep-router",
@@ -392,6 +392,14 @@
       "en": "ailgns.dev/#/member aggregates team volume across Direct Lines and Zones 1/2/3 (registered hashrate / 2.5), while #/tgrowth indexes Helix Turbine (0xe884...9bad) every ~2 minutes by direct line for paid DAI, net buy pressure, and activated AiLGNS.",
       "ko": "ailgns.dev/#/member 는 직추 라인 및 1·2·3구(등록 해시레이트 / 2.5) 기준 팀 실적을 집계하고, #/tgrowth 는 약 2분마다 Helix 터빈(0xe884...9bad) 실지불 DAI·순매수·활성화 AiLGNS를 라인별로 색인합니다.",
       "hi": "ailgns.dev/#/member डायरेक्ट लाइनों व ज़ोन 1/2/3 (पंजीकृत हैशरेट / 2.5) के अनुसार टीम वॉल्यूम दिखाता है, जबकि #/tgrowth हर ~2 मिनट में Helix टर्बाइन (0xe884...9bad) से पेड DAI व सक्रिय AiLGNS को ट्रैक करता है।"
+    },
+    {
+      "id": "meeting-replay-dual-sync",
+      "term": "Meeting Replay Dual-Source Sync (#/tutorials)",
+      "zh": "ailgns.dev 于 2026-12-13 升级的会议回放机制（☰ 更多 → 视频教程 → 会议回放）：每 10 分钟自动同步每日早/午/晚会 MP3 录音（12 月 7 日起）与 280+ 集历史高清会议视频，支持「全部回放 / 每日音频 / 精选视频」筛选；每日 MP3 支持熄屏播放与「⬇️ 下载音频」离线保存，历史视频仅支持在线播放。",
+      "en": "Upgraded on 2026-12-13 under Menu -> Video Tutorials -> Meeting Replay on ailgns.dev: syncs every 10 minutes with daily community morning/noon/evening MP3 audio recordings (from Dec 7 onward) plus 280+ historical HD meeting videos, supporting inline background MP3 playback and offline 'Download Audio' saves (historical videos stream online only).",
+      "ko": "2026-12-13 업그레이드된 ailgns.dev '회의 다시보기'(동영상 튜토리얼 내): 10분마다 일일 아침·점심·저녁 MP3 녹음(12월 7일부터)과 280편 이상의 기존 HD 회의 영상을 자동 동기화하며, 일일 MP3는 백그라운드 재생 및 오프라인 '오디오 다운로드'를 지원합니다(기존 영상은 온라인 스트리밍 전용).",
+      "hi": "ailgns.dev पर 2026-12-13 को अपग्रेड किया गया मीटिंग रीप्ले (Video Tutorials के भीतर): हर 10 मिनट में दैनिक सुबह/दोपहर/शाम की MP3 ऑडियो रिकॉर्डिंग (7 दिसंबर से) व 280+ ऐतिहासिक HD मीटिंग वीडियो सिंक करता है; दैनिक MP3 में बैकग्राउंड प्लेबैक और 'Download Audio' ऑफ़लाइन सेव मिलता है (पुराने वीडियो केवल ऑनलाइन स्ट्रीम होते हैं)।"
     }
   ]
 }

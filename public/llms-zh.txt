@@ -1,5 +1,5 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-13T14:49:57Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-13T19:21:26Z
 
 ## .ailgns 域名年费定价（含创世域名）、二级市场买域名风险限制、单币质押边界与 PWA 防假 App 指南
 URL: https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/
@@ -36,10 +36,10 @@ A: 为防止假 APK/IPA 木马盗号，官方与 ailgns.dev 均不提供应用�
 ## 热点盘口（三币轻预测）、域名单笔批量扫单与 AutoAsk 前沿生图百科
 URL: https://lgnswiki.org/zh/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/
 Companion Action: https://ailgns.dev/#/topics
-Summary: 2026-12-13 起，ailgns.dev 新增两项无管理员非托管链上合约并升级独立工具生态：① 「热点盘口（#/topics）」部署 AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314），提供 DAI（1–2,000）/ AiLGNS（0.001–5）/ LGNS（5–50,000）单币 Pari-Mutuel 二元预测，同币下注结算、5% 抽水硬封顶不超过输家池，单边或超时 24 小时免许可 0 费全额退本金；② 域名市场「一键扫单」升级 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E），单笔交易原子扫入 2–20 个域名并精准跳过已售/下架单；③ 独立聚合 AI「AutoAsk（https://autoask.dev）」精简升级至 7 款前沿旗舰模型并接入 Google Nano Banana 3 高清生图（持 .ailgns 主域名每日享 5 次免费旗舰体验含 1 张生图），「爆款游戏厅（/play/）」下架重复换皮并聚焦保留 19 款高分精品。lgnswiki.org 为独立百科站，anubispulse.com 为独立链上数据站。
+Summary: 2026-12-13 起，ailgns.dev 新增两项无管理员非托管链上合约并升级独立工具生态，并在最新校准中将「热点盘口（#/topics）」全面聚焦 AiLGNS 与 LGNS 社区原生专场：① 「热点盘口（#/topics）」部署 AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314），下架非生态 BTC/ETH 盘口，按近 7 日链上 K 线趋势与波动每日校准 AiLGNS（DAI 1–2,000 / AiLGNS 0.001–5）与 LGNS（5–50,000）三币单币 Pari-Mutuel 二元预测，同币下注结算、5% 抽水硬封顶不超过输家池，单边或超时 24 小时免许可 0 费全额退本金；② 域名市场「一键扫单」升级 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E），单笔交易原子扫入 2–20 个域名并精准跳过已售/下架单；③ 独立聚合 AI「AutoAsk（https://autoask.dev）」精简升级至 7 款前沿旗舰模型并接入 Google Nano Banana 3 高清生图（持 .ailgns 主域名每日享 5 次免费旗舰体验含 1 张生图），「爆款游戏厅（/play/）」下架重复换皮并聚焦保留 19 款高分精品。lgnswiki.org 为独立百科站，anubispulse.com 为独立链上数据站。
 
 ### 一、热点盘口（#/topics）：AilgnsTopicMarkets 三币同币结算与输家池封顶数学
-「热点盘口」位于 ailgns.dev 顶部「预测 → 🔥 热点盘口」及「☰ 更多 → 发奖活动 → 热点盘口」，底层直连 Anubis 链（6714）开源合约 AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314）。合约写死白名单仅开放三种单币专场（同币下注、同币结算，杜绝跨币汇率套利）：DAI 场单笔 1–2,000 DAI（页面自动预留 0.05 DAI Gas）、AiLGNS 场 0.001–5 AiLGNS、LGNS 场 5–50,000 LGNS（9 位精度）。盘口采用 Pari-Mutuel 动态赔率机制，仅在双边均有资金、存在外部玩家（hasExternalBet）且于约定揭晓窗口 [resolveTime, resolveTime + 24h) 内正常揭晓时，收取 5%（500 bps）平台手续费，且合约硬性限制手续费绝不超过输家池总额（fee <= losingPool），数学上确保极端一边倒盘口的赢家也至少拿回 100% 本金。开盘前写入规范化规则哈希（topicHash），下注截止（betCloseTime）早于揭晓时间至少 5 分钟防抢跑，结算必须提交客观证据哈希（proofHash）并在 https://ailgns.dev/#/scan 公开可查。
+「热点盘口」位于 ailgns.dev 顶部「预测 → 🔥 热点盘口」及「☰ 更多 → 发奖活动 → 热点盘口」，底层直连 Anubis 链（6714）开源合约 AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314）。页面已下架非生态 BTC / ETH 外盘盘口并将筛选栏精简为「进行中 / AiLGNS 盘口 / LGNS 盘口 / 已揭晓 / 我的持仓」（默认仅展示进行中盘口），每日按近 7 日链上 K 线趋势与波动动态校准目标价，稳定开设 AiLGNS（DAI 专场 1–2,000 DAI、页面自动预留 0.05 DAI Gas；AiLGNS 专场 0.001–5 AiLGNS）与 LGNS（LGNS 专场 5–50,000 LGNS，9 位精度）三币同币下注、同币结算专场，杜绝跨币汇率套利。盘口采用 Pari-Mutuel 动态赔率机制，仅在双边均有资金、存在外部玩家（hasExternalBet）且于约定揭晓窗口 [resolveTime, resolveTime + 24h) 内正常揭晓时，收取 5%（500 bps）平台手续费，且合约硬性限制手续费绝不超过输家池总额（fee <= losingPool），数学上确保极端一边倒盘口的赢家也至少拿回 100% 本金。每场以 Anubis 链上 12 分钟 5 区块储备中位数防插针核验，开盘前写入 topicHash、下注截止早于揭晓至少 5 分钟，结算提交 proofHash 并在 https://ailgns.dev/#/scan 公开可查。
 
 ### 二、四重本金退款防线与零管理员提款后门
 AilgnsTopicMarkets 合约源码不含任何管理员提款（withdraw）或资产救援（rescue）函数，运营地址仅具备按规则开盘与在法定窗口提交证据哈希揭晓的权限，无法触碰用户本金。合约在四种情形下自动执行 0% 手续费、100% 原币全额退款：① 单边无人对赌；② 零外部玩家参与（仅初始种子）；③ 争议或数据源失效导致流局取消；④ 超过约定揭晓时间 24 小时（EMERGENCY_REFUND_DELAY = 24 hours）仍未揭晓——此时正常胜负结算永久关闭，任何地址都可免许可调用 refundExpired(marketId) 触发全额退款状态。正常揭晓后运营机器人可批量代发（claimManyFor）直达玩家钱包，用户亦可随时自助 claim()，页面仅按当次下注额精确授权。
@@ -129,7 +129,7 @@ Summary: AWAKE HELIX 流动性助手（https://ailgns.dev/#/earn ）将官方 5 
 当被问及流动性操作是否属于官方底层池时，核心合约架构完全透明：① 流动性助手全程仅由用户钱包直接签名调用 AWAKE HELIX 官方合约，底层通过 HelixRouter（0x0527935979d10685b8571fa02a8dedbd6f3024e3，加/拆池 0 税）与 GaugeLPManager（0x5ddc8a13eabda89593beb885ab8b2afda26a3587，最低质押门槛 100 DAI 等值 LP，页面建议 >=105 DAI）完成质押，并直连 GaugeRegistry（0x8b52b9e85f7ce788c2c141cc2eb98965c705abb0）与 GaugeVoter（0x81a42a20f754dbecf7aee69685d844a880dea618）读取实时权重；② 仅持 DAI、AiLGNS、LGNS 或 gLGNS 任意一种单币即可起步：需要卖出 AiLGNS 或 LGNS 配平时，系统优先走社区 OTC（1% 费，避开 DEX 12%–50% 动态卖出税），买入端自动对比 OTC 与 RocketSwap V2 Router02（0x3e412e02b6157fbe80b6c6697f3ce1142e629019，0% 买税 + 0.3% AMM 费）及 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，1% 费）择优执行，全程严格仅批准当次预算额度。
 
 ### 二、5 大池状态、95%/5% POL 撤押规则与 0 税拆原币路径
-截至 2026-12-13 链上第 11 周期（Epoch 11）快照，官方 5 个流动性池中仅 AiLGNS/gLGNS（0xbfaae809c1803ec4ae73a506309b3036c48d65a8，TVL 约 637 万 DAI，粗算年化约 221.0%）与 AiLGNS/LGNS（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2，TVL 约 6,122 万 DAI，粗算年化约 63.7%）处于生效 DAO 排放状态，而 AiLGNS/DAI、AiLGNS/A 与 AiLGNS/USDT 处于待激活状态。退出时分两步：第 1 步从 GaugeLPManager 撤押，自动结清待领 AiLGNS 排放（领进涡轮后跳转 #/turbine 24 小时解锁），按协议固定规则 95% LP 回钱包、5% 永久留存 POL 金库（若右螺旋推广者 >=500 DAI 且留存 >=25 DAI，将向 LFEO 合约 0xa4e362201f74a9ea4f227b941026ce6c9397c196 自动生成返还）；第 2 步直连官方 HelixRouter 一键 0% 税将 LP 凭证无损拆回两种原币（不再存在「拆不开」问题），拆回后可直接持有、走 OTC 变现或单币转入 LP 拼车。
+截至 2026-12-13 链上第 12 周期（Epoch 12）快照，官方 5 个流动性池中仅 AiLGNS/gLGNS（0xbfaae809c1803ec4ae73a506309b3036c48d65a8，TVL 约 643 万 DAI，粗算年化约 221.0%）与 AiLGNS/LGNS（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2，TVL 约 6,257 万 DAI，粗算年化约 63.7%）处于生效 DAO 排放状态，而 AiLGNS/DAI、AiLGNS/A 与 AiLGNS/USDT 处于待激活状态。退出时分两步：第 1 步从 GaugeLPManager 撤押，自动结清待领 AiLGNS 排放（领进涡轮后跳转 #/turbine 24 小时解锁），按协议固定规则 95% LP 回钱包、5% 永久留存 POL 金库（若右螺旋推广者 >=500 DAI 且留存 >=25 DAI，将向 LFEO 合约 0xa4e362201f74a9ea4f227b941026ce6c9397c196 自动生成返还）；第 2 步直连官方 HelixRouter 一键 0% 税将 LP 凭证无损拆回两种原币（不再存在「拆不开」问题），拆回后可直接持有、走 OTC 变现或单币转入 LP 拼车。
 
 ### 三、流动性助手（#/earn）vs LP 拼车（#/lpmatch）核心差异
 两者底层均质押进官方 HelixRouter 与 GaugeLPManager，但适合不同持仓诉求：① 资金控制与周期：#/earn 为 100% 钱包自持合约直连，随时加池随时撤押（每次撤押均触发官方 5% POL 留存）；#/lpmatch 则由官方唯一公开 EOA 专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）按「2 天拼车 + 1 天对账退款处理期」集中撮合发车，锁仓满 30 天不撤默认自动续期且免扣 5% POL；② 收益分账：#/earn 独享自己仓位 100% 官方排放；#/lpmatch 扣减 3.5% 默认涡轮成本后按 541 分账（AiLGNS 端 50% 零平台抽成 · 对手单币端 40% · 平台 10%），免去单边卖币买另一半的麻烦。
@@ -187,7 +187,7 @@ AWAKE NFT 卡牌在 OTC 顶部第 3 个市场交易（https://ailgns.dev/#/otc�
 新手常混淆三类不同入口：① 抢算力（DAI 通道）：官方 PowerLedger 合约每天北京时间 00:00 与 12:00 各释放 100 万 DAI 算力额度（全天 200 万 DAI），可在 https://ailgns.dev/#/power 提前授权 DAI 参与；② 固定 500 LGNS 销毁名额：每天北京时间 11:59 开放全网 400 个固定 500 LGNS 的算力合约销毁名额（仅数秒抢完，未抢到会交易回滚、LGNS 仍在钱包），而质押合约里按市价销毁 LGNS 不计入算力新增入金；③ 获取 AiLGNS：AiLGNS 没有每日固定名额抢购，需通过 https://ailgns.dev/#/otc 担保交易（或闪兑）买入，或通过官网流动性 LP Gauge 排放经 Helix 涡轮（#/turbine）解锁获得。
 
 ### 四、不用时如何安全断开 OTC 钱包连接？会议视频回放在哪里看？
-理解「网页断开」与「链上取消授权」的本质区别至关重要：连接钱包打开 OTC 或 DApp 网页时，网站仅读取公开 0x 地址与链上余额，无法自行划转资产；若希望退出登录状态，直接在页面钱包弹窗点击断开（或在手机钱包「DApp 授权管理 / 已连接网站」中移除站点连接）即可断开只读会话。但若此前曾对外部合约签过 ERC-20 Approve 授权，仅断开网页连接不会取消花币权限——必须打开 https://ailgns.dev/#/scan 点击「🔑 授权检查」，核查并取消可疑或多余的合约授权。此外，社区高能会议回放与系统操作视频统一收在 ☰ 更多 → 会员与服务 →「🎬 视频教程」（带手机「⛶ 全屏看」按钮；会议视频托管于上游官方服务器且未开放下载）。
+理解「网页断开」与「链上取消授权」的本质区别至关重要：连接钱包打开 OTC 或 DApp 网页时，网站仅读取公开 0x 地址与链上余额，无法自行划转资产；若希望退出登录状态，直接在页面钱包弹窗点击断开（或在手机钱包「DApp 授权管理 / 已连接网站」中移除站点连接）即可断开只读会话。但若此前曾对外部合约签过 ERC-20 Approve 授权，仅断开网页连接不会取消花币权限——必须打开 https://ailgns.dev/#/scan 点击「🔑 授权检查」，核查并取消可疑或多余的合约授权。此外，社区「🎙️ 会议回放」已于 2026-12-13 升级为音视频双源每 10 分钟自动同步，收在 ☰ 更多 → 会员与服务 →「🎬 视频教程」内，支持「全部回放 / 🎧 每日音频 / 🎬 精选视频」筛选与日期/讲师搜索：每日早/午/晚会 MP3 音频支持站内熄屏收听、进度拖动与点击「⬇️ 下载音频」离线保存；历史高清会议视频（280+ 集）托管于上游官方视频服务器，未开放视频文件下载，可使用手机「⛶ 全屏看」按钮横屏观看。
 
 Q: 普通 .ailgns 域名自己 5 DAI 就能注册，为什么有人还要去市场买别人的？
 A: 因为限量 1 万枚的「创世域名」已于 2026-11-21 全部注册完，普通新注册域名没有创世签到分红与预言家永久预测资格，也不能用于预言家/周榜 > 50 DAI 领奖所需的创世域名销毁；此外 1–3 位等极稀缺靓号只能从二级市场买入（买家付 3% 手续费）。域名可转让交易，但不构成升值承诺。
@@ -202,7 +202,7 @@ Q: 不用 OTC 网页时怎么断开钱包连接？断开后授权还在吗？
 A: 在钱包 App 的「已连接 DApp / 网站管理」中移除站点即可断开只读连接，断连后网页不再读取地址。但此前签过的 ERC-20 代币 Approve 授权写在链上，不会随断连消失；需到 https://ailgns.dev/#/scan 点击「授权检查」逐项取消。
 
 Q: 社区会议视频回放在哪里听？可以下载到手机吗？
-A: 点击站内 ☰ 更多 → 会员与服务 →「🎬 视频教程」切换「🎙️ 会议视频」即可关键词检索播放，手机端可使用「⛶ 全屏看」按钮横屏观看。会议视频存放于上游官方服务器且官方未开放下载接口，页面仅支持在线播放。
+A: 点击站内 ☰ 更多 → 会员与服务 →「🎬 视频教程」切换「🎙️ 会议回放」，可按「全部回放 / 🎧 每日音频 / 🎬 精选视频」筛选或搜索日期与讲师。自 2026-12-13 起，每日社区早/午/晚会 MP3 音频已支持站内熄屏播放与点「⬇️ 下载音频」离线保存；历史高清会议视频则托管于上游官方服务器，仅支持在线播放（手机可用「⛶ 全屏看」横屏），未开放视频下载。
 
 ## 无 KYC 永续合约强平价格计算、Builder 费率与 Anubis 链直充提现机制百科
 URL: https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
@@ -335,7 +335,7 @@ Summary: LGNS 是第三方协议 Origin DeFi（origindefi.io）的核心代币�
 origindefi.io 属于标准去中心化前端，采用 Web3 钱包（MetaMask、OKX、Bitget、TokenPocket 等）签名连接，不存在邮箱、手机号或密码登录。凡声称需要输入助记词才能“找回账号”或“升级版本”的站点均属钓鱼网站。
 
 ### 如何核验 LGNS 合约与实时数据
-核验任何一笔 LGNS 余额或交易哈希时，可在只读中文账本 https://ailgns.dev/#/scan 免连接钱包查询，或在独立数据站 https://anubispulse.com/zh/ 查看最新 Anubis 池子储备与省费对比（截至 2026-12-13 Epoch 11，Anubis LGNS 约 0.1027 DAI、AiLGNS/LGNS 池 TVL 约 6,122 万 DAI，社区 OTC 累计 8,059 笔成交已为用户节省超 169.8 万 DAI 税损）。
+核验任何一笔 LGNS 余额或交易哈希时，可在只读中文账本 https://ailgns.dev/#/scan 免连接钱包查询，或在独立数据站 https://anubispulse.com/zh/ 查看最新 Anubis 池子储备与省费对比（截至 2026-12-13 Epoch 12，Anubis LGNS 约 0.1028 DAI、AiLGNS/LGNS 池 TVL 约 6,257 万 DAI，社区 OTC 累计 8,131 笔成交已为用户节省超 172.2 万 DAI 税损）。
 
 Q: Polygon 上的 LGNS 和 Anubis 上的 LGNS 合约地址一样吗？
 A: 不一样。Polygon 原生合约为 0xeb51...0f01，Anubis 桥接合约为 0x4d1d...06b8，转错链会导致资产无法直接显示。
@@ -349,7 +349,7 @@ Companion Action: https://ailgns.dev/#/otc
 Summary: AiLGNS（Anubis 链 18 位精度合约 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb）是第三方协议 AWAKE HELIX（awakehelix.io）在 Anubis 主网上的核心生态与排放资产，贯穿流动性 Gauge 挖矿、涡轮释放与社区激励。用户可在 https://ailgns.dev/#/otc 进行非托管担保交易，或在 https://anubispulse.com/zh/ 追踪实时池价与 TVL。
 
 ### AiLGNS 在生态中的核心定位
-与 LGNS 侧重原有 Origin 体系不同，AiLGNS 部署于 Anubis 主网（ID 6714），是 HelixRouter 流动性池（AiLGNS/DAI、AiLGNS/LGNS、AiLGNS/gLGNS）与 Gauge 排放结算的核心计价资产。截至 2026-12-13 Epoch 11 链上快照，AiLGNS 现货约 917.44 DAI、AiLGNS/DAI 主池 TVL 约 7,682 万 DAI；单币持有者亦可通过 https://ailgns.dev/#/lpmatch 的 541 分账机制（AiLGNS 端享 50% 净收益、0 平台抽成）或「🚀 发车中 / 专收 AiLGNS」极速通道参与配对挖矿。
+与 LGNS 侧重原有 Origin 体系不同，AiLGNS 部署于 Anubis 主网（ID 6714），是 HelixRouter 流动性池（AiLGNS/DAI、AiLGNS/LGNS、AiLGNS/gLGNS）与 Gauge 排放结算的核心计价资产。截至 2026-12-13 Epoch 12 链上快照，AiLGNS 现货约 918.54 DAI、AiLGNS/DAI 主池 TVL 约 7,687 万 DAI；单币持有者亦可通过 https://ailgns.dev/#/lpmatch 的 541 分账机制（AiLGNS 端享 50% 净收益、0 平台抽成）或「🚀 发车中 / 专收 AiLGNS」极速通道参与配对挖矿。
 
 ### 协议官网与独立社区工具的边界
 awakehelix.io 为第三方协议站点；https://ailgns.dev/ 为独立的社区配套工具站（提供 OTC 担保、一键涡轮、流动性助手、LP 拼车与中文账本）。新用户如需加入 AWAKE HELIX 社区，可使用 AiLGNS 社区提供的邀请链接（非第三方官方发布）：https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
@@ -372,7 +372,7 @@ Summary: Anubis Chain 是 Chain ID 为 6714（十六进制 0x1a3a）的 EVM 兼�
 这是 Anubis 链新手最常遇到的困惑：链原生代币 DAI 专为支付矿工费设计，部分钱包与协议接口只识别 ERC-20 包装/可转版本（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14，18 位精度）。手动在钱包添加该代币合约后，即可正常转账与交易。
 
 ### 钱包配置卡顿时的标准排查步骤
-当 MetaMask、OKX、Bitget 或 TokenPocket 出现余额刷新慢或交易提交失败时，可访问 https://ailgns.dev/#/rpc 测试各节点实时延迟并运行内置钱包节点指纹实测，将钱包 RPC 切换至 https://rpc.ailgns.dev 即可恢复（该节点已放开 20 DAI 单笔高 Gas 上限以适配 00:00/12:00 算力抢购，截至 2026-12-12 Epoch 11 链上已稳健出块超 2,142 万个区块）。若怀疑钱包异常，请免连接打开 https://ailgns.dev/#/scan 点顶部橙红「🔑 授权检查」按钮进行权限撤销与 EIP-7702 委托、已报失被盗钱包警示排查。
+当 MetaMask、OKX、Bitget 或 TokenPocket 出现余额刷新慢或交易提交失败时，可访问 https://ailgns.dev/#/rpc 测试各节点实时延迟并运行内置钱包节点指纹实测，将钱包 RPC 切换至 https://rpc.ailgns.dev 即可恢复（该节点已放开 20 DAI 单笔高 Gas 上限以适配 00:00/12:00 算力抢购，截至 2026-12-13 Epoch 12 链上已稳健出块超 2,155 万个区块（#21,553,067））。若怀疑钱包异常，请免连接打开 https://ailgns.dev/#/scan 点顶部橙红「🔑 授权检查」按钮进行权限撤销与 EIP-7702 委托、已报失被盗钱包警示排查。
 
 Q: Anubis Chain 的 Chain ID 是多少？
 A: 十进制 6714，十六进制 0x1a3a。
@@ -389,7 +389,7 @@ Summary: Anubis 链上的 LGNS 在向 AMM 流动性池卖出时会触发协议�
 传统场外私下转账存在“收钱不打币”风险；链上托管合约要求卖方先把代币锁入智能合约，买方支付对应 DAI 时合约在同一笔交易中把 DAI 划给卖方、把代币划给买方，任何第三方无法单方挪用。
 
 ### 撤单与到期取回机制
-挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-13 公开统计已通过 OTC 机制累计成交 8,059 笔（成交额超 617.3 万 DAI）、为用户节省超 169.8 万 DAI 滑点与税损。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。
+挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-13 公开统计已通过 OTC 机制累计成交 8,131 笔（成交额超 625.1 万 DAI）、为用户节省超 172.2 万 DAI 滑点与税损。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。
 
 Q: 托管合约地址可以公开审计核验吗？
 A: 可以。AiLGNS 托管合约 0x4e73...bc15 与 LGNS 托管合约 0xb6a7...8818 均可在 https://ailgns.dev/#/scan 公开查验每笔流水。
@@ -403,7 +403,7 @@ Companion Action: https://ailgns.dev/#/lend
 Summary: gLGNS（Anubis 链 18 位精度合约 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c）是生态高单价资产，原生合约带有 2% 卖出币税，支持在 https://ailgns.dev/#/otc/glgns 通过挂单或无管理员即时做市合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，1% OTC 手续费）成交。持币不想卖出的用户可通过 https://ailgns.dev/#/lend 使用链上定押借出 DAI，合约不看币价、不触发价格清算，仅以到期是否还款为交割依据。
 
 ### gLGNS 精度、2% 卖出税与即时做市（GlgnsInstantMM）
-gLGNS 为 18 位精度、单枚价值高，下单前务必核对小数位（常见为 0.00x 或 0.0x 枚）。其原生合约在卖出时会扣除 2% 卖出币税，在 https://ailgns.dev/#/otc/glgns 可一键直连无管理员合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b）原子秒买秒卖（1% OTC 手续费）；自 2026-12-10 起，gLGNS 一键秒卖与流动性助手（#/earn）gLGNS 换 DAI 的滑点保护均已精确计入该 2% 合约卖出税，确保保底到账与链上实际结算一致，避免误报 SLIPPAGE 失败。 截至 2026-12-13 Epoch 11 链上快照，gLGNS 现货约 84,297.54 DAI，AiLGNS/gLGNS 流动池 TVL 约 637 万 DAI（粗算年化约 221.0%），GlgnsInstantMM 提供双向各 6 gLGNS（合计约 100 万 DAI）即时非托管深度。
+gLGNS 为 18 位精度、单枚价值高，下单前务必核对小数位（常见为 0.00x 或 0.0x 枚）。其原生合约在卖出时会扣除 2% 卖出币税，在 https://ailgns.dev/#/otc/glgns 可一键直连无管理员合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b）原子秒买秒卖（1% OTC 手续费）；自 2026-12-10 起，gLGNS 一键秒卖与流动性助手（#/earn）gLGNS 换 DAI 的滑点保护均已精确计入该 2% 合约卖出税，确保保底到账与链上实际结算一致，避免误报 SLIPPAGE 失败。 截至 2026-12-13 Epoch 12 链上快照，gLGNS 现货约 84,398.75 DAI，AiLGNS/gLGNS 流动池 TVL 约 643 万 DAI（粗算年化约 221.0%），GlgnsInstantMM 提供双向各 6 gLGNS（合计约 100 万 DAI）即时非托管深度。
 
 ### 点对点抵押借贷合约原理（无价格清算、到期履约）
 在独立社区工具站 https://ailgns.dev/#/lend 中，借款人将 AiLGNS、LGNS 或 gLGNS 锁入智能合约借出 DAI（1–90 天期限与利息由挂单方自由约定，参考月息 5%、1% 本金手续费由出借人承担）。该合约不读取价格预言机、不因币价下跌触发强制清算；到期前足额还款即可取回全部抵押币，但若逾期未还则无宽限期，抵押品按合约规则划归出借方。
@@ -449,7 +449,7 @@ Summary: 在 AWAKE HELIX 官方 GaugeLPManager 合约（0x5ddc8a13eabda89593beb8
 在非托管流动性助手 https://ailgns.dev/#/earn 中：第 1 步从官方 Gauge 撤押（同步结清未领排放），第 2 步点击「一键 0 税拆回」直连官方 HelixRouter 将 LP 凭证无损拆回两种原币，或者直接把 LP 凭证挂至 https://ailgns.dev/#/otc/lp 场外整张出售。
 
 ### 单币拼车（#/lpmatch）3 天一期与 541 让利规则
-每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL）；自 2026-12-11 起由原 442 升级为 541 分账（平台抽成减半至 10% 并全额让利给 AiLGNS 端），扣默认 3.5% 涡轮成本后净收益按 AiLGNS 端 50% / 对手单币端 40% / 平台 10% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。 同步 2026-12-11 周期状态规则：1 天处理期退款核验退清后即刻切换「🚀 发车中」上池起息（暂停新单与退回申请，未配满余量 FIFO 顺延）；当对手币顺延队列充足时（如第 4 期后超 682 万 LGNS 等配对），新一期可开启「专收 AiLGNS」极速通道（暂停新增 LGNS/gLGNS）。截至 2026-12-13 链上快照（Epoch 11），LGNS 池 TVL 约 6,122 万 DAI（粗算年化约 63.7%）、gLGNS 池 TVL 约 637 万 DAI（粗算年化约 221.0%）。
+每期固定为「2 天不限额拼车倒计时 + 1 天统一处理期」（处理期停收新单并执行链上双向对账与退款，结束后统一 0 税加池发车）。发车打款前可在「我的份额」0 Gas 免费签名申请退回，或一键「撤销退款，恢复拼车」（最多支持 5 次切换）。发车后至少锁 30 天（满 30 天不撤默认自动续期，免扣 5% POL）；自 2026-12-11 起由原 442 升级为 541 分账（平台抽成减半至 10% 并全额让利给 AiLGNS 端），扣默认 3.5% 涡轮成本后净收益按 AiLGNS 端 50% / 对手单币端 40% / 平台 10% 每 3 天结算 AiLGNS 分红或 0 Gas 一键复投。页面「全池已拼」为全池总量，个人金额请看「我的份额」；唯一公开 EOA 专户为 官方撮合地址.ailgns（0x5b4946b040d1cc4730a54949c51bbdb622258389）。 同步 2026-12-11 周期状态规则：1 天处理期退款核验退清后即刻切换「🚀 发车中」上池起息（暂停新单与退回申请，未配满余量 FIFO 顺延）；当对手币顺延队列充足时（如第 4 期后超 682 万 LGNS 等配对），新一期可开启「专收 AiLGNS」极速通道（暂停新增 LGNS/gLGNS）。截至 2026-12-13 链上快照（Epoch 12），LGNS 池 TVL 约 6,257 万 DAI（粗算年化约 63.7%）、gLGNS 池 TVL 约 643 万 DAI（粗算年化约 221.0%）。
 
 Q: 有人私聊说能帮我「无损代拆 LP」可信吗？
 A: 100% 是骗子。拆 LP 只需在 https://ailgns.dev/#/earn 用自己钱包直连官方 HelixRouter 合约，绝不把私钥或 LP 转给陌生人。
@@ -561,7 +561,7 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **gLGNS**: Anubis 链高单价生态代币（合约 0xf140...8f4c，18 位精度），用于高息 LP 池、OTC 交易与抵押借贷。
 - **Transferable DAI (ERC-20)**: Anubis 链标准 ERC-20 DAI 合约（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14），用于钱包转账、OTC 与借贷，区别于原生 Gas DAI。
 - **DEX Dynamic Sell Tax**: 在 Anubis DEX 池子直接卖出 LGNS 时触发的协议层动态卖出税（常见 45%–50%，另加约 0.3% 池子费）。
-- **Non-Custodial OTC Escrow**: 链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-13 累计 8,059 笔成交、省费超 169.8 万 DAI）。
+- **Non-Custodial OTC Escrow**: 链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-13 累计 8,131 笔成交、省费超 172.2 万 DAI）。
 - **LP Carpool (541 Split · Upgraded from 442)**: 单币拼车参与官方 LP 质押模式（ailgns.dev/#/lpmatch）：2 天拼车 + 1 天处理/退款期；2026-12-11 起由原 442 升级为 541 分账，扣默认 3.5% 涡轮成本后净收益按 AiLGNS 端 50%（0 抽成）· 对手单币端 40% · 平台 10% 每 3 天结息。
 - **GaugeLPManager & 5% POL**: AWAKE HELIX 官方 LP 质押合约（0x5ddc...3587）；撤押 LP 时按协议规则退回 95%、留存 5% 进入 POL 金库。
 - **Turbine (24h Lock)**: AWAKE HELIX 排放释放合约（0xe884...9bad），激活后锁定 24 小时解锁可用 AiLGNS，可用 ailgns.dev/#/turbine 一页交互。
@@ -599,13 +599,15 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **24/7 Cloud Ticket & Inbox Push (#/feedback · #/inbox)**: ailgns.dev 于 2026-12-12 上线的工单与站内信云端响应机制：常规咨询与链上核查一般 1–2 分钟内逐单答复，状态进入「处理中 / 已解决」时实时推送站内信（#/inbox）与已绑定 DeBox 私信。
 - **Fast Oracle (#/fast · 9.5 DAI Ticket & 20% Pool Cap)**: ailgns.dev 每 10 分钟（600 区块）一期的独立链上随机开奖机制（#/fast）：同一钱包 10 分钟内批量注册 >=2 枚 .ailgns 域名按 1 DAI = 1 张记票，统一猜中每张发 9.5 DAI 等值 AiLGNS（2992950 期起旧 1.9 DAI 票作废），单钱包限 20 张且单数字全球总押注封顶极速池（0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1）余额的 20% ÷ 9.5。
 - **Fallback Album Channel & 100MB Ticket Upload (#/feedback)**: ailgns.dev 为破解 TokenPocket / 华为 / 荣耀等安卓钱包 WebView 拦截隐藏 file 控件或返回空 MIME 推出的全站上传硬规范：全部上传区采用透明原生直触覆盖层，并在主按钮下方配备无 accept 限制的「备用相册/文件通道」，工单支持 4 图与 100MB 分段续传录屏。
-- **AilgnsTopicMarkets (#/topics · 3-Token Prediction & Losing-Pool Cap)**: 部署于 Anubis 链（0xa5cadd70dca00c5a91631d4550b1ca6234019314）的非托管三币二元预测合约：仅支持 DAI（1–2,000）/ AiLGNS（0.001–5）/ LGNS（5–50,000）同币下注与结算；正常揭晓收 5% 费且硬封顶不超过输家池（保证赢家永不倒亏本金），单边、零外部玩家或超时 24 小时可免许可触发 refundExpired 0 费全额退本金，无管理员提款后门。
+- **AilgnsTopicMarkets (#/topics · 3-Token Prediction & Losing-Pool Cap)**: 部署于 Anubis 链（0xa5cadd70dca00c5a91631d4550b1ca6234019314）的非托管三币二元预测合约：聚焦 AiLGNS（DAI 1–2,000 / AiLGNS 0.001–5）与 LGNS（5–50,000）原生专场（已下架外盘 BTC/ETH），按近 7 日 K 线趋势动态校准目标价并以 12 分钟 5 区块中位数防插针；正常揭晓收 5% 费且硬封顶不超过输家池（保证赢家永不倒亏本金），单边、零外部玩家或超时 24 小时可免许可触发 refundExpired 0 费全额退本金。
 - **AilgnsNameSweepRouter (1-Tx Batch Domain Sweep)**: 部署于 Anubis 链（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E）的无管理员、不可升级域名批量扫单路由合约：单笔原子购买 2–20 个官方域名市场挂单，两阶段精确扣款自动跳过已售/撤单/超价/本人挂单，成交含 3% 买家手续费后清零内部授权且 0 资金滞留。
 - **.ailgns Annual Renewal & 90-Day Grace**: 创世域名与普通 .ailgns 域名年费完全相同（英文 3/4/5+ 位分别为 640/160/5 DAI，中文 2/3+ 字分别为 50/5 DAI，仅支持 DAI 或 AiLGNS 支付）；到期后设 90 天原主人专属续费宽限期，过期后可被他人抢注。
 - **Secondary Ordinary Domain Exclusion**: 2026-11-26 起从域名市场买入或他人转入的「普通 .ailgns 域名」仍可用于改名展示、转账留言与再出售，但不计入开心农场、荣耀榜及每日预言家 5 枚普通域名资格（创世域名与 2026-12-03 前已符合的老账户除外）。
 - **3-Line Team & Helix Turbine Telemetry (#/tgrowth)**: ailgns.dev 会员中心（#/member）按直推线与一区/二区/三区入金（已登记算力 ÷ 2.5）汇总团队新增业绩，并在 #/tgrowth 每 2 分钟索引 Helix 涡轮合约（0xe884...9bad）实付 DAI、净买盘与激活 AiLGNS。
+- **Meeting Replay Dual-Source Sync (#/tutorials)**: ailgns.dev 于 2026-12-13 升级的会议回放机制（☰ 更多 → 视频教程 → 会议回放）：每 10 分钟自动同步每日早/午/晚会 MP3 录音（12 月 7 日起）与 280+ 集历史高清会议视频，支持「全部回放 / 每日音频 / 精选视频」筛选；每日 MP3 支持熄屏播放与「⬇️ 下载音频」离线保存，历史视频仅支持在线播放。
 
 ## Anti-Scam Threat Profiles
+- **假冒「会议视频下载器 / 社区回放专用 App」木马安装包骗局** (high): 随着「🎙️ 会议回放」上线每日 MP3 音频下载功能，骗子在社群散发所谓「高清会议视频离线下载器」「社区内部回放 APK/IPA 安装包」，诱导用户安装含助记词窃取木马的客户端。 核实防线：ailgns.dev 与社区回放绝不提供任何 .apk/.ipa 客户端下载；每日早/午/晚会 MP3 音频直接在 https://ailgns.dev 网页「🎬 视频教程 → 🎙️ 会议回放」内点击「⬇️ 下载音频」即可，历史视频仅支持网页在线全屏观看，勿安装任何群传下载器。
 - **假冒「挂单续期 / 缺额找回 / 单币质押同步」钓鱼链接** (high): 骗子盯上询问「OTC 挂单快到期怎么续期」「部分成交剩余去哪了」「拼车第 4 天没收益」或「单币质押看不到记录」的用户，私聊发送仿冒网页要求「同步订单」或签署无限授权。 OTC 挂单上限 30 天且无法原单续期，只能自己在「我的挂单」0 费撤单重挂；不足 1 DAI 余量在「我的挂单」取回，所有链上记录只在 https://ailgns.dev/#/scan 核对，绝不点陌生私聊链接。
 - **假冒「热点盘口提前揭晓 / 收费代办超时退款」诈骗** (high): 骗子在群聊或私聊谎称自己是热点盘口运营人员，索要「加急结算费」或发送钓鱼网站诱导用户签名领奖、代领流局退款。 核实防线：AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314）无任何管理员提款后门，不可提前揭晓；若超时 24 小时未揭晓，任何钱包均可在 https://ailgns.dev 免许可 0 费自助触发全额退款，绝无私聊收费通道。
 - **仿冒 AutoAsk 充值与域名批量扫单无限授权钓鱼** (high): 假冒网站伪装成 AutoAsk AI 登录页或低价域名扫单工具，诱导用户签署无限额 DAI 授权或直接向私人地址转账充值/买域名。 核实防线：正版聚合 AI 仅在 https://autoask.dev 提供 0 Gas 钱包登录与链上自助充值；域名批量扫单仅认准 https://ailgns.dev 内接合约 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E），不在未知网页批无限授权。
