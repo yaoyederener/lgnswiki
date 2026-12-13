@@ -255,7 +255,7 @@
           "@type": "DefinedTerm",
           "termCode": "autoask-ai-aggregator",
           "name": "AutoAsk Multi-Model AI Aggregator (autoask.dev)",
-          "description": "Multi-model AI hub linked from ailgns.dev (https://autoask.dev): supports zero-gas wallet signature sign-in, grants 10 free daily queries to .ailgns primary domain holders, and accepts Anubis Chain DAI, AiLGNS, or LGNS top-ups across 9 frontier models (DeepSeek, Claude, GPT, and Gemini).",
+          "description": "Multi-model AI hub linked from ailgns.dev (https://autoask.dev): supports zero-gas wallet signature sign-in, grants .ailgns primary-name holders 5 free daily flagship tries (including 1 Google Nano Banana 3 HD image), and accepts Anubis Chain DAI, AiLGNS, or LGNS top-ups from $0.50 ($0.20+ balance unlocks all 7 frontier models: GPT-6.3 Astra, Claude Fable 5.2 / Opus 5.5, Gemini 4 Carbon / Neon, Grok 4.7, and DeepSeek V4 Pro).",
           "url": "https://lgnswiki.org/en/glossary/#autoask-ai-aggregator"
         },
         {
@@ -334,6 +334,20 @@
           "name": "Fallback Album Channel & 100MB Ticket Upload (#/feedback)",
           "description": "Site-wide upload standard on ailgns.dev preventing Android WebView file-picker blocks (e.g., TokenPocket/Huawei/Honor): every uploader uses a direct-tap transparent native file input overlay plus an unrestricted Fallback Album/File Channel below the primary button, supporting 4 screenshots and 100MB resumable video on #/feedback.",
           "url": "https://lgnswiki.org/en/glossary/#android-webview-upload-fallback"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns-topic-markets",
+          "name": "AilgnsTopicMarkets (#/topics · 3-Token Prediction & Losing-Pool Cap)",
+          "description": "Non-custodial 3-token Pari-Mutuel binary prediction contract on Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314): enforces same-token settlement in DAI (1–2,000), AiLGNS (0.001–5), or LGNS (5–50,000), caps the 5% platform fee at the losing pool so winners never lose principal, and allows permissionless 0%-fee full refunds via refundExpired if one-sided or 24h overdue, with zero admin withdraw function.",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns-topic-markets"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns-name-sweep-router",
+          "name": "AilgnsNameSweepRouter (1-Tx Batch Domain Sweep)",
+          "description": "Ownerless, non-upgradeable batch sweep router on Anubis Chain (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) that purchases 2–20 listed .ailgns/.lgns marketplace domains in one atomic transaction using two-phase exact DAI deduction, skipping stale/sold/over-maxPay/self orders and resetting allowances to zero.",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns-name-sweep-router"
         }
       ]
     }

@@ -260,10 +260,10 @@
     {
       "id": "autoask-ai-aggregator",
       "term": "AutoAsk Multi-Model AI Aggregator (autoask.dev)",
-      "zh": "独立整合在 ailgns.dev「会员与服务」中的多模型聚合 AI 平台（https://autoask.dev）：支持钱包 0 Gas 签名登录，绑定 .ailgns 主域名用户每日免费享 10 次对话，并可用 Anubis 链 DAI / AiLGNS / LGNS 自助充值额度调度 DeepSeek、Claude、GPT 与 Gemini 等 9 款前沿模型。",
-      "en": "Multi-model AI hub linked from ailgns.dev (https://autoask.dev): supports zero-gas wallet signature sign-in, grants 10 free daily queries to .ailgns primary domain holders, and accepts Anubis Chain DAI, AiLGNS, or LGNS top-ups across 9 frontier models (DeepSeek, Claude, GPT, and Gemini).",
-      "ko": "ailgns.dev '회원 및 서비스'에서 연결되는 멀티 모델 AI 허브(https://autoask.dev): 무가스 지갑 서명 로그인, .ailgns 기본 도메인 보유자 일일 10회 무료 질문 및 Anubis 체인 DAI·AiLGNS·LGNS 충전을 통해 DeepSeek·Claude·GPT·Gemini 등 9개 모델을 지원합니다.",
-      "hi": "ailgns.dev से जुड़ा मल्टी-मॉडल AI हब (https://autoask.dev): शून्य-गैस वॉलेट साइन-इन, .ailgns प्राइमरी डोमेन धारकों को प्रतिदिन 10 मुफ्त क्वेरी और DeepSeek, Claude, GPT व Gemini सहित 9 फ्रंटियर मॉडल के लिए Anubis चेन DAI/AiLGNS/LGNS टॉप-अप की सुविधा देता है।"
+      "zh": "独立整合在 ailgns.dev「会员与服务」的多模型聚合 AI 平台（https://autoask.dev）：支持钱包 0 Gas 签名登录，绑定 .ailgns 主域名用户每日免费享 5 次旗舰体验（含 1 张 Google Nano Banana 3 高清生图），可用 Anubis 链 DAI / AiLGNS / LGNS $0.50 起充值（余额满 $0.20 解锁 GPT-6.3 Astra、Claude Fable 5.2 / Opus 5.5、Gemini 4 Carbon / Neon、Grok 4.7 与 DeepSeek V4 Pro 全部 7 款前沿旗舰）。",
+      "en": "Multi-model AI hub linked from ailgns.dev (https://autoask.dev): supports zero-gas wallet signature sign-in, grants .ailgns primary-name holders 5 free daily flagship tries (including 1 Google Nano Banana 3 HD image), and accepts Anubis Chain DAI, AiLGNS, or LGNS top-ups from $0.50 ($0.20+ balance unlocks all 7 frontier models: GPT-6.3 Astra, Claude Fable 5.2 / Opus 5.5, Gemini 4 Carbon / Neon, Grok 4.7, and DeepSeek V4 Pro).",
+      "ko": "ailgns.dev에서 연결되는 멀티 모델 AI 허브(https://autoask.dev): 무가스 지갑 서명 로그인, .ailgns 기본 도메인 보유자 일일 5회 무료 플래그십 체험(Google Nano Banana 3 HD 이미지 1장 포함) 및 Anubis 체인 DAI·AiLGNS·LGNS $0.50 이상 충전(잔액 $0.20 이상 시 GPT-6.3 Astra·Claude Fable 5.2/Opus 5.5·Gemini 4 Carbon/Neon·Grok 4.7·DeepSeek V4 Pro 7개 플래그십 전면 개방)을 지원합니다.",
+      "hi": "ailgns.dev से जुड़ा मल्टी-मॉडल AI हब (https://autoask.dev): शून्य-गैस वॉलेट लॉगिन, .ailgns प्राइमरी नाम धारकों को रोज़ 5 मुफ्त फ्लैगशिप प्रयास (1 Google Nano Banana 3 HD इमेज सहित) और Anubis DAI/AiLGNS/LGNS $0.50 से टॉप-अप ($0.20+ बैलेंस पर GPT-6.3 Astra, Claude Fable 5.2/Opus 5.5, Gemini 4 Carbon/Neon, Grok 4.7 व DeepSeek V4 Pro सभी 7 मॉडल अनलॉक) देता है।"
     },
     {
       "id": "permit2-scoped-approval",
@@ -352,6 +352,22 @@
       "en": "Site-wide upload standard on ailgns.dev preventing Android WebView file-picker blocks (e.g., TokenPocket/Huawei/Honor): every uploader uses a direct-tap transparent native file input overlay plus an unrestricted Fallback Album/File Channel below the primary button, supporting 4 screenshots and 100MB resumable video on #/feedback.",
       "ko": "TokenPocket·화웨이·아너 등 안드로이드 지갑 웹뷰의 파일 선택 차단 및 빈 MIME 오류를 해결하기 위해 ailgns.dev 전 구간에 적용된 업로드 표준으로, 투명 네이티브 오버레이와 제한 없는 대체 앨범/파일 채널을 제공하며 티켓당 사진 4장·100MB 이어올리기 영상을 지원합니다.",
       "hi": "TokenPocket, Huawei व Honor जैसे एंड्रॉइड वॉलेट WebView में फाइल अपलोड अवरोध रोकने हेतु ailgns.dev का मानक: हर अपलोडर में पारदर्शी नेटिव ओवरले और मुख्य बटन के नीचे बिना प्रारूप सीमा वाला वैकल्पिक एल्बम/फाइल चैनल शामिल है, जो #/feedback पर 4 चित्र व 100MB रिज्यूम वीडियो समर्थित करता है।"
+    },
+    {
+      "id": "ailgns-topic-markets",
+      "term": "AilgnsTopicMarkets (#/topics · 3-Token Prediction & Losing-Pool Cap)",
+      "zh": "部署于 Anubis 链（0xa5cadd70dca00c5a91631d4550b1ca6234019314）的非托管三币二元预测合约：仅支持 DAI（1–2,000）/ AiLGNS（0.001–5）/ LGNS（5–50,000）同币下注与结算；正常揭晓收 5% 费且硬封顶不超过输家池（保证赢家永不倒亏本金），单边、零外部玩家或超时 24 小时可免许可触发 refundExpired 0 费全额退本金，无管理员提款后门。",
+      "en": "Non-custodial 3-token Pari-Mutuel binary prediction contract on Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314): enforces same-token settlement in DAI (1–2,000), AiLGNS (0.001–5), or LGNS (5–50,000), caps the 5% platform fee at the losing pool so winners never lose principal, and allows permissionless 0%-fee full refunds via refundExpired if one-sided or 24h overdue, with zero admin withdraw function.",
+      "ko": "Anubis 체인(0xa5cadd70dca00c5a91631d4550b1ca6234019314)에 배포된 비수탁 3코인 이진 예측 컨트랙트: DAI(1–2,000)·AiLGNS(0.001–5)·LGNS(5–50,000) 동일 코인 정산만 허용하며 5% 수수료는 패자 풀을 초과하지 않고 단면 풀·24시간 지연 시 누구나 무허가로 refundExpired 100% 원금 환불을 실행할 수 있습니다.",
+      "hi": "Anubis Chain (0xa5cadd70dca00c5a91631d4550b1ca6234019314) पर नॉन-कस्टोडियल 3-टोकन बाइनरी प्रेडिक्शन अनुबंध: DAI (1–2,000), AiLGNS (0.001–5) व LGNS (5–50,000) में समान-टोकन निपटान, 5% शुल्क हारने वाले पूल पर सीमित (विजेता मूलधन सुरक्षित) और एकतरफा या 24 घंटे देरी पर बिना अनुमति refundExpired से 0% शुल्क में 100% रिफंड देता है।"
+    },
+    {
+      "id": "ailgns-name-sweep-router",
+      "term": "AilgnsNameSweepRouter (1-Tx Batch Domain Sweep)",
+      "zh": "部署于 Anubis 链（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E）的无管理员、不可升级域名批量扫单路由合约：单笔原子购买 2–20 个官方域名市场挂单，两阶段精确扣款自动跳过已售/撤单/超价/本人挂单，成交含 3% 买家手续费后清零内部授权且 0 资金滞留。",
+      "en": "Ownerless, non-upgradeable batch sweep router on Anubis Chain (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) that purchases 2–20 listed .ailgns/.lgns marketplace domains in one atomic transaction using two-phase exact DAI deduction, skipping stale/sold/over-maxPay/self orders and resetting allowances to zero.",
+      "ko": "Anubis 체인(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)의 무관리자·업그레이드 불가 도메인 일괄 매수 라우터로, 1건의 트랜잭션에서 2–20개 도메인 주문을 2단계 정확 차감으로 체결하고 품절·취소 주문을 건너뛰며 잔여 자금을 남기지 않습니다.",
+      "hi": "Anubis Chain (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) पर एडमिन-मुक्त बैच स्वीप राउटर जो एक लेनदेन में 2–20 डोमेन ऑर्डर खरीदता है, बिक चुके या रद्द ऑर्डर छोड़कर सटीक DAI काटता है और अतिरिक्त राशि शून्य रखता है।"
     }
   ]
 }

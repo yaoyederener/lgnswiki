@@ -2,6 +2,54 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-topic-market-resolve-and-refund-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「热点盘口提前揭晓 / 收费代办超时退款」诈骗",
+        "骗子在群聊或私聊谎称自己是热点盘口运营人员，索要「加急结算费」或发送钓鱼网站诱导用户签名领奖、代领流局退款。",
+        "核实防线：AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314）无任何管理员提款后门，不可提前揭晓；若超时 24 小时未揭晓，任何钱包均可在 https://ailgns.dev 免许可 0 费自助触发全额退款，绝无私聊收费通道。"
+      ],
+      "en": [
+        "Fake 'Hot Topic Market Early Settlement / Paid Refund' DM Scam",
+        "Scammers impersonate market operators in DMs to sell early resolution or demand fees to release refunds from cancelled or overdue Hot Topic Market pools.",
+        "Verified defense: AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) has zero admin withdraw functions and blocks early settlement; if 24h overdue, anyone can trigger 0%-fee full refunds permissionlessly on https://ailgns.dev with zero DM intermediaries."
+      ],
+      "ko": [
+        "가짜 '핫 토픽 마켓 조기 정산 / 유료 환불 대행' DM 사기",
+        "사기꾼이 운영자를 사칭해 조기 정산 수수료를 요구하거나 피싱 사이트 서명을 유도해 미정산 풀 환불을 도와주겠다고 속입니다.",
+        "검증된 대응: AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314)는 관리자 출금 기능이 없으며 24시간 지연 시 누구나 https://ailgns.dev 에서 수수료 0%로 무허가 원금 환불을 실행할 수 있습니다."
+      ],
+      "hi": [
+        "नकली 'हॉट टॉपिक मार्केट अर्ली सेटलमेंट / पेड रिफंड' DM धोखाधड़ी",
+        "ठग निजी संदेश में ऑपरेटर बनकर जल्दी निपटान या रद्द पूल का रिफंड दिलाने के लिए शुल्क मांगते हैं या फ़िशिंग लिंक पर साइन करवाते हैं।",
+        "सत्यापित बचाव: AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) में कोई एडमिन निकासी नहीं है और 24 घंटे देरी पर कोई भी https://ailgns.dev पर 0% शुल्क में स्वतः रिफंड चालू कर सकता है।"
+      ]
+    },
+    {
+      "id": "fake-autoask-api-and-domain-sweep-phishing",
+      "severity": "high",
+      "zh": [
+        "仿冒 AutoAsk 充值与域名批量扫单无限授权钓鱼",
+        "假冒网站伪装成 AutoAsk AI 登录页或低价域名扫单工具，诱导用户签署无限额 DAI 授权或直接向私人地址转账充值/买域名。",
+        "核实防线：正版聚合 AI 仅在 https://autoask.dev 提供 0 Gas 钱包登录与链上自助充值；域名批量扫单仅认准 https://ailgns.dev 内接合约 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E），不在未知网页批无限授权。"
+      ],
+      "en": [
+        "Fake AutoAsk Top-Up & Unlimited-Approval Domain Sweep Phishing",
+        "Lookalike sites mimic AutoAsk AI login portals or discounted batch domain sweepers to trick users into signing unlimited DAI approvals or sending direct transfers to scammer EOAs.",
+        "Verified defense: AutoAsk only operates at https://autoask.dev with zero-gas signature login, and official batch domain sweeps execute solely through AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) inside https://ailgns.dev."
+      ],
+      "ko": [
+        "가짜 AutoAsk 충전 및 도메인 일괄 스윕 무한 승인 피싱",
+        "사기 사이트가 AutoAsk AI 로그인이나 저가 도메인 일괄 매수 도구를 사칭해 무제한 DAI 승인 서명이나 개인 주소 송금을 유도합니다.",
+        "검증된 대응: 정식 AutoAsk는 https://autoask.dev 에서만 무가스 서명 로그인을 지원하며, 도메인 일괄 스윕은 https://ailgns.dev 내 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) 컨트랙트만 사용합니다."
+      ],
+      "hi": [
+        "नकली AutoAsk टॉप-अप और असीमित-अप्रूवल डोमेन स्वीप फ़िशिंग",
+        "नकली वेबसाइटें AutoAsk AI लॉगिन या सस्ते बैच डोमेन टूल का रूप धरकर असीमित DAI अप्रूवल साइन करवाती हैं या निजी पतों पर फंड मंगाती हैं।",
+        "सत्यापित बचाव: असली AutoAsk केवल https://autoask.dev पर बिना-गैस लॉगिन देता है और बैच डोमेन स्वीप केवल https://ailgns.dev के भीतर AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) से होता है।"
+      ]
+    },
+    {
       "id": "fake-fast-oracle-and-airdrop-bot-scam",
       "severity": "high",
       "zh": [
