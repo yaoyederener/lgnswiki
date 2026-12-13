@@ -396,7 +396,7 @@
     {
       "slug": "ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics",
       "section": "basics",
-      "updated": "2026-12-12",
+      "updated": "2026-12-13",
       "infobox": [
         [
           "Junior VIP Threshold",
@@ -441,7 +441,7 @@
           "sections": [
             [
               "一、50 DAI 会员门槛、三级 VIP 权益与链上业绩查询（#/member）",
-              "很多用户在小额成交后看到「单笔成交不足 50 DAI，不送会员」提示，这是社区 OTC 合约对成交奖励设定的防刷单门槛：① 等级与门槛：初级 VIP 可直接以 20 美元等值开通（支持 Anubis LGNS 按市价 50% 折算、AiLGNS、Polygon LGNS 或 DAI），或在本站 OTC / 卡牌市场单笔成交满 50 DAI 免费自动获赠；累计成交满 1 万 DAI（或 1,000 美元直开 / 补 980 美元）升级终生高级 VIP；累计满 100 万 DAI 晋升至尊 VIP 并永久留名名人堂。单笔低于 50 DAI 不赠送初级 VIP，也不计入荣耀榜累计排名，但不影响正常交易；② 核心权益与查业绩：连接钱包或输入任意地址进入 https://ailgns.dev/#/member 即可查看「团队与等级」「团队新增业绩（今日/昨日/近 7 天，同时统计 500 LGNS 算力销毁与质押合约市价销毁）」「新生态涡轮业绩（直连官方 Helix 涡轮合约 0xe884...9bad 的链上实付/净买盘 DAI 与激活 AiLGNS，每 2 分钟增量同步）」以及「6 方案 1,825 天算力收益计算器」。高级 VIP 额外解锁「谁在入金 / 谁在激活涡轮」伞下地址雷达与一键导出 CSV 报表；VIP 权限支持在会员页免费签名一次性转赠给新钱包。"
+              "很多用户在小额成交后看到「单笔成交不足 50 DAI，不送会员」提示，这是社区 OTC 合约对成交奖励设定的防刷单门槛：① 等级与门槛：初级 VIP 可直接以 20 美元等值开通（支持 Anubis LGNS 按市价 50% 折算、AiLGNS、Polygon LGNS 或 DAI），或在本站 OTC / 卡牌市场单笔成交满 50 DAI 免费自动获赠；累计成交满 1 万 DAI（或 1,000 美元直开 / 补 980 美元）升级终生高级 VIP；累计满 100 万 DAI 晋升至尊 VIP 并永久留名名人堂（2026-12-13 上线的域名单笔批量扫单合约 AilgnsNameSweepRouter 成交同样计入 OTC 累计成交额与 VIP 门槛）。单笔低于 50 DAI 不赠送初级 VIP，也不计入荣耀榜累计排名，但不影响正常交易；② 核心权益与查业绩：连接钱包或输入任意地址进入 https://ailgns.dev/#/member 即可查看「团队与等级」「团队新增业绩（今日/昨日/近 7 天，同时统计 500 LGNS 算力销毁与质押合约市价销毁）」「新生态涡轮业绩（直连官方 Helix 涡轮合约 0xe884...9bad 的链上实付/净买盘 DAI 与激活 AiLGNS，每 2 分钟增量同步）」以及「6 方案 1,825 天算力收益计算器」。高级 VIP 额外解锁「谁在入金 / 谁在激活涡轮」伞下地址雷达与一键导出 CSV 报表；VIP 权限支持在会员页免费签名一次性转赠给新钱包。"
             ],
             [
               "二、开心农场（#/farm）种菜金币的实际用途与不可提现边界",
@@ -485,7 +485,7 @@
           "sections": [
             [
               "1. The 50 DAI VIP Threshold, Three Tiers & On-Chain Performance Tracking (#/member)",
-              "Orders below 50 DAI trigger the notice that single fills under 50 DAI do not award membership, serving as an anti-spam floor for bonus rewards: (1) Tier Structure: Junior VIP (20 USD equivalent direct, or free upon a single >=50 DAI OTC/NFT card trade), Senior VIP (1,000 USD equivalent / +980 USD upgrade, or 10,000 DAI cumulative OTC volume), and Supreme VIP (1,000,000 DAI cumulative volume + Hall of Fame). Sub-50 DAI trades still execute normally on-chain without VIP credit; (2) Analytics Access: Under https://ailgns.dev/#/member , members inspect Team & Tiers, Team New Performance (today/yesterday/7-day deposits plus both 500-LGNS burn slots and market-price staking burns), Helix Turbine Activation Performance (0xe884...9bad, synced ~every 2 minutes), and the 1,825-day 6-strategy calculator. Senior VIP unlocks 'Who Is Activating Turbine' address radar and CSV exports, plus a one-time free signature transfer to a new wallet."
+              "Seeing 'Single fill under 50 DAI does not award VIP' reflects an anti-wash-trade threshold: Junior VIP unlocks either via a 20 USD equivalent payment (supporting Anubis LGNS at 50% market value, AiLGNS, Polygon LGNS, or DAI) or automatically for free upon a single >=50 DAI OTC/AWAKE Card fill. Cumulative OTC volume of 10,000 DAI (or 1,000 USD direct / 980 USD upgrade) grants Senior VIP, and 1,000,000 DAI grants Supreme VIP with permanent Hall of Fame status (since 2026-12-13, batch domain sweeps via AilgnsNameSweepRouter also count toward cumulative OTC volume and VIP thresholds). Fills under 50 DAI still execute normally but do not grant Junior VIP or Honor Rank points. Inside https://ailgns.dev/#/member , members track team structure, daily/7-day deposits and burns (both 500-LGNS hashrate burns and market-price staking burns), real-time Helix Turbine activations (0xe884...9bad, synced every 2 minutes), and the 6-strategy 1,825-day mining calculator; Senior VIPs unlock address-level radars and CSV export, and VIP status can be transferred once via a free signature."
             ],
             [
               "2. Happy Farm Gold Coins (#/farm): Utility & Strict Non-Withdrawal Boundary",
@@ -529,7 +529,7 @@
           "sections": [
             [
               "1. 단건 50 DAI VIP 기준, 3단계 등급 및 온체인 실적 조회(#/member)",
-              "OTC 거래 시 '단건 체결 50 DAI 미만은 회원 미제공' 문구는 어뷰징 방지를 위한 기준입니다: ① 등급 기준: 초급 VIP는 20달러 상당 직접 결제 또는 OTC/카드 단건 50 DAI 이상 체결 시 무료 부여되며, 고급 VIP는 누적 10,000 DAI(또는 1,000달러), 최고 VIP는 누적 1,000,000 DAI 및 명예의 전당 등재가 주어집니다. 50 DAI 미만 주문도 정상 거래되지만 VIP와 명예 랭킹에는 합산되지 않습니다; ② 실적 조회 기능: https://ailgns.dev/#/member 에서 팀 등급, 신규 입금·소각 실적(오늘/어제/7일), 공식 Helix 터빈(0xe884...9bad) 활성화 주소별 내역 및 1,825일 수익 계산기를 확인할 수 있으며 고급 VIP는 CSV 내보내기와 주소 레이더를 제공합니다."
+              "50 DAI 미만 체결 시 '초급 VIP 미지급' 안내는 어뷰징 방지 기준 때문입니다. 초급 VIP는 20달러 상당 직접 결제 또는 OTC·AWAKE 카드 단건 50 DAI 이상 체결 시 무료 자동 부여되며, 누적 1만 DAI(또는 1,000달러)는 고급 VIP, 누적 100만 DAI는 지존 VIP 및 명예의 전당 영구 등재가 적용됩니다(2026-12-13 도입된 AilgnsNameSweepRouter 일괄 도메인 스윕 체결액도 OTC 누적 실적·VIP 기준에 합산). 50 DAI 미만 거래도 정상 체결되지만 초급 VIP와 명예 랭킹에는 산입되지 않습니다. https://ailgns.dev/#/member 에서는 팀 실적, 일일·7일 소각 내역, Helix 터빈(0xe884...9bad) 주소별 활성화 상세 및 6종 1,825일 계산기를 조회할 수 있으며 고급 VIP는 CSV 내보내기와 1회 무료 서명 이전을 지원합니다."
             ],
             [
               "2. 해피 팜(#/farm) 게임 골드 용도 및 환전 불가 원칙",
@@ -573,7 +573,7 @@
           "sections": [
             [
               "1. 50 DAI VIP सीमा, तीन VIP स्तर और ऑन-चेन परफॉर्मेंस ट्रैकिंग (#/member)",
-              "50 DAI से कम के OTC ट्रेड पर VIP न मिलने का संदेश एंटी-स्पैम सीमा के कारण आता है: जूनियर VIP 20 USD समतुल्य भुगतान या >=50 DAI के एकल OTC/कार्ड ट्रेड से मिलता है; सीनियर VIP 10,000 DAI कुल वॉल्यूम (या 1,000 USD) पर और सुप्रीम VIP 1,000,000 DAI पर मिलता है। https://ailgns.dev/#/member पर VIP सदस्य टीम परफॉर्मेंस, बर्निंग व डिपॉजिट आंकड़े, Helix टर्बाइन (0xe884...9bad) एड्रेस-वार सक्रियण और 1,825-दिन का कैलकुलेटर देख सकते हैं; सीनियर VIP को CSV एक्सपोर्ट और टर्बाइन एड्रेस रडार मिलता है।"
+              "50 DAI से कम के OTC ट्रेड पर VIP न मिलने का संदेश एंटी-स्पैम सीमा के कारण आता है: जूनियर VIP 20 USD समतुल्य भुगतान या >=50 DAI के एकल OTC/कार्ड ट्रेड से मिलता है; सीनियर VIP 10,000 DAI कुल वॉल्यूम (या 1,000 USD) पर और सुप्रीम VIP 1,000,000 DAI पर मिलता है (2026-12-13 के AilgnsNameSweepRouter बैच डोमेन स्वीप ट्रेड भी कुल OTC वॉल्यूम व VIP सीमा में गिने जाते हैं)। https://ailgns.dev/#/member पर VIP सदस्य टीम परफॉर्मेंस, बर्निंग व डिपॉजिट आंकड़े, Helix टर्बाइन (0xe884...9bad) एड्रेस-वार सक्रियण और 1,825-दिन का कैलकुलेटर देख सकते हैं; सीनियर VIP को CSV एक्सपोर्ट और टर्बाइन एड्रेस रडार मिलता है।"
             ],
             [
               "2. हैप्पी फार्म गोल्ड कॉइन (#/farm): उपयोग और निकासी पर पूर्ण प्रतिबंध",
@@ -673,7 +673,7 @@
             ],
             [
               "四、6 方案算力与 LP 收益计算器、AutoAsk（autoask.dev）及三站边界",
-              "规划中长期持仓时，可使用会员区「算力挖矿收益计算器」（https://ailgns.dev/#/member ）对比左螺旋（递减式算力释放）、右螺旋 LP（1:1 配对固定日产出、本金不衰减）及跨产品复投共 6 套方案，支持自定义涡轮手续费、1,825 天逐日明细及 VIP（含 OTC 单笔满 50 DAI 赠送的初级 VIP）一键导出 CSV；绑定 .ailgns 主域名还可在聚合 AI 平台 https://autoask.dev 每天免费享 10 次前沿模型对话。请注意三站各自独立定位：https://lgnswiki.org/ 为独立开放百科与防骗文档站，https://anubispulse.com/ 为独立实时链上数据与测算工具站，https://ailgns.dev/ 为独立社区执行工具站（awakehelix.io 与 origindefi.io 为第三方协议），所有测算仅作数学推演参考，不构成任何收益承诺。"
+              "规划中长期持仓时，可使用会员区「算力挖矿收益计算器」（https://ailgns.dev/#/member ）对比左螺旋（递减式算力释放）、右螺旋 LP（1:1 配对固定日产出、本金不衰减）及跨产品复投共 6 套方案，支持自定义涡轮手续费、1,825 天逐日明细及 VIP（含 OTC 单笔满 50 DAI 赠送的初级 VIP）一键导出 CSV；绑定 .ailgns 主域名还可在聚合 AI 平台 https://autoask.dev 每天免费享 5 次前沿旗舰体验（含 1 张 Google Nano Banana 3 高清生图）。请注意三站各自独立定位：https://lgnswiki.org/ 为独立开放百科与防骗文档站，https://anubispulse.com/ 为独立实时链上数据与测算工具站，https://ailgns.dev/ 为独立社区执行工具站（awakehelix.io 与 origindefi.io 为第三方协议），所有测算仅作数学推演参考，不构成任何收益承诺。"
             ]
           ],
           "faq": [
@@ -709,7 +709,7 @@
             ],
             [
               "4. 6-Strategy Mining Calculator, AutoAsk (autoask.dev) & Independent Site Boundaries",
-              "Under https://ailgns.dev/#/member , the 6-Strategy Yield Calculator simulates Left-Spiral (declining hashrate) vs. Right-Spiral LP (1:1 paired fixed daily output) and cross-product compounding up to 1,825 days with VIP CSV export (primary VIP is also granted free upon a single >=50 DAI OTC trade). Primary .ailgns domain holders also receive 10 free daily queries on the companion AI hub https://autoask.dev . Keep ecosystem roles distinct: https://lgnswiki.org/ is an independent open encyclopedia and anti-scam reference, https://anubispulse.com/ provides independent live telemetry and calculators, and https://ailgns.dev/ is the independent community execution hub (origindefi.io and awakehelix.io are third-party protocols). All calculator outputs are mathematical simulations, not yield promises."
+              "Under https://ailgns.dev/#/member , the 6-Strategy Yield Calculator simulates Left-Spiral (declining hashrate) vs. Right-Spiral LP (1:1 paired fixed daily output) and cross-product compounding up to 1,825 days with VIP CSV export (primary VIP is also granted free upon a single >=50 DAI OTC trade). Primary .ailgns domain holders also receive 5 free daily flagship tries (including 1 Google Nano Banana 3 HD image) on the companion AI hub https://autoask.dev . Keep ecosystem roles distinct: https://lgnswiki.org/ is an independent open encyclopedia and anti-scam reference, https://anubispulse.com/ provides independent live telemetry and calculators, and https://ailgns.dev/ is the independent community execution hub (origindefi.io and awakehelix.io are third-party protocols). All calculator outputs are mathematical simulations, not yield promises."
             ]
           ],
           "faq": [
@@ -745,7 +745,7 @@
             ],
             [
               "4. 6종 수익 계산기, AutoAsk(autoask.dev) 및 독립 사이트 역할 구분",
-              "https://ailgns.dev/#/member 의 6종 채굴 수익 계산기는 좌측 나선(체감형 해시레이트)·우측 나선 LP(1:1 고정 일일 산출)·교차 재투자를 1,825일까지 비교하고 VIP(OTC 50 DAI 이상 1건 거래 시 초급 VIP 무료 부여)용 CSV 내보내기를 지원합니다. 또한 .ailgns 기본 도메인 보유자는 https://autoask.dev 에서 매일 10회 무료 AI 대화를 이용할 수 있습니다. 역할 구분: https://lgnswiki.org/ 는 독립 백과사전·보안 가이드, https://anubispulse.com/ 은 독립 온체인 데이터·계산기, https://ailgns.dev/ 는 독립 커뮤니티 실행 허브이며(origindefi.io·awakehelix.io는 제3자 프로토콜), 모든 계산기 수치는 수학적 참고용입니다."
+              "https://ailgns.dev/#/member 의 6종 채굴 수익 계산기는 좌측 나선(체감형 해시레이트)·우측 나선 LP(1:1 고정 일일 산출)·교차 재투자를 1,825일까지 비교하고 VIP(OTC 50 DAI 이상 1건 거래 시 초급 VIP 무료 부여)용 CSV 내보내기를 지원합니다. 또한 .ailgns 기본 도메인 보유자는 https://autoask.dev 에서 매일 5회 무료 플래그십 AI 체험(Google Nano Banana 3 HD 이미지 1장 포함)을 이용할 수 있습니다. 역할 구분: https://lgnswiki.org/ 는 독립 백과사전·보안 가이드, https://anubispulse.com/ 은 독립 온체인 데이터·계산기, https://ailgns.dev/ 는 독립 커뮤니티 실행 허브이며(origindefi.io·awakehelix.io는 제3자 프로토콜), 모든 계산기 수치는 수학적 참고용입니다."
             ]
           ],
           "faq": [
@@ -781,7 +781,7 @@
             ],
             [
               "4. 6-रणनीति यील्ड कैलकुलेटर, AutoAsk (autoask.dev) और स्वतंत्र साइट भूमिकाएं",
-              "https://ailgns.dev/#/member पर मौजूद 6-रणनीति कैलकुलेटर लेफ्ट-स्पाइरल बनाम राइट-स्पाइरल LP और क्रॉस-कम्पाउंडिंग की 1,825 दिनों तक तुलना करता है (VIP को CSV एक्सपोर्ट मिलता है; एक >=50 DAI OTC ट्रेड से शुरुआती VIP मुफ्त मिलता है)। प्राइमरी .ailgns डोमेन धारकों को https://autoask.dev पर प्रतिदिन 10 मुफ्त AI प्रश्न भी मिलते हैं। भूमिकाएं स्पष्ट रखें: https://lgnswiki.org/ स्वतंत्र विश्वकोश व सुरक्षा मैनुअल है, https://anubispulse.com/ स्वतंत्र लाइव डेटा व कैलकुलेटर साइट है, और https://ailgns.dev/ स्वतंत्र कम्युनिटी टूल हब है (origindefi.io और awakehelix.io थर्ड-पार्टी प्रोटोकॉल हैं)।"
+              "https://ailgns.dev/#/member पर मौजूद 6-रणनीति कैलकुलेटर लेफ्ट-स्पाइरल बनाम राइट-स्पाइरल LP और क्रॉस-कम्पाउंडिंग की 1,825 दिनों तक तुलना करता है (VIP को CSV एक्सपोर्ट मिलता है; एक >=50 DAI OTC ट्रेड से शुरुआती VIP मुफ्त मिलता है)। प्राइमरी .ailgns डोमेन धारकों को https://autoask.dev पर प्रतिदिन 5 मुफ्त फ्लैगशिप प्रयास (1 Google Nano Banana 3 HD इमेज सहित) भी मिलते हैं। भूमिकाएं स्पष्ट रखें: https://lgnswiki.org/ स्वतंत्र विश्वकोश व सुरक्षा मैनुअल है, https://anubispulse.com/ स्वतंत्र लाइव डेटा व कैलकुलेटर साइट है, और https://ailgns.dev/ स्वतंत्र कम्युनिटी टूल हब है (origindefi.io और awakehelix.io थर्ड-पार्टी प्रोटोकॉल हैं)।"
             ]
           ],
           "faq": [
@@ -992,11 +992,15 @@
     {
       "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
       "section": "basics",
-      "updated": "2026-12-11",
+      "updated": "2026-12-13",
       "infobox": [
         [
           "Domain Registry",
           "0xbc408e9d7350967e7247c917a086cb4ece0ed988 (.ailgns)"
+        ],
+        [
+          "Batch Sweep Router",
+          "AilgnsNameSweepRouter (0xdCF742...D03A8E · 2–20/Tx)"
         ],
         [
           "Genesis Cap",
@@ -1009,10 +1013,6 @@
         [
           "AWAKE NFT Market",
           "OTC Card Market (#/otc) · Read-Only IDs at #/scan"
-        ],
-        [
-          "Hashrate vs Burn",
-          "00:00/12:00 1M DAI vs 11:59 400×500 LGNS Slots"
         ],
         [
           "Wallet Safety",
@@ -1037,7 +1037,7 @@
           "sections": [
             [
               "一、自己 5 DAI 能注册普通域名，为什么有人在市场买别人的 .ailgns 域名？",
-              "两类域名的核心差异在于限量属性、稀有度与活动资格（注：任何域名均不承诺升值或收益）：① 创世域名（Genesis）限量发行全站前 1 万枚并已于 2026-11-21 全部铸造完毕，目前只能通过 https://ailgns.dev/#/names 域名市场向持有人购买（买家付 3% 手续费）；创世域名拥有创世签到分红资格、每日预言家永久预测资格，且每日预言家或周榜 > 50 DAI 领奖按规则需销毁 1 枚创世域名，普通新注册域名无此属性；② 名字稀有度（四档：传承一亿年 / 绝世罕见 / 稀有 / 珍藏）：1 字或全同数字等短靓号已被抢注，只能通过二级市场流通获取，且主名字档位决定每日预言家每轮可填价格数（1–5 个）；③ 安全提示：2026-11-22 起因钓鱼事件被盗的创世域名已被列入黑名单，在本站不可挂单、不计分红及预言家资格，切勿私下场外购买来源不明的域名。"
+              "两类域名的核心差异在于限量属性、稀有度与活动资格（注：任何域名均不承诺升值或收益）：① 创世域名（Genesis）限量发行全站前 1 万枚并已于 2026-11-21 全部铸造完毕，目前只能通过 https://ailgns.dev/#/names 域名市场向持有人购买（买家付 3% 手续费）；自 2026-12-13 起，市场「🧹 一键扫单」已升级为无管理员路由合约 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E），支持单笔交易原子扫入 2–20 个挂单并自动跳过已售或撤单挂单、精确扣款且同步计入 OTC 成交额与 VIP 门槛；创世域名拥有创世签到分红资格、每日预言家永久预测资格，且每日预言家或周榜 > 50 DAI 领奖按规则需销毁 1 枚创世域名，普通新注册域名无此属性；② 名字稀有度（四档：传承一亿年 / 绝世罕见 / 稀有 / 珍藏）：1 字或全同数字等短靓号已被抢注，只能通过二级市场流通获取，且主名字档位决定每日预言家每轮可填价格数（1–5 个）；③ 安全提示：2026-11-22 起因钓鱼事件被盗的创世域名已被列入黑名单，在本站不可挂单、不计分红及预言家资格，切勿私下场外购买来源不明的域名。"
             ],
             [
               "二、AWAKE NFT 卡牌如何挂卖、求购，以及为何钱包里不显示？",
@@ -1081,7 +1081,7 @@
           "sections": [
             [
               "1. Why Buy a Secondary .ailgns Domain When Standard Names Cost 5 DAI/Year?",
-              "Three structural distinctions separate secondary listings from fresh 5 DAI/yr registrations (with no price-appreciation guarantees): (1) Genesis Scarcity & Utility: Only 10,000 numbered Genesis domains exist (sold out 2026-11-21) and are now obtainable only on https://ailgns.dev/#/names (3% buyer fee); Genesis names grant Genesis dividend eligibility, permanent Daily Oracle access, and satisfy the Genesis burn requirement for Daily Oracle or >50 DAI Weekly awards; (2) Rarity Tiers: 1–3 character and repeating-digit names sit in the top rarity tiers (governing 1–5 Oracle entries per round); (3) Anti-Stolen Caution: Domains flagged from the 2026-11-22 phishing theft are blacklisted from listing, dividends, and Oracle claims—avoid private off-market transfers."
+              "Three structural distinctions separate secondary listings from fresh 5 DAI/yr registrations (with no price-appreciation guarantees): (1) Genesis Scarcity & 1-Tx Batch Sweep: Only 10,000 numbered Genesis domains exist (sold out 2026-11-21) and are now obtainable only on https://ailgns.dev/#/names (3% buyer fee). Since 2026-12-13, the market's batch sweep uses the ownerless AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) to buy 2–20 domains in 1 atomic transaction, skipping sold/cancelled listings and counting fills toward OTC volume and VIP tiers; Genesis names grant Genesis dividend eligibility, permanent Daily Oracle access, and satisfy the Genesis burn requirement for Daily Oracle or >50 DAI Weekly awards; (2) Rarity Tiers: 1–3 character and repeating-digit names sit in the top rarity tiers (governing 1–5 Oracle entries per round); (3) Anti-Stolen Caution: Domains flagged from the 2026-11-22 phishing theft are blacklisted from listing, dividends, and Oracle claims—avoid private off-market transfers."
             ],
             [
               "2. How AWAKE NFT Cards Trade & Why Wallets Hide Them",
@@ -1125,7 +1125,7 @@
           "sections": [
             [
               "1. 연 5 DAI 직접 등록 대신 2차 시장에서 .ailgns 도메인을 사는 이유",
-              "가격 상승 보장은 없으나 구조적 차이가 분명합니다. (1) 제네시스 한정판: 선착순 1만 개는 2026-11-21 모두 소진되어 https://ailgns.dev/#/names 마켓에서만 구매할 수 있으며(매수자 3% 수수료), 제네시스 출석 배당과 매일 예언가 영구 참여 및 50 DAI 초과 보상 수령 시 요구되는 소각에 필수입니다. (2) 희귀도 등급: 1~3자리 등 희귀 명칭은 2차 거래로만 구할 수 있으며 예언가 회차당 예측 슬롯(1~5회)에 영향을 줍니다. (3) 도난 주의: 2026-11-22 피싱 도난 명단은 거래와 배당이 차단되므로 장외 개인 거래를 피하세요."
+              "가격 상승 보장은 없으나 구조적 차이가 분명합니다. (1) 제네시스 한정판 및 1건 일괄 스윕: 선착순 1만 개는 2026-11-21 모두 소진되어 https://ailgns.dev/#/names 마켓에서만 구매할 수 있으며(매수자 3% 수수료), 2026-12-13부터는 무관리자 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)로 1회 트랜잭션에 2~20개 도메인을 자동 필터링 일괄 매수(OTC 실적·VIP 반영)할 수 있습니다. 제네시스 도메인은 출석 배당·예언가 영구 참여 및 50 DAI 초과 보상 수령 소각에 필수입니다. (2) 희귀도 등급: 1~3자리 등 희귀 명칭은 2차 거래로만 구할 수 있으며 예언가 회차당 예측 슬롯(1~5회)에 영향을 줍니다. (3) 도난 주의: 2026-11-22 피싱 도난 명단은 거래와 배당이 차단되므로 장외 개인 거래를 피하세요."
             ],
             [
               "2. AWAKE NFT 카드 매도 방법과 지갑 미표시 안내",
@@ -1169,7 +1169,7 @@
           "sections": [
             [
               "1. 5 DAI में नया डोमेन मिलने पर भी लोग सेकेंडरी .ailgns डोमेन क्यों खरीदते हैं?",
-              "तीन प्रमुख कारण (बिना किसी मूल्य-वृद्धि गारंटी के): (1) जेनेसिस दुर्लभता: 10,000 क्रमांकित जेनेसिस डोमेन 2026-11-21 को बिक चुके हैं और अब केवल https://ailgns.dev/#/names मार्केटप्लेस (3% खरीदार शुल्क) से मिल सकते हैं—ये जेनेसिस लाभांश, स्थायी डेली ओरेकल और >50 DAI इनाम के लिए आवश्यक बर्न पात्रता देते हैं; (2) दुर्लभ छोटे नाम: 1–3 अक्षर के नाम सेकेंडरी मार्केट में ही उपलब्ध हैं; (3) सुरक्षा: 2026-11-22 चोरी से जुड़े ब्लैकलिस्टेड डोमेन साइट पर प्रतिबंधित हैं, इसलिए निजी ऑफ-मार्केट ट्रांसफर से बचें।"
+              "तीन प्रमुख कारण (बिना किसी मूल्य-वृद्धि गारंटी के): (1) जेनेसिस दुर्लभता और 1-Tx बैच स्वीप: 10,000 क्रमांकित जेनेसिस डोमेन 2026-11-21 को बिक चुके हैं और अब केवल https://ailgns.dev/#/names मार्केटप्लेस (3% खरीदार शुल्क) से मिल सकते हैं; 2026-12-13 से एडमिन-रहित AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) एक लेनदेन में 2–20 डोमेन सटीक कटौती के साथ खरीदता है (OTC वॉल्यूम व VIP में गिने जाते हैं)। ये जेनेसिस लाभांश, स्थायी डेली ओरेकल और >50 DAI इनाम के बर्न पात्रता देते हैं; (2) दुर्लभ छोटे नाम: 1–3 अक्षर के नाम सेकेंडरी मार्केट में ही उपलब्ध हैं; (3) सुरक्षा: 2026-11-22 चोरी से जुड़े ब्लैकलिस्टेड डोमेन साइट पर प्रतिबंधित हैं, इसलिए निजी ऑफ-मार्केट ट्रांसफर से बचें।"
             ],
             [
               "2. AWAKE NFT कार्ड कैसे बेचें और वॉलेट में क्यों नहीं दिखते?",
@@ -1626,7 +1626,7 @@
     {
       "slug": "ailgns-genesis-domain-and-oracle-burn-rules",
       "section": "basics",
-      "updated": "2026-12-12",
+      "updated": "2026-12-13",
       "infobox": [
         [
           "Genesis Cap",
@@ -1679,7 +1679,7 @@
             ],
             [
               "三、每日预言家燃烧域名领奖规则（每日前三 20 DAI vs 神算子大奖）",
-              "每日预言家（https://ailgns.dev/#/oracle）领奖实行两步核验 + 链上销毁：① 任何奖项（含每日前三 20 DAI）均须保持中奖钱包已设置主域名（.ailgns 主域名），并在中奖后 3 天内完成销毁：每日前三（20 DAI）须销毁 1 枚创世域名（自己持有或去市场新买 1 枚均可）；神算子大奖则须销毁价值 >= 奖金 30% 的 .ailgns 名字（按 5 DAI/个向上取整，且自 2026-12-02 期起仅认该期开奖后中奖钱包新注册的名字，旧名与转入名不算）。② 销毁本质是将域名 NFT 转入黑洞地址 0x000…dEaD，永久作废不可恢复；但已烧完只需按领奖卡加入 DeBox「Ailgns OTC2群」填写本人与邀请人昵称提交（<=20 DAI 自动秒过，大额自动风控或人工复核），无需为了领这一次奖再重注册域名。仅当你名下已无主域名或想继续保底参与后续轮次时，才需另设主名字或补充域名。 自 2026-12-11 起，每日预言家（#/oracle）、签到分红（#/bonus）、周榜奖金（#/weekly）与免费空投（#/airdrop）已统一收编至「☰ 更多 → 发奖活动」分组，方便一键核对规则与领奖。 页面端提交按钮（「提交资料 · 20 DAI 及以下秒通过」）已于 2026-12-11 适配窄屏手机自动换行显示，避免移动钱包内误判点击位置。"
+              "每日预言家（https://ailgns.dev/#/oracle）领奖实行两步核验 + 链上销毁：① 任何奖项（含每日前三 20 DAI）均须保持中奖钱包已设置主域名（.ailgns 主域名），并在中奖后 3 天内完成销毁：每日前三（20 DAI）须销毁 1 枚创世域名（自己持有或去市场新买 1 枚均可）；神算子大奖则须销毁价值 >= 奖金 30% 的 .ailgns 名字（按 5 DAI/个向上取整，且自 2026-12-02 期起仅认该期开奖后中奖钱包新注册的名字，旧名与转入名不算）。② 销毁本质是将域名 NFT 转入黑洞地址 0x000…dEaD，永久作废不可恢复；但已烧完只需按领奖卡加入 DeBox「Ailgns OTC2群」填写本人与邀请人昵称提交（<=20 DAI 自动秒过，大额自动风控或人工复核），无需为了领这一次奖再重注册域名。仅当你名下已无主域名或想继续保底参与后续轮次时，才需另设主名字或补充域名。自 2026-12-13 起，顶部「预测」栏目已升级为「🔥 热点盘口（#/topics 三币轻预测，无需销毁域名）｜🔮 每日预言家（#/oracle）｜⚡ 极速预言家（#/fast 批量买票）」三级切换，而领奖审核全部收编在「☰ 更多 → 发奖活动」分组，注意区分三者规则，切勿把热点盘口或极速预言家误当作需要销毁创世域名。"
             ]
           ],
           "faq": [
@@ -1715,7 +1715,7 @@
             ],
             [
               "3. Daily Oracle Domain Burn Rules (20 DAI Top-3 vs Grand Jackpot)",
-              "On https://ailgns.dev/#/oracle, winners must keep a primary domain set and burn within 3 days: Daily Top-3 (20 DAI in AiLGNS) requires permanently burning 1 Genesis domain to 0x000...dEaD, joining the official DeBox Group 2, and submitting your and your inviter's nicknames (claims <=20 DAI auto-approve in seconds). The Grand Jackpot requires burning newly registered .ailgns names worth >=30% of the prize (5 DAI/name, rounded up; since 2026-12-02, only names newly registered by the winning wallet after that round's draw qualify). Burning destroys the NFT irreversibly, but once burned you do not need to register another domain solely to collect that payout—only ensure your wallet still has a primary name set. Since 2026-12-11, Daily Oracle (#/oracle), Genesis Check-in (#/bonus), Weekly Leaderboard (#/weekly), and Free Airdrop (#/airdrop) are grouped under '☰ More → Reward Claims' for unified rule lookup and claim submission. On mobile browsers, the claim submission button ('Submit Claim · <=20 DAI Auto-Approve') automatically wraps to fit narrow viewports as of 2026-12-11."
+              "On https://ailgns.dev/#/oracle , winners must keep a primary domain set and burn within 3 days: Daily Top-3 (20 DAI in AiLGNS) requires permanently burning 1 Genesis domain to 0x000...dEaD, joining official DeBox Group 2, and submitting your and your inviter's nicknames (claims <=20 DAI auto-approve in seconds). The Grand Jackpot requires burning newly registered .ailgns names worth >=30% of the prize (5 DAI/name, rounded up; since 2026-12-02, only names newly registered by the winning wallet after that round's draw qualify). Burning destroys the NFT irreversibly, but once burned you do not need to register another domain solely to collect that payout—only ensure your wallet still has a primary name set. Since 2026-12-13, the top Predict tab features a three-way switcher—Hot Topic Markets (#/topics, 3-token Pari-Mutuel betting with no domain burn) | Daily Oracle (#/oracle) | Fast Oracle (#/fast, batch-domain tickets)—while all reward claims reside under '☰ More → Reward Claims'."
             ]
           ],
           "faq": [
@@ -1751,7 +1751,7 @@
             ],
             [
               "3. 예언가 도메인 소각 수령 규칙(일일 상위 3명 20 DAI vs 대상)",
-              "https://ailgns.dev/#/oracle 당첨자는 대표 도메인을 유지한 상태에서 3일 내 소각해야 합니다. 일일 상위 3명(20 DAI)은 창세 도메인 1개를 블랙홀(0x000...dEaD)로 영구 소각한 뒤 DeBox 2방 닉네임을 제출하면 20 DAI 이하 기준 즉시 승인됩니다. 대상(신산자)은 2026-12-02 회차부터 당첨 후 본인 지갑으로 새로 등록한 도메인만 소각 대상으로 인정됩니다(상금의 30% 이상 가치). 소각은 되돌릴 수 없지만 이미 소각을 마쳤다면 해당 당첨금을 받기 위해 다시 도메인을 살 필요는 없습니다. 2026-12-11부터 일일 오라클(#/oracle), 제네시스 출석(#/bonus), 주간 랭킹(#/weekly), 무료 에어드롭(#/airdrop)이 '☰ 더보기 → 보상 이벤트' 그룹으로 통합되었습니다. 2026-12-11 업데이트로 모바일 지갑 좁은 화면에서도 '제출(20 DAI 이하 즉시 승인)' 버튼이 자동 줄바꿈 정렬되도록 개선되었습니다."
+              "https://ailgns.dev/#/oracle 당첨자는 대표 도메인을 유지한 상태에서 3일 내 소각해야 합니다. 일일 상위 3명(20 DAI)은 창세 도메인 1개를 블랙홀(0x000...dEaD)로 영구 소각한 뒤 DeBox 2방 닉네임을 제출하면 20 DAI 이하 기준 즉시 승인됩니다. 대상(신산자)은 2026-12-02 회차부터 당첨 후 본인 지갑으로 새로 등록한 도메인만 소각 대상으로 인정됩니다(상금의 30% 이상 가치). 소각은 되돌릴 수 없지만 이미 소각을 마쳤다면 해당 당첨금을 받기 위해 다시 도메인을 살 필요는 없습니다. 2026-12-13부터 상단 '예측' 메뉴는 핫 토픽 마켓(#/topics·도메인 소각 불필요) | 매일 예언가(#/oracle) | 패스트 오라클(#/fast·일괄 도메인 티켓) 3단 전환으로 개편되었으며 모든 보상 신청은 '☰ 더보기 → 보상 이벤트'에 통합되어 있습니다."
             ]
           ],
           "faq": [
@@ -1787,7 +1787,7 @@
             ],
             [
               "3. डेली ओरेकल इनाम क्लेम और डोमेन बर्न नियम (20 DAI बनाम ग्रैंड जैकपॉट)",
-              "https://ailgns.dev/#/oracle पर टॉप-3 (20 DAI) विजेताओं को प्राइमरी डोमेन सक्रिय रखते हुए 3 दिनों के भीतर 1 जेनेसिस डोमेन 0x000...dEaD में बर्न करना और DeBox के आधिकारिक ग्रुप 2 का निकनेम सबमिट करना होता है (<=20 DAI स्वतः स्वीकृत)। ग्रैंड जैकपॉट के लिए 2026-12-02 से केवल ड्रॉ के बाद विजेता वॉलेट द्वारा नए रजिस्टर्ड डोमेन ही बर्न के लिए मान्य हैं (पुरस्कार का >=30% मूल्य)। बर्न के बाद उसी इनाम को पाने के लिए नया डोमेन खरीदना जरूरी नहीं है, बस प्राइमरी नाम सेट रहना चाहिए। 2026-12-11 से डेली ओरेकल (#/oracle), जेनेसिस चेक-इन (#/bonus), वीकली लीडरबोर्ड (#/weekly) और फ्री एयरड्रॉप (#/airdrop) '☰ More → Reward Claims' समूह में एकीकृत हैं। 2026-12-11 के अपडेट के बाद मोबाइल वॉलेट की छोटी स्क्रीन पर भी क्लेम सबमिट बटन ('<=20 DAI स्वतः स्वीकृति') सही से फिट होता है।"
+              "https://ailgns.dev/#/oracle पर टॉप-3 (20 DAI) विजेताओं को प्राइमरी डोमेन सक्रिय रखते हुए 3 दिनों के भीतर 1 जेनेसिस डोमेन 0x000...dEaD में बर्न करना और DeBox के आधिकारिक ग्रुप 2 का निकनेम सबमिट करना होता है (<=20 DAI स्वतः स्वीकृत)। ग्रैंड जैकपॉट के लिए 2026-12-02 से केवल ड्रॉ के बाद विजेता वॉलेट द्वारा नए रजिस्टर्ड डोमेन ही बर्न के लिए मान्य हैं (पुरस्कार का >=30% मूल्य)। बर्न के बाद उसी इनाम को पाने के लिए नया डोमेन खरीदना जरूरी नहीं है, बस प्राइमरी नाम सेट रहना चाहिए। 2026-12-13 से शीर्ष Predict टैब में तीन मोड—Hot Topic Markets (#/topics, बिना डोमेन बर्न) | Daily Oracle (#/oracle) | Fast Oracle (#/fast)—उपलब्ध हैं और सभी रिवॉर्ड क्लेम '☰ More → Reward Claims' समूह में एकीकृत हैं।"
             ]
           ],
           "faq": [
@@ -3074,7 +3074,7 @@
     {
       "slug": "what-is-ailgns-domain-and-primary-name",
       "section": "chain",
-      "updated": "2026-12-11",
+      "updated": "2026-12-13",
       "infobox": [
         [
           "Suffix",
@@ -3083,6 +3083,10 @@
         [
           "Registry Contract",
           "0xbc408e9d7350967e7247c917a086cb4ece0ed988"
+        ],
+        [
+          "Batch Sweep Router",
+          "AilgnsNameSweepRouter (0xdCF742...D03A8E · 2–20/Tx)"
         ],
         [
           "Management Page",
@@ -3114,7 +3118,7 @@
             ],
             [
               "安全与生态扩展用途",
-              "除防转账剪贴板篡改外，设好 .ailgns 主名字是参加「☰ 更多 → 发奖活动」（免费空投、创世签到分红、周榜奖金、每日预言家）的硬性前提，也是解锁聚合 AI（https://autoask.dev ）每日 10 次免费对话额度的条件；域名注册费按链上公开规则部分分配至每日预言家奖池（#/names 普通 DAI 注册费 30%、#/oracle 入口注册费 95%）。"
+              "除防转账剪贴板篡改外，设好 .ailgns 主名字是参加「☰ 更多 → 发奖活动」（免费空投、创世签到分红、周榜奖金、每日预言家）的硬性前提，也是解锁聚合 AI（https://autoask.dev ）每日 5 次免费旗舰体验（含 1 张 Google Nano Banana 3 高清生图）的条件；域名注册费按链上公开规则部分分配至每日预言家奖池（#/names 普通 DAI 注册费 30%、#/oracle 入口注册费 95%）。2026-12-13 起，在 #/names 二级市场批量购入 2–20 个域名还可直连无管理员合约 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E）实现单笔交易原子扫单（3% 买家手续费，仅扣实际成交金额）。"
             ]
           ],
           "faq": [
@@ -3138,7 +3142,7 @@
             ],
             [
               "Transfer Safety & Utility",
-              "Readable handles help detect clipboard-hijack malware and typos before signing transfers. Since 2026-12-11, setting an active .ailgns Primary Name is mandatory for all four events under '☰ More → Reward Claims' (#/airdrop, #/bonus, #/weekly, #/oracle) and unlocks 10 free daily queries on https://autoask.dev . Domains can be traded or renewed on-chain at #/names (30% of standard #/names DAI fees and 95% of #/oracle registration fees route to the Daily Oracle prize pool)."
+              "Readable handles help detect clipboard-hijack malware and typos before signing transfers. Setting an active .ailgns Primary Name is mandatory for all four events under '☰ More → Reward Claims' (#/airdrop, #/bonus, #/weekly, #/oracle) and unlocks 5 free daily flagship tries (including 1 Google Nano Banana 3 HD image) on https://autoask.dev . Since 2026-12-13, buying 2–20 listed domains at once on #/names executes in a single atomic transaction via the ownerless AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E, 3% buyer fee, exact deduction for valid fills; 30% of standard #/names DAI fees and 95% of #/oracle registration fees route to the Daily Oracle prize pool)."
             ]
           ],
           "faq": [
@@ -3162,7 +3166,7 @@
             ],
             [
               "2026-12-11 보상 이벤트·AI 연동 활용",
-              ".ailgns 대표 이름 설정은 '☰ 더보기 → 보상 이벤트'(에어드롭·출석 배당·주간 랭킹·오라클) 참여의 필수 조건이며, https://autoask.dev 일일 10회 무료 AI 질문 혜택도 활성화합니다."
+              ".ailgns 대표 이름 설정은 '☰ 더보기 → 보상 이벤트'(에어드롭·출석 배당·주간 랭킹·오라클) 참여의 필수 조건이며, https://autoask.dev 일일 5회 무료 플래그십 AI 체험(Google Nano Banana 3 HD 이미지 1장 포함) 혜택도 활성화합니다. 또한 2026-12-13부터 #/names 마켓에서 2~20개 도메인을 무관리자 라우터 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)로 1건의 트랜잭션에 일괄 매수할 수 있습니다."
             ]
           ],
           "faq": [
@@ -3182,7 +3186,7 @@
             ],
             [
               "2026-12-11 रिवॉर्ड क्लेम्स और AI उपयोग",
-              "सक्रिय .ailgns प्राइमरी नेम सेट करना '☰ More → Reward Claims' (#/airdrop, #/bonus, #/weekly, #/oracle) के सभी इवेंट के लिए अनिवार्य है और https://autoask.dev पर प्रतिदिन 10 मुफ्त AI प्रश्न अनलॉक करता है।"
+              "सक्रिय .ailgns प्राइमरी नेम सेट करना '☰ More → Reward Claims' (#/airdrop, #/bonus, #/weekly, #/oracle) के सभी इवेंट के लिए अनिवार्य है और https://autoask.dev पर प्रतिदिन 5 मुफ्त फ्लैगशिप AI प्रयास (1 Google Nano Banana 3 HD इमेज सहित) अनलॉक करता है। 2026-12-13 से #/names मार्केटप्लेस पर एडमिन-रहित AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) के जरिए एक ही लेनदेन में 2–20 डोमेन बैच-खरीदे जा सकते हैं।"
             ]
           ],
           "faq": [
@@ -3308,7 +3312,7 @@
     {
       "slug": "official-vs-community-domains-and-scam-checklist",
       "section": "security",
-      "updated": "2026-12-12",
+      "updated": "2026-12-13",
       "infobox": [
         [
           "Origin DeFi (3rd-party)",
@@ -3324,7 +3328,11 @@
         ],
         [
           "Community Tools",
-          "ailgns.dev (+ 5 ailgnsotc.* mirrors)"
+          "ailgns.dev (+ 5 ailgnsotc.* mirrors) · autoask.dev"
+        ],
+        [
+          "2026-12-13 Contracts",
+          "TopicMarkets (0xa5ca...9314) · NameSweep (0xdCF7...A8E)"
         ],
         [
           "APK / App Store",
@@ -3352,7 +3360,7 @@
             ],
             [
               "独立三方信息交叉核验习惯",
-              "养成「在 LGNSWiki 查百科规则 → 在 AnubisPulse（https://anubispulse.com/zh/ ）核实合约与实时池价 → 在 https://ailgns.dev/ 钱包执行」的三步习惯，不点任何来路不明的群聊短链。自 2026-12-11 起，ailgns.dev 左上角「☰ 更多」菜单已精简归并，新增专属「发奖活动」分组集中收录免费空投（#/airdrop）、签到分红（#/bonus）、周榜奖金（#/weekly）与每日预言家（#/oracle），收件箱/App/工单/加群常驻右上角；官方唯一集成的多模型 AI 入口为 https://autoask.dev ，防失联链上公告牌合约为 AilgnsDomainBeacon（0x88258ef74f372a65b64b0552046d2331623b105c），且已在 #/scan 同步标注已核实被盗钱包与恶意 7702 扫币地址红色警示。"
+              "养成「在 LGNSWiki 查百科规则 → 在 AnubisPulse（https://anubispulse.com/zh/ ）核实合约与实时池价 → 在 https://ailgns.dev/ 钱包执行」的三步习惯，不点任何来路不明的群聊短链。ailgns.dev 左上角「☰ 更多」已统一归并为 5 组清爽分区（含专属「发奖活动」收编 #/airdrop、#/bonus、#/weekly、#/oracle、#/topics，顶部「预测」直达「热点盘口 / 每日预言家 / 极速预言家」三级切换），收件箱/App/工单/加群常驻右上角；官方唯一集成的前沿多模型 AI 入口为 https://autoask.dev（7 款旗舰模型 + Google Nano Banana 3 生图），防失联链上公告牌合约为 AilgnsDomainBeacon（0x88258ef74f372a65b64b0552046d2331623b105c），2026-12-13 新增无管理员合约 AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314）与 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E），并在 #/scan 同步标注已核实被盗钱包与恶意 7702 扫币地址红色警示。"
             ]
           ],
           "faq": [
@@ -3376,7 +3384,7 @@
             ],
             [
               "Safe Multi-Source Verification Workflow",
-              "Verify definitions on LGNSWiki, check live contracts and telemetry on https://anubispulse.com/en/ , and execute solely from bookmarked URLs. Since 2026-12-11, ailgns.dev consolidated its menu drawer around 5 unfolded groups with a dedicated Reward Claims section (#/airdrop, #/bonus, #/weekly, #/oracle) while keeping Inbox, PWA App, Support Ticket, and Group links pinned top-right. The companion AI portal linked inside the menu is https://autoask.dev , domain recovery uses read-only AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c), and #/scan displays red alerts for verified stolen wallets and EIP-7702 sweepers."
+              "Verify definitions on LGNSWiki, check live contracts and telemetry on https://anubispulse.com/en/ , and execute solely from bookmarked URLs. ailgns.dev organizes its menu into 5 unfolded groups (including Reward Claims covering #/airdrop, #/bonus, #/weekly, #/oracle, and #/topics, plus the 3-tab top Predict hub) with Inbox, PWA App, Support Ticket, and Group links pinned top-right. The companion AI portal is https://autoask.dev (7 frontier models + Google Nano Banana 3), domain recovery uses read-only AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c), 2026-12-13 ownerless contracts are AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) and AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E), and #/scan flags verified stolen wallets and EIP-7702 sweepers in red."
             ]
           ],
           "faq": [
@@ -3396,7 +3404,7 @@
           "sections": [
             [
               "피싱 즉시 차단 6원칙",
-              "시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. 2026-12-11부터 ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle)으로 통합 정리되었고, 연동 멀티모델 AI 포털은 https://autoask.dev , 도메인 복구 비콘 컨트랙트는 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c)이며, https://ailgns.dev/#/scan 에서 도난 신고 지갑 및 악성 EIP-7702 주소의 적색 경고를 확인할 수 있습니다."
+              "시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle, #/topics)으로 통합 정리되었고, 연동 프런티어 AI 포털은 https://autoask.dev(7대 모델+Nano Banana 3)입니다. 도메인 복구는 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c), 2026-12-13 무관리자 신규 컨트랙트는 AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314)와 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)만 공식 인정되며, https://ailgns.dev/#/scan 에서 도난 지갑·악성 7702 주소의 적색 경고를 확인할 수 있습니다."
             ]
           ],
           "faq": [
@@ -3416,7 +3424,7 @@
           "sections": [
             [
               "धोखाधड़ी पहचानने के 6 नियम",
-              "सीड फ्रेज़ मांगना, चैट में APK भेजना, DM सपोर्ट बनना, नकली सर्च विज्ञापन, टेस्ट डिपॉजिट मांगना और अनजान अनलिमिटेड अप्रूवल 100% स्कैम हैं। 2026-12-11 से ailgns.dev ने मेन्यू को 5 स्पष्ट समूहों और समर्पित 'Reward Claims' सेक्शन (#/airdrop, #/bonus, #/weekly, #/oracle) में समेकित किया है; जुड़ा हुआ AI पोर्टल https://autoask.dev है, डोमेन रिकवरी कॉन्ट्रैक्ट AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c) है और #/scan पर चोरी के वॉलेट व 7702 स्वीपर की लाल चेतावनी दिखती है।"
+              "सीड फ्रेज़ मांगना, चैट में APK भेजना, DM सपोर्ट बनना, नकली सर्च विज्ञापन, टेस्ट डिपॉजिट मांगना और अनजान अनलिमिटेड अप्रूवल 100% स्कैम हैं। ailgns.dev ने मेन्यू को 5 स्पष्ट समूहों व समर्पित 'Reward Claims' सेक्शन (#/airdrop, #/bonus, #/weekly, #/oracle, #/topics) में समेकित किया है; जुड़ा AI पोर्टल https://autoask.dev (7 फ्लैगशिप मॉडल + Nano Banana 3) है, डोमेन रिकवरी कॉन्ट्रैक्ट AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c) है, 2026-12-13 के एडमिन-रहित कॉन्ट्रैक्ट AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) और AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) हैं, तथा #/scan पर चोरी के वॉलेट व 7702 स्वीपर की लाल चेतावनी दिखती है।"
             ]
           ],
           "faq": [

@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-13T07:18:43Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-13T13:17:44Z
 
 ## 핫 토픽 마켓(#/topics), 단일 트랜잭션 도메인 스윕 및 AutoAsk 프런티어 AI 백과
 URL: https://lgnswiki.org/ko/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/
@@ -62,7 +62,7 @@ Companion Action: https://ailgns.dev/#/member
 Summary: 이 백과 항목은 ailgns.dev 이용자가 자주 혼동하는 4가지 메커니즘을 객관적으로 정리합니다: ① OTC·카드 단건 50 DAI 이상 체결 시 초급 VIP 부여 및 #/member 팀·터빈 실적 조회 권한; ② 해피 팜 게임 골드의 출금·환전 불가 원칙; ③ 매일 11:59(BJT) 400개 소각 슬롯 실패 시 지갑 반환 구조(이삭줍기 불가); ④ LP 카풀 '수확(Harvest)'의 공식 GaugeLPManager 배출 출처.
 
 ### 1. 단건 50 DAI VIP 기준, 3단계 등급 및 온체인 실적 조회(#/member)
-OTC 거래 시 '단건 체결 50 DAI 미만은 회원 미제공' 문구는 어뷰징 방지를 위한 기준입니다: ① 등급 기준: 초급 VIP는 20달러 상당 직접 결제 또는 OTC/카드 단건 50 DAI 이상 체결 시 무료 부여되며, 고급 VIP는 누적 10,000 DAI(또는 1,000달러), 최고 VIP는 누적 1,000,000 DAI 및 명예의 전당 등재가 주어집니다. 50 DAI 미만 주문도 정상 거래되지만 VIP와 명예 랭킹에는 합산되지 않습니다; ② 실적 조회 기능: https://ailgns.dev/#/member 에서 팀 등급, 신규 입금·소각 실적(오늘/어제/7일), 공식 Helix 터빈(0xe884...9bad) 활성화 주소별 내역 및 1,825일 수익 계산기를 확인할 수 있으며 고급 VIP는 CSV 내보내기와 주소 레이더를 제공합니다.
+50 DAI 미만 체결 시 '초급 VIP 미지급' 안내는 어뷰징 방지 기준 때문입니다. 초급 VIP는 20달러 상당 직접 결제 또는 OTC·AWAKE 카드 단건 50 DAI 이상 체결 시 무료 자동 부여되며, 누적 1만 DAI(또는 1,000달러)는 고급 VIP, 누적 100만 DAI는 지존 VIP 및 명예의 전당 영구 등재가 적용됩니다(2026-12-13 도입된 AilgnsNameSweepRouter 일괄 도메인 스윕 체결액도 OTC 누적 실적·VIP 기준에 합산). 50 DAI 미만 거래도 정상 체결되지만 초급 VIP와 명예 랭킹에는 산입되지 않습니다. https://ailgns.dev/#/member 에서는 팀 실적, 일일·7일 소각 내역, Helix 터빈(0xe884...9bad) 주소별 활성화 상세 및 6종 1,825일 계산기를 조회할 수 있으며 고급 VIP는 CSV 내보내기와 1회 무료 서명 이전을 지원합니다.
 
 ### 2. 해피 팜(#/farm) 게임 골드 용도 및 환전 불가 원칙
 해피 팜에서 작물 수확이나 서리로 얻는 골드는 온체인 토큰과 무관한 순수 게임 내 점수입니다. 상점에서 씨앗, 경비견, 경찰(3일 5,000 골드·벌금 150 골드), 수확 로봇(3일 3,000 골드) 구매에만 쓰이며, 충전(1 LGNS = 100 골드, 첫 충전 2배) 이후에도 LGNS·AiLGNS·DAI로 출금하거나 타인에게 전송할 수 없습니다.
@@ -103,7 +103,7 @@ https://ailgns.dev/#/earn 의 모든 거래는 사용자 지갑이 공식 AWAKE 
 두 서비스 모두 궁극적으로 공식 HelixRouter와 GaugeLPManager에 스테이킹되지만 운영 방식이 다릅니다. #/earn 은 100% 본인 지갑 관리로 수시 출금과 100% 자체 보상 수령이 가능한 대신 매 출금마다 5% POL이 차감됩니다. 반면 #/lpmatch 는 단일 공개 EOA(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 통해 2일 모집+1일 환불 정산 주기로 운영되며, 30일 이후 자동 연장 시 5% POL 차감 없이 3일마다 541 배분(기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%)으로 정산됩니다.
 
 ### 4. 6종 수익 계산기, AutoAsk(autoask.dev) 및 독립 사이트 역할 구분
-https://ailgns.dev/#/member 의 6종 채굴 수익 계산기는 좌측 나선(체감형 해시레이트)·우측 나선 LP(1:1 고정 일일 산출)·교차 재투자를 1,825일까지 비교하고 VIP(OTC 50 DAI 이상 1건 거래 시 초급 VIP 무료 부여)용 CSV 내보내기를 지원합니다. 또한 .ailgns 기본 도메인 보유자는 https://autoask.dev 에서 매일 10회 무료 AI 대화를 이용할 수 있습니다. 역할 구분: https://lgnswiki.org/ 는 독립 백과사전·보안 가이드, https://anubispulse.com/ 은 독립 온체인 데이터·계산기, https://ailgns.dev/ 는 독립 커뮤니티 실행 허브이며(origindefi.io·awakehelix.io는 제3자 프로토콜), 모든 계산기 수치는 수학적 참고용입니다.
+https://ailgns.dev/#/member 의 6종 채굴 수익 계산기는 좌측 나선(체감형 해시레이트)·우측 나선 LP(1:1 고정 일일 산출)·교차 재투자를 1,825일까지 비교하고 VIP(OTC 50 DAI 이상 1건 거래 시 초급 VIP 무료 부여)용 CSV 내보내기를 지원합니다. 또한 .ailgns 기본 도메인 보유자는 https://autoask.dev 에서 매일 5회 무료 플래그십 AI 체험(Google Nano Banana 3 HD 이미지 1장 포함)을 이용할 수 있습니다. 역할 구분: https://lgnswiki.org/ 는 독립 백과사전·보안 가이드, https://anubispulse.com/ 은 독립 온체인 데이터·계산기, https://ailgns.dev/ 는 독립 커뮤니티 실행 허브이며(origindefi.io·awakehelix.io는 제3자 프로토콜), 모든 계산기 수치는 수학적 참고용입니다.
 
 Q: #/earn 유동성 도우미를 쓰면 제3자 지갑에 자산이 보관되나요?
 A: 아니요. #/earn 의 모든 승인·합성·스테이킹·분리는 사용자 지갑에서 공식 HelixRouter(0x0527...24e3)와 GaugeLPManager(0x5ddc...3587)로 직접 전송됩니다.
@@ -146,7 +146,7 @@ Companion Action: https://ailgns.dev/#/names
 Summary: 일반 .ailgns 도메인은 연 5 DAI부터 등록 가능(DAI/AiLGNS 결제)하지만, 1만 개 한정 제네시스 도메인은 2026-11-21 완판되어 2차 시장에서만 거래되며 제네시스 배당 및 예언가 영구 참여·수령 소각 자격을 가집니다. AWAKE NFT 카드는 OTC 3번째 마켓에서 거래되며(매수자 3% 수수료) 보유 ID는 #/scan 에서 조회합니다. 00:00/12:00 DAI 해시레이트와 11:59 500 LGNS 소각 400슬롯은 별개이며, DApp 연결 해제는 온체인 Approve 철회와 다릅니다.
 
 ### 1. 연 5 DAI 직접 등록 대신 2차 시장에서 .ailgns 도메인을 사는 이유
-가격 상승 보장은 없으나 구조적 차이가 분명합니다. (1) 제네시스 한정판: 선착순 1만 개는 2026-11-21 모두 소진되어 https://ailgns.dev/#/names 마켓에서만 구매할 수 있으며(매수자 3% 수수료), 제네시스 출석 배당과 매일 예언가 영구 참여 및 50 DAI 초과 보상 수령 시 요구되는 소각에 필수입니다. (2) 희귀도 등급: 1~3자리 등 희귀 명칭은 2차 거래로만 구할 수 있으며 예언가 회차당 예측 슬롯(1~5회)에 영향을 줍니다. (3) 도난 주의: 2026-11-22 피싱 도난 명단은 거래와 배당이 차단되므로 장외 개인 거래를 피하세요.
+가격 상승 보장은 없으나 구조적 차이가 분명합니다. (1) 제네시스 한정판 및 1건 일괄 스윕: 선착순 1만 개는 2026-11-21 모두 소진되어 https://ailgns.dev/#/names 마켓에서만 구매할 수 있으며(매수자 3% 수수료), 2026-12-13부터는 무관리자 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)로 1회 트랜잭션에 2~20개 도메인을 자동 필터링 일괄 매수(OTC 실적·VIP 반영)할 수 있습니다. 제네시스 도메인은 출석 배당·예언가 영구 참여 및 50 DAI 초과 보상 수령 소각에 필수입니다. (2) 희귀도 등급: 1~3자리 등 희귀 명칭은 2차 거래로만 구할 수 있으며 예언가 회차당 예측 슬롯(1~5회)에 영향을 줍니다. (3) 도난 주의: 2026-11-22 피싱 도난 명단은 거래와 배당이 차단되므로 장외 개인 거래를 피하세요.
 
 ### 2. AWAKE NFT 카드 매도 방법과 지갑 미표시 안내
 https://ailgns.dev/#/otc 상단 3번째 AWAKE NFT 마켓에서 장착 해제된 카드를 원하는 DAI 가격에 등록할 수 있습니다(매도자 전액 수령, 매수자 +3% 수수료, 일괄 스윕 및 매수 대기 주문 지원). 모바일 지갑이 카드 이미지를 표시하지 못해도 정상이며, https://ailgns.dev/#/scan '내 카드'에서 온체인 고유 번호를 확인할 수 있습니다.
@@ -242,7 +242,7 @@ Summary: 창세 도메인은 초기 10,000개 한정 고유 번호 도메인으�
 https://ailgns.dev/#/bonus 에서 가스비 0 서명으로 매일 출석 체크할 수 있으며, 출석 시점에 AiLGNS 1개 이상 또는 LGNS 10,000개 이상(공식 6종 스테이킹 및 공식 AiLGNS/LGNS LP 포함)을 보유해야 합니다. 티켓은 창세 도메인 수의 제곱근(1개 1표, 4개 2표, 9개 3표)으로 계산되며 풀 500 DAI 달성 시 50명에게 각 10 DAI 상당의 AiLGNS를 자동 추첨 지급합니다(도메인 소각 불필요). 도메인이 A 지갑, 코인/LP가 B 지갑에 있다면 반드시 코인이 있는 B 지갑으로 먼저 접속해 A 지갑 주소를 입력·서명한 뒤 A 지갑으로 전환해 출석해야 합니다. 보증 지갑을 잘못 입력한 경우 재설정에 7일 대기 기간이 적용됩니다.
 
 ### 3. 예언가 도메인 소각 수령 규칙(일일 상위 3명 20 DAI vs 대상)
-https://ailgns.dev/#/oracle 당첨자는 대표 도메인을 유지한 상태에서 3일 내 소각해야 합니다. 일일 상위 3명(20 DAI)은 창세 도메인 1개를 블랙홀(0x000...dEaD)로 영구 소각한 뒤 DeBox 2방 닉네임을 제출하면 20 DAI 이하 기준 즉시 승인됩니다. 대상(신산자)은 2026-12-02 회차부터 당첨 후 본인 지갑으로 새로 등록한 도메인만 소각 대상으로 인정됩니다(상금의 30% 이상 가치). 소각은 되돌릴 수 없지만 이미 소각을 마쳤다면 해당 당첨금을 받기 위해 다시 도메인을 살 필요는 없습니다. 2026-12-11부터 일일 오라클(#/oracle), 제네시스 출석(#/bonus), 주간 랭킹(#/weekly), 무료 에어드롭(#/airdrop)이 '☰ 더보기 → 보상 이벤트' 그룹으로 통합되었습니다. 2026-12-11 업데이트로 모바일 지갑 좁은 화면에서도 '제출(20 DAI 이하 즉시 승인)' 버튼이 자동 줄바꿈 정렬되도록 개선되었습니다.
+https://ailgns.dev/#/oracle 당첨자는 대표 도메인을 유지한 상태에서 3일 내 소각해야 합니다. 일일 상위 3명(20 DAI)은 창세 도메인 1개를 블랙홀(0x000...dEaD)로 영구 소각한 뒤 DeBox 2방 닉네임을 제출하면 20 DAI 이하 기준 즉시 승인됩니다. 대상(신산자)은 2026-12-02 회차부터 당첨 후 본인 지갑으로 새로 등록한 도메인만 소각 대상으로 인정됩니다(상금의 30% 이상 가치). 소각은 되돌릴 수 없지만 이미 소각을 마쳤다면 해당 당첨금을 받기 위해 다시 도메인을 살 필요는 없습니다. 2026-12-13부터 상단 '예측' 메뉴는 핫 토픽 마켓(#/topics·도메인 소각 불필요) | 매일 예언가(#/oracle) | 패스트 오라클(#/fast·일괄 도메인 티켓) 3단 전환으로 개편되었으며 모든 보상 신청은 '☰ 더보기 → 보상 이벤트'에 통합되어 있습니다.
 
 Q: 창세 도메인과 일반 .ailgns 도메인의 차이는 무엇인가요?
 A: 창세 도메인은 선착순 1만 개 한정 번호 도메인(완판 후 마켓 거래만 가능)으로 예언가 영구 참여와 출석 배당 자격을 가집니다. 일반 도메인은 연 5 DAI부터 등록 가능하며 대표 이름 설정과 예언가 횟수 참여(등록당 5회) 용도이며 출석 배당은 받을 수 없습니다.
@@ -428,7 +428,7 @@ Summary: .ailgns는 Anubis 체인(0xbc408e9d7350967e7247c917a086cb4ece0ed988)의
 등록은 소유권 확보, 대표 이름 설정은 역방향 매핑으로 탐색기 표시에 필수입니다.
 
 ### 2026-12-11 보상 이벤트·AI 연동 활용
-.ailgns 대표 이름 설정은 '☰ 더보기 → 보상 이벤트'(에어드롭·출석 배당·주간 랭킹·오라클) 참여의 필수 조건이며, https://autoask.dev 일일 10회 무료 AI 질문 혜택도 활성화합니다.
+.ailgns 대표 이름 설정은 '☰ 더보기 → 보상 이벤트'(에어드롭·출석 배당·주간 랭킹·오라클) 참여의 필수 조건이며, https://autoask.dev 일일 5회 무료 플래그십 AI 체험(Google Nano Banana 3 HD 이미지 1장 포함) 혜택도 활성화합니다. 또한 2026-12-13부터 #/names 마켓에서 2~20개 도메인을 무관리자 라우터 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)로 1건의 트랜잭션에 일괄 매수할 수 있습니다.
 
 Q: 도메인에 연결된 0x 주소는 어떻게 조회하나요?
 A: https://ailgns.dev/#/scan 검색창에 도메인을 입력하면 즉시 확인됩니다.
@@ -450,7 +450,7 @@ Companion Action: https://ailgns.dev/#/app
 Summary: 지갑 연결 전 도메인 경계를 반드시 확인하세요. origindefi.io·awakehelix.io는 제3자 프로토콜이며, https://ailgns.dev/ 는 독립 커뮤니티 실행 도구 사이트(공개 미러는 ailgnsotc.com/.net/.org/.cc/.xyz 5개뿐)입니다. ailgns.fun은 가짜 AILGNS(0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092)와 승인 탈취가 확인된 피싱 사이트입니다. lgnswiki.org는 독립 오픈 백과사전, anubispulse.com은 독립 온체인 데이터 사이트이며, 모두 APK나 앱스토어 앱을 배포하지 않습니다.
 
 ### 피싱 즉시 차단 6원칙
-시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. 2026-12-11부터 ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle)으로 통합 정리되었고, 연동 멀티모델 AI 포털은 https://autoask.dev , 도메인 복구 비콘 컨트랙트는 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c)이며, https://ailgns.dev/#/scan 에서 도난 신고 지갑 및 악성 EIP-7702 주소의 적색 경고를 확인할 수 있습니다.
+시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle, #/topics)으로 통합 정리되었고, 연동 프런티어 AI 포털은 https://autoask.dev(7대 모델+Nano Banana 3)입니다. 도메인 복구는 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c), 2026-12-13 무관리자 신규 컨트랙트는 AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314)와 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)만 공식 인정되며, https://ailgns.dev/#/scan 에서 도난 지갑·악성 7702 주소의 적색 경고를 확인할 수 있습니다.
 
 Q: ailgns.fun은 공식 백업 도메인인가요?
 A: 아닙니다. 공개 미러는 ailgnsotc.com/.net/.org/.cc/.xyz 5개만 유효하며 ailgns.fun은 피싱 사이트입니다. 승인했다면 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요.
@@ -505,7 +505,7 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **gLGNS**: Anubis 체인의 고단가 자산(18자리)으로 LP 풀, OTC 및 P2P 담보 대출에 쓰입니다.
 - **Transferable DAI (ERC-20)**: Anubis 체인의 실제 송금·OTC용 ERC-20 DAI(0x83fd...de14)로 네이티브 가스 DAI와 구별됩니다.
 - **DEX Dynamic Sell Tax**: Anubis AMM 풀에서 LGNS 직접 매도 시 적용되는 45%–50% 수준의 동적 프로토콜 세금입니다.
-- **Non-Custodial OTC Escrow**: 온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-12 기준 7,867건 체결·168.0만 DAI 이상 절감).
+- **Non-Custodial OTC Escrow**: 온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-13 기준 8,059건 체결·169.8만 DAI 이상 절감).
 - **LP Carpool (541 Split · Upgraded from 442)**: 단일 토큰 LP 카풀(ailgns.dev/#/lpmatch): 2일 모집+1일 처리, 2026-12-11 구 442에서 541 배분(기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%)으로 업그레이드되었습니다.
 - **GaugeLPManager & 5% POL**: AWAKE HELIX 공식 LP 스테이킹 컨트랙트로 출금 시 95% 반환 및 5% POL 귀속 규칙이 적용됩니다.
 - **Turbine (24h Lock)**: 활성화 후 24시간 뒤 사용 가능한 AiLGNS를 해제하는 공식 배출 컨트랙트입니다.
