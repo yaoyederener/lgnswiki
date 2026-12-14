@@ -73,7 +73,7 @@
           "@type": "DefinedTerm",
           "termCode": "otc-escrow",
           "name": "Non-Custodial OTC Escrow",
-          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; >$1.72M DAI saved across 8,131 trades as of 2026-12-13).",
+          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.73M DAI saved across 8,196 trades as of 2026-12-14).",
           "url": "https://lgnswiki.org/en/glossary/#otc-escrow"
         },
         {
@@ -397,6 +397,13 @@
           "name": "AilgnsBatchTransferV2 Order-Level Idempotency (#/lpmatch)",
           "description": "Zero-custody, admin-less, non-upgradeable Solidity 0.8.26 batch settlement contract launched on 2026-12-14 for https://ailgns.dev/#/lpmatch: batchTransferWithIds (0xc824bdee) enforces Checks-Effects-Interactions by permanently setting executedOrder[msg.sender][orderId] = true before transferFrom and exposes isExecutedBatch (0xf9f3dd74) for same-block read-only checks, mathematically preventing double payouts on LP Carpool refunds, 541 rewards, and principal returns.",
           "url": "https://lgnswiki.org/en/glossary/#batch-transfer-v2-idempotency"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "aiswap-v2-launchpad",
+          "name": "AiSwap V2 & Genesis-Gated Token Launchpad (#/aiswap/launch)",
+          "description": "Permissionless PancakeSwap V2-compatible AMM & launcher on Anubis Chain (Router 0x477a...a982, 0.25% fee = 0.17% LP + 0.08% ops): launching requires >=1 Genesis .ailgns domain, a 1 AiLGNS fee, and >1 AiLGNS initial LP burned permanently to 0x...dEaD with fixed supply, 0% tax, and visible creator allocation (not an endorsement).",
+          "url": "https://lgnswiki.org/en/glossary/#aiswap-v2-launchpad"
         }
       ]
     }
