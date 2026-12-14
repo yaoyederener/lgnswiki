@@ -1,9 +1,51 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-14T13:54:40Z",
-  "total_answers": 752,
+  "updated_utc": "2026-12-14T14:49:49Z",
+  "total_answers": 788,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "花了 5 DAI 注册的 .ailgns 域名为什么是普通域名？买域名需要实名吗？",
+      "answer": "全站前 10,000 枚创世域名已于 2026-11-21 全部注册完，此后新注册的（如 5 DAI/年标准档）均为普通 .ailgns 域名，想要创世域名只能去域名市场购买。注册与持有均为链上开源 ERC-721 NFT 操作，全程无需任何实名认证（KYC），只要按时续费（含到期后 90 天宽限期）即永久归您的钱包所有。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "我的创世域名在另一个钱包里，怎么转到当前钱包？一定要转过来才能签到分红吗？",
+      "answer": "连接持有该创世域名的钱包打开 https://ailgns.dev/#/names，点进域名选择「🎁 转赠」并填写目标地址即可（平台免费，仅付极少 Anubis DAI Gas）。如果只为参加创世签到分红且币在主钱包、创世域名在小号，也可以不转域名，直接用主钱包在分红页进行一次 0 Gas「主钱包作保」签名绑定（切换作保对象需间隔 7 天）。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "买 1 个域名和买 5 个以上有什么区别？域名买在主号还是小号好？",
+      "answer": "2026-12-03 起从预言家入口每自注册 1 个普通域名给 5 次每日预测（不会因多买普通域名叠加单轮竞猜个数），10 分钟内批量买 2 个以上才送极速预言票，创世分红票数按持有创世域名数开平方计算。由于农场、荣耀榜、AutoAsk 免费额度均认「当前活跃钱包自身」的域名与主名字，建议优先确保常用主号持有一个自注册或创世域名并设为主名字。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "我在 DeBox 改了名字为什么还是拒绝入群或被移出大群？OTC 聊天能量值在哪里签到？",
+      "answer": "官方唯一群为「Ailgns OTC2群」。申请或重新入群前，务必确认是修改 DeBox「个人资料昵称」为「志愿者+名字」格式（而非仅改群备注），再通过官网弹窗二维码或官方链接申请；群审批权限由 DeBox 群设置控制。此外，DeBox 聊天能量值属于 DeBox App 自身规则，本站不设能量值签到。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "OTC 市场买卖的 AWAKE NFT 卡牌和官方质押锁定中的卡牌有什么区别？",
+      "answer": "OTC 市场交易的是处于自由流通状态的 AWAKE NFT 数字编号卡牌（在 #/scan 的「🃏 我的卡牌」可查，买家付 3% 手续费）；若卡牌已在官方协议中被装配锁定，锁定期间无法转出或在 OTC 挂单出售，须按官方规则解除锁定后方能自由流转。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": ".ailgns 域名无实名与永久归属边界、创世跨钱包转赠、多域名权益及 DeBox 入群百科",
+      "answer": "针对近 7 日真实提问中的高频困惑——「花 5 DAI 买的是普通域名还是创世域名」「买域名需要实名吗、买后是否永久归自己」「1 个与 5 个以上域名有何区别」「别的钱包里的创世域名如何挪过来」「买在主号还是小号」「AWAKE NFT 卡牌与 DeBox 改名被拒入群怎么处理」——本文依官方源码与公开规则整理中立操作百科。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
     {
       "lang": "zh",
       "question": "AilgnsBatchTransferV2 会保管或锁住用户的代币吗？",
@@ -1147,6 +1189,27 @@
     },
     {
       "lang": "zh",
+      "question": "What is Polygon LGNS vs Anubis LGNS?",
+      "answer": "分属 Polygon（ID 137，Gas 用 POL，DEX 卖税约 5%）与 Anubis（ID 6714，Gas 用 DAI，DEX 动态卖税约 45%–50%）的独立链上代币；两者余额互不通用，在 ailgns.dev OTC 分设独立盘口，因卖税差异造成两链市场报价明显不同。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#polygon-lgns-vs-anubis-lgns",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is DeBox Volunteer+Name Admission Rule?",
+      "answer": "加入官方「Ailgns OTC2群」与提交领奖核验的硬性前置条件：须先在 DeBox 个人资料（非仅群昵称）将名字改为「志愿者+名字」格式再申请入群，未改名申请会被拒绝或被群管移出。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#debox-volunteer-naming-rule",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "看群聊时弹出不明授权窗口误触刷脸确认（盲签自救指南）",
+      "answer": "用户在浏览聊天群或陌生 DApp 时突然弹出签名/交易确认框，未看清内容即被手机面容（Face ID）或指纹误确认。此类盲签极易触发恶意 ERC-20 无限授权、Permit2 扣款签名或 EIP-7702 扫币委托（0xef0100），导致钱包后续进币被秒转走。 应急止损三步：① 立即停止向该钱包转入任何新代币或 Gas；② 打开 https://ailgns.dev/#/scan/~/appr（📒 账本 → 🔑 授权检查），立刻取消所有标红「🚨 风险合约」及不认识的「❓ 未知合约」授权，并在 #/scan 核对近期异常转出或 EIP-7702 委托；③ 若发现异常委托或助记词风险，立刻将剩余资产转移至全新助记词钱包；若正在参与 LP 拼车，请立即前往 https://ailgns.dev/#/feedback 提交工单申请将原地址加入防盗黑名单冻结退款，防止黑客套走。",
+      "source_url": "https://lgnswiki.org/zh/security/#accidental-faceid-popup-confirm-recovery",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「V2 批量防重退款补领 / 被盗黑名单解冻」私聊钓鱼骗局",
       "answer": "骗子紧跟 2026-12-14 LP 拼车 AilgnsBatchTransferV2 升级热点，私聊用户谎称「旧退款订单卡在 V2 防重合约里需手动补签解锁」或「钱包被误拉入防盗黑名单需先转 5% 解冻押金/交助记词核验」，诱导点击仿冒链接签署恶意授权或 EIP-7702 扫币委托。 核实防线：AilgnsBatchTransferV2 零托管防重合约由官方撮合专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）统一调度发币，收款方无需任何「补领授权」或「解冻费」；所有订单状态均可在 https://ailgns.dev/#/scan 不连钱包只读核验，若钱包确实被盗冻结，唯一处理路径是前往 https://ailgns.dev/#/feedback 提交工单登记新备用地址。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-v2-refund-claim-and-blacklist-unfreeze-scam",
@@ -1340,6 +1403,48 @@
       "answer": "官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "Why did my 5 DAI registration create a normal .ailgns domain instead of a Genesis domain, and is KYC required?",
+      "answer": "All 10,000 Genesis domains sold out on 2026-11-21, so new registrations mint normal .ailgns domains; Genesis names must be bought on the secondary domain market. Registration requires zero KYC and grants full wallet custody as long as you renew within expiry plus the 90-day grace period.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "How do I move a Genesis domain from another wallet to my current wallet?",
+      "answer": "Connect the wallet holding the Genesis domain at https://ailgns.dev/#/names, select the name, and click Gift/Transfer to send it for only tiny DAI gas. For Genesis Dividends (#/bonus), you can also link a main wallet and sub-wallet via 0-gas Main-Wallet Guarantee without transferring.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "What is the difference between holding 1 domain vs 5+ domains, and should I buy on my main or sub-wallet?",
+      "answer": "Multiple normal domains do not stack Daily Oracle per-round guesses, though batching 2+ within 10 minutes earns Fast Oracle tickets and Genesis dividends scale by sqrt(Genesis count). Since Happy Farm, Honor Roll, and AutoAsk free access check the active wallet's own Primary Name, keep a self-registered or Genesis domain on your main working wallet.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Why was my DeBox group join request rejected after changing my name, and where do I check in for chat energy?",
+      "answer": "Verify that you updated your primary DeBox profile nickname (not just a group alias) using the exact 'Volunteer+Name' prefix shown in the ailgns.dev group modal before re-applying to Ailgns OTC2. DeBox chat energy belongs to the DeBox app itself—there is no chat-energy check-in on ailgns.dev.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Are AWAKE NFT cards on OTC the same as staked/locked protocol cards?",
+      "answer": "OTC trades unlocked, transferable AWAKE NFT numbered cards (visible under My Cards in https://ailgns.dev/#/scan, 3% buyer fee). Cards currently locked or assembled in the official protocol cannot be listed or transferred while locked.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": ".ailgns Domain KYC Policy, Normal vs Genesis, Cross-Wallet Transfers & DeBox Group Rules",
+      "answer": "Addressing top recent user questions—why a 5 DAI registration yields a normal domain instead of Genesis, whether KYC is required, how 1 vs 5+ domains affect rights, how to transfer or guarantee a Genesis domain across wallets, AWAKE NFT card lock states, and why DeBox group applications fail—this neutral wiki entry documents verified protocol rules. lgnswiki.org is an independent encyclopedia and anti-scam doc site; anubispulse.com is an independent telemetry portal.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "en",
@@ -2470,6 +2575,27 @@
     },
     {
       "lang": "en",
+      "question": "What is Polygon LGNS vs Anubis LGNS?",
+      "answer": "Separate on-chain LGNS tokens on Polygon (ID 137, POL gas, ~5% DEX sell tax) and Anubis Chain (ID 6714, DAI gas, ~45%–50% dynamic DEX sell tax). Balances do not cross automatically, and the tax difference drives distinct OTC orderbook pricing across the two markets.",
+      "source_url": "https://lgnswiki.org/en/glossary/#polygon-lgns-vs-anubis-lgns",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is DeBox Volunteer+Name Admission Rule?",
+      "answer": "Mandatory DeBox profile naming prerequisite for joining the official Ailgns OTC2 group and claiming event rewards: users must update their primary DeBox profile nickname to the required Chinese 'Volunteer+Name' prefix format shown on ailgns.dev before applying, or admission requests are rejected.",
+      "source_url": "https://lgnswiki.org/en/glossary/#debox-volunteer-naming-rule",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Accidental Biometric (Face ID / Fingerprint) Confirmation on Unread Wallet Popups",
+      "answer": "While browsing chat groups or external links, an unexpected wallet prompt may trigger biometric confirmation before the user reads the payload—potentially granting malicious ERC-20 unlimited approvals, Permit2 transfers, or an EIP-7702 (0xef0100) sweeper delegation that drains future deposits automatically. Immediate Recovery Steps: (1) Stop sending any new tokens or gas to the affected wallet immediately; (2) Open https://ailgns.dev/#/scan/~/appr (Ledger -> Approval Check) to revoke all flagged Risk Contracts and unfamiliar Unknown Contracts, and inspect recent transactions or EIP-7702 code on #/scan; (3) If unauthorized delegation or key risk is suspected, move remaining assets immediately to a brand-new wallet with a fresh seed phrase, and submit a ticket via https://ailgns.dev/#/feedback if you hold an LP Carpool share so the compromised address is frozen on the anti-theft blacklist.",
+      "source_url": "https://lgnswiki.org/en/security/#accidental-faceid-popup-confirm-recovery",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'V2 Batch Refund Claim / Blacklist Unfreeze' DM Phishing Scam",
       "answer": "Exploiting the 2026-12-14 AilgnsBatchTransferV2 upgrade on LP Carpool, scammers DM users claiming a refund is 'stuck in V2 idempotency lock' or 'frozen on the anti-theft blacklist' and demand an upfront unfreeze deposit, seed phrase, or malicious EIP-7702 approval on a spoofed page. Verified defense: Recipients never sign an approval or pay an unfreeze fee to receive AilgnsBatchTransferV2 payouts or refunds from 0x5b4946b040d1cc4730a54949c51bbdb622258389. Verify settlement status read-only at https://ailgns.dev/#/scan; legitimate compromised-wallet reviews are handled solely via https://ailgns.dev/#/feedback.",
       "source_url": "https://lgnswiki.org/en/security/#fake-v2-refund-claim-and-blacklist-unfreeze-scam",
@@ -2663,6 +2789,48 @@
       "answer": "Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT. Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20).",
       "source_url": "https://lgnswiki.org/en/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "5 DAI로 등록한 .ailgns가 제네시스가 아니라 일반 도메인인 이유와 실명인증 필요 여부는 무엇인가요?",
+      "answer": "10,000개의 제네시스 도메인은 2026-11-21 모두 마감되어 현재 신규 등록은 일반 도메인으로 발행되며 제네시스는 마켓에서 구매해야 합니다. KYC 실명인증은 전혀 없으며 만료 후 90일 유예 기간 내 갱신 시 지갑에 영구 귀속됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "다른 지갑에 있는 제네시스 도메인을 현재 지갑으로 어떻게 옮기나요?",
+      "answer": "제네시스 도메인을 보유한 지갑으로 https://ailgns.dev/#/names 에 연결해 해당 이름 화면에서 '선물하기(Transfer)'를 누르면 가스비만으로 이전됩니다. 제네시스 배당 출석만 원하면 0가스 메인 지갑 보증 기능을 쓸 수도 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "도메인 1개와 5개 이상 보유의 차이 및 메인 지갑 vs 서브 지갑 선택 기준은 무엇인가요?",
+      "answer": "일반 도메인을 여러 개 보유해도 데일리 오라클 회차당 입력 개수는 늘어나지 않으며, 10분 내 2개 이상 일괄 등록 시 패스트 오라클 티켓이 지급되고 제네시스 배당은 제곱근으로 표가 계산됩니다. 해피 팜·명예의 전당·AutoAsk 무료 할당은 활성 지갑 본인의 대표 이름을 검사하므로 주 사용 지갑에 두는 것이 적합합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "DeBox 프로필 이름을 바꿨는데도 그룹 입장이 거절되는 이유와 채팅 에너지는 어디서 받나요?",
+      "answer": "그룹 별명이 아니라 DeBox 기본 프로필 닉네임을 ailgns.dev 그룹 팝업이 안내하는 '봉사자+이름' 중국어 접두사 규격에 맞게 바꿨는지 확인 후 다시 신청하세요. DeBox 채팅 에너지는 DeBox 앱 자체 규칙이며 본 사이트에는 에너지 출석 기능이 없습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "OTC의 AWAKE NFT 카드와 프로토콜 잠금 카드는 같은 것인가요?",
+      "answer": "OTC 마켓에서는 잠금 해제되어 자유 전송이 가능한 AWAKE NFT 번호 카드만 거래됩니다(#/scan 내 카드 확인, 3% 구매자 수수료). 공식 프로토콜에 장착·잠금된 카드는 잠금 해제 전까지 등록하거나 전송할 수 없습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": ".ailgns 도메인 비실명·영구 소유 범위, 제네시스 지갑 이전, 다수 보유 차이 및 DeBox 입장 규칙 백과",
+      "answer": "최근 7일 고객 질문 중 빈도가 높았던 '5 DAI 등록이 왜 일반 도메인인가', '실명인증(KYC) 여부와 영구 소유 범위', '1개 vs 5개 이상 보유 차이', '다른 지갑의 제네시스 도메인 이동 방법', 'AWAKE NFT 카드 잠금 구분', 'DeBox 그룹 이름 변경 후 거절 대응'을 공식 코드와 규칙 기준으로 정리한 중립 백과입니다. lgnswiki.org는 독립 백과·사기 예방 사이트이며 anubispulse.com은 독립 온체인 데이터 사이트입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "ko",
@@ -3772,6 +3940,27 @@
     },
     {
       "lang": "ko",
+      "question": "What is Polygon LGNS vs Anubis LGNS?",
+      "answer": "Polygon(ID 137, POL 가스, DEX 매도세 약 5%)과 Anubis(ID 6714, DAI 가스, 동적 매도세 약 45%–50%)에 각각 존재하는 별도 토큰으로 잔액이 분리되어 있으며 세율 차이로 OTC 호가가 다르게 형성됩니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#polygon-lgns-vs-anubis-lgns",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is DeBox Volunteer+Name Admission Rule?",
+      "answer": "공식 Ailgns OTC2 그룹 입장 및 이벤트 보상 수령을 위한 필수 DeBox 프로필 규칙: 신청 전 DeBox 기본 프로필 닉네임을 ailgns.dev 팝업에 안내된 중국어 '봉사자+이름' 접두사 형식으로 변경해야 승인됩니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#debox-volunteer-naming-rule",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "채팅방 탐색 중 미확인 지갑 팝업 Face ID·지문 오승인(블라인드 서명) 긴급 복구",
+      "answer": "채팅방이나 외부 링크를 보는 도중 갑자기 뜬 지갑 승인 창을 내용을 확인하지 못한 채 생체인증(Face ID/지문)으로 승인하면 악성 ERC-20 무제한 승인, Permit2 서명 또는 EIP-7702(0xef0100) 자동 탈취 위임이 실행되어 입금 즉시 자산이 유출될 수 있습니다. 긴급 대응 3단계: (1) 해당 지갑으로 추가 토큰이나 가스비를 절대 송금하지 마십시오; (2) 즉시 https://ailgns.dev/#/scan/~/appr (원장 -> 승인 점검)을 열어 위험 컨트랙트와 낯선 미확인 승인을 모두 취소하고 #/scan 에서 이상 이체 또는 EIP-7702 위임 여부를 점검하십시오; (3) 비정상 위임이나 키 노출이 의심되면 잔여 자산을 즉시 새 니모닉 지갑으로 옮기고, LP 카풀 참여 중이라면 https://ailgns.dev/#/feedback 으로 티켓을 접수해 도난 방지 블랙리스트 환불 동결을 요청하십시오.",
+      "source_url": "https://lgnswiki.org/ko/security/#accidental-faceid-popup-confirm-recovery",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "가짜 'V2 일괄 환불 재청구 / 도난 블랙리스트 해제' DM 피싱 사기",
       "answer": "사기꾼들이 2026-12-14 LP 카풀 AilgnsBatchTransferV2 업그레이드를 악용해 '환불이 V2 중복방지 컨트랙트에 묶여 추가 서명이 필요하다'거나 '블랙리스트 해제를 위해 보증금·시드 구문을 내야 한다'며 가짜 사이트 승인이나 악성 EIP-7702 위임을 유도합니다. 검증된 대응: 수령인은 0x5b4946b040d1cc4730a54949c51bbdb622258389로부터 V2 환불·배당을 받기 위해 별도 승인이나 해제 비용을 낼 필요가 없습니다. 모든 정산 상태는 지갑 연결 없이 https://ailgns.dev/#/scan 에서 확인하고, 실제 도난 복구는 https://ailgns.dev/#/feedback 티켓으로만 진행하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-v2-refund-claim-and-blacklist-unfreeze-scam",
@@ -3965,6 +4154,48 @@
       "answer": "공식 Anubis→Polygon 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속이나 시드 구문을 요구합니다. 또한 TRON TRC20 USDT는 지원되지 않습니다. 7,200블록 확정은 누구도 앞당길 수 없으며, 진행 상태는 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서만 조회하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "5 DAI देने पर सामान्य डोमेन क्यों मिला और क्या .ailgns डोमेन के लिए KYC जरूरी है?",
+      "answer": "सभी 10,000 जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं, इसलिए नए पंजीकरण सामान्य डोमेन देते हैं और जेनेसिस केवल सेकेंडरी मार्केट में मिलते हैं। इसके लिए कोई KYC नहीं चाहिए और 90-दिन ग्रेस अवधि सहित नवीनीकरण करने पर स्वामित्व आपके वॉलेट में बना रहता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "दूसरे वॉलेट में मौजूद जेनेसिस डोमेन को वर्तमान वॉलेट में कैसे लाएं?",
+      "answer": "जिस वॉलेट में जेनेसिस डोमेन है उसे https://ailgns.dev/#/names से जोड़कर 'Gift/Transfer' द्वारा केवल मामूली DAI गैस में भेजें, या जेनेसिस डिविडेंड चेक-इन के लिए 0-गैस Main-Wallet Guarantee उपयोग करें।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "1 डोमेन बनाम 5+ डोमेन खरीदने में क्या अंतर है और मुख्य या उप-वॉलेट में से कहां खरीदें?",
+      "answer": "कई सामान्य डोमेन से डेली ओरेकल के प्रति-राउंड दांव नहीं बढ़ते, जबकि 10 मिनट में 2+ बैच पंजीकरण पर फास्ट ओरेकल टिकट मिलते हैं और जेनेसिस डिविडेंड टिकट वर्गमूल (sqrt) से गिने जाते हैं। हैप्पी फार्म, ऑनर रोल व AutoAsk मुफ्त कोटा सक्रिय वॉलेट के प्राथमिक नाम को जांचते हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "नाम बदलने के बाद भी DeBox ग्रुप में प्रवेश क्यों अस्वीकार हुआ और चैट एनर्जी चेक-इन कहां है?",
+      "answer": "सुनिश्चित करें कि आपने ग्रुप निकनेम नहीं बल्कि अपनी मुख्य DeBox प्रोफाइल का नाम ailgns.dev ग्रुप मॉडल में दिखाए गए अनिवार्य 'Volunteer+Name' प्रारूप में बदला है, फिर पुनः आवेदन करें। DeBox चैट एनर्जी DeBox ऐप की आंतरिक प्रणाली है, वेबसाइट पर इसका चेक-इन नहीं है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या OTC पर बिकने वाले AWAKE NFT कार्ड आधिकारिक प्रोटोकॉल में लॉक कार्ड के समान हैं?",
+      "answer": "OTC पर केवल अनलॉक और स्वतंत्र रूप से ट्रांसफर योग्य AWAKE NFT क्रमांकित कार्ड ट्रेड होते हैं (#/scan में 'My Cards' देखें, 3% खरीदार शुल्क); प्रोटोकॉल में लॉक कार्ड अनलॉक हुए बिना सूचीबद्ध नहीं हो सकते।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": ".ailgns डोमेन बिना-KYC और स्थायी स्वामित्व नियम, वॉलेट ट्रांसफर, बहु-डोमेन लाभ व DeBox नियम",
+      "answer": "पिछले 7 दिनों के वास्तविक ग्राहक प्रश्नों—5 DAI में सामान्य बनाम जेनेसिस डोमेन, KYC आवश्यकता, 1 बनाम 5+ डोमेन के लाभ, दूसरे वॉलेट से जेनेसिस डोमेन लाना, AWAKE NFT कार्ड लॉक स्थिति और DeBox ग्रुप नियम—पर आधारित तटस्थ ज्ञानकोश प्रविष्टि। lgnswiki.org एक स्वतंत्र विश्वकोश व सुरक्षा साइट है और anubispulse.com एक स्वतंत्र ऑन-चेन डेटा पोर्टल है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "hi",
@@ -5071,6 +5302,27 @@
       "answer": "Anubis Chain पर PancakeSwap V2 संगत AMM और लॉन्चर (Router 0x477a...a982, 0.25% शुल्क = 0.17% LP + 0.08% ऑप्स): टोकन लॉन्च के लिए >=1 जेनेसिस .ailgns डोमेन, 1 AiLGNS शुल्क और >1 AiLGNS प्रारंभिक LP को 0x...dEaD में स्थायी रूप से बर्न करना आवश्यक है (यह किसी मूल्य की गारंटी नहीं है)।",
       "source_url": "https://lgnswiki.org/hi/glossary/#aiswap-v2-launchpad",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Polygon LGNS vs Anubis LGNS?",
+      "answer": "Polygon (ID 137, POL गैस, ~5% DEX सेल टैक्स) और Anubis Chain (ID 6714, DAI गैस, ~45%–50% सेल टैक्स) पर अलग-अलग LGNS टोकन, जिनका बैलेंस अलग रहता है और टैक्स अंतर के कारण दोनों के OTC भाव भिन्न होते हैं।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#polygon-lgns-vs-anubis-lgns",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is DeBox Volunteer+Name Admission Rule?",
+      "answer": "आधिकारिक Ailgns OTC2 ग्रुप में शामिल होने और पुरस्कार क्लेम के लिए अनिवार्य DeBox नियम: आवेदन से पहले अपनी मुख्य DeBox प्रोफाइल का नाम ailgns.dev पॉपअप में दिखाए गए अनिवार्य 'Volunteer+Name' प्रारूप में बदलना आवश्यक है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#debox-volunteer-naming-rule",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "चैट ग्रुप देखते समय अनजान वॉलेट पॉपअप पर गलती से फेस-ID/फिंगरप्रिंट पुष्टि (ब्लाइंड साइन रिकवरी)",
+      "answer": "चैट ग्रुप या बाहरी लिंक देखते समय अचानक आए पॉपअप को पढ़े बिना फेस-ID या फिंगरप्रिंट से कन्फर्म करने पर दुर्भावनापूर्ण ERC-20 अनलिमिटेड अप्रूवल, Permit2 हस्ताक्षर या EIP-7702 (0xef0100) स्वीपर डेलिगेशन सक्रिय हो सकता है, जिससे वॉलेट में आने वाले नए फंड तुरंत निकल जाते हैं। तत्काल सुरक्षा कदम: (1) उस वॉलेट में कोई भी नया टोकन या गैस भेजना तुरंत बंद करें; (2) https://ailgns.dev/#/scan/~/appr (लेजर -> अप्रूवल जांच) खोलकर सभी जोखिम वाले और अनजान कॉन्ट्रैक्ट अप्रूवल रद्द करें तथा #/scan पर असामान्य लेनदेन या EIP-7702 जांचें; (3) यदि अनधिकृत डेलिगेशन या कुंजी जोखिम दिखे, तो बची हुई संपत्ति तुरंत नए सीड वाक्यांश वाले वॉलेट में भेजें और LP कारपूल में हिस्सेदारी होने पर https://ailgns.dev/#/feedback पर टिकट दर्ज कर रिफंड फ्रीज करवाएं।",
+      "source_url": "https://lgnswiki.org/hi/security/#accidental-faceid-popup-confirm-recovery",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

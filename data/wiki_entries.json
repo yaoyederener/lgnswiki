@@ -2,6 +2,209 @@
   "version": 1,
   "entries": [
     {
+      "slug": "ailgns-domain-kyc-multi-holding-transfer-and-debox-rules",
+      "section": "basics",
+      "updated": "2026-12-14",
+      "infobox": [
+        [
+          "Token Standard & KYC",
+          "Anubis ERC-721 NFT · Zero KYC / Permissionless"
+        ],
+        [
+          "Normal vs Genesis",
+          "5 DAI/yr (5+ EN / 3+ ZH) · 10,000 Genesis Sold Out (2026-11-21)"
+        ],
+        [
+          "Renewal & Grace Period",
+          "1–100 Years · 90-Day Owner-Only Grace Period"
+        ],
+        [
+          "Cross-Wallet Move",
+          "Free Gift Transfer (Gas Only) or 0-Gas Main-Wallet Guarantee"
+        ],
+        [
+          "AWAKE NFT Cards",
+          "Numbered Tradeable NFTs (#/scan My Cards) · Locked Cards Non-Transferable"
+        ],
+        [
+          "Official DeBox Group",
+          "Ailgns OTC2 (Profile Must Use Required Volunteer+Name Prefix)"
+        ]
+      ],
+      "keywords": [
+        ".ailgns 域名 实名 创世域名 普通域名 5DAI",
+        "创世域名跨钱包转赠 主钱包作保 多域名权益",
+        "AWAKE NFT 卡牌 DeBox 二群 志愿者改名",
+        "ailgns domain KYC genesis vs normal transfer guarantee",
+        "multiple ailgns domains benefits AWAKE NFT DeBox group",
+        "ailgns 도메인 실명인증 제네시스 일반도메인 다계정 이체",
+        "ailgns डोमेन KYC जेनेसिस सामान्य डोमेन ट्रांसफर DeBox नियम"
+      ],
+      "action_url": "https://ailgns.dev/#/names",
+      "locales": {
+        "zh": {
+          "title": ".ailgns 域名无实名与永久归属边界、创世跨钱包转赠、多域名权益及 DeBox 入群百科",
+          "summary": "针对近 7 日真实提问中的高频困惑——「花 5 DAI 买的是普通域名还是创世域名」「买域名需要实名吗、买后是否永久归自己」「1 个与 5 个以上域名有何区别」「别的钱包里的创世域名如何挪过来」「买在主号还是小号」「AWAKE NFT 卡牌与 DeBox 改名被拒入群怎么处理」——本文依官方源码与公开规则整理中立操作百科。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+          "sections": [
+            [
+              "一、为什么 5 DAI 买到的是普通域名？需要实名吗、是否永久归自己？",
+              "① 创世域名已绝版售罄：全站前 10,000 枚付费注册并带永久「#编号」的🌟 创世域名已于 2026-11-21 全部铸造完毕，此后所有新注册（英文/数字 5 位及以上或中文 3 字及以上 5 DAI/年；中文 2 字 50 DAI、英文 4 位 160 DAI、3 位 640 DAI；2026-11-27 起仅支持 DAI 或 AiLGNS 付款）均为普通 .ailgns 域名；想获得创世域名只能前往 https://ailgns.dev/#/names 二级市场「🌟 创世域名」栏目购买（买家付 3% 手续费，务必避开私下渠道以防买到涉嫌被盗黑名单域名）；② 全程零实名（无需 KYC）：.ailgns 域名是部署在 Anubis 链（Chain ID 6714）上的开源、无管理员、不可升级 ERC-721 NFT，连钱包即可注册与持有，不采集身份证或实名信息（仅站内前端隐藏含历任国家领导人姓名及谐音的名字）；③ 归属与续费边界：一旦铸造或购入即直接归当前钱包永久所有、平台无法收回，但须在到期前或到期后 90 天宽限期内完成续费（宽限期过后任何人均可重新注册，含创世编号亦会随名字归新主人）。"
+            ],
+            [
+              "二、创世域名在别的钱包怎么挪过来？买 1 个与多个域名、主号与小号有何区别？",
+              "① 跨钱包转移与免挪动「作保」：若创世域名在 A 钱包，连接 A 钱包打开 https://ailgns.dev/#/names 查到该域名后点「🎁 转赠」即可免费转至 B 钱包（仅花极少 Anubis DAI Gas）。若只为参加创世签到分红（#/bonus）且代币/LP 留在主钱包、创世域名在小号，无需转出域名——用放币的主钱包在分红页填小号地址做一次 0 Gas「主钱包作保」签名即可合并计算持仓门槛（切换作保对象有 7 天冷却）；② 买 1 个 vs 买多个域名的差异：a）每日预言家：自 2026-12-03 起，从预言家页入口每自注册 1 枚普通域名可获 5 次预测机会（2026-11-30 前已自注册满 5 枚普通域名或持有 ≥1 枚创世域名则享永久资格；每轮猜几个数仅看主名字字符档位，多个域名不叠加次数）；b）创世签到分红：每日票数按钱包内创世域名枚数开平方计算（1 枚 1 票、4 枚 2 票、9 枚 3 票）；c）极速预言家：同一钱包 10 分钟内批量注册 ≥2 枚域名才送极速票（1 DAI = 1 票，只买 1 个无票）；d）免费空投：每个域名终身限领 1 次；③ 主号还是小号买：开心农场、荣耀榜、每日预言家、空投及 AutoAsk 每日 5 次免费前沿体验均校验「当前使用钱包自身」是否持有并设为主名字（农场与荣耀榜更要求自己注册的域名或创世域名）。至于官方 PowerLedger 算力合约（participate(uint256)），谁签名算力就永久记在谁名下，百科不提供多号收益最大化投资建议。"
+            ],
+            [
+              "三、域名的生态用途、AWAKE NFT 卡牌属性与 DeBox 改名入群核验",
+              "① .ailgns 域名核心用途：设为主名字后全站替代 0x 地址显示（OTC/荣耀榜/账本防转错）、解锁链上留言（💬 给 TA 留言）与链上广场发帖、参加每日/极速预言家与创世分红、进入开心农场、登录 https://autoask.dev 享每日 5 次前沿大模型免费额度（含 1 张 Nano Banana 3 生图）、持 1 枚创世域名解锁一键发币，以及后续优先面向域名持有者的生态活动；② AWAKE NFT 卡牌区别：OTC 卡牌市场的「AWAKE NFT」是按纯数字编号区分的链上 NFT（无图片，可在 https://ailgns.dev/#/scan「🃏 我的卡牌」查看），仅处于未锁定/未装配状态的卡牌可自由挂单与转赠（买家付 3% 费），已被官方协议装配锁定的卡牌在锁定期间不可转移或挂单；③ DeBox 官方群改名与「能量值」说明：官方唯一交流群为「Ailgns OTC2群」（https://m.debox.pro/group?id=pnydd9dc&code=xh7jo4gp），进群（或因未改名被移出后重新申请）前必须先把 DeBox 个人资料昵称改为「志愿者+名字」（例如 志愿者+小张），否则系统或管理员会拒绝入群；DeBox 群审批与禁言属 DeBox 自身群设置，本站无权修改。另请注意，DeBox 聊天「能量值」属于 DeBox App 内置机制，本站没有 DeBox 聊天能量签到入口，站内签到仅指创世域名分红与开心农场签到。"
+            ]
+          ],
+          "faq": [
+            [
+              "花了 5 DAI 注册的 .ailgns 域名为什么是普通域名？买域名需要实名吗？",
+              "全站前 10,000 枚创世域名已于 2026-11-21 全部注册完，此后新注册的（如 5 DAI/年标准档）均为普通 .ailgns 域名，想要创世域名只能去域名市场购买。注册与持有均为链上开源 ERC-721 NFT 操作，全程无需任何实名认证（KYC），只要按时续费（含到期后 90 天宽限期）即永久归您的钱包所有。"
+            ],
+            [
+              "我的创世域名在另一个钱包里，怎么转到当前钱包？一定要转过来才能签到分红吗？",
+              "连接持有该创世域名的钱包打开 https://ailgns.dev/#/names，点进域名选择「🎁 转赠」并填写目标地址即可（平台免费，仅付极少 Anubis DAI Gas）。如果只为参加创世签到分红且币在主钱包、创世域名在小号，也可以不转域名，直接用主钱包在分红页进行一次 0 Gas「主钱包作保」签名绑定（切换作保对象需间隔 7 天）。"
+            ],
+            [
+              "买 1 个域名和买 5 个以上有什么区别？域名买在主号还是小号好？",
+              "2026-12-03 起从预言家入口每自注册 1 个普通域名给 5 次每日预测（不会因多买普通域名叠加单轮竞猜个数），10 分钟内批量买 2 个以上才送极速预言票，创世分红票数按持有创世域名数开平方计算。由于农场、荣耀榜、AutoAsk 免费额度均认「当前活跃钱包自身」的域名与主名字，建议优先确保常用主号持有一个自注册或创世域名并设为主名字。"
+            ],
+            [
+              "我在 DeBox 改了名字为什么还是拒绝入群或被移出大群？OTC 聊天能量值在哪里签到？",
+              "官方唯一群为「Ailgns OTC2群」。申请或重新入群前，务必确认是修改 DeBox「个人资料昵称」为「志愿者+名字」格式（而非仅改群备注），再通过官网弹窗二维码或官方链接申请；群审批权限由 DeBox 群设置控制。此外，DeBox 聊天能量值属于 DeBox App 自身规则，本站不设能量值签到。"
+            ],
+            [
+              "OTC 市场买卖的 AWAKE NFT 卡牌和官方质押锁定中的卡牌有什么区别？",
+              "OTC 市场交易的是处于自由流通状态的 AWAKE NFT 数字编号卡牌（在 #/scan 的「🃏 我的卡牌」可查，买家付 3% 手续费）；若卡牌已在官方协议中被装配锁定，锁定期间无法转出或在 OTC 挂单出售，须按官方规则解除锁定后方能自由流转。"
+            ]
+          ]
+        },
+        "en": {
+          "title": ".ailgns Domain KYC Policy, Normal vs Genesis, Cross-Wallet Transfers & DeBox Group Rules",
+          "summary": "Addressing top recent user questions—why a 5 DAI registration yields a normal domain instead of Genesis, whether KYC is required, how 1 vs 5+ domains affect rights, how to transfer or guarantee a Genesis domain across wallets, AWAKE NFT card lock states, and why DeBox group applications fail—this neutral wiki entry documents verified protocol rules. lgnswiki.org is an independent encyclopedia and anti-scam doc site; anubispulse.com is an independent telemetry portal.",
+          "sections": [
+            [
+              "1. Why 5 DAI Registers a Normal Domain, Zero-KYC Policy & Renewal Boundaries",
+              "First, all 10,000 numbered Genesis .ailgns domains (#1–#10,000) sold out on 2026-11-21. Any new registration today (5 DAI/yr for 5+ alphanumeric or 3+ Chinese characters; shorter names cost 50/160/640 DAI/yr, payable only in DAI or AiLGNS since 2026-11-27) mints a normal .ailgns domain. Genesis domains are only available on the secondary market at https://ailgns.dev/#/names (3% buyer fee; avoid private off-market buys that risk blacklisted stolen domains). Second, zero KYC is required: every .ailgns domain is an open-source, admin-less, non-upgradeable ERC-721 NFT on Anubis Chain (ID 6714) requiring only a wallet transaction (site display only hides names matching national leader names). Third, once minted or purchased, the NFT belongs exclusively to your wallet and cannot be seized by the platform, provided you renew before expiration plus the 90-day owner-only grace period."
+            ],
+            [
+              "2. Moving Genesis Domains Across Wallets, 1 vs 5+ Domains & Main vs Sub-Wallets",
+              "To move a Genesis domain from Wallet A to Wallet B, connect Wallet A on https://ailgns.dev/#/names, open the domain, and click Gift/Transfer (0 platform fee, minimal Anubis DAI gas). Alternatively, for Genesis Dividend check-ins (#/bonus) where tokens/LP stay in your main wallet and the Genesis domain sits in a sub-wallet, use the 0-gas Main-Wallet Guarantee binding instead of transferring (7-day switch cooldown). Comparing 1 vs multiple domains: (1) Daily Oracle: since 2026-12-03, each normal domain registered via the Oracle page grants 5 predictions (pre-2026-11-30 holders of 5+ self-registered normal domains or >=1 Genesis domain keep permanent access; guesses per round depend on Primary Name length tier, not domain count); (2) Genesis Dividends: daily tickets equal sqrt(Genesis domains held) (1->1, 4->2, 9->3); (3) Fast Oracle: registering 2+ domains within 10 minutes mints 1 ticket per 1 DAI spent (1 domain gives 0 tickets); (4) Free Airdrop: 1 claim per domain lifetime. Because Happy Farm, Honor Roll, Daily Oracle, Airdrop, and AutoAsk free queries (5/day including 1 Nano Banana 3 image on https://autoask.dev) check the active wallet's own Primary Name (and Happy Farm / Honor Roll require a self-registered or Genesis domain), keep an active Primary Name on the wallet you actually use."
+            ],
+            [
+              "3. Long-Term Utility, AWAKE NFT Cards & DeBox Group Admission / Energy Clarifications",
+              ".ailgns domains serve as human-readable Primary Names across OTC, Honor Roll, and the Ledger (#/scan), unlock on-chain messaging and Chain Square posts, gate Oracle/Dividend/Farm/AutoAsk free quotas, and let 1+ Genesis holders use One-Click Token Launch. On OTC, AWAKE NFT cards are numbered ERC-721 tokens (no image preview, viewable under My Cards in #/scan; 3% buyer fee); cards locked or assembled inside the official protocol cannot be listed or transferred until unlocked. For DeBox community access, the sole official group is Ailgns OTC2 (https://m.debox.pro/group?id=pnydd9dc&code=xh7jo4gp): before applying (or re-applying after removal), you must change your main DeBox profile nickname to the required Chinese 'Volunteer+Name' prefix format shown inside the ailgns.dev group modal—otherwise applications are rejected. Group approvals and muting are governed by DeBox settings, and DeBox chat 'energy points' belong to the DeBox app itself (ailgns.dev has no chat-energy check-in)."
+            ]
+          ],
+          "faq": [
+            [
+              "Why did my 5 DAI registration create a normal .ailgns domain instead of a Genesis domain, and is KYC required?",
+              "All 10,000 Genesis domains sold out on 2026-11-21, so new registrations mint normal .ailgns domains; Genesis names must be bought on the secondary domain market. Registration requires zero KYC and grants full wallet custody as long as you renew within expiry plus the 90-day grace period."
+            ],
+            [
+              "How do I move a Genesis domain from another wallet to my current wallet?",
+              "Connect the wallet holding the Genesis domain at https://ailgns.dev/#/names, select the name, and click Gift/Transfer to send it for only tiny DAI gas. For Genesis Dividends (#/bonus), you can also link a main wallet and sub-wallet via 0-gas Main-Wallet Guarantee without transferring."
+            ],
+            [
+              "What is the difference between holding 1 domain vs 5+ domains, and should I buy on my main or sub-wallet?",
+              "Multiple normal domains do not stack Daily Oracle per-round guesses, though batching 2+ within 10 minutes earns Fast Oracle tickets and Genesis dividends scale by sqrt(Genesis count). Since Happy Farm, Honor Roll, and AutoAsk free access check the active wallet's own Primary Name, keep a self-registered or Genesis domain on your main working wallet."
+            ],
+            [
+              "Why was my DeBox group join request rejected after changing my name, and where do I check in for chat energy?",
+              "Verify that you updated your primary DeBox profile nickname (not just a group alias) using the exact 'Volunteer+Name' prefix shown in the ailgns.dev group modal before re-applying to Ailgns OTC2. DeBox chat energy belongs to the DeBox app itself—there is no chat-energy check-in on ailgns.dev."
+            ],
+            [
+              "Are AWAKE NFT cards on OTC the same as staked/locked protocol cards?",
+              "OTC trades unlocked, transferable AWAKE NFT numbered cards (visible under My Cards in https://ailgns.dev/#/scan, 3% buyer fee). Cards currently locked or assembled in the official protocol cannot be listed or transferred while locked."
+            ]
+          ]
+        },
+        "ko": {
+          "title": ".ailgns 도메인 비실명·영구 소유 범위, 제네시스 지갑 이전, 다수 보유 차이 및 DeBox 입장 규칙 백과",
+          "summary": "최근 7일 고객 질문 중 빈도가 높았던 '5 DAI 등록이 왜 일반 도메인인가', '실명인증(KYC) 여부와 영구 소유 범위', '1개 vs 5개 이상 보유 차이', '다른 지갑의 제네시스 도메인 이동 방법', 'AWAKE NFT 카드 잠금 구분', 'DeBox 그룹 이름 변경 후 거절 대응'을 공식 코드와 규칙 기준으로 정리한 중립 백과입니다. lgnswiki.org는 독립 백과·사기 예방 사이트이며 anubispulse.com은 독립 온체인 데이터 사이트입니다.",
+          "sections": [
+            [
+              "1. 5 DAI 등록이 일반 도메인인 이유, 무실명(KYC 없음) 및 소유권 경계",
+              "최초 유료 등록 10,000개의 고유 번호(#1–#10,000) 제네시스 .ailgns 도메인은 2026-11-21 전량 매진되었습니다. 이후 신규 등록(영문·숫자 5자 이상 5 DAI/년, 2026-11-27부터 DAI 또는 AiLGNS 결제만 지원)은 모두 일반 도메인이며, 제네시스 도메인은 2차 마켓(https://ailgns.dev/#/names, 구매자 3% 수수료)에서만 매수할 수 있습니다. .ailgns는 Anubis 체인(ID 6714)의 관리자 없는 오픈소스 ERC-721 NFT로 실명인증이 전혀 필요 없으며, 만료 전 또는 만료 후 90일 유예 기간 내에 갱신하면 지갑에 영구 귀속됩니다(단, 유예 기간 경과 시 타인이 재등록 가능)."
+            ],
+            [
+              "2. 타 지갑 제네시스 도메인 이전, 1개 vs 다수 보유 차이 및 메인·서브 지갑 기준",
+              "다른 지갑에 있는 제네시스 도메인은 해당 지갑으로 https://ailgns.dev/#/names 에 접속해 '선물하기(Transfer)'를 누르면 무료(소량 DAI 가스만 부담)로 옮길 수 있습니다. 제네시스 배당 출석(#/bonus)만 목적이라면 코인이 있는 메인 지갑에서 0가스 '메인 지갑 보증(Guarantee)' 서명으로 서브 지갑의 제네시스 도메인과 합산 인증할 수 있습니다(변경 쿨타임 7일). 다수 보유 차이: ① 데일리 오라클은 2026-12-03 이후 오라클 경로 자체 등록 도메인 1개당 5회 예측권을 주며(2026-11-30 이전 5개 이상 등록자 또는 제네시스 보유자는 영구 자격, 회차별 입력 개수는 대표 이름 글자 등급 기준); ② 제네시스 배당 표는 보유 수량의 제곱근(1->1표, 4->2표, 9->3표)으로 산정; ③ 패스트 오라클은 10분 내 2개 이상 일괄 등록 시에만 1 DAI당 1표 부여(1개만 등록 시 0표); ④ 무료 에어드랍은 도메인당 생애 1회 제한입니다. 해피 팜·명예의 전당·AutoAsk(https://autoask.dev) 일일 무료 5회는 현재 사용 중인 지갑 자체의 대표 이름을 확인하므로 주 사용 지갑에 자체 등록 또는 제네시스 도메인을 두는 것이 유리합니다."
+            ],
+            [
+              "3. 도메인 활용처, AWAKE NFT 카드 구분 및 DeBox 그룹 승인·에너지 안내",
+              ".ailgns 도메인은 OTC·명예의 전당·원장의 대표 이름 표기, 온체인 메시지·광장 글쓰기, 오라클·배당·팜·AutoAsk 무료 체험, 제네시스 1개 이상 보유 시 원클릭 토큰 발행 등에 쓰입니다. OTC의 AWAKE NFT 카드는 이미지 없이 번호로 구분되는 NFT(#/scan '내 카드'에서 확인, 구매자 3% 수수료)로, 공식 프로토콜에서 조립·잠금된 카드는 잠금 중 매도나 전송이 불가합니다. 공식 DeBox 채팅방은 'Ailgns OTC2'이며, 입장(또는 미개명 강퇴 후 재입장) 전 반드시 DeBox 프로필 닉네임을 ailgns.dev 그룹 팝업에 안내된 중국어 '봉사자+이름' 접두사 형식으로 변경해야 승인됩니다. 또한 DeBox 채팅 '에너지'는 DeBox 앱 자체 시스템이며 ailgns.dev에는 채팅 에너지 출석 기능이 없습니다."
+            ]
+          ],
+          "faq": [
+            [
+              "5 DAI로 등록한 .ailgns가 제네시스가 아니라 일반 도메인인 이유와 실명인증 필요 여부는 무엇인가요?",
+              "10,000개의 제네시스 도메인은 2026-11-21 모두 마감되어 현재 신규 등록은 일반 도메인으로 발행되며 제네시스는 마켓에서 구매해야 합니다. KYC 실명인증은 전혀 없으며 만료 후 90일 유예 기간 내 갱신 시 지갑에 영구 귀속됩니다."
+            ],
+            [
+              "다른 지갑에 있는 제네시스 도메인을 현재 지갑으로 어떻게 옮기나요?",
+              "제네시스 도메인을 보유한 지갑으로 https://ailgns.dev/#/names 에 연결해 해당 이름 화면에서 '선물하기(Transfer)'를 누르면 가스비만으로 이전됩니다. 제네시스 배당 출석만 원하면 0가스 메인 지갑 보증 기능을 쓸 수도 있습니다."
+            ],
+            [
+              "도메인 1개와 5개 이상 보유의 차이 및 메인 지갑 vs 서브 지갑 선택 기준은 무엇인가요?",
+              "일반 도메인을 여러 개 보유해도 데일리 오라클 회차당 입력 개수는 늘어나지 않으며, 10분 내 2개 이상 일괄 등록 시 패스트 오라클 티켓이 지급되고 제네시스 배당은 제곱근으로 표가 계산됩니다. 해피 팜·명예의 전당·AutoAsk 무료 할당은 활성 지갑 본인의 대표 이름을 검사하므로 주 사용 지갑에 두는 것이 적합합니다."
+            ],
+            [
+              "DeBox 프로필 이름을 바꿨는데도 그룹 입장이 거절되는 이유와 채팅 에너지는 어디서 받나요?",
+              "그룹 별명이 아니라 DeBox 기본 프로필 닉네임을 ailgns.dev 그룹 팝업이 안내하는 '봉사자+이름' 중국어 접두사 규격에 맞게 바꿨는지 확인 후 다시 신청하세요. DeBox 채팅 에너지는 DeBox 앱 자체 규칙이며 본 사이트에는 에너지 출석 기능이 없습니다."
+            ],
+            [
+              "OTC의 AWAKE NFT 카드와 프로토콜 잠금 카드는 같은 것인가요?",
+              "OTC 마켓에서는 잠금 해제되어 자유 전송이 가능한 AWAKE NFT 번호 카드만 거래됩니다(#/scan 내 카드 확인, 3% 구매자 수수료). 공식 프로토콜에 장착·잠금된 카드는 잠금 해제 전까지 등록하거나 전송할 수 없습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": ".ailgns डोमेन बिना-KYC और स्थायी स्वामित्व नियम, वॉलेट ट्रांसफर, बहु-डोमेन लाभ व DeBox नियम",
+          "summary": "पिछले 7 दिनों के वास्तविक ग्राहक प्रश्नों—5 DAI में सामान्य बनाम जेनेसिस डोमेन, KYC आवश्यकता, 1 बनाम 5+ डोमेन के लाभ, दूसरे वॉलेट से जेनेसिस डोमेन लाना, AWAKE NFT कार्ड लॉक स्थिति और DeBox ग्रुप नियम—पर आधारित तटस्थ ज्ञानकोश प्रविष्टि। lgnswiki.org एक स्वतंत्र विश्वकोश व सुरक्षा साइट है और anubispulse.com एक स्वतंत्र ऑन-चेन डेटा पोर्टल है।",
+          "sections": [
+            [
+              "1. 5 DAI में सामान्य डोमेन क्यों मिलता है, शून्य-KYC नीति और नवीनीकरण सीमा",
+              "सभी 10,000 क्रमांकित जेनेसिस .ailgns डोमेन (#1–#10,000) 2026-11-21 को पूरी तरह बिक चुके हैं। अब कोई भी नया पंजीकरण (5+ अक्षर/अंक के लिए 5 DAI/वर्ष; 2026-11-27 से केवल DAI या AiLGNS द्वारा भुगतान) सामान्य .ailgns डोमेन बनाता है; जेनेसिस डोमेन केवल https://ailgns.dev/#/names के सेकेंडरी मार्केट से खरीदे जा सकते हैं (3% खरीदार शुल्क)। .ailgns डोमेन Anubis Chain (ID 6714) पर ओपन-सोर्स, बिना-एडमिन ERC-721 NFT हैं जिनके लिए किसी KYC की आवश्यकता नहीं है। समय पर या समाप्ति के बाद 90-दिन की ग्रेस अवधि के भीतर नवीनीकरण करने पर यह स्थायी रूप से आपके वॉलेट में रहता है।"
+            ],
+            [
+              "2. दूसरे वॉलेट से जेनेसिस डोमेन ट्रांसफर, 1 बनाम 5+ डोमेन और मुख्य बनाम उप-वॉलेट",
+              "दूसरे वॉलेट से जेनेसिस डोमेन लाने के लिए उस वॉलेट को https://ailgns.dev/#/names पर कनेक्ट कर 'Gift/Transfer' दबाएं (कोई प्लेटफॉर्म शुल्क नहीं, केवल न्यूनतम DAI गैस)। यदि केवल जेनेसिस डिविडेंड चेक-इन (#/bonus) के लिए टोकन मुख्य वॉलेट में और जेनेसिस डोमेन उप-वॉलेट में है, तो ट्रांसफर के बिना 0-गैस 'Main-Wallet Guarantee' बाइंडिंग का उपयोग करें (बदलने में 7-दिन कूलडाउन)। 1 बनाम कई डोमेन: (1) डेली ओरेकल में 2026-12-03 से ओरेकल पेज द्वारा पंजीकृत प्रति सामान्य डोमेन 5 अनुमान मिलते हैं (प्रति राउंड सीमा प्राथमिक नाम के अक्षरों पर निर्भर करती है); (2) जेनेसिस डिविडेंड टिकट sqrt(जेनेसिस संख्या) के बराबर होते हैं; (3) फास्ट ओरेकल के लिए 10 मिनट में 2+ डोमेन बैच पंजीकरण आवश्यक है (1 डोमेन = 0 टिकट); (4) मुफ्त एयरड्रॉप प्रति डोमेन जीवन में 1 बार मिलता है। हैप्पी फार्म, ऑनर रोल और AutoAsk (https://autoask.dev) मुफ्त कोटा सक्रिय वॉलेट के अपने प्राथमिक नाम की जांच करते हैं, इसलिए मुख्य सक्रिय वॉलेट पर स्व-पंजीकृत या जेनेसिस डोमेन रखना उपयुक्त है।"
+            ],
+            [
+              "3. डोमेन उपयोग, AWAKE NFT कार्ड नियम और DeBox ग्रुप प्रवेश व एनर्जी स्पष्टीकरण",
+              ".ailgns डोमेन OTC, ऑनर रोल व लेजर (#/scan) में पठनीय नाम दिखाता है, ऑन-चेन संदेश, चेन स्क्वायर, ओरेकल, डिविडेंड, फार्म, AutoAsk मुफ्त दैनिक कोटा और 1+ जेनेसिस होने पर वन-क्लिक टोकन लॉन्च अनलॉक करता है। OTC पर AWAKE NFT कार्ड बिना छवि वाले क्रमांकित NFT हैं (#/scan 'My Cards' में दृश्य, 3% खरीदार शुल्क); आधिकारिक प्रोटोकॉल में लॉक या असेंबल किए गए कार्ड अनलॉक होने तक सूचीबद्ध या ट्रांसफर नहीं किए जा सकते। आधिकारिक DeBox ग्रुप 'Ailgns OTC2' में प्रवेश या पुनः प्रवेश से पहले अपनी मुख्य DeBox प्रोफाइल का उपनाम ailgns.dev ग्रुप पॉपअप में दिखाए गए अनिवार्य 'Volunteer+Name' चीनी उपसर्ग प्रारूप में बदलना जरूरी है। DeBox चैट एनर्जी पॉइंट DeBox ऐप का अपना सिस्टम है; ailgns.dev पर चैट एनर्जी चेक-इन नहीं है।"
+            ]
+          ],
+          "faq": [
+            [
+              "5 DAI देने पर सामान्य डोमेन क्यों मिला और क्या .ailgns डोमेन के लिए KYC जरूरी है?",
+              "सभी 10,000 जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं, इसलिए नए पंजीकरण सामान्य डोमेन देते हैं और जेनेसिस केवल सेकेंडरी मार्केट में मिलते हैं। इसके लिए कोई KYC नहीं चाहिए और 90-दिन ग्रेस अवधि सहित नवीनीकरण करने पर स्वामित्व आपके वॉलेट में बना रहता है।"
+            ],
+            [
+              "दूसरे वॉलेट में मौजूद जेनेसिस डोमेन को वर्तमान वॉलेट में कैसे लाएं?",
+              "जिस वॉलेट में जेनेसिस डोमेन है उसे https://ailgns.dev/#/names से जोड़कर 'Gift/Transfer' द्वारा केवल मामूली DAI गैस में भेजें, या जेनेसिस डिविडेंड चेक-इन के लिए 0-गैस Main-Wallet Guarantee उपयोग करें।"
+            ],
+            [
+              "1 डोमेन बनाम 5+ डोमेन खरीदने में क्या अंतर है और मुख्य या उप-वॉलेट में से कहां खरीदें?",
+              "कई सामान्य डोमेन से डेली ओरेकल के प्रति-राउंड दांव नहीं बढ़ते, जबकि 10 मिनट में 2+ बैच पंजीकरण पर फास्ट ओरेकल टिकट मिलते हैं और जेनेसिस डिविडेंड टिकट वर्गमूल (sqrt) से गिने जाते हैं। हैप्पी फार्म, ऑनर रोल व AutoAsk मुफ्त कोटा सक्रिय वॉलेट के प्राथमिक नाम को जांचते हैं।"
+            ],
+            [
+              "नाम बदलने के बाद भी DeBox ग्रुप में प्रवेश क्यों अस्वीकार हुआ और चैट एनर्जी चेक-इन कहां है?",
+              "सुनिश्चित करें कि आपने ग्रुप निकनेम नहीं बल्कि अपनी मुख्य DeBox प्रोफाइल का नाम ailgns.dev ग्रुप मॉडल में दिखाए गए अनिवार्य 'Volunteer+Name' प्रारूप में बदला है, फिर पुनः आवेदन करें। DeBox चैट एनर्जी DeBox ऐप की आंतरिक प्रणाली है, वेबसाइट पर इसका चेक-इन नहीं है।"
+            ],
+            [
+              "क्या OTC पर बिकने वाले AWAKE NFT कार्ड आधिकारिक प्रोटोकॉल में लॉक कार्ड के समान हैं?",
+              "OTC पर केवल अनलॉक और स्वतंत्र रूप से ट्रांसफर योग्य AWAKE NFT क्रमांकित कार्ड ट्रेड होते हैं (#/scan में 'My Cards' देखें, 3% खरीदार शुल्क); प्रोटोकॉल में लॉक कार्ड अनलॉक हुए बिना सूचीबद्ध नहीं हो सकते।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept",
       "section": "security",
       "updated": "2026-12-14",

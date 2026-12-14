@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-14T13:54:40Z",
+  "updated_utc": "2026-12-14T14:49:49Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,29 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 100,
-  "total_glossary_terms": 54,
-  "total_security_threats": 28,
+  "total_articles": 104,
+  "total_glossary_terms": 56,
+  "total_security_threats": 29,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "ailgns-domain-kyc-multi-holding-transfer-and-debox-rules",
+      "section": "basics",
+      "updated": "2026-12-14",
+      "title": ".ailgns 域名无实名与永久归属边界、创世跨钱包转赠、多域名权益及 DeBox 入群百科",
+      "summary": "针对近 7 日真实提问中的高频困惑——「花 5 DAI 买的是普通域名还是创世域名」「买域名需要实名吗、买后是否永久归自己」「1 个与 5 个以上域名有何区别」「别的钱包里的创世域名如何挪过来」「买在主号还是小号」「AWAKE NFT 卡牌与 DeBox 改名被拒入群怎么处理」——本文依官方源码与公开规则整理中立操作百科。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+      "url": "https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        ".ailgns 域名 实名 创世域名 普通域名 5DAI",
+        "创世域名跨钱包转赠 主钱包作保 多域名权益",
+        "AWAKE NFT 卡牌 DeBox 二群 志愿者改名",
+        "ailgns domain KYC genesis vs normal transfer guarantee",
+        "multiple ailgns domains benefits AWAKE NFT DeBox group",
+        "ailgns 도메인 실명인증 제네시스 일반도메인 다계정 이체",
+        "ailgns डोमेन KYC जेनेसिस सामान्य डोमेन ट्रांसफर DeBox नियम"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept",
@@ -515,6 +534,25 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "ailgns-domain-kyc-multi-holding-transfer-and-debox-rules",
+      "section": "basics",
+      "updated": "2026-12-14",
+      "title": ".ailgns Domain KYC Policy, Normal vs Genesis, Cross-Wallet Transfers & DeBox Group Rules",
+      "summary": "Addressing top recent user questions—why a 5 DAI registration yields a normal domain instead of Genesis, whether KYC is required, how 1 vs 5+ domains affect rights, how to transfer or guarantee a Genesis domain across wallets, AWAKE NFT card lock states, and why DeBox group applications fail—this neutral wiki entry documents verified protocol rules. lgnswiki.org is an independent encyclopedia and anti-scam doc site; anubispulse.com is an independent telemetry portal.",
+      "url": "https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        ".ailgns 域名 实名 创世域名 普通域名 5DAI",
+        "创世域名跨钱包转赠 主钱包作保 多域名权益",
+        "AWAKE NFT 卡牌 DeBox 二群 志愿者改名",
+        "ailgns domain KYC genesis vs normal transfer guarantee",
+        "multiple ailgns domains benefits AWAKE NFT DeBox group",
+        "ailgns 도메인 실명인증 제네시스 일반도메인 다계정 이체",
+        "ailgns डोमेन KYC जेनेसिस सामान्य डोमेन ट्रांसफर DeBox नियम"
       ]
     },
     {
@@ -1018,6 +1056,25 @@
     },
     {
       "lang": "ko",
+      "slug": "ailgns-domain-kyc-multi-holding-transfer-and-debox-rules",
+      "section": "basics",
+      "updated": "2026-12-14",
+      "title": ".ailgns 도메인 비실명·영구 소유 범위, 제네시스 지갑 이전, 다수 보유 차이 및 DeBox 입장 규칙 백과",
+      "summary": "최근 7일 고객 질문 중 빈도가 높았던 '5 DAI 등록이 왜 일반 도메인인가', '실명인증(KYC) 여부와 영구 소유 범위', '1개 vs 5개 이상 보유 차이', '다른 지갑의 제네시스 도메인 이동 방법', 'AWAKE NFT 카드 잠금 구분', 'DeBox 그룹 이름 변경 후 거절 대응'을 공식 코드와 규칙 기준으로 정리한 중립 백과입니다. lgnswiki.org는 독립 백과·사기 예방 사이트이며 anubispulse.com은 독립 온체인 데이터 사이트입니다.",
+      "url": "https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        ".ailgns 域名 实名 创世域名 普通域名 5DAI",
+        "创世域名跨钱包转赠 主钱包作保 多域名权益",
+        "AWAKE NFT 卡牌 DeBox 二群 志愿者改名",
+        "ailgns domain KYC genesis vs normal transfer guarantee",
+        "multiple ailgns domains benefits AWAKE NFT DeBox group",
+        "ailgns 도메인 실명인증 제네시스 일반도메인 다계정 이체",
+        "ailgns डोमेन KYC जेनेसिस सामान्य डोमेन ट्रांसफर DeBox नियम"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept",
       "section": "security",
       "updated": "2026-12-14",
@@ -1513,6 +1570,25 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "ailgns-domain-kyc-multi-holding-transfer-and-debox-rules",
+      "section": "basics",
+      "updated": "2026-12-14",
+      "title": ".ailgns डोमेन बिना-KYC और स्थायी स्वामित्व नियम, वॉलेट ट्रांसफर, बहु-डोमेन लाभ व DeBox नियम",
+      "summary": "पिछले 7 दिनों के वास्तविक ग्राहक प्रश्नों—5 DAI में सामान्य बनाम जेनेसिस डोमेन, KYC आवश्यकता, 1 बनाम 5+ डोमेन के लाभ, दूसरे वॉलेट से जेनेसिस डोमेन लाना, AWAKE NFT कार्ड लॉक स्थिति और DeBox ग्रुप नियम—पर आधारित तटस्थ ज्ञानकोश प्रविष्टि। lgnswiki.org एक स्वतंत्र विश्वकोश व सुरक्षा साइट है और anubispulse.com एक स्वतंत्र ऑन-चेन डेटा पोर्टल है।",
+      "url": "https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        ".ailgns 域名 实名 创世域名 普通域名 5DAI",
+        "创世域名跨钱包转赠 主钱包作保 多域名权益",
+        "AWAKE NFT 卡牌 DeBox 二群 志愿者改名",
+        "ailgns domain KYC genesis vs normal transfer guarantee",
+        "multiple ailgns domains benefits AWAKE NFT DeBox group",
+        "ailgns 도메인 실명인증 제네시스 일반도메인 다계정 이체",
+        "ailgns डोमेन KYC जेनेसिस सामान्य डोमेन ट्रांसफर DeBox नियम"
       ]
     },
     {

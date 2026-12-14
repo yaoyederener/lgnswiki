@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "accidental-faceid-popup-confirm-recovery",
+      "severity": "high",
+      "zh": [
+        "看群聊时弹出不明授权窗口误触刷脸确认（盲签自救指南）",
+        "用户在浏览聊天群或陌生 DApp 时突然弹出签名/交易确认框，未看清内容即被手机面容（Face ID）或指纹误确认。此类盲签极易触发恶意 ERC-20 无限授权、Permit2 扣款签名或 EIP-7702 扫币委托（0xef0100），导致钱包后续进币被秒转走。",
+        "应急止损三步：① 立即停止向该钱包转入任何新代币或 Gas；② 打开 https://ailgns.dev/#/scan/~/appr（📒 账本 → 🔑 授权检查），立刻取消所有标红「🚨 风险合约」及不认识的「❓ 未知合约」授权，并在 #/scan 核对近期异常转出或 EIP-7702 委托；③ 若发现异常委托或助记词风险，立刻将剩余资产转移至全新助记词钱包；若正在参与 LP 拼车，请立即前往 https://ailgns.dev/#/feedback 提交工单申请将原地址加入防盗黑名单冻结退款，防止黑客套走。"
+      ],
+      "en": [
+        "Accidental Biometric (Face ID / Fingerprint) Confirmation on Unread Wallet Popups",
+        "While browsing chat groups or external links, an unexpected wallet prompt may trigger biometric confirmation before the user reads the payload—potentially granting malicious ERC-20 unlimited approvals, Permit2 transfers, or an EIP-7702 (0xef0100) sweeper delegation that drains future deposits automatically.",
+        "Immediate Recovery Steps: (1) Stop sending any new tokens or gas to the affected wallet immediately; (2) Open https://ailgns.dev/#/scan/~/appr (Ledger -> Approval Check) to revoke all flagged Risk Contracts and unfamiliar Unknown Contracts, and inspect recent transactions or EIP-7702 code on #/scan; (3) If unauthorized delegation or key risk is suspected, move remaining assets immediately to a brand-new wallet with a fresh seed phrase, and submit a ticket via https://ailgns.dev/#/feedback if you hold an LP Carpool share so the compromised address is frozen on the anti-theft blacklist."
+      ],
+      "ko": [
+        "채팅방 탐색 중 미확인 지갑 팝업 Face ID·지문 오승인(블라인드 서명) 긴급 복구",
+        "채팅방이나 외부 링크를 보는 도중 갑자기 뜬 지갑 승인 창을 내용을 확인하지 못한 채 생체인증(Face ID/지문)으로 승인하면 악성 ERC-20 무제한 승인, Permit2 서명 또는 EIP-7702(0xef0100) 자동 탈취 위임이 실행되어 입금 즉시 자산이 유출될 수 있습니다.",
+        "긴급 대응 3단계: (1) 해당 지갑으로 추가 토큰이나 가스비를 절대 송금하지 마십시오; (2) 즉시 https://ailgns.dev/#/scan/~/appr (원장 -> 승인 점검)을 열어 위험 컨트랙트와 낯선 미확인 승인을 모두 취소하고 #/scan 에서 이상 이체 또는 EIP-7702 위임 여부를 점검하십시오; (3) 비정상 위임이나 키 노출이 의심되면 잔여 자산을 즉시 새 니모닉 지갑으로 옮기고, LP 카풀 참여 중이라면 https://ailgns.dev/#/feedback 으로 티켓을 접수해 도난 방지 블랙리스트 환불 동결을 요청하십시오."
+      ],
+      "hi": [
+        "चैट ग्रुप देखते समय अनजान वॉलेट पॉपअप पर गलती से फेस-ID/फिंगरप्रिंट पुष्टि (ब्लाइंड साइन रिकवरी)",
+        "चैट ग्रुप या बाहरी लिंक देखते समय अचानक आए पॉपअप को पढ़े बिना फेस-ID या फिंगरप्रिंट से कन्फर्म करने पर दुर्भावनापूर्ण ERC-20 अनलिमिटेड अप्रूवल, Permit2 हस्ताक्षर या EIP-7702 (0xef0100) स्वीपर डेलिगेशन सक्रिय हो सकता है, जिससे वॉलेट में आने वाले नए फंड तुरंत निकल जाते हैं।",
+        "तत्काल सुरक्षा कदम: (1) उस वॉलेट में कोई भी नया टोकन या गैस भेजना तुरंत बंद करें; (2) https://ailgns.dev/#/scan/~/appr (लेजर -> अप्रूवल जांच) खोलकर सभी जोखिम वाले और अनजान कॉन्ट्रैक्ट अप्रूवल रद्द करें तथा #/scan पर असामान्य लेनदेन या EIP-7702 जांचें; (3) यदि अनधिकृत डेलिगेशन या कुंजी जोखिम दिखे, तो बची हुई संपत्ति तुरंत नए सीड वाक्यांश वाले वॉलेट में भेजें और LP कारपूल में हिस्सेदारी होने पर https://ailgns.dev/#/feedback पर टिकट दर्ज कर रिफंड फ्रीज करवाएं।"
+      ]
+    },
+    {
       "id": "fake-v2-refund-claim-and-blacklist-unfreeze-scam",
       "severity": "high",
       "zh": [

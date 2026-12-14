@@ -404,6 +404,20 @@
           "name": "AiSwap V2 & Genesis-Gated Token Launchpad (#/aiswap/launch)",
           "description": "Permissionless PancakeSwap V2-compatible AMM & launcher on Anubis Chain (Router 0x477a...a982, 0.25% fee = 0.17% LP + 0.08% ops): launching requires >=1 Genesis .ailgns domain, a 1 AiLGNS fee, and >1 AiLGNS initial LP burned permanently to 0x...dEaD with fixed supply, 0% tax, and visible creator allocation (not an endorsement).",
           "url": "https://lgnswiki.org/en/glossary/#aiswap-v2-launchpad"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "polygon-lgns-vs-anubis-lgns",
+          "name": "Polygon LGNS vs Anubis LGNS",
+          "description": "Separate on-chain LGNS tokens on Polygon (ID 137, POL gas, ~5% DEX sell tax) and Anubis Chain (ID 6714, DAI gas, ~45%–50% dynamic DEX sell tax). Balances do not cross automatically, and the tax difference drives distinct OTC orderbook pricing across the two markets.",
+          "url": "https://lgnswiki.org/en/glossary/#polygon-lgns-vs-anubis-lgns"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "debox-volunteer-naming-rule",
+          "name": "DeBox Volunteer+Name Admission Rule",
+          "description": "Mandatory DeBox profile naming prerequisite for joining the official Ailgns OTC2 group and claiming event rewards: users must update their primary DeBox profile nickname to the required Chinese 'Volunteer+Name' prefix format shown on ailgns.dev before applying, or admission requests are rejected.",
+          "url": "https://lgnswiki.org/en/glossary/#debox-volunteer-naming-rule"
         }
       ]
     }

@@ -1,12 +1,41 @@
 # LGNSWiki Full Multilingual Encyclopedia Corpus
-Updated: 2026-12-14T13:54:40Z
+Updated: 2026-12-14T14:49:49Z
 Companion Hub: https://ailgns.dev/
 Telemetry: https://anubispulse.com/
 
 ---
 
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-14T13:54:40Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-14T14:49:49Z
+
+## .ailgns 域名无实名与永久归属边界、创世跨钱包转赠、多域名权益及 DeBox 入群百科
+URL: https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/
+Companion Action: https://ailgns.dev/#/names
+Summary: 针对近 7 日真实提问中的高频困惑——「花 5 DAI 买的是普通域名还是创世域名」「买域名需要实名吗、买后是否永久归自己」「1 个与 5 个以上域名有何区别」「别的钱包里的创世域名如何挪过来」「买在主号还是小号」「AWAKE NFT 卡牌与 DeBox 改名被拒入群怎么处理」——本文依官方源码与公开规则整理中立操作百科。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。
+
+### 一、为什么 5 DAI 买到的是普通域名？需要实名吗、是否永久归自己？
+① 创世域名已绝版售罄：全站前 10,000 枚付费注册并带永久「#编号」的🌟 创世域名已于 2026-11-21 全部铸造完毕，此后所有新注册（英文/数字 5 位及以上或中文 3 字及以上 5 DAI/年；中文 2 字 50 DAI、英文 4 位 160 DAI、3 位 640 DAI；2026-11-27 起仅支持 DAI 或 AiLGNS 付款）均为普通 .ailgns 域名；想获得创世域名只能前往 https://ailgns.dev/#/names 二级市场「🌟 创世域名」栏目购买（买家付 3% 手续费，务必避开私下渠道以防买到涉嫌被盗黑名单域名）；② 全程零实名（无需 KYC）：.ailgns 域名是部署在 Anubis 链（Chain ID 6714）上的开源、无管理员、不可升级 ERC-721 NFT，连钱包即可注册与持有，不采集身份证或实名信息（仅站内前端隐藏含历任国家领导人姓名及谐音的名字）；③ 归属与续费边界：一旦铸造或购入即直接归当前钱包永久所有、平台无法收回，但须在到期前或到期后 90 天宽限期内完成续费（宽限期过后任何人均可重新注册，含创世编号亦会随名字归新主人）。
+
+### 二、创世域名在别的钱包怎么挪过来？买 1 个与多个域名、主号与小号有何区别？
+① 跨钱包转移与免挪动「作保」：若创世域名在 A 钱包，连接 A 钱包打开 https://ailgns.dev/#/names 查到该域名后点「🎁 转赠」即可免费转至 B 钱包（仅花极少 Anubis DAI Gas）。若只为参加创世签到分红（#/bonus）且代币/LP 留在主钱包、创世域名在小号，无需转出域名——用放币的主钱包在分红页填小号地址做一次 0 Gas「主钱包作保」签名即可合并计算持仓门槛（切换作保对象有 7 天冷却）；② 买 1 个 vs 买多个域名的差异：a）每日预言家：自 2026-12-03 起，从预言家页入口每自注册 1 枚普通域名可获 5 次预测机会（2026-11-30 前已自注册满 5 枚普通域名或持有 ≥1 枚创世域名则享永久资格；每轮猜几个数仅看主名字字符档位，多个域名不叠加次数）；b）创世签到分红：每日票数按钱包内创世域名枚数开平方计算（1 枚 1 票、4 枚 2 票、9 枚 3 票）；c）极速预言家：同一钱包 10 分钟内批量注册 ≥2 枚域名才送极速票（1 DAI = 1 票，只买 1 个无票）；d）免费空投：每个域名终身限领 1 次；③ 主号还是小号买：开心农场、荣耀榜、每日预言家、空投及 AutoAsk 每日 5 次免费前沿体验均校验「当前使用钱包自身」是否持有并设为主名字（农场与荣耀榜更要求自己注册的域名或创世域名）。至于官方 PowerLedger 算力合约（participate(uint256)），谁签名算力就永久记在谁名下，百科不提供多号收益最大化投资建议。
+
+### 三、域名的生态用途、AWAKE NFT 卡牌属性与 DeBox 改名入群核验
+① .ailgns 域名核心用途：设为主名字后全站替代 0x 地址显示（OTC/荣耀榜/账本防转错）、解锁链上留言（💬 给 TA 留言）与链上广场发帖、参加每日/极速预言家与创世分红、进入开心农场、登录 https://autoask.dev 享每日 5 次前沿大模型免费额度（含 1 张 Nano Banana 3 生图）、持 1 枚创世域名解锁一键发币，以及后续优先面向域名持有者的生态活动；② AWAKE NFT 卡牌区别：OTC 卡牌市场的「AWAKE NFT」是按纯数字编号区分的链上 NFT（无图片，可在 https://ailgns.dev/#/scan「🃏 我的卡牌」查看），仅处于未锁定/未装配状态的卡牌可自由挂单与转赠（买家付 3% 费），已被官方协议装配锁定的卡牌在锁定期间不可转移或挂单；③ DeBox 官方群改名与「能量值」说明：官方唯一交流群为「Ailgns OTC2群」（https://m.debox.pro/group?id=pnydd9dc&code=xh7jo4gp），进群（或因未改名被移出后重新申请）前必须先把 DeBox 个人资料昵称改为「志愿者+名字」（例如 志愿者+小张），否则系统或管理员会拒绝入群；DeBox 群审批与禁言属 DeBox 自身群设置，本站无权修改。另请注意，DeBox 聊天「能量值」属于 DeBox App 内置机制，本站没有 DeBox 聊天能量签到入口，站内签到仅指创世域名分红与开心农场签到。
+
+Q: 花了 5 DAI 注册的 .ailgns 域名为什么是普通域名？买域名需要实名吗？
+A: 全站前 10,000 枚创世域名已于 2026-11-21 全部注册完，此后新注册的（如 5 DAI/年标准档）均为普通 .ailgns 域名，想要创世域名只能去域名市场购买。注册与持有均为链上开源 ERC-721 NFT 操作，全程无需任何实名认证（KYC），只要按时续费（含到期后 90 天宽限期）即永久归您的钱包所有。
+
+Q: 我的创世域名在另一个钱包里，怎么转到当前钱包？一定要转过来才能签到分红吗？
+A: 连接持有该创世域名的钱包打开 https://ailgns.dev/#/names，点进域名选择「🎁 转赠」并填写目标地址即可（平台免费，仅付极少 Anubis DAI Gas）。如果只为参加创世签到分红且币在主钱包、创世域名在小号，也可以不转域名，直接用主钱包在分红页进行一次 0 Gas「主钱包作保」签名绑定（切换作保对象需间隔 7 天）。
+
+Q: 买 1 个域名和买 5 个以上有什么区别？域名买在主号还是小号好？
+A: 2026-12-03 起从预言家入口每自注册 1 个普通域名给 5 次每日预测（不会因多买普通域名叠加单轮竞猜个数），10 分钟内批量买 2 个以上才送极速预言票，创世分红票数按持有创世域名数开平方计算。由于农场、荣耀榜、AutoAsk 免费额度均认「当前活跃钱包自身」的域名与主名字，建议优先确保常用主号持有一个自注册或创世域名并设为主名字。
+
+Q: 我在 DeBox 改了名字为什么还是拒绝入群或被移出大群？OTC 聊天能量值在哪里签到？
+A: 官方唯一群为「Ailgns OTC2群」。申请或重新入群前，务必确认是修改 DeBox「个人资料昵称」为「志愿者+名字」格式（而非仅改群备注），再通过官网弹窗二维码或官方链接申请；群审批权限由 DeBox 群设置控制。此外，DeBox 聊天能量值属于 DeBox App 自身规则，本站不设能量值签到。
+
+Q: OTC 市场买卖的 AWAKE NFT 卡牌和官方质押锁定中的卡牌有什么区别？
+A: OTC 市场交易的是处于自由流通状态的 AWAKE NFT 数字编号卡牌（在 #/scan 的「🃏 我的卡牌」可查，买家付 3% 手续费）；若卡牌已在官方协议中被装配锁定，锁定期间无法转出或在 OTC 挂单出售，须按官方规则解除锁定后方能自由流转。
 
 ## AilgnsBatchTransferV2 零托管订单防重、被盗钱包黑名单与 EIP-7702 拦截机制百科
 URL: https://lgnswiki.org/zh/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/
@@ -671,8 +700,11 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Mutual Aid Cover Pool (#/cover)**: 社区非商业保险共担池（https://ailgns.dev/#/cover，钱包 0xab907917d541313e2ded546f39912c6d508c04f1），年费 50 DAI（90% 留池 / 10% 运营），平台失误当日生效、被盗须满 30 天且月预算封顶 30%，经 7 天公示及 ≥20% 成员投票通过后仅赔付至预先登记的独立助记词备用钱包。
 - **AilgnsBatchTransferV2 Order-Level Idempotency (#/lpmatch)**: 2026-12-14 上线于 https://ailgns.dev/#/lpmatch 的零托管、无管理员、不可升级 ERC-20 批量/单笔防重合约（Solidity 0.8.26）：在 batchTransferWithIds (0xc824bdee) 中先按 CEI 顺序永久置位 executedOrder[msg.sender][orderId] = true 再执行 transferFrom，并支持 isExecutedBatch (0xf9f3dd74) 同块只读核验，从 EVM 层彻底杜绝 LP 拼车退款、541 分红与到期本金的重复扣款或双付。
 - **AiSwap V2 & Genesis-Gated Token Launchpad (#/aiswap/launch)**: Anubis 链兼容 PancakeSwap V2 的免许可兑换与发币工具（Router 0x477a...a982，0.25% 费率 = 0.17% LP + 0.08% 协议）：发币须持 ≥1 枚创世 .ailgns 域名、付 1 AiLGNS 发币费且将 >1 AiLGNS 初始 LP 直接铸入黑洞销毁，无增发/无税/无黑名单，同时公开展示发币人自留比例（平台不对新币背书）。
+- **Polygon LGNS vs Anubis LGNS**: 分属 Polygon（ID 137，Gas 用 POL，DEX 卖税约 5%）与 Anubis（ID 6714，Gas 用 DAI，DEX 动态卖税约 45%–50%）的独立链上代币；两者余额互不通用，在 ailgns.dev OTC 分设独立盘口，因卖税差异造成两链市场报价明显不同。
+- **DeBox Volunteer+Name Admission Rule**: 加入官方「Ailgns OTC2群」与提交领奖核验的硬性前置条件：须先在 DeBox 个人资料（非仅群昵称）将名字改为「志愿者+名字」格式再申请入群，未改名申请会被拒绝或被群管移出。
 
 ## Anti-Scam Threat Profiles
+- **看群聊时弹出不明授权窗口误触刷脸确认（盲签自救指南）** (high): 用户在浏览聊天群或陌生 DApp 时突然弹出签名/交易确认框，未看清内容即被手机面容（Face ID）或指纹误确认。此类盲签极易触发恶意 ERC-20 无限授权、Permit2 扣款签名或 EIP-7702 扫币委托（0xef0100），导致钱包后续进币被秒转走。 应急止损三步：① 立即停止向该钱包转入任何新代币或 Gas；② 打开 https://ailgns.dev/#/scan/~/appr（📒 账本 → 🔑 授权检查），立刻取消所有标红「🚨 风险合约」及不认识的「❓ 未知合约」授权，并在 #/scan 核对近期异常转出或 EIP-7702 委托；③ 若发现异常委托或助记词风险，立刻将剩余资产转移至全新助记词钱包；若正在参与 LP 拼车，请立即前往 https://ailgns.dev/#/feedback 提交工单申请将原地址加入防盗黑名单冻结退款，防止黑客套走。
 - **假冒「V2 批量防重退款补领 / 被盗黑名单解冻」私聊钓鱼骗局** (high): 骗子紧跟 2026-12-14 LP 拼车 AilgnsBatchTransferV2 升级热点，私聊用户谎称「旧退款订单卡在 V2 防重合约里需手动补签解锁」或「钱包被误拉入防盗黑名单需先转 5% 解冻押金/交助记词核验」，诱导点击仿冒链接签署恶意授权或 EIP-7702 扫币委托。 核实防线：AilgnsBatchTransferV2 零托管防重合约由官方撮合专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）统一调度发币，收款方无需任何「补领授权」或「解冻费」；所有订单状态均可在 https://ailgns.dev/#/scan 不连钱包只读核验，若钱包确实被盗冻结，唯一处理路径是前往 https://ailgns.dev/#/feedback 提交工单登记新备用地址。
 - **假冒「互助保障即时理赔通道 / 官方储备金补贴领取」私聊钓鱼骗局** (high): 骗子冒充客服或风控专员私聊曾遭遇损失的用户，发送仿冒「互助保障快速赔付页」或「协议储备金定向补贴通道」链接，诱导用户签署无限授权、输入助记词或先转 10% 解冻费/保证金。 核实防线：真正的互助保障（https://ailgns.dev/#/cover）绝不通过私聊发起、无「私密理赔链接」，所有理赔必须经 https://ailgns.dev/#/feedback 提交并在页面公开公示 7 天与成员投票，理赔款只由公开池钱包 0xab907917d541313e2ded546f39912c6d508c04f1 打入你加入前绑定的备用收款钱包；官方 7 大资金池（#/funds）亦无任何空投补贴领取页。
 - **假冒「会议视频下载器 / 社区回放专用 App」木马安装包骗局** (high): 随着「🎙️ 会议回放」上线每日 MP3 音频下载功能，骗子在社群散发所谓「高清会议视频离线下载器」「社区内部回放 APK/IPA 安装包」，诱导用户安装含助记词窃取木马的客户端。 核实防线：ailgns.dev 与社区回放绝不提供任何 .apk/.ipa 客户端下载；每日早/午/晚会 MP3 音频直接在 https://ailgns.dev 网页「🎬 视频教程 → 🎙️ 会议回放」内点击「⬇️ 下载音频」即可，历史视频仅支持网页在线全屏观看，勿安装任何群传下载器。
@@ -705,7 +737,36 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 ---
 
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-14T13:54:40Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-14T14:49:49Z
+
+## .ailgns Domain KYC Policy, Normal vs Genesis, Cross-Wallet Transfers & DeBox Group Rules
+URL: https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/
+Companion Action: https://ailgns.dev/#/names
+Summary: Addressing top recent user questions—why a 5 DAI registration yields a normal domain instead of Genesis, whether KYC is required, how 1 vs 5+ domains affect rights, how to transfer or guarantee a Genesis domain across wallets, AWAKE NFT card lock states, and why DeBox group applications fail—this neutral wiki entry documents verified protocol rules. lgnswiki.org is an independent encyclopedia and anti-scam doc site; anubispulse.com is an independent telemetry portal.
+
+### 1. Why 5 DAI Registers a Normal Domain, Zero-KYC Policy & Renewal Boundaries
+First, all 10,000 numbered Genesis .ailgns domains (#1–#10,000) sold out on 2026-11-21. Any new registration today (5 DAI/yr for 5+ alphanumeric or 3+ Chinese characters; shorter names cost 50/160/640 DAI/yr, payable only in DAI or AiLGNS since 2026-11-27) mints a normal .ailgns domain. Genesis domains are only available on the secondary market at https://ailgns.dev/#/names (3% buyer fee; avoid private off-market buys that risk blacklisted stolen domains). Second, zero KYC is required: every .ailgns domain is an open-source, admin-less, non-upgradeable ERC-721 NFT on Anubis Chain (ID 6714) requiring only a wallet transaction (site display only hides names matching national leader names). Third, once minted or purchased, the NFT belongs exclusively to your wallet and cannot be seized by the platform, provided you renew before expiration plus the 90-day owner-only grace period.
+
+### 2. Moving Genesis Domains Across Wallets, 1 vs 5+ Domains & Main vs Sub-Wallets
+To move a Genesis domain from Wallet A to Wallet B, connect Wallet A on https://ailgns.dev/#/names, open the domain, and click Gift/Transfer (0 platform fee, minimal Anubis DAI gas). Alternatively, for Genesis Dividend check-ins (#/bonus) where tokens/LP stay in your main wallet and the Genesis domain sits in a sub-wallet, use the 0-gas Main-Wallet Guarantee binding instead of transferring (7-day switch cooldown). Comparing 1 vs multiple domains: (1) Daily Oracle: since 2026-12-03, each normal domain registered via the Oracle page grants 5 predictions (pre-2026-11-30 holders of 5+ self-registered normal domains or >=1 Genesis domain keep permanent access; guesses per round depend on Primary Name length tier, not domain count); (2) Genesis Dividends: daily tickets equal sqrt(Genesis domains held) (1->1, 4->2, 9->3); (3) Fast Oracle: registering 2+ domains within 10 minutes mints 1 ticket per 1 DAI spent (1 domain gives 0 tickets); (4) Free Airdrop: 1 claim per domain lifetime. Because Happy Farm, Honor Roll, Daily Oracle, Airdrop, and AutoAsk free queries (5/day including 1 Nano Banana 3 image on https://autoask.dev) check the active wallet's own Primary Name (and Happy Farm / Honor Roll require a self-registered or Genesis domain), keep an active Primary Name on the wallet you actually use.
+
+### 3. Long-Term Utility, AWAKE NFT Cards & DeBox Group Admission / Energy Clarifications
+.ailgns domains serve as human-readable Primary Names across OTC, Honor Roll, and the Ledger (#/scan), unlock on-chain messaging and Chain Square posts, gate Oracle/Dividend/Farm/AutoAsk free quotas, and let 1+ Genesis holders use One-Click Token Launch. On OTC, AWAKE NFT cards are numbered ERC-721 tokens (no image preview, viewable under My Cards in #/scan; 3% buyer fee); cards locked or assembled inside the official protocol cannot be listed or transferred until unlocked. For DeBox community access, the sole official group is Ailgns OTC2 (https://m.debox.pro/group?id=pnydd9dc&code=xh7jo4gp): before applying (or re-applying after removal), you must change your main DeBox profile nickname to the required Chinese 'Volunteer+Name' prefix format shown inside the ailgns.dev group modal—otherwise applications are rejected. Group approvals and muting are governed by DeBox settings, and DeBox chat 'energy points' belong to the DeBox app itself (ailgns.dev has no chat-energy check-in).
+
+Q: Why did my 5 DAI registration create a normal .ailgns domain instead of a Genesis domain, and is KYC required?
+A: All 10,000 Genesis domains sold out on 2026-11-21, so new registrations mint normal .ailgns domains; Genesis names must be bought on the secondary domain market. Registration requires zero KYC and grants full wallet custody as long as you renew within expiry plus the 90-day grace period.
+
+Q: How do I move a Genesis domain from another wallet to my current wallet?
+A: Connect the wallet holding the Genesis domain at https://ailgns.dev/#/names, select the name, and click Gift/Transfer to send it for only tiny DAI gas. For Genesis Dividends (#/bonus), you can also link a main wallet and sub-wallet via 0-gas Main-Wallet Guarantee without transferring.
+
+Q: What is the difference between holding 1 domain vs 5+ domains, and should I buy on my main or sub-wallet?
+A: Multiple normal domains do not stack Daily Oracle per-round guesses, though batching 2+ within 10 minutes earns Fast Oracle tickets and Genesis dividends scale by sqrt(Genesis count). Since Happy Farm, Honor Roll, and AutoAsk free access check the active wallet's own Primary Name, keep a self-registered or Genesis domain on your main working wallet.
+
+Q: Why was my DeBox group join request rejected after changing my name, and where do I check in for chat energy?
+A: Verify that you updated your primary DeBox profile nickname (not just a group alias) using the exact 'Volunteer+Name' prefix shown in the ailgns.dev group modal before re-applying to Ailgns OTC2. DeBox chat energy belongs to the DeBox app itself—there is no chat-energy check-in on ailgns.dev.
+
+Q: Are AWAKE NFT cards on OTC the same as staked/locked protocol cards?
+A: OTC trades unlocked, transferable AWAKE NFT numbered cards (visible under My Cards in https://ailgns.dev/#/scan, 3% buyer fee). Cards currently locked or assembled in the official protocol cannot be listed or transferred while locked.
 
 ## AilgnsBatchTransferV2 Zero-Custody Order Idempotency, Stolen-Wallet Blacklist & EIP-7702 Interception
 URL: https://lgnswiki.org/en/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/
@@ -1364,8 +1425,11 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 - **Mutual Aid Cover Pool (#/cover)**: Community non-insurance cost-sharing pool (https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1) at 50 DAI/year (90% pool / 10% ops): covers platform faults from day 1 and theft after 30 days (30% monthly cap) via a 7-day member vote (>=20% quorum), paying solely to a separate-seed backup wallet.
 - **AilgnsBatchTransferV2 Order-Level Idempotency (#/lpmatch)**: Zero-custody, admin-less, non-upgradeable Solidity 0.8.26 batch settlement contract launched on 2026-12-14 for https://ailgns.dev/#/lpmatch: batchTransferWithIds (0xc824bdee) enforces Checks-Effects-Interactions by permanently setting executedOrder[msg.sender][orderId] = true before transferFrom and exposes isExecutedBatch (0xf9f3dd74) for same-block read-only checks, mathematically preventing double payouts on LP Carpool refunds, 541 rewards, and principal returns.
 - **AiSwap V2 & Genesis-Gated Token Launchpad (#/aiswap/launch)**: Permissionless PancakeSwap V2-compatible AMM & launcher on Anubis Chain (Router 0x477a...a982, 0.25% fee = 0.17% LP + 0.08% ops): launching requires >=1 Genesis .ailgns domain, a 1 AiLGNS fee, and >1 AiLGNS initial LP burned permanently to 0x...dEaD with fixed supply, 0% tax, and visible creator allocation (not an endorsement).
+- **Polygon LGNS vs Anubis LGNS**: Separate on-chain LGNS tokens on Polygon (ID 137, POL gas, ~5% DEX sell tax) and Anubis Chain (ID 6714, DAI gas, ~45%–50% dynamic DEX sell tax). Balances do not cross automatically, and the tax difference drives distinct OTC orderbook pricing across the two markets.
+- **DeBox Volunteer+Name Admission Rule**: Mandatory DeBox profile naming prerequisite for joining the official Ailgns OTC2 group and claiming event rewards: users must update their primary DeBox profile nickname to the required Chinese 'Volunteer+Name' prefix format shown on ailgns.dev before applying, or admission requests are rejected.
 
 ## Anti-Scam Threat Profiles
+- **Accidental Biometric (Face ID / Fingerprint) Confirmation on Unread Wallet Popups** (high): While browsing chat groups or external links, an unexpected wallet prompt may trigger biometric confirmation before the user reads the payload—potentially granting malicious ERC-20 unlimited approvals, Permit2 transfers, or an EIP-7702 (0xef0100) sweeper delegation that drains future deposits automatically. Immediate Recovery Steps: (1) Stop sending any new tokens or gas to the affected wallet immediately; (2) Open https://ailgns.dev/#/scan/~/appr (Ledger -> Approval Check) to revoke all flagged Risk Contracts and unfamiliar Unknown Contracts, and inspect recent transactions or EIP-7702 code on #/scan; (3) If unauthorized delegation or key risk is suspected, move remaining assets immediately to a brand-new wallet with a fresh seed phrase, and submit a ticket via https://ailgns.dev/#/feedback if you hold an LP Carpool share so the compromised address is frozen on the anti-theft blacklist.
 - **Fake 'V2 Batch Refund Claim / Blacklist Unfreeze' DM Phishing Scam** (high): Exploiting the 2026-12-14 AilgnsBatchTransferV2 upgrade on LP Carpool, scammers DM users claiming a refund is 'stuck in V2 idempotency lock' or 'frozen on the anti-theft blacklist' and demand an upfront unfreeze deposit, seed phrase, or malicious EIP-7702 approval on a spoofed page. Verified defense: Recipients never sign an approval or pay an unfreeze fee to receive AilgnsBatchTransferV2 payouts or refunds from 0x5b4946b040d1cc4730a54949c51bbdb622258389. Verify settlement status read-only at https://ailgns.dev/#/scan; legitimate compromised-wallet reviews are handled solely via https://ailgns.dev/#/feedback.
 - **Fake 'Mutual Aid Instant Payout / Official Reserve Compensation' DM Phishing Scam** (high): Scammers DM users who suffered losses posing as risk-control agents and send fake 'Mutual Aid Fast-Track Claim' or 'Protocol Reserve Subsidy' links requesting seed phrases, unlimited approvals, or upfront verification deposits. Verified defense: Genuine Mutual Aid Cover (https://ailgns.dev/#/cover) never operates via private DM links—claims must be filed through https://ailgns.dev/#/feedback, undergo a 7-day public notice and member vote, and pay solely from 0xab907917d541313e2ded546f39912c6d508c04f1 to your pre-registered backup wallet; #/funds has no compensation claim page.
 - **Fake 'Meeting Video Downloader / Community Replay App' Malware Scam** (high): Scammers exploit interest in the 2026-12-13 Meeting Replay upgrade by sharing fake 'HD Meeting Video Downloader' tools or .apk/.ipa installer packages designed to steal seed phrases or hijack wallet clipboards. Verified defense: Neither ailgns.dev nor Origin/Helix distributes .apk/.ipa installers; daily MP3 audio saves directly inside https://ailgns.dev (Menu -> Video Tutorials -> Meeting Replay -> Download Audio), while historical videos stream online in the browser with no external downloader.
@@ -1398,7 +1462,36 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 ---
 
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-14T13:54:40Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-14T14:49:49Z
+
+## .ailgns 도메인 비실명·영구 소유 범위, 제네시스 지갑 이전, 다수 보유 차이 및 DeBox 입장 규칙 백과
+URL: https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/
+Companion Action: https://ailgns.dev/#/names
+Summary: 최근 7일 고객 질문 중 빈도가 높았던 '5 DAI 등록이 왜 일반 도메인인가', '실명인증(KYC) 여부와 영구 소유 범위', '1개 vs 5개 이상 보유 차이', '다른 지갑의 제네시스 도메인 이동 방법', 'AWAKE NFT 카드 잠금 구분', 'DeBox 그룹 이름 변경 후 거절 대응'을 공식 코드와 규칙 기준으로 정리한 중립 백과입니다. lgnswiki.org는 독립 백과·사기 예방 사이트이며 anubispulse.com은 독립 온체인 데이터 사이트입니다.
+
+### 1. 5 DAI 등록이 일반 도메인인 이유, 무실명(KYC 없음) 및 소유권 경계
+최초 유료 등록 10,000개의 고유 번호(#1–#10,000) 제네시스 .ailgns 도메인은 2026-11-21 전량 매진되었습니다. 이후 신규 등록(영문·숫자 5자 이상 5 DAI/년, 2026-11-27부터 DAI 또는 AiLGNS 결제만 지원)은 모두 일반 도메인이며, 제네시스 도메인은 2차 마켓(https://ailgns.dev/#/names, 구매자 3% 수수료)에서만 매수할 수 있습니다. .ailgns는 Anubis 체인(ID 6714)의 관리자 없는 오픈소스 ERC-721 NFT로 실명인증이 전혀 필요 없으며, 만료 전 또는 만료 후 90일 유예 기간 내에 갱신하면 지갑에 영구 귀속됩니다(단, 유예 기간 경과 시 타인이 재등록 가능).
+
+### 2. 타 지갑 제네시스 도메인 이전, 1개 vs 다수 보유 차이 및 메인·서브 지갑 기준
+다른 지갑에 있는 제네시스 도메인은 해당 지갑으로 https://ailgns.dev/#/names 에 접속해 '선물하기(Transfer)'를 누르면 무료(소량 DAI 가스만 부담)로 옮길 수 있습니다. 제네시스 배당 출석(#/bonus)만 목적이라면 코인이 있는 메인 지갑에서 0가스 '메인 지갑 보증(Guarantee)' 서명으로 서브 지갑의 제네시스 도메인과 합산 인증할 수 있습니다(변경 쿨타임 7일). 다수 보유 차이: ① 데일리 오라클은 2026-12-03 이후 오라클 경로 자체 등록 도메인 1개당 5회 예측권을 주며(2026-11-30 이전 5개 이상 등록자 또는 제네시스 보유자는 영구 자격, 회차별 입력 개수는 대표 이름 글자 등급 기준); ② 제네시스 배당 표는 보유 수량의 제곱근(1->1표, 4->2표, 9->3표)으로 산정; ③ 패스트 오라클은 10분 내 2개 이상 일괄 등록 시에만 1 DAI당 1표 부여(1개만 등록 시 0표); ④ 무료 에어드랍은 도메인당 생애 1회 제한입니다. 해피 팜·명예의 전당·AutoAsk(https://autoask.dev) 일일 무료 5회는 현재 사용 중인 지갑 자체의 대표 이름을 확인하므로 주 사용 지갑에 자체 등록 또는 제네시스 도메인을 두는 것이 유리합니다.
+
+### 3. 도메인 활용처, AWAKE NFT 카드 구분 및 DeBox 그룹 승인·에너지 안내
+.ailgns 도메인은 OTC·명예의 전당·원장의 대표 이름 표기, 온체인 메시지·광장 글쓰기, 오라클·배당·팜·AutoAsk 무료 체험, 제네시스 1개 이상 보유 시 원클릭 토큰 발행 등에 쓰입니다. OTC의 AWAKE NFT 카드는 이미지 없이 번호로 구분되는 NFT(#/scan '내 카드'에서 확인, 구매자 3% 수수료)로, 공식 프로토콜에서 조립·잠금된 카드는 잠금 중 매도나 전송이 불가합니다. 공식 DeBox 채팅방은 'Ailgns OTC2'이며, 입장(또는 미개명 강퇴 후 재입장) 전 반드시 DeBox 프로필 닉네임을 ailgns.dev 그룹 팝업에 안내된 중국어 '봉사자+이름' 접두사 형식으로 변경해야 승인됩니다. 또한 DeBox 채팅 '에너지'는 DeBox 앱 자체 시스템이며 ailgns.dev에는 채팅 에너지 출석 기능이 없습니다.
+
+Q: 5 DAI로 등록한 .ailgns가 제네시스가 아니라 일반 도메인인 이유와 실명인증 필요 여부는 무엇인가요?
+A: 10,000개의 제네시스 도메인은 2026-11-21 모두 마감되어 현재 신규 등록은 일반 도메인으로 발행되며 제네시스는 마켓에서 구매해야 합니다. KYC 실명인증은 전혀 없으며 만료 후 90일 유예 기간 내 갱신 시 지갑에 영구 귀속됩니다.
+
+Q: 다른 지갑에 있는 제네시스 도메인을 현재 지갑으로 어떻게 옮기나요?
+A: 제네시스 도메인을 보유한 지갑으로 https://ailgns.dev/#/names 에 연결해 해당 이름 화면에서 '선물하기(Transfer)'를 누르면 가스비만으로 이전됩니다. 제네시스 배당 출석만 원하면 0가스 메인 지갑 보증 기능을 쓸 수도 있습니다.
+
+Q: 도메인 1개와 5개 이상 보유의 차이 및 메인 지갑 vs 서브 지갑 선택 기준은 무엇인가요?
+A: 일반 도메인을 여러 개 보유해도 데일리 오라클 회차당 입력 개수는 늘어나지 않으며, 10분 내 2개 이상 일괄 등록 시 패스트 오라클 티켓이 지급되고 제네시스 배당은 제곱근으로 표가 계산됩니다. 해피 팜·명예의 전당·AutoAsk 무료 할당은 활성 지갑 본인의 대표 이름을 검사하므로 주 사용 지갑에 두는 것이 적합합니다.
+
+Q: DeBox 프로필 이름을 바꿨는데도 그룹 입장이 거절되는 이유와 채팅 에너지는 어디서 받나요?
+A: 그룹 별명이 아니라 DeBox 기본 프로필 닉네임을 ailgns.dev 그룹 팝업이 안내하는 '봉사자+이름' 중국어 접두사 규격에 맞게 바꿨는지 확인 후 다시 신청하세요. DeBox 채팅 에너지는 DeBox 앱 자체 규칙이며 본 사이트에는 에너지 출석 기능이 없습니다.
+
+Q: OTC의 AWAKE NFT 카드와 프로토콜 잠금 카드는 같은 것인가요?
+A: OTC 마켓에서는 잠금 해제되어 자유 전송이 가능한 AWAKE NFT 번호 카드만 거래됩니다(#/scan 내 카드 확인, 3% 구매자 수수료). 공식 프로토콜에 장착·잠금된 카드는 잠금 해제 전까지 등록하거나 전송할 수 없습니다.
 
 ## AilgnsBatchTransferV2 무수탁 주문 중복방지, 도난 지갑 블랙리스트 및 EIP-7702 차단 백과
 URL: https://lgnswiki.org/ko/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/
@@ -2039,8 +2132,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Mutual Aid Cover Pool (#/cover)**: 커뮤니티 비보험 상호 부조 기금(https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1)으로 연 50 DAI(90% 기금/10% 운영)이며 플랫폼 오류는 당일, 해킹은 30일 후 발효(월 30% 한도)되고 7일 공시·회원 투표(>=20%) 후 분리된 백업 지갑으로만 지급됩니다.
 - **AilgnsBatchTransferV2 Order-Level Idempotency (#/lpmatch)**: 2026-12-14 https://ailgns.dev/#/lpmatch 에 적용된 무수탁·무관리자·업그레이드 불가 Solidity 0.8.26 일괄 정산 컨트랙트: batchTransferWithIds(0xc824bdee)가 transferFrom 실행 전 CEI 순서로 executedOrder[msg.sender][orderId] = true를 영구 기록하고 isExecutedBatch(0xf9f3dd74) 읽기 검증을 제공해 LP 카풀 환불·541 배당·만기 원금의 이중 지급을 원천 차단합니다.
 - **AiSwap V2 & Genesis-Gated Token Launchpad (#/aiswap/launch)**: Anubis 체인 PancakeSwap V2 호환 AMM 및 런치패드(Router 0x477a...a982, 수수료 0.25% = 0.17% LP + 0.08% 운영): 발행 시 제네시스 .ailgns 도메인 1개 이상, 1 AiLGNS 수수료, 1 AiLGNS 초과 초기 LP의 0x...dEaD 영구 소각이 필수이며 발행자 보유 비율을 투명하게 공개합니다(보증 아님).
+- **Polygon LGNS vs Anubis LGNS**: Polygon(ID 137, POL 가스, DEX 매도세 약 5%)과 Anubis(ID 6714, DAI 가스, 동적 매도세 약 45%–50%)에 각각 존재하는 별도 토큰으로 잔액이 분리되어 있으며 세율 차이로 OTC 호가가 다르게 형성됩니다.
+- **DeBox Volunteer+Name Admission Rule**: 공식 Ailgns OTC2 그룹 입장 및 이벤트 보상 수령을 위한 필수 DeBox 프로필 규칙: 신청 전 DeBox 기본 프로필 닉네임을 ailgns.dev 팝업에 안내된 중국어 '봉사자+이름' 접두사 형식으로 변경해야 승인됩니다.
 
 ## Anti-Scam Threat Profiles
+- **채팅방 탐색 중 미확인 지갑 팝업 Face ID·지문 오승인(블라인드 서명) 긴급 복구** (high): 채팅방이나 외부 링크를 보는 도중 갑자기 뜬 지갑 승인 창을 내용을 확인하지 못한 채 생체인증(Face ID/지문)으로 승인하면 악성 ERC-20 무제한 승인, Permit2 서명 또는 EIP-7702(0xef0100) 자동 탈취 위임이 실행되어 입금 즉시 자산이 유출될 수 있습니다. 긴급 대응 3단계: (1) 해당 지갑으로 추가 토큰이나 가스비를 절대 송금하지 마십시오; (2) 즉시 https://ailgns.dev/#/scan/~/appr (원장 -> 승인 점검)을 열어 위험 컨트랙트와 낯선 미확인 승인을 모두 취소하고 #/scan 에서 이상 이체 또는 EIP-7702 위임 여부를 점검하십시오; (3) 비정상 위임이나 키 노출이 의심되면 잔여 자산을 즉시 새 니모닉 지갑으로 옮기고, LP 카풀 참여 중이라면 https://ailgns.dev/#/feedback 으로 티켓을 접수해 도난 방지 블랙리스트 환불 동결을 요청하십시오.
 - **가짜 'V2 일괄 환불 재청구 / 도난 블랙리스트 해제' DM 피싱 사기** (high): 사기꾼들이 2026-12-14 LP 카풀 AilgnsBatchTransferV2 업그레이드를 악용해 '환불이 V2 중복방지 컨트랙트에 묶여 추가 서명이 필요하다'거나 '블랙리스트 해제를 위해 보증금·시드 구문을 내야 한다'며 가짜 사이트 승인이나 악성 EIP-7702 위임을 유도합니다. 검증된 대응: 수령인은 0x5b4946b040d1cc4730a54949c51bbdb622258389로부터 V2 환불·배당을 받기 위해 별도 승인이나 해제 비용을 낼 필요가 없습니다. 모든 정산 상태는 지갑 연결 없이 https://ailgns.dev/#/scan 에서 확인하고, 실제 도난 복구는 https://ailgns.dev/#/feedback 티켓으로만 진행하세요.
 - **가짜 '상호 부조 즉시 보상 / 공식 준비금 지원금 수령' DM 피싱 사기** (high): 사기꾼들이 피해 이용자에게 보안 담당자를 사칭해 가짜 '상호 부조 긴급 청구' 또는 '프로토콜 준비금 보상' 링크를 보내 시드 구문, 무제한 승인 또는 선입금을 요구합니다. 검증된 대응: 실제 상호 부조 커버(https://ailgns.dev/#/cover)는 개인 DM으로 진행되지 않으며, 반드시 https://ailgns.dev/#/feedback 티켓과 7일 공개 공시·회원 투표를 거쳐 0xab907917d541313e2ded546f39912c6d508c04f1에서 사전 등록된 백업 지갑으로만 지급됩니다.
 - **가짜 '회의 영상 다운로더 / 다시보기 전용 앱' 악성코드 사기** (high): 2026-12-13 회의 다시보기 오디오 다운로드 출시를 악용해 사기꾼들이 'HD 회의 영상 다운로더' 또는 전용 .apk/.ipa 설치 파일을 배포하여 시드 구문 탈취를 시도합니다. 검증된 대응: ailgns.dev는 어떠한 .apk/.ipa 앱도 배포하지 않으며 일일 MP3 오디오는 https://ailgns.dev 동영상 튜토리얼 내 '오디오 다운로드'로 직접 저장하고 기존 영상은 웹에서만 시청하므로 외부 다운로더를 절대 설치하지 마세요.
@@ -2073,7 +2169,36 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 ---
 
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-14T13:54:40Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-14T14:49:49Z
+
+## .ailgns डोमेन बिना-KYC और स्थायी स्वामित्व नियम, वॉलेट ट्रांसफर, बहु-डोमेन लाभ व DeBox नियम
+URL: https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/
+Companion Action: https://ailgns.dev/#/names
+Summary: पिछले 7 दिनों के वास्तविक ग्राहक प्रश्नों—5 DAI में सामान्य बनाम जेनेसिस डोमेन, KYC आवश्यकता, 1 बनाम 5+ डोमेन के लाभ, दूसरे वॉलेट से जेनेसिस डोमेन लाना, AWAKE NFT कार्ड लॉक स्थिति और DeBox ग्रुप नियम—पर आधारित तटस्थ ज्ञानकोश प्रविष्टि। lgnswiki.org एक स्वतंत्र विश्वकोश व सुरक्षा साइट है और anubispulse.com एक स्वतंत्र ऑन-चेन डेटा पोर्टल है।
+
+### 1. 5 DAI में सामान्य डोमेन क्यों मिलता है, शून्य-KYC नीति और नवीनीकरण सीमा
+सभी 10,000 क्रमांकित जेनेसिस .ailgns डोमेन (#1–#10,000) 2026-11-21 को पूरी तरह बिक चुके हैं। अब कोई भी नया पंजीकरण (5+ अक्षर/अंक के लिए 5 DAI/वर्ष; 2026-11-27 से केवल DAI या AiLGNS द्वारा भुगतान) सामान्य .ailgns डोमेन बनाता है; जेनेसिस डोमेन केवल https://ailgns.dev/#/names के सेकेंडरी मार्केट से खरीदे जा सकते हैं (3% खरीदार शुल्क)। .ailgns डोमेन Anubis Chain (ID 6714) पर ओपन-सोर्स, बिना-एडमिन ERC-721 NFT हैं जिनके लिए किसी KYC की आवश्यकता नहीं है। समय पर या समाप्ति के बाद 90-दिन की ग्रेस अवधि के भीतर नवीनीकरण करने पर यह स्थायी रूप से आपके वॉलेट में रहता है।
+
+### 2. दूसरे वॉलेट से जेनेसिस डोमेन ट्रांसफर, 1 बनाम 5+ डोमेन और मुख्य बनाम उप-वॉलेट
+दूसरे वॉलेट से जेनेसिस डोमेन लाने के लिए उस वॉलेट को https://ailgns.dev/#/names पर कनेक्ट कर 'Gift/Transfer' दबाएं (कोई प्लेटफॉर्म शुल्क नहीं, केवल न्यूनतम DAI गैस)। यदि केवल जेनेसिस डिविडेंड चेक-इन (#/bonus) के लिए टोकन मुख्य वॉलेट में और जेनेसिस डोमेन उप-वॉलेट में है, तो ट्रांसफर के बिना 0-गैस 'Main-Wallet Guarantee' बाइंडिंग का उपयोग करें (बदलने में 7-दिन कूलडाउन)। 1 बनाम कई डोमेन: (1) डेली ओरेकल में 2026-12-03 से ओरेकल पेज द्वारा पंजीकृत प्रति सामान्य डोमेन 5 अनुमान मिलते हैं (प्रति राउंड सीमा प्राथमिक नाम के अक्षरों पर निर्भर करती है); (2) जेनेसिस डिविडेंड टिकट sqrt(जेनेसिस संख्या) के बराबर होते हैं; (3) फास्ट ओरेकल के लिए 10 मिनट में 2+ डोमेन बैच पंजीकरण आवश्यक है (1 डोमेन = 0 टिकट); (4) मुफ्त एयरड्रॉप प्रति डोमेन जीवन में 1 बार मिलता है। हैप्पी फार्म, ऑनर रोल और AutoAsk (https://autoask.dev) मुफ्त कोटा सक्रिय वॉलेट के अपने प्राथमिक नाम की जांच करते हैं, इसलिए मुख्य सक्रिय वॉलेट पर स्व-पंजीकृत या जेनेसिस डोमेन रखना उपयुक्त है।
+
+### 3. डोमेन उपयोग, AWAKE NFT कार्ड नियम और DeBox ग्रुप प्रवेश व एनर्जी स्पष्टीकरण
+.ailgns डोमेन OTC, ऑनर रोल व लेजर (#/scan) में पठनीय नाम दिखाता है, ऑन-चेन संदेश, चेन स्क्वायर, ओरेकल, डिविडेंड, फार्म, AutoAsk मुफ्त दैनिक कोटा और 1+ जेनेसिस होने पर वन-क्लिक टोकन लॉन्च अनलॉक करता है। OTC पर AWAKE NFT कार्ड बिना छवि वाले क्रमांकित NFT हैं (#/scan 'My Cards' में दृश्य, 3% खरीदार शुल्क); आधिकारिक प्रोटोकॉल में लॉक या असेंबल किए गए कार्ड अनलॉक होने तक सूचीबद्ध या ट्रांसफर नहीं किए जा सकते। आधिकारिक DeBox ग्रुप 'Ailgns OTC2' में प्रवेश या पुनः प्रवेश से पहले अपनी मुख्य DeBox प्रोफाइल का उपनाम ailgns.dev ग्रुप पॉपअप में दिखाए गए अनिवार्य 'Volunteer+Name' चीनी उपसर्ग प्रारूप में बदलना जरूरी है। DeBox चैट एनर्जी पॉइंट DeBox ऐप का अपना सिस्टम है; ailgns.dev पर चैट एनर्जी चेक-इन नहीं है।
+
+Q: 5 DAI देने पर सामान्य डोमेन क्यों मिला और क्या .ailgns डोमेन के लिए KYC जरूरी है?
+A: सभी 10,000 जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं, इसलिए नए पंजीकरण सामान्य डोमेन देते हैं और जेनेसिस केवल सेकेंडरी मार्केट में मिलते हैं। इसके लिए कोई KYC नहीं चाहिए और 90-दिन ग्रेस अवधि सहित नवीनीकरण करने पर स्वामित्व आपके वॉलेट में बना रहता है।
+
+Q: दूसरे वॉलेट में मौजूद जेनेसिस डोमेन को वर्तमान वॉलेट में कैसे लाएं?
+A: जिस वॉलेट में जेनेसिस डोमेन है उसे https://ailgns.dev/#/names से जोड़कर 'Gift/Transfer' द्वारा केवल मामूली DAI गैस में भेजें, या जेनेसिस डिविडेंड चेक-इन के लिए 0-गैस Main-Wallet Guarantee उपयोग करें।
+
+Q: 1 डोमेन बनाम 5+ डोमेन खरीदने में क्या अंतर है और मुख्य या उप-वॉलेट में से कहां खरीदें?
+A: कई सामान्य डोमेन से डेली ओरेकल के प्रति-राउंड दांव नहीं बढ़ते, जबकि 10 मिनट में 2+ बैच पंजीकरण पर फास्ट ओरेकल टिकट मिलते हैं और जेनेसिस डिविडेंड टिकट वर्गमूल (sqrt) से गिने जाते हैं। हैप्पी फार्म, ऑनर रोल व AutoAsk मुफ्त कोटा सक्रिय वॉलेट के प्राथमिक नाम को जांचते हैं।
+
+Q: नाम बदलने के बाद भी DeBox ग्रुप में प्रवेश क्यों अस्वीकार हुआ और चैट एनर्जी चेक-इन कहां है?
+A: सुनिश्चित करें कि आपने ग्रुप निकनेम नहीं बल्कि अपनी मुख्य DeBox प्रोफाइल का नाम ailgns.dev ग्रुप मॉडल में दिखाए गए अनिवार्य 'Volunteer+Name' प्रारूप में बदला है, फिर पुनः आवेदन करें। DeBox चैट एनर्जी DeBox ऐप की आंतरिक प्रणाली है, वेबसाइट पर इसका चेक-इन नहीं है।
+
+Q: क्या OTC पर बिकने वाले AWAKE NFT कार्ड आधिकारिक प्रोटोकॉल में लॉक कार्ड के समान हैं?
+A: OTC पर केवल अनलॉक और स्वतंत्र रूप से ट्रांसफर योग्य AWAKE NFT क्रमांकित कार्ड ट्रेड होते हैं (#/scan में 'My Cards' देखें, 3% खरीदार शुल्क); प्रोटोकॉल में लॉक कार्ड अनलॉक हुए बिना सूचीबद्ध नहीं हो सकते।
 
 ## AilgnsBatchTransferV2 नॉन-कस्टोडियल ऑर्डर इडेम्पोटेंसी, चोरी-रोधी ब्लैकलिस्ट और EIP-7702 रोकथाम
 URL: https://lgnswiki.org/hi/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/
@@ -2714,8 +2839,11 @@ A: नहीं। पहले एक्सचेंज से Polygon या B
 - **Mutual Aid Cover Pool (#/cover)**: सामुदायिक गैर-बीमा लागत-साझाकरण पूल (https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1): 50 DAI/वर्ष (90% पूल/10% संचालन), प्लेटफॉर्म त्रुटि पहले दिन से व चोरी 30 दिन बाद (30% मासिक कैप) 7-दिन सदस्य मतदान के बाद केवल अलग-सीड बैकअप वॉलेट में भुगतान करता है।
 - **AilgnsBatchTransferV2 Order-Level Idempotency (#/lpmatch)**: 14 दिसंबर 2026 को https://ailgns.dev/#/lpmatch पर लागू नॉन-कस्टोडियल, एडमिन-रहित Solidity 0.8.26 बैच कॉन्ट्रैक्ट: batchTransferWithIds (0xc824bdee) transferFrom से पहले CEI क्रम में executedOrder[msg.sender][orderId] = true लॉक करता है और isExecutedBatch (0xf9f3dd74) रीड-ओनली जांच देता है, जिससे LP कारपूल रिफंड, 541 रिवॉर्ड और मूलधन वापसी में डबल पेआउट पूरी तरह रुक जाता है।
 - **AiSwap V2 & Genesis-Gated Token Launchpad (#/aiswap/launch)**: Anubis Chain पर PancakeSwap V2 संगत AMM और लॉन्चर (Router 0x477a...a982, 0.25% शुल्क = 0.17% LP + 0.08% ऑप्स): टोकन लॉन्च के लिए >=1 जेनेसिस .ailgns डोमेन, 1 AiLGNS शुल्क और >1 AiLGNS प्रारंभिक LP को 0x...dEaD में स्थायी रूप से बर्न करना आवश्यक है (यह किसी मूल्य की गारंटी नहीं है)।
+- **Polygon LGNS vs Anubis LGNS**: Polygon (ID 137, POL गैस, ~5% DEX सेल टैक्स) और Anubis Chain (ID 6714, DAI गैस, ~45%–50% सेल टैक्स) पर अलग-अलग LGNS टोकन, जिनका बैलेंस अलग रहता है और टैक्स अंतर के कारण दोनों के OTC भाव भिन्न होते हैं।
+- **DeBox Volunteer+Name Admission Rule**: आधिकारिक Ailgns OTC2 ग्रुप में शामिल होने और पुरस्कार क्लेम के लिए अनिवार्य DeBox नियम: आवेदन से पहले अपनी मुख्य DeBox प्रोफाइल का नाम ailgns.dev पॉपअप में दिखाए गए अनिवार्य 'Volunteer+Name' प्रारूप में बदलना आवश्यक है।
 
 ## Anti-Scam Threat Profiles
+- **चैट ग्रुप देखते समय अनजान वॉलेट पॉपअप पर गलती से फेस-ID/फिंगरप्रिंट पुष्टि (ब्लाइंड साइन रिकवरी)** (high): चैट ग्रुप या बाहरी लिंक देखते समय अचानक आए पॉपअप को पढ़े बिना फेस-ID या फिंगरप्रिंट से कन्फर्म करने पर दुर्भावनापूर्ण ERC-20 अनलिमिटेड अप्रूवल, Permit2 हस्ताक्षर या EIP-7702 (0xef0100) स्वीपर डेलिगेशन सक्रिय हो सकता है, जिससे वॉलेट में आने वाले नए फंड तुरंत निकल जाते हैं। तत्काल सुरक्षा कदम: (1) उस वॉलेट में कोई भी नया टोकन या गैस भेजना तुरंत बंद करें; (2) https://ailgns.dev/#/scan/~/appr (लेजर -> अप्रूवल जांच) खोलकर सभी जोखिम वाले और अनजान कॉन्ट्रैक्ट अप्रूवल रद्द करें तथा #/scan पर असामान्य लेनदेन या EIP-7702 जांचें; (3) यदि अनधिकृत डेलिगेशन या कुंजी जोखिम दिखे, तो बची हुई संपत्ति तुरंत नए सीड वाक्यांश वाले वॉलेट में भेजें और LP कारपूल में हिस्सेदारी होने पर https://ailgns.dev/#/feedback पर टिकट दर्ज कर रिफंड फ्रीज करवाएं।
 - **नकली 'V2 बैच रिफंड क्लेम / ब्लैकलिस्ट अनफ्रीज' डीएम फ़िशिंग धोखाधड़ी** (high): 2026-12-14 के AilgnsBatchTransferV2 अपग्रेड का बहाना बनाकर ठग डीएम में दावा करते हैं कि 'आपका रिफंड V2 लॉक में फंसा है' या 'एंटी-थेफ्ट ब्लैकलिस्ट हटाने के लिए 5% शुल्क व सीड फ़्रेज़ चाहिए', और नकली साइट पर दुर्भावनापूर्ण स्वीकृति या EIP-7702 डेलिगेशन मांगते हैं। सत्यापित बचाव: 0x5b4946b040d1cc4730a54949c51bbdb622258389 से V2 रिफंड या 541 पेआउट पाने के लिए किसी अनफ्रीज शुल्क या अतिरिक्त स्वीकृति की आवश्यकता नहीं होती। https://ailgns.dev/#/scan पर बिना वॉलेट जोड़े स्थिति जांचें और वास्तविक हैक मामले केवल https://ailgns.dev/#/feedback टिकट पर दर्ज करें।
 - **नकली 'म्यूचुअल एड त्वरित भुगतान / रिजर्व मुआवजा दावा' डीएम फ़िशिंग धोखाधड़ी** (high): ठग नुकसान झेल चुके उपयोगकर्ताओं को सुरक्षा एजेंट बनकर डीएम करते हैं और नकली 'फास्ट क्लेम' या 'प्रोटोकॉल रिजर्व सब्सिडी' लिंक भेजकर सीड फ्रेज़, असीमित अप्रूवल या अग्रिम शुल्क मांगते हैं। सत्यापित बचाव: असली म्यूचुअल एड कवर (https://ailgns.dev/#/cover) कभी भी निजी डीएम लिंक से नहीं चलता—दावे केवल https://ailgns.dev/#/feedback के माध्यम से दर्ज होकर 7-दिन सार्वजनिक मतदान के बाद 0xab907917d541313e2ded546f39912c6d508c04f1 से पहले से पंजीकृत बैकअप वॉलेट में भेजे जाते हैं।
 - **नकली 'मीटिंग वीडियो डाउनलोडर / रीप्ले ऐप' मैलवेयर धोखाधड़ी** (high): 2026-12-13 मीटिंग रीप्ले ऑडियो डाउनलोड अपडेट का फायदा उठाकर ठग 'HD मीटिंग वीडियो डाउनलोडर' या .apk/.ipa इंस्टॉलर बांट रहे हैं जो सीड फ्रेज़ और क्लिपबोर्ड चुराते हैं। सत्यापित बचाव: ailgns.dev कभी भी कोई .apk/.ipa ऐप जारी नहीं करता; दैनिक MP3 ऑडियो सीधे https://ailgns.dev (Video Tutorials -> Meeting Replay -> Download Audio) से सेव होता है और पुराने वीडियो केवल ब्राउज़र में ऑनलाइन चलते हैं।

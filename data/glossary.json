@@ -432,6 +432,22 @@
       "en": "Permissionless PancakeSwap V2-compatible AMM & launcher on Anubis Chain (Router 0x477a...a982, 0.25% fee = 0.17% LP + 0.08% ops): launching requires >=1 Genesis .ailgns domain, a 1 AiLGNS fee, and >1 AiLGNS initial LP burned permanently to 0x...dEaD with fixed supply, 0% tax, and visible creator allocation (not an endorsement).",
       "ko": "Anubis 체인 PancakeSwap V2 호환 AMM 및 런치패드(Router 0x477a...a982, 수수료 0.25% = 0.17% LP + 0.08% 운영): 발행 시 제네시스 .ailgns 도메인 1개 이상, 1 AiLGNS 수수료, 1 AiLGNS 초과 초기 LP의 0x...dEaD 영구 소각이 필수이며 발행자 보유 비율을 투명하게 공개합니다(보증 아님).",
       "hi": "Anubis Chain पर PancakeSwap V2 संगत AMM और लॉन्चर (Router 0x477a...a982, 0.25% शुल्क = 0.17% LP + 0.08% ऑप्स): टोकन लॉन्च के लिए >=1 जेनेसिस .ailgns डोमेन, 1 AiLGNS शुल्क और >1 AiLGNS प्रारंभिक LP को 0x...dEaD में स्थायी रूप से बर्न करना आवश्यक है (यह किसी मूल्य की गारंटी नहीं है)।"
+    },
+    {
+      "id": "polygon-lgns-vs-anubis-lgns",
+      "term": "Polygon LGNS vs Anubis LGNS",
+      "zh": "分属 Polygon（ID 137，Gas 用 POL，DEX 卖税约 5%）与 Anubis（ID 6714，Gas 用 DAI，DEX 动态卖税约 45%–50%）的独立链上代币；两者余额互不通用，在 ailgns.dev OTC 分设独立盘口，因卖税差异造成两链市场报价明显不同。",
+      "en": "Separate on-chain LGNS tokens on Polygon (ID 137, POL gas, ~5% DEX sell tax) and Anubis Chain (ID 6714, DAI gas, ~45%–50% dynamic DEX sell tax). Balances do not cross automatically, and the tax difference drives distinct OTC orderbook pricing across the two markets.",
+      "ko": "Polygon(ID 137, POL 가스, DEX 매도세 약 5%)과 Anubis(ID 6714, DAI 가스, 동적 매도세 약 45%–50%)에 각각 존재하는 별도 토큰으로 잔액이 분리되어 있으며 세율 차이로 OTC 호가가 다르게 형성됩니다.",
+      "hi": "Polygon (ID 137, POL गैस, ~5% DEX सेल टैक्स) और Anubis Chain (ID 6714, DAI गैस, ~45%–50% सेल टैक्स) पर अलग-अलग LGNS टोकन, जिनका बैलेंस अलग रहता है और टैक्स अंतर के कारण दोनों के OTC भाव भिन्न होते हैं।"
+    },
+    {
+      "id": "debox-volunteer-naming-rule",
+      "term": "DeBox Volunteer+Name Admission Rule",
+      "zh": "加入官方「Ailgns OTC2群」与提交领奖核验的硬性前置条件：须先在 DeBox 个人资料（非仅群昵称）将名字改为「志愿者+名字」格式再申请入群，未改名申请会被拒绝或被群管移出。",
+      "en": "Mandatory DeBox profile naming prerequisite for joining the official Ailgns OTC2 group and claiming event rewards: users must update their primary DeBox profile nickname to the required Chinese 'Volunteer+Name' prefix format shown on ailgns.dev before applying, or admission requests are rejected.",
+      "ko": "공식 Ailgns OTC2 그룹 입장 및 이벤트 보상 수령을 위한 필수 DeBox 프로필 규칙: 신청 전 DeBox 기본 프로필 닉네임을 ailgns.dev 팝업에 안내된 중국어 '봉사자+이름' 접두사 형식으로 변경해야 승인됩니다.",
+      "hi": "आधिकारिक Ailgns OTC2 ग्रुप में शामिल होने और पुरस्कार क्लेम के लिए अनिवार्य DeBox नियम: आवेदन से पहले अपनी मुख्य DeBox प्रोफाइल का नाम ailgns.dev पॉपअप में दिखाए गए अनिवार्य 'Volunteer+Name' प्रारूप में बदलना आवश्यक है।"
     }
   ]
 }
