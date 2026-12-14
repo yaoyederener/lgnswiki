@@ -416,6 +416,14 @@
       "en": "Community non-insurance cost-sharing pool (https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1) at 50 DAI/year (90% pool / 10% ops): covers platform faults from day 1 and theft after 30 days (30% monthly cap) via a 7-day member vote (>=20% quorum), paying solely to a separate-seed backup wallet.",
       "ko": "커뮤니티 비보험 상호 부조 기금(https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1)으로 연 50 DAI(90% 기금/10% 운영)이며 플랫폼 오류는 당일, 해킹은 30일 후 발효(월 30% 한도)되고 7일 공시·회원 투표(>=20%) 후 분리된 백업 지갑으로만 지급됩니다.",
       "hi": "सामुदायिक गैर-बीमा लागत-साझाकरण पूल (https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1): 50 DAI/वर्ष (90% पूल/10% संचालन), प्लेटफॉर्म त्रुटि पहले दिन से व चोरी 30 दिन बाद (30% मासिक कैप) 7-दिन सदस्य मतदान के बाद केवल अलग-सीड बैकअप वॉलेट में भुगतान करता है।"
+    },
+    {
+      "id": "batch-transfer-v2-idempotency",
+      "term": "AilgnsBatchTransferV2 Order-Level Idempotency (#/lpmatch)",
+      "zh": "2026-12-14 上线于 https://ailgns.dev/#/lpmatch 的零托管、无管理员、不可升级 ERC-20 批量/单笔防重合约（Solidity 0.8.26）：在 batchTransferWithIds (0xc824bdee) 中先按 CEI 顺序永久置位 executedOrder[msg.sender][orderId] = true 再执行 transferFrom，并支持 isExecutedBatch (0xf9f3dd74) 同块只读核验，从 EVM 层彻底杜绝 LP 拼车退款、541 分红与到期本金的重复扣款或双付。",
+      "en": "Zero-custody, admin-less, non-upgradeable Solidity 0.8.26 batch settlement contract launched on 2026-12-14 for https://ailgns.dev/#/lpmatch: batchTransferWithIds (0xc824bdee) enforces Checks-Effects-Interactions by permanently setting executedOrder[msg.sender][orderId] = true before transferFrom and exposes isExecutedBatch (0xf9f3dd74) for same-block read-only checks, mathematically preventing double payouts on LP Carpool refunds, 541 rewards, and principal returns.",
+      "ko": "2026-12-14 https://ailgns.dev/#/lpmatch 에 적용된 무수탁·무관리자·업그레이드 불가 Solidity 0.8.26 일괄 정산 컨트랙트: batchTransferWithIds(0xc824bdee)가 transferFrom 실행 전 CEI 순서로 executedOrder[msg.sender][orderId] = true를 영구 기록하고 isExecutedBatch(0xf9f3dd74) 읽기 검증을 제공해 LP 카풀 환불·541 배당·만기 원금의 이중 지급을 원천 차단합니다.",
+      "hi": "14 दिसंबर 2026 को https://ailgns.dev/#/lpmatch पर लागू नॉन-कस्टोडियल, एडमिन-रहित Solidity 0.8.26 बैच कॉन्ट्रैक्ट: batchTransferWithIds (0xc824bdee) transferFrom से पहले CEI क्रम में executedOrder[msg.sender][orderId] = true लॉक करता है और isExecutedBatch (0xf9f3dd74) रीड-ओनली जांच देता है, जिससे LP कारपूल रिफंड, 541 रिवॉर्ड और मूलधन वापसी में डबल पेआउट पूरी तरह रुक जाता है।"
     }
   ]
 }

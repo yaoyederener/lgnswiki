@@ -1,5 +1,34 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-14T01:18:43Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-14T07:18:28Z
+
+## AilgnsBatchTransferV2 무수탁 주문 중복방지, 도난 지갑 블랙리스트 및 EIP-7702 차단 백과
+URL: https://lgnswiki.org/ko/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/
+Companion Action: https://ailgns.dev/#/lpmatch
+Summary: 2026-12-14부터 독립 커뮤니티 도구 사이트 https://ailgns.dev/#/lpmatch 의 LP 카풀 출발 전 환불, 541 수익 배당 및 만기 원금 지급은 무수탁·무관리자·업그레이드 불가 온체인 중복방지 컨트랙트 AilgnsBatchTransferV2(Solidity 0.8.26)로 처리됩니다. transferFrom 호출 전 CEI 패턴으로 executedOrder[msg.sender][orderId] = true를 영구 기록하고 재진입 잠금을 적용해 RPC 지연이나 재서명으로 인한 이중 지급을 수학적으로 차단하며, fail-closed 도난 지갑 블랙리스트와 실시간 0xef0100 EIP-7702 탈취 위임 감지를 통해 피해 자산이 해커에게 빠져나가지 않도록 보호합니다. lgnswiki.org는 독립 오픈 백과사전·사기 예방 문서 사이트이며, anubispulse.com은 독립 온체인 데이터 사이트입니다.
+
+### 1. AilgnsBatchTransferV2의 무수탁·무관리자 보안 불변식
+LP 카풀은 투명한 일반 EOA 전용 계좌(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용합니다. 일반 다중 전송은 RPC 지연이나 재시도 시 중복 출금 위험이 있을 수 있으나, AilgnsBatchTransferV2는 네 가지 온체인 불변식을 강제합니다. ① 무수탁·네이티브 코인 거부: 관리자·업그레이드·보관 기능이 없고 가스 토큰 입금을 거부합니다. ② 자기 자신 전송 금지(to != address(this)). ③ 발신자 격리: 출금 주체를 msg.sender로 고정하고 executedOrder[msg.sender][orderId]로 상태를 격리해 제3자가 주문 ID를 오염시킬 수 없습니다. ④ 바이트코드 전수 검증: 백엔드가 바인딩 전 공식 Solidity 0.8.26 바이트코드 일치 여부를 검증합니다.
+
+### 2. CEI 잠금과 주문 단위 중복 방지(batchTransferWithIds / isExecutedBatch)
+핵심 함수 batchTransferWithIds(셀렉터 0xc824bdee)는 토큰 주소와 동일 길이의 orderIds, recipients, amounts 배열을 받습니다(컨트랙트 상한 100건, 프런트엔드 환불 25건·배당 10건 단위 분할). nonReentrant 보호 하에 먼저 executedOrder[msg.sender][oid] = true를 영구 기록한 뒤 transferFrom을 호출하고 실제 잔액 변화를 대조하며 OrderTransferred 및 BatchTransferredV2 이벤트를 기록합니다. 사전 조회 함수 isExecutedBatch(0xf9f3dd74)는 동일 블록 내에서 이미 처리된 주문을 즉시 걸러냅니다.
+
+### 3. Fail-Closed 도난 지갑 블랙리스트 및 실시간 EIP-7702(0xef0100) 차단
+#/lpmatch 와 #/scan 은 이중 도난 방어막을 운영합니다. ① 블랙리스트 저장소 조회 실패 시에도 자동 차단(fail-closed)하며, 도난·해커로 확인된 주소는 셀프 환불·환불 취소·배당 청구·재투자·출금 신청이 즉시 동결되어 해커 지갑으로의 원위치 반환을 막습니다. ② 환불·지급 전 수신 주소 바이트코드를 실시간 조회해 0xef0100 EIP-7702 악성 스윕 위임 컨트랙트를 차단합니다. ③ 실제 피해자는 https://ailgns.dev/#/feedback 에 티켓을 접수해 수동 검증 후 새 니모닉의 안전 백업 지갑으로 자산을 돌려받을 수 있습니다.
+
+### 4. 읽기 전용 검증과 사기 경계
+AilgnsBatchTransferV2로 처리된 모든 환불·배당은 Anubis 체인(6714)에 표준 ERC-20 Transfer 및 OrderTransferred 로그로 남으며 https://ailgns.dev/#/scan 에서 지갑 연결 없이 확인할 수 있습니다. 공식 팀은 개인 DM으로 'V2 동결 해제 비용', '블랙리스트 해제 링크'를 요구하지 않으며, 모든 복구 접수는 https://ailgns.dev/#/feedback 에서만 진행됩니다.
+
+Q: AilgnsBatchTransferV2 컨트랙트가 사용자 코인을 보관하나요?
+A: 아니요. 무수탁·무관리자 패스스루 컨트랙트(Solidity 0.8.26)이므로 자산을 보관하지 않고 단일 트랜잭션 내에서 msg.sender로부터 수령 지갑으로 즉시 이체합니다.
+
+Q: 왜 동일한 LP 카풀 환불·배당 주문이 중복 지급되지 않나요?
+A: 고유한 bytes32 orderId마다 CEI 순서로 executedOrder[msg.sender][orderId] = true를 먼저 영구 기록하고 isExecutedBatch 사전 검증으로 이중 브로드캐스트를 차단하기 때문입니다.
+
+Q: 지갑이 탈취되었거나 악성 EIP-7702에 감염되면 LP 카풀 자산이 해커에게 환불되나요?
+A: 아니요. 도난 블랙리스트 또는 0xef0100 악성 위임이 감지되면 셀프 환불과 원위치 송금이 즉시 동결되며, https://ailgns.dev/#/feedback 티켓 검증 후 안전한 새 지갑으로 회수할 수 있습니다.
+
+Q: 지갑을 연결하지 않고도 V2 지급 내역을 확인할 수 있나요?
+A: 네, https://ailgns.dev/#/scan 에서 지갑 주소나 트랜잭션 해시를 입력해 표준 ERC-20 이체 및 OrderTransferred 이벤트를 읽기 전용으로 검증할 수 있습니다.
 
 ## 공식 7대 준비금 풀 검증, 상호 부조 커버(비보험) 및 AiSwap 원클릭 토큰 발행 경계 백과
 URL: https://lgnswiki.org/ko/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/
@@ -320,7 +349,7 @@ Companion Action: https://ailgns.dev/#/lpmatch
 Summary: 단일 토큰 LP 카풀은 2일 모집 + 1일 처리 주기로 운영되며 .ailgns 도메인 등록이나 30/60일 수동 입력이 필요 없습니다(출발 후 최소 30일 락업 및 자동 연장). 2026-12-11부터 541 배분으로 업그레이드되어 기본 3.5% 터빈 비용 차감 후 AiLGNS 측 50%(플랫폼 수수료 0%)·상대 토큰 측 40%·플랫폼 10%로 정산됩니다. 객관적 위험은 시세 변동, 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속입니다.
 
 ### 1. 단일 토큰 LP 카풀의 객관적 위험과 투명성
-참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-12 구 442 기준 LGNS 풀 약 49.2%(총 63.7%), gLGNS 풀 약 170.6%(총 221.0%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다).
+참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-14 04:30 UTC(Epoch 12, 블록 #21,595,970: AiLGNS $918.95, LGNS $0.102836, gLGNS $84,436.48) 구 442 기준 LGNS 풀 TVL 약 $63.27M(총 61.8%, 추정 순 47.7%), gLGNS 풀 TVL 약 $6.48M(총 215.6%, 추정 순 166.5%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다). 2026-12-14부터 첫 화면에 '① 모집 카운트다운 → ② 1일 정산 처리 → ③ 0% 세금 풀 투입' 3단계 타임라인이 추가되었으며, 환불·541 배당·만기 원금 지급이 모두 무수탁 주문 중복방지 컨트랙트 AilgnsBatchTransferV2 및 도난 지갑·0xef0100 EIP-7702 실시간 차단과 연동됩니다.
 
 ### 2. 자주 묻는 5가지 핵심 규칙 확인
 (1) 30일/60일 기간을 직접 입력하나요? 아니요, 출발 후 최소 30일 락업이며 미출금 시 5% 차감 없이 자동 연장됩니다. (2) .ailgns 도메인이 필요한가요? 불필요합니다. (3) 지갑의 유동(클레임된) 코인이어야 하나요? 네, 송금 가능한 ERC-20 토큰이어야 하며 상단 '전체 풀 참여량'과 하단 '내 지분(온체인 동기화 지원)'을 구분해 확인하세요. (4) 출발 전 취소 가능한가요? 2일 모집 및 1일 처리 기간 중 0 가스 무료 환불 신청 및 환불 취소(대기열 복귀 최대 5회 전환, 양방향 온체인 대조 적용)가 가능합니다. (5) 3일마다 받는 보상은 터빈이 필요한가요? 이미 언락된 AiLGNS로 지급되어 별도 터빈이 필요 없습니다. 또한 2026-12-10부터 ① 출발·지급 전까지 0가스 서명으로 '환불 철회 및 카풀 복귀'가 가능하며(온체인 양방향 대조 검증), ② 탈취 지갑 블랙리스트 및 악성 EIP-7702 스윕 컨트랙트 실시간 차단이 적용되어 피해 지갑으로의 자동 환불·배당 전송을 동결하고 공식 매칭 계정(0x5b4946b040d1cc4730a54949c51bbdb622258389)에 자산을 안전하게 보존합니다. 또한 2026-12-11부터 두 가지 단계 규칙이 추가되었습니다: ① '출발 중(🚀)' 상태—1일 처리 기간의 환불 정산이 모두 완료되면 카운트다운이 즉시 종료되고 0세금 유동성 공급을 진행하며(신규 입금·환불 신청 일시 중단, 잔여 물량은 선착순 다음 회차 이월), ② 'AiLGNS 전용' 고속 채널—직전 회차 이월 상대 물량이 매우 풍부할 때(예: 4회차 이후 682만 LGNS 이상 대기) 신규 LGNS/gLGNS 입금을 일시 중단하고 AiLGNS 단독 입금 시 즉시 매칭 및 50% 순수익(플랫폼 0% 수수료)을 제공합니다.
@@ -609,8 +638,10 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Meeting Replay Dual-Source Sync (#/tutorials)**: 2026-12-13 업그레이드된 ailgns.dev '회의 다시보기'(동영상 튜토리얼 내): 10분마다 일일 아침·점심·저녁 MP3 녹음(12월 7일부터)과 280편 이상의 기존 HD 회의 영상을 자동 동기화하며, 일일 MP3는 백그라운드 재생 및 오프라인 '오디오 다운로드'를 지원합니다(기존 영상은 온라인 스트리밍 전용).
 - **Official Reserve Pools & Ratio (#/funds)**: https://ailgns.dev/#/funds 에서 6개 공개 프로토콜 준비금·방어 풀(0x27Cb...ec46 포함)의 DAI 합계를 AiLGNS/DAI 기축 풀(0x0a1C...caf0)로 나눈 읽기 전용 배율 지표(>=2x 충분 / >=1x 적정 / <1x 부족)로, 가격 방어 보증이 아닙니다.
 - **Mutual Aid Cover Pool (#/cover)**: 커뮤니티 비보험 상호 부조 기금(https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1)으로 연 50 DAI(90% 기금/10% 운영)이며 플랫폼 오류는 당일, 해킹은 30일 후 발효(월 30% 한도)되고 7일 공시·회원 투표(>=20%) 후 분리된 백업 지갑으로만 지급됩니다.
+- **AilgnsBatchTransferV2 Order-Level Idempotency (#/lpmatch)**: 2026-12-14 https://ailgns.dev/#/lpmatch 에 적용된 무수탁·무관리자·업그레이드 불가 Solidity 0.8.26 일괄 정산 컨트랙트: batchTransferWithIds(0xc824bdee)가 transferFrom 실행 전 CEI 순서로 executedOrder[msg.sender][orderId] = true를 영구 기록하고 isExecutedBatch(0xf9f3dd74) 읽기 검증을 제공해 LP 카풀 환불·541 배당·만기 원금의 이중 지급을 원천 차단합니다.
 
 ## Anti-Scam Threat Profiles
+- **가짜 'V2 일괄 환불 재청구 / 도난 블랙리스트 해제' DM 피싱 사기** (high): 사기꾼들이 2026-12-14 LP 카풀 AilgnsBatchTransferV2 업그레이드를 악용해 '환불이 V2 중복방지 컨트랙트에 묶여 추가 서명이 필요하다'거나 '블랙리스트 해제를 위해 보증금·시드 구문을 내야 한다'며 가짜 사이트 승인이나 악성 EIP-7702 위임을 유도합니다. 검증된 대응: 수령인은 0x5b4946b040d1cc4730a54949c51bbdb622258389로부터 V2 환불·배당을 받기 위해 별도 승인이나 해제 비용을 낼 필요가 없습니다. 모든 정산 상태는 지갑 연결 없이 https://ailgns.dev/#/scan 에서 확인하고, 실제 도난 복구는 https://ailgns.dev/#/feedback 티켓으로만 진행하세요.
 - **가짜 '상호 부조 즉시 보상 / 공식 준비금 지원금 수령' DM 피싱 사기** (high): 사기꾼들이 피해 이용자에게 보안 담당자를 사칭해 가짜 '상호 부조 긴급 청구' 또는 '프로토콜 준비금 보상' 링크를 보내 시드 구문, 무제한 승인 또는 선입금을 요구합니다. 검증된 대응: 실제 상호 부조 커버(https://ailgns.dev/#/cover)는 개인 DM으로 진행되지 않으며, 반드시 https://ailgns.dev/#/feedback 티켓과 7일 공개 공시·회원 투표를 거쳐 0xab907917d541313e2ded546f39912c6d508c04f1에서 사전 등록된 백업 지갑으로만 지급됩니다.
 - **가짜 '회의 영상 다운로더 / 다시보기 전용 앱' 악성코드 사기** (high): 2026-12-13 회의 다시보기 오디오 다운로드 출시를 악용해 사기꾼들이 'HD 회의 영상 다운로더' 또는 전용 .apk/.ipa 설치 파일을 배포하여 시드 구문 탈취를 시도합니다. 검증된 대응: ailgns.dev는 어떠한 .apk/.ipa 앱도 배포하지 않으며 일일 MP3 오디오는 https://ailgns.dev 동영상 튜토리얼 내 '오디오 다운로드'로 직접 저장하고 기존 영상은 웹에서만 시청하므로 외부 다운로더를 절대 설치하지 마세요.
 - **가짜 '주문 연장 / 미표시 잔여 복구 / 스테이킹 동기화' 피싱** (high): 사기꾼이 주문 연장, 1 DAI 미만 부분 체결 잔여량 또는 4일 차 카풀·스테이킹 미표시를 묻는 사용자에게 DM으로 가짜 동기화 링크를 보내 무제한 승인을 탈취합니다. OTC 주문은 최대 30일 고정이며 '내 주문'에서 무료 취소 후 재등록해야 합니다. 모든 온체인 확인은 https://ailgns.dev/#/scan 에서만 진행하세요.

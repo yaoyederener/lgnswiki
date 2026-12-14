@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-v2-refund-claim-and-blacklist-unfreeze-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「V2 批量防重退款补领 / 被盗黑名单解冻」私聊钓鱼骗局",
+        "骗子紧跟 2026-12-14 LP 拼车 AilgnsBatchTransferV2 升级热点，私聊用户谎称「旧退款订单卡在 V2 防重合约里需手动补签解锁」或「钱包被误拉入防盗黑名单需先转 5% 解冻押金/交助记词核验」，诱导点击仿冒链接签署恶意授权或 EIP-7702 扫币委托。",
+        "核实防线：AilgnsBatchTransferV2 零托管防重合约由官方撮合专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）统一调度发币，收款方无需任何「补领授权」或「解冻费」；所有订单状态均可在 https://ailgns.dev/#/scan 不连钱包只读核验，若钱包确实被盗冻结，唯一处理路径是前往 https://ailgns.dev/#/feedback 提交工单登记新备用地址。"
+      ],
+      "en": [
+        "Fake 'V2 Batch Refund Claim / Blacklist Unfreeze' DM Phishing Scam",
+        "Exploiting the 2026-12-14 AilgnsBatchTransferV2 upgrade on LP Carpool, scammers DM users claiming a refund is 'stuck in V2 idempotency lock' or 'frozen on the anti-theft blacklist' and demand an upfront unfreeze deposit, seed phrase, or malicious EIP-7702 approval on a spoofed page.",
+        "Verified defense: Recipients never sign an approval or pay an unfreeze fee to receive AilgnsBatchTransferV2 payouts or refunds from 0x5b4946b040d1cc4730a54949c51bbdb622258389. Verify settlement status read-only at https://ailgns.dev/#/scan; legitimate compromised-wallet reviews are handled solely via https://ailgns.dev/#/feedback."
+      ],
+      "ko": [
+        "가짜 'V2 일괄 환불 재청구 / 도난 블랙리스트 해제' DM 피싱 사기",
+        "사기꾼들이 2026-12-14 LP 카풀 AilgnsBatchTransferV2 업그레이드를 악용해 '환불이 V2 중복방지 컨트랙트에 묶여 추가 서명이 필요하다'거나 '블랙리스트 해제를 위해 보증금·시드 구문을 내야 한다'며 가짜 사이트 승인이나 악성 EIP-7702 위임을 유도합니다.",
+        "검증된 대응: 수령인은 0x5b4946b040d1cc4730a54949c51bbdb622258389로부터 V2 환불·배당을 받기 위해 별도 승인이나 해제 비용을 낼 필요가 없습니다. 모든 정산 상태는 지갑 연결 없이 https://ailgns.dev/#/scan 에서 확인하고, 실제 도난 복구는 https://ailgns.dev/#/feedback 티켓으로만 진행하세요."
+      ],
+      "hi": [
+        "नकली 'V2 बैच रिफंड क्लेम / ब्लैकलिस्ट अनफ्रीज' डीएम फ़िशिंग धोखाधड़ी",
+        "2026-12-14 के AilgnsBatchTransferV2 अपग्रेड का बहाना बनाकर ठग डीएम में दावा करते हैं कि 'आपका रिफंड V2 लॉक में फंसा है' या 'एंटी-थेफ्ट ब्लैकलिस्ट हटाने के लिए 5% शुल्क व सीड फ़्रेज़ चाहिए', और नकली साइट पर दुर्भावनापूर्ण स्वीकृति या EIP-7702 डेलिगेशन मांगते हैं।",
+        "सत्यापित बचाव: 0x5b4946b040d1cc4730a54949c51bbdb622258389 से V2 रिफंड या 541 पेआउट पाने के लिए किसी अनफ्रीज शुल्क या अतिरिक्त स्वीकृति की आवश्यकता नहीं होती। https://ailgns.dev/#/scan पर बिना वॉलेट जोड़े स्थिति जांचें और वास्तविक हैक मामले केवल https://ailgns.dev/#/feedback टिकट पर दर्ज करें।"
+      ]
+    },
+    {
       "id": "fake-cover-compensation-and-reserve-airdrop-scam",
       "severity": "high",
       "zh": [

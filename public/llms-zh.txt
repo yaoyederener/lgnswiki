@@ -1,5 +1,34 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-14T01:18:43Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-14T07:18:28Z
+
+## AilgnsBatchTransferV2 零托管订单防重、被盗钱包黑名单与 EIP-7702 拦截机制百科
+URL: https://lgnswiki.org/zh/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/
+Companion Action: https://ailgns.dev/#/lpmatch
+Summary: 2026-12-14 起，独立社区工具站 https://ailgns.dev/#/lpmatch 将 LP 拼车的发车前退款、541 分红与到期本金发放升级至零托管、无管理员、不可升级的链上订单级防重合约 AilgnsBatchTransferV2（Solidity 0.8.26）：合约在调用代币 transferFrom 前按 CEI 模式永久置位 executedOrder[msg.sender][orderId] = true 并配备重入锁，数学级杜绝因 RPC 超时、nonce 冲突或重复签名导致的双付/重复扣款；同时前后端实行「故障关闭（fail-closed）」被盗钱包防盗黑名单与链上 0xef0100 EIP-7702 恶意扫币委托实时拦截，防止资产落入黑客钱包。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。
+
+### 一、为什么需要 AilgnsBatchTransferV2？零托管与无管理员安全不变量
+LP 拼车采用独立普通 EOA 官方撮合专户（官方撮合地址.ailgns，0x5b4946b040d1cc4730a54949c51bbdb622258389）统一办理发车前退币、每 3 天 541 分红与到期本金清算。早期手工或普通批量转账若遇到节点卡顿、钱包延迟弹窗或断网重连，存在运维误点重发或前端重放风险。AilgnsBatchTransferV2 从 EVM 共识层立下四项硬不变量：① 零托管与拒收原生币：合约无管理员、无升级代理、不设提币函数、不接收原生 Gas 币，且执行中不留存任何代转代币；② 禁止自转：严格限制收款地址非零且不能是合约自身（to != address(this)）；③ sender 强隔离：合约将付款方写死为 msg.sender，防重账本按 executedOrder[msg.sender][orderId] 二维映射隔离，外部第三方既无法动用专户授权，也无法抢注或污染专户的 orderId；④ 字节码逐字校验：后端在绑定 V2 合约地址前强制对比链上部署字节码与官方 Solidity 0.8.26 编译产物，字节码不一致直接拒绝绑定。
+
+### 二、CEI 状态锁与链上订单级防重（batchTransferWithIds / isExecutedBatch）
+合约核心函数 batchTransferWithIds（选择器 0xc824bdee）接受代币地址及等长的 bytes32[] orderIds、recipients、amounts 数组（Solidity 合约单笔上限 100 笔；前端按高安全性拆分为退款每批最多 25 笔、分红/本金打款每批最多 10 笔）。对数组内每一笔订单，合约在 nonReentrant 重入锁保护下严格执行 CEI（Checks-Effects-Interactions）顺序：先校验 !executedOrder[msg.sender][oid] 并立即写入 executedOrder[msg.sender][oid] = true，随后才调用 ERC-20 的 transferFrom(msg.sender, to, amt) 并核对余额变化量与到账增量完全一致，同时抛出 OrderTransferred 与 BatchTransferredV2 事件。无论后续钱包是否忽略 nonce、卡住重提或更换批次组合，同一 orderId 在 EVM 层 100% 最多成功执行一次；前端与后端也可调用只读方法 isExecutedBatch（选择器 0xf9f3dd74）在同一区块零延迟核验哪些订单已支付，并在锁定或广播前主动熔断拦截。
+
+### 三、被盗钱包防盗黑名单与实时 EIP-7702（0xef0100）拦截规则
+除了防重复打款，针对已核实助记词/私钥泄露或被植入恶意 EIP-7702 扫币委托的受害钱包，#/lpmatch 与 #/scan 实行严格的双重安全保护：① fail-closed 防盗黑名单：当后端风控读取防盗黑名单失败时一律拒绝放行（绝不降级放通），已列入黑名单的被盗或黑客地址会被前端与后端双重硬拦截，立即冻结自助申请退款、撤销退款、领取分红、复投及申请撤出，严禁将资产原路退回已被黑客控权的原地址；② 链上 0xef0100 实时探测：系统在退款与打款核验时直接读取收款地址链上字节码，一旦识别出 0xef0100 开头的 EIP-7702 委托前缀且指向已知恶意扫币合约（或异常智能委托），立即拦截或高危告警，保护真实失主的本金与收益暂时安全留在官方专户内；③ 真实失主安全领回路径：真实失主须先通过 https://ailgns.dev/#/feedback 提交工单并完成人工链上持仓与身份核验，经技术人员审核确认后登记一个全新助记词的干净备用地址进行定向安全退回。
+
+### 四、只读审计与防骗边界：绝无私聊「V2 解冻 / 补签重领」
+所有通过 AilgnsBatchTransferV2 发出的退款、541 分红与到期本金都会在 Anubis 链（Chain ID 6714）留下标准的 ERC-20 Transfer 与 OrderTransferred 审计日志。任何用户均可不连接钱包，直接打开 https://ailgns.dev/#/scan 输入钱包地址或交易哈希核对真实到账状态。请注意防骗边界：官方绝不会通过 DeBox 或 Telegram 私聊发送所谓「V2 防重解冻链接」「黑名单解除费」「重新签名领双倍退款」；遇账户被盗冻结，唯一合规途径是前往 https://ailgns.dev/#/feedback 实名提交工单。
+
+Q: AilgnsBatchTransferV2 会保管或锁住用户的代币吗？
+A: 不会。AilgnsBatchTransferV2 是零托管、无管理员、不可升级的透传防重合约（Solidity 0.8.26），合约内不保留任何用户资金，仅在单笔交易内按 msg.sender 的授权原子调用 transferFrom 直接转入收款钱包。
+
+Q: 为什么同一笔 LP 拼车退款或分红订单绝对不会重复发或漏发？
+A: 每笔业务单都有唯一不可变的 bytes32 orderId，合约先在 CEI 模式下把 executedOrder[msg.sender][orderId] 永久置为 true 再转币，且后端执行前会调用 isExecutedBatch 核验链上状态，即使遇到 RPC 超时或重复点击也会在 EVM 层直接熔断。
+
+Q: 如果我的钱包不幸被盗或中了恶意 EIP-7702，LP 拼车里的币会直接退给黑客吗？
+A: 不会。一旦确认钱包被盗或检测到恶意 0xef0100 扫币委托，前后端会触发 fail-closed 防盗拦截，冻结自助退款与原路打款，把资产安全留在官方专户中；真实失主通过 https://ailgns.dev/#/feedback 工单核验后可转入全新安全备用钱包。
+
+Q: 普通用户如何自行核验 V2 批量发奖或退款是否已经成功上链？
+A: 无需连接钱包，打开独立社区工具站只读账本 https://ailgns.dev/#/scan 输入自己的钱包地址或专户地址，即可直接查看标准 ERC-20 入账记录与 OrderTransferred 审计事件。
 
 ## 官方 7 大资金池核验、社区互助保障（非保险）与 AiSwap 一键发币防跑路边界百科
 URL: https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/
@@ -320,7 +349,7 @@ Companion Action: https://ailgns.dev/#/lpmatch
 Summary: 单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期）；自 2026-12-11 起分账比例重磅让利升级为「541 分账」（扣默认 3.5% 涡轮成本后：AiLGNS 端享 50% 零平台抽成 · 对手单币端 40% · 平台 10%）。客观风险包括市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存；veAiLGNS 一次锁仓可在每个周期持续投票。
 
 ### 一、单边 LP 拼车的客观风险与托管机制
-理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-13 链上快照，旧 442 口径下 LGNS 池预估约 49.2%（总年化 63.7%）、gLGNS 池约 170.6%（总年化 221.0%），541 最新按币种测算请以页面实时为准）。
+理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-14 04:30 UTC（Epoch 12，区块 #21,595,970）链上实测快照：AiLGNS $918.95、LGNS $0.102836、gLGNS $84,436.48；LGNS 池 TVL 约 $63.27M（毛年化 61.8%，旧 442 估算净年化 47.7%）、gLGNS 池 TVL 约 $6.48M（毛年化 215.6%，旧 442 估算净年化 166.5%），升级 541 后 AiLGNS 端较旧 442 再提升 +25% 净收益，541 最新按币种测算请以页面实时为准）。 自 2026-12-14 起，页面首屏新增「① 拼车收单 → ② 处理 1 天 → ③ 统一发车」三阶段节奏时间轴（专收 AiLGNS 时手机端独立全宽主币横幅防截断），且发车前退币、541 分红与到期本金全部升级至零托管链上订单级防重合约 AilgnsBatchTransferV2 批量直发，叠加被盗钱包黑名单与 0xef0100 EIP-7702 实时拦截。
 
 ### 二、客户最高频 5 个规则疑问逐条核实
 ① 要不要手填 30 天或 60 天？不用，系统统一为发车后最少锁定 30 天，到期不撤自动续期继续生息（不触发 5% 留存）；② 需不需要提前注册 .ailgns 域名？不需要，任意 Anubis 链钱包直接可参与；③ 必须用领出来的活期币吗？是的，需要钱包内可自由转账的 LGNS、gLGNS 或 AiLGNS 现货代币（已锁仓状态无法转出），注意顶部选币卡与进度区标注的「全池已拼」代表全站汇总规模，个人记录请下滑到「我的份额」查看（支持「链上同步我的转账」一键核验补录）；④ 拼车中和发车后撤回区别？发车前（含 2 天倒计时与 1 天处理期）随时可 0 Gas 申请免费退回原钱包，打款核验前还能一键「撤销退款，恢复拼车」（最多支持 5 次切换，并配双向链上对账防重退）；发车上池后须满 30 天方可排队撤出；⑤ 分红何时领、用不用自己涡轮？发车后每 3 天统一收割结算已解锁的 AiLGNS，直接 0 Gas 签名领取到钱包，无需个人再跑涡轮。 此外，自 2026-12-10 起新增两项资金安全保护：① 发车前（含 2 天拼车期与 1 天处理期）申请退款后，在专户打款前可随时点击「撤销退款，恢复拼车」（0 Gas 签名），系统执行链上双向流水与防重账本对账后再恢复队列；② 上线「被盗钱包防盗黑名单 + EIP-7702 恶意扫币合约实时拦截」，经工单核实助记词泄露或被植入恶意 7702 扫币合约的钱包，系统立即禁止自动原路退款、领分红或自助撤出，确保失主资金安全留在官方专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）待人工核验处置。 2026-12-11 新增两项发车状态与单边通道机制：① 「🚀 发车中」状态：每期 1 天处理期内的退款核验并退清后，倒计时立即结束并切换为「🚀 发车中」，专户同步推进 0 税上池起息（发车中暂停接收新单与新退回申请，未配满余量按先到先得自动顺延下期）；② 「专收 AiLGNS」极速通道：当上期顺延的对手池（如第 4 期发车后顺延超 682 万 LGNS）排队极其充裕时，新一期 3 天倒计时可开启单币「专收 AiLGNS」通道——存入 AiLGNS 即可立即配平、独享 50% 净收益（0 平台抽成），并暂停新增 LGNS / gLGNS 转入直至队列恢复平衡。
@@ -633,8 +662,10 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Meeting Replay Dual-Source Sync (#/tutorials)**: ailgns.dev 于 2026-12-13 升级的会议回放机制（☰ 更多 → 视频教程 → 会议回放）：每 10 分钟自动同步每日早/午/晚会 MP3 录音（12 月 7 日起）与 280+ 集历史高清会议视频，支持「全部回放 / 每日音频 / 精选视频」筛选；每日 MP3 支持熄屏播放与「⬇️ 下载音频」离线保存，历史视频仅支持在线播放。
 - **Official Reserve Pools & Ratio (#/funds)**: https://ailgns.dev/#/funds 实时汇总协议储备金（0x27Cb...ec46）、初始铸造池、护盘/缓冲/护价池共 6 个外围地址的 DAI 余额，并与 AiLGNS/DAI 底池（0x0a1C...caf0）相除计算储备倍率（≥2x 家底厚 / ≥1x 家底够 / <1x 家底偏薄），属只读链上展示，不构成价格承诺。
 - **Mutual Aid Cover Pool (#/cover)**: 社区非商业保险共担池（https://ailgns.dev/#/cover，钱包 0xab907917d541313e2ded546f39912c6d508c04f1），年费 50 DAI（90% 留池 / 10% 运营），平台失误当日生效、被盗须满 30 天且月预算封顶 30%，经 7 天公示及 ≥20% 成员投票通过后仅赔付至预先登记的独立助记词备用钱包。
+- **AilgnsBatchTransferV2 Order-Level Idempotency (#/lpmatch)**: 2026-12-14 上线于 https://ailgns.dev/#/lpmatch 的零托管、无管理员、不可升级 ERC-20 批量/单笔防重合约（Solidity 0.8.26）：在 batchTransferWithIds (0xc824bdee) 中先按 CEI 顺序永久置位 executedOrder[msg.sender][orderId] = true 再执行 transferFrom，并支持 isExecutedBatch (0xf9f3dd74) 同块只读核验，从 EVM 层彻底杜绝 LP 拼车退款、541 分红与到期本金的重复扣款或双付。
 
 ## Anti-Scam Threat Profiles
+- **假冒「V2 批量防重退款补领 / 被盗黑名单解冻」私聊钓鱼骗局** (high): 骗子紧跟 2026-12-14 LP 拼车 AilgnsBatchTransferV2 升级热点，私聊用户谎称「旧退款订单卡在 V2 防重合约里需手动补签解锁」或「钱包被误拉入防盗黑名单需先转 5% 解冻押金/交助记词核验」，诱导点击仿冒链接签署恶意授权或 EIP-7702 扫币委托。 核实防线：AilgnsBatchTransferV2 零托管防重合约由官方撮合专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）统一调度发币，收款方无需任何「补领授权」或「解冻费」；所有订单状态均可在 https://ailgns.dev/#/scan 不连钱包只读核验，若钱包确实被盗冻结，唯一处理路径是前往 https://ailgns.dev/#/feedback 提交工单登记新备用地址。
 - **假冒「互助保障即时理赔通道 / 官方储备金补贴领取」私聊钓鱼骗局** (high): 骗子冒充客服或风控专员私聊曾遭遇损失的用户，发送仿冒「互助保障快速赔付页」或「协议储备金定向补贴通道」链接，诱导用户签署无限授权、输入助记词或先转 10% 解冻费/保证金。 核实防线：真正的互助保障（https://ailgns.dev/#/cover）绝不通过私聊发起、无「私密理赔链接」，所有理赔必须经 https://ailgns.dev/#/feedback 提交并在页面公开公示 7 天与成员投票，理赔款只由公开池钱包 0xab907917d541313e2ded546f39912c6d508c04f1 打入你加入前绑定的备用收款钱包；官方 7 大资金池（#/funds）亦无任何空投补贴领取页。
 - **假冒「会议视频下载器 / 社区回放专用 App」木马安装包骗局** (high): 随着「🎙️ 会议回放」上线每日 MP3 音频下载功能，骗子在社群散发所谓「高清会议视频离线下载器」「社区内部回放 APK/IPA 安装包」，诱导用户安装含助记词窃取木马的客户端。 核实防线：ailgns.dev 与社区回放绝不提供任何 .apk/.ipa 客户端下载；每日早/午/晚会 MP3 音频直接在 https://ailgns.dev 网页「🎬 视频教程 → 🎙️ 会议回放」内点击「⬇️ 下载音频」即可，历史视频仅支持网页在线全屏观看，勿安装任何群传下载器。
 - **假冒「挂单续期 / 缺额找回 / 单币质押同步」钓鱼链接** (high): 骗子盯上询问「OTC 挂单快到期怎么续期」「部分成交剩余去哪了」「拼车第 4 天没收益」或「单币质押看不到记录」的用户，私聊发送仿冒网页要求「同步订单」或签署无限授权。 OTC 挂单上限 30 天且无法原单续期，只能自己在「我的挂单」0 费撤单重挂；不足 1 DAI 余量在「我的挂单」取回，所有链上记录只在 https://ailgns.dev/#/scan 核对，绝不点陌生私聊链接。

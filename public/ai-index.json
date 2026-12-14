@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-14T01:18:43Z",
+  "updated_utc": "2026-12-14T07:18:28Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,29 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 96,
-  "total_glossary_terms": 52,
-  "total_security_threats": 27,
+  "total_articles": 100,
+  "total_glossary_terms": 53,
+  "total_security_threats": 28,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept",
+      "section": "security",
+      "updated": "2026-12-14",
+      "title": "AilgnsBatchTransferV2 零托管订单防重、被盗钱包黑名单与 EIP-7702 拦截机制百科",
+      "summary": "2026-12-14 起，独立社区工具站 https://ailgns.dev/#/lpmatch 将 LP 拼车的发车前退款、541 分红与到期本金发放升级至零托管、无管理员、不可升级的链上订单级防重合约 AilgnsBatchTransferV2（Solidity 0.8.26）：合约在调用代币 transferFrom 前按 CEI 模式永久置位 executedOrder[msg.sender][orderId] = true 并配备重入锁，数学级杜绝因 RPC 超时、nonce 冲突或重复签名导致的双付/重复扣款；同时前后端实行「故障关闭（fail-closed）」被盗钱包防盗黑名单与链上 0xef0100 EIP-7702 恶意扫币委托实时拦截，防止资产落入黑客钱包。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+      "url": "https://lgnswiki.org/zh/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "AilgnsBatchTransferV2 零托管 防重合约 LP拼车发奖退款",
+        "executedOrder batchTransferWithIds isExecutedBatch 链上防重",
+        "被盗钱包黑名单 EIP-7702 实时拦截 0xef0100 安全新地址退回",
+        "AilgnsBatchTransferV2 zero custody order idempotency LP carpool",
+        "stolen wallet blacklist EIP-7702 sweeper intercept ailgns.dev",
+        "AilgnsBatchTransferV2 무수탁 주문 중복방지 도난지갑 차단",
+        "AilgnsBatchTransferV2 नॉन-कस्टोडियल ऑर्डर इडेम्पोटेंसी चोरी रोकथाम"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "official-reserve-pools-mutual-aid-cover-and-aiswap-launch",
@@ -242,7 +261,7 @@
       "lang": "zh",
       "slug": "lp-carpool-rules-risks-and-veailgns-voting",
       "section": "trading",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "title": "LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科",
       "summary": "单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期）；自 2026-12-11 起分账比例重磅让利升级为「541 分账」（扣默认 3.5% 涡轮成本后：AiLGNS 端享 50% 零平台抽成 · 对手单币端 40% · 平台 10%）。客观风险包括市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存；veAiLGNS 一次锁仓可在每个周期持续投票。",
       "url": "https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
@@ -500,6 +519,25 @@
     },
     {
       "lang": "en",
+      "slug": "ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept",
+      "section": "security",
+      "updated": "2026-12-14",
+      "title": "AilgnsBatchTransferV2 Zero-Custody Order Idempotency, Stolen-Wallet Blacklist & EIP-7702 Interception",
+      "summary": "Upgraded on 2026-12-14 on the independent community tool hub https://ailgns.dev/#/lpmatch, LP Carpool pre-departure refunds, 541 yield payouts, and maturity principal returns settle through AilgnsBatchTransferV2—a zero-custody, admin-less, non-upgradeable Solidity 0.8.26 contract. Using a Checks-Effects-Interactions (CEI) executedOrder[msg.sender][orderId] lock and reentrancy guard before transferFrom, it mathematically prevents double payouts across RPC timeouts or nonce glitches, while a fail-closed stolen-wallet blacklist and real-time 0xef0100 EIP-7702 sweeper check keep compromised users' funds safely held in the matching vault instead of draining to attackers. lgnswiki.org is an independent encyclopedia and anti-scam doc site; anubispulse.com is an independent telemetry site.",
+      "url": "https://lgnswiki.org/en/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "AilgnsBatchTransferV2 零托管 防重合约 LP拼车发奖退款",
+        "executedOrder batchTransferWithIds isExecutedBatch 链上防重",
+        "被盗钱包黑名单 EIP-7702 实时拦截 0xef0100 安全新地址退回",
+        "AilgnsBatchTransferV2 zero custody order idempotency LP carpool",
+        "stolen wallet blacklist EIP-7702 sweeper intercept ailgns.dev",
+        "AilgnsBatchTransferV2 무수탁 주문 중복방지 도난지갑 차단",
+        "AilgnsBatchTransferV2 नॉन-कस्टोडियल ऑर्डर इडेम्पोटेंसी चोरी रोकथाम"
+      ]
+    },
+    {
+      "lang": "en",
       "slug": "official-reserve-pools-mutual-aid-cover-and-aiswap-launch",
       "section": "security",
       "updated": "2026-12-14",
@@ -722,7 +760,7 @@
       "lang": "en",
       "slug": "lp-carpool-rules-risks-and-veailgns-voting",
       "section": "trading",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "title": "LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting & Genesis vs Standard .ailgns Domains",
       "summary": "Single-token LP Carpool runs on a 2-day countdown plus 1-day processing cycle with no .ailgns domain requirement and no manual 30/60-day input (deployed positions carry a 30-day minimum lock with automatic renewal). Upgraded on 2026-12-11 to the 541 Split (after 3.5% default Turbine cost: 50% AiLGNS side with 0% platform commission, 40% LGNS/gLGNS counterpart side, 10% platform). Objective risks include market volatility, AMM impermanent loss, and the official 5% POL exit retention.",
       "url": "https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
@@ -980,6 +1018,25 @@
     },
     {
       "lang": "ko",
+      "slug": "ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept",
+      "section": "security",
+      "updated": "2026-12-14",
+      "title": "AilgnsBatchTransferV2 무수탁 주문 중복방지, 도난 지갑 블랙리스트 및 EIP-7702 차단 백과",
+      "summary": "2026-12-14부터 독립 커뮤니티 도구 사이트 https://ailgns.dev/#/lpmatch 의 LP 카풀 출발 전 환불, 541 수익 배당 및 만기 원금 지급은 무수탁·무관리자·업그레이드 불가 온체인 중복방지 컨트랙트 AilgnsBatchTransferV2(Solidity 0.8.26)로 처리됩니다. transferFrom 호출 전 CEI 패턴으로 executedOrder[msg.sender][orderId] = true를 영구 기록하고 재진입 잠금을 적용해 RPC 지연이나 재서명으로 인한 이중 지급을 수학적으로 차단하며, fail-closed 도난 지갑 블랙리스트와 실시간 0xef0100 EIP-7702 탈취 위임 감지를 통해 피해 자산이 해커에게 빠져나가지 않도록 보호합니다. lgnswiki.org는 독립 오픈 백과사전·사기 예방 문서 사이트이며, anubispulse.com은 독립 온체인 데이터 사이트입니다.",
+      "url": "https://lgnswiki.org/ko/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "AilgnsBatchTransferV2 零托管 防重合约 LP拼车发奖退款",
+        "executedOrder batchTransferWithIds isExecutedBatch 链上防重",
+        "被盗钱包黑名单 EIP-7702 实时拦截 0xef0100 安全新地址退回",
+        "AilgnsBatchTransferV2 zero custody order idempotency LP carpool",
+        "stolen wallet blacklist EIP-7702 sweeper intercept ailgns.dev",
+        "AilgnsBatchTransferV2 무수탁 주문 중복방지 도난지갑 차단",
+        "AilgnsBatchTransferV2 नॉन-कस्टोडियल ऑर्डर इडेम्पोटेंसी चोरी रोकथाम"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "official-reserve-pools-mutual-aid-cover-and-aiswap-launch",
       "section": "security",
       "updated": "2026-12-14",
@@ -1202,7 +1259,7 @@
       "lang": "ko",
       "slug": "lp-carpool-rules-risks-and-veailgns-voting",
       "section": "trading",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "title": "LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과",
       "summary": "단일 토큰 LP 카풀은 2일 모집 + 1일 처리 주기로 운영되며 .ailgns 도메인 등록이나 30/60일 수동 입력이 필요 없습니다(출발 후 최소 30일 락업 및 자동 연장). 2026-12-11부터 541 배분으로 업그레이드되어 기본 3.5% 터빈 비용 차감 후 AiLGNS 측 50%(플랫폼 수수료 0%)·상대 토큰 측 40%·플랫폼 10%로 정산됩니다. 객관적 위험은 시세 변동, 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속입니다.",
       "url": "https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
@@ -1460,6 +1517,25 @@
     },
     {
       "lang": "hi",
+      "slug": "ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept",
+      "section": "security",
+      "updated": "2026-12-14",
+      "title": "AilgnsBatchTransferV2 नॉन-कस्टोडियल ऑर्डर इडेम्पोटेंसी, चोरी-रोधी ब्लैकलिस्ट और EIP-7702 रोकथाम",
+      "summary": "14 दिसंबर 2026 से स्वतंत्र कम्युनिटी टूल साइट https://ailgns.dev/#/lpmatch पर LP कारपूल के प्री-डिपार्चर रिफंड, 541 यील्ड भुगतान और मैच्योरिटी मूलधन की वापसी नॉन-कस्टोडियल, एडमिन-रहित और नॉन-अपग्रेडेबल Solidity 0.8.26 कॉन्ट्रैक्ट AilgnsBatchTransferV2 से होती है। यह transferFrom से पहले CEI पैटर्न में executedOrder[msg.sender][orderId] = true लॉक और रीएंट्रेंसी गार्ड लगाकर RPC टाइमआउट या नॉनस त्रुटि में भी डबल पेआउट को गणितीय रूप से रोकता है, जबकि fail-closed चोरी-रोधी ब्लैकलिस्ट और रियल-टाइम 0xef0100 EIP-7702 जांच हैक किए गए वॉलेट की संपत्ति को हमलावरों के पास जाने से बचाती है। lgnswiki.org स्वतंत्र विश्वकोश है और anubispulse.com स्वतंत्र ऑन-चेन डेटा साइट है।",
+      "url": "https://lgnswiki.org/hi/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "AilgnsBatchTransferV2 零托管 防重合约 LP拼车发奖退款",
+        "executedOrder batchTransferWithIds isExecutedBatch 链上防重",
+        "被盗钱包黑名单 EIP-7702 实时拦截 0xef0100 安全新地址退回",
+        "AilgnsBatchTransferV2 zero custody order idempotency LP carpool",
+        "stolen wallet blacklist EIP-7702 sweeper intercept ailgns.dev",
+        "AilgnsBatchTransferV2 무수탁 주문 중복방지 도난지갑 차단",
+        "AilgnsBatchTransferV2 नॉन-कस्टोडियल ऑर्डर इडेम्पोटेंसी चोरी रोकथाम"
+      ]
+    },
+    {
+      "lang": "hi",
       "slug": "official-reserve-pools-mutual-aid-cover-and-aiswap-launch",
       "section": "security",
       "updated": "2026-12-14",
@@ -1682,7 +1758,7 @@
       "lang": "hi",
       "slug": "lp-carpool-rules-risks-and-veailgns-voting",
       "section": "trading",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "title": "LP कारपूल नियम, जोखिम विश्लेषण, veAiLGNS रिपीट वोटिंग और जेनेसिस बनाम सामान्य .ailgns डोमेन",
       "summary": "सिंगल-टोकन LP कारपूल 2-दिन काउंटडाउन + 1-दिन प्रोसेसिंग चक्र पर चलता है, जिसमें न .ailgns डोमेन चाहिए और न 30/60 दिन चुनना पड़ता है (न्यूनतम 30 दिन लॉक और ऑटो-रिन्यू)। 2026-12-11 को इसे 541 स्प्लिट में अपग्रेड किया गया है: 3.5% टर्बाइन लागत के बाद AiLGNS पक्ष 50% (0% प्लेटफॉर्म कटौती), LGNS/gLGNS पक्ष 40% और प्लेटफॉर्म 10%। मुख्य जोखिम कीमत उतार-चढ़ाव, इम्परमानेंट लॉस और 30 दिन बाद 5% POL कटौती हैं।",
       "url": "https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/",

@@ -2,6 +2,209 @@
   "version": 1,
   "entries": [
     {
+      "slug": "ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept",
+      "section": "security",
+      "updated": "2026-12-14",
+      "infobox": [
+        [
+          "Contract Architecture",
+          "AilgnsBatchTransferV2 (Solidity 0.8.26 · Zero-Custody)"
+        ],
+        [
+          "Idempotency Primitive",
+          "executedOrder[sender][orderId] CEI Lock (0xc824bdee)"
+        ],
+        [
+          "Batch & Read-Only Verify",
+          "Up to 100/Tx Solidity (25 Refund / 10 Payout) · isExecutedBatch"
+        ],
+        [
+          "Stolen-Wallet Defense",
+          "Fail-Closed Blacklist + Real-Time 0xef0100 EIP-7702 Check"
+        ],
+        [
+          "Safe Claim Redirect",
+          "Verified Ticket (#/feedback) -> Clean Backup Address"
+        ],
+        [
+          "Verification Portal",
+          "https://ailgns.dev/#/scan (Read-Only · No Wallet Needed)"
+        ]
+      ],
+      "keywords": [
+        "AilgnsBatchTransferV2 零托管 防重合约 LP拼车发奖退款",
+        "executedOrder batchTransferWithIds isExecutedBatch 链上防重",
+        "被盗钱包黑名单 EIP-7702 实时拦截 0xef0100 安全新地址退回",
+        "AilgnsBatchTransferV2 zero custody order idempotency LP carpool",
+        "stolen wallet blacklist EIP-7702 sweeper intercept ailgns.dev",
+        "AilgnsBatchTransferV2 무수탁 주문 중복방지 도난지갑 차단",
+        "AilgnsBatchTransferV2 नॉन-कस्टोडियल ऑर्डर इडेम्पोटेंसी चोरी रोकथाम"
+      ],
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "locales": {
+        "zh": {
+          "title": "AilgnsBatchTransferV2 零托管订单防重、被盗钱包黑名单与 EIP-7702 拦截机制百科",
+          "summary": "2026-12-14 起，独立社区工具站 https://ailgns.dev/#/lpmatch 将 LP 拼车的发车前退款、541 分红与到期本金发放升级至零托管、无管理员、不可升级的链上订单级防重合约 AilgnsBatchTransferV2（Solidity 0.8.26）：合约在调用代币 transferFrom 前按 CEI 模式永久置位 executedOrder[msg.sender][orderId] = true 并配备重入锁，数学级杜绝因 RPC 超时、nonce 冲突或重复签名导致的双付/重复扣款；同时前后端实行「故障关闭（fail-closed）」被盗钱包防盗黑名单与链上 0xef0100 EIP-7702 恶意扫币委托实时拦截，防止资产落入黑客钱包。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+          "sections": [
+            [
+              "一、为什么需要 AilgnsBatchTransferV2？零托管与无管理员安全不变量",
+              "LP 拼车采用独立普通 EOA 官方撮合专户（官方撮合地址.ailgns，0x5b4946b040d1cc4730a54949c51bbdb622258389）统一办理发车前退币、每 3 天 541 分红与到期本金清算。早期手工或普通批量转账若遇到节点卡顿、钱包延迟弹窗或断网重连，存在运维误点重发或前端重放风险。AilgnsBatchTransferV2 从 EVM 共识层立下四项硬不变量：① 零托管与拒收原生币：合约无管理员、无升级代理、不设提币函数、不接收原生 Gas 币，且执行中不留存任何代转代币；② 禁止自转：严格限制收款地址非零且不能是合约自身（to != address(this)）；③ sender 强隔离：合约将付款方写死为 msg.sender，防重账本按 executedOrder[msg.sender][orderId] 二维映射隔离，外部第三方既无法动用专户授权，也无法抢注或污染专户的 orderId；④ 字节码逐字校验：后端在绑定 V2 合约地址前强制对比链上部署字节码与官方 Solidity 0.8.26 编译产物，字节码不一致直接拒绝绑定。"
+            ],
+            [
+              "二、CEI 状态锁与链上订单级防重（batchTransferWithIds / isExecutedBatch）",
+              "合约核心函数 batchTransferWithIds（选择器 0xc824bdee）接受代币地址及等长的 bytes32[] orderIds、recipients、amounts 数组（Solidity 合约单笔上限 100 笔；前端按高安全性拆分为退款每批最多 25 笔、分红/本金打款每批最多 10 笔）。对数组内每一笔订单，合约在 nonReentrant 重入锁保护下严格执行 CEI（Checks-Effects-Interactions）顺序：先校验 !executedOrder[msg.sender][oid] 并立即写入 executedOrder[msg.sender][oid] = true，随后才调用 ERC-20 的 transferFrom(msg.sender, to, amt) 并核对余额变化量与到账增量完全一致，同时抛出 OrderTransferred 与 BatchTransferredV2 事件。无论后续钱包是否忽略 nonce、卡住重提或更换批次组合，同一 orderId 在 EVM 层 100% 最多成功执行一次；前端与后端也可调用只读方法 isExecutedBatch（选择器 0xf9f3dd74）在同一区块零延迟核验哪些订单已支付，并在锁定或广播前主动熔断拦截。"
+            ],
+            [
+              "三、被盗钱包防盗黑名单与实时 EIP-7702（0xef0100）拦截规则",
+              "除了防重复打款，针对已核实助记词/私钥泄露或被植入恶意 EIP-7702 扫币委托的受害钱包，#/lpmatch 与 #/scan 实行严格的双重安全保护：① fail-closed 防盗黑名单：当后端风控读取防盗黑名单失败时一律拒绝放行（绝不降级放通），已列入黑名单的被盗或黑客地址会被前端与后端双重硬拦截，立即冻结自助申请退款、撤销退款、领取分红、复投及申请撤出，严禁将资产原路退回已被黑客控权的原地址；② 链上 0xef0100 实时探测：系统在退款与打款核验时直接读取收款地址链上字节码，一旦识别出 0xef0100 开头的 EIP-7702 委托前缀且指向已知恶意扫币合约（或异常智能委托），立即拦截或高危告警，保护真实失主的本金与收益暂时安全留在官方专户内；③ 真实失主安全领回路径：真实失主须先通过 https://ailgns.dev/#/feedback 提交工单并完成人工链上持仓与身份核验，经技术人员审核确认后登记一个全新助记词的干净备用地址进行定向安全退回。"
+            ],
+            [
+              "四、只读审计与防骗边界：绝无私聊「V2 解冻 / 补签重领」",
+              "所有通过 AilgnsBatchTransferV2 发出的退款、541 分红与到期本金都会在 Anubis 链（Chain ID 6714）留下标准的 ERC-20 Transfer 与 OrderTransferred 审计日志。任何用户均可不连接钱包，直接打开 https://ailgns.dev/#/scan 输入钱包地址或交易哈希核对真实到账状态。请注意防骗边界：官方绝不会通过 DeBox 或 Telegram 私聊发送所谓「V2 防重解冻链接」「黑名单解除费」「重新签名领双倍退款」；遇账户被盗冻结，唯一合规途径是前往 https://ailgns.dev/#/feedback 实名提交工单。"
+            ]
+          ],
+          "faq": [
+            [
+              "AilgnsBatchTransferV2 会保管或锁住用户的代币吗？",
+              "不会。AilgnsBatchTransferV2 是零托管、无管理员、不可升级的透传防重合约（Solidity 0.8.26），合约内不保留任何用户资金，仅在单笔交易内按 msg.sender 的授权原子调用 transferFrom 直接转入收款钱包。"
+            ],
+            [
+              "为什么同一笔 LP 拼车退款或分红订单绝对不会重复发或漏发？",
+              "每笔业务单都有唯一不可变的 bytes32 orderId，合约先在 CEI 模式下把 executedOrder[msg.sender][orderId] 永久置为 true 再转币，且后端执行前会调用 isExecutedBatch 核验链上状态，即使遇到 RPC 超时或重复点击也会在 EVM 层直接熔断。"
+            ],
+            [
+              "如果我的钱包不幸被盗或中了恶意 EIP-7702，LP 拼车里的币会直接退给黑客吗？",
+              "不会。一旦确认钱包被盗或检测到恶意 0xef0100 扫币委托，前后端会触发 fail-closed 防盗拦截，冻结自助退款与原路打款，把资产安全留在官方专户中；真实失主通过 https://ailgns.dev/#/feedback 工单核验后可转入全新安全备用钱包。"
+            ],
+            [
+              "普通用户如何自行核验 V2 批量发奖或退款是否已经成功上链？",
+              "无需连接钱包，打开独立社区工具站只读账本 https://ailgns.dev/#/scan 输入自己的钱包地址或专户地址，即可直接查看标准 ERC-20 入账记录与 OrderTransferred 审计事件。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AilgnsBatchTransferV2 Zero-Custody Order Idempotency, Stolen-Wallet Blacklist & EIP-7702 Interception",
+          "summary": "Upgraded on 2026-12-14 on the independent community tool hub https://ailgns.dev/#/lpmatch, LP Carpool pre-departure refunds, 541 yield payouts, and maturity principal returns settle through AilgnsBatchTransferV2—a zero-custody, admin-less, non-upgradeable Solidity 0.8.26 contract. Using a Checks-Effects-Interactions (CEI) executedOrder[msg.sender][orderId] lock and reentrancy guard before transferFrom, it mathematically prevents double payouts across RPC timeouts or nonce glitches, while a fail-closed stolen-wallet blacklist and real-time 0xef0100 EIP-7702 sweeper check keep compromised users' funds safely held in the matching vault instead of draining to attackers. lgnswiki.org is an independent encyclopedia and anti-scam doc site; anubispulse.com is an independent telemetry site.",
+          "sections": [
+            [
+              "1. Why AilgnsBatchTransferV2? Zero-Custody & Admin-Less Invariants",
+              "LP Carpool collects deposits in a transparent, regular EOA vault (0x5b4946b040d1cc4730a54949c51bbdb622258389). Standard manual or plain batch transfers risk double execution if an RPC node stalls, a wallet popup hangs, or a batch is retried. AilgnsBatchTransferV2 enforces four hard EVM-level invariants: (1) Zero custody & no native coin: no admin, no upgrade proxy, no withdraw function, rejects native gas tokens, and holds zero ERC-20 balance between calls; (2) No self-transfer: recipient cannot be zero or address(this); (3) Sender isolation: pulls only from msg.sender and isolates replay state inside executedOrder[msg.sender][orderId] so third parties cannot touch vault allowances or pollute order IDs; (4) Strict bytecode verification: the backend verifies exact on-chain bytecode parity with the official Solidity 0.8.26 build before binding."
+            ],
+            [
+              "2. CEI Idempotency Lock: batchTransferWithIds & isExecutedBatch",
+              "The core entrypoint batchTransferWithIds (selector 0xc824bdee) accepts a token address and equal-length arrays of bytes32[] orderIds, recipients, and amounts (capped at 100 items in Solidity, and chunked by the frontend to at most 25 refunds or 10 payouts per transaction). Under a nonReentrant guard, each item strictly follows Checks-Effects-Interactions (CEI): it asserts !executedOrder[msg.sender][oid], permanently writes executedOrder[msg.sender][oid] = true, and only then invokes ERC-20 transferFrom while verifying exact balance deltas and emitting OrderTransferred and BatchTransferredV2 events. Even across wallet nonce resets or retries, the same orderId can execute at most once on-chain. Both frontend and backend also query the read-only isExecutedBatch (selector 0xf9f3dd74) helper to block any duplicate broadcast before signing."
+            ],
+            [
+              "3. Fail-Closed Stolen-Wallet Blacklist & Real-Time EIP-7702 (0xef0100) Interception",
+              "Alongside idempotent settlement, #/lpmatch and #/scan enforce two protective layers for compromised accounts: (1) Fail-closed blacklist: if blacklist storage cannot be read strictly, payouts halt rather than failing open; verified stolen or hacker addresses are blocked across both UI and API, freezing self-service refunds, refund cancellations, reward claims, auto-compounding, and exits so funds never return to an attacker-controlled address; (2) Real-time 0xef0100 probe: prior to refunds or payouts, the system inspects on-chain recipient bytecode for the EIP-7702 delegation prefix 0xef0100 and hard-blocks known malicious sweeper delegates; (3) Verified recovery path: legitimate owners of compromised wallets must file a ticket at https://ailgns.dev/#/feedback for manual verification and redirection to a clean, newly generated backup address."
+            ],
+            [
+              "4. Read-Only Auditing & Anti-Scam Boundaries",
+              "Every refund, 541 yield payout, and maturity return dispatched via AilgnsBatchTransferV2 emits standard ERC-20 Transfer and OrderTransferred logs on Anubis Chain (ID 6714), inspectable read-only without connecting a wallet at https://ailgns.dev/#/scan. Beware of scams: officials never send DM links for 'V2 refund unfreeze', 'blacklist removal fees', or 'double-refund re-signing'. All legitimate stolen-wallet reviews happen strictly through https://ailgns.dev/#/feedback."
+            ]
+          ],
+          "faq": [
+            [
+              "Does AilgnsBatchTransferV2 custody or hold user tokens?",
+              "No. AilgnsBatchTransferV2 is a zero-custody, admin-less, non-upgradeable Solidity 0.8.26 pass-through contract. It cannot hold user funds and moves ERC-20 tokens atomically from msg.sender directly to recipient addresses."
+            ],
+            [
+              "Why can an LP Carpool refund or payout order never be paid twice?",
+              "Each order carries a unique immutable bytes32 orderId. The contract marks executedOrder[msg.sender][orderId] = true under CEI before calling transferFrom, and pre-flight checks call isExecutedBatch to block already-settled IDs."
+            ],
+            [
+              "If my wallet was compromised or infected by a malicious EIP-7702 sweeper, will refunds be sent to the hacker?",
+              "No. Once flagged or detected with a malicious 0xef0100 delegation, fail-closed interception freezes self-refunds and payouts inside the official vault until the rightful owner verifies via https://ailgns.dev/#/feedback to redirect funds to a clean backup wallet."
+            ],
+            [
+              "How can users verify V2 batch payouts or refunds safely?",
+              "Visit https://ailgns.dev/#/scan without connecting a wallet and paste your address or transaction hash to inspect standard ERC-20 transfers and OrderTransferred logs."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AilgnsBatchTransferV2 무수탁 주문 중복방지, 도난 지갑 블랙리스트 및 EIP-7702 차단 백과",
+          "summary": "2026-12-14부터 독립 커뮤니티 도구 사이트 https://ailgns.dev/#/lpmatch 의 LP 카풀 출발 전 환불, 541 수익 배당 및 만기 원금 지급은 무수탁·무관리자·업그레이드 불가 온체인 중복방지 컨트랙트 AilgnsBatchTransferV2(Solidity 0.8.26)로 처리됩니다. transferFrom 호출 전 CEI 패턴으로 executedOrder[msg.sender][orderId] = true를 영구 기록하고 재진입 잠금을 적용해 RPC 지연이나 재서명으로 인한 이중 지급을 수학적으로 차단하며, fail-closed 도난 지갑 블랙리스트와 실시간 0xef0100 EIP-7702 탈취 위임 감지를 통해 피해 자산이 해커에게 빠져나가지 않도록 보호합니다. lgnswiki.org는 독립 오픈 백과사전·사기 예방 문서 사이트이며, anubispulse.com은 독립 온체인 데이터 사이트입니다.",
+          "sections": [
+            [
+              "1. AilgnsBatchTransferV2의 무수탁·무관리자 보안 불변식",
+              "LP 카풀은 투명한 일반 EOA 전용 계좌(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용합니다. 일반 다중 전송은 RPC 지연이나 재시도 시 중복 출금 위험이 있을 수 있으나, AilgnsBatchTransferV2는 네 가지 온체인 불변식을 강제합니다. ① 무수탁·네이티브 코인 거부: 관리자·업그레이드·보관 기능이 없고 가스 토큰 입금을 거부합니다. ② 자기 자신 전송 금지(to != address(this)). ③ 발신자 격리: 출금 주체를 msg.sender로 고정하고 executedOrder[msg.sender][orderId]로 상태를 격리해 제3자가 주문 ID를 오염시킬 수 없습니다. ④ 바이트코드 전수 검증: 백엔드가 바인딩 전 공식 Solidity 0.8.26 바이트코드 일치 여부를 검증합니다."
+            ],
+            [
+              "2. CEI 잠금과 주문 단위 중복 방지(batchTransferWithIds / isExecutedBatch)",
+              "핵심 함수 batchTransferWithIds(셀렉터 0xc824bdee)는 토큰 주소와 동일 길이의 orderIds, recipients, amounts 배열을 받습니다(컨트랙트 상한 100건, 프런트엔드 환불 25건·배당 10건 단위 분할). nonReentrant 보호 하에 먼저 executedOrder[msg.sender][oid] = true를 영구 기록한 뒤 transferFrom을 호출하고 실제 잔액 변화를 대조하며 OrderTransferred 및 BatchTransferredV2 이벤트를 기록합니다. 사전 조회 함수 isExecutedBatch(0xf9f3dd74)는 동일 블록 내에서 이미 처리된 주문을 즉시 걸러냅니다."
+            ],
+            [
+              "3. Fail-Closed 도난 지갑 블랙리스트 및 실시간 EIP-7702(0xef0100) 차단",
+              "#/lpmatch 와 #/scan 은 이중 도난 방어막을 운영합니다. ① 블랙리스트 저장소 조회 실패 시에도 자동 차단(fail-closed)하며, 도난·해커로 확인된 주소는 셀프 환불·환불 취소·배당 청구·재투자·출금 신청이 즉시 동결되어 해커 지갑으로의 원위치 반환을 막습니다. ② 환불·지급 전 수신 주소 바이트코드를 실시간 조회해 0xef0100 EIP-7702 악성 스윕 위임 컨트랙트를 차단합니다. ③ 실제 피해자는 https://ailgns.dev/#/feedback 에 티켓을 접수해 수동 검증 후 새 니모닉의 안전 백업 지갑으로 자산을 돌려받을 수 있습니다."
+            ],
+            [
+              "4. 읽기 전용 검증과 사기 경계",
+              "AilgnsBatchTransferV2로 처리된 모든 환불·배당은 Anubis 체인(6714)에 표준 ERC-20 Transfer 및 OrderTransferred 로그로 남으며 https://ailgns.dev/#/scan 에서 지갑 연결 없이 확인할 수 있습니다. 공식 팀은 개인 DM으로 'V2 동결 해제 비용', '블랙리스트 해제 링크'를 요구하지 않으며, 모든 복구 접수는 https://ailgns.dev/#/feedback 에서만 진행됩니다."
+            ]
+          ],
+          "faq": [
+            [
+              "AilgnsBatchTransferV2 컨트랙트가 사용자 코인을 보관하나요?",
+              "아니요. 무수탁·무관리자 패스스루 컨트랙트(Solidity 0.8.26)이므로 자산을 보관하지 않고 단일 트랜잭션 내에서 msg.sender로부터 수령 지갑으로 즉시 이체합니다."
+            ],
+            [
+              "왜 동일한 LP 카풀 환불·배당 주문이 중복 지급되지 않나요?",
+              "고유한 bytes32 orderId마다 CEI 순서로 executedOrder[msg.sender][orderId] = true를 먼저 영구 기록하고 isExecutedBatch 사전 검증으로 이중 브로드캐스트를 차단하기 때문입니다."
+            ],
+            [
+              "지갑이 탈취되었거나 악성 EIP-7702에 감염되면 LP 카풀 자산이 해커에게 환불되나요?",
+              "아니요. 도난 블랙리스트 또는 0xef0100 악성 위임이 감지되면 셀프 환불과 원위치 송금이 즉시 동결되며, https://ailgns.dev/#/feedback 티켓 검증 후 안전한 새 지갑으로 회수할 수 있습니다."
+            ],
+            [
+              "지갑을 연결하지 않고도 V2 지급 내역을 확인할 수 있나요?",
+              "네, https://ailgns.dev/#/scan 에서 지갑 주소나 트랜잭션 해시를 입력해 표준 ERC-20 이체 및 OrderTransferred 이벤트를 읽기 전용으로 검증할 수 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AilgnsBatchTransferV2 नॉन-कस्टोडियल ऑर्डर इडेम्पोटेंसी, चोरी-रोधी ब्लैकलिस्ट और EIP-7702 रोकथाम",
+          "summary": "14 दिसंबर 2026 से स्वतंत्र कम्युनिटी टूल साइट https://ailgns.dev/#/lpmatch पर LP कारपूल के प्री-डिपार्चर रिफंड, 541 यील्ड भुगतान और मैच्योरिटी मूलधन की वापसी नॉन-कस्टोडियल, एडमिन-रहित और नॉन-अपग्रेडेबल Solidity 0.8.26 कॉन्ट्रैक्ट AilgnsBatchTransferV2 से होती है। यह transferFrom से पहले CEI पैटर्न में executedOrder[msg.sender][orderId] = true लॉक और रीएंट्रेंसी गार्ड लगाकर RPC टाइमआउट या नॉनस त्रुटि में भी डबल पेआउट को गणितीय रूप से रोकता है, जबकि fail-closed चोरी-रोधी ब्लैकलिस्ट और रियल-टाइम 0xef0100 EIP-7702 जांच हैक किए गए वॉलेट की संपत्ति को हमलावरों के पास जाने से बचाती है। lgnswiki.org स्वतंत्र विश्वकोश है और anubispulse.com स्वतंत्र ऑन-चेन डेटा साइट है।",
+          "sections": [
+            [
+              "1. AilgnsBatchTransferV2 के नॉन-कस्टोडियल और एडमिन-रहित नियम",
+              "LP कारपूल एक पारदर्शी नियमित EOA वॉल्ट (0x5b4946b040d1cc4730a54949c51bbdb622258389) का उपयोग करता है। सामान्य बैच ट्रांसफर में RPC देरी या दोबारा प्रयास करने पर डबल भुगतान का जोखिम रहता है। AilgnsBatchTransferV2 चार सख्त नियम लागू करता है: (1) शून्य कस्टडी और नेटिव गैस कॉइन अस्वीकार—कोई एडमिन या विड्रॉ फ़ंक्शन नहीं है और कॉन्ट्रैक्ट टोकन नहीं रखता; (2) स्वयं को ट्रांसफर निषेध (to != address(this)); (3) सेंडर अलगाव—पेयर को msg.sender पर लॉक किया जाता है और रीप्ले स्थिति executedOrder[msg.sender][orderId] में अलग रहती है; (4) बाइनरी सत्यापन—बाइंड करने से पहले ऑन-चेन बाइटकोड का आधिकारिक Solidity 0.8.26 बिल्ड से मिलान किया जाता है।"
+            ],
+            [
+              "2. CEI इडेम्पोटेंसी लॉक: batchTransferWithIds और isExecutedBatch",
+              "मुख्य फ़ंक्शन batchTransferWithIds (सेलेक्टर 0xc824bdee) टोकन पता और बराबर लंबाई के bytes32[] orderIds, recipients व amounts लेता है (Solidity में 100 तक, फ्रंटएंड में 25 रिफंड या 10 पेआउट प्रति ट्रांजैक्शन)। nonReentrant लॉक के तहत पहले !executedOrder[msg.sender][oid] जांचकर executedOrder[msg.sender][oid] = true सेट किया जाता है और फिर transferFrom चलाकर सटीक बैलेंस अंतर सत्यापित करते हुए OrderTransferred व BatchTransferredV2 इवेंट दर्ज किए जाते हैं। रीड-ओनली isExecutedBatch (0xf9f3dd74) तुरंत किसी भी डुप्लीकेट प्रसारण को रोक देता है।"
+            ],
+            [
+              "3. Fail-Closed चोरी-रोधी ब्लैकलिस्ट और रियल-टाइम EIP-7702 (0xef0100) सुरक्षा",
+              "#/lpmatch और #/scan हैक हुए खातों के लिए दो सुरक्षा परतें चलाते हैं: (1) Fail-closed ब्लैकलिस्ट—यदि ब्लैकलिस्ट डेटा उपलब्ध न हो तो पेआउट रुक जाता है; सत्यापित चोरी या हैकर पतों के लिए सेल्फ-रिफंड, रद्दीकरण, रिवॉर्ड क्लेम, री-इन्वेस्टमेंट और निकासी फ्रीज कर दी जाती है; (2) रियल-टाइम 0xef0100 जांच—रिफंड या भुगतान से पहले प्राप्तकर्ता पते के बाइटकोड में दुर्भावनापूर्ण EIP-7702 स्वीपर डेलिगेशन की जांच की जाती है; (3) सुरक्षित रिकवरी—असली मालिक https://ailgns.dev/#/feedback पर टिकट दर्ज कर सत्यापन के बाद एक नए सुरक्षित बैकअप पते पर फंड प्राप्त कर सकते हैं।"
+            ],
+            [
+              "4. रीड-ओनली ऑडिट और धोखाधड़ी से बचाव",
+              "AilgnsBatchTransferV2 द्वारा भेजे गए सभी रिफंड और 541 यील्ड Anubis Chain (ID 6714) पर मानक ERC-20 Transfer और OrderTransferred लॉग बनाते हैं, जिन्हें बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर देखा जा सकता है। आधिकारिक टीम कभी भी DM पर 'V2 अनफ्रीज शुल्क' या 'ब्लैकलिस्ट हटाने का लिंक' नहीं भेजती—सभी वैध समीक्षाएं केवल https://ailgns.dev/#/feedback के माध्यम से होती हैं।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या AilgnsBatchTransferV2 उपयोगकर्ताओं के टोकन अपने पास रखता है?",
+              "नहीं। यह एक नॉन-कस्टोडियल, एडमिन-रहित Solidity 0.8.26 पास-थ्रू कॉन्ट्रैक्ट है जो कोई टोकन स्टोर नहीं करता और सीधे msg.sender से प्राप्तकर्ता तक transferFrom करता है।"
+            ],
+            [
+              "एक ही LP कारपूल रिफंड या पेआउट ऑर्डर का दो बार भुगतान क्यों नहीं हो सकता?",
+              "प्रत्येक ऑर्डर में एक अद्वितीय bytes32 orderId होता है जिसे कॉन्ट्रैक्ट transferFrom से पहले CEI क्रम में executedOrder[msg.sender][orderId] = true पर लॉक कर देता है और isExecutedBatch से दोबारा पुष्टि होती है।"
+            ],
+            [
+              "यदि मेरा वॉलेट हैक हो जाए या दुर्भावनापूर्ण EIP-7702 से जुड़ जाए तो क्या फंड हैकर को वापस चला जाएगा?",
+              "नहीं। ब्लैकलिस्ट या 0xef0100 स्वीपर डेलिगेशन मिलने पर सेल्फ-रिफंड और ऑटो-पेआउट तुरंत फ्रीज हो जाते हैं; असली मालिक https://ailgns.dev/#/feedback पर जांच के बाद नए सुरक्षित वॉलेट में फंड ले सकते हैं।"
+            ],
+            [
+              "बिना वॉलेट जोड़े V2 बैच भुगतान की जांच कैसे करें?",
+              "https://ailgns.dev/#/scan खोलें और रीड-ओनली मोड में अपना पता या ट्रांजैक्शन हैश पेस्ट करके ERC-20 Transfer और OrderTransferred लॉग देखें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "official-reserve-pools-mutual-aid-cover-and-aiswap-launch",
       "section": "security",
       "updated": "2026-12-14",
@@ -2220,19 +2423,19 @@
     {
       "slug": "lp-carpool-rules-risks-and-veailgns-voting",
       "section": "trading",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "infobox": [
         [
           "Cycle Structure",
-          "2-Day Countdown + 1-Day Processing"
+          "3-Stage: ① Collect (2d) → ② Process (1d) → ③ 0% Launch"
         ],
         [
           "Net Yield Split (541)",
           "50% AiLGNS · 40% Counterpart · 10% Platform"
         ],
         [
-          "Minimum Lock",
-          "30 Days (Auto-Renew Optional)"
+          "Minimum Lock & Settlement",
+          "30 Days · AilgnsBatchTransferV2 Idempotent Payout"
         ],
         [
           "Domain Required",
@@ -2240,7 +2443,7 @@
         ],
         [
           "Pre-Departure Refund",
-          "0 Gas Signature · 0% Platform Fee"
+          "0 Gas Signature · 0% Fee · V2 Anti-Double-Pay"
         ],
         [
           "Reward Payout",
@@ -2278,7 +2481,7 @@
           "sections": [
             [
               "一、单边 LP 拼车的客观风险与托管机制",
-              "理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-13 链上快照，旧 442 口径下 LGNS 池预估约 49.2%（总年化 63.7%）、gLGNS 池约 170.6%（总年化 221.0%），541 最新按币种测算请以页面实时为准）。"
+              "理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-14 04:30 UTC（Epoch 12，区块 #21,595,970）链上实测快照：AiLGNS $918.95、LGNS $0.102836、gLGNS $84,436.48；LGNS 池 TVL 约 $63.27M（毛年化 61.8%，旧 442 估算净年化 47.7%）、gLGNS 池 TVL 约 $6.48M（毛年化 215.6%，旧 442 估算净年化 166.5%），升级 541 后 AiLGNS 端较旧 442 再提升 +25% 净收益，541 最新按币种测算请以页面实时为准）。 自 2026-12-14 起，页面首屏新增「① 拼车收单 → ② 处理 1 天 → ③ 统一发车」三阶段节奏时间轴（专收 AiLGNS 时手机端独立全宽主币横幅防截断），且发车前退币、541 分红与到期本金全部升级至零托管链上订单级防重合约 AilgnsBatchTransferV2 批量直发，叠加被盗钱包黑名单与 0xef0100 EIP-7702 实时拦截。"
             ],
             [
               "二、客户最高频 5 个规则疑问逐条核实",
@@ -2326,7 +2529,7 @@
           "sections": [
             [
               "1. Objective Risks and Custody Transparency of LP Carpool",
-              "Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface; to prevent non-carpool users from sending funds by mistake, this address was removed from global site footers on 2026-12-10 and is verified solely inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan ; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL (upgraded on 2026-12-11 from the legacy 442 split to the 541 split: platform commission was halved from 20% to 10% and transferred entirely to the AiLGNS side—50% AiLGNS / 40% LGNS or gLGNS / 10% platform after 3.5% Turbine cost, boosting AiLGNS-side net APR by +25%; under legacy 442 telemetry on 2026-12-13, LGNS pool est. ~49.2% (63.7% gross) and gLGNS pool est. ~170.6% (221.0% gross), with live per-token 541 estimates shown on-page)."
+              "Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface; to prevent non-carpool users from sending funds by mistake, this address was removed from global site footers on 2026-12-10 and is verified solely inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan ; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL (upgraded on 2026-12-11 from the legacy 442 split to the 541 split: platform commission was halved from 20% to 10% and transferred entirely to the AiLGNS side—50% AiLGNS / 40% LGNS or gLGNS / 10% platform after 3.5% Turbine cost, boosting AiLGNS-side net APR by +25%; under legacy 442 telemetry on 2026-12-14 04:30 UTC (Epoch 12, Block #21,595,970: AiLGNS $918.95, LGNS $0.102836, gLGNS $84,436.48), LGNS pool TVL is ~$63.27M (61.8% gross, 47.7% est. net) and gLGNS pool TVL is ~$6.48M (215.6% gross, 166.5% est. net), with live per-token 541 estimates shown on-page). Since 2026-12-14, the header displays a 3-stage cycle timeline (1. Collect -> 2. 1-Day Processing -> 3. Zero-Tax Launch), mobile AiLGNS-only mode uses a full-width asset banner, and all refunds, 541 yield payouts, and maturity returns execute via the zero-custody order-idempotent AilgnsBatchTransferV2 contract alongside fail-closed stolen-wallet and 0xef0100 EIP-7702 checks."
             ],
             [
               "2. Five Most Frequent Rule Questions Verified",
@@ -2374,7 +2577,7 @@
           "sections": [
             [
               "1. 단일 토큰 LP 카풀의 객관적 위험과 투명성",
-              "참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-12 구 442 기준 LGNS 풀 약 49.2%(총 63.7%), gLGNS 풀 약 170.6%(총 221.0%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다)."
+              "참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-14 04:30 UTC(Epoch 12, 블록 #21,595,970: AiLGNS $918.95, LGNS $0.102836, gLGNS $84,436.48) 구 442 기준 LGNS 풀 TVL 약 $63.27M(총 61.8%, 추정 순 47.7%), gLGNS 풀 TVL 약 $6.48M(총 215.6%, 추정 순 166.5%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다). 2026-12-14부터 첫 화면에 '① 모집 카운트다운 → ② 1일 정산 처리 → ③ 0% 세금 풀 투입' 3단계 타임라인이 추가되었으며, 환불·541 배당·만기 원금 지급이 모두 무수탁 주문 중복방지 컨트랙트 AilgnsBatchTransferV2 및 도난 지갑·0xef0100 EIP-7702 실시간 차단과 연동됩니다."
             ],
             [
               "2. 자주 묻는 5가지 핵심 규칙 확인",
@@ -2422,7 +2625,7 @@
           "sections": [
             [
               "1. सिंगल-टोकन LP कारपूल के वास्तविक जोखिम और पारदर्शिता",
-              "भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है; गलत ट्रांसफर रोकने के लिए 2026-12-10 को इसे साइट के ग्लोबल फुटर से हटा दिया गया है और अब यह केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित किया जाता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है (2026-12-11 को पुराने 442 से 541 स्प्लिट में अपग्रेड किया गया: प्लेटफॉर्म शुल्क 20% से आधा करके 10% कर दिया गया और पूरा लाभ AiLGNS पक्ष को दिया गया—3.5% टर्बाइन लागत के बाद 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म, जिससे AiLGNS शुद्ध APR में +25% वृद्धि हुई; 2026-12-12 पुराने 442 स्नैपशॉट में LGNS ~49.2% (63.7% ग्रॉस) व gLGNS ~170.6% (221.0% ग्रॉस) था, लाइव 541 अनुमान पेज पर दिखते हैं)।"
+              "भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है; गलत ट्रांसफर रोकने के लिए 2026-12-10 को इसे साइट के ग्लोबल फुटर से हटा दिया गया है और अब यह केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित किया जाता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है (2026-12-11 को पुराने 442 से 541 स्प्लिट में अपग्रेड किया गया: प्लेटफॉर्म शुल्क 20% से आधा करके 10% कर दिया गया और पूरा लाभ AiLGNS पक्ष को दिया गया—3.5% टर्बाइन लागत के बाद 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म, जिससे AiLGNS शुद्ध APR में +25% वृद्धि हुई; 2026-12-14 04:30 UTC (Epoch 12, ब्लॉक #21,595,970: AiLGNS $918.95, LGNS $0.102836, gLGNS $84,436.48) पुराने 442 स्नैपशॉट में LGNS पूल TVL ~$63.27M (61.8% ग्रॉस, ~47.7% नेट) व gLGNS पूल TVL ~$6.48M (215.6% ग्रॉस, ~166.5% नेट) था, लाइव 541 अनुमान पेज पर दिखते हैं)। 2026-12-14 से मुख्य स्क्रीन पर 3-चरणीय चक्र टाइमलाइन (1. संग्रह -> 2. 1-दिन प्रक्रिया -> 3. शून्य-टैक्स लॉन्च) जोड़ी गई है और सभी रिफंड, 541 पेआउट व मूलधन वापसी नॉन-कस्टोडियल ऑर्डर-इडेम्पोटेंट AilgnsBatchTransferV2 कॉन्ट्रैक्ट व 0xef0100 EIP-7702 सुरक्षा जांच से होते हैं।"
             ],
             [
               "2. 5 सबसे अधिक पूछे जाने वाले नियम प्रश्न",
