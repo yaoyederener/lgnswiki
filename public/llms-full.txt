@@ -1,12 +1,38 @@
 # LGNSWiki Full Multilingual Encyclopedia Corpus
-Updated: 2026-12-13T19:21:26Z
+Updated: 2026-12-14T01:18:43Z
 Companion Hub: https://ailgns.dev/
 Telemetry: https://anubispulse.com/
 
 ---
 
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-13T19:21:26Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-14T01:18:43Z
+
+## 官方 7 大资金池核验、社区互助保障（非保险）与 AiSwap 一键发币防跑路边界百科
+URL: https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/
+Companion Action: https://ailgns.dev/#/funds
+Summary: 本文客观梳理 Anubis 链生态内三项高关注透明度与风控机制的链上实据及边界：① 官方资金池（#/funds）实时读取协议储备金、初始铸造池、护盘/缓冲/护价池与底池共 7 个公开地址余额，以「外部 6 池 DAI 合计 ÷ 底池 DAI」衡量相对储备倍率，仅为只读链上展示而非价格承诺；② 社区互助保障（#/cover，池钱包 0xab907917d541313e2ded546f39912c6d508c04f1）按 50 DAI/年自愿汇入共担，明确区分「平台失误（当日生效）」与「账户被盗（30 天等待期、月预算 30% 封顶、7 天成员投票）」，绝非商业保险；③ AiSwap 与一键发币（#/aiswap/launch）要求持有创世 .ailgns 域名、1 AiLGNS 发币费及 >1 AiLGNS 初始流动性直接打入黑洞永久销毁，且公开展示发币人自留持仓以防撤池跑路。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。
+
+### 一、官方 7 大资金池（#/funds）：公开地址清单与「储备倍率」计算公式
+独立社区工具站 https://ailgns.dev/#/funds 约每 5 分钟直接读取 Anubis 公链（Chain ID 6714）上官方公布的 7 个公开地址实时余额（接口不可用时自动切由浏览器直连 RPC 批量校验），并在 https://ailgns.dev/#/scan 提供全量进出账本核验。7 个公开地址分别为：① 协议储备金（0x27Cb55eE75E777fF972B74B6E68782D12Bd4ec46，算力入金主要归集地址）；② 初始铸造池（0xcC95906Da4b92B3a5c4B187553050df0f90eaE08，主要存放初始铸造的 AiLGNS）；③ 护盘资金（0x85fF1E15CaBCa867F244B9c2465227477f251972）；④ 缓冲池（0x0664F1369209677FEcb279F5EC3Df1E53a22212e）；⑤ 护价池 ①（0x589B441A19fdFD28aEe5E57891a842e96d91de31）；⑥ 护价池 ②（0xF1Fb9cE9472DEc231bCed60d6Aa729f5e403020B）；以及作为 AiLGNS/DAI 核心交易基准的底池资金（0x0a1Cce65d995C6C5100e6F5bA3c388Ef34CEcaf0）。页面顶部的客观状态标签严格按公式「储备倍率 =（①～⑥ 六池 DAI 合计）÷ 底池 DAI」自动算出：≥ 2 倍显示「家底厚」，≥ 1 倍显示「家底够」，低于 1 倍显示「家底偏薄」。必须明确边界：这些地址由第三方协议方控制管理，链上只读数据仅反映当前余额分布，不构成官方何时动用或保证币价的承诺。
+
+### 二、社区互助保障（#/cover）：50 DAI 共担规则与商业保险的本质区别
+社区互助保障（可直接访问 https://ailgns.dev/#/cover；2026-12-11 菜单精简后未占抽屉主格）是一个公开透明的链上共担资金池，公开钱包地址为 0xab907917d541313e2ded546f39912c6d508c04f1。其核心边界是「社区互助、以池子余额为赔付上限，绝非商业保险，不承诺保本或足额赔付」。参与费率为每年 50 DAI（365 天周期，到期后 7 天内续期保持连续月数不中断），其中 90% 留存保障池、10% 作为人工核对与服务器运营支出。加入时必须先 0 Gas 签名绑定一个使用「另一组助记词」的备用收款钱包，一旦发生理赔，资金仅打往该预先登记的备用地址，防止黑客劫持原钱包改绑。保障分为两类：① 平台失误（合约漏洞、系统错误、机器人错转）：加入当日即生效，按实际损失赔付（若多人同时出事超过池余额则按比例折算）；② 账户被盗（私钥泄露或误点钓鱼）：须连续加入满 30 天生效、被盗后 72 小时内提交工单（#/feedback），赔付上限随连续加入月数递进（满 1 月 1,000 DAI、满 3 月 3,000 DAI、满 6 月 5,000 DAI、满 12 月 10,000 DAI），且全池每月被盗类理赔总预算封顶为剩余池余额的 30%（超额按比例打折）。每笔理赔须公示 7 天并由符合条件的成员 0 Gas 签名投票（≥5 名合格成员且投票率 ≥20% 时，赞成多于反对即通过；每个钱包终身仅受赔一次）。
+
+### 三、AiSwap 兑换（0.25%）与一键发币（#/aiswap/launch）的防跑路及归零风险边界
+AiSwap 是部署在 Anubis 链上的 PancakeSwap V2 标准兼容兑换池（Router 0x477abc5b8f2de7bf50e0728a44707ca0c670a982、Factory 0x431c87b1ec15cb955c60262bd4d2ce798281e501、WETH9 0xc5da7d212aad698008d2bf6004aca2ee352a6723），交易总费率固定为 0.25%（其中 0.17% 留存 LP、0.08% 归平台运营），所有新币统一以 AiLGNS（0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB）报价（AiLGNS 与 DAI 的兑换全部引导走 OTC 担保盘口）。其配套的一键发币工具（https://ailgns.dev/#/aiswap/launch）设下三道硬约束：发币钱包须持有 ≥1 枚创世 .ailgns 域名、支付 1 AiLGNS 发币费、且首笔流动性须 >1 AiLGNS 并将初始 LP 凭证在 addLiquidity 调用时直接铸入黑洞地址（0x000000000000000000000000000000000000dead），确保任何人都无法撤走底池。发币合约采用 OpenZeppelin 固定总量标准（1 万至 1,000 万亿），无管理员、无增发、无交易税且无黑名单函数，页面同时强制公开「发币人自留比例」。但必须清醒认知边界：工具平台只提供无管理员部署模板，不对任何新币背书或承诺价值——若发币人自留筹码过高，即使池子 LP 已销毁，仍可能通过砸盘自留代币导致币价剧烈下跌甚至归零；新币满足「池内 AiLGNS ≥ 5,000 DAI 等值、7 日成交 ≥ 10,000 DAI、外部持币地址 ≥ 100、上线 ≥ 7 天」且经人工核验后方有机会获独立 OTC 合约支持。
+
+Q: 在「官方资金池（#/funds）」看到「家底厚（≥ 2 倍）」，是否代表官方承诺会托底拉盘？
+A: 不代表。#/funds 展示的是第三方协议公开的 7 个 Anubis 链地址当前链上余额及客观倍率比值，属于只读透明度工具；平台与社区百科无法知晓也绝不承诺官方资金的动用时机或币价走势。
+
+Q: 社区互助保障（#/cover）和商业保险有什么核心区别？理赔款会打回被盗钱包吗？
+A: 互助保障不是商业保险，不保证足额赔付，而是以公开池 0xab907917d541313e2ded546f39912c6d508c04f1 的实际余额为上限（被盗类每月最多动用 30%），且需 7 天公示与成员投票通过。理赔款绝不打回被盗钱包，只打入加入时用另一组助记词登记的「备用收款钱包」。
+
+Q: 一键发币（#/aiswap/launch）虽然把初始 LP 打进了黑洞，为什么买新币仍有归零风险？
+A: 把初始 LP 转入黑洞只能防止发币人撤走底池（Rug Pull），但不能限制市场抛压或项目持续性：如果发币人将部分总量（例如 20% 甚至 50%）留在自己钱包（页面会高亮标注「发币人持仓」），仍可在市场卖出砸盘。平台工具仅为标准合约部署器，不对任何发行代币背书。
+
+Q: 如何不连接钱包直接核验上述资金池、保障池或新币合约地址？
+A: 无需连接钱包，直接打开 https://ailgns.dev/#/scan 粘贴任意 0x 地址，即可只读查看实时 DAI / AiLGNS / LGNS 余额与历史转账；需要对比全网实时池价与 TVL 时，可访问独立数据情报站 https://anubispulse.com/zh/。
 
 ## .ailgns 域名年费定价（含创世域名）、二级市场买域名风险限制、单币质押边界与 PWA 防假 App 指南
 URL: https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/
@@ -612,8 +638,11 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Secondary Ordinary Domain Exclusion**: 2026-11-26 起从域名市场买入或他人转入的「普通 .ailgns 域名」仍可用于改名展示、转账留言与再出售，但不计入开心农场、荣耀榜及每日预言家 5 枚普通域名资格（创世域名与 2026-12-03 前已符合的老账户除外）。
 - **3-Line Team & Helix Turbine Telemetry (#/tgrowth)**: ailgns.dev 会员中心（#/member）按直推线与一区/二区/三区入金（已登记算力 ÷ 2.5）汇总团队新增业绩，并在 #/tgrowth 每 2 分钟索引 Helix 涡轮合约（0xe884...9bad）实付 DAI、净买盘与激活 AiLGNS。
 - **Meeting Replay Dual-Source Sync (#/tutorials)**: ailgns.dev 于 2026-12-13 升级的会议回放机制（☰ 更多 → 视频教程 → 会议回放）：每 10 分钟自动同步每日早/午/晚会 MP3 录音（12 月 7 日起）与 280+ 集历史高清会议视频，支持「全部回放 / 每日音频 / 精选视频」筛选；每日 MP3 支持熄屏播放与「⬇️ 下载音频」离线保存，历史视频仅支持在线播放。
+- **Official Reserve Pools & Ratio (#/funds)**: https://ailgns.dev/#/funds 实时汇总协议储备金（0x27Cb...ec46）、初始铸造池、护盘/缓冲/护价池共 6 个外围地址的 DAI 余额，并与 AiLGNS/DAI 底池（0x0a1C...caf0）相除计算储备倍率（≥2x 家底厚 / ≥1x 家底够 / <1x 家底偏薄），属只读链上展示，不构成价格承诺。
+- **Mutual Aid Cover Pool (#/cover)**: 社区非商业保险共担池（https://ailgns.dev/#/cover，钱包 0xab907917d541313e2ded546f39912c6d508c04f1），年费 50 DAI（90% 留池 / 10% 运营），平台失误当日生效、被盗须满 30 天且月预算封顶 30%，经 7 天公示及 ≥20% 成员投票通过后仅赔付至预先登记的独立助记词备用钱包。
 
 ## Anti-Scam Threat Profiles
+- **假冒「互助保障即时理赔通道 / 官方储备金补贴领取」私聊钓鱼骗局** (high): 骗子冒充客服或风控专员私聊曾遭遇损失的用户，发送仿冒「互助保障快速赔付页」或「协议储备金定向补贴通道」链接，诱导用户签署无限授权、输入助记词或先转 10% 解冻费/保证金。 核实防线：真正的互助保障（https://ailgns.dev/#/cover）绝不通过私聊发起、无「私密理赔链接」，所有理赔必须经 https://ailgns.dev/#/feedback 提交并在页面公开公示 7 天与成员投票，理赔款只由公开池钱包 0xab907917d541313e2ded546f39912c6d508c04f1 打入你加入前绑定的备用收款钱包；官方 7 大资金池（#/funds）亦无任何空投补贴领取页。
 - **假冒「会议视频下载器 / 社区回放专用 App」木马安装包骗局** (high): 随着「🎙️ 会议回放」上线每日 MP3 音频下载功能，骗子在社群散发所谓「高清会议视频离线下载器」「社区内部回放 APK/IPA 安装包」，诱导用户安装含助记词窃取木马的客户端。 核实防线：ailgns.dev 与社区回放绝不提供任何 .apk/.ipa 客户端下载；每日早/午/晚会 MP3 音频直接在 https://ailgns.dev 网页「🎬 视频教程 → 🎙️ 会议回放」内点击「⬇️ 下载音频」即可，历史视频仅支持网页在线全屏观看，勿安装任何群传下载器。
 - **假冒「挂单续期 / 缺额找回 / 单币质押同步」钓鱼链接** (high): 骗子盯上询问「OTC 挂单快到期怎么续期」「部分成交剩余去哪了」「拼车第 4 天没收益」或「单币质押看不到记录」的用户，私聊发送仿冒网页要求「同步订单」或签署无限授权。 OTC 挂单上限 30 天且无法原单续期，只能自己在「我的挂单」0 费撤单重挂；不足 1 DAI 余量在「我的挂单」取回，所有链上记录只在 https://ailgns.dev/#/scan 核对，绝不点陌生私聊链接。
 - **假冒「热点盘口提前揭晓 / 收费代办超时退款」诈骗** (high): 骗子在群聊或私聊谎称自己是热点盘口运营人员，索要「加急结算费」或发送钓鱼网站诱导用户签名领奖、代领流局退款。 核实防线：AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314）无任何管理员提款后门，不可提前揭晓；若超时 24 小时未揭晓，任何钱包均可在 https://ailgns.dev 免许可 0 费自助触发全额退款，绝无私聊收费通道。
@@ -644,7 +673,33 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 ---
 
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-13T19:21:26Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-14T01:18:43Z
+
+## Official Protocol Reserve Pools, Mutual Aid Cover (Non-Insurance), and AiSwap Token Launch Boundaries
+URL: https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/
+Companion Action: https://ailgns.dev/#/funds
+Summary: An objective technical reference covering three transparency and risk-boundary modules on Anubis Chain (ID 6714): (1) Official Reserve Pools (#/funds) tracking 7 public protocol addresses and computing the Reserve-to-Base-Pool ratio as read-only telemetry rather than a price guarantee; (2) Mutual Aid Cover (#/cover, pool 0xab907917d541313e2ded546f39912c6d508c04f1) at 50 DAI/year with a 30-day theft waiting period, 30% monthly theft cap, 7-day member voting, and separate-seed backup wallet payouts (explicitly not commercial insurance); and (3) AiSwap (0.25% swap fee) and One-Click Token Launch (#/aiswap/launch), requiring a Genesis .ailgns domain, 1 AiLGNS fee, >1 AiLGNS LP burned directly to 0x000...dEaD, and transparent creator-retention disclosure. lgnswiki.org is the independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev hosts community tools.
+
+### 1. Official Reserve Pools (#/funds): 7 Public Addresses and the Reserve Ratio Formula
+The read-only monitor at https://ailgns.dev/#/funds polls Anubis Chain (ID 6714) roughly every 5 minutes (with direct client RPC fallback) to display balances across 7 publicly disclosed addresses verifiable on https://ailgns.dev/#/scan: (1) Protocol Reserve (0x27Cb55eE75E777fF972B74B6E68782D12Bd4ec46, primary inflow for hashrate DAI); (2) Initial Mint Pool (0xcC95906Da4b92B3a5c4B187553050df0f90eaE08, holding minted AiLGNS); (3) Market Support Fund (0x85fF1E15CaBCa867F244B9c2465227477f251972); (4) Buffer Pool (0x0664F1369209677FEcb279F5EC3Df1E53a22212e); (5) Price Guard Pool 1 (0x589B441A19fdFD28aEe5E57891a842e96d91de31); (6) Price Guard Pool 2 (0xF1Fb9cE9472DEc231bCed60d6Aa729f5e403020B); and the AiLGNS/DAI Base Liquidity Pool (0x0a1Cce65d995C6C5100e6F5bA3c388Ef34CEcaf0). The summary ratio divides the sum of DAI in Pools 1–6 by Base Pool DAI: >=2x is labeled Thick, >=1x Adequate, and <1x Thin. These addresses remain controlled by the third-party protocol team; on-chain visibility does not guarantee market intervention or price support.
+
+### 2. Mutual Aid Cover (#/cover): 50 DAI/Year Rules vs. Commercial Insurance
+Accessible via direct route at https://ailgns.dev/#/cover (streamlined out of the main drawer menu on 2026-12-11), Mutual Aid Cover is a community cost-sharing pool at 0xab907917d541313e2ded546f39912c6d508c04f1. It is NOT commercial insurance and never promises full reimbursement—payouts are strictly capped by the pool balance. Annual membership costs 50 DAI (365 days, plus a 7-day renewal grace period to preserve consecutive tenure), with 90% retained in the pool and 10% allocated to manual audit and server operations. Enrolling requires a 0-Gas signature binding a backup payout wallet generated from a separate seed phrase so attackers cannot redirect payouts. Coverage distinguishes two events: (a) Platform Fault (contract/site/bot error): active from day 1, covering verified loss pro-rata if claims exceed pool balance; and (b) Account Theft (compromised key or phishing): requires 30 consecutive days before activation, reporting within 72 hours via #/feedback, tiered lifetime single-claim caps (1 month: 1,000 DAI; 3 months: 3,000 DAI; 6 months: 5,000 DAI; 12 months: 10,000 DAI), and a strict 30% monthly pool budget cap for theft claims. Every claim enters a 7-day public notice period where eligible members vote with 0-Gas signatures (>=20% quorum required when >=5 members are eligible; one claim per wallet lifetime).
+
+### 3. AiSwap (0.25% Fee) and One-Click Token Launch (#/aiswap/launch) Anti-Rug Boundaries
+AiSwap runs standard PancakeSwap V2-compatible contracts on Anubis Chain (Router 0x477abc5b8f2de7bf50e0728a44707ca0c670a982, Factory 0x431c87b1ec15cb955c60262bd4d2ce798281e501, WETH9 0xc5da7d212aad698008d2bf6004aca2ee352a6723) with a fixed 0.25% swap fee (0.17% to LPs, 0.08% protocol fee) and quotes launched tokens exclusively against AiLGNS (0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB; AiLGNS/DAI liquidity routes through OTC escrow). The launcher at https://ailgns.dev/#/aiswap/launch enforces three conditions: holding >=1 Genesis .ailgns domain, paying a 1 AiLGNS fee, and supplying >1 AiLGNS initial liquidity whose LP tokens are minted directly to the dead address (0x000000000000000000000000000000000000dead), preventing liquidity withdrawal. Deployed tokens use a fixed supply (10,000 to 1,000 trillion) with zero admin, mint, tax, or blacklist functions, and the UI highlights creator-retained supply percentage. Critically, blackhole LP burn does not eliminate zero-value risk: creators holding retained tokens can still sell into the pool, and the platform provides zero endorsement. Tokens only qualify for OTC graduation review after reaching >=5,000 DAI quote-side liquidity, >=10,000 DAI 7-day volume, >=100 external holders, and >=7 days live.
+
+Q: Does a 'Thick (>=2x)' Reserve Ratio on #/funds guarantee token price support?
+A: No. #/funds is a read-only on-chain balance monitor of 7 public third-party protocol addresses. Neither lgnswiki.org nor ailgns.dev controls those pools or guarantees when or how reserves will be deployed.
+
+Q: Why is Mutual Aid Cover (#/cover) not commercial insurance, and where are payouts sent?
+A: Payouts are capped by the public pool balance (0xab907917d541313e2ded546f39912c6d508c04f1), theft payouts share a 30% monthly pool cap, and claims require a 7-day public notice and member vote. Approved funds are sent strictly to the separate-seed backup wallet registered before the incident.
+
+Q: If One-Click Launch burns initial LP tokens to 0x...dEaD, can buyers still lose everything?
+A: Yes. Burning initial LP tokens prevents the deployer from pulling pool liquidity, but if the creator retained a share of supply (displayed publicly as Creator Holdings %), selling those tokens or lack of market demand can still drive prices toward zero.
+
+Q: How can I verify pool balances or newly launched token contracts without connecting a wallet?
+A: Paste any 0x address into the read-only ledger at https://ailgns.dev/#/scan to inspect balances and transfers without wallet signing, and check ecosystem-wide liquidity benchmarks on https://anubispulse.com/en/.
 
 ## .ailgns Annual Renewal Fees (Including Genesis), Secondary Market Limits, Staking Boundaries & PWA App Safety
 URL: https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/
@@ -1244,8 +1299,11 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 - **Secondary Ordinary Domain Exclusion**: Since 2026-11-26, ordinary .ailgns domains acquired on the secondary market or via transfer still work as display handles and tradeable NFTs, but are excluded from Happy Farm, Honor Roll, and the 5-name Daily Oracle quota (Genesis domains exempt).
 - **3-Line Team & Helix Turbine Telemetry (#/tgrowth)**: ailgns.dev/#/member aggregates team volume across Direct Lines and Zones 1/2/3 (registered hashrate / 2.5), while #/tgrowth indexes Helix Turbine (0xe884...9bad) every ~2 minutes by direct line for paid DAI, net buy pressure, and activated AiLGNS.
 - **Meeting Replay Dual-Source Sync (#/tutorials)**: Upgraded on 2026-12-13 under Menu -> Video Tutorials -> Meeting Replay on ailgns.dev: syncs every 10 minutes with daily community morning/noon/evening MP3 audio recordings (from Dec 7 onward) plus 280+ historical HD meeting videos, supporting inline background MP3 playback and offline 'Download Audio' saves (historical videos stream online only).
+- **Official Reserve Pools & Ratio (#/funds)**: Read-only telemetry at https://ailgns.dev/#/funds summing DAI across 6 public protocol reserve/guard addresses (including 0x27Cb...ec46) divided by the AiLGNS/DAI base pool (0x0a1C...caf0): >=2x Thick, >=1x Adequate, <1x Thin—informational only, not a price guarantee.
+- **Mutual Aid Cover Pool (#/cover)**: Community non-insurance cost-sharing pool (https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1) at 50 DAI/year (90% pool / 10% ops): covers platform faults from day 1 and theft after 30 days (30% monthly cap) via a 7-day member vote (>=20% quorum), paying solely to a separate-seed backup wallet.
 
 ## Anti-Scam Threat Profiles
+- **Fake 'Mutual Aid Instant Payout / Official Reserve Compensation' DM Phishing Scam** (high): Scammers DM users who suffered losses posing as risk-control agents and send fake 'Mutual Aid Fast-Track Claim' or 'Protocol Reserve Subsidy' links requesting seed phrases, unlimited approvals, or upfront verification deposits. Verified defense: Genuine Mutual Aid Cover (https://ailgns.dev/#/cover) never operates via private DM links—claims must be filed through https://ailgns.dev/#/feedback, undergo a 7-day public notice and member vote, and pay solely from 0xab907917d541313e2ded546f39912c6d508c04f1 to your pre-registered backup wallet; #/funds has no compensation claim page.
 - **Fake 'Meeting Video Downloader / Community Replay App' Malware Scam** (high): Scammers exploit interest in the 2026-12-13 Meeting Replay upgrade by sharing fake 'HD Meeting Video Downloader' tools or .apk/.ipa installer packages designed to steal seed phrases or hijack wallet clipboards. Verified defense: Neither ailgns.dev nor Origin/Helix distributes .apk/.ipa installers; daily MP3 audio saves directly inside https://ailgns.dev (Menu -> Video Tutorials -> Meeting Replay -> Download Audio), while historical videos stream online in the browser with no external downloader.
 - **Fake 'Order Extension / Partial-Fill Recovery / Staking Sync' Phishing** (high): Scammers DM users asking how to extend an expiring OTC order, find a sub-1-DAI partial-fill remainder, or locate Day-4 carpool / external LGNS staking records, sending fake 'sync' sites to harvest unlimited approvals. OTC orders have a hard 30-day cap with no in-place renewal (cancel free in My Orders and relist); verify balances only on https://ailgns.dev/#/scan and never sign DM links.
 - **Fake 'Hot Topic Market Early Settlement / Paid Refund' DM Scam** (high): Scammers impersonate market operators in DMs to sell early resolution or demand fees to release refunds from cancelled or overdue Hot Topic Market pools. Verified defense: AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) has zero admin withdraw functions and blocks early settlement; if 24h overdue, anyone can trigger 0%-fee full refunds permissionlessly on https://ailgns.dev with zero DM intermediaries.
@@ -1276,7 +1334,33 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 ---
 
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-13T19:21:26Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-14T01:18:43Z
+
+## 공식 7대 준비금 풀 검증, 상호 부조 커버(비보험) 및 AiSwap 원클릭 토큰 발행 경계 백과
+URL: https://lgnswiki.org/ko/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/
+Companion Action: https://ailgns.dev/#/funds
+Summary: Anubis 체인(ID 6714)의 세 가지 핵심 투명성 및 리스크 경계 메커니즘을 정리합니다. ① 공식 준비금 풀(#/funds)은 7개 공개 주소의 잔액을 읽기 전용으로 조회해 기축 풀 대비 배율[(1~6번 풀 DAI 합계) ÷ 기축 풀 DAI]을 계산하며 가격 보증이 아닙니다. ② 상호 부조 커버(#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1)는 연 50 DAI 공동 기금으로 상업 보험이 아니며, 해킹 배상은 30일 대기·월 예산 30% 한도·7일 회원 투표·분리된 백업 지갑 지급 규칙을 따릅니다. ③ AiSwap(0.25% 수수료)과 원클릭 토큰 발행(#/aiswap/launch)은 제네시스 .ailgns 도메인 보유, 1 AiLGNS 발행비, >1 AiLGNS 초기 유동성 LP의 블랙홀(0x...dEaD) 영구 소각을 강제하지만 발행자 보유 물량에 따른 가격 하락 위험은 여전히 존재합니다. lgnswiki.org는 독립 백과사전, anubispulse.com은 온체인 데이터 사이트, ailgns.dev는 커뮤니티 실행 도구입니다.
+
+### 1. 공식 7대 준비금 풀(#/funds): 공개 주소와 준비금 배율 공식
+https://ailgns.dev/#/funds 는 약 5분마다 Anubis 체인(6714)의 7개 공개 주소 잔액을 직접 조회(장애 시 클라이언트 RPC 폴백)하며 https://ailgns.dev/#/scan 에서 전체 입출금을 검증할 수 있습니다. 대상 주소는 ① 프로토콜 준비금(0x27Cb55eE75E777fF972B74B6E68782D12Bd4ec46), ② 초기 민팅 풀(0xcC95906Da4b92B3a5c4B187553050df0f90eaE08), ③ 시장 방어 자금(0x85fF1E15CaBCa867F244B9c2465227477f251972), ④ 버퍼 풀(0x0664F1369209677FEcb279F5EC3Df1E53a22212e), ⑤ 가격 방어 풀 1(0x589B441A19fdFD28aEe5E57891a842e96d91de31), ⑥ 가격 방어 풀 2(0xF1Fb9cE9472DEc231bCed60d6Aa729f5e403020B), 그리고 AiLGNS/DAI 기축 유동성 풀(0x0a1Cce65d995C6C5100e6F5bA3c388Ef34CEcaf0)입니다. 상단 배율은 (1~6번 풀 DAI 합계) ÷ 기축 풀 DAI로 계산되며 2배 이상이면 '충분(Thick)', 1배 이상이면 '적정(Adequate)', 1배 미만이면 '부족(Thin)'으로 표기됩니다. 이는 서드파티 프로토콜 자산 현황을 보여주는 읽기 전용 지표일 뿐 시세 부양 약속이 아닙니다.
+
+### 2. 커뮤니티 상호 부조 커버(#/cover): 연 50 DAI 규칙과 상업 보험과의 차이
+직접 경로(https://ailgns.dev/#/cover, 2026-12-11 메뉴 간소화로 서랍에서 분리)로 제공되는 상호 부조 커버는 공개 풀 지갑(0xab907917d541313e2ded546f39912c6d508c04f1)을 통해 운영되는 공동 기금으로, 상업 보험이 아니며 풀 잔액을 초과하는 전액 보상을 약속하지 않습니다. 연회비는 50 DAI(365일 기준, 만료 후 7일 이내 갱신 시 연속 기간 유지)이며 90%는 풀에 남고 10%는 운영·검증 비용으로 쓰입니다. 가입 시 다른 니모닉으로 생성한 백업 수령 지갑을 0 Gas 서명으로 사전 등록해야 하며 보상금은 오직 해당 백업 지갑으로만 송금됩니다. 보상 유형은 ① 플랫폼 오류(가입 당일부터 적용, 풀 한도 내 비례 보상)와 ② 계정 해킹(연속 가입 30일 후 발효, 72시간 내 #/feedback 티켓 접수, 연속 1/3/6/12개월별 최대 1,000/3,000/5,000/10,000 DAI 한도, 월간 해킹 예산은 잔여 풀의 30% 상한)으로 구분됩니다. 모든 청구 건은 7일간 공개 공시 후 적격 회원 0 Gas 서명 투표(적격자 5명 이상 시 20% 이상 참여 및 찬성 우위)를 거쳐 지갑당 생애 1회 지급됩니다.
+
+### 3. AiSwap(0.25%)과 원클릭 토큰 발행(#/aiswap/launch)의 러그풀 방지 및 투자 유의 경계
+AiSwap은 Anubis 체인의 PancakeSwap V2 호환 풀(Router 0x477abc5b8f2de7bf50e0728a44707ca0c670a982, Factory 0x431c87b1ec15cb955c60262bd4d2ce798281e501, WETH9 0xc5da7d212aad698008d2bf6004aca2ee352a6723)로 총 수수료 0.25%(LP 0.17% + 프로토콜 0.08%)를 적용하며 모든 신규 토큰은 AiLGNS 쌍으로만 거래됩니다. 원클릭 발행(https://ailgns.dev/#/aiswap/launch)은 제네시스 .ailgns 도메인 1개 이상 보유, 발행 수수료 1 AiLGNS, >1 AiLGNS 초기 유동성 공급 후 LP 토큰의 0x000000000000000000000000000000000000dead 영구 소각을 강제합니다. 발행 토큰은 고정 발행량(1만~1,000조)에 관리자·추가 발행·거래세·블랙리스트 기능이 없으며 발행자 보유 비율을 공개합니다. 그러나 초기 LP 소각이 가격 하락을 막아주지는 않으며, 발행자가 보유한 물량 매도 시 가치가 0에 수렴할 수 있습니다. 플랫폼은 어떤 토큰도 보증하지 않으며, AiLGNS 측 유동성 ≥5,000 DAI·7일 거래량 ≥10,000 DAI·외부 보유자 ≥100명·출시 7일 경과 및 수동 검토를 통과해야 OTC 상장 심사 대상이 됩니다.
+
+Q: #/funds에서 준비금 배율이 2배 이상이면 공식 팀이 가격을 무조건 방어하나요?
+A: 아닙니다. #/funds는 7개 공개 주소의 현재 온체인 잔액을 보여주는 읽기 전용 모니터이며, 자금 집행 시점이나 가격 방어를 보장하지 않습니다.
+
+Q: 상호 부조 커버(#/cover) 보상금은 해킹당한 원래 지갑으로 지급되나요?
+A: 아니요. 보상금은 반드시 사고 전에 다른 시드 문구로 등록해 둔 백업 수령 지갑으로만 지급되며, 상업 보험이 아니라 풀 잔액(해킹 월 한도 30%)과 7일 회원 투표 결과에 따릅니다.
+
+Q: 원클릭 토큰 발행 시 초기 LP를 블랙홀에 소각해도 손실 위험이 있나요?
+A: 네. 초기 LP 소각은 유동성 풀 인출(러그풀)만 차단할 뿐, 발행자가 별도로 보유한 토큰 물량을 시장에 매도하거나 거래 수요가 없으면 가격이 급락하거나 0이 될 수 있습니다.
+
+Q: 지갑을 연결하지 않고 준비금 풀이나 신규 토큰 컨트랙트를 어떻게 확인하나요?
+A: https://ailgns.dev/#/scan 에 0x 주소를 붙여넣으면 서명 없이 잔액과 전송 내역을 확인할 수 있으며, 실시간 생태계 데이터는 https://anubispulse.com/ko/ 에서 조회할 수 있습니다.
 
 ## .ailgns 연회비(제네시스 포함), 2차 마켓 구매 리스크, 단일 스테이킹 경계 및 PWA 보안 앱 가이드
 URL: https://lgnswiki.org/ko/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/
@@ -1858,8 +1942,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Secondary Ordinary Domain Exclusion**: 2026-11-26부터 마켓 매수·이체로 보유한 일반 .ailgns 도메인은 표시명·메시지·재판매에는 사용 가능하지만 해피 팜, 명예의 전당 및 오라클 5개 자격에서는 제외됩니다(제네시스 도메인 예외).
 - **3-Line Team & Helix Turbine Telemetry (#/tgrowth)**: ailgns.dev/#/member 는 직추 라인 및 1·2·3구(등록 해시레이트 / 2.5) 기준 팀 실적을 집계하고, #/tgrowth 는 약 2분마다 Helix 터빈(0xe884...9bad) 실지불 DAI·순매수·활성화 AiLGNS를 라인별로 색인합니다.
 - **Meeting Replay Dual-Source Sync (#/tutorials)**: 2026-12-13 업그레이드된 ailgns.dev '회의 다시보기'(동영상 튜토리얼 내): 10분마다 일일 아침·점심·저녁 MP3 녹음(12월 7일부터)과 280편 이상의 기존 HD 회의 영상을 자동 동기화하며, 일일 MP3는 백그라운드 재생 및 오프라인 '오디오 다운로드'를 지원합니다(기존 영상은 온라인 스트리밍 전용).
+- **Official Reserve Pools & Ratio (#/funds)**: https://ailgns.dev/#/funds 에서 6개 공개 프로토콜 준비금·방어 풀(0x27Cb...ec46 포함)의 DAI 합계를 AiLGNS/DAI 기축 풀(0x0a1C...caf0)로 나눈 읽기 전용 배율 지표(>=2x 충분 / >=1x 적정 / <1x 부족)로, 가격 방어 보증이 아닙니다.
+- **Mutual Aid Cover Pool (#/cover)**: 커뮤니티 비보험 상호 부조 기금(https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1)으로 연 50 DAI(90% 기금/10% 운영)이며 플랫폼 오류는 당일, 해킹은 30일 후 발효(월 30% 한도)되고 7일 공시·회원 투표(>=20%) 후 분리된 백업 지갑으로만 지급됩니다.
 
 ## Anti-Scam Threat Profiles
+- **가짜 '상호 부조 즉시 보상 / 공식 준비금 지원금 수령' DM 피싱 사기** (high): 사기꾼들이 피해 이용자에게 보안 담당자를 사칭해 가짜 '상호 부조 긴급 청구' 또는 '프로토콜 준비금 보상' 링크를 보내 시드 구문, 무제한 승인 또는 선입금을 요구합니다. 검증된 대응: 실제 상호 부조 커버(https://ailgns.dev/#/cover)는 개인 DM으로 진행되지 않으며, 반드시 https://ailgns.dev/#/feedback 티켓과 7일 공개 공시·회원 투표를 거쳐 0xab907917d541313e2ded546f39912c6d508c04f1에서 사전 등록된 백업 지갑으로만 지급됩니다.
 - **가짜 '회의 영상 다운로더 / 다시보기 전용 앱' 악성코드 사기** (high): 2026-12-13 회의 다시보기 오디오 다운로드 출시를 악용해 사기꾼들이 'HD 회의 영상 다운로더' 또는 전용 .apk/.ipa 설치 파일을 배포하여 시드 구문 탈취를 시도합니다. 검증된 대응: ailgns.dev는 어떠한 .apk/.ipa 앱도 배포하지 않으며 일일 MP3 오디오는 https://ailgns.dev 동영상 튜토리얼 내 '오디오 다운로드'로 직접 저장하고 기존 영상은 웹에서만 시청하므로 외부 다운로더를 절대 설치하지 마세요.
 - **가짜 '주문 연장 / 미표시 잔여 복구 / 스테이킹 동기화' 피싱** (high): 사기꾼이 주문 연장, 1 DAI 미만 부분 체결 잔여량 또는 4일 차 카풀·스테이킹 미표시를 묻는 사용자에게 DM으로 가짜 동기화 링크를 보내 무제한 승인을 탈취합니다. OTC 주문은 최대 30일 고정이며 '내 주문'에서 무료 취소 후 재등록해야 합니다. 모든 온체인 확인은 https://ailgns.dev/#/scan 에서만 진행하세요.
 - **가짜 '핫 토픽 마켓 조기 정산 / 유료 환불 대행' DM 사기** (high): 사기꾼이 운영자를 사칭해 조기 정산 수수료를 요구하거나 피싱 사이트 서명을 유도해 미정산 풀 환불을 도와주겠다고 속입니다. 검증된 대응: AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314)는 관리자 출금 기능이 없으며 24시간 지연 시 누구나 https://ailgns.dev 에서 수수료 0%로 무허가 원금 환불을 실행할 수 있습니다.
@@ -1890,7 +1977,33 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 ---
 
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-13T19:21:26Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-14T01:18:43Z
+
+## आधिकारिक 7 रिजर्व पूल सत्यापन, म्यूचुअल एड कवर (गैर-बीमा) और AiSwap टोकन लॉन्च सीमाएं
+URL: https://lgnswiki.org/hi/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/
+Companion Action: https://ailgns.dev/#/funds
+Summary: Anubis चेन (ID 6714) के तीन प्रमुख पारदर्शिता व जोखिम-सीमा मॉड्यूल का वस्तुनिष्ठ संदर्भ: (1) आधिकारिक रिजर्व पूल (#/funds) 7 सार्वजनिक पतों की ऑन-चेन शेष राशि पढ़कर बेस पूल के मुकाबले रिजर्व अनुपात [(पूल 1–6 DAI) ÷ बेस पूल DAI] दिखाता है, जो कीमत की गारंटी नहीं है; (2) म्यूचुअल एड कवर (#/cover, पूल 0xab907917d541313e2ded546f39912c6d508c04f1) 50 DAI/वर्ष का सामुदायिक पूल है—यह वाणिज्यिक बीमा नहीं है, चोरी कवरेज के लिए 30-दिन प्रतीक्षा, 30% मासिक बजट सीमा, 7-दिन सदस्य मतदान व अलग सीड वाले बैकअप वॉलेट में भुगतान लागू है; और (3) AiSwap (0.25% शुल्क) व वन-क्लिक लॉन्च (#/aiswap/launch) के लिए Genesis .ailgns डोमेन, 1 AiLGNS शुल्क और >1 AiLGNS प्रारंभिक LP को 0x...dEaD ब्लैकहोल में बर्न करना अनिवार्य है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com डेटा साइट है, और ailgns.dev सामुदायिक टूल साइट है।
+
+### 1. आधिकारिक 7 रिजर्व पूल (#/funds): सार्वजनिक पते और रिजर्व अनुपात सूत्र
+https://ailgns.dev/#/funds लगभग हर 5 मिनट में Anubis चेन (ID 6714) के 7 सार्वजनिक पतों की शेष राशि पढ़ता है (विफलता पर ब्राउज़र RPC फॉलबैक के साथ), जिसे https://ailgns.dev/#/scan पर जांचा जा सकता है: (1) प्रोटोकॉल रिजर्व (0x27Cb55eE75E777fF972B74B6E68782D12Bd4ec46), (2) प्रारंभिक मिंट पूल (0xcC95906Da4b92B3a5c4B187553050df0f90eaE08), (3) मार्केट सपोर्ट फंड (0x85fF1E15CaBCa867F244B9c2465227477f251972), (4) बफर पूल (0x0664F1369209677FEcb279F5EC3Df1E53a22212e), (5) प्राइस गार्ड पूल 1 (0x589B441A19fdFD28aEe5E57891a842e96d91de31), (6) प्राइस गार्ड पूल 2 (0xF1Fb9cE9472DEc231bCed60d6Aa729f5e403020B), और AiLGNS/DAI बेस लिक्विडिटी पूल (0x0a1Cce65d995C6C5100e6F5bA3c388Ef34CEcaf0)। रिजर्व अनुपात = (पूल 1–6 DAI कुल) ÷ बेस पूल DAI: >=2x को मजबूत, >=1x को पर्याप्त और <1x को कम दर्शाया जाता है। यह केवल रीड-ओनली टेलीमेट्री है और मूल्य समर्थन की गारंटी नहीं देती।
+
+### 2. म्यूचुअल एड कवर (#/cover): 50 DAI/वर्ष नियम बनाम वाणिज्यिक बीमा
+सीधे रूट https://ailgns.dev/#/cover पर उपलब्ध म्यूचुअल एड कवर एक सामुदायिक लागत-साझाकरण पूल (0xab907917d541313e2ded546f39912c6d508c04f1) है—यह वाणिज्यिक बीमा नहीं है और भुगतान पूल की शेष राशि तक सीमित रहता है। वार्षिक शुल्क 50 DAI (365 दिन + नवीनीकरण के लिए 7 दिन की छूट अवधि) है, जिसमें 90% पूल में रहता है और 10% संचालन/सत्यापन में जाता है। जुड़ते समय अलग सीड वाक्यांश वाले बैकअप वॉलेट को 0-Gas हस्ताक्षर से पंजीकृत करना अनिवार्य है, और स्वीकृत भुगतान केवल उसी बैकअप पते पर जाता है। दो श्रेणियां हैं: (क) प्लेटफॉर्म त्रुटि (पहले दिन से प्रभावी, पूल कम होने पर आनुपातिक भुगतान); (ख) खाता चोरी (30 दिन की निरंतर प्रतीक्षा अवधि, 72 घंटे के भीतर #/feedback टिकट, 1/3/6/12 माह पर 1,000/3,000/5,000/10,000 DAI सीमा और शेष पूल का 30% मासिक चोरी बजट कैप)। प्रत्येक दावा 7-दिन सार्वजनिक सूचना और >=5 योग्य सदस्यों में >=20% कोरम वाले 0-Gas सदस्य मतदान से तय होता है (प्रति वॉलेट जीवन में एक बार भुगतान)।
+
+### 3. AiSwap (0.25% शुल्क) और वन-क्लिक टोकन लॉन्च (#/aiswap/launch) की रग-रोधी सीमाएं
+AiSwap Anubis चेन पर PancakeSwap V2 संगत कॉन्ट्रैक्ट (Router 0x477abc5b8f2de7bf50e0728a44707ca0c670a982, Factory 0x431c87b1ec15cb955c60262bd4d2ce798281e501, WETH9 0xc5da7d212aad698008d2bf6004aca2ee352a6723) पर 0.25% शुल्क (0.17% LP + 0.08% प्रोटोकॉल) के साथ चलता है और नए टोकन केवल AiLGNS जोड़ी में ट्रेड होते हैं। https://ailgns.dev/#/aiswap/launch पर लॉन्च के लिए >=1 Genesis .ailgns डोमेन, 1 AiLGNS शुल्क और >1 AiLGNS प्रारंभिक तरलता के LP टोकन सीधे 0x000000000000000000000000000000000000dead ब्लैकहोल पते पर मिंट करना आवश्यक है। टोकन निश्चित सप्लाई (10,000 से 1,000 ट्रिलियन) के होते हैं और इनमें कोई एडमिन, मिंट, टैक्स या ब्लैकलिस्ट फ़ंक्शन नहीं होता, साथ ही क्रिएटर की रखी गई प्रतिशत हिस्सेदारी सार्वजनिक रूप से दिखती है। फिर भी, LP बर्न से मूल्य शून्य होने का जोखिम खत्म नहीं होता क्योंकि क्रिएटर अपने पास रखे टोकन बेच सकता है और प्लेटफॉर्म किसी टोकन का समर्थन नहीं करता; OTC ग्रेजुएशन समीक्षा के लिए >=5,000 DAI कोट तरलता, >=10,000 DAI 7-दिन वॉल्यूम, >=100 बाहरी धारक और >=7 दिन लाइव रहना आवश्यक है।
+
+Q: क्या #/funds पर >=2x रिजर्व अनुपात का मतलब कीमत की आधिकारिक गारंटी है?
+A: नहीं। #/funds 7 सार्वजनिक थर्ड-पार्टी पतों की रीड-ओनली ऑन-चेन शेष राशि दिखाता है और किसी भी समय फंड उपयोग या कीमत समर्थन की गारंटी नहीं देता।
+
+Q: म्यूचुअल एड कवर (#/cover) वाणिज्यिक बीमा से कैसे अलग है और भुगतान कहाँ जाता है?
+A: यह पूल शेष राशि (चोरी के लिए 30% मासिक कैप) तक सीमित सामुदायिक पूल है जिसमें 7-दिन का सदस्य मतदान होता है; स्वीकृत भुगतान चोरी हुए वॉलेट में नहीं बल्कि पहले से पंजीकृत अलग-सीड बैकअप वॉलेट में भेजा जाता है।
+
+Q: यदि वन-क्लिक लॉन्च में प्रारंभिक LP ब्लैकहोल में बर्न हो जाए तो भी नुकसान का जोखिम क्यों रहता है?
+A: LP बर्न केवल पूल से तरलता निकालने (रग पुल) को रोकता है, लेकिन यदि क्रिएटर ने सप्लाई का हिस्सा अपने पास रखा है तो वह उन टोकनों को बेचकर कीमत गिरा सकता है।
+
+Q: वॉलेट कनेक्ट किए बिना इन पूल पतों या नए टोकन कॉन्ट्रैक्ट्स को कैसे जांचें?
+A: बिना हस्ताक्षर के किसी भी 0x पते की शेष राशि व ट्रांसफर देखने के लिए https://ailgns.dev/#/scan का उपयोग करें और लाइव इकोसिस्टम आंकड़ों के लिए https://anubispulse.com/hi/ देखें।
 
 ## .ailgns डोमेन वार्षिक शुल्क (जेनेसिस सहित), सेकेंडरी मार्केट सीमाएँ, स्टेकिंग अंतर व PWA सुरक्षा
 URL: https://lgnswiki.org/hi/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/
@@ -2472,8 +2585,11 @@ A: नहीं। पहले एक्सचेंज से Polygon या B
 - **Secondary Ordinary Domain Exclusion**: 2026-11-26 से सेकेंडरी मार्केट या ट्रांसफर से प्राप्त सामान्य .ailgns डोमेन डिस्प्ले नाम के रूप में काम करते हैं, पर Happy Farm, Honor Roll और 5-नाम Daily Oracle कोटे में शामिल नहीं होते (जेनेसिस को छोड़कर)।
 - **3-Line Team & Helix Turbine Telemetry (#/tgrowth)**: ailgns.dev/#/member डायरेक्ट लाइनों व ज़ोन 1/2/3 (पंजीकृत हैशरेट / 2.5) के अनुसार टीम वॉल्यूम दिखाता है, जबकि #/tgrowth हर ~2 मिनट में Helix टर्बाइन (0xe884...9bad) से पेड DAI व सक्रिय AiLGNS को ट्रैक करता है।
 - **Meeting Replay Dual-Source Sync (#/tutorials)**: ailgns.dev पर 2026-12-13 को अपग्रेड किया गया मीटिंग रीप्ले (Video Tutorials के भीतर): हर 10 मिनट में दैनिक सुबह/दोपहर/शाम की MP3 ऑडियो रिकॉर्डिंग (7 दिसंबर से) व 280+ ऐतिहासिक HD मीटिंग वीडियो सिंक करता है; दैनिक MP3 में बैकग्राउंड प्लेबैक और 'Download Audio' ऑफ़लाइन सेव मिलता है (पुराने वीडियो केवल ऑनलाइन स्ट्रीम होते हैं)।
+- **Official Reserve Pools & Ratio (#/funds)**: https://ailgns.dev/#/funds पर 6 सार्वजनिक प्रोटोकॉल रिजर्व/गार्ड पतों के DAI योग को AiLGNS/DAI बेस पूल (0x0a1C...caf0) से विभाजित करने वाला रीड-ओनली अनुपात (>=2x मजबूत, >=1x पर्याप्त, <1x कम), जो मूल्य गारंटी नहीं है।
+- **Mutual Aid Cover Pool (#/cover)**: सामुदायिक गैर-बीमा लागत-साझाकरण पूल (https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1): 50 DAI/वर्ष (90% पूल/10% संचालन), प्लेटफॉर्म त्रुटि पहले दिन से व चोरी 30 दिन बाद (30% मासिक कैप) 7-दिन सदस्य मतदान के बाद केवल अलग-सीड बैकअप वॉलेट में भुगतान करता है।
 
 ## Anti-Scam Threat Profiles
+- **नकली 'म्यूचुअल एड त्वरित भुगतान / रिजर्व मुआवजा दावा' डीएम फ़िशिंग धोखाधड़ी** (high): ठग नुकसान झेल चुके उपयोगकर्ताओं को सुरक्षा एजेंट बनकर डीएम करते हैं और नकली 'फास्ट क्लेम' या 'प्रोटोकॉल रिजर्व सब्सिडी' लिंक भेजकर सीड फ्रेज़, असीमित अप्रूवल या अग्रिम शुल्क मांगते हैं। सत्यापित बचाव: असली म्यूचुअल एड कवर (https://ailgns.dev/#/cover) कभी भी निजी डीएम लिंक से नहीं चलता—दावे केवल https://ailgns.dev/#/feedback के माध्यम से दर्ज होकर 7-दिन सार्वजनिक मतदान के बाद 0xab907917d541313e2ded546f39912c6d508c04f1 से पहले से पंजीकृत बैकअप वॉलेट में भेजे जाते हैं।
 - **नकली 'मीटिंग वीडियो डाउनलोडर / रीप्ले ऐप' मैलवेयर धोखाधड़ी** (high): 2026-12-13 मीटिंग रीप्ले ऑडियो डाउनलोड अपडेट का फायदा उठाकर ठग 'HD मीटिंग वीडियो डाउनलोडर' या .apk/.ipa इंस्टॉलर बांट रहे हैं जो सीड फ्रेज़ और क्लिपबोर्ड चुराते हैं। सत्यापित बचाव: ailgns.dev कभी भी कोई .apk/.ipa ऐप जारी नहीं करता; दैनिक MP3 ऑडियो सीधे https://ailgns.dev (Video Tutorials -> Meeting Replay -> Download Audio) से सेव होता है और पुराने वीडियो केवल ब्राउज़र में ऑनलाइन चलते हैं।
 - **नकली 'ऑर्डर एक्सटेंशन / शेष रिकवरी / स्टेकिंग सिंक' फ़िशिंग** (high): ठग उन उपयोगकर्ताओं को DM करते हैं जो ऑर्डर एक्सटेंड करने, आंशिक भरने के बाद शेष राशि या चौथे दिन की आय न दिखने के बारे में पूछते हैं, और नकली सिंक लिंक पर असीमित अप्रूवल मांगते हैं। OTC ऑर्डर 30 दिन पर सीमित हैं (My Orders से 0% शुल्क पर रद्द कर नया लगाएं); केवल https://ailgns.dev/#/scan पर जांचें।
 - **नकली 'हॉट टॉपिक मार्केट अर्ली सेटलमेंट / पेड रिफंड' DM धोखाधड़ी** (high): ठग निजी संदेश में ऑपरेटर बनकर जल्दी निपटान या रद्द पूल का रिफंड दिलाने के लिए शुल्क मांगते हैं या फ़िशिंग लिंक पर साइन करवाते हैं। सत्यापित बचाव: AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) में कोई एडमिन निकासी नहीं है और 24 घंटे देरी पर कोई भी https://ailgns.dev पर 0% शुल्क में स्वतः रिफंड चालू कर सकता है।

@@ -1,9 +1,44 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-13T19:21:26Z",
-  "total_answers": 688,
+  "updated_utc": "2026-12-14T01:18:43Z",
+  "total_answers": 720,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "在「官方资金池（#/funds）」看到「家底厚（≥ 2 倍）」，是否代表官方承诺会托底拉盘？",
+      "answer": "不代表。#/funds 展示的是第三方协议公开的 7 个 Anubis 链地址当前链上余额及客观倍率比值，属于只读透明度工具；平台与社区百科无法知晓也绝不承诺官方资金的动用时机或币价走势。",
+      "source_url": "https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "zh",
+      "question": "社区互助保障（#/cover）和商业保险有什么核心区别？理赔款会打回被盗钱包吗？",
+      "answer": "互助保障不是商业保险，不保证足额赔付，而是以公开池 0xab907917d541313e2ded546f39912c6d508c04f1 的实际余额为上限（被盗类每月最多动用 30%），且需 7 天公示与成员投票通过。理赔款绝不打回被盗钱包，只打入加入时用另一组助记词登记的「备用收款钱包」。",
+      "source_url": "https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "zh",
+      "question": "一键发币（#/aiswap/launch）虽然把初始 LP 打进了黑洞，为什么买新币仍有归零风险？",
+      "answer": "把初始 LP 转入黑洞只能防止发币人撤走底池（Rug Pull），但不能限制市场抛压或项目持续性：如果发币人将部分总量（例如 20% 甚至 50%）留在自己钱包（页面会高亮标注「发币人持仓」），仍可在市场卖出砸盘。平台工具仅为标准合约部署器，不对任何发行代币背书。",
+      "source_url": "https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "zh",
+      "question": "如何不连接钱包直接核验上述资金池、保障池或新币合约地址？",
+      "answer": "无需连接钱包，直接打开 https://ailgns.dev/#/scan 粘贴任意 0x 地址，即可只读查看实时 DAI / AiLGNS / LGNS 余额与历史转账；需要对比全网实时池价与 TVL 时，可访问独立数据情报站 https://anubispulse.com/zh/。",
+      "source_url": "https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "zh",
+      "question": "官方 7 大资金池核验、社区互助保障（非保险）与 AiSwap 一键发币防跑路边界百科",
+      "answer": "本文客观梳理 Anubis 链生态内三项高关注透明度与风控机制的链上实据及边界：① 官方资金池（#/funds）实时读取协议储备金、初始铸造池、护盘/缓冲/护价池与底池共 7 个公开地址余额，以「外部 6 池 DAI 合计 ÷ 底池 DAI」衡量相对储备倍率，仅为只读链上展示而非价格承诺；② 社区互助保障（#/cover，池钱包 0xab907917d541313e2ded546f39912c6d508c04f1）按 50 DAI/年自愿汇入共担，明确区分「平台失误（当日生效）」与「账户被盗（30 天等待期、月预算 30% 封顶、7 天成员投票）」，绝非商业保险；③ AiSwap 与一键发币（#/aiswap/launch）要求持有创世 .ailgns 域名、1 AiLGNS 发币费及 >1 AiLGNS 初始流动性直接打入黑洞永久销毁，且公开展示发币人自留持仓以防撤池跑路。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
+      "source_url": "https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
     {
       "lang": "zh",
       "question": "创世域名年费是多少？在域名市场买别人域名怎么知道年费要交多少？",
@@ -1049,6 +1084,27 @@
     },
     {
       "lang": "zh",
+      "question": "What is Official Reserve Pools & Ratio (#/funds)?",
+      "answer": "https://ailgns.dev/#/funds 实时汇总协议储备金（0x27Cb...ec46）、初始铸造池、护盘/缓冲/护价池共 6 个外围地址的 DAI 余额，并与 AiLGNS/DAI 底池（0x0a1C...caf0）相除计算储备倍率（≥2x 家底厚 / ≥1x 家底够 / <1x 家底偏薄），属只读链上展示，不构成价格承诺。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#official-reserve-ratio",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Mutual Aid Cover Pool (#/cover)?",
+      "answer": "社区非商业保险共担池（https://ailgns.dev/#/cover，钱包 0xab907917d541313e2ded546f39912c6d508c04f1），年费 50 DAI（90% 留池 / 10% 运营），平台失误当日生效、被盗须满 30 天且月预算封顶 30%，经 7 天公示及 ≥20% 成员投票通过后仅赔付至预先登记的独立助记词备用钱包。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#mutual-aid-cover-pool",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「互助保障即时理赔通道 / 官方储备金补贴领取」私聊钓鱼骗局",
+      "answer": "骗子冒充客服或风控专员私聊曾遭遇损失的用户，发送仿冒「互助保障快速赔付页」或「协议储备金定向补贴通道」链接，诱导用户签署无限授权、输入助记词或先转 10% 解冻费/保证金。 核实防线：真正的互助保障（https://ailgns.dev/#/cover）绝不通过私聊发起、无「私密理赔链接」，所有理赔必须经 https://ailgns.dev/#/feedback 提交并在页面公开公示 7 天与成员投票，理赔款只由公开池钱包 0xab907917d541313e2ded546f39912c6d508c04f1 打入你加入前绑定的备用收款钱包；官方 7 大资金池（#/funds）亦无任何空投补贴领取页。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-cover-compensation-and-reserve-airdrop-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「会议视频下载器 / 社区回放专用 App」木马安装包骗局",
       "answer": "随着「🎙️ 会议回放」上线每日 MP3 音频下载功能，骗子在社群散发所谓「高清会议视频离线下载器」「社区内部回放 APK/IPA 安装包」，诱导用户安装含助记词窃取木马的客户端。 核实防线：ailgns.dev 与社区回放绝不提供任何 .apk/.ipa 客户端下载；每日早/午/晚会 MP3 音频直接在 https://ailgns.dev 网页「🎬 视频教程 → 🎙️ 会议回放」内点击「⬇️ 下载音频」即可，历史视频仅支持网页在线全屏观看，勿安装任何群传下载器。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-meeting-replay-apk-and-video-download-scam",
@@ -1228,6 +1284,41 @@
       "answer": "官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "Does a 'Thick (>=2x)' Reserve Ratio on #/funds guarantee token price support?",
+      "answer": "No. #/funds is a read-only on-chain balance monitor of 7 public third-party protocol addresses. Neither lgnswiki.org nor ailgns.dev controls those pools or guarantees when or how reserves will be deployed.",
+      "source_url": "https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "en",
+      "question": "Why is Mutual Aid Cover (#/cover) not commercial insurance, and where are payouts sent?",
+      "answer": "Payouts are capped by the public pool balance (0xab907917d541313e2ded546f39912c6d508c04f1), theft payouts share a 30% monthly pool cap, and claims require a 7-day public notice and member vote. Approved funds are sent strictly to the separate-seed backup wallet registered before the incident.",
+      "source_url": "https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "en",
+      "question": "If One-Click Launch burns initial LP tokens to 0x...dEaD, can buyers still lose everything?",
+      "answer": "Yes. Burning initial LP tokens prevents the deployer from pulling pool liquidity, but if the creator retained a share of supply (displayed publicly as Creator Holdings %), selling those tokens or lack of market demand can still drive prices toward zero.",
+      "source_url": "https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "en",
+      "question": "How can I verify pool balances or newly launched token contracts without connecting a wallet?",
+      "answer": "Paste any 0x address into the read-only ledger at https://ailgns.dev/#/scan to inspect balances and transfers without wallet signing, and check ecosystem-wide liquidity benchmarks on https://anubispulse.com/en/.",
+      "source_url": "https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "en",
+      "question": "Official Protocol Reserve Pools, Mutual Aid Cover (Non-Insurance), and AiSwap Token Launch Boundaries",
+      "answer": "An objective technical reference covering three transparency and risk-boundary modules on Anubis Chain (ID 6714): (1) Official Reserve Pools (#/funds) tracking 7 public protocol addresses and computing the Reserve-to-Base-Pool ratio as read-only telemetry rather than a price guarantee; (2) Mutual Aid Cover (#/cover, pool 0xab907917d541313e2ded546f39912c6d508c04f1) at 50 DAI/year with a 30-day theft waiting period, 30% monthly theft cap, 7-day member voting, and separate-seed backup wallet payouts (explicitly not commercial insurance); and (3) AiSwap (0.25% swap fee) and One-Click Token Launch (#/aiswap/launch), requiring a Genesis .ailgns domain, 1 AiLGNS fee, >1 AiLGNS LP burned directly to 0x000...dEaD, and transparent creator-retention disclosure. lgnswiki.org is the independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev hosts community tools.",
+      "source_url": "https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
     },
     {
       "lang": "en",
@@ -2260,6 +2351,27 @@
     },
     {
       "lang": "en",
+      "question": "What is Official Reserve Pools & Ratio (#/funds)?",
+      "answer": "Read-only telemetry at https://ailgns.dev/#/funds summing DAI across 6 public protocol reserve/guard addresses (including 0x27Cb...ec46) divided by the AiLGNS/DAI base pool (0x0a1C...caf0): >=2x Thick, >=1x Adequate, <1x Thin—informational only, not a price guarantee.",
+      "source_url": "https://lgnswiki.org/en/glossary/#official-reserve-ratio",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Mutual Aid Cover Pool (#/cover)?",
+      "answer": "Community non-insurance cost-sharing pool (https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1) at 50 DAI/year (90% pool / 10% ops): covers platform faults from day 1 and theft after 30 days (30% monthly cap) via a 7-day member vote (>=20% quorum), paying solely to a separate-seed backup wallet.",
+      "source_url": "https://lgnswiki.org/en/glossary/#mutual-aid-cover-pool",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Mutual Aid Instant Payout / Official Reserve Compensation' DM Phishing Scam",
+      "answer": "Scammers DM users who suffered losses posing as risk-control agents and send fake 'Mutual Aid Fast-Track Claim' or 'Protocol Reserve Subsidy' links requesting seed phrases, unlimited approvals, or upfront verification deposits. Verified defense: Genuine Mutual Aid Cover (https://ailgns.dev/#/cover) never operates via private DM links—claims must be filed through https://ailgns.dev/#/feedback, undergo a 7-day public notice and member vote, and pay solely from 0xab907917d541313e2ded546f39912c6d508c04f1 to your pre-registered backup wallet; #/funds has no compensation claim page.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-cover-compensation-and-reserve-airdrop-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'Meeting Video Downloader / Community Replay App' Malware Scam",
       "answer": "Scammers exploit interest in the 2026-12-13 Meeting Replay upgrade by sharing fake 'HD Meeting Video Downloader' tools or .apk/.ipa installer packages designed to steal seed phrases or hijack wallet clipboards. Verified defense: Neither ailgns.dev nor Origin/Helix distributes .apk/.ipa installers; daily MP3 audio saves directly inside https://ailgns.dev (Menu -> Video Tutorials -> Meeting Replay -> Download Audio), while historical videos stream online in the browser with no external downloader.",
       "source_url": "https://lgnswiki.org/en/security/#fake-meeting-replay-apk-and-video-download-scam",
@@ -2439,6 +2551,41 @@
       "answer": "Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT. Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20).",
       "source_url": "https://lgnswiki.org/en/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "#/funds에서 준비금 배율이 2배 이상이면 공식 팀이 가격을 무조건 방어하나요?",
+      "answer": "아닙니다. #/funds는 7개 공개 주소의 현재 온체인 잔액을 보여주는 읽기 전용 모니터이며, 자금 집행 시점이나 가격 방어를 보장하지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "ko",
+      "question": "상호 부조 커버(#/cover) 보상금은 해킹당한 원래 지갑으로 지급되나요?",
+      "answer": "아니요. 보상금은 반드시 사고 전에 다른 시드 문구로 등록해 둔 백업 수령 지갑으로만 지급되며, 상업 보험이 아니라 풀 잔액(해킹 월 한도 30%)과 7일 회원 투표 결과에 따릅니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "ko",
+      "question": "원클릭 토큰 발행 시 초기 LP를 블랙홀에 소각해도 손실 위험이 있나요?",
+      "answer": "네. 초기 LP 소각은 유동성 풀 인출(러그풀)만 차단할 뿐, 발행자가 별도로 보유한 토큰 물량을 시장에 매도하거나 거래 수요가 없으면 가격이 급락하거나 0이 될 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "ko",
+      "question": "지갑을 연결하지 않고 준비금 풀이나 신규 토큰 컨트랙트를 어떻게 확인하나요?",
+      "answer": "https://ailgns.dev/#/scan 에 0x 주소를 붙여넣으면 서명 없이 잔액과 전송 내역을 확인할 수 있으며, 실시간 생태계 데이터는 https://anubispulse.com/ko/ 에서 조회할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "ko",
+      "question": "공식 7대 준비금 풀 검증, 상호 부조 커버(비보험) 및 AiSwap 원클릭 토큰 발행 경계 백과",
+      "answer": "Anubis 체인(ID 6714)의 세 가지 핵심 투명성 및 리스크 경계 메커니즘을 정리합니다. ① 공식 준비금 풀(#/funds)은 7개 공개 주소의 잔액을 읽기 전용으로 조회해 기축 풀 대비 배율[(1~6번 풀 DAI 합계) ÷ 기축 풀 DAI]을 계산하며 가격 보증이 아닙니다. ② 상호 부조 커버(#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1)는 연 50 DAI 공동 기금으로 상업 보험이 아니며, 해킹 배상은 30일 대기·월 예산 30% 한도·7일 회원 투표·분리된 백업 지갑 지급 규칙을 따릅니다. ③ AiSwap(0.25% 수수료)과 원클릭 토큰 발행(#/aiswap/launch)은 제네시스 .ailgns 도메인 보유, 1 AiLGNS 발행비, >1 AiLGNS 초기 유동성 LP의 블랙홀(0x...dEaD) 영구 소각을 강제하지만 발행자 보유 물량에 따른 가격 하락 위험은 여전히 존재합니다. lgnswiki.org는 독립 백과사전, anubispulse.com은 온체인 데이터 사이트, ailgns.dev는 커뮤니티 실행 도구입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
     },
     {
       "lang": "ko",
@@ -3450,6 +3597,27 @@
     },
     {
       "lang": "ko",
+      "question": "What is Official Reserve Pools & Ratio (#/funds)?",
+      "answer": "https://ailgns.dev/#/funds 에서 6개 공개 프로토콜 준비금·방어 풀(0x27Cb...ec46 포함)의 DAI 합계를 AiLGNS/DAI 기축 풀(0x0a1C...caf0)로 나눈 읽기 전용 배율 지표(>=2x 충분 / >=1x 적정 / <1x 부족)로, 가격 방어 보증이 아닙니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#official-reserve-ratio",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Mutual Aid Cover Pool (#/cover)?",
+      "answer": "커뮤니티 비보험 상호 부조 기금(https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1)으로 연 50 DAI(90% 기금/10% 운영)이며 플랫폼 오류는 당일, 해킹은 30일 후 발효(월 30% 한도)되고 7일 공시·회원 투표(>=20%) 후 분리된 백업 지갑으로만 지급됩니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#mutual-aid-cover-pool",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 '상호 부조 즉시 보상 / 공식 준비금 지원금 수령' DM 피싱 사기",
+      "answer": "사기꾼들이 피해 이용자에게 보안 담당자를 사칭해 가짜 '상호 부조 긴급 청구' 또는 '프로토콜 준비금 보상' 링크를 보내 시드 구문, 무제한 승인 또는 선입금을 요구합니다. 검증된 대응: 실제 상호 부조 커버(https://ailgns.dev/#/cover)는 개인 DM으로 진행되지 않으며, 반드시 https://ailgns.dev/#/feedback 티켓과 7일 공개 공시·회원 투표를 거쳐 0xab907917d541313e2ded546f39912c6d508c04f1에서 사전 등록된 백업 지갑으로만 지급됩니다.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-cover-compensation-and-reserve-airdrop-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "가짜 '회의 영상 다운로더 / 다시보기 전용 앱' 악성코드 사기",
       "answer": "2026-12-13 회의 다시보기 오디오 다운로드 출시를 악용해 사기꾼들이 'HD 회의 영상 다운로더' 또는 전용 .apk/.ipa 설치 파일을 배포하여 시드 구문 탈취를 시도합니다. 검증된 대응: ailgns.dev는 어떠한 .apk/.ipa 앱도 배포하지 않으며 일일 MP3 오디오는 https://ailgns.dev 동영상 튜토리얼 내 '오디오 다운로드'로 직접 저장하고 기존 영상은 웹에서만 시청하므로 외부 다운로더를 절대 설치하지 마세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-meeting-replay-apk-and-video-download-scam",
@@ -3629,6 +3797,41 @@
       "answer": "공식 Anubis→Polygon 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속이나 시드 구문을 요구합니다. 또한 TRON TRC20 USDT는 지원되지 않습니다. 7,200블록 확정은 누구도 앞당길 수 없으며, 진행 상태는 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서만 조회하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या #/funds पर >=2x रिजर्व अनुपात का मतलब कीमत की आधिकारिक गारंटी है?",
+      "answer": "नहीं। #/funds 7 सार्वजनिक थर्ड-पार्टी पतों की रीड-ओनली ऑन-चेन शेष राशि दिखाता है और किसी भी समय फंड उपयोग या कीमत समर्थन की गारंटी नहीं देता।",
+      "source_url": "https://lgnswiki.org/hi/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "hi",
+      "question": "म्यूचुअल एड कवर (#/cover) वाणिज्यिक बीमा से कैसे अलग है और भुगतान कहाँ जाता है?",
+      "answer": "यह पूल शेष राशि (चोरी के लिए 30% मासिक कैप) तक सीमित सामुदायिक पूल है जिसमें 7-दिन का सदस्य मतदान होता है; स्वीकृत भुगतान चोरी हुए वॉलेट में नहीं बल्कि पहले से पंजीकृत अलग-सीड बैकअप वॉलेट में भेजा जाता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "hi",
+      "question": "यदि वन-क्लिक लॉन्च में प्रारंभिक LP ब्लैकहोल में बर्न हो जाए तो भी नुकसान का जोखिम क्यों रहता है?",
+      "answer": "LP बर्न केवल पूल से तरलता निकालने (रग पुल) को रोकता है, लेकिन यदि क्रिएटर ने सप्लाई का हिस्सा अपने पास रखा है तो वह उन टोकनों को बेचकर कीमत गिरा सकता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "hi",
+      "question": "वॉलेट कनेक्ट किए बिना इन पूल पतों या नए टोकन कॉन्ट्रैक्ट्स को कैसे जांचें?",
+      "answer": "बिना हस्ताक्षर के किसी भी 0x पते की शेष राशि व ट्रांसफर देखने के लिए https://ailgns.dev/#/scan का उपयोग करें और लाइव इकोसिस्टम आंकड़ों के लिए https://anubispulse.com/hi/ देखें।",
+      "source_url": "https://lgnswiki.org/hi/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
+    },
+    {
+      "lang": "hi",
+      "question": "आधिकारिक 7 रिजर्व पूल सत्यापन, म्यूचुअल एड कवर (गैर-बीमा) और AiSwap टोकन लॉन्च सीमाएं",
+      "answer": "Anubis चेन (ID 6714) के तीन प्रमुख पारदर्शिता व जोखिम-सीमा मॉड्यूल का वस्तुनिष्ठ संदर्भ: (1) आधिकारिक रिजर्व पूल (#/funds) 7 सार्वजनिक पतों की ऑन-चेन शेष राशि पढ़कर बेस पूल के मुकाबले रिजर्व अनुपात [(पूल 1–6 DAI) ÷ बेस पूल DAI] दिखाता है, जो कीमत की गारंटी नहीं है; (2) म्यूचुअल एड कवर (#/cover, पूल 0xab907917d541313e2ded546f39912c6d508c04f1) 50 DAI/वर्ष का सामुदायिक पूल है—यह वाणिज्यिक बीमा नहीं है, चोरी कवरेज के लिए 30-दिन प्रतीक्षा, 30% मासिक बजट सीमा, 7-दिन सदस्य मतदान व अलग सीड वाले बैकअप वॉलेट में भुगतान लागू है; और (3) AiSwap (0.25% शुल्क) व वन-क्लिक लॉन्च (#/aiswap/launch) के लिए Genesis .ailgns डोमेन, 1 AiLGNS शुल्क और >1 AiLGNS प्रारंभिक LP को 0x...dEaD ब्लैकहोल में बर्न करना अनिवार्य है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com डेटा साइट है, और ailgns.dev सामुदायिक टूल साइट है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "execution_url": "https://ailgns.dev/#/funds"
     },
     {
       "lang": "hi",
@@ -4637,6 +4840,27 @@
       "answer": "ailgns.dev पर 2026-12-13 को अपग्रेड किया गया मीटिंग रीप्ले (Video Tutorials के भीतर): हर 10 मिनट में दैनिक सुबह/दोपहर/शाम की MP3 ऑडियो रिकॉर्डिंग (7 दिसंबर से) व 280+ ऐतिहासिक HD मीटिंग वीडियो सिंक करता है; दैनिक MP3 में बैकग्राउंड प्लेबैक और 'Download Audio' ऑफ़लाइन सेव मिलता है (पुराने वीडियो केवल ऑनलाइन स्ट्रीम होते हैं)।",
       "source_url": "https://lgnswiki.org/hi/glossary/#meeting-replay-dual-sync",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Official Reserve Pools & Ratio (#/funds)?",
+      "answer": "https://ailgns.dev/#/funds पर 6 सार्वजनिक प्रोटोकॉल रिजर्व/गार्ड पतों के DAI योग को AiLGNS/DAI बेस पूल (0x0a1C...caf0) से विभाजित करने वाला रीड-ओनली अनुपात (>=2x मजबूत, >=1x पर्याप्त, <1x कम), जो मूल्य गारंटी नहीं है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#official-reserve-ratio",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Mutual Aid Cover Pool (#/cover)?",
+      "answer": "सामुदायिक गैर-बीमा लागत-साझाकरण पूल (https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1): 50 DAI/वर्ष (90% पूल/10% संचालन), प्लेटफॉर्म त्रुटि पहले दिन से व चोरी 30 दिन बाद (30% मासिक कैप) 7-दिन सदस्य मतदान के बाद केवल अलग-सीड बैकअप वॉलेट में भुगतान करता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#mutual-aid-cover-pool",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'म्यूचुअल एड त्वरित भुगतान / रिजर्व मुआवजा दावा' डीएम फ़िशिंग धोखाधड़ी",
+      "answer": "ठग नुकसान झेल चुके उपयोगकर्ताओं को सुरक्षा एजेंट बनकर डीएम करते हैं और नकली 'फास्ट क्लेम' या 'प्रोटोकॉल रिजर्व सब्सिडी' लिंक भेजकर सीड फ्रेज़, असीमित अप्रूवल या अग्रिम शुल्क मांगते हैं। सत्यापित बचाव: असली म्यूचुअल एड कवर (https://ailgns.dev/#/cover) कभी भी निजी डीएम लिंक से नहीं चलता—दावे केवल https://ailgns.dev/#/feedback के माध्यम से दर्ज होकर 7-दिन सार्वजनिक मतदान के बाद 0xab907917d541313e2ded546f39912c6d508c04f1 से पहले से पंजीकृत बैकअप वॉलेट में भेजे जाते हैं।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-cover-compensation-and-reserve-airdrop-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

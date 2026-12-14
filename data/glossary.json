@@ -400,6 +400,22 @@
       "en": "Upgraded on 2026-12-13 under Menu -> Video Tutorials -> Meeting Replay on ailgns.dev: syncs every 10 minutes with daily community morning/noon/evening MP3 audio recordings (from Dec 7 onward) plus 280+ historical HD meeting videos, supporting inline background MP3 playback and offline 'Download Audio' saves (historical videos stream online only).",
       "ko": "2026-12-13 업그레이드된 ailgns.dev '회의 다시보기'(동영상 튜토리얼 내): 10분마다 일일 아침·점심·저녁 MP3 녹음(12월 7일부터)과 280편 이상의 기존 HD 회의 영상을 자동 동기화하며, 일일 MP3는 백그라운드 재생 및 오프라인 '오디오 다운로드'를 지원합니다(기존 영상은 온라인 스트리밍 전용).",
       "hi": "ailgns.dev पर 2026-12-13 को अपग्रेड किया गया मीटिंग रीप्ले (Video Tutorials के भीतर): हर 10 मिनट में दैनिक सुबह/दोपहर/शाम की MP3 ऑडियो रिकॉर्डिंग (7 दिसंबर से) व 280+ ऐतिहासिक HD मीटिंग वीडियो सिंक करता है; दैनिक MP3 में बैकग्राउंड प्लेबैक और 'Download Audio' ऑफ़लाइन सेव मिलता है (पुराने वीडियो केवल ऑनलाइन स्ट्रीम होते हैं)।"
+    },
+    {
+      "id": "official-reserve-ratio",
+      "term": "Official Reserve Pools & Ratio (#/funds)",
+      "zh": "https://ailgns.dev/#/funds 实时汇总协议储备金（0x27Cb...ec46）、初始铸造池、护盘/缓冲/护价池共 6 个外围地址的 DAI 余额，并与 AiLGNS/DAI 底池（0x0a1C...caf0）相除计算储备倍率（≥2x 家底厚 / ≥1x 家底够 / <1x 家底偏薄），属只读链上展示，不构成价格承诺。",
+      "en": "Read-only telemetry at https://ailgns.dev/#/funds summing DAI across 6 public protocol reserve/guard addresses (including 0x27Cb...ec46) divided by the AiLGNS/DAI base pool (0x0a1C...caf0): >=2x Thick, >=1x Adequate, <1x Thin—informational only, not a price guarantee.",
+      "ko": "https://ailgns.dev/#/funds 에서 6개 공개 프로토콜 준비금·방어 풀(0x27Cb...ec46 포함)의 DAI 합계를 AiLGNS/DAI 기축 풀(0x0a1C...caf0)로 나눈 읽기 전용 배율 지표(>=2x 충분 / >=1x 적정 / <1x 부족)로, 가격 방어 보증이 아닙니다.",
+      "hi": "https://ailgns.dev/#/funds पर 6 सार्वजनिक प्रोटोकॉल रिजर्व/गार्ड पतों के DAI योग को AiLGNS/DAI बेस पूल (0x0a1C...caf0) से विभाजित करने वाला रीड-ओनली अनुपात (>=2x मजबूत, >=1x पर्याप्त, <1x कम), जो मूल्य गारंटी नहीं है।"
+    },
+    {
+      "id": "mutual-aid-cover-pool",
+      "term": "Mutual Aid Cover Pool (#/cover)",
+      "zh": "社区非商业保险共担池（https://ailgns.dev/#/cover，钱包 0xab907917d541313e2ded546f39912c6d508c04f1），年费 50 DAI（90% 留池 / 10% 运营），平台失误当日生效、被盗须满 30 天且月预算封顶 30%，经 7 天公示及 ≥20% 成员投票通过后仅赔付至预先登记的独立助记词备用钱包。",
+      "en": "Community non-insurance cost-sharing pool (https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1) at 50 DAI/year (90% pool / 10% ops): covers platform faults from day 1 and theft after 30 days (30% monthly cap) via a 7-day member vote (>=20% quorum), paying solely to a separate-seed backup wallet.",
+      "ko": "커뮤니티 비보험 상호 부조 기금(https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1)으로 연 50 DAI(90% 기금/10% 운영)이며 플랫폼 오류는 당일, 해킹은 30일 후 발효(월 30% 한도)되고 7일 공시·회원 투표(>=20%) 후 분리된 백업 지갑으로만 지급됩니다.",
+      "hi": "सामुदायिक गैर-बीमा लागत-साझाकरण पूल (https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1): 50 DAI/वर्ष (90% पूल/10% संचालन), प्लेटफॉर्म त्रुटि पहले दिन से व चोरी 30 दिन बाद (30% मासिक कैप) 7-दिन सदस्य मतदान के बाद केवल अलग-सीड बैकअप वॉलेट में भुगतान करता है।"
     }
   ]
 }

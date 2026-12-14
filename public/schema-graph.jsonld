@@ -376,6 +376,20 @@
           "name": "Meeting Replay Dual-Source Sync (#/tutorials)",
           "description": "Upgraded on 2026-12-13 under Menu -> Video Tutorials -> Meeting Replay on ailgns.dev: syncs every 10 minutes with daily community morning/noon/evening MP3 audio recordings (from Dec 7 onward) plus 280+ historical HD meeting videos, supporting inline background MP3 playback and offline 'Download Audio' saves (historical videos stream online only).",
           "url": "https://lgnswiki.org/en/glossary/#meeting-replay-dual-sync"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "official-reserve-ratio",
+          "name": "Official Reserve Pools & Ratio (#/funds)",
+          "description": "Read-only telemetry at https://ailgns.dev/#/funds summing DAI across 6 public protocol reserve/guard addresses (including 0x27Cb...ec46) divided by the AiLGNS/DAI base pool (0x0a1C...caf0): >=2x Thick, >=1x Adequate, <1x Thin—informational only, not a price guarantee.",
+          "url": "https://lgnswiki.org/en/glossary/#official-reserve-ratio"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "mutual-aid-cover-pool",
+          "name": "Mutual Aid Cover Pool (#/cover)",
+          "description": "Community non-insurance cost-sharing pool (https://ailgns.dev/#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1) at 50 DAI/year (90% pool / 10% ops): covers platform faults from day 1 and theft after 30 days (30% monthly cap) via a 7-day member vote (>=20% quorum), paying solely to a separate-seed backup wallet.",
+          "url": "https://lgnswiki.org/en/glossary/#mutual-aid-cover-pool"
         }
       ]
     }

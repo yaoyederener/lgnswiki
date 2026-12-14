@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-13T19:21:26Z",
+  "updated_utc": "2026-12-14T01:18:43Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,28 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 92,
-  "total_glossary_terms": 50,
-  "total_security_threats": 26,
+  "total_articles": 96,
+  "total_glossary_terms": 52,
+  "total_security_threats": 27,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "official-reserve-pools-mutual-aid-cover-and-aiswap-launch",
+      "section": "security",
+      "updated": "2026-12-14",
+      "title": "官方 7 大资金池核验、社区互助保障（非保险）与 AiSwap 一键发币防跑路边界百科",
+      "summary": "本文客观梳理 Anubis 链生态内三项高关注透明度与风控机制的链上实据及边界：① 官方资金池（#/funds）实时读取协议储备金、初始铸造池、护盘/缓冲/护价池与底池共 7 个公开地址余额，以「外部 6 池 DAI 合计 ÷ 底池 DAI」衡量相对储备倍率，仅为只读链上展示而非价格承诺；② 社区互助保障（#/cover，池钱包 0xab907917d541313e2ded546f39912c6d508c04f1）按 50 DAI/年自愿汇入共担，明确区分「平台失误（当日生效）」与「账户被盗（30 天等待期、月预算 30% 封顶、7 天成员投票）」，绝非商业保险；③ AiSwap 与一键发币（#/aiswap/launch）要求持有创世 .ailgns 域名、1 AiLGNS 发币费及 >1 AiLGNS 初始流动性直接打入黑洞永久销毁，且公开展示发币人自留持仓以防撤池跑路。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
+      "url": "https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "action_url": "https://ailgns.dev/#/funds",
+      "keywords": [
+        "官方资金池 7个地址 家底厚 互助保障 50 DAI 非保险 备用收款钱包",
+        "一键发币 AiSwap 0.25% 黑洞销毁LP 创世域名发币门槛",
+        "Anubis official reserve pools ratio mutual aid cover vs insurance",
+        "AiSwap 0.25% fee one-click token launch blackhole LP burn anti-rug",
+        "아누비스 공식 준비금 풀 상호 부조 커버 AiSwap 원클릭 토큰 발행",
+        "Anubis आधिकारिक रिजर्व पूल म्यूचुअल एड कवर AiSwap टोकन लॉन्च"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety",
@@ -42,7 +60,7 @@
       "lang": "zh",
       "slug": "hot-topic-markets-domain-batch-sweep-and-autoask-ai",
       "section": "trading",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "title": "热点盘口（三币轻预测）、域名单笔批量扫单与 AutoAsk 前沿生图百科",
       "summary": "2026-12-13 起，ailgns.dev 新增两项无管理员非托管链上合约并升级独立工具生态，并在最新校准中将「热点盘口（#/topics）」全面聚焦 AiLGNS 与 LGNS 社区原生专场：① 「热点盘口（#/topics）」部署 AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314），下架非生态 BTC/ETH 盘口，按近 7 日链上 K 线趋势与波动每日校准 AiLGNS（DAI 1–2,000 / AiLGNS 0.001–5）与 LGNS（5–50,000）三币单币 Pari-Mutuel 二元预测，同币下注结算、5% 抽水硬封顶不超过输家池，单边或超时 24 小时免许可 0 费全额退本金；② 域名市场「一键扫单」升级 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E），单笔交易原子扫入 2–20 个域名并精准跳过已售/下架单；③ 独立聚合 AI「AutoAsk（https://autoask.dev）」精简升级至 7 款前沿旗舰模型并接入 Google Nano Banana 3 高清生图（持 .ailgns 主域名每日享 5 次免费旗舰体验含 1 张生图），「爆款游戏厅（/play/）」下架重复换皮并聚焦保留 19 款高分精品。lgnswiki.org 为独立百科站，anubispulse.com 为独立链上数据站。",
       "url": "https://lgnswiki.org/zh/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/",
@@ -482,6 +500,24 @@
     },
     {
       "lang": "en",
+      "slug": "official-reserve-pools-mutual-aid-cover-and-aiswap-launch",
+      "section": "security",
+      "updated": "2026-12-14",
+      "title": "Official Protocol Reserve Pools, Mutual Aid Cover (Non-Insurance), and AiSwap Token Launch Boundaries",
+      "summary": "An objective technical reference covering three transparency and risk-boundary modules on Anubis Chain (ID 6714): (1) Official Reserve Pools (#/funds) tracking 7 public protocol addresses and computing the Reserve-to-Base-Pool ratio as read-only telemetry rather than a price guarantee; (2) Mutual Aid Cover (#/cover, pool 0xab907917d541313e2ded546f39912c6d508c04f1) at 50 DAI/year with a 30-day theft waiting period, 30% monthly theft cap, 7-day member voting, and separate-seed backup wallet payouts (explicitly not commercial insurance); and (3) AiSwap (0.25% swap fee) and One-Click Token Launch (#/aiswap/launch), requiring a Genesis .ailgns domain, 1 AiLGNS fee, >1 AiLGNS LP burned directly to 0x000...dEaD, and transparent creator-retention disclosure. lgnswiki.org is the independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev hosts community tools.",
+      "url": "https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "action_url": "https://ailgns.dev/#/funds",
+      "keywords": [
+        "官方资金池 7个地址 家底厚 互助保障 50 DAI 非保险 备用收款钱包",
+        "一键发币 AiSwap 0.25% 黑洞销毁LP 创世域名发币门槛",
+        "Anubis official reserve pools ratio mutual aid cover vs insurance",
+        "AiSwap 0.25% fee one-click token launch blackhole LP burn anti-rug",
+        "아누비스 공식 준비금 풀 상호 부조 커버 AiSwap 원클릭 토큰 발행",
+        "Anubis आधिकारिक रिजर्व पूल म्यूचुअल एड कवर AiSwap टोकन लॉन्च"
+      ]
+    },
+    {
+      "lang": "en",
       "slug": "ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety",
       "section": "basics",
       "updated": "2026-12-13",
@@ -504,7 +540,7 @@
       "lang": "en",
       "slug": "hot-topic-markets-domain-batch-sweep-and-autoask-ai",
       "section": "trading",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "title": "Hot Topic Markets (#/topics), 1-Tx Batch Domain Sweep & AutoAsk Frontier AI Guide",
       "summary": "Launched on 2026-12-13 and refined for native ecosystem focus, ailgns.dev introduced two ownerless non-custodial contracts and upgraded its companion tools: (1) Hot Topic Markets (#/topics) runs on AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) on Anubis Chain (6714), delisting non-ecosystem BTC/ETH pools to focus exclusively on trailing 7-day K-line calibrated AiLGNS (DAI 1–2,000 / AiLGNS 0.001–5) and LGNS (5–50,000) single-token Pari-Mutuel binary pools with a 5% fee hard-capped at the losing pool and permissionless 0%-fee full refunds if one-sided or 24h overdue; (2) Domain Market batch sweep upgraded to AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E), buying 2–20 domains in one exact-deduct transaction; (3) AutoAsk (https://autoask.dev) consolidated to 7 frontier models plus Google Nano Banana 3 image generation (5 free daily tries incl. 1 HD image for .ailgns primary names), while /play/ curated down to 19 games. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is the independent tools hub.",
       "url": "https://lgnswiki.org/en/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/",
@@ -944,6 +980,24 @@
     },
     {
       "lang": "ko",
+      "slug": "official-reserve-pools-mutual-aid-cover-and-aiswap-launch",
+      "section": "security",
+      "updated": "2026-12-14",
+      "title": "공식 7대 준비금 풀 검증, 상호 부조 커버(비보험) 및 AiSwap 원클릭 토큰 발행 경계 백과",
+      "summary": "Anubis 체인(ID 6714)의 세 가지 핵심 투명성 및 리스크 경계 메커니즘을 정리합니다. ① 공식 준비금 풀(#/funds)은 7개 공개 주소의 잔액을 읽기 전용으로 조회해 기축 풀 대비 배율[(1~6번 풀 DAI 합계) ÷ 기축 풀 DAI]을 계산하며 가격 보증이 아닙니다. ② 상호 부조 커버(#/cover, 0xab907917d541313e2ded546f39912c6d508c04f1)는 연 50 DAI 공동 기금으로 상업 보험이 아니며, 해킹 배상은 30일 대기·월 예산 30% 한도·7일 회원 투표·분리된 백업 지갑 지급 규칙을 따릅니다. ③ AiSwap(0.25% 수수료)과 원클릭 토큰 발행(#/aiswap/launch)은 제네시스 .ailgns 도메인 보유, 1 AiLGNS 발행비, >1 AiLGNS 초기 유동성 LP의 블랙홀(0x...dEaD) 영구 소각을 강제하지만 발행자 보유 물량에 따른 가격 하락 위험은 여전히 존재합니다. lgnswiki.org는 독립 백과사전, anubispulse.com은 온체인 데이터 사이트, ailgns.dev는 커뮤니티 실행 도구입니다.",
+      "url": "https://lgnswiki.org/ko/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "action_url": "https://ailgns.dev/#/funds",
+      "keywords": [
+        "官方资金池 7个地址 家底厚 互助保障 50 DAI 非保险 备用收款钱包",
+        "一键发币 AiSwap 0.25% 黑洞销毁LP 创世域名发币门槛",
+        "Anubis official reserve pools ratio mutual aid cover vs insurance",
+        "AiSwap 0.25% fee one-click token launch blackhole LP burn anti-rug",
+        "아누비스 공식 준비금 풀 상호 부조 커버 AiSwap 원클릭 토큰 발행",
+        "Anubis आधिकारिक रिजर्व पूल म्यूचुअल एड कवर AiSwap टोकन लॉन्च"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety",
       "section": "basics",
       "updated": "2026-12-13",
@@ -966,7 +1020,7 @@
       "lang": "ko",
       "slug": "hot-topic-markets-domain-batch-sweep-and-autoask-ai",
       "section": "trading",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "title": "핫 토픽 마켓(#/topics), 단일 트랜잭션 도메인 스윕 및 AutoAsk 프런티어 AI 백과",
       "summary": "2026-12-13 기준 ailgns.dev는 무관리자 비수탁 컨트랙트 2종을 배포하고 최신 개편을 통해 핫 토픽 마켓(#/topics)을 AiLGNS·LGNS 생태계 전용으로 집중했습니다: ① 핫 토픽 마켓(#/topics)은 Anubis 체인(6714)의 AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314) 위에서 외부 BTC·ETH 마켓을 내리고 최근 7일 온체인 K선 추세·변동성으로 일일 목표가를 보정한 AiLGNS(DAI 1–2,000·AiLGNS 0.001–5) 및 LGNS(5–50,000) 3코인 단일 정산 이진 예측 풀을 운영하며, 5% 수수료는 패자 풀을 초과할 수 없고 단면 풀·24시간 지연 시 수수료 0%로 100% 원금 환불이 열립니다; ② 도메인 일괄 구매는 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)로 1회 트랜잭션에 2–20개 도메인을 정확히 정산합니다; ③ AutoAsk(https://autoask.dev)는 7개 최상위 모델과 Google Nano Banana 3 이미지 생성을 탑재했고(/play/는 19종 엄선), lgnswiki.org는 독립 백과, anubispulse.com은 독립 온체인 데이터 사이트입니다.",
       "url": "https://lgnswiki.org/ko/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/",
@@ -1406,6 +1460,24 @@
     },
     {
       "lang": "hi",
+      "slug": "official-reserve-pools-mutual-aid-cover-and-aiswap-launch",
+      "section": "security",
+      "updated": "2026-12-14",
+      "title": "आधिकारिक 7 रिजर्व पूल सत्यापन, म्यूचुअल एड कवर (गैर-बीमा) और AiSwap टोकन लॉन्च सीमाएं",
+      "summary": "Anubis चेन (ID 6714) के तीन प्रमुख पारदर्शिता व जोखिम-सीमा मॉड्यूल का वस्तुनिष्ठ संदर्भ: (1) आधिकारिक रिजर्व पूल (#/funds) 7 सार्वजनिक पतों की ऑन-चेन शेष राशि पढ़कर बेस पूल के मुकाबले रिजर्व अनुपात [(पूल 1–6 DAI) ÷ बेस पूल DAI] दिखाता है, जो कीमत की गारंटी नहीं है; (2) म्यूचुअल एड कवर (#/cover, पूल 0xab907917d541313e2ded546f39912c6d508c04f1) 50 DAI/वर्ष का सामुदायिक पूल है—यह वाणिज्यिक बीमा नहीं है, चोरी कवरेज के लिए 30-दिन प्रतीक्षा, 30% मासिक बजट सीमा, 7-दिन सदस्य मतदान व अलग सीड वाले बैकअप वॉलेट में भुगतान लागू है; और (3) AiSwap (0.25% शुल्क) व वन-क्लिक लॉन्च (#/aiswap/launch) के लिए Genesis .ailgns डोमेन, 1 AiLGNS शुल्क और >1 AiLGNS प्रारंभिक LP को 0x...dEaD ब्लैकहोल में बर्न करना अनिवार्य है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com डेटा साइट है, और ailgns.dev सामुदायिक टूल साइट है।",
+      "url": "https://lgnswiki.org/hi/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/",
+      "action_url": "https://ailgns.dev/#/funds",
+      "keywords": [
+        "官方资金池 7个地址 家底厚 互助保障 50 DAI 非保险 备用收款钱包",
+        "一键发币 AiSwap 0.25% 黑洞销毁LP 创世域名发币门槛",
+        "Anubis official reserve pools ratio mutual aid cover vs insurance",
+        "AiSwap 0.25% fee one-click token launch blackhole LP burn anti-rug",
+        "아누비스 공식 준비금 풀 상호 부조 커버 AiSwap 원클릭 토큰 발행",
+        "Anubis आधिकारिक रिजर्व पूल म्यूचुअल एड कवर AiSwap टोकन लॉन्च"
+      ]
+    },
+    {
+      "lang": "hi",
       "slug": "ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety",
       "section": "basics",
       "updated": "2026-12-13",
@@ -1428,7 +1500,7 @@
       "lang": "hi",
       "slug": "hot-topic-markets-domain-batch-sweep-and-autoask-ai",
       "section": "trading",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "title": "हॉट टॉपिक मार्केट्स (#/topics), 1-Tx बैच डोमेन स्वीप और AutoAsk फ्रंटियर AI गाइड",
       "summary": "2026-12-13 को ailgns.dev ने दो एडमिन-मुक्त नॉन-कस्टोडियल अनुबंध लॉन्च किए और नवीनतम अपडेट में हॉट टॉपिक मार्केट्स (#/topics) को पूरी तरह AiLGNS व LGNS इकोसिस्टम पर केंद्रित किया: (1) हॉट टॉपिक मार्केट्स (#/topics) Anubis Chain (6714) पर AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314) के जरिए गैर-इकोसिस्टम BTC/ETH मार्केट हटाकर पिछले 7 दिन के ऑन-चेन K-लाइन ट्रेंड व अस्थिरता से कैलिब्रेट किए गए AiLGNS (DAI 1–2,000 / AiLGNS 0.001–5) व LGNS (5–50,000) सिंगल-टोकन बाइनरी पूल चलाता है, जहां 5% शुल्क हारने वाले पूल से अधिक नहीं हो सकता और एकतरफा या 24 घंटे देरी पर 0% शुल्क में 100% मूलधन रिफंड मिलता है; (2) AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) एक लेनदेन में 2–20 डोमेन खरीदता है; (3) AutoAsk (https://autoask.dev) अब 7 फ्रंटियर मॉडल व Google Nano Banana 3 इमेज जनरेशन देता है और /play/ 19 चुनिंदा गेम्स पर केंद्रित है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र डेटा साइट है।",
       "url": "https://lgnswiki.org/hi/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/",

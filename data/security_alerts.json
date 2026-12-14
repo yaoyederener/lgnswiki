@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-cover-compensation-and-reserve-airdrop-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「互助保障即时理赔通道 / 官方储备金补贴领取」私聊钓鱼骗局",
+        "骗子冒充客服或风控专员私聊曾遭遇损失的用户，发送仿冒「互助保障快速赔付页」或「协议储备金定向补贴通道」链接，诱导用户签署无限授权、输入助记词或先转 10% 解冻费/保证金。",
+        "核实防线：真正的互助保障（https://ailgns.dev/#/cover）绝不通过私聊发起、无「私密理赔链接」，所有理赔必须经 https://ailgns.dev/#/feedback 提交并在页面公开公示 7 天与成员投票，理赔款只由公开池钱包 0xab907917d541313e2ded546f39912c6d508c04f1 打入你加入前绑定的备用收款钱包；官方 7 大资金池（#/funds）亦无任何空投补贴领取页。"
+      ],
+      "en": [
+        "Fake 'Mutual Aid Instant Payout / Official Reserve Compensation' DM Phishing Scam",
+        "Scammers DM users who suffered losses posing as risk-control agents and send fake 'Mutual Aid Fast-Track Claim' or 'Protocol Reserve Subsidy' links requesting seed phrases, unlimited approvals, or upfront verification deposits.",
+        "Verified defense: Genuine Mutual Aid Cover (https://ailgns.dev/#/cover) never operates via private DM links—claims must be filed through https://ailgns.dev/#/feedback, undergo a 7-day public notice and member vote, and pay solely from 0xab907917d541313e2ded546f39912c6d508c04f1 to your pre-registered backup wallet; #/funds has no compensation claim page."
+      ],
+      "ko": [
+        "가짜 '상호 부조 즉시 보상 / 공식 준비금 지원금 수령' DM 피싱 사기",
+        "사기꾼들이 피해 이용자에게 보안 담당자를 사칭해 가짜 '상호 부조 긴급 청구' 또는 '프로토콜 준비금 보상' 링크를 보내 시드 구문, 무제한 승인 또는 선입금을 요구합니다.",
+        "검증된 대응: 실제 상호 부조 커버(https://ailgns.dev/#/cover)는 개인 DM으로 진행되지 않으며, 반드시 https://ailgns.dev/#/feedback 티켓과 7일 공개 공시·회원 투표를 거쳐 0xab907917d541313e2ded546f39912c6d508c04f1에서 사전 등록된 백업 지갑으로만 지급됩니다."
+      ],
+      "hi": [
+        "नकली 'म्यूचुअल एड त्वरित भुगतान / रिजर्व मुआवजा दावा' डीएम फ़िशिंग धोखाधड़ी",
+        "ठग नुकसान झेल चुके उपयोगकर्ताओं को सुरक्षा एजेंट बनकर डीएम करते हैं और नकली 'फास्ट क्लेम' या 'प्रोटोकॉल रिजर्व सब्सिडी' लिंक भेजकर सीड फ्रेज़, असीमित अप्रूवल या अग्रिम शुल्क मांगते हैं।",
+        "सत्यापित बचाव: असली म्यूचुअल एड कवर (https://ailgns.dev/#/cover) कभी भी निजी डीएम लिंक से नहीं चलता—दावे केवल https://ailgns.dev/#/feedback के माध्यम से दर्ज होकर 7-दिन सार्वजनिक मतदान के बाद 0xab907917d541313e2ded546f39912c6d508c04f1 से पहले से पंजीकृत बैकअप वॉलेट में भेजे जाते हैं।"
+      ]
+    },
+    {
       "id": "fake-meeting-replay-apk-and-video-download-scam",
       "severity": "high",
       "zh": [
