@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { SITE_ORIGIN } from "@/lib/i18n";
+import WikiStats from "@/components/WikiStats";
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -46,7 +47,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="alternate" type="text/plain" hrefLang="ko" href="/llms-ko.txt" />
         <link rel="alternate" type="text/plain" hrefLang="hi" href="/llms-hi.txt" />
       </head>
-      <body className="min-h-screen antialiased">{children}</body>
+      <body className="min-h-screen antialiased">
+        {children}
+        <WikiStats />
+      </body>
     </html>
   );
 }
