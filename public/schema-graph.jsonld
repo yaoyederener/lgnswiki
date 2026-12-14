@@ -73,7 +73,7 @@
           "@type": "DefinedTerm",
           "termCode": "otc-escrow",
           "name": "Non-Custodial OTC Escrow",
-          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.73M DAI saved across 8,196 trades as of 2026-12-14).",
+          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.74M DAI saved across 8,280 trades as of 2026-12-14 16:30 UTC).",
           "url": "https://lgnswiki.org/en/glossary/#otc-escrow"
         },
         {
@@ -418,6 +418,13 @@
           "name": "DeBox Volunteer+Name Admission Rule",
           "description": "Mandatory DeBox profile naming prerequisite for joining the official Ailgns OTC2 group and claiming event rewards: users must update their primary DeBox profile nickname to the required Chinese 'Volunteer+Name' prefix format shown on ailgns.dev before applying, or admission requests are rejected.",
           "url": "https://lgnswiki.org/en/glossary/#debox-volunteer-naming-rule"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "lp-carpool-excess-lgns-refund",
+          "name": "LP Carpool Live Excess-LGNS & 0-Gas Refund",
+          "description": "Live smart-matching telemetry added on 2026-12-14 at ailgns.dev/#/lpmatch: during AiLGNS-Only rounds, the pool card displays live collected AiLGNS (matched LGNS) vs remaining unallocated LGNS (needed AiLGNS), and LGNS holders who decline rollover can request a fee-free 0-gas signature refund at any time before dispatch.",
+          "url": "https://lgnswiki.org/en/glossary/#lp-carpool-excess-lgns-refund"
         }
       ]
     }

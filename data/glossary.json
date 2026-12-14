@@ -52,10 +52,10 @@
     {
       "id": "otc-escrow",
       "term": "Non-Custodial OTC Escrow",
-      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-14 累计 8,196 笔成交、省费超 172.9 万 DAI）。",
-      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.73M DAI saved across 8,196 trades as of 2026-12-14).",
-      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-14 기준 8,196건 체결·172.9만 DAI 이상 절감).",
-      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-14 तक 8,196 ट्रेड में ~$1.73M DAI की बचत।"
+      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-14 16:30 UTC 累计 8,280 笔成交、省费超 174.0 万 DAI）。",
+      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.74M DAI saved across 8,280 trades as of 2026-12-14 16:30 UTC).",
+      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-14 16:30 UTC 기준 8,280건 체결·174.0만 DAI 이상 절감).",
+      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-14 16:30 UTC तक 8,280 ट्रेड में ~$1.74M DAI की बचत।"
     },
     {
       "id": "lp-carpool-442",
@@ -448,6 +448,14 @@
       "en": "Mandatory DeBox profile naming prerequisite for joining the official Ailgns OTC2 group and claiming event rewards: users must update their primary DeBox profile nickname to the required Chinese 'Volunteer+Name' prefix format shown on ailgns.dev before applying, or admission requests are rejected.",
       "ko": "공식 Ailgns OTC2 그룹 입장 및 이벤트 보상 수령을 위한 필수 DeBox 프로필 규칙: 신청 전 DeBox 기본 프로필 닉네임을 ailgns.dev 팝업에 안내된 중국어 '봉사자+이름' 접두사 형식으로 변경해야 승인됩니다.",
       "hi": "आधिकारिक Ailgns OTC2 ग्रुप में शामिल होने और पुरस्कार क्लेम के लिए अनिवार्य DeBox नियम: आवेदन से पहले अपनी मुख्य DeBox प्रोफाइल का नाम ailgns.dev पॉपअप में दिखाए गए अनिवार्य 'Volunteer+Name' प्रारूप में बदलना आवश्यक है।"
+    },
+    {
+      "id": "lp-carpool-excess-lgns-refund",
+      "term": "LP Carpool Live Excess-LGNS & 0-Gas Refund",
+      "zh": "2026-12-14 上线于 ailgns.dev/#/lpmatch 的智能配池联动提示：专收 AiLGNS 期间实时展示「本期已收 AiLGNS（已配 LGNS）」与「剩余未配 LGNS（约缺 AiLGNS）」，不愿等待顺延的 LGNS 客户可随时在首屏或「我的份额」0 Gas 免费签名申请原路退回（0 手续费）。",
+      "en": "Live smart-matching telemetry added on 2026-12-14 at ailgns.dev/#/lpmatch: during AiLGNS-Only rounds, the pool card displays live collected AiLGNS (matched LGNS) vs remaining unallocated LGNS (needed AiLGNS), and LGNS holders who decline rollover can request a fee-free 0-gas signature refund at any time before dispatch.",
+      "ko": "2026-12-14 ailgns.dev/#/lpmatch 에 도입된 실시간 매칭 지표: AiLGNS 전용 회차 동안 수령 AiLGNS·미배정 LGNS 잔여량을 실시간 표시하며, 이월 대기를 원치 않는 LGNS 참여자는 출발 전 언제든 0 Gas 무수수료 환불 서명을 신청할 수 있습니다.",
+      "hi": "2026-12-14 को ailgns.dev/#/lpmatch पर जोड़ा गया लाइव मैचिंग संकेतक: AiLGNS-Only राउंड में प्राप्त AiLGNS और शेष अनमिलाए LGNS लाइव दिखते हैं, और रोलओवर न चाहने वाले LGNS यूज़र लॉन्च से पहले कभी भी 0-Gas शून्य-शुल्क रिफंड साइन कर सकते हैं।"
     }
   ]
 }

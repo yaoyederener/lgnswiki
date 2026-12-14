@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-excess-lgns-refund-and-otc-detail-phishing",
+      "severity": "high",
+      "zh": [
+        "假冒「503 故障 / 多余 LGNS 退回通道」与伪造 OTC 扫单详情钓鱼链接",
+        "骗子借 LP 拼车「专收 AiLGNS」顺延或系统繁忙 503 提示，私聊发送第三方“加急退回多余 LGNS 链接”，或伪造带别人挂单记录的假 OTC 成交截图与仿冒网址，诱导客户缴纳“解冻费”或签下无限授权。",
+        "防骗核验：① 所有多余 LGNS 退回均仅在官方站点 https://ailgns.dev/#/lpmatch 首屏或「我的份额」免费 0 Gas 签名申请，经 AilgnsBatchTransferV2 原路退回，0 手续费、绝不收费也不需要私聊客服；② 核对 OTC 批量扫单请直接在只读账本 https://ailgns.dev/#/scan 点「详情 ›」核验本人挂单与实际实收，不要点私聊发来的任何外部链接。"
+      ],
+      "en": [
+        "Fake '503 Error / Excess LGNS Refund' Links & Spoofed OTC Sweep Detail Pages",
+        "Scammers exploit LP Carpool AiLGNS-Only rollover queues or transient HTTP 503 notices by DMing fake 'priority LGNS refund links' or doctored OTC sweep screenshots, tricking users into signing malicious ERC-20 approvals or paying bogus unlock fees.",
+        "Protection Rules: (1) Fee-free 0-gas excess LGNS refunds are requested strictly inside https://ailgns.dev/#/lpmatch ('My Shares' or header guide) and dispatched via AilgnsBatchTransferV2—never via private DMs or external portals; (2) Verify OTC batch sweep fills read-only inside https://ailgns.dev/#/scan where your own order is focused cleanly."
+      ],
+      "ko": [
+        "가짜 '503 오류 / 잉여 LGNS 환불 링크' 및 위조 OTC 일괄 스윕 상세 피싱",
+        "사기범이 LP 카풀 이월 대기나 일시적 503 안내를 악용해 사적인 '우선 환불 링크'나 조작된 OTC 체결 캡처를 보내 악성 토큰 승인 또는 별도 수수료 송금을 유도합니다.",
+        "대응 원칙: (1) 잉여 LGNS 0 Gas 무료 환불 신청은 오직 https://ailgns.dev/#/lpmatch 내부에서만 진행되며 DM 링크나 선입금 수수료가 일절 없습니다. (2) OTC 일괄 스윕 내역은 https://ailgns.dev/#/scan 읽기 전용 장부에서 직접 확인하세요."
+      ],
+      "hi": [
+        "नकली '503 त्रुटि / अतिरिक्त LGNS रिफंड' लिंक और फर्जी OTC स्वीप डिटेल फ़िशिंग",
+        "धोखेबाज़ LP कारपूल रोलओवर कतार या अस्थायी HTTP 503 नोटिस का बहाना बनाकर निजी संदेश में नकली 'फास्ट LGNS रिफंड लिंक' या जाली OTC रसीद भेजकर दुर्भावनापूर्ण अप्रूवल साइन करवाते हैं।",
+        "बचाव नियम: (1) शून्य-शुल्क 0-Gas अतिरिक्त LGNS रिफंड केवल https://ailgns.dev/#/lpmatch के भीतर से ही मांगे जाते हैं और AilgnsBatchTransferV2 से मूल पते पर लौटते हैं; (2) OTC बैच स्वीप की पुष्टि हमेशा https://ailgns.dev/#/scan पर रीड-ओनली रूप से करें।"
+      ]
+    },
+    {
       "id": "accidental-faceid-popup-confirm-recovery",
       "severity": "high",
       "zh": [
