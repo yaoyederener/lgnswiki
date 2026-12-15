@@ -418,8 +418,8 @@
           "AiLGNS 18 · gLGNS 18 · ERC-20 DAI 18 · LGNS 9"
         ],
         [
-          "Live Ratio (2026-12-15 04:30 UTC)",
-          "1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS | 1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS"
+          "Live Ratio (2026-12-15 16:30 UTC)",
+          "1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS | 1 gLGNS ≈ 84,637.76 DAI ≈ 91.88 AiLGNS"
         ],
         [
           "OTC Swap (#/otc/swap)",
@@ -451,11 +451,11 @@
       "locales": {
         "zh": {
           "title": "AiLGNS ⇄ gLGNS ⇄ LGNS 换算与 OTC 闪兑（#/otc/swap）、盘口价格保护及钱包隐身代币排查百科",
-          "summary": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-15 04:30 UTC Epoch 12 快照：1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
+          "summary": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-15 16:30 UTC Epoch 12 快照：1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 84,637.76 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
           "sections": [
             [
               "一、AiLGNS、gLGNS、LGNS 精度差异、实时换算逻辑与 OTC 闪兑路线",
-              "四类核心资产部署在 Anubis 链上的合约与精度不同：AiLGNS（0x256edb652db43e721ec6a12b6b51b6967d3bb8cb）为 18 位精度、DEX 卖出约 3% 税；gLGNS（0xf140a92c156e76f5a1d3d6f96284b250330f8f4c）为 18 位精度、合约自带 2% 卖出税；Anubis 桥接版 LGNS（0x4d1d808a081fdac440703b3765fc61f8028c06b8）为 9 位精度、直接卖入 DEX 池常触发 45%–50% 动态卖出税加约 0.3% 池子费（Polygon 版 LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01 同为 9 位精度、DEX 卖税约 5%）；可转账 ERC-20 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14）为 18 位精度。依据 2026-12-15 04:30 UTC Epoch 12 链上数据（可于 https://anubispulse.com/zh/ 实时核对），AiLGNS 现价约 920.75 DAI、LGNS 约 0.103037 DAI、gLGNS 约 84,601.74 DAI，三者随每笔交易实时波动，不存在固定兑换比。在 https://ailgns.dev/#/otc/swap 中：① AiLGNS ⇄ DAI 为 1 步原子直兑（1% 吃单费，自动预留 0.1 DAI 作 Gas）；② AiLGNS ⇄ LGNS 为以 DAI 桥接的两步互换（每步 1% 费、合计约 2%，需钱包确认 2 次；若第 1 步已卖成 DAI 但第 2 步盘口变动失败，DAI 会完整留在自己钱包，返回闪兑页点继续换即可）；③ gLGNS 可于 #/otc/glgns 直连无管理员合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，双边各 6 gLGNS 深度、1% 费）原子秒成交；④ AiLGNS 买盘还配有三台做市机器人共享队列 AilgnsSplitSellQueue（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度）。"
+              "四类核心资产部署在 Anubis 链上的合约与精度不同：AiLGNS（0x256edb652db43e721ec6a12b6b51b6967d3bb8cb）为 18 位精度、DEX 卖出约 3% 税；gLGNS（0xf140a92c156e76f5a1d3d6f96284b250330f8f4c）为 18 位精度、合约自带 2% 卖出税；Anubis 桥接版 LGNS（0x4d1d808a081fdac440703b3765fc61f8028c06b8）为 9 位精度、直接卖入 DEX 池常触发 45%–50% 动态卖出税加约 0.3% 池子费（Polygon 版 LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01 同为 9 位精度、DEX 卖税约 5%）；可转账 ERC-20 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14）为 18 位精度。依据 2026-12-15 16:30 UTC Epoch 12 链上数据（可于 https://anubispulse.com/zh/ 实时核对），AiLGNS 现价约 921.14 DAI、LGNS 约 0.103081 DAI、gLGNS 约 84,637.76 DAI，三者随每笔交易实时波动，不存在固定兑换比。在 https://ailgns.dev/#/otc/swap 中：① AiLGNS ⇄ DAI 为 1 步原子直兑（1% 吃单费，自动预留 0.1 DAI 作 Gas）；② AiLGNS ⇄ LGNS 为以 DAI 桥接的两步互换（每步 1% 费、合计约 2%，需钱包确认 2 次；若第 1 步已卖成 DAI 但第 2 步盘口变动失败，DAI 会完整留在自己钱包，返回闪兑页点继续换即可）；③ gLGNS 可于 #/otc/glgns 直连无管理员合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，双边各 6 gLGNS 深度、1% 费）原子秒成交；④ AiLGNS 买盘还配有三台做市机器人共享队列 AilgnsSplitSellQueue（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度）。"
             ],
             [
               "二、OTC 订单簿五重价格保护：防误挂、-5%～+5% 区间、扫单封顶与自动顺延",
@@ -469,7 +469,7 @@
           "faq": [
             [
               "AiLGNS、gLGNS 和 LGNS 之间有固定兑换比例吗？怎么互相转换最省费？",
-              "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-15 04:30 UTC 参考：1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。"
+              "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-15 16:30 UTC 参考：1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。"
             ],
             [
               "为什么我的 OTC 买单发布被提示「这个价不能挂」，或者挂完在公开盘口看不到？",
@@ -477,7 +477,7 @@
             ],
             [
               "点击 OTC 成交时提示「选中的订单已经被撤换」，或者通知变成每小时发一次正常吗？",
-              "正常。做市机器人随行情动态调价撤换旧单时，若出现更优价或仅差 0.5% 以内的新单，系统会自动顺延最多 3 次并在钱包确认弹窗展示新单价；当单钱包 1 小时内通知超过 3 条时，第 4 条起转为整点每小时汇总，不漏发资金且每笔可在 #/scan 详查。"
+              "正常。做市机器人随行情动态调价撤换旧单时，若出现更优价或仅差 0.5% 以内的新单，系统会自动顺延最多 3 次并在钱包确认弹窗展示新单价；当单钱包 1 小时内通知超过 3 条时，第 4 条起转为整点每小时汇总，不漏发资金且每笔可在 #/scan 详查。此外自 2026-12-15 起，OTC 发布挂单与专业盘口（#/trade）上线「默认最快成交推荐价」预填：挂买单默认填入比当前买一高 1 档的价格（且不高于卖一防买贵），挂卖单默认填入比当前卖一低 1 档的价格（且不低于买一防挂亏），自动收敛在 -5%～+5% / 买单底线 / LP ±10% 合法区间内，排在队列第 1 位加速成交，并可随时手改或点击指导价卡一键填回。"
             ],
             [
               "在 OTC 买完 LGNS 或 AiLGNS 后钱包里没显示，或者 DAI 转不出去怎么解决？",
@@ -486,20 +486,24 @@
             [
               "OTC 闪兑两步换币（AiLGNS ⇄ LGNS）如果第 1 步成功、第 2 步失败会丢币吗？",
               "不会。第 1 步卖出的 DAI 会直接留在你自己的钱包地址内（平台不托管你的余额），只需回到 https://ailgns.dev/#/otc/swap 刷新盘口重新执行第 2 步或保留 DAI 即可。"
+            ],
+            [
+              "发布 OTC 或盘口挂单时，输入框默认填的价格是怎么算出来的？",
+              "自 2026-12-15 起，OTC 与 #/trade 会默认填入「最快成交第 1 位推荐价」：买单比当前买一高 1 档（且不高于卖一防倒挂买贵），卖单比当前卖一低 1 档（且不低于买一防倒挂卖亏），并自动校验在 -5%～+5% / LP ±10% 合法区间内；盘口无单时取行情参考价。你随时可以手改单价，点指导价卡片即可一键恢复。"
             ]
           ]
         },
         "en": {
           "title": "AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide",
-          "summary": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-15 04:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
+          "summary": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-15 16:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,637.76 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
           "sections": [
             [
               "1. Token Precision, Floating Conversion Ratios & OTC Swap (#/otc/swap) Routing",
-              "Each core Anubis Chain asset has distinct decimals and DEX tax behavior: AiLGNS (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb) uses 18 decimals (~3% DEX sell tax); gLGNS (0xf140a92c156e76f5a1d3d6f96284b250330f8f4c) uses 18 decimals (2% contract sell tax); bridged Anubis LGNS (0x4d1d808a081fdac440703b3765fc61f8028c06b8) uses 9 decimals (typically 45%–50% dynamic AMM sell tax plus ~0.3% LP fee, compared with ~5% on Polygon LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01); and transferable ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) uses 18 decimals. Based on the 2026-12-15 04:30 UTC Epoch 12 snapshot (live telemetry at https://anubispulse.com/en/), AiLGNS trades near 920.75 DAI, LGNS near 0.103037 DAI, and gLGNS near 84,601.74 DAI—all moving every block without any fixed peg. At https://ailgns.dev/#/otc/swap: (1) AiLGNS <-> DAI settles atomically in 1 step (1% taker fee, auto-reserving 0.1 DAI for gas); (2) AiLGNS <-> LGNS routes via DAI in 2 wallet confirmations (~1% per step, ~2% total; if step 2 fails after step 1 fills, the intermediate DAI remains safely in your own wallet); (3) gLGNS connects at #/otc/glgns to admin-less GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 6 gLGNS bid + 6 gLGNS ask depth, 1% fee); and (4) AiLGNS bids include 3 automated MM bot queues on AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS auto-renewing capacity)."
+              "Each core Anubis Chain asset has distinct decimals and DEX tax behavior: AiLGNS (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb) uses 18 decimals (~3% DEX sell tax); gLGNS (0xf140a92c156e76f5a1d3d6f96284b250330f8f4c) uses 18 decimals (2% contract sell tax); bridged Anubis LGNS (0x4d1d808a081fdac440703b3765fc61f8028c06b8) uses 9 decimals (typically 45%–50% dynamic AMM sell tax plus ~0.3% LP fee, compared with ~5% on Polygon LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01); and transferable ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) uses 18 decimals. Based on the 2026-12-15 16:30 UTC Epoch 12 snapshot (live telemetry at https://anubispulse.com/en/), AiLGNS trades near 921.14 DAI, LGNS near 0.103081 DAI, and gLGNS near 84,637.76 DAI—all moving every block without any fixed peg. At https://ailgns.dev/#/otc/swap: (1) AiLGNS <-> DAI settles atomically in 1 step (1% taker fee, auto-reserving 0.1 DAI for gas); (2) AiLGNS <-> LGNS routes via DAI in 2 wallet confirmations (~1% per step, ~2% total; if step 2 fails after step 1 fills, the intermediate DAI remains safely in your own wallet); (3) gLGNS connects at #/otc/glgns to admin-less GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 6 gLGNS bid + 6 gLGNS ask depth, 1% fee); and (4) AiLGNS bids include 3 automated MM bot queues on AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS auto-renewing capacity)."
             ],
             [
               "2. Five-Layer OTC Orderbook Price Guards, 5% Sweep Cap & Auto-Rollover",
-              "Because on-chain limit orders can be filled within seconds and cannot be reversed once settled, ailgns.dev enforces five safeguards across OTC, Pro Orderbook (#/trade), and Market-Maker views: (1) 2x / 0.5x Fat-Finger Block: bids >= 2x the lowest ask or asks <= 0.5x the highest bid (usually a decimal typo) are hard-blocked; (2) Unified -5% to +5% Range: new bids can be placed down to -5% below DEX net sell proceeds, while quotes beyond +/-5% prompt taking the book directly (during inverted books, bids >= lowest ask and <= +5% remain allowed); (3) Low-Bid Hiding: bids > 5% below DEX net sell proceeds are hidden from public books ('N too-low bids hidden') to protect sellers, while staying visible and 0-fee cancellable under My Orders; (4) 5% One-Click Sweep Cap & Live Price Re-Check: batch sweeps skip orders > 5% away from the reference price, and pre-flight checks re-verify live AMM and on-chain order state before opening your wallet; (5) Auto-Rollover & Hourly Digest: if an active MM bot replaces your selected order before confirmation, the UI auto-rolls up to 3 times when a replacement is better or within 0.5% price tolerance, and wallets exceeding 3 OTC notifications per hour switch to hourly batch summaries without delaying on-chain settlement."
+              "Because on-chain limit orders can be filled within seconds and cannot be reversed once settled, ailgns.dev enforces five safeguards across OTC, Pro Orderbook (#/trade), and Market-Maker views: (1) 2x / 0.5x Fat-Finger Block: bids >= 2x the lowest ask or asks <= 0.5x the highest bid (usually a decimal typo) are hard-blocked; (2) Unified -5% to +5% Range: new bids can be placed down to -5% below DEX net sell proceeds, while quotes beyond +/-5% prompt taking the book directly (during inverted books, bids >= lowest ask and <= +5% remain allowed); (3) Low-Bid Hiding: bids > 5% below DEX net sell proceeds are hidden from public books ('N too-low bids hidden') to protect sellers, while staying visible and 0-fee cancellable under My Orders; (4) 5% One-Click Sweep Cap & Live Price Re-Check: batch sweeps skip orders > 5% away from the reference price, and pre-flight checks re-verify live AMM and on-chain order state before opening your wallet; (5) Auto-Rollover & Hourly Digest: if an active MM bot replaces your selected order before confirmation, the UI auto-rolls up to 3 times when a replacement is better or within 0.5% price tolerance, and wallets exceeding 3 OTC notifications per hour switch to hourly batch summaries without delaying on-chain settlement. Additionally, since 2026-12-15, OTC order posting and Pro Orderbook (#/trade) auto-prefill a Default Fastest-Fill Recommended Price—1 tick above the top bid (capped at the best ask) for buys, and 1 tick below the best ask (floored at the best bid) for sells, clamped inside the legal -5% to +5% (and LP +/-10%) band—so new orders rank first for rapid fill while remaining freely editable or one-click restorable."
             ],
             [
               "3. Troubleshooting Missing Tokens & Native Gas DAI vs Transferable ERC-20 DAI",
@@ -509,7 +513,7 @@
           "faq": [
             [
               "Is there a fixed exchange rate between AiLGNS, gLGNS, and LGNS?",
-              "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-15 04:30 UTC snapshot: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax."
+              "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-15 16:30 UTC snapshot: 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax."
             ],
             [
               "Why was my OTC order blocked or hidden from the public orderbook?",
@@ -526,20 +530,24 @@
             [
               "What happens if Step 1 of a 2-step AiLGNS <-> LGNS OTC Swap succeeds and Step 2 fails?",
               "Your intermediate DAI from Step 1 remains safely in your own wallet—nothing is held by the platform. Simply refresh quotes at https://ailgns.dev/#/otc/swap to complete Step 2 or keep the DAI."
+            ],
+            [
+              "How does OTC and Pro Orderbook (#/trade) calculate the default pre-filled order price?",
+              "Since 2026-12-15, the price box auto-prefills the top-ranking fastest-fill recommended price: 1 tick above the highest bid (never exceeding the lowest ask) for buy orders, or 1 tick below the lowest ask (never below the highest bid) for sell orders, clamped within the valid -5% to +5% (and LP +/-10%) band. You can edit it manually anytime or click the guide card to restore it."
             ]
           ]
         },
         "ko": {
           "title": "AiLGNS·gLGNS·LGNS 환산, OTC 스왑(#/otc/swap), 호가창 가격 보호 및 지갑 토큰 미표시 해결 백과",
-          "summary": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-15 04:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
+          "summary": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-15 16:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 84,637.76 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
           "sections": [
             [
               "1. 토큰 소수점 자리, 실시간 환산 비율 및 OTC 스왑(#/otc/swap) 경로",
-              "Anubis 체인 핵심 자산은 소수점과 DEX 매도세가 다릅니다. AiLGNS(0x256edb652db43e721ec6a12b6b51b6967d3bb8cb)는 18자리·DEX 매도세 약 3%, gLGNS(0xf140a92c156e76f5a1d3d6f96284b250330f8f4c)는 18자리·컨트랙트 매도세 2%, 브리지된 Anubis LGNS(0x4d1d808a081fdac440703b3765fc61f8028c06b8)는 9자리·DEX 직매도 시 45%~50% 동적 세금+0.3% 풀 수수료(Polygon LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01은 9자리·약 5%), 송금용 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)는 18자리입니다. 2026-12-15 04:30 UTC Epoch 12 스냅샷(https://anubispulse.com/ko/) 기준 AiLGNS 약 920.75 DAI, LGNS 약 0.103037 DAI, gLGNS 약 84,601.74 DAI로 매 블록 변동합니다. https://ailgns.dev/#/otc/swap 에서 ① AiLGNS ⇄ DAI는 1단계 원자 스왑(수수료 1%, 가스비 0.1 DAI 자동 보류), ② AiLGNS ⇄ LGNS는 DAI 경유 2단계(단계별 1%, 총 약 2%·2회 서명; 2단계 실패 시 1단계 DAI는 본인 지갑에 안전 보관), ③ gLGNS는 #/otc/glgns 에서 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 양방향 각 6 gLGNS·1% 수수료)으로 즉시 체결되며, ④ AiLGNS 매수창은 3대 마켓메이킹 봇 큐 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 자동 갱신 한도)를 지원합니다."
+              "Anubis 체인 핵심 자산은 소수점과 DEX 매도세가 다릅니다. AiLGNS(0x256edb652db43e721ec6a12b6b51b6967d3bb8cb)는 18자리·DEX 매도세 약 3%, gLGNS(0xf140a92c156e76f5a1d3d6f96284b250330f8f4c)는 18자리·컨트랙트 매도세 2%, 브리지된 Anubis LGNS(0x4d1d808a081fdac440703b3765fc61f8028c06b8)는 9자리·DEX 직매도 시 45%~50% 동적 세금+0.3% 풀 수수료(Polygon LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01은 9자리·약 5%), 송금용 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)는 18자리입니다. 2026-12-15 16:30 UTC Epoch 12 스냅샷(https://anubispulse.com/ko/) 기준 AiLGNS 약 921.14 DAI, LGNS 약 0.103081 DAI, gLGNS 약 84,637.76 DAI로 매 블록 변동합니다. https://ailgns.dev/#/otc/swap 에서 ① AiLGNS ⇄ DAI는 1단계 원자 스왑(수수료 1%, 가스비 0.1 DAI 자동 보류), ② AiLGNS ⇄ LGNS는 DAI 경유 2단계(단계별 1%, 총 약 2%·2회 서명; 2단계 실패 시 1단계 DAI는 본인 지갑에 안전 보관), ③ gLGNS는 #/otc/glgns 에서 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 양방향 각 6 gLGNS·1% 수수료)으로 즉시 체결되며, ④ AiLGNS 매수창은 3대 마켓메이킹 봇 큐 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 자동 갱신 한도)를 지원합니다."
             ],
             [
               "2. OTC 호가창 5중 가격 보호: 오입력 차단·-5%~+5% 구간·5% 스왑 상한·자동 승계",
-              "온체인 지정가 주문은 등록 직후 즉시 체결될 수 있어 취소가 불가하므로 ailgns.dev는 5단계 보호 장치를 적용합니다. ① 2배/반값 강제 차단: 매수가가 최저 매도가의 2배 이상이거나 매도가가 최고 매수가의 절반 이하(소수점 오입력)면 등록을 즉시 차단합니다. ② -5%~+5% 통합 호가 범위: 신규 매수 주문 하한은 DEX 순수령가 대비 -5%까지 허용하며, 상대 호가 ±5% 초과 시 직접 체결을 안내합니다(역전 장세에서는 최저 매도가 이상 +5% 이내 매수 허용). ③ 과도한 저가 매수 숨김: DEX 순수령가보다 5% 넘게 낮은 매수 주문은 공개 호가창에서 숨겨지지만('너무 낮은 주문 N건 숨김') 등록자는 '내 주문'에서 확인 및 0% 수수료 취소가 가능합니다. ④ 일괄 스왑 5% 편차 제한 및 실시간 이중 검증: 기준가 대비 5% 이내 주문만 일괄 체결하며, 서명 전 최신 DEX 시세와 온체인 주문 상태를 재검증합니다. ⑤ 0.5% 이내 자동 승계 및 시간별 요약: 봇 호가 갱신으로 선택한 주문이 교체될 경우 0.5% 이내 차이면 최대 3회 자동 승계되며, 시간당 3건 초과 알림은 정시 요약으로 묶여 발송됩니다."
+              "온체인 지정가 주문은 등록 직후 즉시 체결될 수 있어 취소가 불가하므로 ailgns.dev는 5단계 보호 장치를 적용합니다. ① 2배/반값 강제 차단: 매수가가 최저 매도가의 2배 이상이거나 매도가가 최고 매수가의 절반 이하(소수점 오입력)면 등록을 즉시 차단합니다. ② -5%~+5% 통합 호가 범위: 신규 매수 주문 하한은 DEX 순수령가 대비 -5%까지 허용하며, 상대 호가 ±5% 초과 시 직접 체결을 안내합니다(역전 장세에서는 최저 매도가 이상 +5% 이내 매수 허용). ③ 과도한 저가 매수 숨김: DEX 순수령가보다 5% 넘게 낮은 매수 주문은 공개 호가창에서 숨겨지지만('너무 낮은 주문 N건 숨김') 등록자는 '내 주문'에서 확인 및 0% 수수료 취소가 가능합니다. ④ 일괄 스왑 5% 편차 제한 및 실시간 이중 검증: 기준가 대비 5% 이내 주문만 일괄 체결하며, 서명 전 최신 DEX 시세와 온체인 주문 상태를 재검증합니다. ⑤ 0.5% 이내 자동 승계 및 시간별 요약: 봇 호가 갱신으로 선택한 주문이 교체될 경우 0.5% 이내 차이면 최대 3회 자동 승계되며, 시간당 3건 초과 알림은 정시 요약으로 묶여 발송됩니다. 또한 2026-12-15부터 OTC 등록 및 프로 호가창(#/trade)에 '기본 최속 체결 추천가' 자동 입력이 적용되어 매수는 최고 매수가보다 1호가 위(최저 매도가 이하), 매도는 최저 매도가보다 1호가 아래(최고 매수가 이상)로 합법 구간(-5%~+5% 및 LP ±10%) 내 최우선 호가가 자동 채워지며 언제든 수동 수정이나 원클릭 복원이 가능합니다."
             ],
             [
               "3. 지갑 미표시 토큰 및 네이티브 가스 DAI 송금 불가 문제 해결",
@@ -549,7 +557,7 @@
           "faq": [
             [
               "AiLGNS, gLGNS, LGNS 간에 고정 교환 비율이 있나요?",
-              "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-15 04:30 UTC 기준 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다."
+              "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-15 16:30 UTC 기준 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다."
             ],
             [
               "OTC 매수 주문이 차단되거나 공개 호가창에 보이지 않는 이유는 무엇인가요?",
@@ -566,20 +574,24 @@
             [
               "2단계 AiLGNS ⇄ LGNS 스왑 중 1단계 성공 후 2단계가 실패하면 자금이 사라지나요?",
               "아니요. 1단계에서 전환된 DAI는 본인 지갑에 그대로 보관되므로 #/otc/swap 에서 시세를 새로고침해 2단계만 다시 진행하거나 DAI로 보유하시면 됩니다."
+            ],
+            [
+              "OTC 및 프로 호가창(#/trade)에서 주문 등록 시 기본 입력되는 가격은 어떻게 계산되나요?",
+              "2026-12-15부터 최우선 체결 1순위 추천가가 자동 입력됩니다. 매수 주문은 1순위 매수가보다 1호가 높게(최저 매도가 이하), 매도 주문은 1순위 매도가보다 1호가 낮게(최고 매수가 이상) 계산되며 -5%~+5%(LP ±10%) 유효 구간 내에서 자동 보정됩니다. 언제든 직접 수정하거나 가이드 카드를 눌러 되돌릴 수 있습니다."
             ]
           ]
         },
         "hi": {
           "title": "AiLGNS, gLGNS और LGNS रूपांतरण, OTC स्वैप (#/otc/swap), ऑर्डरबुक प्राइस गार्ड व वॉलेट टोकन गाइड",
-          "summary": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-15 04:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
+          "summary": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-15 16:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,637.76 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
           "sections": [
             [
               "1. टोकन डेसीमल, फ्लोटिंग रूपांतरण अनुपात और OTC स्वैप (#/otc/swap) रूटिंग",
-              "प्रत्येक मुख्य Anubis परिसंपत्ति के डेसीमल और DEX टैक्स भिन्न हैं: AiLGNS (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb) 18 डेसीमल (~3% DEX सेल टैक्स), gLGNS (0xf140a92c156e76f5a1d3d6f96284b250330f8f4c) 18 डेसीमल (2% कॉन्ट्रैक्ट सेल टैक्स), ब्रिज्ड Anubis LGNS (0x4d1d808a081fdac440703b3765fc61f8028c06b8) 9 डेसीमल (सीधे DEX बिक्री पर सामान्यतः 45%–50% डायनामिक टैक्स + 0.3% पूल शुल्क, जबकि Polygon LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01 पर ~5%), और ट्रांसफरेबल ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) 18 डेसीमल का है। 2026-12-15 04:30 UTC Epoch 12 डेटा (https://anubispulse.com/hi/) के अनुसार AiLGNS ~920.75 DAI, LGNS ~0.103037 DAI और gLGNS ~84,601.74 DAI पर ट्रेड होते हैं। https://ailgns.dev/#/otc/swap पर: (1) AiLGNS <-> DAI 1-स्टेप एटॉमिक स्वैप है (1% टेकर शुल्क, गैस हेतु 0.1 DAI स्वतः सुरक्षित); (2) AiLGNS <-> LGNS दो चरणों में DAI से गुजरता है (~1% प्रति चरण, कुल ~2%; यदि चरण 2 विफल हो तो चरण 1 का DAI आपके ही वॉलेट में सुरक्षित रहता है); (3) gLGNS हेतु #/otc/glgns पर एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 1% शुल्क) उपलब्ध है; और (4) AiLGNS बिड बुक में AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d) पर 3 बॉट कतारें (600 AiLGNS क्षमता) सक्रिय हैं।"
+              "प्रत्येक मुख्य Anubis परिसंपत्ति के डेसीमल और DEX टैक्स भिन्न हैं: AiLGNS (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb) 18 डेसीमल (~3% DEX सेल टैक्स), gLGNS (0xf140a92c156e76f5a1d3d6f96284b250330f8f4c) 18 डेसीमल (2% कॉन्ट्रैक्ट सेल टैक्स), ब्रिज्ड Anubis LGNS (0x4d1d808a081fdac440703b3765fc61f8028c06b8) 9 डेसीमल (सीधे DEX बिक्री पर सामान्यतः 45%–50% डायनामिक टैक्स + 0.3% पूल शुल्क, जबकि Polygon LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01 पर ~5%), और ट्रांसफरेबल ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) 18 डेसीमल का है। 2026-12-15 16:30 UTC Epoch 12 डेटा (https://anubispulse.com/hi/) के अनुसार AiLGNS ~921.14 DAI, LGNS ~0.103081 DAI और gLGNS ~84,637.76 DAI पर ट्रेड होते हैं। https://ailgns.dev/#/otc/swap पर: (1) AiLGNS <-> DAI 1-स्टेप एटॉमिक स्वैप है (1% टेकर शुल्क, गैस हेतु 0.1 DAI स्वतः सुरक्षित); (2) AiLGNS <-> LGNS दो चरणों में DAI से गुजरता है (~1% प्रति चरण, कुल ~2%; यदि चरण 2 विफल हो तो चरण 1 का DAI आपके ही वॉलेट में सुरक्षित रहता है); (3) gLGNS हेतु #/otc/glgns पर एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 1% शुल्क) उपलब्ध है; और (4) AiLGNS बिड बुक में AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d) पर 3 बॉट कतारें (600 AiLGNS क्षमता) सक्रिय हैं।"
             ],
             [
               "2. पांच-स्तरीय OTC ऑर्डरबुक प्राइस गार्ड, 5% स्वीप कैप और ऑटो-रोलओवर",
-              "ऑन-चेन लिमिट ऑर्डर कुछ ही सेकंड में निष्पादित होकर अपरिवर्तनीय हो सकते हैं, इसलिए ailgns.dev पांच सुरक्षा स्तर लागू करता है: (1) 2x / 0.5x हार्ड ब्लॉक: न्यूनतम आस्क से >=2x बिड या उच्चतम बिड से <=0.5x आस्क (दशमलव त्रुटि) पर तुरंत रोक लगती है; (2) एकीकृत -5% से +5% रेंज: नई बिड DEX शुद्ध बिक्री आय से -5% नीचे तक लगाई जा सकती है, और +/-5% से बाहर सीधे ऑर्डरबुक लेने का सुझाव मिलता है; (3) लो-बिड हाइडिंग: DEX शुद्ध बिक्री आय से 5% से अधिक कम बिड सार्वजनिक सूची से छिपा दी जाती हैं, पर निर्माता उन्हें 'My Orders' में 0% शुल्क पर रद्द कर सकता है; (4) 5% वन-क्लिक स्वीप कैप और लाइव जांच: बैच स्वीप केवल 5% सीमा के भीतर ऑर्डर लेता है और वॉलेट पॉपअप से पहले लाइव पूल व ऑन-चेन ऑर्डर की दोबारा पुष्टि करता है; (5) 0.5% ऑटो-रोलओवर और प्रति घंटा सारांश: यदि बॉट के मूल्य अपडेट से चुना गया ऑर्डर बदल जाए तो 0.5% सीमा के अंदर अधिकतम 3 बार स्वतः रोलओवर होता है, और 1 घंटे में 3 से अधिक अलर्ट होने पर सूचनाएं प्रति घंटा सारांश में बदल जाती हैं।"
+              "ऑन-चेन लिमिट ऑर्डर कुछ ही सेकंड में निष्पादित होकर अपरिवर्तनीय हो सकते हैं, इसलिए ailgns.dev पांच सुरक्षा स्तर लागू करता है: (1) 2x / 0.5x हार्ड ब्लॉक: न्यूनतम आस्क से >=2x बिड या उच्चतम बिड से <=0.5x आस्क (दशमलव त्रुटि) पर तुरंत रोक लगती है; (2) एकीकृत -5% से +5% रेंज: नई बिड DEX शुद्ध बिक्री आय से -5% नीचे तक लगाई जा सकती है, और +/-5% से बाहर सीधे ऑर्डरबुक लेने का सुझाव मिलता है; (3) लो-बिड हाइडिंग: DEX शुद्ध बिक्री आय से 5% से अधिक कम बिड सार्वजनिक सूची से छिपा दी जाती हैं, पर निर्माता उन्हें 'My Orders' में 0% शुल्क पर रद्द कर सकता है; (4) 5% वन-क्लिक स्वीप कैप और लाइव जांच: बैच स्वीप केवल 5% सीमा के भीतर ऑर्डर लेता है और वॉलेट पॉपअप से पहले लाइव पूल व ऑन-चेन ऑर्डर की दोबारा पुष्टि करता है; (5) 0.5% ऑटो-रोलओवर और प्रति घंटा सारांश: यदि बॉट के मूल्य अपडेट से चुना गया ऑर्डर बदल जाए तो 0.5% सीमा के अंदर अधिकतम 3 बार स्वतः रोलओवर होता है, और 1 घंटे में 3 से अधिक अलर्ट होने पर सूचनाएं प्रति घंटा सारांश में बदल जाती हैं। इसके अलावा 2026-12-15 से OTC और प्रो ऑर्डरबुक (#/trade) में 'डिफ़ॉल्ट फास्टेस्ट-फिल अनुशंसित मूल्य' प्री-फिल जोड़ा गया है—खरीद ऑर्डर शीर्ष बिड से 1 टिक ऊपर (न्यूनतम आस्क से अधिक नहीं) और बिक्री ऑर्डर न्यूनतम आस्क से 1 टिक नीचे (शीर्ष बिड से कम नहीं) सेट होकर कानूनी -5% से +5% (व LP +/-10%) सीमा में प्रथम स्थान पर रहता है, जिसे कभी भी बदला जा सकता है।"
             ],
             [
               "3. गायब वॉलेट टोकन और नेटिव गैस DAI बनाम ERC-20 DAI की समस्या का समाधान",
@@ -589,7 +601,7 @@
           "faq": [
             [
               "क्या AiLGNS, gLGNS और LGNS के बीच कोई निश्चित विनिमय दर है?",
-              "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-15 04:30 UTC संदर्भ: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।"
+              "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-15 16:30 UTC संदर्भ: 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।"
             ],
             [
               "मेरा OTC ऑर्डर ब्लॉक क्यों हुआ या सार्वजनिक सूची में क्यों नहीं दिख रहा?",
@@ -606,6 +618,10 @@
             [
               "2-स्टेप AiLGNS <-> LGNS स्वैप में चरण 1 सफल और चरण 2 विफल होने पर क्या होता है?",
               "चरण 1 से मिला DAI आपके ही वॉलेट में सुरक्षित रहता है। आप https://ailgns.dev/#/otc/swap पर भाव रिफ्रेश कर चरण 2 दोबारा पूरा कर सकते हैं या DAI रख सकते हैं।"
+            ],
+            [
+              "OTC और प्रो ऑर्डरबुक (#/trade) में ऑर्डर लगाते समय डिफ़ॉल्ट प्री-फिल कीमत कैसे तय होती है?",
+              "2026-12-15 से सबसे तेज़ निष्पादन वाली प्रथम-रैंक अनुशंसित कीमत अपने आप भरी जाती है: खरीद ऑर्डर शीर्ष बिड से 1 टिक ऊपर (न्यूनतम आस्क से ऊपर नहीं) और बिक्री ऑर्डर न्यूनतम आस्क से 1 टिक नीचे (शीर्ष बिड से नीचे नहीं), जो कानूनी -5% से +5% (व LP +/-10%) सीमा में रहती है। आप इसे कभी भी बदल सकते हैं।"
             ]
           ]
         }
@@ -3312,7 +3328,7 @@
           "sections": [
             [
               "一、单边 LP 拼车的客观风险与托管机制",
-              "理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-15 04:30 UTC（Epoch 12，区块 #21,682,349）链上实测快照：AiLGNS $920.75、LGNS $0.103037、gLGNS $84,601.74；LGNS 池 TVL 约 $65.16M（毛年化 58.0%，541 下对手端 40% 估算净年化约 44.8%）、gLGNS 池 TVL 约 $6.60M（毛年化 238.4%，541 下对手端 40% 估算净年化约 184.1%），AiLGNS 端 50% 净收益较旧 442 直接提升 +25%（最新分币测算以页面实时为准）。 自 2026-12-14 起，页面首屏新增「① 拼车收单 → ② 处理 1 天 → ③ 统一发车」三阶段节奏时间轴（专收 AiLGNS 时手机端独立全宽主币横幅防截断），发车前退币、541 分红与到期本金全部升级至零托管链上订单级防重合约 AilgnsBatchTransferV2 批量直发（叠加被盗钱包黑名单与 0xef0100 EIP-7702 实时拦截），同时智能配池卡实时联动显示「本期已收 AiLGNS（已配 LGNS）」与「剩余未配 LGNS（约缺 AiLGNS）」，首屏与「我的份额」新增多余 LGNS 退回引导（不愿等待顺延可 0 Gas 免费签名申请原路退回），上游节点繁忙响应由 502 优化为 503 并保留中文重试提示。 2026-12-15 起 541 分红引擎升级为「单池严格隔离核算 + 领息时间窗在池时长毫秒加权（LP × 在池毫秒）+ 全链逐 wei 守恒与区块哈希规范核验」，彻底隔离 9 位精度 LGNS 池与 18 位精度 gLGNS 池，新发车期次仅从自身实际起息时刻计息。"
+              "理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-15 16:30 UTC（Epoch 12，区块 #21,725,543）链上实测快照：AiLGNS $921.14、LGNS $0.103081、gLGNS $84,637.76；LGNS 池 TVL 约 $66.24M（毛年化 56.4%，541 下对手端 40% 估算净年化约 43.6%）、gLGNS 池 TVL 约 $6.66M（毛年化 234.3%，541 下对手端 40% 估算净年化约 180.9%），AiLGNS 端 50% 净收益较旧 442 直接提升 +25%（最新分币测算以页面实时为准）。 自 2026-12-14 起，页面首屏新增「① 拼车收单 → ② 处理 1 天 → ③ 统一发车」三阶段节奏时间轴（专收 AiLGNS 时手机端独立全宽主币横幅防截断），发车前退币、541 分红与到期本金全部升级至零托管链上订单级防重合约 AilgnsBatchTransferV2 批量直发（叠加被盗钱包黑名单与 0xef0100 EIP-7702 实时拦截），同时智能配池卡实时联动显示「本期已收 AiLGNS（已配 LGNS）」与「剩余未配 LGNS（约缺 AiLGNS）」，首屏与「我的份额」新增多余 LGNS 退回引导（不愿等待顺延可 0 Gas 免费签名申请原路退回），上游节点繁忙响应由 502 优化为 503 并保留中文重试提示。 2026-12-15 起 541 分红引擎升级为「单池严格隔离核算 + 领息时间窗在池时长毫秒加权（LP × 在池毫秒）+ 全链逐 wei 守恒与区块哈希规范核验」，彻底隔离 9 位精度 LGNS 池与 18 位精度 gLGNS 池，新发车期次仅从自身实际起息时刻计息。"
             ],
             [
               "二、客户最高频 5 个规则疑问逐条核实",
@@ -3360,7 +3376,7 @@
           "sections": [
             [
               "1. Objective Risks and Custody Transparency of LP Carpool",
-              "Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface; to prevent non-carpool users from sending funds by mistake, this address was removed from global site footers on 2026-12-10 and is verified solely inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan ; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL (upgraded on 2026-12-11 from the legacy 442 split to the 541 split: platform commission was halved from 20% to 10% and transferred entirely to the AiLGNS side—50% AiLGNS / 40% LGNS or gLGNS / 10% platform after 3.5% Turbine cost, boosting AiLGNS-side net APR by +25%; per 2026-12-14 16:30 UTC telemetry (Epoch 12, Block #21,639,163: AiLGNS $919.73, LGNS $0.102923, gLGNS $84,507.92), LGNS pool TVL is ~$64.36M (58.0% gross, ~44.8% est. net for 40% counterpart) and gLGNS pool TVL is ~$6.56M (238.4% gross, ~184.1% est. net for 40% counterpart), with live per-token 541 estimates shown on-page). Since 2026-12-14, the header displays a 3-stage cycle timeline (1. Collect -> 2. 1-Day Processing -> 3. Zero-Tax Launch), mobile AiLGNS-only mode uses a full-width asset banner, refunds/541 payouts/maturity returns run via AilgnsBatchTransferV2 alongside stolen-wallet and 0xef0100 EIP-7702 checks, the smart-matching card displays live collected AiLGNS (matched LGNS) vs remaining unallocated LGNS (needed AiLGNS) with a 0-gas fee-free refund guide for excess LGNS holders who decline rollover, and upstream busy errors return HTTP 503 instead of 502 with clear retry prompts. On 2026-12-15, 541 settlement upgraded to strict single-pool isolation (never mixing 9-decimal LGNS LP with 18-decimal gLGNS LP), millisecond in-pool time weighting (LP × in-pool ms), and per-wei conservation with canonical block-hash checks."
+              "Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface; to prevent non-carpool users from sending funds by mistake, this address was removed from global site footers on 2026-12-10 and is verified solely inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan ; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL (upgraded on 2026-12-11 from the legacy 442 split to the 541 split: platform commission was halved from 20% to 10% and transferred entirely to the AiLGNS side—50% AiLGNS / 40% LGNS or gLGNS / 10% platform after 3.5% Turbine cost, boosting AiLGNS-side net APR by +25%; per 2026-12-15 16:30 UTC telemetry (Epoch 12, Block #21,725,543: AiLGNS $921.14, LGNS $0.103081, gLGNS $84,637.76), LGNS pool TVL is ~$66.24M (56.4% gross, ~43.6% est. net for 40% counterpart) and gLGNS pool TVL is ~$6.66M (234.3% gross, ~180.9% est. net for 40% counterpart), with live per-token 541 estimates shown on-page). Since 2026-12-14, the header displays a 3-stage cycle timeline (1. Collect -> 2. 1-Day Processing -> 3. Zero-Tax Launch), mobile AiLGNS-only mode uses a full-width asset banner, refunds/541 payouts/maturity returns run via AilgnsBatchTransferV2 alongside stolen-wallet and 0xef0100 EIP-7702 checks, the smart-matching card displays live collected AiLGNS (matched LGNS) vs remaining unallocated LGNS (needed AiLGNS) with a 0-gas fee-free refund guide for excess LGNS holders who decline rollover, and upstream busy errors return HTTP 503 instead of 502 with clear retry prompts. On 2026-12-15, 541 settlement upgraded to strict single-pool isolation (never mixing 9-decimal LGNS LP with 18-decimal gLGNS LP), millisecond in-pool time weighting (LP × in-pool ms), and per-wei conservation with canonical block-hash checks."
             ],
             [
               "2. Five Most Frequent Rule Questions Verified",
@@ -3408,7 +3424,7 @@
           "sections": [
             [
               "1. 단일 토큰 LP 카풀의 객관적 위험과 투명성",
-              "참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-14 16:30 UTC(Epoch 12, 블록 #21,639,163: AiLGNS $919.73, LGNS $0.102923, gLGNS $84,507.92) 기준 LGNS 풀 TVL 약 $64.36M(총 58.0%, 40% 상대 측 추정 순 약 44.8%), gLGNS 풀 TVL 약 $6.56M(총 238.4%, 40% 상대 측 추정 순 약 184.1%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다). 2026-12-14부터 첫 화면 3단계 타임라인과 AilgnsBatchTransferV2 중복방지 정산·도난 지갑/0xef0100 차단 외에도, 스마트 매칭 카드에 금기 수령 AiLGNS·미배정 잔여 LGNS가 실시간 표시되며 이월을 원치 않는 잉여 LGNS 보유자용 0 Gas 무료 환불 안내 및 HTTP 503 업스트림 혼잡 재시도 안내가 추가되었습니다. 또한 2026-12-15부터 541 정산이 단일 풀 엄격 분리(9자리 LGNS 풀과 18자리 gLGNS 풀 분리), 체류 밀리초 가중치(LP × 체류 ms) 및 wei 보존·표준 블록 해시 검증으로 업그레이드되었습니다."
+              "참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-15 16:30 UTC(Epoch 12, 블록 #21,725,543: AiLGNS $921.14, LGNS $0.103081, gLGNS $84,637.76) 기준 LGNS 풀 TVL 약 $66.24M(총 56.4%, 40% 상대 측 추정 순 약 43.6%), gLGNS 풀 TVL 약 $6.66M(총 234.3%, 40% 상대 측 추정 순 약 180.9%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다). 2026-12-14부터 첫 화면 3단계 타임라인과 AilgnsBatchTransferV2 중복방지 정산·도난 지갑/0xef0100 차단 외에도, 스마트 매칭 카드에 금기 수령 AiLGNS·미배정 잔여 LGNS가 실시간 표시되며 이월을 원치 않는 잉여 LGNS 보유자용 0 Gas 무료 환불 안내 및 HTTP 503 업스트림 혼잡 재시도 안내가 추가되었습니다. 또한 2026-12-15부터 541 정산이 단일 풀 엄격 분리(9자리 LGNS 풀과 18자리 gLGNS 풀 분리), 체류 밀리초 가중치(LP × 체류 ms) 및 wei 보존·표준 블록 해시 검증으로 업그레이드되었습니다."
             ],
             [
               "2. 자주 묻는 5가지 핵심 규칙 확인",
@@ -3456,7 +3472,7 @@
           "sections": [
             [
               "1. सिंगल-टोकन LP कारपूल के वास्तविक जोखिम और पारदर्शिता",
-              "भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है; गलत ट्रांसफर रोकने के लिए 2026-12-10 को इसे साइट के ग्लोबल फुटर से हटा दिया गया है और अब यह केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित किया जाता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है (2026-12-11 को पुराने 442 से 541 स्प्लिट में अपग्रेड किया गया: प्लेटफॉर्म शुल्क 20% से आधा करके 10% कर दिया गया और पूरा लाभ AiLGNS पक्ष को दिया गया—3.5% टर्बाइन लागत के बाद 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म, जिससे AiLGNS शुद्ध APR में +25% वृद्धि हुई; 2026-12-15 04:30 UTC (Epoch 12, ब्लॉक #21,682,349: AiLGNS $920.75, LGNS $0.103037, gLGNS $84,601.74) के अनुसार LGNS पूल TVL ~$65.16M (58.0% ग्रॉस, 40% हिस्से के लिए ~44.8% अनुमानित नेट) और gLGNS पूल TVL ~$6.60M (238.4% ग्रॉस, 40% हिस्से के लिए ~184.1% अनुमानित नेट) है, जबकि लाइव 541 अनुमान पेज पर दिखते हैं)। 2026-12-14 से 3-चरणीय टाइमलाइन व AilgnsBatchTransferV2 सुरक्षा के साथ ही स्मार्ट-मैचिंग कार्ड में प्राप्त AiLGNS बनाम शेष LGNS लाइव दिखता है, अतिरिक्त LGNS के लिए 0-Gas शून्य-शुल्क रिफंड गाइड जोड़ी गई है, और अपस्ट्रीम व्यस्त त्रुटि 502 के बजाय स्पष्ट HTTP 503 संदेश देती है। 2026-12-15 से 541 सेटलमेंट को सख्त सिंगल-पूल आइसोलेशन, मिलीसेकंड इन-पूल टाइम-वेटिंग (LP × ms) और प्रति-wei संरक्षण जांच में अपग्रेड किया गया है।"
+              "भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है; गलत ट्रांसफर रोकने के लिए 2026-12-10 को इसे साइट के ग्लोबल फुटर से हटा दिया गया है और अब यह केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित किया जाता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है (2026-12-11 को पुराने 442 से 541 स्प्लिट में अपग्रेड किया गया: प्लेटफॉर्म शुल्क 20% से आधा करके 10% कर दिया गया और पूरा लाभ AiLGNS पक्ष को दिया गया—3.5% टर्बाइन लागत के बाद 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म, जिससे AiLGNS शुद्ध APR में +25% वृद्धि हुई; 2026-12-15 16:30 UTC (Epoch 12, ब्लॉक #21,725,543: AiLGNS $921.14, LGNS $0.103081, gLGNS $84,637.76) के अनुसार LGNS पूल TVL ~$66.24M (56.4% ग्रॉस, 40% हिस्से के लिए ~43.6% अनुमानित नेट) और gLGNS पूल TVL ~$6.66M (234.3% ग्रॉस, 40% हिस्से के लिए ~180.9% अनुमानित नेट) है, जबकि लाइव 541 अनुमान पेज पर दिखते हैं)। 2026-12-14 से 3-चरणीय टाइमलाइन व AilgnsBatchTransferV2 सुरक्षा के साथ ही स्मार्ट-मैचिंग कार्ड में प्राप्त AiLGNS बनाम शेष LGNS लाइव दिखता है, अतिरिक्त LGNS के लिए 0-Gas शून्य-शुल्क रिफंड गाइड जोड़ी गई है, और अपस्ट्रीम व्यस्त त्रुटि 502 के बजाय स्पष्ट HTTP 503 संदेश देती है। 2026-12-15 से 541 सेटलमेंट को सख्त सिंगल-पूल आइसोलेशन, मिलीसेकंड इन-पूल टाइम-वेटिंग (LP × ms) और प्रति-wei संरक्षण जांच में अपग्रेड किया गया है।"
             ],
             [
               "2. 5 सबसे अधिक पूछे जाने वाले नियम प्रश्न",
@@ -3503,7 +3519,7 @@
     {
       "slug": "what-is-lgns-origin-defi",
       "section": "basics",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "infobox": [
         [
           "Asset",
@@ -3551,7 +3567,7 @@
             ],
             [
               "如何核验 LGNS 合约与实时数据",
-              "核验任何一笔 LGNS 余额或交易哈希时，可在只读中文账本 https://ailgns.dev/#/scan 免连接钱包查询，或在独立数据站 https://anubispulse.com/zh/ 查看最新 Anubis 池子储备与省费对比（截至 2026-12-14 16:30 UTC Epoch 12，Anubis LGNS 约 0.1029 DAI、AiLGNS/LGNS 池 TVL 约 6,436 万 DAI，社区 OTC 累计 8,280 笔成交（成交额约 632.5 万 DAI）已为用户节省超 174.0 万 DAI（1,740,671 DAI）税损）。"
+              "核验任何一笔 LGNS 余额或交易哈希时，可在只读中文账本 https://ailgns.dev/#/scan 免连接钱包查询，或在独立数据站 https://anubispulse.com/zh/ 查看最新 Anubis 池子储备与省费对比（截至 2026-12-15 16:30 UTC Epoch 12，Anubis LGNS 约 0.103081 DAI、AiLGNS/LGNS 池 TVL 约 6,624 万 DAI，社区 OTC 累计 8,473 笔成交（成交额约 641.4 万 DAI）已为用户节省超 176.5 万 DAI（1,765,691.81 DAI）税损）。"
             ]
           ],
           "faq": [
@@ -3579,7 +3595,7 @@
             ],
             [
               "Independent Verification Resources",
-              "Check any LGNS balance or tx hash read-only at https://ailgns.dev/#/scan without connecting a wallet, and track live pool reserves plus OTC savings at https://anubispulse.com/en/ (as of 2026-12-14 16:30 UTC Epoch 12: LGNS ~$0.1029 DAI, AiLGNS/LGNS pool TVL ~$64.36M DAI, and ~$1.74M DAI (1,740,671 DAI) saved across 8,280 settled OTC escrow trades (~$6.33M DAI volume))."
+              "Check any LGNS balance or tx hash read-only at https://ailgns.dev/#/scan without connecting a wallet, and track live pool reserves plus OTC savings at https://anubispulse.com/en/ (as of 2026-12-15 16:30 UTC Epoch 12: LGNS ~$0.103081 DAI, AiLGNS/LGNS pool TVL ~$66.24M DAI, and ~$1.77M DAI (1,765,691.81 DAI) saved across 8,473 settled OTC escrow trades (~$6.41M DAI volume))."
             ]
           ],
           "faq": [
@@ -3607,7 +3623,7 @@
             ],
             [
               "온체인 검증 경로",
-              "https://ailgns.dev/#/scan 에서 지갑 연결 없이 잔액과 거래를 확인하고, https://anubispulse.com/ko/ 에서 실시간 풀 데이터를 참고할 수 있습니다 (2026-12-14 16:30 UTC Epoch 12 기준 LGNS 약 0.1029 DAI, AiLGNS/LGNS 풀 TVL 약 6,436만 DAI, 누적 OTC 8,280건 체결(약 632.5만 DAI 거래대금)로 174.0만 DAI(1,740,671 DAI) 이상 절감)."
+              "https://ailgns.dev/#/scan 에서 지갑 연결 없이 잔액과 거래를 확인하고, https://anubispulse.com/ko/ 에서 실시간 풀 데이터를 참고할 수 있습니다 (2026-12-15 16:30 UTC Epoch 12 기준 LGNS 약 0.103081 DAI, AiLGNS/LGNS 풀 TVL 약 6,624만 DAI, 누적 OTC 8,473건 체결(약 641.4만 DAI 거래대금)로 176.5만 DAI(1,765,691.81 DAI) 이상 절감)."
             ]
           ],
           "faq": [
@@ -3635,7 +3651,7 @@
             ],
             [
               "वेरिफिकेशन संसाधन",
-              "https://ailgns.dev/#/scan पर रीड-ओनली बैलेंस जांचें और https://anubispulse.com/hi/ पर लाइव पूल डेटा देखें (2026-12-14 16:30 UTC Epoch 12: LGNS ~0.1029 DAI, AiLGNS/LGNS पूल TVL ~64.36M DAI, और 8,280 OTC ट्रेडों (~6.33M DAI वॉल्यूम) से ~1.74M DAI (1,740,671 DAI) की बचत)।"
+              "https://ailgns.dev/#/scan पर रीड-ओनली बैलेंस जांचें और https://anubispulse.com/hi/ पर लाइव पूल डेटा देखें (2026-12-15 16:30 UTC Epoch 12: LGNS ~0.103081 DAI, AiLGNS/LGNS पूल TVL ~66.24M DAI, और 8,473 OTC ट्रेडों (~6.41M DAI वॉल्यूम) से ~1.77M DAI (1,765,691.81 DAI) की बचत)।"
             ]
           ],
           "faq": [
@@ -3654,7 +3670,7 @@
     {
       "slug": "what-is-ailgns-awake-helix",
       "section": "basics",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "infobox": [
         [
           "Asset",
@@ -3694,7 +3710,7 @@
           "sections": [
             [
               "AiLGNS 在生态中的核心定位",
-              "与 LGNS 侧重原有 Origin 体系不同，AiLGNS 部署于 Anubis 主网（ID 6714），是 HelixRouter 流动性池（AiLGNS/DAI、AiLGNS/LGNS、AiLGNS/gLGNS）与 Gauge 排放结算的核心计价资产。截至 2026-12-14 16:30 UTC Epoch 12 链上快照，AiLGNS 现货约 919.73 DAI、AiLGNS/DAI 主池 TVL 约 7,807 万 DAI；单币持有者亦可通过 https://ailgns.dev/#/lpmatch 的 541 分账机制（AiLGNS 端享 50% 净收益、0 平台抽成）或「🚀 发车中 / 专收 AiLGNS」极速通道参与配对挖矿。"
+              "与 LGNS 侧重原有 Origin 体系不同，AiLGNS 部署于 Anubis 主网（ID 6714），是 HelixRouter 流动性池（AiLGNS/DAI、AiLGNS/LGNS、AiLGNS/gLGNS）与 Gauge 排放结算的核心计价资产。截至 2026-12-15 16:30 UTC Epoch 12 链上快照，AiLGNS 现货约 921.14 DAI、AiLGNS/DAI 主池 TVL 约 7,868 万 DAI；单币持有者亦可通过 https://ailgns.dev/#/lpmatch 的 541 分账机制（AiLGNS 端享 50% 净收益、0 平台抽成）或「🚀 发车中 / 专收 AiLGNS」极速通道参与配对挖矿。"
             ],
             [
               "协议官网与独立社区工具的边界",
@@ -3722,7 +3738,7 @@
           "sections": [
             [
               "Role Within Anubis Chain Liquidity",
-              "Unlike LGNS in the legacy Origin ecosystem, AiLGNS operates natively on Anubis Chain (ID 6714) as the core liquidity-pair and Gauge emission asset across AiLGNS/DAI, AiLGNS/LGNS, and AiLGNS/gLGNS pools. Per 2026-12-14 16:30 UTC Epoch 12 on-chain telemetry, AiLGNS trades near $919.73 DAI with ~$78.07M DAI TVL in the primary AiLGNS/DAI pool; single-token holders can also join LP Carpool (#/lpmatch) under the 541 split (50% net yield to AiLGNS at 0% platform cut) or dedicated AiLGNS-Only rounds."
+              "Unlike LGNS in the legacy Origin ecosystem, AiLGNS operates natively on Anubis Chain (ID 6714) as the core liquidity-pair and Gauge emission asset across AiLGNS/DAI, AiLGNS/LGNS, and AiLGNS/gLGNS pools. Per 2026-12-15 16:30 UTC Epoch 12 on-chain telemetry, AiLGNS trades near $921.14 DAI with ~$78.68M DAI TVL in the primary AiLGNS/DAI pool; single-token holders can also join LP Carpool (#/lpmatch) under the 541 split (50% net yield to AiLGNS at 0% platform cut) or dedicated AiLGNS-Only rounds."
             ],
             [
               "Protocol vs Independent Community Tooling",
@@ -3750,7 +3766,7 @@
           "sections": [
             [
               "유동성 및 배출 역할",
-              "AiLGNS/DAI·AiLGNS/LGNS·AiLGNS/gLGNS 핵심 풀의 기축 자산이자 Gauge 보상 토큰입니다. 2026-12-14 16:30 UTC Epoch 12 스냅샷 기준 AiLGNS 시세는 약 919.73 DAI, AiLGNS/DAI 풀 TVL은 약 7,807만 DAI이며, 단일 코인 보유자는 https://ailgns.dev/#/lpmatch 의 541 배분(AiLGNS 측 50% 순수익·플랫폼 수수료 0%) 및 AiLGNS 전용 채널에 참여할 수 있습니다."
+              "AiLGNS/DAI·AiLGNS/LGNS·AiLGNS/gLGNS 핵심 풀의 기축 자산이자 Gauge 보상 토큰입니다. 2026-12-15 16:30 UTC Epoch 12 스냅샷 기준 AiLGNS 시세는 약 921.14 DAI, AiLGNS/DAI 풀 TVL은 약 7,868만 DAI이며, 단일 코인 보유자는 https://ailgns.dev/#/lpmatch 의 541 배분(AiLGNS 측 50% 순수익·플랫폼 수수료 0%) 및 AiLGNS 전용 채널에 참여할 수 있습니다."
             ],
             [
               "커뮤니티 초대 링크 안내",
@@ -3774,7 +3790,7 @@
           "sections": [
             [
               "लिक्विडिटी और रिवॉर्ड भूमिका",
-              "AiLGNS प्रमुख HelixRouter पूल्स (AiLGNS/DAI, AiLGNS/LGNS, AiLGNS/gLGNS) और GaugeLPManager एमिशन का मुख्य टोकन है। 2026-12-14 16:30 UTC Epoch 12 स्नैपशॉट के अनुसार AiLGNS कीमत ~919.73 DAI और AiLGNS/DAI पूल TVL ~78.07M DAI है; सिंगल-टोकन यूज़र https://ailgns.dev/#/lpmatch पर 541 स्प्लिट (AiLGNS पक्ष को 50% नेट यील्ड, 0% प्लेटफॉर्म कट) या AiLGNS-Only दौर में भाग ले सकते हैं।"
+              "AiLGNS प्रमुख HelixRouter पूल्स (AiLGNS/DAI, AiLGNS/LGNS, AiLGNS/gLGNS) और GaugeLPManager एमिशन का मुख्य टोकन है। 2026-12-15 16:30 UTC Epoch 12 स्नैपशॉट के अनुसार AiLGNS कीमत ~921.14 DAI और AiLGNS/DAI पूल TVL ~78.68M DAI है; सिंगल-टोकन यूज़र https://ailgns.dev/#/lpmatch पर 541 स्प्लिट (AiLGNS पक्ष को 50% नेट यील्ड, 0% प्लेटफॉर्म कट) या AiLGNS-Only दौर में भाग ले सकते हैं।"
             ],
             [
               "कम्युनिटी इनवाइट लिंक",
@@ -3841,7 +3857,7 @@
             ],
             [
               "钱包配置卡顿时的标准排查步骤",
-              "当 MetaMask、OKX、Bitget 或 TokenPocket 出现余额刷新慢或交易提交失败时，可访问 https://ailgns.dev/#/rpc 测试各节点实时延迟并运行内置钱包节点指纹实测，将钱包 RPC 切换至 https://rpc.ailgns.dev 即可恢复（该节点已放开 20 DAI 单笔高 Gas 上限以适配 00:00/12:00 算力抢购；截至 2026-12-15 04:30 UTC Epoch 12 链上已稳健出块超 2,168 万个区块（#21,682,349），2026-12-15 起全站切链亦已全面兼容欧易钱包中文/非标准报错自动加链及 AA 账户 3 步手动网络添加指引）。若怀疑钱包异常，请免连接打开 https://ailgns.dev/#/scan 点顶部橙红「🔑 授权检查」按钮进行权限撤销与 EIP-7702 委托、已报失被盗钱包警示排查。"
+              "当 MetaMask、OKX、Bitget 或 TokenPocket 出现余额刷新慢或交易提交失败时，可访问 https://ailgns.dev/#/rpc 测试各节点实时延迟并运行内置钱包节点指纹实测，将钱包 RPC 切换至 https://rpc.ailgns.dev 即可恢复（该节点已放开 20 DAI 单笔高 Gas 上限以适配 00:00/12:00 算力抢购；截至 2026-12-15 16:30 UTC Epoch 12 链上已稳健出块超 2,172 万个区块（#21,725,543），2026-12-15 起全站切链亦已全面兼容欧易钱包中文/非标准报错自动加链及 AA 账户 3 步手动网络添加指引）。若怀疑钱包异常，请免连接打开 https://ailgns.dev/#/scan 点顶部橙红「🔑 授权检查」按钮进行权限撤销与 EIP-7702 委托、已报失被盗钱包警示排查。"
             ]
           ],
           "faq": [
@@ -3865,7 +3881,7 @@
             ],
             [
               "Troubleshooting Slow or Stuck Transactions",
-              "Open https://ailgns.dev/#/rpc to run live latency benchmarks and the built-in wallet RPC fingerprint test, then switch your wallet RPC URL to https://rpc.ailgns.dev whenever the default endpoint congests (supporting up to a 20 DAI single-tx gas cap for PowerLedger 00:00/12:00 UTC+8 drops; Epoch 12 exceeded 21.68M blocks (#21,682,349) as of 2026-12-15 04:30 UTC, and the 2026-12-15 wallet upgrade handles localized/non-4902 OKX errors with a clean root explorer URL and 3-step manual fallback for AA accounts). Use https://ailgns.dev/#/scan read-only via the top 'Approval Check' shortcut for ERC-20 revocation, EIP-7702 delegation checks, and flagged stolen-wallet alerts."
+              "Open https://ailgns.dev/#/rpc to run live latency benchmarks and the built-in wallet RPC fingerprint test, then switch your wallet RPC URL to https://rpc.ailgns.dev whenever the default endpoint congests (supporting up to a 20 DAI single-tx gas cap for PowerLedger 00:00/12:00 UTC+8 drops; Epoch 12 exceeded 21.68M blocks (#21,725,543) as of 2026-12-15 16:30 UTC, and the 2026-12-15 wallet upgrade handles localized/non-4902 OKX errors with a clean root explorer URL and 3-step manual fallback for AA accounts). Use https://ailgns.dev/#/scan read-only via the top 'Approval Check' shortcut for ERC-20 revocation, EIP-7702 delegation checks, and flagged stolen-wallet alerts."
             ]
           ],
           "faq": [
@@ -3889,7 +3905,7 @@
             ],
             [
               "RPC 지연 해결",
-              "https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-15 04:30 UTC Epoch 12 기준 2,168만 블록(#21,682,349) 돌파, 2026-12-15 OKX 비표준 오류 호환 및 AA 계정 3단계 수동 추가 안내 적용)로 교체하세요. 이상 거래, EIP-7702 위임 및 도난 신고 지갑 경고 여부는 https://ailgns.dev/#/scan 상단 승인 점검 버튼으로 지갑 연결 없이 확인할 수 있습니다."
+              "https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-15 16:30 UTC Epoch 12 기준 2,172만 블록(#21,725,543) 돌파, 2026-12-15 OKX 비표준 오류 호환 및 AA 계정 3단계 수동 추가 안내 적용)로 교체하세요. 이상 거래, EIP-7702 위임 및 도난 신고 지갑 경고 여부는 https://ailgns.dev/#/scan 상단 승인 점검 버튼으로 지갑 연결 없이 확인할 수 있습니다."
             ]
           ],
           "faq": [
@@ -3913,7 +3929,7 @@
             ],
             [
               "RPC धीमा होने पर क्या करें?",
-              "https://ailgns.dev/#/rpc पर लाइव लेटेंसी और वॉलेट RPC फिंगरप्रिंट जांचकर https://rpc.ailgns.dev सेट करें (20 DAI तक सिंगल-TX गैस कैप समर्थित; 2026-12-15 04:30 UTC Epoch 12 तक 21.68M+ ब्लॉक (#21,682,349), तथा 2026-12-15 को OKX स्थानीयकृत त्रुटि कोड और AA अकाउंट 3-स्टेप मैनुअल गाइड भी जोड़ी गई है)। अनुमति रद्द करने, EIP-7702 जांच और चोरी हुए वॉलेट की चेतावनी बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर देखें।"
+              "https://ailgns.dev/#/rpc पर लाइव लेटेंसी और वॉलेट RPC फिंगरप्रिंट जांचकर https://rpc.ailgns.dev सेट करें (20 DAI तक सिंगल-TX गैस कैप समर्थित; 2026-12-15 16:30 UTC Epoch 12 तक 21.72M+ ब्लॉक (#21,725,543), तथा 2026-12-15 को OKX स्थानीयकृत त्रुटि कोड और AA अकाउंट 3-स्टेप मैनुअल गाइड भी जोड़ी गई है)। अनुमति रद्द करने, EIP-7702 जांच और चोरी हुए वॉलेट की चेतावनी बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर देखें।"
             ]
           ],
           "faq": [
@@ -3976,7 +3992,7 @@
             ],
             [
               "撤单与到期取回机制",
-              "挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-15 04:30 UTC 公开统计已通过 OTC 机制累计成交 8,355 笔（成交额约 634.86 万 DAI）、为用户节省超 174.6 万 DAI（1,746,202.83 DAI）滑点与税损。2026-12-14 起，#/scan 中的 OTC 成交详情页新增顶部「← 返回」按钮一键回原账本，并在他人「一键扫单」批量成交中默认聚焦展示你自己的挂单（数量、单价、累计已卖与本笔实收），其余他人挂单折叠收纳至底部。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。"
+              "挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-15 16:30 UTC 公开统计已通过 OTC 机制累计成交 8,473 笔（成交额约 641.41 万 DAI）、为用户节省超 176.5 万 DAI（1,765,691.81 DAI）滑点与税损；且自 2026-12-15 起，OTC 与 #/trade 发布挂单默认预填第 1 位最快成交推荐价（买单比买一高 1 档且不高于卖一，卖单比卖一低 1 档且不低于买一，可随时手改）。2026-12-14 起，#/scan 中的 OTC 成交详情页新增顶部「← 返回」按钮一键回原账本，并在他人「一键扫单」批量成交中默认聚焦展示你自己的挂单（数量、单价、累计已卖与本笔实收），其余他人挂单折叠收纳至底部。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。"
             ]
           ],
           "faq": [
@@ -4000,7 +4016,7 @@
             ],
             [
               "Zero-Fee Cancellations & Cost Modeling",
-              "Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). The AiLGNS orderbook also features 3 parallel non-custodial market-making bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS total auto-renewing capacity); as of 2026-12-15 04:30 UTC telemetry, community OTC escrow has settled 8,355 trades (~6.35M DAI volume, 6,348,579 DAI) and saved ~$1.75M DAI (1,746,202.83 DAI) compared with AMM sell taxes. Since 2026-12-14, OTC fill detail pages in #/scan feature a top '<- Back' button to return to the wallet ledger and default-focus batch sweep fills on your own order while collapsing unrelated makers' orders below. Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ ."
+              "Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). The AiLGNS orderbook also features 3 parallel non-custodial market-making bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS total auto-renewing capacity); as of 2026-12-15 16:30 UTC telemetry, community OTC escrow has settled 8,473 trades (~6.41M DAI volume, 6,414,096 DAI) and saved ~$1.77M DAI (1,765,691.81 DAI) compared with AMM sell taxes. Additionally, since 2026-12-15, OTC and #/trade order forms prefill a default fastest-fill price (1 tick above top bid <= best ask for buys; 1 tick below best ask >= best bid for sells, editable anytime). Since 2026-12-14, OTC fill detail pages in #/scan feature a top '<- Back' button to return to the wallet ledger and default-focus batch sweep fills on your own order while collapsing unrelated makers' orders below. Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ ."
             ]
           ],
           "faq": [
@@ -4024,7 +4040,7 @@
             ],
             [
               "비용 시뮬레이션",
-              "미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-15 04:30 UTC 기준 누적 8,355건 체결(거래대금 약 634.86만 DAI)로 174.6만 DAI(1,746,202.83 DAI) 이상의 세금·슬리피지를 절감했으며, 2026-12-14부터 #/scan OTC 체결 상세 상단에 '← 뒤로' 버튼과 일괄 스윕 시 본인 주문만 우선 표시하고 타인 주문을 하단으로 접는 집중 보기가 적용되었습니다. https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다."
+              "미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-15 16:30 UTC 기준 누적 8,473건 체결(거래대금 약 641.41만 DAI)로 176.5만 DAI(1,765,691.81 DAI) 이상의 세금·슬리피지를 절감했으며, 2026-12-15부터 OTC·#/trade 주문창에 최속 체결 1순위 추천가(매수는 매수 1호가 +1틱·매도 1호가 이하, 매도는 매도 1호가 -1틱·매수 1호가 이상)가 기본 입력됩니다. 또한 2026-12-14부터 #/scan OTC 체결 상세 상단에 '← 뒤로' 버튼과 일괄 스윕 시 본인 주문만 우선 표시하고 타인 주문을 하단으로 접는 집중 보기가 적용되었습니다. https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다."
             ]
           ],
           "faq": [
@@ -4048,7 +4064,7 @@
             ],
             [
               "बचत की गणना करें",
-              "बिना भरे या एक्सपायर हुए ऑर्डर 0% प्लेटफॉर्म शुल्क पर वॉलेट में लौट आते हैं। AiLGNS ऑर्डरबुक में 3 समानांतर नॉन-कस्टोडियल मार्केट-मेकिंग बॉट क्यू (0xf0bbdc646977dbfef6d693227b7893283eba820d, कुल 600 AiLGNS क्षमता) भी जुड़ी हैं। 2026-12-15 04:30 UTC तक 8,355 ट्रेड (~6.35M DAI वॉल्यूम) से ~1.75M DAI (1,746,202.83 DAI) की बचत हुई है, और 2026-12-14 से #/scan OTC ऑर्डर डिटेल पेज पर '<- Back' बटन व बैच स्वीप में केवल आपके अपने ऑर्डर पर फोकस व्यू जोड़ा गया है। https://anubispulse.com/hi/tools/ से तुलना करें।"
+              "बिना भरे या एक्सपायर हुए ऑर्डर 0% प्लेटफॉर्म शुल्क पर वॉलेट में लौट आते हैं। AiLGNS ऑर्डरबुक में 3 समानांतर नॉन-कस्टोडियल मार्केट-मेकिंग बॉट क्यू (0xf0bbdc646977dbfef6d693227b7893283eba820d, कुल 600 AiLGNS क्षमता) भी जुड़ी हैं। 2026-12-15 16:30 UTC तक 8,473 ट्रेड (~6.41M DAI वॉल्यूम, 6,414,096 DAI) से ~1.77M DAI (1,765,691.81 DAI) की बचत हुई है, तथा 2026-12-15 से OTC व #/trade में सबसे तेज़ निष्पादन हेतु प्रथम-रैंक अनुशंसित मूल्य (खरीद हेतु शीर्ष बिड से 1 टिक ऊपर व बिक्री हेतु न्यूनतम आस्क से 1 टिक नीचे) स्वतः प्री-फिल होता है, और 2026-12-14 से #/scan OTC ऑर्डर डिटेल पेज पर '<- Back' बटन व बैच स्वीप में केवल आपके अपने ऑर्डर पर फोकस व्यू जोड़ा गया है। https://anubispulse.com/hi/tools/ से तुलना करें।"
             ]
           ],
           "faq": [
@@ -4067,7 +4083,7 @@
     {
       "slug": "what-is-glgns-and-p2p-collateral-lending",
       "section": "basics",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "infobox": [
         [
           "Asset",
@@ -4107,7 +4123,7 @@
           "sections": [
             [
               "gLGNS 精度、2% 卖出税与即时做市（GlgnsInstantMM）",
-              "gLGNS 为 18 位精度、单枚价值高，下单前务必核对小数位（常见为 0.00x 或 0.0x 枚）。其原生合约在卖出时会扣除 2% 卖出币税，在 https://ailgns.dev/#/otc/glgns 可一键直连无管理员合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b）原子秒买秒卖（1% OTC 手续费）；自 2026-12-10 起，gLGNS 一键秒卖与流动性助手（#/earn）gLGNS 换 DAI 的滑点保护均已精确计入该 2% 合约卖出税，确保保底到账与链上实际结算一致，避免误报 SLIPPAGE 失败。 截至 2026-12-14 16:30 UTC Epoch 12 链上快照，gLGNS 现货约 84,507.92 DAI，AiLGNS/gLGNS 流动池 TVL 约 656 万 DAI（粗算年化约 238.4%），GlgnsInstantMM 提供双向各 6 gLGNS（合计约 100 万 DAI）即时非托管深度。"
+              "gLGNS 为 18 位精度、单枚价值高，下单前务必核对小数位（常见为 0.00x 或 0.0x 枚）。其原生合约在卖出时会扣除 2% 卖出币税，在 https://ailgns.dev/#/otc/glgns 可一键直连无管理员合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b）原子秒买秒卖（1% OTC 手续费）；自 2026-12-10 起，gLGNS 一键秒卖与流动性助手（#/earn）gLGNS 换 DAI 的滑点保护均已精确计入该 2% 合约卖出税，确保保底到账与链上实际结算一致，避免误报 SLIPPAGE 失败。 截至 2026-12-15 16:30 UTC Epoch 12 链上快照，gLGNS 现货约 84,637.76 DAI，AiLGNS/gLGNS 流动池 TVL 约 665.8 万 DAI（粗算年化约 234.3%），GlgnsInstantMM 提供双向各 6 gLGNS（合计约 100 万 DAI）即时非托管深度。"
             ],
             [
               "点对点抵押借贷合约原理（无价格清算、到期履约）",
@@ -4143,7 +4159,7 @@
           "sections": [
             [
               "Unit Value, 2% Contract Sell Tax & GlgnsInstantMM",
-              "Because 1 gLGNS carries high DAI spot value (18 decimals), always verify leading decimals carefully. Selling gLGNS triggers a 2% token contract sell tax; at https://ailgns.dev/#/otc/glgns , the adminless GlgnsInstantMM contract (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) enables atomic instant buys and sells (1% OTC fee). Since 2026-12-10, slippage checks on both one-click instant sells and Liquidity Helper (#/earn) gLGNS-to-DAI swaps explicitly account for the 2% token sell tax so minimum-received quotes align accurately with on-chain settlement. Per the 2026-12-14 16:30 UTC Epoch 12 chain snapshot, gLGNS trades near 84,507.92 DAI with ~6.56M DAI TVL (~238.4% gross APR) in the AiLGNS/gLGNS pool, supported by 6+6 gLGNS (~1M DAI two-sided) non-custodial depth on GlgnsInstantMM."
+              "Because 1 gLGNS carries high DAI spot value (18 decimals), always verify leading decimals carefully. Selling gLGNS triggers a 2% token contract sell tax; at https://ailgns.dev/#/otc/glgns , the adminless GlgnsInstantMM contract (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) enables atomic instant buys and sells (1% OTC fee). Since 2026-12-10, slippage checks on both one-click instant sells and Liquidity Helper (#/earn) gLGNS-to-DAI swaps explicitly account for the 2% token sell tax so minimum-received quotes align accurately with on-chain settlement. Per the 2026-12-15 16:30 UTC Epoch 12 chain snapshot, gLGNS trades near 84,637.76 DAI with ~6.66M DAI TVL (~234.3% gross APR) in the AiLGNS/gLGNS pool, supported by 6+6 gLGNS (~1M DAI two-sided) non-custodial depth on GlgnsInstantMM."
             ],
             [
               "Fixed-Term P2P DAI Lending (No Price-Oracle Liquidation)",
@@ -4179,7 +4195,7 @@
           "sections": [
             [
               "소수점 주의, 2% 매도세 및 GlgnsInstantMM",
-              "1 gLGNS 단가가 높으므로 소수점 자릿수를 반드시 확인하세요. 매도 시 토큰 컨트랙트 2% 매도세가 차감되며, https://ailgns.dev/#/otc/glgns 에서 무관리자 GlgnsInstantMM 컨트랙트(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, OTC 1% 수수료)로 즉시 매매할 수 있습니다. 2026-12-10부터 원클릭 즉시 매도 및 유동성 도우미(#/earn) gLGNS->DAI 스왑의 슬리피지 보호에 2% 매도세가 정확히 반영되어 오탐 실패를 방지합니다. 2026-12-14 16:30 UTC Epoch 12 스냅샷 기준 gLGNS 시세는 약 84,507.92 DAI, AiLGNS/gLGNS 풀 TVL은 약 656만 DAI(총 연이율 약 238.4%)이며 GlgnsInstantMM 양방향 각 6 gLGNS(약 100만 DAI) 유동성을 제공합니다."
+              "1 gLGNS 단가가 높으므로 소수점 자릿수를 반드시 확인하세요. 매도 시 토큰 컨트랙트 2% 매도세가 차감되며, https://ailgns.dev/#/otc/glgns 에서 무관리자 GlgnsInstantMM 컨트랙트(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, OTC 1% 수수료)로 즉시 매매할 수 있습니다. 2026-12-10부터 원클릭 즉시 매도 및 유동성 도우미(#/earn) gLGNS->DAI 스왑의 슬리피지 보호에 2% 매도세가 정확히 반영되어 오탐 실패를 방지합니다. 2026-12-15 16:30 UTC Epoch 12 스냅샷 기준 gLGNS 시세는 약 84,637.76 DAI, AiLGNS/gLGNS 풀 TVL은 약 666만 DAI(총 연이율 약 234.3%)이며 GlgnsInstantMM 양방향 각 6 gLGNS(약 100만 DAI) 유동성을 제공합니다."
             ],
             [
               "가격 청산 없는 고정 만기 P2P 담보 대출",
@@ -4211,7 +4227,7 @@
           "sections": [
             [
               "डेसीमल सावधानी, 2% सेल टैक्स और GlgnsInstantMM",
-              "1 gLGNS की कीमत अधिक होने के कारण दशमलव अंक ध्यान से जांचें। बेचते समय 2% कॉन्ट्रैक्ट सेल टैक्स कटता है, और https://ailgns.dev/#/otc/glgns पर एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 1% OTC शुल्क) से एटॉमिक खरीद-बिक्री हो सकती है। 2026-12-10 से इंस्टेंट सेल और लिक्विडिटी हेल्पर (#/earn) के स्लिपेज चेक में 2% सेल टैक्स को सटीक रूप से शामिल किया गया है। 2026-12-14 16:30 UTC Epoch 12 स्नैपशॉट के अनुसार gLGNS ~84,507.92 DAI पर ट्रेड करता है और AiLGNS/gLGNS पूल का TVL ~6.56M DAI (~238.4% ग्रॉस APR) है, जिसे GlgnsInstantMM पर दोनों तरफ 6+6 gLGNS (~1M DAI) गहराई का समर्थन प्राप्त है।"
+              "1 gLGNS की कीमत अधिक होने के कारण दशमलव अंक ध्यान से जांचें। बेचते समय 2% कॉन्ट्रैक्ट सेल टैक्स कटता है, और https://ailgns.dev/#/otc/glgns पर एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 1% OTC शुल्क) से एटॉमिक खरीद-बिक्री हो सकती है। 2026-12-10 से इंस्टेंट सेल और लिक्विडिटी हेल्पर (#/earn) के स्लिपेज चेक में 2% सेल टैक्स को सटीक रूप से शामिल किया गया है। 2026-12-15 16:30 UTC Epoch 12 स्नैपशॉट के अनुसार gLGNS ~84,637.76 DAI पर ट्रेड करता है और AiLGNS/gLGNS पूल का TVL ~6.66M DAI (~234.3% ग्रॉस APR) है, जिसे GlgnsInstantMM पर दोनों तरफ 6+6 gLGNS (~1M DAI) गहराई का समर्थन प्राप्त है।"
             ],
             [
               "बिना प्राइस लिक्विडेशन वाला फिक्स्ड-टर्म P2P लेंडिंग नियम",

@@ -520,6 +520,14 @@
       "en": "Clicking 0-Gas One-Click Compound on #/lpmatch queues dividends into the active open carpool round; under 2026-12-15 millisecond weighting, yield accrues from the round's actual pool-launch timestamp.",
       "ko": "#/lpmatch에서 0가스 원클릭 복리를 실행하면 배당이 현재 모집 회차의 대기 지분으로 편입되며, 2026-12-15 밀리초 가중치 기준에 따라 해당 회차의 실제 풀 출발 시점부터 이자가 산정됩니다.",
       "hi": "#/lpmatch पर 0-गैस कंपाउंड दबाने से लाभांश खुले राउंड में queued हो जाता है और 2026-12-15 मिलीसेकंड नियम के तहत राउंड के वास्तविक पूल-लॉन्च समय से ब्याज शुरू होता है।"
+    },
+    {
+      "id": "otc-fastest-fill-recommended-price",
+      "term": "OTC Fastest-Fill Recommended Price",
+      "zh": "2026-12-15 上线的 OTC（#/otc）与专业盘口（#/trade）默认挂单推荐价规则：发布挂单或切换方向时，买单自动预填比买一高 1 档且不高于卖一的价格，卖单自动预填比卖一低 1 档且不低于买一的价格（并约束在 -5%～+5% / LP ±10% 合法区间内），助挂单直接排第 1 位最快成交，随时可手改或一键填回。",
+      "en": "Order-entry prefill rule introduced on 2026-12-15 across https://ailgns.dev/#/otc and #/trade: buy orders auto-prefill 1 tick above the top bid (capped at the best ask) and sell orders auto-prefill 1 tick below the best ask (floored at the best bid), clamped within the valid -5% to +5% (and LP +/-10%) band to rank first for rapid execution while remaining editable.",
+      "ko": "2026-12-15 OTC(#/otc) 및 프로 호가창(#/trade)에 적용된 기본 최속 체결 추천가 규칙입니다. 매수 시 1순위 매수가보다 1호가 위(최저 매도가 이하), 매도 시 1순위 매도가보다 1호가 아래(최고 매수가 이상)로 합법 구간(-5%~+5%, LP ±10%) 내 최우선 호가가 자동 입력되며 언제든 수정할 수 있습니다.",
+      "hi": "2026-12-15 को https://ailgns.dev/#/otc और #/trade पर लागू डिफ़ॉल्ट फ़ास्टेस्ट-फ़िल मूल्य नियम: खरीद ऑर्डर शीर्ष बिड से 1 टिक ऊपर (न्यूनतम आस्क से अधिक नहीं) और बिक्री ऑर्डर न्यूनतम आस्क से 1 टिक नीचे (शीर्ष बिड से कम नहीं) कानूनी -5% से +5% (व LP +/-10%) सीमा में स्वतः प्री-फ़िल होता है और कभी भी बदला जा सकता है।"
     }
   ]
 }

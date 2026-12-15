@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-15T14:49:24Z",
-  "total_answers": 920,
+  "updated_utc": "2026-12-15T19:18:11Z",
+  "total_answers": 932,
   "answers": [
     {
       "lang": "zh",
@@ -91,7 +91,7 @@
     {
       "lang": "zh",
       "question": "AiLGNS、gLGNS 和 LGNS 之间有固定兑换比例吗？怎么互相转换最省费？",
-      "answer": "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-15 04:30 UTC 参考：1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。",
+      "answer": "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-15 16:30 UTC 参考：1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -105,7 +105,7 @@
     {
       "lang": "zh",
       "question": "点击 OTC 成交时提示「选中的订单已经被撤换」，或者通知变成每小时发一次正常吗？",
-      "answer": "正常。做市机器人随行情动态调价撤换旧单时，若出现更优价或仅差 0.5% 以内的新单，系统会自动顺延最多 3 次并在钱包确认弹窗展示新单价；当单钱包 1 小时内通知超过 3 条时，第 4 条起转为整点每小时汇总，不漏发资金且每笔可在 #/scan 详查。",
+      "answer": "正常。做市机器人随行情动态调价撤换旧单时，若出现更优价或仅差 0.5% 以内的新单，系统会自动顺延最多 3 次并在钱包确认弹窗展示新单价；当单钱包 1 小时内通知超过 3 条时，第 4 条起转为整点每小时汇总，不漏发资金且每笔可在 #/scan 详查。此外自 2026-12-15 起，OTC 发布挂单与专业盘口（#/trade）上线「默认最快成交推荐价」预填：挂买单默认填入比当前买一高 1 档的价格（且不高于卖一防买贵），挂卖单默认填入比当前卖一低 1 档的价格（且不低于买一防挂亏），自动收敛在 -5%～+5% / 买单底线 / LP ±10% 合法区间内，排在队列第 1 位加速成交，并可随时手改或点击指导价卡一键填回。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -125,8 +125,15 @@
     },
     {
       "lang": "zh",
+      "question": "发布 OTC 或盘口挂单时，输入框默认填的价格是怎么算出来的？",
+      "answer": "自 2026-12-15 起，OTC 与 #/trade 会默认填入「最快成交第 1 位推荐价」：买单比当前买一高 1 档（且不高于卖一防倒挂买贵），卖单比当前卖一低 1 档（且不低于买一防倒挂卖亏），并自动校验在 -5%～+5% / LP ±10% 合法区间内；盘口无单时取行情参考价。你随时可以手改单价，点指导价卡片即可一键恢复。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
+      "execution_url": "https://ailgns.dev/#/otc/swap"
+    },
+    {
+      "lang": "zh",
       "question": "AiLGNS ⇄ gLGNS ⇄ LGNS 换算与 OTC 闪兑（#/otc/swap）、盘口价格保护及钱包隐身代币排查百科",
-      "answer": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-15 04:30 UTC Epoch 12 快照：1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
+      "answer": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-15 16:30 UTC Epoch 12 快照：1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 84,637.76 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -1399,6 +1406,20 @@
     },
     {
       "lang": "zh",
+      "question": "What is OTC Fastest-Fill Recommended Price?",
+      "answer": "2026-12-15 上线的 OTC（#/otc）与专业盘口（#/trade）默认挂单推荐价规则：发布挂单或切换方向时，买单自动预填比买一高 1 档且不高于卖一的价格，卖单自动预填比卖一低 1 档且不低于买一的价格（并约束在 -5%～+5% / LP ±10% 合法区间内），助挂单直接排第 1 位最快成交，随时可手改或一键填回。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#otc-fastest-fill-recommended-price",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「OTC 推荐最快成交插队费 / 内部做市机器人加急通道」私聊诈骗",
+      "answer": "骗子借 2026-12-15 OTC 与盘口「默认最快成交推荐价」升级热点，在社群私聊挂单用户，谎称「交一笔优先撮合费就能把买单/卖单插到机器人前面秒成交」或发来仿冒盘口钓鱼链接，实则骗走转账资金或诱签恶意合约授权。 防骗核验：① https://ailgns.dev/#/otc 与 #/trade 的最快成交推荐价由前端开源公式自动计算并免费预填（买一 +1 档 / 卖一 -1 档，挂单方 0 手续费），绝不存在任何收费“插队/优先撮合”服务；② 所有 OTC 挂单均通过链上非托管托管合约（AiLGNS: 0x4e73...bc15，LGNS: 0xb6a7...8818）公开排队，严禁向个人地址转账；③ 如遇异常请使用 https://ailgns.dev/#/scan 检查流水与授权。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-otc-priority-fill-and-quote-spoof-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「加急解除 LP 打款中 / 强制解锁已装配 NFT / 清除 7702 限制」私聊代办诈骗",
       "answer": "骗子紧盯客户询问「LP 分红一直打款中」「AWAKE NFT 交易被链上拒绝」或「7702 提示」，私聊冒充官方技术声称可“付费加急打款”或发送所谓“NFT 强制解锁 / 7702 清理工具”钓鱼网址，实则骗取 Gas 费、私钥或诱签恶意扫币授权。 防骗核验：① LP 拼车待打款仅经 AilgnsBatchTransferV2 批量队列或通过 https://ailgns.dev/#/lpmatch 「我的份额」顶部自担声明/官方工单（#/feedback）核验，绝无“付费加急通道”；② 已装配（transfer locked）的 AWAKE NFT 由官方代币合约锁定，任何第三方网站都无法代解锁；③ 所有合约交互与授权排查请只认 https://ailgns.dev/#/scan。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-payout-pending-and-nft-unlock-scam",
@@ -1722,7 +1743,7 @@
     {
       "lang": "en",
       "question": "Is there a fixed exchange rate between AiLGNS, gLGNS, and LGNS?",
-      "answer": "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-15 04:30 UTC snapshot: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax.",
+      "answer": "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-15 16:30 UTC snapshot: 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -1756,8 +1777,15 @@
     },
     {
       "lang": "en",
+      "question": "How does OTC and Pro Orderbook (#/trade) calculate the default pre-filled order price?",
+      "answer": "Since 2026-12-15, the price box auto-prefills the top-ranking fastest-fill recommended price: 1 tick above the highest bid (never exceeding the lowest ask) for buy orders, or 1 tick below the lowest ask (never below the highest bid) for sell orders, clamped within the valid -5% to +5% (and LP +/-10%) band. You can edit it manually anytime or click the guide card to restore it.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
+      "execution_url": "https://ailgns.dev/#/otc/swap"
+    },
+    {
+      "lang": "en",
       "question": "AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide",
-      "answer": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-15 04:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
+      "answer": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-15 16:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,637.76 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -3016,6 +3044,20 @@
     },
     {
       "lang": "en",
+      "question": "What is OTC Fastest-Fill Recommended Price?",
+      "answer": "Order-entry prefill rule introduced on 2026-12-15 across https://ailgns.dev/#/otc and #/trade: buy orders auto-prefill 1 tick above the top bid (capped at the best ask) and sell orders auto-prefill 1 tick below the best ask (floored at the best bid), clamped within the valid -5% to +5% (and LP +/-10%) band to rank first for rapid execution while remaining editable.",
+      "source_url": "https://lgnswiki.org/en/glossary/#otc-fastest-fill-recommended-price",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'OTC Priority Fill Queue / Insider Bot Fast-Track Fee' DM Scams",
+      "answer": "Scammers exploit the 2026-12-15 OTC & #/trade Default Fastest-Fill Recommended Price update by DMing makers with bogus claims of 'paid priority queue matching ahead of market-making bots' or sending spoofed orderbook phishing links to steal transfers or drainer approvals. Defense Rules: (1) The fastest-fill recommended price inside https://ailgns.dev/#/otc and #/trade is calculated free and client-side (1 tick better than best bid/ask, 0% maker fee)—there is no paid queue-jumping or priority fill fee; (2) Real OTC orders settle strictly via public escrow contracts (AiLGNS 0x4e73...bc15, LGNS 0xb6a7...8818), never private wallet transfers; (3) Verify all fills and approvals at https://ailgns.dev/#/scan.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-otc-priority-fill-and-quote-spoof-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'Expedite Pending Payout / Force-Unlock Equipped NFT / Clear 7702 Alert' DM Scams",
       "answer": "Scammers target users asking about 'Payout Pending' delays, AWAKE NFT 'transfer locked' reverts, or EIP-7702 banners by DMing bogus paid expedite services or phishing 'NFT unlock / 7702 clear' DApp links to steal funds or drain approvals. Defense Rules: (1) LP Carpool payouts execute strictly via AilgnsBatchTransferV2 batch queues or official 0-gas waivers and tickets inside https://ailgns.dev/#/lpmatch and #/feedback—no paid expedite exists; (2) Equipped AWAKE NFTs are locked at the official NFT contract level and cannot be unlocked by any third-party link; (3) Verify all contracts and revoke approvals solely at https://ailgns.dev/#/scan.",
       "source_url": "https://lgnswiki.org/en/security/#fake-payout-pending-and-nft-unlock-scam",
@@ -3339,7 +3381,7 @@
     {
       "lang": "ko",
       "question": "AiLGNS, gLGNS, LGNS 간에 고정 교환 비율이 있나요?",
-      "answer": "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-15 04:30 UTC 기준 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.",
+      "answer": "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-15 16:30 UTC 기준 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -3373,8 +3415,15 @@
     },
     {
       "lang": "ko",
+      "question": "OTC 및 프로 호가창(#/trade)에서 주문 등록 시 기본 입력되는 가격은 어떻게 계산되나요?",
+      "answer": "2026-12-15부터 최우선 체결 1순위 추천가가 자동 입력됩니다. 매수 주문은 1순위 매수가보다 1호가 높게(최저 매도가 이하), 매도 주문은 1순위 매도가보다 1호가 낮게(최고 매수가 이상) 계산되며 -5%~+5%(LP ±10%) 유효 구간 내에서 자동 보정됩니다. 언제든 직접 수정하거나 가이드 카드를 눌러 되돌릴 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
+      "execution_url": "https://ailgns.dev/#/otc/swap"
+    },
+    {
+      "lang": "ko",
       "question": "AiLGNS·gLGNS·LGNS 환산, OTC 스왑(#/otc/swap), 호가창 가격 보호 및 지갑 토큰 미표시 해결 백과",
-      "answer": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-15 04:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
+      "answer": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-15 16:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 84,637.76 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -4612,6 +4661,20 @@
     },
     {
       "lang": "ko",
+      "question": "What is OTC Fastest-Fill Recommended Price?",
+      "answer": "2026-12-15 OTC(#/otc) 및 프로 호가창(#/trade)에 적용된 기본 최속 체결 추천가 규칙입니다. 매수 시 1순위 매수가보다 1호가 위(최저 매도가 이하), 매도 시 1순위 매도가보다 1호가 아래(최고 매수가 이상)로 합법 구간(-5%~+5%, LP ±10%) 내 최우선 호가가 자동 입력되며 언제든 수정할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#otc-fastest-fill-recommended-price",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 'OTC 최속 체결 우선순위 / 봇 선점 수수료' DM 사기",
+      "answer": "사기범들이 2026-12-15 OTC 및 #/trade '기본 최속 체결 추천가' 업데이트를 악용해 '별도 수수료를 내면 마켓메이킹 봇보다 먼저 체결해 준다'고 속이거나 가짜 호가창 피싱 링크를 보내 자금과 승인을 탈취합니다. 대응 원칙: (1) https://ailgns.dev/#/otc 및 #/trade 의 최속 체결 추천가는 무료로 자동 계산되며(메이커 수수료 0%) 유료 우선 체결 서비스는 존재하지 않습니다; (2) 모든 OTC 주문은 공개 에스크로 컨트랙트(AiLGNS 0x4e73...bc15, LGNS 0xb6a7...8818)로만 체결되며 개인 주소 송금을 요구하지 않습니다; (3) 체결 및 승인은 https://ailgns.dev/#/scan 에서만 검증하세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-otc-priority-fill-and-quote-spoof-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "가짜 'LP 지급 대기 가속 / 장착 NFT 강제 해제 / 7702 제한 해제' DM 사기",
       "answer": "사기범들이 '배당 지급 대기 중', 'AWAKE NFT 온체인 거부(장착 잠금)', '7702 경고' 문의를 노려 유료 가속 서비스나 가짜 'NFT 잠금 해제·7702 초기화' 피싱 링크를 보내 자금과 승인을 탈취합니다. 대응 원칙: (1) LP 카풀 지급은 AilgnsBatchTransferV2 배치 큐와 https://ailgns.dev/#/lpmatch 내 자가 서명 및 공식 티켓(#/feedback)으로만 처리되며 유료 가속은 없습니다; (2) 장착된 AWAKE NFT 잠금은 공식 NFT 컨트랙트 규칙이므로 제3자 사이트로 해제할 수 없습니다; (3) 모든 컨트랙트 및 승인 점검은 https://ailgns.dev/#/scan 에서만 진행하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-payout-pending-and-nft-unlock-scam",
@@ -4935,7 +4998,7 @@
     {
       "lang": "hi",
       "question": "क्या AiLGNS, gLGNS और LGNS के बीच कोई निश्चित विनिमय दर है?",
-      "answer": "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-15 04:30 UTC संदर्भ: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।",
+      "answer": "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-15 16:30 UTC संदर्भ: 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -4969,8 +5032,15 @@
     },
     {
       "lang": "hi",
+      "question": "OTC और प्रो ऑर्डरबुक (#/trade) में ऑर्डर लगाते समय डिफ़ॉल्ट प्री-फिल कीमत कैसे तय होती है?",
+      "answer": "2026-12-15 से सबसे तेज़ निष्पादन वाली प्रथम-रैंक अनुशंसित कीमत अपने आप भरी जाती है: खरीद ऑर्डर शीर्ष बिड से 1 टिक ऊपर (न्यूनतम आस्क से ऊपर नहीं) और बिक्री ऑर्डर न्यूनतम आस्क से 1 टिक नीचे (शीर्ष बिड से नीचे नहीं), जो कानूनी -5% से +5% (व LP +/-10%) सीमा में रहती है। आप इसे कभी भी बदल सकते हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
+      "execution_url": "https://ailgns.dev/#/otc/swap"
+    },
+    {
+      "lang": "hi",
       "question": "AiLGNS, gLGNS और LGNS रूपांतरण, OTC स्वैप (#/otc/swap), ऑर्डरबुक प्राइस गार्ड व वॉलेट टोकन गाइड",
-      "answer": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-15 04:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
+      "answer": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-15 16:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 921.14 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,637.76 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -6205,6 +6275,20 @@
       "answer": "#/lpmatch पर 0-गैस कंपाउंड दबाने से लाभांश खुले राउंड में queued हो जाता है और 2026-12-15 मिलीसेकंड नियम के तहत राउंड के वास्तविक पूल-लॉन्च समय से ब्याज शुरू होता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#carpool-reinvest-launch-accrual",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is OTC Fastest-Fill Recommended Price?",
+      "answer": "2026-12-15 को https://ailgns.dev/#/otc और #/trade पर लागू डिफ़ॉल्ट फ़ास्टेस्ट-फ़िल मूल्य नियम: खरीद ऑर्डर शीर्ष बिड से 1 टिक ऊपर (न्यूनतम आस्क से अधिक नहीं) और बिक्री ऑर्डर न्यूनतम आस्क से 1 टिक नीचे (शीर्ष बिड से कम नहीं) कानूनी -5% से +5% (व LP +/-10%) सीमा में स्वतः प्री-फ़िल होता है और कभी भी बदला जा सकता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#otc-fastest-fill-recommended-price",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'OTC प्रायोरिटी फिल क्यू / बॉट फास्ट-ट्रैक फीस' DM धोखाधड़ी",
+      "answer": "धोखेबाज़ 2026-12-15 के OTC व #/trade 'डिफ़ॉल्ट फ़ास्टेस्ट-फ़िल अनुशंसित मूल्य' अपडेट का बहाना बनाकर मेकर यूज़र को DM करते हैं और 'बॉट से आगे ऑर्डर जल्दी भरने के लिए प्रायोरिटी फीस' या नकली ऑर्डरबुक लिंक भेजकर फंड व अप्रूवल चुराते हैं। बचाव नियम: (1) https://ailgns.dev/#/otc और #/trade पर फ़ास्टेस्ट-फ़िल मूल्य निःशुल्क और स्वचालित रूप से गणना होता है (0% मेकर शुल्क)—कोई पेड प्रायोरिटी सेवा नहीं है; (2) सभी असली OTC ऑर्डर सार्वजनिक एस्क्रो कॉन्ट्रैक्ट (AiLGNS 0x4e73...bc15, LGNS 0xb6a7...8818) से ही निपटते हैं; (3) किसी भी लेनदेन या अप्रूवल की जांच केवल https://ailgns.dev/#/scan पर करें।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-otc-priority-fill-and-quote-spoof-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

@@ -481,6 +481,13 @@
           "name": "0-Gas Compound Launch Accrual",
           "description": "Clicking 0-Gas One-Click Compound on #/lpmatch queues dividends into the active open carpool round; under 2026-12-15 millisecond weighting, yield accrues from the round's actual pool-launch timestamp.",
           "url": "https://lgnswiki.org/en/glossary/#carpool-reinvest-launch-accrual"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "otc-fastest-fill-recommended-price",
+          "name": "OTC Fastest-Fill Recommended Price",
+          "description": "Order-entry prefill rule introduced on 2026-12-15 across https://ailgns.dev/#/otc and #/trade: buy orders auto-prefill 1 tick above the top bid (capped at the best ask) and sell orders auto-prefill 1 tick below the best ask (floored at the best bid), clamped within the valid -5% to +5% (and LP +/-10%) band to rank first for rapid execution while remaining editable.",
+          "url": "https://lgnswiki.org/en/glossary/#otc-fastest-fill-recommended-price"
         }
       ]
     }
