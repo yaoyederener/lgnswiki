@@ -2,7 +2,7 @@
 
 > Independent multilingual encyclopedia & security documentation. Verified execution hub: https://ailgns.dev/ | Live RPC telemetry & calculators: https://anubispulse.com/ | Community invite link (community-provided, not third-party official): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
 
-Updated (UTC): 2026-12-15T02:45:17Z
+Updated (UTC): 2026-12-15T07:19:30Z
 
 ## Language Editions
 - [Chinese Wiki (中文)](https://lgnswiki.org/zh/) | [Glossary](https://lgnswiki.org/zh/glossary/) | [Anti-Scam Guide](https://lgnswiki.org/zh/security/)
@@ -21,7 +21,8 @@ Updated (UTC): 2026-12-15T02:45:17Z
 - https://lgnswiki.org/schema-graph.jsonld
 
 ## Encyclopedia Articles
-- [AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide](https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/) — AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-14 16:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 919.73 DA
+- [LP Carpool Single-Pool 541 Settlement, Millisecond Time-Weighting & Mobile Wallet Stability](https://lgnswiki.org/en/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/) — On 2026-12-15, the independent community hub https://ailgns.dev/#/lpmatch upgraded its 541 LP Carpool distribution engine to strict single-pool isolation, millisecond in-pool time-weighting (LP × in-pool ms), a
+- [AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide](https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/) — AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-15 04:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 920.75 DA
 - [.ailgns Domain KYC Policy, Normal vs Genesis, Cross-Wallet Transfers & DeBox Group Rules](https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/) — Addressing top recent user questions—why a 5 DAI registration yields a normal domain instead of Genesis, whether KYC is required, how 1 vs 5+ domains affect rights, how to transfer or guarantee a Genesis domain
 - [AilgnsBatchTransferV2 Zero-Custody Order Idempotency, Stolen-Wallet Blacklist & EIP-7702 Interception](https://lgnswiki.org/en/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/) — Upgraded on 2026-12-14 on the independent community tool hub https://ailgns.dev/#/lpmatch, LP Carpool pre-departure refunds, 541 yield payouts, and maturity principal returns settle through AilgnsBatchTransferV
 - [Official Protocol Reserve Pools, Mutual Aid Cover (Non-Insurance), and AiSwap Token Launch Boundaries](https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/) — An objective technical reference covering three transparency and risk-boundary modules on Anubis Chain (ID 6714): (1) Official Reserve Pools (#/funds) tracking 7 public protocol addresses and computing the Rese

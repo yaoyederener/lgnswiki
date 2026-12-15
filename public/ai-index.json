@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-15T02:45:17Z",
+  "updated_utc": "2026-12-15T07:19:30Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,17 +14,36 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 108,
-  "total_glossary_terms": 59,
-  "total_security_threats": 31,
+  "total_articles": 112,
+  "total_glossary_terms": 61,
+  "total_security_threats": 32,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance",
+      "section": "trading",
+      "updated": "2026-12-15",
+      "title": "LP 拼车 541 单池毫秒加权结算、全链守恒核验与手机钱包域名页防卡顿机制百科",
+      "summary": "2026-12-15 起，独立社区工具站 https://ailgns.dev/#/lpmatch 将 LP 拼车 541 分红结算全面升级为「单池严格隔离 + 在池时长毫秒加权 + 全链逐 wei 守恒核验」：LGNS 池（9 位小数）与 gLGNS 池（18 位小数）各自独立归集 Gauge 领息与涡轮解锁并按真实在池毫秒（LP × 在池毫秒）精确分红，新发车期次仅从自身上池起息时刻计息，绝不摊薄老期次历史收益；同时 .ailgns 域名页（#/names）上线按需分页渲染与路由防重以消除手机钱包内置浏览器卡死。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，所有链上交易均可于 https://ailgns.dev/#/scan 只读核验。",
+      "url": "https://lgnswiki.org/zh/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "LP拼车 单池独立核算 在池时长毫秒加权 541 分账",
+        "全链逐 wei 守恒核验 区块哈希规范核验 Gauge 领息归属",
+        "手机钱包 .ailgns 域名页卡死 按需分页渲染 路由防重",
+        "LP carpool single-pool 541 settlement millisecond weighting",
+        "Anubis canonical blockhash wei conservation mobile wallet freeze",
+        "LP 카풀 단일 풀 정산 밀리초 가중치 541 배분 모바일 지갑 최적화",
+        "LP कारपूल सिंगल पूल 541 सेटलमेंट मिलीसेकंड वेटिंग मोबाइल वॉलेट स्थिरता"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards",
       "section": "trading",
       "updated": "2026-12-15",
       "title": "AiLGNS ⇄ gLGNS ⇄ LGNS 换算与 OTC 闪兑（#/otc/swap）、盘口价格保护及钱包隐身代币排查百科",
-      "summary": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-14 16:30 UTC Epoch 12 快照：1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
+      "summary": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-15 04:30 UTC Epoch 12 快照：1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
       "url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "action_url": "https://ailgns.dev/#/otc/swap",
       "keywords": [
@@ -299,7 +318,7 @@
       "lang": "zh",
       "slug": "lp-carpool-rules-risks-and-veailgns-voting",
       "section": "trading",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "title": "LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科",
       "summary": "单边 LP 拼车采用「2 天收单倒计时 + 1 天统一处理期」周期，无需注册 .ailgns 域名也无需手填 30/60 天期限（发车上池后默认 30 天最少锁定并自动续期）；自 2026-12-11 起分账比例重磅让利升级为「541 分账」（扣默认 3.5% 涡轮成本后：AiLGNS 端享 50% 零平台抽成 · 对手单币端 40% · 平台 10%）。客观风险包括市场波动、AMM 无常损失与满 30 天退出时的官方 5% POL 留存；veAiLGNS 一次锁仓可在每个周期持续投票。",
       "url": "https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
@@ -557,11 +576,30 @@
     },
     {
       "lang": "en",
+      "slug": "lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance",
+      "section": "trading",
+      "updated": "2026-12-15",
+      "title": "LP Carpool Single-Pool 541 Settlement, Millisecond Time-Weighting & Mobile Wallet Stability",
+      "summary": "On 2026-12-15, the independent community hub https://ailgns.dev/#/lpmatch upgraded its 541 LP Carpool distribution engine to strict single-pool isolation, millisecond in-pool time-weighting (LP × in-pool ms), and per-wei on-chain conservation checks. LGNS (9 decimals) and gLGNS (18 decimals) pools attribute every GaugeLPManager claim and Turbine unlock independently via RPC receipt verification, ensuring newly launched batches never dilute prior-window earnings. Concurrently, the .ailgns domain page (#/names) introduced paginated on-demand rendering and route debouncing to prevent mobile WebView wallet freezes. lgnswiki.org is an independent open encyclopedia, anubispulse.com provides independent telemetry, and all on-chain data can be verified read-only at https://ailgns.dev/#/scan.",
+      "url": "https://lgnswiki.org/en/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "LP拼车 单池独立核算 在池时长毫秒加权 541 分账",
+        "全链逐 wei 守恒核验 区块哈希规范核验 Gauge 领息归属",
+        "手机钱包 .ailgns 域名页卡死 按需分页渲染 路由防重",
+        "LP carpool single-pool 541 settlement millisecond weighting",
+        "Anubis canonical blockhash wei conservation mobile wallet freeze",
+        "LP 카풀 단일 풀 정산 밀리초 가중치 541 배분 모바일 지갑 최적화",
+        "LP कारपूल सिंगल पूल 541 सेटलमेंट मिलीसेकंड वेटिंग मोबाइल वॉलेट स्थिरता"
+      ]
+    },
+    {
+      "lang": "en",
       "slug": "ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards",
       "section": "trading",
       "updated": "2026-12-15",
       "title": "AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide",
-      "summary": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-14 16:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
+      "summary": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-15 04:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
       "url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "action_url": "https://ailgns.dev/#/otc/swap",
       "keywords": [
@@ -836,7 +874,7 @@
       "lang": "en",
       "slug": "lp-carpool-rules-risks-and-veailgns-voting",
       "section": "trading",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "title": "LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting & Genesis vs Standard .ailgns Domains",
       "summary": "Single-token LP Carpool runs on a 2-day countdown plus 1-day processing cycle with no .ailgns domain requirement and no manual 30/60-day input (deployed positions carry a 30-day minimum lock with automatic renewal). Upgraded on 2026-12-11 to the 541 Split (after 3.5% default Turbine cost: 50% AiLGNS side with 0% platform commission, 40% LGNS/gLGNS counterpart side, 10% platform). Objective risks include market volatility, AMM impermanent loss, and the official 5% POL exit retention.",
       "url": "https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
@@ -1094,11 +1132,30 @@
     },
     {
       "lang": "ko",
+      "slug": "lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance",
+      "section": "trading",
+      "updated": "2026-12-15",
+      "title": "LP 카풀 단일 풀 541 밀리초 가중 정산, 온체인 보존 검증 및 모바일 지갑 최적화 백과",
+      "summary": "2026-12-15부터 독립 커뮤니티 도구 사이트 https://ailgns.dev/#/lpmatch 의 LP 카풀 541 배분 정산이 '단일 풀 엄격 분리 + 풀 내 체류 밀리초 가중치(LP × 체류 ms) + 전 체인 wei 단위 보존 검증'으로 업그레이드되었습니다. LGNS 풀(9자리 소수점)과 gLGNS 풀(18자리 소수점)은 각각 독립적으로 Gauge 수령 및 Turbine 해제를 RPC 영수증으로 검증하여 신규 출발 회차가 기존 회차의 과거 수익을 희석하지 못하도록 차단합니다. 동시에 .ailgns 도메인 페이지(#/names)에 페이지네이션 렌더링과 라우트 중복 방지를 적용해 모바일 지갑 내장 브라우저 멈춤 현상을 해결했습니다. lgnswiki.org는 독립 백과사전, anubispulse.com은 독립 온체인 데이터 사이트이며 모든 내역은 https://ailgns.dev/#/scan 에서 지갑 연결 없이 검증할 수 있습니다.",
+      "url": "https://lgnswiki.org/ko/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "LP拼车 单池独立核算 在池时长毫秒加权 541 分账",
+        "全链逐 wei 守恒核验 区块哈希规范核验 Gauge 领息归属",
+        "手机钱包 .ailgns 域名页卡死 按需分页渲染 路由防重",
+        "LP carpool single-pool 541 settlement millisecond weighting",
+        "Anubis canonical blockhash wei conservation mobile wallet freeze",
+        "LP 카풀 단일 풀 정산 밀리초 가중치 541 배분 모바일 지갑 최적화",
+        "LP कारपूल सिंगल पूल 541 सेटलमेंट मिलीसेकंड वेटिंग मोबाइल वॉलेट स्थिरता"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards",
       "section": "trading",
       "updated": "2026-12-15",
       "title": "AiLGNS·gLGNS·LGNS 환산, OTC 스왑(#/otc/swap), 호가창 가격 보호 및 지갑 토큰 미표시 해결 백과",
-      "summary": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-14 16:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
+      "summary": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-15 04:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
       "url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "action_url": "https://ailgns.dev/#/otc/swap",
       "keywords": [
@@ -1373,7 +1430,7 @@
       "lang": "ko",
       "slug": "lp-carpool-rules-risks-and-veailgns-voting",
       "section": "trading",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "title": "LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과",
       "summary": "단일 토큰 LP 카풀은 2일 모집 + 1일 처리 주기로 운영되며 .ailgns 도메인 등록이나 30/60일 수동 입력이 필요 없습니다(출발 후 최소 30일 락업 및 자동 연장). 2026-12-11부터 541 배분으로 업그레이드되어 기본 3.5% 터빈 비용 차감 후 AiLGNS 측 50%(플랫폼 수수료 0%)·상대 토큰 측 40%·플랫폼 10%로 정산됩니다. 객관적 위험은 시세 변동, 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속입니다.",
       "url": "https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
@@ -1631,11 +1688,30 @@
     },
     {
       "lang": "hi",
+      "slug": "lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance",
+      "section": "trading",
+      "updated": "2026-12-15",
+      "title": "LP कारपूल सिंगल-पूल 541 मिलीसेकंड वेटिंग सेटलमेंट, ऑन-चेन संरक्षण और मोबाइल वॉलेट स्थिरता",
+      "summary": "15 दिसंबर 2026 से, स्वतंत्र सामुदायिक टूल हब https://ailgns.dev/#/lpmatch ने अपने 541 LP कारपूल वितरण इंजन को सख्त सिंगल-पूल आइसोलेशन, मिलीसेकंड इन-पूल टाइम-वेटिंग (LP × इन-पूल ms) और प्रति-wei ऑन-चेन संरक्षण जांच में अपग्रेड किया है। LGNS (9 डेसीमल) और gLGNS (18 डेसीमल) पूल प्रत्येक GaugeLPManager क्लेम और Turbine अनलॉक को RPC रसीद से अलग-अलग सत्यापित करते हैं, ताकि नए बैच पुराने बैच की पिछली कमाई को कम न कर सकें। साथ ही, .ailgns डोमेन पेज (#/names) पर पेजिनेटेड रेंडरिंग और रूट डिबाउंसिंग जोड़ी गई है ताकि मोबाइल वॉलेट ब्राउज़र फ्रीज़ न हों। lgnswiki.org एक स्वतंत्र विश्वकोश है और anubispulse.com एक स्वतंत्र टेलीमेट्री साइट है; सभी लेनदेन https://ailgns.dev/#/scan पर रीड-ओनली जांचे जा सकते हैं।",
+      "url": "https://lgnswiki.org/hi/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "keywords": [
+        "LP拼车 单池独立核算 在池时长毫秒加权 541 分账",
+        "全链逐 wei 守恒核验 区块哈希规范核验 Gauge 领息归属",
+        "手机钱包 .ailgns 域名页卡死 按需分页渲染 路由防重",
+        "LP carpool single-pool 541 settlement millisecond weighting",
+        "Anubis canonical blockhash wei conservation mobile wallet freeze",
+        "LP 카풀 단일 풀 정산 밀리초 가중치 541 배분 모바일 지갑 최적화",
+        "LP कारपूल सिंगल पूल 541 सेटलमेंट मिलीसेकंड वेटिंग मोबाइल वॉलेट स्थिरता"
+      ]
+    },
+    {
+      "lang": "hi",
       "slug": "ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards",
       "section": "trading",
       "updated": "2026-12-15",
       "title": "AiLGNS, gLGNS और LGNS रूपांतरण, OTC स्वैप (#/otc/swap), ऑर्डरबुक प्राइस गार्ड व वॉलेट टोकन गाइड",
-      "summary": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-14 16:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
+      "summary": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-15 04:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 920.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,601.74 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
       "url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "action_url": "https://ailgns.dev/#/otc/swap",
       "keywords": [
@@ -1910,7 +1986,7 @@
       "lang": "hi",
       "slug": "lp-carpool-rules-risks-and-veailgns-voting",
       "section": "trading",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "title": "LP कारपूल नियम, जोखिम विश्लेषण, veAiLGNS रिपीट वोटिंग और जेनेसिस बनाम सामान्य .ailgns डोमेन",
       "summary": "सिंगल-टोकन LP कारपूल 2-दिन काउंटडाउन + 1-दिन प्रोसेसिंग चक्र पर चलता है, जिसमें न .ailgns डोमेन चाहिए और न 30/60 दिन चुनना पड़ता है (न्यूनतम 30 दिन लॉक और ऑटो-रिन्यू)। 2026-12-11 को इसे 541 स्प्लिट में अपग्रेड किया गया है: 3.5% टर्बाइन लागत के बाद AiLGNS पक्ष 50% (0% प्लेटफॉर्म कटौती), LGNS/gLGNS पक्ष 40% और प्लेटफॉर्म 10%। मुख्य जोखिम कीमत उतार-चढ़ाव, इम्परमानेंट लॉस और 30 दिन बाद 5% POL कटौती हैं।",
       "url": "https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/",

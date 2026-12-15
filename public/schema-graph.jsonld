@@ -73,7 +73,7 @@
           "@type": "DefinedTerm",
           "termCode": "otc-escrow",
           "name": "Non-Custodial OTC Escrow",
-          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.74M DAI saved across 8,280 trades as of 2026-12-14 16:30 UTC).",
+          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.75M DAI saved across 8,355 trades as of 2026-12-15 04:30 UTC).",
           "url": "https://lgnswiki.org/en/glossary/#otc-escrow"
         },
         {
@@ -439,6 +439,20 @@
           "name": "Custom Token Import vs Native Gas DAI (Anubis Wallet Display)",
           "description": "Native Gas DAI on Anubis Chain cannot be peer-transferred directly; import ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14, 18 dec) or LGNS/AiLGNS contracts purely for wallet display—never send funds to a token contract address.",
           "url": "https://lgnswiki.org/en/glossary/#custom-token-display-anubis"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "single-pool-time-weighted-541",
+          "name": "Single-Pool Time-Weighted 541 Settlement",
+          "description": "LP Carpool settlement architecture deployed on 2026-12-15 (ailgns.dev/#/lpmatch): isolates 9-decimal LGNS and 18-decimal gLGNS pools, attributes Gauge claims and Turbine locks via RPC receipts, weights 541 rewards by active LP × in-pool milliseconds, and enforces per-wei conservation with canonical block-hash checks.",
+          "url": "https://lgnswiki.org/en/glossary/#single-pool-time-weighted-541"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "mobile-webview-paginated-render",
+          "name": "Paginated Rendering & Route Debounce (#/names)",
+          "description": "2026-12-15 mobile WebView performance architecture on #/names: switches domain marketplace listings to on-demand pagination, coalesces event-log queries, removes oversized synchronous localStorage writes, and enforces route debouncing and wallet-connect concurrency guards.",
+          "url": "https://lgnswiki.org/en/glossary/#mobile-webview-paginated-render"
         }
       ]
     }

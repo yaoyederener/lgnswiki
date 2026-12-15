@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-541-calibration-and-domain-sync-phishing",
+      "severity": "high",
+      "zh": [
+        "假冒「541 单池分红校准补领 / 域名页防卡死缓存同步」私聊钓鱼链接",
+        "骗子紧跟 2026-12-15 LP 拼车「单池毫秒加权结算」与「.ailgns 域名页防卡死」更新热点，私聊或群发假通知，谎称「需要点链接领取 541 单池校准补差」或「老域名缓存异常需重新同步钱包授权」，诱导点击仿冒域名并签署恶意无限授权或 EIP-7702 委托。",
+        "防骗核验：① 541 单池结算校准完全在后台与链上只读核验中自动完成，分红仍统一在 https://ailgns.dev/#/lpmatch 「我的份额」免 Gas 领取，绝无任何外部补领链接；② .ailgns 域名页优化无需任何钱包授权或缓存同步签名，可在 https://ailgns.dev/#/scan 只读查验持仓与域名，遇到未知授权立即到 #/scan/~/appr 取消。"
+      ],
+      "en": [
+        "Fake '541 Single-Pool Dividend Calibration Claim / Domain Cache Sync' Phishing Links",
+        "Scammers exploit the 2026-12-15 LP Carpool single-pool time-weighted settlement and #/names mobile performance updates by DMing fake links claiming users must 'claim a 541 calibration adjustment' or 'resync domain wallet cache', tricking targets into signing malicious ERC-20 approvals or EIP-7702 delegations.",
+        "Defense Rules: (1) 541 single-pool reconciliation runs automatically on the backend and on-chain; rewards are claimed gas-free only inside https://ailgns.dev/#/lpmatch ('My Shares') with zero external claim links; (2) Mobile domain rendering fixes never require wallet approvals or cache-sync signatures—verify assets read-only at https://ailgns.dev/#/scan and revoke suspicious permissions at #/scan/~/appr."
+      ],
+      "ko": [
+        "가짜 '541 단일 풀 배당 보정 청구 / 도메인 캐시 동기화' DM 피싱 사기",
+        "사기범들이 2026-12-15 LP 카풀 단일 풀 정산 및 .ailgns 도메인 페이지 최적화 업데이트를 사칭해 '541 보정 차액을 별도 링크에서 수령해야 한다'거나 '도메인 지갑 캐시 재동기화 서명이 필요하다'며 악성 토큰 승인 및 EIP-7702 위임을 유도합니다.",
+        "대응 원칙: (1) 541 단일 풀 정산 보정은 백엔드와 온체인 검증으로 자동 반영되며 배당은 오직 https://ailgns.dev/#/lpmatch '내 지분'에서 가스비 없이 수령합니다; (2) 도메인 페이지 성능 개선은 어떠한 지갑 승인이나 동기화 서명도 요구하지 않으며, https://ailgns.dev/#/scan 에서 읽기 전용으로 잔액을 확인하고 의심 승인은 #/scan/~/appr 에서 즉시 취소하세요."
+      ],
+      "hi": [
+        "नकली '541 सिंगल-पूल कैलिब्रेशन क्लेम / डोमेन कैश सिंक' फ़िशिंग लिंक",
+        "धोखेबाज़ 15 दिसंबर 2026 के 541 सिंगल-पूल सेटलमेंट और #/names मोबाइल अपडेट का बहाना बनाकर डीएम में नकली लिंक भेजते हैं और दावा करते हैं कि '541 कैलिब्रेशन अंतर क्लेम करने' या 'डोमेन कैश री-सिंक करने' के लिए वॉलेट साइन या अप्रूवल जरूरी है।",
+        "बचाव नियम: (1) 541 सिंगल-पूल समायोजन पूरी तरह स्वचालित है और लाभांश केवल https://ailgns.dev/#/lpmatch ('My Shares') पर 0-Gas हस्ताक्षर से ही मिलता है; (2) डोमेन पेज अपडेट के लिए कभी किसी अप्रूवल या कैश-सिंक हस्ताक्षर की आवश्यकता नहीं होती—https://ailgns.dev/#/scan पर रीड-ओनली जांचें और संदिग्ध अनुमति #/scan/~/appr पर रद्द करें।"
+      ]
+    },
+    {
       "id": "send-funds-to-token-contract-or-fake-otc-swap-site",
       "severity": "high",
       "zh": [

@@ -52,10 +52,10 @@
     {
       "id": "otc-escrow",
       "term": "Non-Custodial OTC Escrow",
-      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-14 16:30 UTC 累计 8,280 笔成交、省费超 174.0 万 DAI）。",
-      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.74M DAI saved across 8,280 trades as of 2026-12-14 16:30 UTC).",
-      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-14 16:30 UTC 기준 8,280건 체결·174.0만 DAI 이상 절감).",
-      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-14 16:30 UTC तक 8,280 ट्रेड में ~$1.74M DAI की बचत।"
+      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-15 04:30 UTC 累计 8,355 笔成交、省费超 174.6 万 DAI）。",
+      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.75M DAI saved across 8,355 trades as of 2026-12-15 04:30 UTC).",
+      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-15 04:30 UTC 기준 8,355건 체결·174.6만 DAI 이상 절감).",
+      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-15 04:30 UTC तक 8,355 ट्रेड में ~$1.75M DAI की बचत।"
     },
     {
       "id": "lp-carpool-442",
@@ -472,6 +472,22 @@
       "en": "Native Gas DAI on Anubis Chain cannot be peer-transferred directly; import ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14, 18 dec) or LGNS/AiLGNS contracts purely for wallet display—never send funds to a token contract address.",
       "ko": "Anubis 네이티브 가스 DAI는 직접 송금이 불가하므로 ERC-20 DAI(0x83fd...de14, 18자리) 또는 LGNS·AiLGNS 컨트랙트를 표시용으로 추가해야 하며, 토큰 컨트랙트 주소로 직접 송금하면 안 됩니다.",
       "hi": "Anubis का नेटिव गैस DAI सीधे ट्रांसफर नहीं होता; वॉलेट डिस्प्ले के लिए ERC-20 DAI (0x83fd...de14, 18 डेसीमल) या LGNS/AiLGNS कॉन्ट्रैक्ट जोड़ें—टोकन कॉन्ट्रैक्ट पते पर कभी फंड न भेजें।"
+    },
+    {
+      "id": "single-pool-time-weighted-541",
+      "term": "Single-Pool Time-Weighted 541 Settlement",
+      "zh": "2026-12-15 上线的 LP 拼车结算机制（ailgns.dev/#/lpmatch）：LGNS 池（9 位小数）与 gLGNS 池（18 位小数）严格隔离核算，每笔 Gauge 领息与涡轮解锁经 RPC 实证归属池子，并按各期次在池时长毫秒加权（LP × 在池毫秒）及逐 wei 守恒派发 541 分红。",
+      "en": "LP Carpool settlement architecture deployed on 2026-12-15 (ailgns.dev/#/lpmatch): isolates 9-decimal LGNS and 18-decimal gLGNS pools, attributes Gauge claims and Turbine locks via RPC receipts, weights 541 rewards by active LP × in-pool milliseconds, and enforces per-wei conservation with canonical block-hash checks.",
+      "ko": "2026-12-15 적용된 LP 카풀 541 정산 엔진(ailgns.dev/#/lpmatch): 9자리 LGNS 풀과 18자리 gLGNS 풀을 엄격 분리하고 RPC 영수증으로 Gauge 수령과 터빈 해제를 귀속시키며, 체류 밀리초(LP × 체류 ms) 가중치 및 wei 보존·표준 블록 해시 검증을 수행합니다.",
+      "hi": "15 दिसंबर 2026 को लागू LP कारपूल 541 सेटलमेंट मॉडल (ailgns.dev/#/lpmatch): 9-डेसीमल LGNS और 18-डेसीमल gLGNS पूलों को अलग रखता है, RPC रसीदों से Gauge व Turbine का मिलान करता है, और सक्रिय LP × इन-पूल मिलीसेकंड तथा प्रति-wei संरक्षण से लाभांश बांटता है।"
+    },
+    {
+      "id": "mobile-webview-paginated-render",
+      "term": "Paginated Rendering & Route Debounce (#/names)",
+      "zh": "2026-12-15 .ailgns 域名页手机钱包性能优化机制：将市场挂单改为按需分页渲染、合并重复日志查询、取消超大日志同步写入本地存储，并叠加路由防重与钱包连接并发保护，防止 OKX/TP 内置浏览器卡死。",
+      "en": "2026-12-15 mobile WebView performance architecture on #/names: switches domain marketplace listings to on-demand pagination, coalesces event-log queries, removes oversized synchronous localStorage writes, and enforces route debouncing and wallet-connect concurrency guards.",
+      "ko": "2026-12-15 .ailgns 도메인 페이지(#/names) 모바일 지갑 성능 최적화: 매물 목록 온디맨드 페이지네이션, 중복 로그 조회 병합, 대용량 localStorage 동기 쓰기 제거, 라우트 중복 방지 및 지갑 연결 동시성 보호를 적용합니다.",
+      "hi": "15 दिसंबर 2026 को #/names डोमेन पेज पर जोड़ा गया मोबाइल वेबव्यू अनुकूलन: ऑन-डिमांड पेजिनेटेड रेंडरिंग, लॉग क्वेरी मर्जिंग, बड़े सिंक्रोनस localStorage लेखन को हटाना और रूट डिबाउंसिंग द्वारा OKX/TP वॉलेट क्रैश रोकना।"
     }
   ]
 }
