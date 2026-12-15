@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-vip-password-and-okx-network-fix-phishing",
+      "severity": "high",
+      "zh": [
+        "假冒「VIP 团队业绩解锁口令 / OKX 不支持网络修复工具」私聊钓鱼诈骗",
+        "骗子利用 2026-12-15「VIP 团队新增业绩（#/tgrowth）免口令修复」与「欧易（OKX）自动加链兼容升级」公告热点，私聊声称「帮你代开 VIP 业绩口令」或发送所谓「OKX 一键修复 Anubis 网络补丁/假 DApp 链接」，诱导输入钱包助记词、签署无限授权或添加恶意劫持 RPC。",
+        "防骗核验：① 会员「团队新增业绩」已在 https://ailgns.dev/#/member 与 #/tgrowth 彻底分离后台路由，绑定钱包地址即自动解锁，任何情况下绝无「VIP 口令」；② OKX 与全站添加 Anubis 链只需在官方钱包 DApp 浏览器打开 https://ailgns.dev 或手动填入 rpc.anubispace.org / rpc.ailgns.dev（Chain ID 6714），绝不需要下载补丁或连接陌生链接。"
+      ],
+      "en": [
+        "Fake 'VIP Performance Unlock Password / OKX Network Repair Patch' DM Phishing",
+        "Scammers exploit the 2026-12-15 VIP #/tgrowth route separation and OKX Wallet Anubis Chain 6714 compatibility updates by DMing fake 'VIP team analytics unlock passwords' or 'OKX unsupported-network repair tools', tricking users into entering seed phrases, signing drainer approvals, or adding malicious RPC endpoints.",
+        "Defense Rules: (1) VIP Team New Performance at https://ailgns.dev/#/member (#/tgrowth) is separated from partner admin routes and unlocks purely via your bound VIP wallet address—no VIP password exists; (2) Anubis Chain 6714 addition requires only opening https://ailgns.dev in your wallet's built-in DApp browser or manually entering rpc.anubispace.org / rpc.ailgns.dev—never download repair patches or click DM links."
+      ],
+      "ko": [
+        "가짜 'VIP 팀 실적 잠금 해제 암호 / OKX 네트워크 복구 패치' DM 피싱 사기",
+        "사기범들이 2026-12-15 VIP 팀 실적(#/tgrowth) 암호 불필요 분리 패치 및 OKX 월렛 Anubis 체인(6714) 호환성 업데이트를 악용해 'VIP 실적 해제 암호'나 'OKX 네트워크 오류 복구 패치' 가짜 링크를 보내 시드 구문 탈취, 무제한 승인 또는 악성 RPC 등록을 유도합니다.",
+        "대응 원칙: (1) https://ailgns.dev/#/member 및 #/tgrowth 팀 실적 조회는 VIP 지갑 주소 연결만으로 자동 해제되며 어떠한 VIP 암호도 존재하지 않습니다; (2) OKX Anubis 체인 연결은 지갑 내장 DApp 브라우저로 https://ailgns.dev 에 접속하거나 공식 RPC(rpc.anubispace.org / rpc.ailgns.dev, Chain ID 6714)를 수동 입력하면 되며 별도 복구 앱이나 DM 링크는 절대 불필요합니다."
+      ],
+      "hi": [
+        "नकली 'VIP परफॉर्मेंस अनलॉक पासवर्ड / OKX नेटवर्क फिक्स पैच' DM फ़िशिंग",
+        "धोखेबाज़ 2026-12-15 के VIP #/tgrowth रूट सुधार और OKX वॉलेट Anubis चेन 6714 अपडेट की आड़ में 'VIP टीम परफॉर्मेंस पासवर्ड' या 'OKX अनसपोर्टेड नेटवर्क रिपेयर पैच' के नकली लिंक भेजकर सीड फ्रेज, अनलिमिटेड अप्रूवल या दुर्भावनापूर्ण RPC डलवाते हैं।",
+        "बचाव नियम: (1) https://ailgns.dev/#/member (#/tgrowth) पर VIP टीम परफॉर्मेंस केवल बाउंड वॉलेट पते से स्वतः अनलॉक होती है—कोई VIP पासवर्ड नहीं होता; (2) OKX में Anubis चेन 6714 जोड़ने के लिए वॉलेट DApp ब्राउज़र में https://ailgns.dev खोलें या मैनुअल रूप से rpc.anubispace.org / rpc.ailgns.dev (Chain ID 6714) दर्ज करें—कोई रिपेयर पैच या DM लिंक न खोलें।"
+      ]
+    },
+    {
       "id": "fake-541-calibration-and-domain-sync-phishing",
       "severity": "high",
       "zh": [

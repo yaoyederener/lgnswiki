@@ -488,6 +488,14 @@
       "en": "2026-12-15 mobile WebView performance architecture on #/names: switches domain marketplace listings to on-demand pagination, coalesces event-log queries, removes oversized synchronous localStorage writes, and enforces route debouncing and wallet-connect concurrency guards.",
       "ko": "2026-12-15 .ailgns 도메인 페이지(#/names) 모바일 지갑 성능 최적화: 매물 목록 온디맨드 페이지네이션, 중복 로그 조회 병합, 대용량 localStorage 동기 쓰기 제거, 라우트 중복 방지 및 지갑 연결 동시성 보호를 적용합니다.",
       "hi": "15 दिसंबर 2026 को #/names डोमेन पेज पर जोड़ा गया मोबाइल वेबव्यू अनुकूलन: ऑन-डिमांड पेजिनेटेड रेंडरिंग, लॉग क्वेरी मर्जिंग, बड़े सिंक्रोनस localStorage लेखन को हटाना और रूट डिबाउंसिंग द्वारा OKX/TP वॉलेट क्रैश रोकना।"
+    },
+    {
+      "id": "okx-wallet-custom-chain-6714",
+      "term": "OKX Wallet Anubis Chain 6714 Compatibility",
+      "zh": "2026-12-15 升级的欧易（OKX）等钱包自动添加 Anubis 网络兼容机制：统一兼容中文/非 4902 报错并传入干净根域名 https://ailgns.dev 自动弹框加链与切链；若遇 AA 智能账户/观察钱包拦截，需切回普通助记词/私钥 EVM 钱包并按 3 步手动添加 Chain ID 6714。",
+      "en": "2026-12-15 wallet-connection upgrade (ailgns.dev) handling localized/non-4902 OKX Wallet errors via clean root explorer URLs (https://ailgns.dev) and minimal wallet_addEthereumChain fallback; if an AA smart account or watch-only wallet blocks Chain 6714, switch to a standard mnemonic/private-key EVM wallet and add Chain 6714 manually.",
+      "ko": "2026-12-15 적용된 OKX 등 지갑 Anubis 체인(6714) 자동 추가 호환 패치: 비표준·다국어 오류 코드를 통합 처리하고 루트 탐색기 URL(https://ailgns.dev)로 자동 전환하며, AA 스마트 계정·관찰 지갑 차단 시 일반 니모닉/개인키 EVM 지갑에서 수동 등록을 안내합니다.",
+      "hi": "2026-12-15 का OKX वॉलेट Anubis चेन (6714) संगतता अपडेट: गैर-4902/स्थानीयकृत त्रुटियों को संभालकर रूट एक्सप्लोरर URL (https://ailgns.dev) से ऑटो-ऐड करता है; AA स्मार्ट अकाउंट या वॉच वॉलेट ब्लॉक करे तो सामान्य EVM वॉलेट पर स्विच कर मैनुअल नेटवर्क जोड़ें।"
     }
   ]
 }

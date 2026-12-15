@@ -453,6 +453,13 @@
           "name": "Paginated Rendering & Route Debounce (#/names)",
           "description": "2026-12-15 mobile WebView performance architecture on #/names: switches domain marketplace listings to on-demand pagination, coalesces event-log queries, removes oversized synchronous localStorage writes, and enforces route debouncing and wallet-connect concurrency guards.",
           "url": "https://lgnswiki.org/en/glossary/#mobile-webview-paginated-render"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "okx-wallet-custom-chain-6714",
+          "name": "OKX Wallet Anubis Chain 6714 Compatibility",
+          "description": "2026-12-15 wallet-connection upgrade (ailgns.dev) handling localized/non-4902 OKX Wallet errors via clean root explorer URLs (https://ailgns.dev) and minimal wallet_addEthereumChain fallback; if an AA smart account or watch-only wallet blocks Chain 6714, switch to a standard mnemonic/private-key EVM wallet and add Chain 6714 manually.",
+          "url": "https://lgnswiki.org/en/glossary/#okx-wallet-custom-chain-6714"
         }
       ]
     }

@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-15T07:19:30Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-15T13:47:39Z
 
 ## LP 카풀 단일 풀 541 밀리초 가중 정산, 온체인 보존 검증 및 모바일 지갑 최적화 백과
 URL: https://lgnswiki.org/ko/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/
@@ -236,7 +236,7 @@ Companion Action: https://ailgns.dev/#/member
 Summary: 이 백과 항목은 ailgns.dev 이용자가 자주 혼동하는 4가지 메커니즘을 객관적으로 정리합니다: ① OTC·카드 단건 50 DAI 이상 체결 시 초급 VIP 부여 및 #/member 팀·터빈 실적 조회 권한; ② 해피 팜 게임 골드의 출금·환전 불가 원칙; ③ 매일 11:59(BJT) 400개 소각 슬롯 실패 시 지갑 반환 구조(이삭줍기 불가); ④ LP 카풀 '수확(Harvest)'의 공식 GaugeLPManager 배출 출처.
 
 ### 1. 단건 50 DAI VIP 기준, 3단계 등급 및 온체인 실적 조회(#/member)
-50 DAI 미만 체결 시 '초급 VIP 미지급' 안내는 어뷰징 방지 기준 때문입니다. 초급 VIP는 20달러 상당 직접 결제 또는 OTC·AWAKE 카드 단건 50 DAI 이상 체결 시 무료 자동 부여되며, 누적 1만 DAI(또는 1,000달러)는 고급 VIP, 누적 100만 DAI는 지존 VIP 및 명예의 전당 영구 등재가 적용됩니다(2026-12-13 도입된 AilgnsNameSweepRouter 일괄 도메인 스윕 체결액도 OTC 누적 실적·VIP 기준에 합산). 50 DAI 미만 거래도 정상 체결되지만 초급 VIP와 명예 랭킹에는 산입되지 않습니다. https://ailgns.dev/#/member 에서는 팀 실적, 일일·7일 소각 내역, Helix 터빈(0xe884...9bad) 주소별 활성화 상세 및 6종 1,825일 계산기를 조회할 수 있으며 고급 VIP는 CSV 내보내기와 1회 무료 서명 이전을 지원합니다.
+50 DAI 미만 체결 시 '초급 VIP 미지급' 안내는 어뷰징 방지 기준 때문입니다. 초급 VIP는 20달러 상당 직접 결제 또는 OTC·AWAKE 카드 단건 50 DAI 이상 체결 시 무료 자동 부여되며, 누적 1만 DAI(또는 1,000달러)는 고급 VIP, 누적 100만 DAI는 지존 VIP 및 명예의 전당 영구 등재가 적용됩니다(2026-12-13 도입된 AilgnsNameSweepRouter 일괄 도메인 스윕 체결액도 OTC 누적 실적·VIP 기준에 합산). 50 DAI 미만 거래도 정상 체결되지만 초급 VIP와 명예 랭킹에는 산입되지 않습니다. https://ailgns.dev/#/member 에서는 팀 실적(#/tgrowth), 일일·7일 소각 내역, Helix 터빈(0xe884...9bad) 주소별 활성화 상세 및 6종 1,825일 계산기를 조회할 수 있으며, 2026-12-15부터 회원 실적 경로와 파트너 관리자 경로가 완전히 분리되어 고급 VIP 지갑 연결 시 별도 암호 입력 없이 자동 잠금 해제됩니다. 고급 VIP는 CSV 내보내기와 1회 무료 서명 이전을 지원합니다.
 
 ### 2. 해피 팜(#/farm) 게임 골드 용도 및 환전 불가 원칙
 해피 팜에서 작물 수확이나 서리로 얻는 골드는 온체인 토큰과 무관한 순수 게임 내 점수입니다. 상점에서 씨앗, 경비견, 경찰(3일 5,000 골드·벌금 150 골드), 수확 로봇(3일 3,000 골드) 구매에만 쓰이며, 충전(1 LGNS = 100 골드, 첫 충전 2배) 이후에도 LGNS·AiLGNS·DAI로 출금하거나 타인에게 전송할 수 없습니다.
@@ -251,7 +251,7 @@ Q: 단건 50 DAI 미만 체결 시 VIP가 지급되지 않는 이유와 VIP 혜�
 A: 초급 VIP는 OTC/카드 단건 50 DAI 이상 체결 시(또는 20달러 직접 결제 시) 지급됩니다. VIP 회원은 https://ailgns.dev/#/member 에서 팀 신규 실적, Helix 터빈 활성화 상세 및 수익 계산기 기능을 이용할 수 있으며 고급 VIP는 CSV 내보내기를 지원합니다.
 
 Q: 해피 팜에서 모은 골드를 LGNS나 DAI로 출금할 수 있나요?
-A: 불가능합니다. 농장 골드는 게임 내부에서만 소비되는 점수이며 어떤 암호화폐로도 출금·교환되지 않습니다.
+A: 네. https://ailgns.dev/#/member 및 #/tgrowth 에서 오늘·어제·최근 7일 기준 팀 신규 입금, 소각 및 Helix 터빈 활성화 실적을 주소 단위로 조회할 수 있으며, 2026-12-15 경로 분리 패치 이후 VIP 지갑 연결만으로 암호 없이 자동 해제됩니다.
 
 Q: 실패한 소각 채권에서 방출되는 코인을 따로 선점 구매할 수 있나요?
 A: 존재하지 않는 구조입니다. 11:59(BJT) 400개 소각 슬롯에 들지 못한 트랜잭션은 리버트되어 원 소유자 지갑에 토큰이 그대로 남습니다.
@@ -381,7 +381,7 @@ Companion Action: https://ailgns.dev/#/power
 Summary: Anubis 체인(Chain ID 6714) 공식 공용 노드(rpc.anubispace.org)가 매일 베이징 시간 00:00·12:00 할당량 오픈 시 혼잡해질 때, 개인키에 접근하지 않는 무수탁 백업 노드 https://rpc.ailgns.dev 로 전환할 수 있습니다. 주요 지갑의 보안 정책상 기존 6714 네트워크 RPC 덮어쓰기가 차단되므로 수동 3단계 변경 후 페이지 내 읽기 전용 프로브로 확인해야 합니다. 또한 지갑 정상 EIP-7702 업그레이드와 악성 EIP-7702 자동 스윕 컨트랙트(예: 0xdd849b61783dec0c669c4448b5ae23546f7763c3)를 구분하며, 독립 백과사전 lgnswiki.org·온체인 데이터 사이트 anubispulse.com·실행 도구 ailgns.dev 역할을 명확히 안내합니다.
 
 ### 1. 공용 RPC 혼잡 원인과 백업 노드(rpc.ailgns.dev) 작동 방식
-Anubis 체인(Chain ID 6714 / 0x1a3a) 트래픽 급증 구간에서는 공용 노드 rpc.anubispace.org 응답 지연이 발생할 수 있습니다. https://ailgns.dev/#/rpc 또는 https://ailgns.dev/#/power 에 접속하면 읽기 전용 지문 프로브가 지갑이 실제로 공용 노드와 https://rpc.ailgns.dev 중 어디에 연결되어 있는지 판별합니다. RPC 노드는 온체인 상태 조회와 로컬 서명된 트랜잭션 브로드캐스트만 수행하며 시드 구문이나 개인키에 접근할 수 없습니다. MetaMask·OKX·TokenPocket·Bitget Wallet은 웹사이트가 기존 네트워크 RPC를 자동 덮어쓰는 것을 막으므로 지갑 네트워크 설정에서 직접 https://rpc.ailgns.dev 를 입력·저장해야 합니다. 개인 메시지로 받은 출처 불명 RPC 주소는 절대 추가하지 마세요.
+Anubis 체인(Chain ID 6714 / 0x1a3a) 트래픽 급증 구간에서는 공용 노드 rpc.anubispace.org 응답 지연이 발생할 수 있습니다. https://ailgns.dev/#/rpc 또는 https://ailgns.dev/#/power 에 접속하면 읽기 전용 지문 프로브가 지갑이 실제로 공용 노드와 https://rpc.ailgns.dev 중 어디에 연결되어 있는지 판별합니다. 세 가지 핵심 원칙을 유의하세요: (1) RPC 노드는 온체인 상태 조회와 로컬 서명된 트랜잭션 브로드캐스트만 수행하며 시드 구문이나 개인키에 접근할 수 없습니다. (2) MetaMask·OKX·TokenPocket·Bitget Wallet은 웹사이트가 기존 네트워크 RPC를 자동 덮어쓰는 것을 막으므로 지갑 네트워크 설정에서 직접 https://rpc.ailgns.dev 를 입력·저장해야 합니다. (3) 일부 OKX Wallet 버전에서 Anubis 추가 창 없이 '지원되지 않는 네트워크' 오류가 뜨던 현상은 2026-12-15 패치로 비표준·현지화 오류 코드 인식, 루트 탐색기 URL(https://ailgns.dev) 적용, 간소화 폴백 및 추가 후 자동 전환으로 개선되었습니다. 만약 OKX AA 스마트 계정이나 관찰 지갑이 여전히 6714 커스텀 체인을 막는다면 일반 니모닉/개인키 EVM 지갑으로 전환한 뒤 커스텀 네트워크(네트워크명 Anubis, RPC https://rpc.anubispace.org 또는 https://rpc.ailgns.dev , Chain ID 6714, 심볼 DAI, 탐색기 https://ailgns.dev)를 수동 등록하고 지갑 내장 DApp 브라우저에서 다시 여세요. 개인 메시지로 받은 출처 불명 RPC 주소는 절대 추가하지 마세요.
 
 ### 2. 정상 EIP-7702 스마트 계정과 악성 EIP-7702 자동 스윕 컨트랙트 구분
 일부 지갑 업데이트로 EOA가 EIP-7702 스마트 계정으로 전환되면 자기 자신에게 0 DAI 데이터를 보내는 트랜잭션(예: 데일리 오라클 온체인 제출)이 거부될 수 있으며, 이 경우 https://ailgns.dev/#/oracle 에서 0가스 서명 제출을 선택하면 정상 처리됩니다. 반면 시드 유출이나 피싱 서명으로 악성 EIP-7702 위임 컨트랙트(예: 12초 만에 25,000 LGNS를 탈취한 0xdd849b61783dec0c669c4448b5ae23546f7763c3)가 심어지면 새로 입금되는 DAI 가스비와 토큰까지 즉시 탈취됩니다. 2026-12-10부터 ailgns.dev/#/lpmatch 는 도난 지갑 블랙리스트 및 악성 7702 컨트랙트 실시간 차단을 적용해 환불 유출을 동결합니다. 2026-12-12부터 #/feedback 티켓과 #/inbox 알림이 24×7 클라우드 건별 즉시 처리(일반 온체인 확인 약 1~2분 내 응답) 및 실시간 상태 푸시로 업그레이드되었습니다.
@@ -403,6 +403,9 @@ A: 절대 추가 가스비를 보내지 마세요. 입금 즉시 탈취될 수 �
 
 Q: rpc.ailgns.dev 백업 노드를 사용하면 개인키 유출 위험이 있나요?
 A: 없습니다. RPC 엔드포인트는 블록체인 상태 조회와 이미 로컬에서 서명된 트랜잭션 전달만 처리하며 개인키나 시드 구문은 지갑 밖으로 나가지 않습니다.
+
+Q: OKX 지갑에서 추가 창 없이 '지원되지 않는 네트워크'가 뜰 때 어떻게 해결하나요?
+A: 노드 장애가 아니라 지갑 호환성 문제입니다. 2026-12-15 업그레이드로 비표준·다국어 오류 코드 호환과 루트 탐색기 파라미터 적용이 완료되었으며, 그래도 차단될 경우 AA 스마트 계정·관찰 지갑 대신 일반 EVM 니모닉/개인키 지갑으로 전환해 Chain ID 6714(RPC https://rpc.anubispace.org 또는 https://rpc.ailgns.dev , 심볼 DAI, 탐색기 https://ailgns.dev)를 수동 추가한 후 내장 DApp 브라우저로 https://ailgns.dev 를 여세요.
 
 ## 창세 도메인과 일반 .ailgns 도메인 차이, 출석 배당 보증 및 예언가 도메인 소각 수령 규칙
 URL: https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/
@@ -511,7 +514,7 @@ Summary: Anubis 체인은 Chain ID 6714(0x1a3a) EVM 블록체인입니다. 가�
 지갑에 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14 (18자리) 토큰을 추가하면 전송 및 OTC 잔액이 표시됩니다.
 
 ### RPC 지연 해결
-https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-14 16:30 UTC Epoch 12 기준 2,163만 블록(#21,639,163) 돌파)로 교체하세요. 이상 거래, EIP-7702 위임 및 도난 신고 지갑 경고 여부는 https://ailgns.dev/#/scan 상단 승인 점검 버튼으로 지갑 연결 없이 확인할 수 있습니다.
+https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-15 04:30 UTC Epoch 12 기준 2,168만 블록(#21,682,349) 돌파, 2026-12-15 OKX 비표준 오류 호환 및 AA 계정 3단계 수동 추가 안내 적용)로 교체하세요. 이상 거래, EIP-7702 위임 및 도난 신고 지갑 경고 여부는 https://ailgns.dev/#/scan 상단 승인 점검 버튼으로 지갑 연결 없이 확인할 수 있습니다.
 
 Q: Anubis 체인 ID는 무엇인가요?
 A: 6714 (16진수 0x1a3a)입니다.
@@ -528,7 +531,7 @@ Summary: Anubis DEX 풀 매도 시 45%–50% 매도세가 부과되지만, https
 판매자의 토큰이 컨트랙트에 잠기고 구매자의 DAI와 단일 트랜잭션에서 동시 교환되어 먹튀 위험을 제거합니다.
 
 ### 비용 시뮬레이션
-미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-14 16:30 UTC 기준 누적 8,280건 체결(거래대금 약 632.5만 DAI)로 174.0만 DAI(1,740,671 DAI) 이상의 세금·슬리피지를 절감했으며, 2026-12-14부터 #/scan OTC 체결 상세 상단에 '← 뒤로' 버튼과 일괄 스윕 시 본인 주문만 우선 표시하고 타인 주문을 하단으로 접는 집중 보기가 적용되었습니다.  https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다.
+미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-15 04:30 UTC 기준 누적 8,355건 체결(거래대금 약 634.86만 DAI)로 174.6만 DAI(1,746,202.83 DAI) 이상의 세금·슬리피지를 절감했으며, 2026-12-14부터 #/scan OTC 체결 상세 상단에 '← 뒤로' 버튼과 일괄 스윕 시 본인 주문만 우선 표시하고 타인 주문을 하단으로 접는 집중 보기가 적용되었습니다. https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다.
 
 Q: 에스크로 주소를 온체인에서 확인할 수 있나요?
 A: 네, https://ailgns.dev/#/scan 에서 0x4e73...bc15 와 0xb6a7...8818 을 조회할 수 있습니다.
@@ -734,8 +737,10 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Custom Token Import vs Native Gas DAI (Anubis Wallet Display)**: Anubis 네이티브 가스 DAI는 직접 송금이 불가하므로 ERC-20 DAI(0x83fd...de14, 18자리) 또는 LGNS·AiLGNS 컨트랙트를 표시용으로 추가해야 하며, 토큰 컨트랙트 주소로 직접 송금하면 안 됩니다.
 - **Single-Pool Time-Weighted 541 Settlement**: 2026-12-15 적용된 LP 카풀 541 정산 엔진(ailgns.dev/#/lpmatch): 9자리 LGNS 풀과 18자리 gLGNS 풀을 엄격 분리하고 RPC 영수증으로 Gauge 수령과 터빈 해제를 귀속시키며, 체류 밀리초(LP × 체류 ms) 가중치 및 wei 보존·표준 블록 해시 검증을 수행합니다.
 - **Paginated Rendering & Route Debounce (#/names)**: 2026-12-15 .ailgns 도메인 페이지(#/names) 모바일 지갑 성능 최적화: 매물 목록 온디맨드 페이지네이션, 중복 로그 조회 병합, 대용량 localStorage 동기 쓰기 제거, 라우트 중복 방지 및 지갑 연결 동시성 보호를 적용합니다.
+- **OKX Wallet Anubis Chain 6714 Compatibility**: 2026-12-15 적용된 OKX 등 지갑 Anubis 체인(6714) 자동 추가 호환 패치: 비표준·다국어 오류 코드를 통합 처리하고 루트 탐색기 URL(https://ailgns.dev)로 자동 전환하며, AA 스마트 계정·관찰 지갑 차단 시 일반 니모닉/개인키 EVM 지갑에서 수동 등록을 안내합니다.
 
 ## Anti-Scam Threat Profiles
+- **가짜 'VIP 팀 실적 잠금 해제 암호 / OKX 네트워크 복구 패치' DM 피싱 사기** (high): 사기범들이 2026-12-15 VIP 팀 실적(#/tgrowth) 암호 불필요 분리 패치 및 OKX 월렛 Anubis 체인(6714) 호환성 업데이트를 악용해 'VIP 실적 해제 암호'나 'OKX 네트워크 오류 복구 패치' 가짜 링크를 보내 시드 구문 탈취, 무제한 승인 또는 악성 RPC 등록을 유도합니다. 대응 원칙: (1) https://ailgns.dev/#/member 및 #/tgrowth 팀 실적 조회는 VIP 지갑 주소 연결만으로 자동 해제되며 어떠한 VIP 암호도 존재하지 않습니다; (2) OKX Anubis 체인 연결은 지갑 내장 DApp 브라우저로 https://ailgns.dev 에 접속하거나 공식 RPC(rpc.anubispace.org / rpc.ailgns.dev, Chain ID 6714)를 수동 입력하면 되며 별도 복구 앱이나 DM 링크는 절대 불필요합니다.
 - **가짜 '541 단일 풀 배당 보정 청구 / 도메인 캐시 동기화' DM 피싱 사기** (high): 사기범들이 2026-12-15 LP 카풀 단일 풀 정산 및 .ailgns 도메인 페이지 최적화 업데이트를 사칭해 '541 보정 차액을 별도 링크에서 수령해야 한다'거나 '도메인 지갑 캐시 재동기화 서명이 필요하다'며 악성 토큰 승인 및 EIP-7702 위임을 유도합니다. 대응 원칙: (1) 541 단일 풀 정산 보정은 백엔드와 온체인 검증으로 자동 반영되며 배당은 오직 https://ailgns.dev/#/lpmatch '내 지분'에서 가스비 없이 수령합니다; (2) 도메인 페이지 성능 개선은 어떠한 지갑 승인이나 동기화 서명도 요구하지 않으며, https://ailgns.dev/#/scan 에서 읽기 전용으로 잔액을 확인하고 의심 승인은 #/scan/~/appr 에서 즉시 취소하세요.
 - **토큰 컨트랙트 주소로 직접 송금 실수 및 가짜 '프라이빗 OTC 스왑' 피싱 사이트 주의** (high): 초보자가 AiLGNS(0x256e...b8cb), LGNS(0x4d1d...06b8), ERC-20 DAI(0x83fd...de14) 토큰 컨트랙트 주소를 입금·교환 지갑으로 착각해 코인을 직접 전송해 영구 잠금되거나, 가짜 'OTC 스왑/할인 교환' 사이트에서 개인 지갑 송금 및 무제한 승인을 유도당하는 피해가 발생합니다. 대응 원칙: (1) 토큰 컨트랙트 주소는 지갑 표시 추가 전용이며 절대 해당 주소로 송금하지 마세요; (2) 모든 원자적 스왑과 호가 거래는 https://ailgns.dev/#/otc/swap 및 #/otc 에서만 실행하고 잔액은 https://ailgns.dev/#/scan 에서 읽기 전용으로 확인하세요.
 - **가짜 '503 오류 / 잉여 LGNS 환불 링크' 및 위조 OTC 일괄 스윕 상세 피싱** (high): 사기범이 LP 카풀 이월 대기나 일시적 503 안내를 악용해 사적인 '우선 환불 링크'나 조작된 OTC 체결 캡처를 보내 악성 토큰 승인 또는 별도 수수료 송금을 유도합니다. 대응 원칙: (1) 잉여 LGNS 0 Gas 무료 환불 신청은 오직 https://ailgns.dev/#/lpmatch 내부에서만 진행되며 DM 링크나 선입금 수수료가 일절 없습니다. (2) OTC 일괄 스윕 내역은 https://ailgns.dev/#/scan 읽기 전용 장부에서 직접 확인하세요.

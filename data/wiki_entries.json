@@ -1614,7 +1614,7 @@
     {
       "slug": "ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics",
       "section": "basics",
-      "updated": "2026-12-13",
+      "updated": "2026-12-15",
       "infobox": [
         [
           "Junior VIP Threshold",
@@ -1644,6 +1644,7 @@
       "keywords": [
         "单笔成交不足50DAI不送会员",
         "成为会员有什么权益 涡轮业绩查询",
+        "VIP团队新增业绩免口令钱包自动解锁",
         "开心农场种菜金币有什么用能提现吗",
         "销毁债券释放币抢算力 拼车收割排放来源",
         "AiLGNS VIP 50 DAI threshold performance radar",
@@ -1659,7 +1660,7 @@
           "sections": [
             [
               "一、50 DAI 会员门槛、三级 VIP 权益与链上业绩查询（#/member）",
-              "很多用户在小额成交后看到「单笔成交不足 50 DAI，不送会员」提示，这是社区 OTC 合约对成交奖励设定的防刷单门槛：① 等级与门槛：初级 VIP 可直接以 20 美元等值开通（支持 Anubis LGNS 按市价 50% 折算、AiLGNS、Polygon LGNS 或 DAI），或在本站 OTC / 卡牌市场单笔成交满 50 DAI 免费自动获赠；累计成交满 1 万 DAI（或 1,000 美元直开 / 补 980 美元）升级终生高级 VIP；累计满 100 万 DAI 晋升至尊 VIP 并永久留名名人堂（2026-12-13 上线的域名单笔批量扫单合约 AilgnsNameSweepRouter 成交同样计入 OTC 累计成交额与 VIP 门槛）。单笔低于 50 DAI 不赠送初级 VIP，也不计入荣耀榜累计排名，但不影响正常交易；② 核心权益与查业绩：连接钱包或输入任意地址进入 https://ailgns.dev/#/member 即可查看「团队与等级」「团队新增业绩（今日/昨日/近 7 天，同时统计 500 LGNS 算力销毁与质押合约市价销毁）」「新生态涡轮业绩（直连官方 Helix 涡轮合约 0xe884...9bad 的链上实付/净买盘 DAI 与激活 AiLGNS，每 2 分钟增量同步）」以及「6 方案 1,825 天算力收益计算器」。高级 VIP 额外解锁「谁在入金 / 谁在激活涡轮」伞下地址雷达与一键导出 CSV 报表；VIP 权限支持在会员页免费签名一次性转赠给新钱包。"
+              "很多用户在小额成交后看到「单笔成交不足 50 DAI，不送会员」提示，这是社区 OTC 合约对成交奖励设定的防刷单门槛：① 等级与门槛：初级 VIP 可直接以 20 美元等值开通（支持 Anubis LGNS 按市价 50% 折算、AiLGNS、Polygon LGNS 或 DAI），或在本站 OTC / 卡牌市场单笔成交满 50 DAI 免费自动获赠；累计成交满 1 万 DAI（或 1,000 美元直开 / 补 980 美元）升级终生高级 VIP；累计满 100 万 DAI 晋升至尊 VIP 并永久留名名人堂（2026-12-13 上线的域名单笔批量扫单合约 AilgnsNameSweepRouter 成交同样计入 OTC 累计成交额与 VIP 门槛）。单笔低于 50 DAI 不赠送初级 VIP，也不计入荣耀榜累计排名，但不影响正常交易；② 核心权益、免口令查业绩与路由隔离（2026-12-15 更新）：连接钱包或输入任意地址进入 https://ailgns.dev/#/member 即可查看「团队与等级」「团队新增业绩（#/tgrowth，今日/昨日/近 7 天，同时统计 500 LGNS 算力销毁与质押合约市价销毁）」「新生态涡轮业绩（直连官方 Helix 涡轮合约 0xe884...9bad 的链上实付/净买盘 DAI 与激活 AiLGNS，每 2 分钟增量同步）」以及「6 方案 1,825 天算力收益计算器」。自 2026-12-15 起，会员「团队新增业绩」与合伙人后台「流量推广」路由已彻底分离，高级 VIP 刷新页面绑定钱包地址即可自动识别解锁业绩查询，无需填写任何后台口令。高级 VIP 额外解锁「谁在入金 / 谁在激活涡轮」伞下地址雷达与一键导出 CSV 报表；VIP 权限支持在会员页免费签名一次性转赠给新钱包。"
             ],
             [
               "二、开心农场（#/farm）种菜金币的实际用途与不可提现边界",
@@ -1681,7 +1682,7 @@
             ],
             [
               "在 https://ailgns.dev/#/member 可以查询团队新增业绩和涡轮业绩吗？",
-              "可以。开通 VIP 后在会员中心输入自己或下级关联地址，可按今天、昨天和近 7 天查看团队新增算力/入金、500 LGNS 与市价销毁明细，以及新生态 Helix 涡轮合约（0xe884...9bad）的实付 DAI 与激活 AiLGNS 记录。"
+              "可以。开通 VIP 后在会员中心（https://ailgns.dev/#/member 或 #/tgrowth）连接/绑定已开通 VIP 的钱包地址即可自动识别解锁（2026-12-15 已彻底分离会员业绩与合伙人后台路由，高级会员无需输入任何口令），按今天、昨天和近 7 天查看团队新增算力/入金、500 LGNS 与市价销毁明细，以及新生态 Helix 涡轮合约（0xe884...9bad）的实付 DAI 与激活 AiLGNS 记录。"
             ],
             [
               "开心农场种菜攒下的金币有什么用？能换回 LGNS 或提现成 DAI 吗？",
@@ -1703,7 +1704,7 @@
           "sections": [
             [
               "1. The 50 DAI VIP Threshold, Three Tiers & On-Chain Performance Tracking (#/member)",
-              "Seeing 'Single fill under 50 DAI does not award VIP' reflects an anti-wash-trade threshold: Junior VIP unlocks either via a 20 USD equivalent payment (supporting Anubis LGNS at 50% market value, AiLGNS, Polygon LGNS, or DAI) or automatically for free upon a single >=50 DAI OTC/AWAKE Card fill. Cumulative OTC volume of 10,000 DAI (or 1,000 USD direct / 980 USD upgrade) grants Senior VIP, and 1,000,000 DAI grants Supreme VIP with permanent Hall of Fame status (since 2026-12-13, batch domain sweeps via AilgnsNameSweepRouter also count toward cumulative OTC volume and VIP thresholds). Fills under 50 DAI still execute normally but do not grant Junior VIP or Honor Rank points. Inside https://ailgns.dev/#/member , members track team structure, daily/7-day deposits and burns (both 500-LGNS hashrate burns and market-price staking burns), real-time Helix Turbine activations (0xe884...9bad, synced every 2 minutes), and the 6-strategy 1,825-day mining calculator; Senior VIPs unlock address-level radars and CSV export, and VIP status can be transferred once via a free signature."
+              "Seeing 'Single fill under 50 DAI does not award VIP' reflects an anti-wash-trade threshold: Junior VIP unlocks either via a 20 USD equivalent payment (supporting Anubis LGNS at 50% market value, AiLGNS, Polygon LGNS, or DAI) or automatically for free upon a single >=50 DAI OTC/AWAKE Card fill. Cumulative OTC volume of 10,000 DAI (or 1,000 USD direct / 980 USD upgrade) grants Senior VIP, and 1,000,000 DAI grants Supreme VIP with permanent Hall of Fame status (since 2026-12-13, batch domain sweeps via AilgnsNameSweepRouter also count toward cumulative OTC volume and VIP thresholds). Fills under 50 DAI still execute normally but do not grant Junior VIP or Honor Rank points. Inside https://ailgns.dev/#/member , members track team structure, daily/7-day deposits and burns (#/tgrowth, covering both 500-LGNS hashrate burns and market-price staking burns), real-time Helix Turbine activations (0xe884...9bad, synced every 2 minutes), and the 6-strategy 1,825-day mining calculator. Since 2026-12-15, the VIP Team New Performance route is completely isolated from the partner promotion admin portal—Senior VIPs simply refresh and unlock automatically via their bound wallet address without entering any password. Senior VIPs also unlock address-level radars and CSV export, and VIP status can be transferred once via a free signature."
             ],
             [
               "2. Happy Farm Gold Coins (#/farm): Utility & Strict Non-Withdrawal Boundary",
@@ -1725,7 +1726,7 @@
             ],
             [
               "Can team performance and Turbine activations be tracked on ailgns.dev?",
-              "Yes. VIP members can query wallet performance at https://ailgns.dev/#/member across today, yesterday, and 7-day windows, including verified Helix Turbine (0xe884...9bad) DAI deposits and AiLGNS activations."
+              "Yes. VIP members can query wallet performance at https://ailgns.dev/#/member (or #/tgrowth) across today, yesterday, and 7-day windows, including verified Helix Turbine (0xe884...9bad) DAI deposits and AiLGNS activations. Following the 2026-12-15 route separation fix, bound VIP wallets unlock automatically with zero password prompt."
             ],
             [
               "Can Happy Farm Gold Coins be withdrawn or swapped back into LGNS or DAI?",
@@ -1747,7 +1748,7 @@
           "sections": [
             [
               "1. 단건 50 DAI VIP 기준, 3단계 등급 및 온체인 실적 조회(#/member)",
-              "50 DAI 미만 체결 시 '초급 VIP 미지급' 안내는 어뷰징 방지 기준 때문입니다. 초급 VIP는 20달러 상당 직접 결제 또는 OTC·AWAKE 카드 단건 50 DAI 이상 체결 시 무료 자동 부여되며, 누적 1만 DAI(또는 1,000달러)는 고급 VIP, 누적 100만 DAI는 지존 VIP 및 명예의 전당 영구 등재가 적용됩니다(2026-12-13 도입된 AilgnsNameSweepRouter 일괄 도메인 스윕 체결액도 OTC 누적 실적·VIP 기준에 합산). 50 DAI 미만 거래도 정상 체결되지만 초급 VIP와 명예 랭킹에는 산입되지 않습니다. https://ailgns.dev/#/member 에서는 팀 실적, 일일·7일 소각 내역, Helix 터빈(0xe884...9bad) 주소별 활성화 상세 및 6종 1,825일 계산기를 조회할 수 있으며 고급 VIP는 CSV 내보내기와 1회 무료 서명 이전을 지원합니다."
+              "50 DAI 미만 체결 시 '초급 VIP 미지급' 안내는 어뷰징 방지 기준 때문입니다. 초급 VIP는 20달러 상당 직접 결제 또는 OTC·AWAKE 카드 단건 50 DAI 이상 체결 시 무료 자동 부여되며, 누적 1만 DAI(또는 1,000달러)는 고급 VIP, 누적 100만 DAI는 지존 VIP 및 명예의 전당 영구 등재가 적용됩니다(2026-12-13 도입된 AilgnsNameSweepRouter 일괄 도메인 스윕 체결액도 OTC 누적 실적·VIP 기준에 합산). 50 DAI 미만 거래도 정상 체결되지만 초급 VIP와 명예 랭킹에는 산입되지 않습니다. https://ailgns.dev/#/member 에서는 팀 실적(#/tgrowth), 일일·7일 소각 내역, Helix 터빈(0xe884...9bad) 주소별 활성화 상세 및 6종 1,825일 계산기를 조회할 수 있으며, 2026-12-15부터 회원 실적 경로와 파트너 관리자 경로가 완전히 분리되어 고급 VIP 지갑 연결 시 별도 암호 입력 없이 자동 잠금 해제됩니다. 고급 VIP는 CSV 내보내기와 1회 무료 서명 이전을 지원합니다."
             ],
             [
               "2. 해피 팜(#/farm) 게임 골드 용도 및 환전 불가 원칙",
@@ -1769,7 +1770,7 @@
             ],
             [
               "해피 팜에서 모은 골드를 LGNS나 DAI로 출금할 수 있나요?",
-              "불가능합니다. 농장 골드는 게임 내부에서만 소비되는 점수이며 어떤 암호화폐로도 출금·교환되지 않습니다."
+              "네. https://ailgns.dev/#/member 및 #/tgrowth 에서 오늘·어제·최근 7일 기준 팀 신규 입금, 소각 및 Helix 터빈 활성화 실적을 주소 단위로 조회할 수 있으며, 2026-12-15 경로 분리 패치 이후 VIP 지갑 연결만으로 암호 없이 자동 해제됩니다."
             ],
             [
               "실패한 소각 채권에서 방출되는 코인을 따로 선점 구매할 수 있나요?",
@@ -1791,7 +1792,7 @@
           "sections": [
             [
               "1. 50 DAI VIP सीमा, तीन VIP स्तर और ऑन-चेन परफॉर्मेंस ट्रैकिंग (#/member)",
-              "50 DAI से कम के OTC ट्रेड पर VIP न मिलने का संदेश एंटी-स्पैम सीमा के कारण आता है: जूनियर VIP 20 USD समतुल्य भुगतान या >=50 DAI के एकल OTC/कार्ड ट्रेड से मिलता है; सीनियर VIP 10,000 DAI कुल वॉल्यूम (या 1,000 USD) पर और सुप्रीम VIP 1,000,000 DAI पर मिलता है (2026-12-13 के AilgnsNameSweepRouter बैच डोमेन स्वीप ट्रेड भी कुल OTC वॉल्यूम व VIP सीमा में गिने जाते हैं)। https://ailgns.dev/#/member पर VIP सदस्य टीम परफॉर्मेंस, बर्निंग व डिपॉजिट आंकड़े, Helix टर्बाइन (0xe884...9bad) एड्रेस-वार सक्रियण और 1,825-दिन का कैलकुलेटर देख सकते हैं; सीनियर VIP को CSV एक्सपोर्ट और टर्बाइन एड्रेस रडार मिलता है।"
+              "50 DAI से कम के OTC ट्रेड पर VIP न मिलने का संदेश एंटी-स्पैम सीमा के कारण आता है: जूनियर VIP 20 USD समतुल्य भुगतान या >=50 DAI के एकल OTC/कार्ड ट्रेड से मिलता है; सीनियर VIP 10,000 DAI कुल वॉल्यूम (या 1,000 USD) पर और सुप्रीम VIP 1,000,000 DAI पर मिलता है (2026-12-13 के AilgnsNameSweepRouter बैच डोमेन स्वीप ट्रेड भी कुल OTC वॉल्यूम व VIP सीमा में गिने जाते हैं)। https://ailgns.dev/#/member पर VIP सदस्य टीम परफॉर्मेंस (#/tgrowth), बर्निंग व डिपॉजिट आंकड़े, Helix टर्बाइन (0xe884...9bad) एड्रेस-वार सक्रियण और 1,825-दिन का कैलकुलेटर देख सकते हैं; 2026-12-15 से VIP परफॉर्मेंस रूट को पार्टनर एडमिन से पूरी तरह अलग कर दिया गया है, इसलिए सीनियर VIP बाउंड वॉलेट पते से बिना किसी पासवर्ड के स्वतः अनलॉक होता है।"
             ],
             [
               "2. हैप्पी फार्म गोल्ड कॉइन (#/farm): उपयोग और निकासी पर पूर्ण प्रतिबंध",
@@ -1813,7 +1814,7 @@
             ],
             [
               "क्या हैप्पी फार्म के गोल्ड कॉइन को LGNS या DAI में निकाला जा सकता है?",
-              "नहीं। गोल्ड कॉइन केवल इन-गेम स्कोर हैं और इन्हें किसी भी क्रिप्टोकरेंसी में बदला या निकाला नहीं जा सकता।"
+              "हां, https://ailgns.dev/#/member और #/tgrowth पर आज, कल और 7-दिन की अवधि में टीम डिपॉजिट व Helix टर्बाइन सक्रियण देखे जा सकते हैं। 2026-12-15 रूट सुधार के बाद बाउंड VIP वॉलेट बिना किसी पासवर्ड के स्वतः अनलॉक हो जाते हैं।"
             ],
             [
               "क्या बर्न बॉन्ड से रिलीज़ होने वाले कॉइन को स्निप किया जा सकता है?",
@@ -2639,7 +2640,7 @@
     {
       "slug": "anubis-rpc-troubleshooting-eip7702-and-powerledger",
       "section": "chain",
-      "updated": "2026-12-12",
+      "updated": "2026-12-15",
       "infobox": [
         [
           "Chain ID",
@@ -2668,6 +2669,7 @@
       ],
       "keywords": [
         "Anubis RPC 节点排障与备用节点",
+        "OKX钱包不支持该网络兼容与AA智能账户排查",
         "rpc.ailgns.dev 抢算力加速",
         "EIP-7702 智能账户与恶意扫币合约拦截",
         "PowerLedger 每日 0 点 12 点 100 万 DAI 算力额度",
@@ -2685,7 +2687,7 @@
           "sections": [
             [
               "一、为什么钱包会卡顿？官方 RPC 与备用专线（rpc.ailgns.dev）机制",
-              "Anubis 公链（Chain ID 6714 / 0x1a3a）在每日高并发窗口易出现官方公共节点 rpc.anubispace.org 响应超时或交易广播排队。打开 https://ailgns.dev/#/rpc 或 https://ailgns.dev/#/power 后，页面内置只读指纹探针（向只读探针地址发送模拟调用）会自动检测钱包后台当前实际连接的是官方节点还是社区备用节点 https://rpc.ailgns.dev 。须注意两项技术事实：1）RPC 节点仅负责读取链上状态与广播本地已签名的原始交易，无法触碰助记词或私钥；2）出于安全防护，MetaMask、OKX Wallet、TokenPocket、Bitget Wallet 通常禁止网页一键覆盖已存在的 Chain ID 6714 网络 RPC，因此点击切换后须按页面展开的 3 步教程在钱包网络设置中手动替换并保存，切回页面即自动变绿验证。切勿添加任何私人聊天发来的未知 RPC 地址。"
+              "Anubis 公链（Chain ID 6714 / 0x1a3a）在每日高并发窗口易出现官方公共节点 rpc.anubispace.org 响应超时或交易广播排队。打开 https://ailgns.dev/#/rpc 或 https://ailgns.dev/#/power 后，页面内置只读指纹探针（向只读探针地址发送模拟调用）会自动检测钱包后台当前实际连接的是官方节点还是社区备用节点 https://rpc.ailgns.dev 。须注意三项技术事实：1）RPC 节点仅负责读取链上状态与广播本地已签名的原始交易，无法触碰助记词或私钥；2）出于安全防护，MetaMask、OKX Wallet、TokenPocket、Bitget Wallet 通常禁止网页一键覆盖已存在的 Chain ID 6714 网络 RPC，因此点击切换后须按页面展开的 3 步教程在钱包网络设置中手动替换并保存，切回页面即自动变绿验证；3）针对部分欧易（OKX）钱包版本首次连接报错「不支持该网络」却未弹出加链窗口的问题，2026-12-15 全站切链已升级：统一兼容中文/非 4902 错误码、在 blockExplorerUrls 中传入干净根域名 https://ailgns.dev 并支持精简降级参数与加链后自动补切；若因使用欧易 AA 智能账户或观察钱包仍无法自动添加 6714 自定义链，须切换回普通「助记词/私钥 EVM 钱包」，在网络列表点「自定义网络 → 添加网络」手动填写（网络名 Anubis、RPC https://rpc.anubispace.org 或备用 https://rpc.ailgns.dev 、链 ID 6714、币种 DAI、浏览器 https://ailgns.dev ）并用 App 内置发现/DApp 浏览器重开站点（勿用外部浏览器扫码连自定义链）。切勿添加任何私人聊天发来的未知 RPC 地址。"
             ],
             [
               "二、区分正常 EIP-7702 智能账户与恶意 EIP-7702 自动扫币合约",
@@ -2716,6 +2718,10 @@
             [
               "切换使用 rpc.ailgns.dev 会不会泄露私钥或影响钱包资产安全？",
               "不会。JSON-RPC 节点仅用于读取链上数据与广播你本地已签名的交易，节点服务器接触不到助记词或私钥，资产始终保存在链上对应地址中。"
+            ],
+            [
+              "欧易（OKX）钱包提示「不支持该网络」且没弹出添加 Anubis 链窗口怎么排查？",
+              "这并非节点故障。2026-12-15 全站已升级兼容中文与非标准切链错误码并采用干净根域名参数自动弹框加链；若仍被拦截，请确认已切回普通「助记词/私钥 EVM 钱包」（AA 智能账户/观察钱包不支持自定义链 6714），手动添加 Anubis 网络（Chain ID 6714，RPC https://rpc.anubispace.org 或 https://rpc.ailgns.dev ，货币符号 DAI，浏览器 https://ailgns.dev ）并用钱包内置 DApp 浏览器打开 https://ailgns.dev 。"
             ]
           ]
         },
@@ -2725,7 +2731,7 @@
           "sections": [
             [
               "1. Public vs. Backup RPC (rpc.ailgns.dev) & Wallet Override Rules",
-              "During daily hashrate surges on Anubis Chain (Chain ID 6714 / 0x1a3a), the public node rpc.anubispace.org can lag or drop RPC requests. Opening https://ailgns.dev/#/rpc or https://ailgns.dev/#/power runs a read-only probe that detects whether your wallet is actively routing through the public endpoint or the community relay https://rpc.ailgns.dev . Two operational facts apply: (1) an RPC node only serves state reads and broadcasts already-signed transactions—it never touches seed phrases or private keys; (2) MetaMask, OKX Wallet, TokenPocket, and Bitget Wallet enforce security rules preventing websites from silently overwriting an existing Chain 6714 RPC URL, so users must manually paste https://rpc.ailgns.dev in network settings before returning to confirm green probe status. Never add unknown RPC URLs sent via private DMs."
+              "During daily hashrate surges on Anubis Chain (Chain ID 6714 / 0x1a3a), the public node rpc.anubispace.org can lag or drop RPC requests. Opening https://ailgns.dev/#/rpc or https://ailgns.dev/#/power runs a read-only probe that detects whether your wallet is actively routing through the public endpoint or the community relay https://rpc.ailgns.dev . Three operational facts apply: (1) an RPC node only serves state reads and broadcasts already-signed transactions—it never touches seed phrases or private keys; (2) MetaMask, OKX Wallet, TokenPocket, and Bitget Wallet enforce security rules preventing websites from silently overwriting an existing Chain 6714 RPC URL, so users must manually paste https://rpc.ailgns.dev in network settings before returning to confirm green probe status; (3) following the 2026-12-15 wallet compatibility upgrade for OKX Wallet versions that threw 'Unsupported network' without prompting wallet_addEthereumChain, ailgns.dev now normalizes localized/non-4902 error codes, passes the clean root explorer URL https://ailgns.dev , applies minimal fallback chain params, and auto-switches after adding. If an OKX AA smart account or watch-only wallet still blocks Chain 6714, switch back to a standard mnemonic/private-key EVM wallet, manually add Custom Network Anubis (RPC https://rpc.anubispace.org or https://rpc.ailgns.dev , Chain ID 6714, Symbol DAI, Explorer https://ailgns.dev ), and reopen https://ailgns.dev inside the wallet's built-in DApp browser. Never add unknown RPC URLs sent via private DMs."
             ],
             [
               "2. Benign EIP-7702 Smart Accounts vs. Malicious EIP-7702 Sweeper Contracts",
@@ -2756,6 +2762,10 @@
             [
               "Does using rpc.ailgns.dev expose my private keys or allow custody of funds?",
               "No. A JSON-RPC endpoint only reads public chain state and forwards transactions already signed locally in your wallet; private keys never leave your device."
+            ],
+            [
+              "How do I fix OKX Wallet showing 'Unsupported network' without an add-chain prompt?",
+              "That is a client compatibility issue rather than a node outage. The 2026-12-15 upgrade handles localized/non-4902 errors and passes clean root explorer parameters automatically. If your wallet still blocks it, ensure you are on a standard EOA mnemonic/private-key account (OKX AA smart accounts and watch wallets do not support custom Chain 6714), manually add Chain ID 6714 (RPC https://rpc.anubispace.org or https://rpc.ailgns.dev , symbol DAI, explorer https://ailgns.dev ), and reload https://ailgns.dev inside the built-in DApp browser."
             ]
           ]
         },
@@ -2765,7 +2775,7 @@
           "sections": [
             [
               "1. 공용 RPC 혼잡 원인과 백업 노드(rpc.ailgns.dev) 작동 방식",
-              "Anubis 체인(Chain ID 6714 / 0x1a3a) 트래픽 급증 구간에서는 공용 노드 rpc.anubispace.org 응답 지연이 발생할 수 있습니다. https://ailgns.dev/#/rpc 또는 https://ailgns.dev/#/power 에 접속하면 읽기 전용 지문 프로브가 지갑이 실제로 공용 노드와 https://rpc.ailgns.dev 중 어디에 연결되어 있는지 판별합니다. RPC 노드는 온체인 상태 조회와 로컬 서명된 트랜잭션 브로드캐스트만 수행하며 시드 구문이나 개인키에 접근할 수 없습니다. MetaMask·OKX·TokenPocket·Bitget Wallet은 웹사이트가 기존 네트워크 RPC를 자동 덮어쓰는 것을 막으므로 지갑 네트워크 설정에서 직접 https://rpc.ailgns.dev 를 입력·저장해야 합니다. 개인 메시지로 받은 출처 불명 RPC 주소는 절대 추가하지 마세요."
+              "Anubis 체인(Chain ID 6714 / 0x1a3a) 트래픽 급증 구간에서는 공용 노드 rpc.anubispace.org 응답 지연이 발생할 수 있습니다. https://ailgns.dev/#/rpc 또는 https://ailgns.dev/#/power 에 접속하면 읽기 전용 지문 프로브가 지갑이 실제로 공용 노드와 https://rpc.ailgns.dev 중 어디에 연결되어 있는지 판별합니다. 세 가지 핵심 원칙을 유의하세요: (1) RPC 노드는 온체인 상태 조회와 로컬 서명된 트랜잭션 브로드캐스트만 수행하며 시드 구문이나 개인키에 접근할 수 없습니다. (2) MetaMask·OKX·TokenPocket·Bitget Wallet은 웹사이트가 기존 네트워크 RPC를 자동 덮어쓰는 것을 막으므로 지갑 네트워크 설정에서 직접 https://rpc.ailgns.dev 를 입력·저장해야 합니다. (3) 일부 OKX Wallet 버전에서 Anubis 추가 창 없이 '지원되지 않는 네트워크' 오류가 뜨던 현상은 2026-12-15 패치로 비표준·현지화 오류 코드 인식, 루트 탐색기 URL(https://ailgns.dev) 적용, 간소화 폴백 및 추가 후 자동 전환으로 개선되었습니다. 만약 OKX AA 스마트 계정이나 관찰 지갑이 여전히 6714 커스텀 체인을 막는다면 일반 니모닉/개인키 EVM 지갑으로 전환한 뒤 커스텀 네트워크(네트워크명 Anubis, RPC https://rpc.anubispace.org 또는 https://rpc.ailgns.dev , Chain ID 6714, 심볼 DAI, 탐색기 https://ailgns.dev)를 수동 등록하고 지갑 내장 DApp 브라우저에서 다시 여세요. 개인 메시지로 받은 출처 불명 RPC 주소는 절대 추가하지 마세요."
             ],
             [
               "2. 정상 EIP-7702 스마트 계정과 악성 EIP-7702 자동 스윕 컨트랙트 구분",
@@ -2796,6 +2806,10 @@
             [
               "rpc.ailgns.dev 백업 노드를 사용하면 개인키 유출 위험이 있나요?",
               "없습니다. RPC 엔드포인트는 블록체인 상태 조회와 이미 로컬에서 서명된 트랜잭션 전달만 처리하며 개인키나 시드 구문은 지갑 밖으로 나가지 않습니다."
+            ],
+            [
+              "OKX 지갑에서 추가 창 없이 '지원되지 않는 네트워크'가 뜰 때 어떻게 해결하나요?",
+              "노드 장애가 아니라 지갑 호환성 문제입니다. 2026-12-15 업그레이드로 비표준·다국어 오류 코드 호환과 루트 탐색기 파라미터 적용이 완료되었으며, 그래도 차단될 경우 AA 스마트 계정·관찰 지갑 대신 일반 EVM 니모닉/개인키 지갑으로 전환해 Chain ID 6714(RPC https://rpc.anubispace.org 또는 https://rpc.ailgns.dev , 심볼 DAI, 탐색기 https://ailgns.dev)를 수동 추가한 후 내장 DApp 브라우저로 https://ailgns.dev 를 여세요."
             ]
           ]
         },
@@ -2805,7 +2819,7 @@
           "sections": [
             [
               "1. सार्वजनिक RPC भीड़भाड़ और बैकअप नोड (rpc.ailgns.dev) कैसे काम करता है",
-              "Anubis Chain (Chain ID 6714 / 0x1a3a) पर भारी ट्रैफिक के समय rpc.anubispace.org धीमा पड़ सकता है। https://ailgns.dev/#/rpc या https://ailgns.dev/#/power खोलने पर एक रीड-ओनली प्रोब जांचता है कि आपका वॉलेट आधिकारिक नोड पर है या https://rpc.ailgns.dev पर। ध्यान रखें: (1) RPC नोड केवल चेन स्टेट पढ़ता है और पहले से साइन ट्रांजैक्शन आगे भेजता है—यह सीड फ्रेज या प्राइवेट की तक नहीं पहुंच सकता; (2) MetaMask, OKX Wallet, TokenPocket और Bitget Wallet सुरक्षा कारणों से मौजूदा Chain 6714 RPC को चुपचाप बदलने नहीं देते, इसलिए वॉलेट सेटिंग्स में https://rpc.ailgns.dev मैनुअल रूप से सेव करना आवश्यक है। निजी संदेश में भेजे गए किसी अनजान RPC URL को कभी न जोड़ें।"
+              "Anubis Chain (Chain ID 6714 / 0x1a3a) पर भारी ट्रैफिक के समय rpc.anubispace.org धीमा पड़ सकता है। https://ailgns.dev/#/rpc या https://ailgns.dev/#/power खोलने पर एक रीड-ओनली प्रोब जांचता है कि आपका वॉलेट आधिकारिक नोड पर है या https://rpc.ailgns.dev पर। तीन मुख्य तथ्य लागू होते हैं: (1) RPC नोड केवल चेन स्टेट पढ़ता है और पहले से साइन ट्रांजैक्शन आगे भेजता है—यह सीड फ्रेज या प्राइवेट की तक नहीं पहुंच सकता; (2) MetaMask, OKX Wallet, TokenPocket और Bitget Wallet सुरक्षा कारणों से मौजूदा Chain 6714 RPC को चुपचाप बदलने नहीं देते, इसलिए वॉलेट सेटिंग्स में https://rpc.ailgns.dev मैनुअल रूप से सेव करना आवश्यक है; (3) कुछ OKX Wallet संस्करणों में बिना पॉपअप के 'Unsupported network' त्रुटि आने की समस्या को 2026-12-15 अपडेट में स्थानीयकृत/गैर-4902 त्रुटि कोड समर्थन, साफ रूट एक्सप्लोरर URL (https://ailgns.dev) और ऑटो-स्विच द्वारा हल किया गया है। यदि OKX AA स्मार्ट अकाउंट या वॉच-ओनली वॉलेट अभी भी Chain 6714 रोकता है, तो सामान्य सीड/प्राइवेट-की EVM वॉलेट पर स्विच करें और मैनुअल रूप से नेटवर्क (Anubis, RPC https://rpc.anubispace.org या https://rpc.ailgns.dev , Chain ID 6714, मुद्रा DAI, एक्सप्लोरर https://ailgns.dev) जोड़कर वॉलेट के बिल्ट-इन DApp ब्राउज़र में खोलें। निजी संदेश में भेजे गए किसी अनजान RPC URL को कभी न जोड़ें।"
             ],
             [
               "2. सामान्य EIP-7702 स्मार्ट अकाउंट बनाम दुर्भावनापूर्ण EIP-7702 ऑटो-स्वीपर",
@@ -2836,6 +2850,10 @@
             [
               "क्या rpc.ailgns.dev उपयोग करने से प्राइवेट की लीक होने का खतरा है?",
               "नहीं। JSON-RPC एंडपॉइंट केवल पब्लिक चेन डेटा पढ़ता है और आपके डिवाइस पर पहले से साइन किए गए ट्रांजैक्शन को ब्रॉडकास्ट करता है; प्राइवेट की कभी आपके डिवाइस से बाहर नहीं जाती।"
+            ],
+            [
+              "OKX Wallet में बिना ऐड-चेन पॉपअप के 'Unsupported network' त्रुटि आए तो क्या करें?",
+              "यह नोड डाउनटाइम नहीं बल्कि वॉलेट अनुकूलता का विषय है। 2026-12-15 अपडेट ने गैर-4902 त्रुटि कोड और रूट एक्सप्लोरर पैरामीटर जोड़ दिए हैं। यदि वॉलेट अभी भी रोकता है, तो AA स्मार्ट अकाउंट या वॉच वॉलेट से सामान्य EVM वॉलेट में बदलें, Chain ID 6714 (RPC https://rpc.anubispace.org या https://rpc.ailgns.dev , मुद्रा DAI, एक्सप्लोरर https://ailgns.dev) मैनुअल जोड़ें और इन-ऐप DApp ब्राउज़र से https://ailgns.dev खोलें।"
             ]
           ]
         }
@@ -3575,7 +3593,7 @@
     {
       "slug": "what-is-anubis-chain-6714",
       "section": "chain",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "infobox": [
         [
           "Network Name",
@@ -3619,7 +3637,7 @@
             ],
             [
               "钱包配置卡顿时的标准排查步骤",
-              "当 MetaMask、OKX、Bitget 或 TokenPocket 出现余额刷新慢或交易提交失败时，可访问 https://ailgns.dev/#/rpc 测试各节点实时延迟并运行内置钱包节点指纹实测，将钱包 RPC 切换至 https://rpc.ailgns.dev 即可恢复（该节点已放开 20 DAI 单笔高 Gas 上限以适配 00:00/12:00 算力抢购，截至 2026-12-14 16:30 UTC Epoch 12 链上已稳健出块超 2,163 万个区块（#21,639,163））。若怀疑钱包异常，请免连接打开 https://ailgns.dev/#/scan 点顶部橙红「🔑 授权检查」按钮进行权限撤销与 EIP-7702 委托、已报失被盗钱包警示排查。"
+              "当 MetaMask、OKX、Bitget 或 TokenPocket 出现余额刷新慢或交易提交失败时，可访问 https://ailgns.dev/#/rpc 测试各节点实时延迟并运行内置钱包节点指纹实测，将钱包 RPC 切换至 https://rpc.ailgns.dev 即可恢复（该节点已放开 20 DAI 单笔高 Gas 上限以适配 00:00/12:00 算力抢购；截至 2026-12-15 04:30 UTC Epoch 12 链上已稳健出块超 2,168 万个区块（#21,682,349），2026-12-15 起全站切链亦已全面兼容欧易钱包中文/非标准报错自动加链及 AA 账户 3 步手动网络添加指引）。若怀疑钱包异常，请免连接打开 https://ailgns.dev/#/scan 点顶部橙红「🔑 授权检查」按钮进行权限撤销与 EIP-7702 委托、已报失被盗钱包警示排查。"
             ]
           ],
           "faq": [
@@ -3643,7 +3661,7 @@
             ],
             [
               "Troubleshooting Slow or Stuck Transactions",
-              "Open https://ailgns.dev/#/rpc to run live latency benchmarks and the built-in wallet RPC fingerprint test, then switch your wallet RPC URL to https://rpc.ailgns.dev whenever the default endpoint congests (supporting up to a 20 DAI single-tx gas cap for PowerLedger 00:00/12:00 UTC+8 drops; Epoch 12 exceeded 21.63M blocks (#21,639,163) on 2026-12-14 16:30 UTC). Use https://ailgns.dev/#/scan read-only via the top 'Approval Check' shortcut for ERC-20 revocation, EIP-7702 delegation checks, and flagged stolen-wallet alerts."
+              "Open https://ailgns.dev/#/rpc to run live latency benchmarks and the built-in wallet RPC fingerprint test, then switch your wallet RPC URL to https://rpc.ailgns.dev whenever the default endpoint congests (supporting up to a 20 DAI single-tx gas cap for PowerLedger 00:00/12:00 UTC+8 drops; Epoch 12 exceeded 21.68M blocks (#21,682,349) as of 2026-12-15 04:30 UTC, and the 2026-12-15 wallet upgrade handles localized/non-4902 OKX errors with a clean root explorer URL and 3-step manual fallback for AA accounts). Use https://ailgns.dev/#/scan read-only via the top 'Approval Check' shortcut for ERC-20 revocation, EIP-7702 delegation checks, and flagged stolen-wallet alerts."
             ]
           ],
           "faq": [
@@ -3667,7 +3685,7 @@
             ],
             [
               "RPC 지연 해결",
-              "https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-14 16:30 UTC Epoch 12 기준 2,163만 블록(#21,639,163) 돌파)로 교체하세요. 이상 거래, EIP-7702 위임 및 도난 신고 지갑 경고 여부는 https://ailgns.dev/#/scan 상단 승인 점검 버튼으로 지갑 연결 없이 확인할 수 있습니다."
+              "https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-15 04:30 UTC Epoch 12 기준 2,168만 블록(#21,682,349) 돌파, 2026-12-15 OKX 비표준 오류 호환 및 AA 계정 3단계 수동 추가 안내 적용)로 교체하세요. 이상 거래, EIP-7702 위임 및 도난 신고 지갑 경고 여부는 https://ailgns.dev/#/scan 상단 승인 점검 버튼으로 지갑 연결 없이 확인할 수 있습니다."
             ]
           ],
           "faq": [
@@ -3691,7 +3709,7 @@
             ],
             [
               "RPC धीमा होने पर क्या करें?",
-              "https://ailgns.dev/#/rpc पर लाइव लेटेंसी और वॉलेट RPC फिंगरप्रिंट जांचकर https://rpc.ailgns.dev सेट करें (20 DAI तक सिंगल-TX गैस कैप समर्थित; 2026-12-14 16:30 UTC Epoch 12 तक 21.63M+ ब्लॉक (#21,639,163))। अनुमति रद्द करने, EIP-7702 जांच और चोरी हुए वॉलेट की चेतावनी बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर देखें।"
+              "https://ailgns.dev/#/rpc पर लाइव लेटेंसी और वॉलेट RPC फिंगरप्रिंट जांचकर https://rpc.ailgns.dev सेट करें (20 DAI तक सिंगल-TX गैस कैप समर्थित; 2026-12-15 04:30 UTC Epoch 12 तक 21.68M+ ब्लॉक (#21,682,349), तथा 2026-12-15 को OKX स्थानीयकृत त्रुटि कोड और AA अकाउंट 3-स्टेप मैनुअल गाइड भी जोड़ी गई है)। अनुमति रद्द करने, EIP-7702 जांच और चोरी हुए वॉलेट की चेतावनी बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर देखें।"
             ]
           ],
           "faq": [
@@ -3710,7 +3728,7 @@
     {
       "slug": "how-lgns-sell-tax-and-otc-escrow-work",
       "section": "trading",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "infobox": [
         [
           "DEX Sell Tax",
@@ -3754,7 +3772,7 @@
             ],
             [
               "撤单与到期取回机制",
-              "挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-14 16:30 UTC 公开统计已通过 OTC 机制累计成交 8,280 笔（成交额约 632.5 万 DAI）、为用户节省超 174.0 万 DAI（1,740,671 DAI）滑点与税损。2026-12-14 起，#/scan 中的 OTC 成交详情页新增顶部「← 返回」按钮一键回原账本，并在他人「一键扫单」批量成交中默认聚焦展示你自己的挂单（数量、单价、累计已卖与本笔实收），其余他人挂单折叠收纳至底部。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。"
+              "挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-15 04:30 UTC 公开统计已通过 OTC 机制累计成交 8,355 笔（成交额约 634.86 万 DAI）、为用户节省超 174.6 万 DAI（1,746,202.83 DAI）滑点与税损。2026-12-14 起，#/scan 中的 OTC 成交详情页新增顶部「← 返回」按钮一键回原账本，并在他人「一键扫单」批量成交中默认聚焦展示你自己的挂单（数量、单价、累计已卖与本笔实收），其余他人挂单折叠收纳至底部。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。"
             ]
           ],
           "faq": [
@@ -3778,7 +3796,7 @@
             ],
             [
               "Zero-Fee Cancellations & Cost Modeling",
-              "Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). The AiLGNS orderbook also features 3 parallel non-custodial market-making bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS total auto-renewing capacity); as of 2026-12-14 16:30 UTC telemetry, community OTC escrow has settled 8,280 trades (~6.33M DAI volume) and saved ~$1.74M DAI (1,740,671 DAI) compared with AMM sell taxes. Since 2026-12-14, OTC fill detail pages in #/scan feature a top '<- Back' button to return to the wallet ledger and default-focus batch sweep fills on your own order while collapsing unrelated makers' orders below. Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ ."
+              "Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). The AiLGNS orderbook also features 3 parallel non-custodial market-making bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS total auto-renewing capacity); as of 2026-12-15 04:30 UTC telemetry, community OTC escrow has settled 8,355 trades (~6.35M DAI volume, 6,348,579 DAI) and saved ~$1.75M DAI (1,746,202.83 DAI) compared with AMM sell taxes. Since 2026-12-14, OTC fill detail pages in #/scan feature a top '<- Back' button to return to the wallet ledger and default-focus batch sweep fills on your own order while collapsing unrelated makers' orders below. Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ ."
             ]
           ],
           "faq": [
@@ -3802,7 +3820,7 @@
             ],
             [
               "비용 시뮬레이션",
-              "미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-14 16:30 UTC 기준 누적 8,280건 체결(거래대금 약 632.5만 DAI)로 174.0만 DAI(1,740,671 DAI) 이상의 세금·슬리피지를 절감했으며, 2026-12-14부터 #/scan OTC 체결 상세 상단에 '← 뒤로' 버튼과 일괄 스윕 시 본인 주문만 우선 표시하고 타인 주문을 하단으로 접는 집중 보기가 적용되었습니다.  https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다."
+              "미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-15 04:30 UTC 기준 누적 8,355건 체결(거래대금 약 634.86만 DAI)로 174.6만 DAI(1,746,202.83 DAI) 이상의 세금·슬리피지를 절감했으며, 2026-12-14부터 #/scan OTC 체결 상세 상단에 '← 뒤로' 버튼과 일괄 스윕 시 본인 주문만 우선 표시하고 타인 주문을 하단으로 접는 집중 보기가 적용되었습니다. https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다."
             ]
           ],
           "faq": [
@@ -3826,7 +3844,7 @@
             ],
             [
               "बचत की गणना करें",
-              "बिना भरे या एक्सपायर हुए ऑर्डर 0% प्लेटफॉर्म शुल्क पर वॉलेट में लौट आते हैं। AiLGNS ऑर्डरबुक में 3 समानांतर नॉन-कस्टोडियल मार्केट-मेकिंग बॉट क्यू (0xf0bbdc646977dbfef6d693227b7893283eba820d, कुल 600 AiLGNS क्षमता) भी जुड़ी हैं। 2026-12-14 16:30 UTC तक 8,280 ट्रेड (~6.33M DAI वॉल्यूम) से ~1.74M DAI (1,740,671 DAI) की बचत हुई है, और 2026-12-14 से #/scan OTC ऑर्डर डिटेल पेज पर '<- Back' बटन व बैच स्वीप में केवल आपके अपने ऑर्डर पर फोकस व्यू जोड़ा गया है। https://anubispulse.com/hi/tools/ से तुलना करें।"
+              "बिना भरे या एक्सपायर हुए ऑर्डर 0% प्लेटफॉर्म शुल्क पर वॉलेट में लौट आते हैं। AiLGNS ऑर्डरबुक में 3 समानांतर नॉन-कस्टोडियल मार्केट-मेकिंग बॉट क्यू (0xf0bbdc646977dbfef6d693227b7893283eba820d, कुल 600 AiLGNS क्षमता) भी जुड़ी हैं। 2026-12-15 04:30 UTC तक 8,355 ट्रेड (~6.35M DAI वॉल्यूम) से ~1.75M DAI (1,746,202.83 DAI) की बचत हुई है, और 2026-12-14 से #/scan OTC ऑर्डर डिटेल पेज पर '<- Back' बटन व बैच स्वीप में केवल आपके अपने ऑर्डर पर फोकस व्यू जोड़ा गया है। https://anubispulse.com/hi/tools/ से तुलना करें।"
             ]
           ],
           "faq": [
