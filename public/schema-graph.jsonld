@@ -425,6 +425,20 @@
           "name": "LP Carpool Live Excess-LGNS & 0-Gas Refund",
           "description": "Live smart-matching telemetry added on 2026-12-14 at ailgns.dev/#/lpmatch: during AiLGNS-Only rounds, the pool card displays live collected AiLGNS (matched LGNS) vs remaining unallocated LGNS (needed AiLGNS), and LGNS holders who decline rollover can request a fee-free 0-gas signature refund at any time before dispatch.",
           "url": "https://lgnswiki.org/en/glossary/#lp-carpool-excess-lgns-refund"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "otc-swap-and-price-guards",
+          "name": "OTC Swap & Orderbook Price Guards (#/otc/swap · -5%~+5%)",
+          "description": "ailgns.dev/#/otc/swap supports 1-step AiLGNS<->DAI (1% fee, auto-reserving 0.1 DAI gas) and 2-step AiLGNS<->LGNS (~2% total); orderbooks enforce 2x/0.5x fat-finger blocks, a -5% to +5% band, a 5% sweep cap, and <=0.5% auto-rollover.",
+          "url": "https://lgnswiki.org/en/glossary/#otc-swap-and-price-guards"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "custom-token-display-anubis",
+          "name": "Custom Token Import vs Native Gas DAI (Anubis Wallet Display)",
+          "description": "Native Gas DAI on Anubis Chain cannot be peer-transferred directly; import ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14, 18 dec) or LGNS/AiLGNS contracts purely for wallet display—never send funds to a token contract address.",
+          "url": "https://lgnswiki.org/en/glossary/#custom-token-display-anubis"
         }
       ]
     }

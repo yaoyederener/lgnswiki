@@ -1,12 +1,41 @@
 # LGNSWiki Full Multilingual Encyclopedia Corpus
-Updated: 2026-12-14T19:19:10Z
+Updated: 2026-12-15T02:45:17Z
 Companion Hub: https://ailgns.dev/
 Telemetry: https://anubispulse.com/
 
 ---
 
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-14T19:19:10Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-15T02:45:17Z
+
+## AiLGNS ⇄ gLGNS ⇄ LGNS 换算与 OTC 闪兑（#/otc/swap）、盘口价格保护及钱包隐身代币排查百科
+URL: https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/
+Companion Action: https://ailgns.dev/#/otc/swap
+Summary: AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-14 16:30 UTC Epoch 12 快照：1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。
+
+### 一、AiLGNS、gLGNS、LGNS 精度差异、实时换算逻辑与 OTC 闪兑路线
+四类核心资产部署在 Anubis 链上的合约与精度不同：AiLGNS（0x256edb652db43e721ec6a12b6b51b6967d3bb8cb）为 18 位精度、DEX 卖出约 3% 税；gLGNS（0xf140a92c156e76f5a1d3d6f96284b250330f8f4c）为 18 位精度、合约自带 2% 卖出税；Anubis 桥接版 LGNS（0x4d1d808a081fdac440703b3765fc61f8028c06b8）为 9 位精度、直接卖入 DEX 池常触发 45%–50% 动态卖出税加约 0.3% 池子费（Polygon 版 LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01 同为 9 位精度、DEX 卖税约 5%）；可转账 ERC-20 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14）为 18 位精度。依据 2026-12-14 16:30 UTC Epoch 12 链上数据（可于 https://anubispulse.com/zh/ 实时核对），AiLGNS 现价约 919.73 DAI、LGNS 约 0.102923 DAI、gLGNS 约 84,507.92 DAI，三者随每笔交易实时波动，不存在固定兑换比。在 https://ailgns.dev/#/otc/swap 中：① AiLGNS ⇄ DAI 为 1 步原子直兑（1% 吃单费，自动预留 0.1 DAI 作 Gas）；② AiLGNS ⇄ LGNS 为以 DAI 桥接的两步互换（每步 1% 费、合计约 2%，需钱包确认 2 次；若第 1 步已卖成 DAI 但第 2 步盘口变动失败，DAI 会完整留在自己钱包，返回闪兑页点继续换即可）；③ gLGNS 可于 #/otc/glgns 直连无管理员合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，双边各 6 gLGNS 深度、1% 费）原子秒成交；④ AiLGNS 买盘还配有三台做市机器人共享队列 AilgnsSplitSellQueue（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度）。
+
+### 二、OTC 订单簿五重价格保护：防误挂、-5%～+5% 区间、扫单封顶与自动顺延
+由于链上挂单发出后可能数秒内被套利程序吃单且不可逆转，ailgns.dev 在 OTC 页、专业盘口（#/trade）与做市页统一部署五层价格防线：① 2 倍/半价硬拦截：买单单价 ≥ 现有最低卖价 2 倍，或卖单单价 ≤ 现有最高买价一半（常见于少写或多写一位小数）时直接红框禁止发布；② -5%～+5% 统一挂单区间：新挂买单最低放宽至「卖家去 DEX 卖出的实得价」再低 5%，高于最低卖价 5% 以上或低于最高买价 5% 以上则提示直接吃盘口更划算；盘口短暂倒挂时，买单只要 ≥ 最低卖价且在其 +5% 内仍可顺畅发布；③ 过低买单盘口隐藏：出价低于 DEX 卖出实得价 5% 以上的买单会被前端自动折叠（「另有 N 张出价太低已隐藏」）且不让误吃，挂单人自己仍可在「我的挂单」查看并 0 手续费撤单；④ 一键扫单 5% 差价封顶与并行校验：批量扫单仅扫入与基准价差 5% 以内的挂单，发交易前前后端并行重验 DEX 现价与链上订单实时状态防旧缓存误签；⑤ 自动顺延与每小时汇总：做市机器人动态换单导致选中单被撤时，若新最优单价格更优或差价在 0.5% 内且量足够，弹窗自动顺延重选（最多 3 次，以弹窗新单价为准）；单钱包每小时 OTC 订单通知超过 3 条后，第 4 条起在站内信与 DeBox 私信自动合并为整点每小时汇总，资金与明细仍实时直达钱包并可于 #/scan 核查。
+
+### 三、成交后钱包看不到币或原生 DAI 转不出？只读核验与自定义代币排查
+在 Anubis 链非托管 OTC、闪兑或 LP 拼车成交后，代币与 DAI 在链上确认瞬间直接划入当前签名钱包，平台不经手也无需手动「领取」。常见两大钱包显示问题排障方式如下：① 钱包里看不到刚买到的 LGNS / AiLGNS / gLGNS：先打开只读账本 https://ailgns.dev/#/scan 输入自己的 0x 地址核对链上实时余额；若账本已有余额而手机钱包未显示，说明钱包未默认收录该代币，只需在钱包「添加自定义代币」选中 Anubis Chain 并填入对应合约地址（LGNS：0x4d1d808a081fdac440703b3765fc61f8028c06b8 精度 9；AiLGNS：0x256edb652db43e721ec6a12b6b51b6967d3bb8cb 精度 18；gLGNS：0xf140a92c156e76f5a1d3d6f96284b250330f8f4c 精度 18）即可刷新显示；② 钱包原生 DAI 转不出去：Anubis 链网络自带的原生 DAI 仅用于支付 Gas，部分钱包不支持直接向他人转账原生 Gas 资产；在钱包「添加自定义代币」填入可转账 ERC-20 DAI 合约 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14（精度 18）后会出现第二个 DAI 图标（与原生 DAI 读取同一份链上底层余额，并非多出一份），用它即可正常对外转账。切记：上述代币合约地址仅用于「添加显示」，严禁把币直接转入代币合约地址，否则资产将永久锁死无法找回。
+
+Q: AiLGNS、gLGNS 和 LGNS 之间有固定兑换比例吗？怎么互相转换最省费？
+A: 三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-14 16:30 UTC 参考：1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。
+
+Q: 为什么我的 OTC 买单发布被提示「这个价不能挂」，或者挂完在公开盘口看不到？
+A: 当买价 ≥ 最低卖价 2 倍（或卖价 ≤ 最高买价一半）时，系统会触发防小数点误填硬拦截；当买单出价低于卖家在 DEX 卖出实得价 5% 以上时，为防止卖家误点吃亏，该单会在公开盘口隐藏，但你的资金安全锁在托管合约中，随时可在「我的挂单」里看到并 0 手续费撤单。
+
+Q: 点击 OTC 成交时提示「选中的订单已经被撤换」，或者通知变成每小时发一次正常吗？
+A: 正常。做市机器人随行情动态调价撤换旧单时，若出现更优价或仅差 0.5% 以内的新单，系统会自动顺延最多 3 次并在钱包确认弹窗展示新单价；当单钱包 1 小时内通知超过 3 条时，第 4 条起转为整点每小时汇总，不漏发资金且每笔可在 #/scan 详查。
+
+Q: 在 OTC 买完 LGNS 或 AiLGNS 后钱包里没显示，或者 DAI 转不出去怎么解决？
+A: 成交即原子入账，先在 https://ailgns.dev/#/scan 不连钱包查实时余额确认已到账；随后在钱包「添加自定义代币」（Anubis Chain）填入对应代币合约即可显示（ERC-20 可转 DAI 为 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14）。切勿向代币合约地址本身转币。
+
+Q: OTC 闪兑两步换币（AiLGNS ⇄ LGNS）如果第 1 步成功、第 2 步失败会丢币吗？
+A: 不会。第 1 步卖出的 DAI 会直接留在你自己的钱包地址内（平台不托管你的余额），只需回到 https://ailgns.dev/#/otc/swap 刷新盘口重新执行第 2 步或保留 DAI 即可。
 
 ## .ailgns 域名无实名与永久归属边界、创世跨钱包转赠、多域名权益及 DeBox 入群百科
 URL: https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/
@@ -703,8 +732,11 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Polygon LGNS vs Anubis LGNS**: 分属 Polygon（ID 137，Gas 用 POL，DEX 卖税约 5%）与 Anubis（ID 6714，Gas 用 DAI，DEX 动态卖税约 45%–50%）的独立链上代币；两者余额互不通用，在 ailgns.dev OTC 分设独立盘口，因卖税差异造成两链市场报价明显不同。
 - **DeBox Volunteer+Name Admission Rule**: 加入官方「Ailgns OTC2群」与提交领奖核验的硬性前置条件：须先在 DeBox 个人资料（非仅群昵称）将名字改为「志愿者+名字」格式再申请入群，未改名申请会被拒绝或被群管移出。
 - **LP Carpool Live Excess-LGNS & 0-Gas Refund**: 2026-12-14 上线于 ailgns.dev/#/lpmatch 的智能配池联动提示：专收 AiLGNS 期间实时展示「本期已收 AiLGNS（已配 LGNS）」与「剩余未配 LGNS（约缺 AiLGNS）」，不愿等待顺延的 LGNS 客户可随时在首屏或「我的份额」0 Gas 免费签名申请原路退回（0 手续费）。
+- **OTC Swap & Orderbook Price Guards (#/otc/swap · -5%~+5%)**: ailgns.dev/#/otc/swap 提供 AiLGNS⇄DAI 1 步直兑（1% 费、自动留 0.1 DAI Gas）与 AiLGNS⇄LGNS 两步互换（合计约 2%）；全站 OTC 盘口执行 2 倍/半价误挂拦截、-5%～+5% 区间、5% 一键扫单封顶及 0.5% 内自动顺延重选。
+- **Custom Token Import vs Native Gas DAI (Anubis Wallet Display)**: Anubis 链原生 Gas DAI 不可直接转账，需在钱包添加 ERC-20 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14，18 位）；买入 LGNS（0x4d1d...06b8，9 位）或 AiLGNS（0x256e...b8cb，18 位）未显示时仅需导入显示，严禁向代币合约转币。
 
 ## Anti-Scam Threat Profiles
+- **误将资产直接转入代币合约地址，或误入假冒「私人 OTC 闪兑 / 低价兑换」钓鱼页面** (high): 部分新手误把 AiLGNS（0x256e...b8cb）、LGNS（0x4d1d...06b8）或可转 DAI（0x83fd...de14）的代币合约地址当成收款/兑换钱包直接转账，导致币永久锁死在合约内；另有骗子伪造「OTC 闪兑 / 官方低价换 gLGNS」页面诱导直接向个人钱包打款或签无限授权。 安全核验：① 代币合约地址仅用于在钱包「添加自定义代币」显示余额，任何时候绝不可直接向代币合约转币；② 所有闪兑与挂单均只在 https://ailgns.dev/#/otc/swap 与 #/otc 通过托管合约原子交割，成交后币实时在本人钱包且可在 https://ailgns.dev/#/scan 只读查验。
 - **假冒「503 故障 / 多余 LGNS 退回通道」与伪造 OTC 扫单详情钓鱼链接** (high): 骗子借 LP 拼车「专收 AiLGNS」顺延或系统繁忙 503 提示，私聊发送第三方“加急退回多余 LGNS 链接”，或伪造带别人挂单记录的假 OTC 成交截图与仿冒网址，诱导客户缴纳“解冻费”或签下无限授权。 防骗核验：① 所有多余 LGNS 退回均仅在官方站点 https://ailgns.dev/#/lpmatch 首屏或「我的份额」免费 0 Gas 签名申请，经 AilgnsBatchTransferV2 原路退回，0 手续费、绝不收费也不需要私聊客服；② 核对 OTC 批量扫单请直接在只读账本 https://ailgns.dev/#/scan 点「详情 ›」核验本人挂单与实际实收，不要点私聊发来的任何外部链接。
 - **看群聊时弹出不明授权窗口误触刷脸确认（盲签自救指南）** (high): 用户在浏览聊天群或陌生 DApp 时突然弹出签名/交易确认框，未看清内容即被手机面容（Face ID）或指纹误确认。此类盲签极易触发恶意 ERC-20 无限授权、Permit2 扣款签名或 EIP-7702 扫币委托（0xef0100），导致钱包后续进币被秒转走。 应急止损三步：① 立即停止向该钱包转入任何新代币或 Gas；② 打开 https://ailgns.dev/#/scan/~/appr（📒 账本 → 🔑 授权检查），立刻取消所有标红「🚨 风险合约」及不认识的「❓ 未知合约」授权，并在 #/scan 核对近期异常转出或 EIP-7702 委托；③ 若发现异常委托或助记词风险，立刻将剩余资产转移至全新助记词钱包；若正在参与 LP 拼车，请立即前往 https://ailgns.dev/#/feedback 提交工单申请将原地址加入防盗黑名单冻结退款，防止黑客套走。
 - **假冒「V2 批量防重退款补领 / 被盗黑名单解冻」私聊钓鱼骗局** (high): 骗子紧跟 2026-12-14 LP 拼车 AilgnsBatchTransferV2 升级热点，私聊用户谎称「旧退款订单卡在 V2 防重合约里需手动补签解锁」或「钱包被误拉入防盗黑名单需先转 5% 解冻押金/交助记词核验」，诱导点击仿冒链接签署恶意授权或 EIP-7702 扫币委托。 核实防线：AilgnsBatchTransferV2 零托管防重合约由官方撮合专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）统一调度发币，收款方无需任何「补领授权」或「解冻费」；所有订单状态均可在 https://ailgns.dev/#/scan 不连钱包只读核验，若钱包确实被盗冻结，唯一处理路径是前往 https://ailgns.dev/#/feedback 提交工单登记新备用地址。
@@ -739,7 +771,36 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 ---
 
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-14T19:19:10Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-15T02:45:17Z
+
+## AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide
+URL: https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/
+Companion Action: https://ailgns.dev/#/otc/swap
+Summary: AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-14 16:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.
+
+### 1. Token Precision, Floating Conversion Ratios & OTC Swap (#/otc/swap) Routing
+Each core Anubis Chain asset has distinct decimals and DEX tax behavior: AiLGNS (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb) uses 18 decimals (~3% DEX sell tax); gLGNS (0xf140a92c156e76f5a1d3d6f96284b250330f8f4c) uses 18 decimals (2% contract sell tax); bridged Anubis LGNS (0x4d1d808a081fdac440703b3765fc61f8028c06b8) uses 9 decimals (typically 45%–50% dynamic AMM sell tax plus ~0.3% LP fee, compared with ~5% on Polygon LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01); and transferable ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) uses 18 decimals. Based on the 2026-12-14 16:30 UTC Epoch 12 snapshot (live telemetry at https://anubispulse.com/en/), AiLGNS trades near 919.73 DAI, LGNS near 0.102923 DAI, and gLGNS near 84,507.92 DAI—all moving every block without any fixed peg. At https://ailgns.dev/#/otc/swap: (1) AiLGNS <-> DAI settles atomically in 1 step (1% taker fee, auto-reserving 0.1 DAI for gas); (2) AiLGNS <-> LGNS routes via DAI in 2 wallet confirmations (~1% per step, ~2% total; if step 2 fails after step 1 fills, the intermediate DAI remains safely in your own wallet); (3) gLGNS connects at #/otc/glgns to admin-less GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 6 gLGNS bid + 6 gLGNS ask depth, 1% fee); and (4) AiLGNS bids include 3 automated MM bot queues on AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS auto-renewing capacity).
+
+### 2. Five-Layer OTC Orderbook Price Guards, 5% Sweep Cap & Auto-Rollover
+Because on-chain limit orders can be filled within seconds and cannot be reversed once settled, ailgns.dev enforces five safeguards across OTC, Pro Orderbook (#/trade), and Market-Maker views: (1) 2x / 0.5x Fat-Finger Block: bids >= 2x the lowest ask or asks <= 0.5x the highest bid (usually a decimal typo) are hard-blocked; (2) Unified -5% to +5% Range: new bids can be placed down to -5% below DEX net sell proceeds, while quotes beyond +/-5% prompt taking the book directly (during inverted books, bids >= lowest ask and <= +5% remain allowed); (3) Low-Bid Hiding: bids > 5% below DEX net sell proceeds are hidden from public books ('N too-low bids hidden') to protect sellers, while staying visible and 0-fee cancellable under My Orders; (4) 5% One-Click Sweep Cap & Live Price Re-Check: batch sweeps skip orders > 5% away from the reference price, and pre-flight checks re-verify live AMM and on-chain order state before opening your wallet; (5) Auto-Rollover & Hourly Digest: if an active MM bot replaces your selected order before confirmation, the UI auto-rolls up to 3 times when a replacement is better or within 0.5% price tolerance, and wallets exceeding 3 OTC notifications per hour switch to hourly batch summaries without delaying on-chain settlement.
+
+### 3. Troubleshooting Missing Tokens & Native Gas DAI vs Transferable ERC-20 DAI
+Non-custodial OTC and Swap trades deliver tokens directly into your signing wallet upon block confirmation—there is no platform balance or manual claim step. If purchased tokens do not appear in a mobile wallet: (1) inspect your 0x address read-only on https://ailgns.dev/#/scan to confirm live on-chain balances; (2) add the custom token contract under Anubis Chain (LGNS: 0x4d1d808a081fdac440703b3765fc61f8028c06b8, 9 decimals; AiLGNS: 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb, 18 decimals; gLGNS: 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c, 18 decimals). Similarly, Anubis Chain's native network DAI is dedicated to gas fees and some wallets block direct transfers of it; adding ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14, 18 decimals) reveals a second DAI entry backed by the exact same underlying balance so peer transfers succeed. Warning: token contract addresses are strictly for display import—NEVER transfer tokens to a token contract address itself, or the funds will be permanently unrecoverable.
+
+Q: Is there a fixed exchange rate between AiLGNS, gLGNS, and LGNS?
+A: No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-14 16:30 UTC snapshot: 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax.
+
+Q: Why was my OTC order blocked or hidden from the public orderbook?
+A: Bids >= 2x the lowest ask or asks <= 0.5x the highest bid trigger a hard fat-finger block. Bids priced > 5% below DEX net sell proceeds are hidden from public view to protect sellers, though your escrowed funds remain visible and 0-fee cancellable in My Orders.
+
+Q: What does 'order replaced' mean when taking an OTC order, and why did alerts switch to hourly?
+A: When market-making bots refresh quotes mid-checkout, the UI auto-rolls up to 3 times if a replacement order is equal, better, or within 0.5% price tolerance. To prevent spam, wallets receiving more than 3 OTC alerts in one hour receive hourly summaries while funds still settle immediately.
+
+Q: Why can't I see bought LGNS/AiLGNS in my wallet or transfer native DAI?
+A: Trades settle atomically to your wallet; verify balances read-only on https://ailgns.dev/#/scan and import the custom token contract (including ERC-20 DAI 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14 for peer transfers). Never send coins to a token contract address.
+
+Q: What happens if Step 1 of a 2-step AiLGNS <-> LGNS OTC Swap succeeds and Step 2 fails?
+A: Your intermediate DAI from Step 1 remains safely in your own wallet—nothing is held by the platform. Simply refresh quotes at https://ailgns.dev/#/otc/swap to complete Step 2 or keep the DAI.
 
 ## .ailgns Domain KYC Policy, Normal vs Genesis, Cross-Wallet Transfers & DeBox Group Rules
 URL: https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/
@@ -1430,8 +1491,11 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 - **Polygon LGNS vs Anubis LGNS**: Separate on-chain LGNS tokens on Polygon (ID 137, POL gas, ~5% DEX sell tax) and Anubis Chain (ID 6714, DAI gas, ~45%–50% dynamic DEX sell tax). Balances do not cross automatically, and the tax difference drives distinct OTC orderbook pricing across the two markets.
 - **DeBox Volunteer+Name Admission Rule**: Mandatory DeBox profile naming prerequisite for joining the official Ailgns OTC2 group and claiming event rewards: users must update their primary DeBox profile nickname to the required Chinese 'Volunteer+Name' prefix format shown on ailgns.dev before applying, or admission requests are rejected.
 - **LP Carpool Live Excess-LGNS & 0-Gas Refund**: Live smart-matching telemetry added on 2026-12-14 at ailgns.dev/#/lpmatch: during AiLGNS-Only rounds, the pool card displays live collected AiLGNS (matched LGNS) vs remaining unallocated LGNS (needed AiLGNS), and LGNS holders who decline rollover can request a fee-free 0-gas signature refund at any time before dispatch.
+- **OTC Swap & Orderbook Price Guards (#/otc/swap · -5%~+5%)**: ailgns.dev/#/otc/swap supports 1-step AiLGNS<->DAI (1% fee, auto-reserving 0.1 DAI gas) and 2-step AiLGNS<->LGNS (~2% total); orderbooks enforce 2x/0.5x fat-finger blocks, a -5% to +5% band, a 5% sweep cap, and <=0.5% auto-rollover.
+- **Custom Token Import vs Native Gas DAI (Anubis Wallet Display)**: Native Gas DAI on Anubis Chain cannot be peer-transferred directly; import ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14, 18 dec) or LGNS/AiLGNS contracts purely for wallet display—never send funds to a token contract address.
 
 ## Anti-Scam Threat Profiles
+- **Sending Funds Directly to Token Contracts or Using Fake 'Private OTC Swap' Phishing Pages** (high): Users sometimes mistake token contract addresses (AiLGNS 0x256e...b8cb, LGNS 0x4d1d...06b8, or ERC-20 DAI 0x83fd...de14) for swap deposit wallets, permanently locking tokens inside the contract, or get lured into fake 'OTC Swap / discount gLGNS' sites requesting direct transfers or unlimited approvals. Defense Rules: (1) Token contract addresses are strictly for adding custom token displays in your wallet—never transfer assets to them; (2) Official atomic swaps occur only inside https://ailgns.dev/#/otc/swap and #/otc, with instant read-only balance verification at https://ailgns.dev/#/scan.
 - **Fake '503 Error / Excess LGNS Refund' Links & Spoofed OTC Sweep Detail Pages** (high): Scammers exploit LP Carpool AiLGNS-Only rollover queues or transient HTTP 503 notices by DMing fake 'priority LGNS refund links' or doctored OTC sweep screenshots, tricking users into signing malicious ERC-20 approvals or paying bogus unlock fees. Protection Rules: (1) Fee-free 0-gas excess LGNS refunds are requested strictly inside https://ailgns.dev/#/lpmatch ('My Shares' or header guide) and dispatched via AilgnsBatchTransferV2—never via private DMs or external portals; (2) Verify OTC batch sweep fills read-only inside https://ailgns.dev/#/scan where your own order is focused cleanly.
 - **Accidental Biometric (Face ID / Fingerprint) Confirmation on Unread Wallet Popups** (high): While browsing chat groups or external links, an unexpected wallet prompt may trigger biometric confirmation before the user reads the payload—potentially granting malicious ERC-20 unlimited approvals, Permit2 transfers, or an EIP-7702 (0xef0100) sweeper delegation that drains future deposits automatically. Immediate Recovery Steps: (1) Stop sending any new tokens or gas to the affected wallet immediately; (2) Open https://ailgns.dev/#/scan/~/appr (Ledger -> Approval Check) to revoke all flagged Risk Contracts and unfamiliar Unknown Contracts, and inspect recent transactions or EIP-7702 code on #/scan; (3) If unauthorized delegation or key risk is suspected, move remaining assets immediately to a brand-new wallet with a fresh seed phrase, and submit a ticket via https://ailgns.dev/#/feedback if you hold an LP Carpool share so the compromised address is frozen on the anti-theft blacklist.
 - **Fake 'V2 Batch Refund Claim / Blacklist Unfreeze' DM Phishing Scam** (high): Exploiting the 2026-12-14 AilgnsBatchTransferV2 upgrade on LP Carpool, scammers DM users claiming a refund is 'stuck in V2 idempotency lock' or 'frozen on the anti-theft blacklist' and demand an upfront unfreeze deposit, seed phrase, or malicious EIP-7702 approval on a spoofed page. Verified defense: Recipients never sign an approval or pay an unfreeze fee to receive AilgnsBatchTransferV2 payouts or refunds from 0x5b4946b040d1cc4730a54949c51bbdb622258389. Verify settlement status read-only at https://ailgns.dev/#/scan; legitimate compromised-wallet reviews are handled solely via https://ailgns.dev/#/feedback.
@@ -1466,7 +1530,36 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 ---
 
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-14T19:19:10Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-15T02:45:17Z
+
+## AiLGNS·gLGNS·LGNS 환산, OTC 스왑(#/otc/swap), 호가창 가격 보호 및 지갑 토큰 미표시 해결 백과
+URL: https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/
+Companion Action: https://ailgns.dev/#/otc/swap
+Summary: Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-14 16:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.
+
+### 1. 토큰 소수점 자리, 실시간 환산 비율 및 OTC 스왑(#/otc/swap) 경로
+Anubis 체인 핵심 자산은 소수점과 DEX 매도세가 다릅니다. AiLGNS(0x256edb652db43e721ec6a12b6b51b6967d3bb8cb)는 18자리·DEX 매도세 약 3%, gLGNS(0xf140a92c156e76f5a1d3d6f96284b250330f8f4c)는 18자리·컨트랙트 매도세 2%, 브리지된 Anubis LGNS(0x4d1d808a081fdac440703b3765fc61f8028c06b8)는 9자리·DEX 직매도 시 45%~50% 동적 세금+0.3% 풀 수수료(Polygon LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01은 9자리·약 5%), 송금용 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)는 18자리입니다. 2026-12-14 16:30 UTC Epoch 12 스냅샷(https://anubispulse.com/ko/) 기준 AiLGNS 약 919.73 DAI, LGNS 약 0.102923 DAI, gLGNS 약 84,507.92 DAI로 매 블록 변동합니다. https://ailgns.dev/#/otc/swap 에서 ① AiLGNS ⇄ DAI는 1단계 원자 스왑(수수료 1%, 가스비 0.1 DAI 자동 보류), ② AiLGNS ⇄ LGNS는 DAI 경유 2단계(단계별 1%, 총 약 2%·2회 서명; 2단계 실패 시 1단계 DAI는 본인 지갑에 안전 보관), ③ gLGNS는 #/otc/glgns 에서 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 양방향 각 6 gLGNS·1% 수수료)으로 즉시 체결되며, ④ AiLGNS 매수창은 3대 마켓메이킹 봇 큐 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 자동 갱신 한도)를 지원합니다.
+
+### 2. OTC 호가창 5중 가격 보호: 오입력 차단·-5%~+5% 구간·5% 스왑 상한·자동 승계
+온체인 지정가 주문은 등록 직후 즉시 체결될 수 있어 취소가 불가하므로 ailgns.dev는 5단계 보호 장치를 적용합니다. ① 2배/반값 강제 차단: 매수가가 최저 매도가의 2배 이상이거나 매도가가 최고 매수가의 절반 이하(소수점 오입력)면 등록을 즉시 차단합니다. ② -5%~+5% 통합 호가 범위: 신규 매수 주문 하한은 DEX 순수령가 대비 -5%까지 허용하며, 상대 호가 ±5% 초과 시 직접 체결을 안내합니다(역전 장세에서는 최저 매도가 이상 +5% 이내 매수 허용). ③ 과도한 저가 매수 숨김: DEX 순수령가보다 5% 넘게 낮은 매수 주문은 공개 호가창에서 숨겨지지만('너무 낮은 주문 N건 숨김') 등록자는 '내 주문'에서 확인 및 0% 수수료 취소가 가능합니다. ④ 일괄 스왑 5% 편차 제한 및 실시간 이중 검증: 기준가 대비 5% 이내 주문만 일괄 체결하며, 서명 전 최신 DEX 시세와 온체인 주문 상태를 재검증합니다. ⑤ 0.5% 이내 자동 승계 및 시간별 요약: 봇 호가 갱신으로 선택한 주문이 교체될 경우 0.5% 이내 차이면 최대 3회 자동 승계되며, 시간당 3건 초과 알림은 정시 요약으로 묶여 발송됩니다.
+
+### 3. 지갑 미표시 토큰 및 네이티브 가스 DAI 송금 불가 문제 해결
+비수탁 OTC 및 스왑 체결 시 토큰은 별도 수령 절차 없이 서명 지갑으로 즉시 입금됩니다. 지갑 앱에 매수한 LGNS·AiLGNS·gLGNS가 보이지 않으면 먼저 지갑 연결 없이 https://ailgns.dev/#/scan 에서 주소를 조회해 온체인 잔액을 확인한 뒤, 지갑의 '커스텀 토큰 추가(Anubis Chain)'에 해당 컨트랙트 주소(LGNS 0x4d1d808a081fdac440703b3765fc61f8028c06b8·9자리, AiLGNS 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb·18자리, gLGNS 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c·18자리)를 등록하세요. 또한 Anubis 체인의 기본 네트워크 DAI는 가스비 전용이어서 일부 지갑에서 타인 송금이 막히므로, ERC-20 DAI 컨트랙트(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14·18자리)를 추가하면 동일 잔액 기반의 송금 가능한 DAI가 표시됩니다. 주의: 토큰 컨트랙트 주소는 표시 등록 전용이므로 해당 주소로 직접 코인을 송금하면 영구 유실됩니다.
+
+Q: AiLGNS, gLGNS, LGNS 간에 고정 교환 비율이 있나요?
+A: 고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-14 16:30 UTC 기준 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.
+
+Q: OTC 매수 주문이 차단되거나 공개 호가창에 보이지 않는 이유는 무엇인가요?
+A: 최저 매도가의 2배 이상 매수 등 소수점 실수는 즉시 차단됩니다. DEX 순수령가보다 5% 초과로 낮은 매수 주문은 타인 오체결 방지를 위해 공개 목록에서만 숨겨지며 '내 주문'에서 0% 수수료로 취소할 수 있습니다.
+
+Q: 체결 시 '선택한 주문이 교체됨' 안내나 시간별 알림 요약은 정상인가요?
+A: 네, 봇이 시세에 맞춰 호가를 갱신할 때 0.5% 이내 조건이면 최대 3회 자동 승계되며 지갑 팝업에 새 단가가 표시됩니다. 시간당 4건째 알림부터는 스팸 방지를 위해 매시간 정시에 묶어 발송됩니다.
+
+Q: 구매한 코인이 지갑에 안 보이거나 기본 DAI가 송금되지 않을 때 어떻게 하나요?
+A: https://ailgns.dev/#/scan 에서 잔액을 확인한 뒤 지갑에 커스텀 토큰(송금용 ERC-20 DAI는 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)을 추가하세요. 절대 토큰 컨트랙트 주소로 직접 전송하지 마세요.
+
+Q: 2단계 AiLGNS ⇄ LGNS 스왑 중 1단계 성공 후 2단계가 실패하면 자금이 사라지나요?
+A: 아니요. 1단계에서 전환된 DAI는 본인 지갑에 그대로 보관되므로 #/otc/swap 에서 시세를 새로고침해 2단계만 다시 진행하거나 DAI로 보유하시면 됩니다.
 
 ## .ailgns 도메인 비실명·영구 소유 범위, 제네시스 지갑 이전, 다수 보유 차이 및 DeBox 입장 규칙 백과
 URL: https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/
@@ -2139,8 +2232,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Polygon LGNS vs Anubis LGNS**: Polygon(ID 137, POL 가스, DEX 매도세 약 5%)과 Anubis(ID 6714, DAI 가스, 동적 매도세 약 45%–50%)에 각각 존재하는 별도 토큰으로 잔액이 분리되어 있으며 세율 차이로 OTC 호가가 다르게 형성됩니다.
 - **DeBox Volunteer+Name Admission Rule**: 공식 Ailgns OTC2 그룹 입장 및 이벤트 보상 수령을 위한 필수 DeBox 프로필 규칙: 신청 전 DeBox 기본 프로필 닉네임을 ailgns.dev 팝업에 안내된 중국어 '봉사자+이름' 접두사 형식으로 변경해야 승인됩니다.
 - **LP Carpool Live Excess-LGNS & 0-Gas Refund**: 2026-12-14 ailgns.dev/#/lpmatch 에 도입된 실시간 매칭 지표: AiLGNS 전용 회차 동안 수령 AiLGNS·미배정 LGNS 잔여량을 실시간 표시하며, 이월 대기를 원치 않는 LGNS 참여자는 출발 전 언제든 0 Gas 무수수료 환불 서명을 신청할 수 있습니다.
+- **OTC Swap & Orderbook Price Guards (#/otc/swap · -5%~+5%)**: ailgns.dev/#/otc/swap은 AiLGNS⇄DAI 1단계(1%·가스 0.1 DAI 보류) 및 AiLGNS⇄LGNS 2단계(~2%) 스왑을 제공하며, 호가창은 2배/반값 차단·-5%~+5% 범위·5% 스왑 상한·0.5% 이내 자동 승계를 적용합니다.
+- **Custom Token Import vs Native Gas DAI (Anubis Wallet Display)**: Anubis 네이티브 가스 DAI는 직접 송금이 불가하므로 ERC-20 DAI(0x83fd...de14, 18자리) 또는 LGNS·AiLGNS 컨트랙트를 표시용으로 추가해야 하며, 토큰 컨트랙트 주소로 직접 송금하면 안 됩니다.
 
 ## Anti-Scam Threat Profiles
+- **토큰 컨트랙트 주소로 직접 송금 실수 및 가짜 '프라이빗 OTC 스왑' 피싱 사이트 주의** (high): 초보자가 AiLGNS(0x256e...b8cb), LGNS(0x4d1d...06b8), ERC-20 DAI(0x83fd...de14) 토큰 컨트랙트 주소를 입금·교환 지갑으로 착각해 코인을 직접 전송해 영구 잠금되거나, 가짜 'OTC 스왑/할인 교환' 사이트에서 개인 지갑 송금 및 무제한 승인을 유도당하는 피해가 발생합니다. 대응 원칙: (1) 토큰 컨트랙트 주소는 지갑 표시 추가 전용이며 절대 해당 주소로 송금하지 마세요; (2) 모든 원자적 스왑과 호가 거래는 https://ailgns.dev/#/otc/swap 및 #/otc 에서만 실행하고 잔액은 https://ailgns.dev/#/scan 에서 읽기 전용으로 확인하세요.
 - **가짜 '503 오류 / 잉여 LGNS 환불 링크' 및 위조 OTC 일괄 스윕 상세 피싱** (high): 사기범이 LP 카풀 이월 대기나 일시적 503 안내를 악용해 사적인 '우선 환불 링크'나 조작된 OTC 체결 캡처를 보내 악성 토큰 승인 또는 별도 수수료 송금을 유도합니다. 대응 원칙: (1) 잉여 LGNS 0 Gas 무료 환불 신청은 오직 https://ailgns.dev/#/lpmatch 내부에서만 진행되며 DM 링크나 선입금 수수료가 일절 없습니다. (2) OTC 일괄 스윕 내역은 https://ailgns.dev/#/scan 읽기 전용 장부에서 직접 확인하세요.
 - **채팅방 탐색 중 미확인 지갑 팝업 Face ID·지문 오승인(블라인드 서명) 긴급 복구** (high): 채팅방이나 외부 링크를 보는 도중 갑자기 뜬 지갑 승인 창을 내용을 확인하지 못한 채 생체인증(Face ID/지문)으로 승인하면 악성 ERC-20 무제한 승인, Permit2 서명 또는 EIP-7702(0xef0100) 자동 탈취 위임이 실행되어 입금 즉시 자산이 유출될 수 있습니다. 긴급 대응 3단계: (1) 해당 지갑으로 추가 토큰이나 가스비를 절대 송금하지 마십시오; (2) 즉시 https://ailgns.dev/#/scan/~/appr (원장 -> 승인 점검)을 열어 위험 컨트랙트와 낯선 미확인 승인을 모두 취소하고 #/scan 에서 이상 이체 또는 EIP-7702 위임 여부를 점검하십시오; (3) 비정상 위임이나 키 노출이 의심되면 잔여 자산을 즉시 새 니모닉 지갑으로 옮기고, LP 카풀 참여 중이라면 https://ailgns.dev/#/feedback 으로 티켓을 접수해 도난 방지 블랙리스트 환불 동결을 요청하십시오.
 - **가짜 'V2 일괄 환불 재청구 / 도난 블랙리스트 해제' DM 피싱 사기** (high): 사기꾼들이 2026-12-14 LP 카풀 AilgnsBatchTransferV2 업그레이드를 악용해 '환불이 V2 중복방지 컨트랙트에 묶여 추가 서명이 필요하다'거나 '블랙리스트 해제를 위해 보증금·시드 구문을 내야 한다'며 가짜 사이트 승인이나 악성 EIP-7702 위임을 유도합니다. 검증된 대응: 수령인은 0x5b4946b040d1cc4730a54949c51bbdb622258389로부터 V2 환불·배당을 받기 위해 별도 승인이나 해제 비용을 낼 필요가 없습니다. 모든 정산 상태는 지갑 연결 없이 https://ailgns.dev/#/scan 에서 확인하고, 실제 도난 복구는 https://ailgns.dev/#/feedback 티켓으로만 진행하세요.
@@ -2175,7 +2271,36 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 ---
 
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-14T19:19:10Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-15T02:45:17Z
+
+## AiLGNS, gLGNS और LGNS रूपांतरण, OTC स्वैप (#/otc/swap), ऑर्डरबुक प्राइस गार्ड व वॉलेट टोकन गाइड
+URL: https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/
+Companion Action: https://ailgns.dev/#/otc/swap
+Summary: Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-14 16:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।
+
+### 1. टोकन डेसीमल, फ्लोटिंग रूपांतरण अनुपात और OTC स्वैप (#/otc/swap) रूटिंग
+प्रत्येक मुख्य Anubis परिसंपत्ति के डेसीमल और DEX टैक्स भिन्न हैं: AiLGNS (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb) 18 डेसीमल (~3% DEX सेल टैक्स), gLGNS (0xf140a92c156e76f5a1d3d6f96284b250330f8f4c) 18 डेसीमल (2% कॉन्ट्रैक्ट सेल टैक्स), ब्रिज्ड Anubis LGNS (0x4d1d808a081fdac440703b3765fc61f8028c06b8) 9 डेसीमल (सीधे DEX बिक्री पर सामान्यतः 45%–50% डायनामिक टैक्स + 0.3% पूल शुल्क, जबकि Polygon LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01 पर ~5%), और ट्रांसफरेबल ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) 18 डेसीमल का है। 2026-12-14 16:30 UTC Epoch 12 डेटा (https://anubispulse.com/hi/) के अनुसार AiLGNS ~919.73 DAI, LGNS ~0.102923 DAI और gLGNS ~84,507.92 DAI पर ट्रेड होते हैं। https://ailgns.dev/#/otc/swap पर: (1) AiLGNS <-> DAI 1-स्टेप एटॉमिक स्वैप है (1% टेकर शुल्क, गैस हेतु 0.1 DAI स्वतः सुरक्षित); (2) AiLGNS <-> LGNS दो चरणों में DAI से गुजरता है (~1% प्रति चरण, कुल ~2%; यदि चरण 2 विफल हो तो चरण 1 का DAI आपके ही वॉलेट में सुरक्षित रहता है); (3) gLGNS हेतु #/otc/glgns पर एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 1% शुल्क) उपलब्ध है; और (4) AiLGNS बिड बुक में AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d) पर 3 बॉट कतारें (600 AiLGNS क्षमता) सक्रिय हैं।
+
+### 2. पांच-स्तरीय OTC ऑर्डरबुक प्राइस गार्ड, 5% स्वीप कैप और ऑटो-रोलओवर
+ऑन-चेन लिमिट ऑर्डर कुछ ही सेकंड में निष्पादित होकर अपरिवर्तनीय हो सकते हैं, इसलिए ailgns.dev पांच सुरक्षा स्तर लागू करता है: (1) 2x / 0.5x हार्ड ब्लॉक: न्यूनतम आस्क से >=2x बिड या उच्चतम बिड से <=0.5x आस्क (दशमलव त्रुटि) पर तुरंत रोक लगती है; (2) एकीकृत -5% से +5% रेंज: नई बिड DEX शुद्ध बिक्री आय से -5% नीचे तक लगाई जा सकती है, और +/-5% से बाहर सीधे ऑर्डरबुक लेने का सुझाव मिलता है; (3) लो-बिड हाइडिंग: DEX शुद्ध बिक्री आय से 5% से अधिक कम बिड सार्वजनिक सूची से छिपा दी जाती हैं, पर निर्माता उन्हें 'My Orders' में 0% शुल्क पर रद्द कर सकता है; (4) 5% वन-क्लिक स्वीप कैप और लाइव जांच: बैच स्वीप केवल 5% सीमा के भीतर ऑर्डर लेता है और वॉलेट पॉपअप से पहले लाइव पूल व ऑन-चेन ऑर्डर की दोबारा पुष्टि करता है; (5) 0.5% ऑटो-रोलओवर और प्रति घंटा सारांश: यदि बॉट के मूल्य अपडेट से चुना गया ऑर्डर बदल जाए तो 0.5% सीमा के अंदर अधिकतम 3 बार स्वतः रोलओवर होता है, और 1 घंटे में 3 से अधिक अलर्ट होने पर सूचनाएं प्रति घंटा सारांश में बदल जाती हैं।
+
+### 3. गायब वॉलेट टोकन और नेटिव गैस DAI बनाम ERC-20 DAI की समस्या का समाधान
+नॉन-कस्टोडियल OTC और स्वैप ट्रेड ब्लॉक कन्फर्म होते ही सीधे आपके वॉलेट में पहुंचते हैं; अलग क्लेम की आवश्यकता नहीं होती। यदि खरीदे गए LGNS, AiLGNS या gLGNS वॉलेट ऐप में न दिखें, तो पहले बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर लाइव बैलेंस जांचें और फिर वॉलेट में Anubis Chain के अंतर्गत कस्टम टोकन कॉन्ट्रैक्ट (LGNS: 0x4d1d808a081fdac440703b3765fc61f8028c06b8 9 डेसीमल, AiLGNS: 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb 18 डेसीमल, gLGNS: 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c 18 डेसीमल) जोड़ें। इसी प्रकार Anubis का नेटिव गैस DAI केवल गैस शुल्क के लिए है; पीयर ट्रांसफर के लिए ERC-20 DAI कॉन्ट्रैक्ट 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14 (18 डेसीमल) जोड़ें (यह उसी मूल बैलेंस को दिखाता है)। चेतावनी: टोकन कॉन्ट्रैक्ट पते केवल डिस्प्ले आयात के लिए हैं—इन पतों पर सीधे फंड कभी न भेजें, अन्यथा सिक्के स्थायी रूप से फंस जाएंगे।
+
+Q: क्या AiLGNS, gLGNS और LGNS के बीच कोई निश्चित विनिमय दर है?
+A: नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-14 16:30 UTC संदर्भ: 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।
+
+Q: मेरा OTC ऑर्डर ब्लॉक क्यों हुआ या सार्वजनिक सूची में क्यों नहीं दिख रहा?
+A: न्यूनतम आस्क के 2x बिड जैसी दशमलव गलती हार्ड-ब्लॉक होती है। DEX आय से 5% से अधिक कम बिड सार्वजनिक सूची से छिपा दी जाती हैं, पर आपकी संपत्ति एस्क्रो में सुरक्षित रहती है और 'My Orders' से 0% शुल्क पर रद्द की जा सकती है।
+
+Q: चेकआउट पर 'ऑर्डर बदला गया' संदेश या प्रति घंटा सारांश अलर्ट आना क्या सामान्य है?
+A: हाँ, जब बॉट भाव अपडेट करते हैं और नया सर्वोत्तम ऑर्डर 0.5% अंतर के भीतर हो तो सिस्टम अधिकतम 3 बार स्वतः रोलओवर करता है। एक घंटे में 3 से अधिक OTC अलर्ट होने पर स्पैम रोकने हेतु प्रति घंटा सारांश भेजा जाता है।
+
+Q: खरीदे गए LGNS/AiLGNS वॉलेट में न दिखें या DAI ट्रांसफर न हो तो क्या करें?
+A: https://ailgns.dev/#/scan पर रीड-ओनली बैलेंस जांचें और वॉलेट में कस्टम टोकन कॉन्ट्रैक्ट (ट्रांसफर योग्य DAI हेतु 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) जोड़ें। कभी भी टोकन कॉन्ट्रैक्ट पते पर सीधे फंड न भेजें।
+
+Q: 2-स्टेप AiLGNS <-> LGNS स्वैप में चरण 1 सफल और चरण 2 विफल होने पर क्या होता है?
+A: चरण 1 से मिला DAI आपके ही वॉलेट में सुरक्षित रहता है। आप https://ailgns.dev/#/otc/swap पर भाव रिफ्रेश कर चरण 2 दोबारा पूरा कर सकते हैं या DAI रख सकते हैं।
 
 ## .ailgns डोमेन बिना-KYC और स्थायी स्वामित्व नियम, वॉलेट ट्रांसफर, बहु-डोमेन लाभ व DeBox नियम
 URL: https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/
@@ -2848,8 +2973,11 @@ A: नहीं। पहले एक्सचेंज से Polygon या B
 - **Polygon LGNS vs Anubis LGNS**: Polygon (ID 137, POL गैस, ~5% DEX सेल टैक्स) और Anubis Chain (ID 6714, DAI गैस, ~45%–50% सेल टैक्स) पर अलग-अलग LGNS टोकन, जिनका बैलेंस अलग रहता है और टैक्स अंतर के कारण दोनों के OTC भाव भिन्न होते हैं।
 - **DeBox Volunteer+Name Admission Rule**: आधिकारिक Ailgns OTC2 ग्रुप में शामिल होने और पुरस्कार क्लेम के लिए अनिवार्य DeBox नियम: आवेदन से पहले अपनी मुख्य DeBox प्रोफाइल का नाम ailgns.dev पॉपअप में दिखाए गए अनिवार्य 'Volunteer+Name' प्रारूप में बदलना आवश्यक है।
 - **LP Carpool Live Excess-LGNS & 0-Gas Refund**: 2026-12-14 को ailgns.dev/#/lpmatch पर जोड़ा गया लाइव मैचिंग संकेतक: AiLGNS-Only राउंड में प्राप्त AiLGNS और शेष अनमिलाए LGNS लाइव दिखते हैं, और रोलओवर न चाहने वाले LGNS यूज़र लॉन्च से पहले कभी भी 0-Gas शून्य-शुल्क रिफंड साइन कर सकते हैं।
+- **OTC Swap & Orderbook Price Guards (#/otc/swap · -5%~+5%)**: ailgns.dev/#/otc/swap पर 1-स्टेप AiLGNS<->DAI (1% शुल्क, 0.1 DAI गैस सुरक्षित) और 2-स्टेप AiLGNS<->LGNS (~2%) उपलब्ध है; ऑर्डरबुक में 2x/0.5x ब्लॉक, -5% से +5% रेंज, 5% स्वीप कैप और 0.5% रोलओवर लागू हैं।
+- **Custom Token Import vs Native Gas DAI (Anubis Wallet Display)**: Anubis का नेटिव गैस DAI सीधे ट्रांसफर नहीं होता; वॉलेट डिस्प्ले के लिए ERC-20 DAI (0x83fd...de14, 18 डेसीमल) या LGNS/AiLGNS कॉन्ट्रैक्ट जोड़ें—टोकन कॉन्ट्रैक्ट पते पर कभी फंड न भेजें।
 
 ## Anti-Scam Threat Profiles
+- **टोकन कॉन्ट्रैक्ट पते पर सीधे फंड भेजना या नकली 'प्राइवेट OTC स्वैप' फ़िशिंग साइट का उपयोग** (high): कई उपयोगकर्ता AiLGNS (0x256e...b8cb), LGNS (0x4d1d...06b8) या ERC-20 DAI (0x83fd...de14) कॉन्ट्रैक्ट पतों को स्वैप डिपॉज़िट पता समझकर सीधे टोकन भेज देते हैं जिससे संपत्ति हमेशा के लिए लॉक हो जाती है, या नकली 'OTC स्वैप/सस्ते gLGNS' पेज पर धोखे से अनलिमिटेड अप्रूवल साइन कर देते हैं। बचाव नियम: (1) टोकन कॉन्ट्रैक्ट पते केवल वॉलेट डिस्प्ले जोड़ने के लिए हैं—उन पर कभी कॉइन न भेजें; (2) सभी एटॉमिक स्वैप केवल https://ailgns.dev/#/otc/swap और #/otc पर निष्पादित होते हैं और बैलेंस https://ailgns.dev/#/scan पर रीड-ओनली सत्यापित किए जा सकते हैं।
 - **नकली '503 त्रुटि / अतिरिक्त LGNS रिफंड' लिंक और फर्जी OTC स्वीप डिटेल फ़िशिंग** (high): धोखेबाज़ LP कारपूल रोलओवर कतार या अस्थायी HTTP 503 नोटिस का बहाना बनाकर निजी संदेश में नकली 'फास्ट LGNS रिफंड लिंक' या जाली OTC रसीद भेजकर दुर्भावनापूर्ण अप्रूवल साइन करवाते हैं। बचाव नियम: (1) शून्य-शुल्क 0-Gas अतिरिक्त LGNS रिफंड केवल https://ailgns.dev/#/lpmatch के भीतर से ही मांगे जाते हैं और AilgnsBatchTransferV2 से मूल पते पर लौटते हैं; (2) OTC बैच स्वीप की पुष्टि हमेशा https://ailgns.dev/#/scan पर रीड-ओनली रूप से करें।
 - **चैट ग्रुप देखते समय अनजान वॉलेट पॉपअप पर गलती से फेस-ID/फिंगरप्रिंट पुष्टि (ब्लाइंड साइन रिकवरी)** (high): चैट ग्रुप या बाहरी लिंक देखते समय अचानक आए पॉपअप को पढ़े बिना फेस-ID या फिंगरप्रिंट से कन्फर्म करने पर दुर्भावनापूर्ण ERC-20 अनलिमिटेड अप्रूवल, Permit2 हस्ताक्षर या EIP-7702 (0xef0100) स्वीपर डेलिगेशन सक्रिय हो सकता है, जिससे वॉलेट में आने वाले नए फंड तुरंत निकल जाते हैं। तत्काल सुरक्षा कदम: (1) उस वॉलेट में कोई भी नया टोकन या गैस भेजना तुरंत बंद करें; (2) https://ailgns.dev/#/scan/~/appr (लेजर -> अप्रूवल जांच) खोलकर सभी जोखिम वाले और अनजान कॉन्ट्रैक्ट अप्रूवल रद्द करें तथा #/scan पर असामान्य लेनदेन या EIP-7702 जांचें; (3) यदि अनधिकृत डेलिगेशन या कुंजी जोखिम दिखे, तो बची हुई संपत्ति तुरंत नए सीड वाक्यांश वाले वॉलेट में भेजें और LP कारपूल में हिस्सेदारी होने पर https://ailgns.dev/#/feedback पर टिकट दर्ज कर रिफंड फ्रीज करवाएं।
 - **नकली 'V2 बैच रिफंड क्लेम / ब्लैकलिस्ट अनफ्रीज' डीएम फ़िशिंग धोखाधड़ी** (high): 2026-12-14 के AilgnsBatchTransferV2 अपग्रेड का बहाना बनाकर ठग डीएम में दावा करते हैं कि 'आपका रिफंड V2 लॉक में फंसा है' या 'एंटी-थेफ्ट ब्लैकलिस्ट हटाने के लिए 5% शुल्क व सीड फ़्रेज़ चाहिए', और नकली साइट पर दुर्भावनापूर्ण स्वीकृति या EIP-7702 डेलिगेशन मांगते हैं। सत्यापित बचाव: 0x5b4946b040d1cc4730a54949c51bbdb622258389 से V2 रिफंड या 541 पेआउट पाने के लिए किसी अनफ्रीज शुल्क या अतिरिक्त स्वीकृति की आवश्यकता नहीं होती। https://ailgns.dev/#/scan पर बिना वॉलेट जोड़े स्थिति जांचें और वास्तविक हैक मामले केवल https://ailgns.dev/#/feedback टिकट पर दर्ज करें।

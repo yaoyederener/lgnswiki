@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://lgnswiki.org/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/" />
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/" />
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/" />
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/" />
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/" />
@@ -52,7 +52,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/glossary/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/glossary/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/glossary/" />
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/glossary/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/glossary/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/glossary/" />
@@ -72,7 +72,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/glossary/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/glossary/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/glossary/" />
@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/glossary/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/glossary/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/glossary/" />
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/security/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/security/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/security/" />
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/security/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/security/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/security/" />
@@ -112,7 +112,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/security/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/security/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/security/" />
@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/security/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/security/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/security/" />
@@ -131,8 +131,48 @@
     <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/security/" />
   </url>
   <url>
+    <loc>https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+  </url>
+  <url>
+    <loc>https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/" />
+  </url>
+  <url>
     <loc>https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/" />
@@ -142,7 +182,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/" />
@@ -152,7 +192,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/" />
@@ -162,7 +202,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/" />
@@ -172,7 +212,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/" />
@@ -182,7 +222,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/" />
@@ -192,7 +232,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/" />
@@ -202,7 +242,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept/" />
@@ -212,7 +252,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/" />
@@ -222,7 +262,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/" />
@@ -232,7 +272,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/" />
@@ -242,7 +282,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-reserve-pools-mutual-aid-cover-and-aiswap-launch/" />
@@ -252,7 +292,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/" />
@@ -262,7 +302,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/" />
@@ -272,7 +312,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/" />
@@ -282,7 +322,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/" />
@@ -292,7 +332,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/" />
@@ -302,7 +342,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/" />
@@ -312,7 +352,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/" />
@@ -322,7 +362,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/hot-topic-markets-domain-batch-sweep-and-autoask-ai/" />
@@ -332,7 +372,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/" />
@@ -342,7 +382,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/" />
@@ -352,7 +392,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/" />
@@ -362,7 +402,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting/" />
@@ -372,7 +412,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/" />
@@ -382,7 +422,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/" />
@@ -392,7 +432,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/" />
@@ -402,7 +442,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/" />
@@ -412,7 +452,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
@@ -422,7 +462,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
@@ -432,7 +472,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
@@ -442,7 +482,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/" />
@@ -452,7 +492,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
@@ -462,7 +502,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
@@ -472,7 +512,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
@@ -482,7 +522,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/anubis-rwa-stocks-6-chain-swap-and-chart-verification/" />
@@ -492,7 +532,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
@@ -502,7 +542,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
@@ -512,7 +552,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
@@ -522,7 +562,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/" />
@@ -532,7 +572,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
@@ -542,7 +582,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
@@ -552,7 +592,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
@@ -562,7 +602,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/" />
@@ -572,7 +612,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
@@ -582,7 +622,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
@@ -592,7 +632,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
@@ -602,7 +642,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/anubis-rpc-troubleshooting-eip7702-and-powerledger/" />
@@ -612,7 +652,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
@@ -622,7 +662,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
@@ -632,7 +672,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
@@ -642,7 +682,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/" />
@@ -652,7 +692,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
@@ -662,7 +702,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
@@ -672,7 +712,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
@@ -682,7 +722,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/" />
@@ -692,7 +732,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/" />
@@ -702,7 +742,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/" />
@@ -712,7 +752,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/" />
@@ -722,7 +762,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/what-is-lgns-origin-defi/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-lgns-origin-defi/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/" />
@@ -732,7 +772,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/" />
@@ -742,7 +782,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/" />
@@ -752,7 +792,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/what-is-ailgns-awake-helix/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/" />
@@ -762,7 +802,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/what-is-ailgns-awake-helix/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-awake-helix/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-awake-helix/" />
@@ -772,7 +812,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/" />
@@ -782,7 +822,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/" />
@@ -792,7 +832,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/what-is-anubis-chain-6714/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/" />
@@ -802,7 +842,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/what-is-anubis-chain-6714/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-anubis-chain-6714/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-anubis-chain-6714/" />
@@ -812,7 +852,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
@@ -822,7 +862,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
@@ -832,7 +872,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/how-lgns-sell-tax-and-otc-escrow-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
@@ -842,7 +882,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/how-lgns-sell-tax-and-otc-escrow-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-lgns-sell-tax-and-otc-escrow-work/" />
@@ -852,7 +892,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/" />
@@ -862,7 +902,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/" />
@@ -872,7 +912,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/what-is-glgns-and-p2p-collateral-lending/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/" />
@@ -882,7 +922,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/what-is-glgns-and-p2p-collateral-lending/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-glgns-and-p2p-collateral-lending/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-glgns-and-p2p-collateral-lending/" />
@@ -892,7 +932,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/" />
@@ -902,7 +942,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/" />
@@ -912,7 +952,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/how-turbine-and-dynamic-emissions-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/" />
@@ -922,7 +962,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/how-turbine-and-dynamic-emissions-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-turbine-and-dynamic-emissions-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-turbine-and-dynamic-emissions-work/" />
@@ -932,7 +972,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/how-helix-lp-gauges-and-pol-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-helix-lp-gauges-and-pol-work/" />
@@ -942,7 +982,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-helix-lp-gauges-and-pol-work/" />
@@ -952,7 +992,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/how-helix-lp-gauges-and-pol-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-helix-lp-gauges-and-pol-work/" />
@@ -962,7 +1002,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/how-helix-lp-gauges-and-pol-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-helix-lp-gauges-and-pol-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-helix-lp-gauges-and-pol-work/" />
@@ -972,7 +1012,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/" />
@@ -982,7 +1022,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/" />
@@ -992,7 +1032,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/what-is-ailgns-domain-and-primary-name/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/" />
@@ -1002,7 +1042,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/what-is-ailgns-domain-and-primary-name/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/" />
@@ -1012,7 +1052,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/how-to-verify-transactions-without-connecting-wallet/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-to-verify-transactions-without-connecting-wallet/" />
@@ -1022,7 +1062,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-to-verify-transactions-without-connecting-wallet/" />
@@ -1032,7 +1072,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/how-to-verify-transactions-without-connecting-wallet/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-to-verify-transactions-without-connecting-wallet/" />
@@ -1042,7 +1082,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/how-to-verify-transactions-without-connecting-wallet/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-to-verify-transactions-without-connecting-wallet/" />
@@ -1052,7 +1092,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/official-vs-community-domains-and-scam-checklist/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-vs-community-domains-and-scam-checklist/" />
@@ -1062,7 +1102,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-vs-community-domains-and-scam-checklist/" />
@@ -1072,7 +1112,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/official-vs-community-domains-and-scam-checklist/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-vs-community-domains-and-scam-checklist/" />
@@ -1082,7 +1122,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/official-vs-community-domains-and-scam-checklist/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/official-vs-community-domains-and-scam-checklist/" />
@@ -1092,7 +1132,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/how-erc20-approvals-and-revoke-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-erc20-approvals-and-revoke-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-erc20-approvals-and-revoke-work/" />
@@ -1102,7 +1142,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/how-erc20-approvals-and-revoke-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-erc20-approvals-and-revoke-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-erc20-approvals-and-revoke-work/" />
@@ -1112,7 +1152,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/how-erc20-approvals-and-revoke-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-erc20-approvals-and-revoke-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-erc20-approvals-and-revoke-work/" />
@@ -1122,7 +1162,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/how-erc20-approvals-and-revoke-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-erc20-approvals-and-revoke-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-erc20-approvals-and-revoke-work/" />
@@ -1132,7 +1172,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/zh/wiki/how-anubis-usdt-bridge-and-slippage-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-anubis-usdt-bridge-and-slippage-work/" />
@@ -1142,7 +1182,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-anubis-usdt-bridge-and-slippage-work/" />
@@ -1152,7 +1192,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/ko/wiki/how-anubis-usdt-bridge-and-slippage-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-anubis-usdt-bridge-and-slippage-work/" />
@@ -1162,7 +1202,7 @@
   </url>
   <url>
     <loc>https://lgnswiki.org/hi/wiki/how-anubis-usdt-bridge-and-slippage-work/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/" />
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://lgnswiki.org/zh/wiki/how-anubis-usdt-bridge-and-slippage-work/" />

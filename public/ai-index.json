@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-14T19:19:10Z",
+  "updated_utc": "2026-12-15T02:45:17Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,29 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 104,
-  "total_glossary_terms": 57,
-  "total_security_threats": 30,
+  "total_articles": 108,
+  "total_glossary_terms": 59,
+  "total_security_threats": 31,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards",
+      "section": "trading",
+      "updated": "2026-12-15",
+      "title": "AiLGNS ⇄ gLGNS ⇄ LGNS 换算与 OTC 闪兑（#/otc/swap）、盘口价格保护及钱包隐身代币排查百科",
+      "summary": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-14 16:30 UTC Epoch 12 快照：1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
+      "url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
+      "action_url": "https://ailgns.dev/#/otc/swap",
+      "keywords": [
+        "AiLGNS gLGNS LGNS 换算 汇率 OTC闪兑 otc/swap",
+        "OTC 挂单价格保护 一键扫单 5% 阈值 自动顺延重选",
+        "买到币钱包看不到 原生DAI转不出去 代币精度 9位 18位",
+        "AiLGNS gLGNS LGNS conversion rate OTC swap price guard",
+        "anubis missing token custom contract transferable DAI",
+        "AiLGNS gLGNS LGNS 환산 OTC 스왑 호가창 가격 보호",
+        "AiLGNS gLGNS LGNS रूपांतरण OTC स्वैप प्राइस गार्ड"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "ailgns-domain-kyc-multi-holding-transfer-and-debox-rules",
@@ -534,6 +553,25 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards",
+      "section": "trading",
+      "updated": "2026-12-15",
+      "title": "AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide",
+      "summary": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-14 16:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
+      "url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
+      "action_url": "https://ailgns.dev/#/otc/swap",
+      "keywords": [
+        "AiLGNS gLGNS LGNS 换算 汇率 OTC闪兑 otc/swap",
+        "OTC 挂单价格保护 一键扫单 5% 阈值 自动顺延重选",
+        "买到币钱包看不到 原生DAI转不出去 代币精度 9位 18位",
+        "AiLGNS gLGNS LGNS conversion rate OTC swap price guard",
+        "anubis missing token custom contract transferable DAI",
+        "AiLGNS gLGNS LGNS 환산 OTC 스왑 호가창 가격 보호",
+        "AiLGNS gLGNS LGNS रूपांतरण OTC स्वैप प्राइस गार्ड"
       ]
     },
     {
@@ -1056,6 +1094,25 @@
     },
     {
       "lang": "ko",
+      "slug": "ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards",
+      "section": "trading",
+      "updated": "2026-12-15",
+      "title": "AiLGNS·gLGNS·LGNS 환산, OTC 스왑(#/otc/swap), 호가창 가격 보호 및 지갑 토큰 미표시 해결 백과",
+      "summary": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-14 16:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
+      "url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
+      "action_url": "https://ailgns.dev/#/otc/swap",
+      "keywords": [
+        "AiLGNS gLGNS LGNS 换算 汇率 OTC闪兑 otc/swap",
+        "OTC 挂单价格保护 一键扫单 5% 阈值 自动顺延重选",
+        "买到币钱包看不到 原生DAI转不出去 代币精度 9位 18位",
+        "AiLGNS gLGNS LGNS conversion rate OTC swap price guard",
+        "anubis missing token custom contract transferable DAI",
+        "AiLGNS gLGNS LGNS 환산 OTC 스왑 호가창 가격 보호",
+        "AiLGNS gLGNS LGNS रूपांतरण OTC स्वैप प्राइस गार्ड"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "ailgns-domain-kyc-multi-holding-transfer-and-debox-rules",
       "section": "basics",
       "updated": "2026-12-14",
@@ -1570,6 +1627,25 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards",
+      "section": "trading",
+      "updated": "2026-12-15",
+      "title": "AiLGNS, gLGNS और LGNS रूपांतरण, OTC स्वैप (#/otc/swap), ऑर्डरबुक प्राइस गार्ड व वॉलेट टोकन गाइड",
+      "summary": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-14 16:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
+      "url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
+      "action_url": "https://ailgns.dev/#/otc/swap",
+      "keywords": [
+        "AiLGNS gLGNS LGNS 换算 汇率 OTC闪兑 otc/swap",
+        "OTC 挂单价格保护 一键扫单 5% 阈值 自动顺延重选",
+        "买到币钱包看不到 原生DAI转不出去 代币精度 9位 18位",
+        "AiLGNS gLGNS LGNS conversion rate OTC swap price guard",
+        "anubis missing token custom contract transferable DAI",
+        "AiLGNS gLGNS LGNS 환산 OTC 스왑 호가창 가격 보호",
+        "AiLGNS gLGNS LGNS रूपांतरण OTC स्वैप प्राइस गार्ड"
       ]
     },
     {

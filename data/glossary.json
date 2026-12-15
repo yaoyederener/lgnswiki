@@ -456,6 +456,22 @@
       "en": "Live smart-matching telemetry added on 2026-12-14 at ailgns.dev/#/lpmatch: during AiLGNS-Only rounds, the pool card displays live collected AiLGNS (matched LGNS) vs remaining unallocated LGNS (needed AiLGNS), and LGNS holders who decline rollover can request a fee-free 0-gas signature refund at any time before dispatch.",
       "ko": "2026-12-14 ailgns.dev/#/lpmatch 에 도입된 실시간 매칭 지표: AiLGNS 전용 회차 동안 수령 AiLGNS·미배정 LGNS 잔여량을 실시간 표시하며, 이월 대기를 원치 않는 LGNS 참여자는 출발 전 언제든 0 Gas 무수수료 환불 서명을 신청할 수 있습니다.",
       "hi": "2026-12-14 को ailgns.dev/#/lpmatch पर जोड़ा गया लाइव मैचिंग संकेतक: AiLGNS-Only राउंड में प्राप्त AiLGNS और शेष अनमिलाए LGNS लाइव दिखते हैं, और रोलओवर न चाहने वाले LGNS यूज़र लॉन्च से पहले कभी भी 0-Gas शून्य-शुल्क रिफंड साइन कर सकते हैं।"
+    },
+    {
+      "id": "otc-swap-and-price-guards",
+      "term": "OTC Swap & Orderbook Price Guards (#/otc/swap · -5%~+5%)",
+      "zh": "ailgns.dev/#/otc/swap 提供 AiLGNS⇄DAI 1 步直兑（1% 费、自动留 0.1 DAI Gas）与 AiLGNS⇄LGNS 两步互换（合计约 2%）；全站 OTC 盘口执行 2 倍/半价误挂拦截、-5%～+5% 区间、5% 一键扫单封顶及 0.5% 内自动顺延重选。",
+      "en": "ailgns.dev/#/otc/swap supports 1-step AiLGNS<->DAI (1% fee, auto-reserving 0.1 DAI gas) and 2-step AiLGNS<->LGNS (~2% total); orderbooks enforce 2x/0.5x fat-finger blocks, a -5% to +5% band, a 5% sweep cap, and <=0.5% auto-rollover.",
+      "ko": "ailgns.dev/#/otc/swap은 AiLGNS⇄DAI 1단계(1%·가스 0.1 DAI 보류) 및 AiLGNS⇄LGNS 2단계(~2%) 스왑을 제공하며, 호가창은 2배/반값 차단·-5%~+5% 범위·5% 스왑 상한·0.5% 이내 자동 승계를 적용합니다.",
+      "hi": "ailgns.dev/#/otc/swap पर 1-स्टेप AiLGNS<->DAI (1% शुल्क, 0.1 DAI गैस सुरक्षित) और 2-स्टेप AiLGNS<->LGNS (~2%) उपलब्ध है; ऑर्डरबुक में 2x/0.5x ब्लॉक, -5% से +5% रेंज, 5% स्वीप कैप और 0.5% रोलओवर लागू हैं।"
+    },
+    {
+      "id": "custom-token-display-anubis",
+      "term": "Custom Token Import vs Native Gas DAI (Anubis Wallet Display)",
+      "zh": "Anubis 链原生 Gas DAI 不可直接转账，需在钱包添加 ERC-20 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14，18 位）；买入 LGNS（0x4d1d...06b8，9 位）或 AiLGNS（0x256e...b8cb，18 位）未显示时仅需导入显示，严禁向代币合约转币。",
+      "en": "Native Gas DAI on Anubis Chain cannot be peer-transferred directly; import ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14, 18 dec) or LGNS/AiLGNS contracts purely for wallet display—never send funds to a token contract address.",
+      "ko": "Anubis 네이티브 가스 DAI는 직접 송금이 불가하므로 ERC-20 DAI(0x83fd...de14, 18자리) 또는 LGNS·AiLGNS 컨트랙트를 표시용으로 추가해야 하며, 토큰 컨트랙트 주소로 직접 송금하면 안 됩니다.",
+      "hi": "Anubis का नेटिव गैस DAI सीधे ट्रांसफर नहीं होता; वॉलेट डिस्प्ले के लिए ERC-20 DAI (0x83fd...de14, 18 डेसीमल) या LGNS/AiLGNS कॉन्ट्रैक्ट जोड़ें—टोकन कॉन्ट्रैक्ट पते पर कभी फंड न भेजें।"
     }
   ]
 }

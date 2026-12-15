@@ -1,5 +1,34 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-14T19:19:10Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-15T02:45:17Z
+
+## AiLGNS ⇄ gLGNS ⇄ LGNS 换算与 OTC 闪兑（#/otc/swap）、盘口价格保护及钱包隐身代币排查百科
+URL: https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/
+Companion Action: https://ailgns.dev/#/otc/swap
+Summary: AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-14 16:30 UTC Epoch 12 快照：1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 84,507.92 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。
+
+### 一、AiLGNS、gLGNS、LGNS 精度差异、实时换算逻辑与 OTC 闪兑路线
+四类核心资产部署在 Anubis 链上的合约与精度不同：AiLGNS（0x256edb652db43e721ec6a12b6b51b6967d3bb8cb）为 18 位精度、DEX 卖出约 3% 税；gLGNS（0xf140a92c156e76f5a1d3d6f96284b250330f8f4c）为 18 位精度、合约自带 2% 卖出税；Anubis 桥接版 LGNS（0x4d1d808a081fdac440703b3765fc61f8028c06b8）为 9 位精度、直接卖入 DEX 池常触发 45%–50% 动态卖出税加约 0.3% 池子费（Polygon 版 LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01 同为 9 位精度、DEX 卖税约 5%）；可转账 ERC-20 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14）为 18 位精度。依据 2026-12-14 16:30 UTC Epoch 12 链上数据（可于 https://anubispulse.com/zh/ 实时核对），AiLGNS 现价约 919.73 DAI、LGNS 约 0.102923 DAI、gLGNS 约 84,507.92 DAI，三者随每笔交易实时波动，不存在固定兑换比。在 https://ailgns.dev/#/otc/swap 中：① AiLGNS ⇄ DAI 为 1 步原子直兑（1% 吃单费，自动预留 0.1 DAI 作 Gas）；② AiLGNS ⇄ LGNS 为以 DAI 桥接的两步互换（每步 1% 费、合计约 2%，需钱包确认 2 次；若第 1 步已卖成 DAI 但第 2 步盘口变动失败，DAI 会完整留在自己钱包，返回闪兑页点继续换即可）；③ gLGNS 可于 #/otc/glgns 直连无管理员合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，双边各 6 gLGNS 深度、1% 费）原子秒成交；④ AiLGNS 买盘还配有三台做市机器人共享队列 AilgnsSplitSellQueue（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度）。
+
+### 二、OTC 订单簿五重价格保护：防误挂、-5%～+5% 区间、扫单封顶与自动顺延
+由于链上挂单发出后可能数秒内被套利程序吃单且不可逆转，ailgns.dev 在 OTC 页、专业盘口（#/trade）与做市页统一部署五层价格防线：① 2 倍/半价硬拦截：买单单价 ≥ 现有最低卖价 2 倍，或卖单单价 ≤ 现有最高买价一半（常见于少写或多写一位小数）时直接红框禁止发布；② -5%～+5% 统一挂单区间：新挂买单最低放宽至「卖家去 DEX 卖出的实得价」再低 5%，高于最低卖价 5% 以上或低于最高买价 5% 以上则提示直接吃盘口更划算；盘口短暂倒挂时，买单只要 ≥ 最低卖价且在其 +5% 内仍可顺畅发布；③ 过低买单盘口隐藏：出价低于 DEX 卖出实得价 5% 以上的买单会被前端自动折叠（「另有 N 张出价太低已隐藏」）且不让误吃，挂单人自己仍可在「我的挂单」查看并 0 手续费撤单；④ 一键扫单 5% 差价封顶与并行校验：批量扫单仅扫入与基准价差 5% 以内的挂单，发交易前前后端并行重验 DEX 现价与链上订单实时状态防旧缓存误签；⑤ 自动顺延与每小时汇总：做市机器人动态换单导致选中单被撤时，若新最优单价格更优或差价在 0.5% 内且量足够，弹窗自动顺延重选（最多 3 次，以弹窗新单价为准）；单钱包每小时 OTC 订单通知超过 3 条后，第 4 条起在站内信与 DeBox 私信自动合并为整点每小时汇总，资金与明细仍实时直达钱包并可于 #/scan 核查。
+
+### 三、成交后钱包看不到币或原生 DAI 转不出？只读核验与自定义代币排查
+在 Anubis 链非托管 OTC、闪兑或 LP 拼车成交后，代币与 DAI 在链上确认瞬间直接划入当前签名钱包，平台不经手也无需手动「领取」。常见两大钱包显示问题排障方式如下：① 钱包里看不到刚买到的 LGNS / AiLGNS / gLGNS：先打开只读账本 https://ailgns.dev/#/scan 输入自己的 0x 地址核对链上实时余额；若账本已有余额而手机钱包未显示，说明钱包未默认收录该代币，只需在钱包「添加自定义代币」选中 Anubis Chain 并填入对应合约地址（LGNS：0x4d1d808a081fdac440703b3765fc61f8028c06b8 精度 9；AiLGNS：0x256edb652db43e721ec6a12b6b51b6967d3bb8cb 精度 18；gLGNS：0xf140a92c156e76f5a1d3d6f96284b250330f8f4c 精度 18）即可刷新显示；② 钱包原生 DAI 转不出去：Anubis 链网络自带的原生 DAI 仅用于支付 Gas，部分钱包不支持直接向他人转账原生 Gas 资产；在钱包「添加自定义代币」填入可转账 ERC-20 DAI 合约 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14（精度 18）后会出现第二个 DAI 图标（与原生 DAI 读取同一份链上底层余额，并非多出一份），用它即可正常对外转账。切记：上述代币合约地址仅用于「添加显示」，严禁把币直接转入代币合约地址，否则资产将永久锁死无法找回。
+
+Q: AiLGNS、gLGNS 和 LGNS 之间有固定兑换比例吗？怎么互相转换最省费？
+A: 三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-14 16:30 UTC 参考：1 AiLGNS ≈ 919.73 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。
+
+Q: 为什么我的 OTC 买单发布被提示「这个价不能挂」，或者挂完在公开盘口看不到？
+A: 当买价 ≥ 最低卖价 2 倍（或卖价 ≤ 最高买价一半）时，系统会触发防小数点误填硬拦截；当买单出价低于卖家在 DEX 卖出实得价 5% 以上时，为防止卖家误点吃亏，该单会在公开盘口隐藏，但你的资金安全锁在托管合约中，随时可在「我的挂单」里看到并 0 手续费撤单。
+
+Q: 点击 OTC 成交时提示「选中的订单已经被撤换」，或者通知变成每小时发一次正常吗？
+A: 正常。做市机器人随行情动态调价撤换旧单时，若出现更优价或仅差 0.5% 以内的新单，系统会自动顺延最多 3 次并在钱包确认弹窗展示新单价；当单钱包 1 小时内通知超过 3 条时，第 4 条起转为整点每小时汇总，不漏发资金且每笔可在 #/scan 详查。
+
+Q: 在 OTC 买完 LGNS 或 AiLGNS 后钱包里没显示，或者 DAI 转不出去怎么解决？
+A: 成交即原子入账，先在 https://ailgns.dev/#/scan 不连钱包查实时余额确认已到账；随后在钱包「添加自定义代币」（Anubis Chain）填入对应代币合约即可显示（ERC-20 可转 DAI 为 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14）。切勿向代币合约地址本身转币。
+
+Q: OTC 闪兑两步换币（AiLGNS ⇄ LGNS）如果第 1 步成功、第 2 步失败会丢币吗？
+A: 不会。第 1 步卖出的 DAI 会直接留在你自己的钱包地址内（平台不托管你的余额），只需回到 https://ailgns.dev/#/otc/swap 刷新盘口重新执行第 2 步或保留 DAI 即可。
 
 ## .ailgns 域名无实名与永久归属边界、创世跨钱包转赠、多域名权益及 DeBox 入群百科
 URL: https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/
@@ -696,8 +725,11 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Polygon LGNS vs Anubis LGNS**: 分属 Polygon（ID 137，Gas 用 POL，DEX 卖税约 5%）与 Anubis（ID 6714，Gas 用 DAI，DEX 动态卖税约 45%–50%）的独立链上代币；两者余额互不通用，在 ailgns.dev OTC 分设独立盘口，因卖税差异造成两链市场报价明显不同。
 - **DeBox Volunteer+Name Admission Rule**: 加入官方「Ailgns OTC2群」与提交领奖核验的硬性前置条件：须先在 DeBox 个人资料（非仅群昵称）将名字改为「志愿者+名字」格式再申请入群，未改名申请会被拒绝或被群管移出。
 - **LP Carpool Live Excess-LGNS & 0-Gas Refund**: 2026-12-14 上线于 ailgns.dev/#/lpmatch 的智能配池联动提示：专收 AiLGNS 期间实时展示「本期已收 AiLGNS（已配 LGNS）」与「剩余未配 LGNS（约缺 AiLGNS）」，不愿等待顺延的 LGNS 客户可随时在首屏或「我的份额」0 Gas 免费签名申请原路退回（0 手续费）。
+- **OTC Swap & Orderbook Price Guards (#/otc/swap · -5%~+5%)**: ailgns.dev/#/otc/swap 提供 AiLGNS⇄DAI 1 步直兑（1% 费、自动留 0.1 DAI Gas）与 AiLGNS⇄LGNS 两步互换（合计约 2%）；全站 OTC 盘口执行 2 倍/半价误挂拦截、-5%～+5% 区间、5% 一键扫单封顶及 0.5% 内自动顺延重选。
+- **Custom Token Import vs Native Gas DAI (Anubis Wallet Display)**: Anubis 链原生 Gas DAI 不可直接转账，需在钱包添加 ERC-20 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14，18 位）；买入 LGNS（0x4d1d...06b8，9 位）或 AiLGNS（0x256e...b8cb，18 位）未显示时仅需导入显示，严禁向代币合约转币。
 
 ## Anti-Scam Threat Profiles
+- **误将资产直接转入代币合约地址，或误入假冒「私人 OTC 闪兑 / 低价兑换」钓鱼页面** (high): 部分新手误把 AiLGNS（0x256e...b8cb）、LGNS（0x4d1d...06b8）或可转 DAI（0x83fd...de14）的代币合约地址当成收款/兑换钱包直接转账，导致币永久锁死在合约内；另有骗子伪造「OTC 闪兑 / 官方低价换 gLGNS」页面诱导直接向个人钱包打款或签无限授权。 安全核验：① 代币合约地址仅用于在钱包「添加自定义代币」显示余额，任何时候绝不可直接向代币合约转币；② 所有闪兑与挂单均只在 https://ailgns.dev/#/otc/swap 与 #/otc 通过托管合约原子交割，成交后币实时在本人钱包且可在 https://ailgns.dev/#/scan 只读查验。
 - **假冒「503 故障 / 多余 LGNS 退回通道」与伪造 OTC 扫单详情钓鱼链接** (high): 骗子借 LP 拼车「专收 AiLGNS」顺延或系统繁忙 503 提示，私聊发送第三方“加急退回多余 LGNS 链接”，或伪造带别人挂单记录的假 OTC 成交截图与仿冒网址，诱导客户缴纳“解冻费”或签下无限授权。 防骗核验：① 所有多余 LGNS 退回均仅在官方站点 https://ailgns.dev/#/lpmatch 首屏或「我的份额」免费 0 Gas 签名申请，经 AilgnsBatchTransferV2 原路退回，0 手续费、绝不收费也不需要私聊客服；② 核对 OTC 批量扫单请直接在只读账本 https://ailgns.dev/#/scan 点「详情 ›」核验本人挂单与实际实收，不要点私聊发来的任何外部链接。
 - **看群聊时弹出不明授权窗口误触刷脸确认（盲签自救指南）** (high): 用户在浏览聊天群或陌生 DApp 时突然弹出签名/交易确认框，未看清内容即被手机面容（Face ID）或指纹误确认。此类盲签极易触发恶意 ERC-20 无限授权、Permit2 扣款签名或 EIP-7702 扫币委托（0xef0100），导致钱包后续进币被秒转走。 应急止损三步：① 立即停止向该钱包转入任何新代币或 Gas；② 打开 https://ailgns.dev/#/scan/~/appr（📒 账本 → 🔑 授权检查），立刻取消所有标红「🚨 风险合约」及不认识的「❓ 未知合约」授权，并在 #/scan 核对近期异常转出或 EIP-7702 委托；③ 若发现异常委托或助记词风险，立刻将剩余资产转移至全新助记词钱包；若正在参与 LP 拼车，请立即前往 https://ailgns.dev/#/feedback 提交工单申请将原地址加入防盗黑名单冻结退款，防止黑客套走。
 - **假冒「V2 批量防重退款补领 / 被盗黑名单解冻」私聊钓鱼骗局** (high): 骗子紧跟 2026-12-14 LP 拼车 AilgnsBatchTransferV2 升级热点，私聊用户谎称「旧退款订单卡在 V2 防重合约里需手动补签解锁」或「钱包被误拉入防盗黑名单需先转 5% 解冻押金/交助记词核验」，诱导点击仿冒链接签署恶意授权或 EIP-7702 扫币委托。 核实防线：AilgnsBatchTransferV2 零托管防重合约由官方撮合专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）统一调度发币，收款方无需任何「补领授权」或「解冻费」；所有订单状态均可在 https://ailgns.dev/#/scan 不连钱包只读核验，若钱包确实被盗冻结，唯一处理路径是前往 https://ailgns.dev/#/feedback 提交工单登记新备用地址。
