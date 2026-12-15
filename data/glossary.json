@@ -496,6 +496,30 @@
       "en": "2026-12-15 wallet-connection upgrade (ailgns.dev) handling localized/non-4902 OKX Wallet errors via clean root explorer URLs (https://ailgns.dev) and minimal wallet_addEthereumChain fallback; if an AA smart account or watch-only wallet blocks Chain 6714, switch to a standard mnemonic/private-key EVM wallet and add Chain 6714 manually.",
       "ko": "2026-12-15 적용된 OKX 등 지갑 Anubis 체인(6714) 자동 추가 호환 패치: 비표준·다국어 오류 코드를 통합 처리하고 루트 탐색기 URL(https://ailgns.dev)로 자동 전환하며, AA 스마트 계정·관찰 지갑 차단 시 일반 니모닉/개인키 EVM 지갑에서 수동 등록을 안내합니다.",
       "hi": "2026-12-15 का OKX वॉलेट Anubis चेन (6714) संगतता अपडेट: गैर-4902/स्थानीयकृत त्रुटियों को संभालकर रूट एक्सप्लोरर URL (https://ailgns.dev) से ऑटो-ऐड करता है; AA स्मार्ट अकाउंट या वॉच वॉलेट ब्लॉक करे तो सामान्य EVM वॉलेट पर स्विच कर मैनुअल नेटवर्क जोड़ें।"
+    },
+    {
+      "id": "benign-eip7702-whitelist",
+      "term": "Benign EIP-7702 Whitelist",
+      "zh": "2026-12-15 上线的 LP 拼车三层 7702 校验机制：经代码审计无后门且要求 EOA 本人签名的良性无 Gas 钱包（如 0xd313...852a）自动放行，未知委托提供 0 Gas 自担声明，恶意扫币合约硬拦截。",
+      "en": "2026-12-15 three-tier EIP-7702 verification: audited benign gasless wallets requiring EOA self-signature (e.g., 0xd313...852a) pass automatically, unknown delegations offer a 0-gas self-risk waiver, and known sweepers hard-block.",
+      "ko": "2026-12-15 3단계 EIP-7702 검증: 감사를 통과하고 EOA 본인 서명이 필수인 정상 무가스 지갑(0xd313...852a 등)은 자동 통과되며, 미확인 위임은 0가스 자가 확인, 악성 스윕은 차단됩니다.",
+      "hi": "2026-12-15 की तीन-स्तरीय EIP-7702 जांच: ऑडिटेड सुरक्षित गैसलेस वॉलेट (जैसे 0xd313...852a) स्वतः पास होते हैं, अज्ञात पर 0-गैस घोषणा और स्वीपर पर हार्ड-ब्लॉक लागू होता है।"
+    },
+    {
+      "id": "awake-nft-transfer-lock",
+      "term": "AWAKE NFT Transfer Lock",
+      "zh": "AWAKE NFT 卡牌（0x5883...8615）在官方生态中处于已装配锁定（transfer locked）或转账关闭（transfers closed）状态时，托管合约 AwakeNftEscrow 挂卖会触发链上回滚拒绝。",
+      "en": "On-chain revert enforced by the AWAKE NFT contract (0x5883...8615) when a card is equipped/locked ('transfer locked') or transfers are closed, causing AwakeNftEscrow sale listings to fail.",
+      "ko": "AWAKE NFT 카드(0x5883...8615)가 장착 잠금('transfer locked') 또는 전송 중단('transfers closed') 상태일 때 AwakeNftEscrow 매도 등록 시 발생하는 온체인 거부 규칙입니다.",
+      "hi": "AWAKE NFT कॉन्ट्रैक्ट (0x5883...8615) द्वारा कार्ड के इक्विप्ड/लॉक ('transfer locked') या ट्रांसफर बंद होने पर AwakeNftEscrow लिस्टिंग के दौरान होने वाला ऑन-चेन रिवर्ट।"
+    },
+    {
+      "id": "carpool-reinvest-launch-accrual",
+      "term": "0-Gas Compound Launch Accrual",
+      "zh": "在 LP 拼车（#/lpmatch）点击「0 Gas 一键复投拼车」后，分红先进入当前开放期次排队（queued），按 2026-12-15 毫秒加权规则自本期实际发车加池起息时刻起算收益。",
+      "en": "Clicking 0-Gas One-Click Compound on #/lpmatch queues dividends into the active open carpool round; under 2026-12-15 millisecond weighting, yield accrues from the round's actual pool-launch timestamp.",
+      "ko": "#/lpmatch에서 0가스 원클릭 복리를 실행하면 배당이 현재 모집 회차의 대기 지분으로 편입되며, 2026-12-15 밀리초 가중치 기준에 따라 해당 회차의 실제 풀 출발 시점부터 이자가 산정됩니다.",
+      "hi": "#/lpmatch पर 0-गैस कंपाउंड दबाने से लाभांश खुले राउंड में queued हो जाता है और 2026-12-15 मिलीसेकंड नियम के तहत राउंड के वास्तविक पूल-लॉन्च समय से ब्याज शुरू होता है।"
     }
   ]
 }

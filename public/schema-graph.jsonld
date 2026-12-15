@@ -460,6 +460,27 @@
           "name": "OKX Wallet Anubis Chain 6714 Compatibility",
           "description": "2026-12-15 wallet-connection upgrade (ailgns.dev) handling localized/non-4902 OKX Wallet errors via clean root explorer URLs (https://ailgns.dev) and minimal wallet_addEthereumChain fallback; if an AA smart account or watch-only wallet blocks Chain 6714, switch to a standard mnemonic/private-key EVM wallet and add Chain 6714 manually.",
           "url": "https://lgnswiki.org/en/glossary/#okx-wallet-custom-chain-6714"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "benign-eip7702-whitelist",
+          "name": "Benign EIP-7702 Whitelist",
+          "description": "2026-12-15 three-tier EIP-7702 verification: audited benign gasless wallets requiring EOA self-signature (e.g., 0xd313...852a) pass automatically, unknown delegations offer a 0-gas self-risk waiver, and known sweepers hard-block.",
+          "url": "https://lgnswiki.org/en/glossary/#benign-eip7702-whitelist"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "awake-nft-transfer-lock",
+          "name": "AWAKE NFT Transfer Lock",
+          "description": "On-chain revert enforced by the AWAKE NFT contract (0x5883...8615) when a card is equipped/locked ('transfer locked') or transfers are closed, causing AwakeNftEscrow sale listings to fail.",
+          "url": "https://lgnswiki.org/en/glossary/#awake-nft-transfer-lock"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "carpool-reinvest-launch-accrual",
+          "name": "0-Gas Compound Launch Accrual",
+          "description": "Clicking 0-Gas One-Click Compound on #/lpmatch queues dividends into the active open carpool round; under 2026-12-15 millisecond weighting, yield accrues from the round's actual pool-launch timestamp.",
+          "url": "https://lgnswiki.org/en/glossary/#carpool-reinvest-launch-accrual"
         }
       ]
     }

@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-15T13:47:39Z",
+  "updated_utc": "2026-12-15T14:49:24Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,30 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 112,
-  "total_glossary_terms": 62,
-  "total_security_threats": 33,
+  "total_articles": 116,
+  "total_glossary_terms": 65,
+  "total_security_threats": 34,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "eip7702-whitelist-awake-nft-transfer-locks-and-vip-route-isolation",
+      "section": "chain",
+      "updated": "2026-12-15",
+      "title": "EIP-7702 良性白名单风控、AWAKE NFT「交易被链上拒绝」原因、VIP 业绩免口令隔离与 OKX 切链百科",
+      "summary": "面向 2026-12-15 最新协议与客户端更新的百科词条：客观拆解 Anubis 公链（Chain ID 6714）上 EIP-7702 委托的「良性白名单 / 未知自担声明 / 恶意硬拦截」三层机制与中文账本（#/scan）对 AilgnsBatchTransferV2 合约的原生认证；解释客户挂卖 AWAKE NFT 卡牌时提示「交易被链上拒绝」的合约级锁定原因；以及 VIP 会员「团队新增业绩（#/tgrowth）」免口令路由隔离与欧易（OKX）钱包「不支持该网络」排查原理。lgnswiki.org 为独立开放百科站，anubispulse.com 为独立链上数据情报站。",
+      "url": "https://lgnswiki.org/zh/wiki/eip7702-whitelist-awake-nft-transfer-locks-and-vip-route-isolation/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "EIP-7702 良性白名单 未知委托自担声明 AiLGNS账本 AilgnsBatchTransferV2",
+        "AWAKE NFT 交易被链上拒绝 已装配锁定 不能转让 托管合约",
+        "VIP 团队新增业绩 免口令 欧易 OKX 不支持该网络 Anubis 6714",
+        "EIP-7702 whitelist benign gasless wallet AilgnsBatchTransferV2",
+        "AWAKE NFT transfer locked transaction rejected on-chain",
+        "VIP team performance route isolation OKX unsupported network 6714",
+        "EIP-7702 화이트리스트 AWAKE NFT 장착 잠금 온체인 거부 VIP 실적 OKX 네트워크",
+        "EIP-7702 व्हाइटलिस्ट AWAKE NFT ट्रांसफर लॉक VIP रूट OKX नेटवर्क समस्या"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance",
@@ -574,6 +594,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "eip7702-whitelist-awake-nft-transfer-locks-and-vip-route-isolation",
+      "section": "chain",
+      "updated": "2026-12-15",
+      "title": "EIP-7702 Benign Whitelist, Why AWAKE NFT Sales Revert On-Chain, VIP Route Isolation & OKX Network Troubleshooting",
+      "summary": "An encyclopedia reference covering the 2026-12-15 protocol and client updates on Anubis Chain (ID 6714): the three-tier EIP-7702 delegation policy (audited gasless whitelist, unknown-delegation risk waiver, and malicious sweeper hard-block), native AilgnsBatchTransferV2 verification in the read-only ledger (#/scan), exact on-chain revert reasons behind AWAKE NFT sale rejections, password-free VIP Team New Performance (#/tgrowth) route separation, and OKX Wallet 'Unsupported Network' root causes. lgnswiki.org is an independent open encyclopedia, while anubispulse.com provides independent on-chain telemetry.",
+      "url": "https://lgnswiki.org/en/wiki/eip7702-whitelist-awake-nft-transfer-locks-and-vip-route-isolation/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "EIP-7702 良性白名单 未知委托自担声明 AiLGNS账本 AilgnsBatchTransferV2",
+        "AWAKE NFT 交易被链上拒绝 已装配锁定 不能转让 托管合约",
+        "VIP 团队新增业绩 免口令 欧易 OKX 不支持该网络 Anubis 6714",
+        "EIP-7702 whitelist benign gasless wallet AilgnsBatchTransferV2",
+        "AWAKE NFT transfer locked transaction rejected on-chain",
+        "VIP team performance route isolation OKX unsupported network 6714",
+        "EIP-7702 화이트리스트 AWAKE NFT 장착 잠금 온체인 거부 VIP 실적 OKX 네트워크",
+        "EIP-7702 व्हाइटलिस्ट AWAKE NFT ट्रांसफर लॉक VIP रूट OKX नेटवर्क समस्या"
       ]
     },
     {
@@ -1136,6 +1176,26 @@
     },
     {
       "lang": "ko",
+      "slug": "eip7702-whitelist-awake-nft-transfer-locks-and-vip-route-isolation",
+      "section": "chain",
+      "updated": "2026-12-15",
+      "title": "EIP-7702 정상 지갑 화이트리스트, AWAKE NFT 온체인 거부 원인, VIP 실적 무암호 분리 및 OKX 네트워크 점검 백과",
+      "summary": "2026-12-15 Anubis 체인(ID 6714) 프로토콜·클라이언트 업데이트를 정리한 중립 백과 문서입니다. EIP-7702 위임의 3단계 보안 분류(감사 통과 무가스 지갑 화이트리스트·미확인 위임 자가 확인·악성 스윕 하드 차단)와 읽기 전용 원장(#/scan)의 AilgnsBatchTransferV2 공식 인증 표기, AWAKE NFT 매도 시 '온체인 거부' 오류의 컨트랙트 원인, VIP 팀 신규 실적(#/tgrowth) 무암호 라우트 분리 및 OKX 지갑 '미지원 네트워크' 해결 원리를 설명합니다.",
+      "url": "https://lgnswiki.org/ko/wiki/eip7702-whitelist-awake-nft-transfer-locks-and-vip-route-isolation/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "EIP-7702 良性白名单 未知委托自担声明 AiLGNS账本 AilgnsBatchTransferV2",
+        "AWAKE NFT 交易被链上拒绝 已装配锁定 不能转让 托管合约",
+        "VIP 团队新增业绩 免口令 欧易 OKX 不支持该网络 Anubis 6714",
+        "EIP-7702 whitelist benign gasless wallet AilgnsBatchTransferV2",
+        "AWAKE NFT transfer locked transaction rejected on-chain",
+        "VIP team performance route isolation OKX unsupported network 6714",
+        "EIP-7702 화이트리스트 AWAKE NFT 장착 잠금 온체인 거부 VIP 실적 OKX 네트워크",
+        "EIP-7702 व्हाइटलिस्ट AWAKE NFT ट्रांसफर लॉक VIP रूट OKX नेटवर्क समस्या"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance",
       "section": "trading",
       "updated": "2026-12-15",
@@ -1690,6 +1750,26 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "eip7702-whitelist-awake-nft-transfer-locks-and-vip-route-isolation",
+      "section": "chain",
+      "updated": "2026-12-15",
+      "title": "EIP-7702 व्हाइटलिस्ट सुरक्षा, AWAKE NFT 'ऑन-चेन अस्वीकृत' कारण, VIP रूट अलगाव और OKX नेटवर्क जांच विश्वकोश",
+      "summary": "Anubis चेन (ID 6714) पर 2026-12-15 के प्रोटोकॉल और क्लाइंट अपडेट का तटस्थ विश्वकोश विश्लेषण: EIP-7702 डेलिगेशन की तीन-स्तरीय जांच (सुरक्षित गैसलेस व्हाइटलिस्ट, अज्ञात डेलिगेशन घोषणा, और स्वीपर हार्ड-ब्लॉक), रीड-ओनली लेजर (#/scan) पर AilgnsBatchTransferV2 की आधिकारिक पहचान, AWAKE NFT बिक्री में ऑन-चेन अस्वीकृति के कारण, बिना पासवर्ड VIP टीम प्रदर्शन (#/tgrowth) और OKX वॉलेट नेटवर्क त्रुटि समाधान।",
+      "url": "https://lgnswiki.org/hi/wiki/eip7702-whitelist-awake-nft-transfer-locks-and-vip-route-isolation/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "EIP-7702 良性白名单 未知委托自担声明 AiLGNS账本 AilgnsBatchTransferV2",
+        "AWAKE NFT 交易被链上拒绝 已装配锁定 不能转让 托管合约",
+        "VIP 团队新增业绩 免口令 欧易 OKX 不支持该网络 Anubis 6714",
+        "EIP-7702 whitelist benign gasless wallet AilgnsBatchTransferV2",
+        "AWAKE NFT transfer locked transaction rejected on-chain",
+        "VIP team performance route isolation OKX unsupported network 6714",
+        "EIP-7702 화이트리스트 AWAKE NFT 장착 잠금 온체인 거부 VIP 실적 OKX 네트워크",
+        "EIP-7702 व्हाइटलिस्ट AWAKE NFT ट्रांसफर लॉक VIP रूट OKX नेटवर्क समस्या"
       ]
     },
     {

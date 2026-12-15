@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-payout-pending-and-nft-unlock-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「加急解除 LP 打款中 / 强制解锁已装配 NFT / 清除 7702 限制」私聊代办诈骗",
+        "骗子紧盯客户询问「LP 分红一直打款中」「AWAKE NFT 交易被链上拒绝」或「7702 提示」，私聊冒充官方技术声称可“付费加急打款”或发送所谓“NFT 强制解锁 / 7702 清理工具”钓鱼网址，实则骗取 Gas 费、私钥或诱签恶意扫币授权。",
+        "防骗核验：① LP 拼车待打款仅经 AilgnsBatchTransferV2 批量队列或通过 https://ailgns.dev/#/lpmatch 「我的份额」顶部自担声明/官方工单（#/feedback）核验，绝无“付费加急通道”；② 已装配（transfer locked）的 AWAKE NFT 由官方代币合约锁定，任何第三方网站都无法代解锁；③ 所有合约交互与授权排查请只认 https://ailgns.dev/#/scan。"
+      ],
+      "en": [
+        "Fake 'Expedite Pending Payout / Force-Unlock Equipped NFT / Clear 7702 Alert' DM Scams",
+        "Scammers target users asking about 'Payout Pending' delays, AWAKE NFT 'transfer locked' reverts, or EIP-7702 banners by DMing bogus paid expedite services or phishing 'NFT unlock / 7702 clear' DApp links to steal funds or drain approvals.",
+        "Defense Rules: (1) LP Carpool payouts execute strictly via AilgnsBatchTransferV2 batch queues or official 0-gas waivers and tickets inside https://ailgns.dev/#/lpmatch and #/feedback—no paid expedite exists; (2) Equipped AWAKE NFTs are locked at the official NFT contract level and cannot be unlocked by any third-party link; (3) Verify all contracts and revoke approvals solely at https://ailgns.dev/#/scan."
+      ],
+      "ko": [
+        "가짜 'LP 지급 대기 가속 / 장착 NFT 강제 해제 / 7702 제한 해제' DM 사기",
+        "사기범들이 '배당 지급 대기 중', 'AWAKE NFT 온체인 거부(장착 잠금)', '7702 경고' 문의를 노려 유료 가속 서비스나 가짜 'NFT 잠금 해제·7702 초기화' 피싱 링크를 보내 자금과 승인을 탈취합니다.",
+        "대응 원칙: (1) LP 카풀 지급은 AilgnsBatchTransferV2 배치 큐와 https://ailgns.dev/#/lpmatch 내 자가 서명 및 공식 티켓(#/feedback)으로만 처리되며 유료 가속은 없습니다; (2) 장착된 AWAKE NFT 잠금은 공식 NFT 컨트랙트 규칙이므로 제3자 사이트로 해제할 수 없습니다; (3) 모든 컨트랙트 및 승인 점검은 https://ailgns.dev/#/scan 에서만 진행하세요."
+      ],
+      "hi": [
+        "नकली 'पेआउट पेंडिंग तेज़ करने / लॉक्ड NFT अनलॉक / 7702 अलर्ट हटाने' का DM घोटाला",
+        "धोखेबाज़ 'Payout Pending', AWAKE NFT 'transfer locked' अस्वीकृति या EIP-7702 बैनर के बारे में पूछने वाले उपयोगकर्ताओं को डीएम करके पेड फास्ट-ट्रैक या नकली 'NFT अनलॉक / 7702 रिमूवल' फ़िशिंग लिंक भेजते हैं।",
+        "बचाव नियम: (1) LP कारपूल पेआउट केवल AilgnsBatchTransferV2 बैच कतार और https://ailgns.dev/#/lpmatch या आधिकारिक टिकट (#/feedback) से ही होते हैं—कोई पेड एक्सपीडाइट सेवा नहीं है; (2) इक्विप्ड AWAKE NFT आधिकारिक कॉन्ट्रैक्ट स्तर पर लॉक होते हैं और कोई बाहरी साइट उन्हें अनलॉक नहीं कर सकती; (3) सभी कॉन्ट्रैक्ट और अप्रूवल केवल https://ailgns.dev/#/scan पर जांचें।"
+      ]
+    },
+    {
       "id": "fake-vip-password-and-okx-network-fix-phishing",
       "severity": "high",
       "zh": [
