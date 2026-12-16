@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-bridge-arrival-drain-and-recovery-scam",
+      "severity": "high",
+      "zh": [
+        "跨链/交易到账后「本人未操作却秒被转走」成因及假冒追回诈骗",
+        "部分用户在交易卖出或跨链桥 DAI 刚到账的几秒内发现币在「本人毫无操作」的情况下被自动转空，随后又收到私聊冒充技术声称「跨链通道卡单被黑客截胡，交一笔追踪解冻费即可原路拦截追回」。",
+        "防骗核验：① 链上「未点击却自动转走」绝大多数并非跨链桥本身漏洞，而是该地址此前已泄露助记词/私钥、或曾在钓鱼站点签过无限授权 / Permit2 / 恶意 EIP-7702 扫币合约，自动化监控脚本检测到跨链 DAI 或新币入账即秒转；② 切勿向该钱包继续充值 DAI 作 Gas，立即打开 https://ailgns.dev/#/scan 只读核查授权与交易对手；③ 将其余链上资产迁往全新助记词钱包，任何声称收费“拦截跨链/追回已上链盗币”的私聊均属二次诈骗。"
+      ],
+      "en": [
+        "Post-Bridge / Post-Trade Zero-Click Auto-Drains & Fake Asset-Recovery DM Scams",
+        "Users sometimes see newly bridged DAI or swapped tokens leave their wallet within seconds 'without clicking anything,' followed by DMs from impersonators claiming 'a cross-chain relay hijack occurred and a recovery fee will reverse the transaction.'",
+        "Defense Rules: (1) Zero-click drains immediately after bridging or trading are triggered by automated bots exploiting a previously leaked seed phrase, prior unlimited ERC-20/Permit2 approval, or a malicious EIP-7702 sweeper already bound to that address—not an active click on the bridge; (2) Stop sending Gas DAI to that wallet and inspect all approvals read-only at https://ailgns.dev/#/scan; (3) Move remaining multi-chain balances to a brand-new mnemonic wallet, and reject anyone charging fees to 'reverse' confirmed on-chain transfers."
+      ],
+      "ko": [
+        "브리지·거래 직후 '무조작 자동 탈취' 원인 및 가짜 자산 복구 대행 사기",
+        "일부 사용자가 브리지 입금이나 거래 직후 본인이 아무 조작도 하지 않았는데 몇 초 만에 DAI나 토큰이 빠져나가는 피해를 겪은 뒤, '브리지 해킹을 역추적해 수수료만 내면 회수해 준다'는 사칭 DM을 받습니다.",
+        "방어 수칙: ① 클릭 없이 즉시 빠져나가는 현상은 브리지 오류가 아니라 과거 유출된 니모닉, 기존 무제한 승인(Approve/Permit2) 또는 악성 EIP-7702 스위퍼를 감시하던 자동 봇이 입금을 감지해 즉시 탈취하기 때문입니다; ② 해당 주소로 가스용 DAI를 추가 송금하지 말고 https://ailgns.dev/#/scan 에서 읽기 전용으로 승인과 상대 주소를 점검하세요; ③ 잔여 자산은 즉시 새 니모닉 지갑으로 옮기고 유료 복구 제안 DM은 100% 2차 사기이므로 차단하세요."
+      ],
+      "hi": [
+        "ब्रिज या ट्रेड के तुरंत बाद 'बिना क्लिक ऑटो-ड्रेन' और नकली रिकवरी सपोर्ट घोटाला",
+        "कई बार उपयोगकर्ताओं को ब्रिज से DAI आने या ट्रेड के कुछ सेकंड बाद बिना किसी क्लिक के फंड निकलने का सामना करना पड़ता है, जिसके बाद ठग 'ब्रिज हाइजैक रिवर्सल और पेड फंड रिकवरी' का दावा करते हुए DM करते हैं।",
+        "बचाव नियम: (1) बिना क्लिक के तुरंत फंड निकलना किसी ब्रिज बग के बजाय पहले लीक हुए सीड फ्रेज़, पुराने अनलिमिटेड Approve/Permit2 या दुर्भावनापूर्ण EIP-7702 स्वीपर बॉट की स्वचालित निगरानी का परिणाम है; (2) उस वॉलेट में और गैस DAI न भेजें और केवल https://ailgns.dev/#/scan पर रीड-ओनली जांच करें; (3) बची संपत्ति तुरंत नए सीड फ्रेज़ वॉलेट में ले जाएं और किसी भी पेड रिकवरी DM को ब्लॉक करें।"
+      ]
+    },
+    {
       "id": "fake-awakehelix-invite-and-debox-entry-fee-scam",
       "severity": "high",
       "zh": [

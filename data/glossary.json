@@ -560,6 +560,22 @@
       "en": "Pure-consumption and zero-cashout rules across ailgns.dev games: the LGNS Pixel Wall (#/pixel; Anubis 0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c, Polygon 0x2b0ab121d60f823fffc4cef75af26055df388e2b) burns 80% of paid LGNS and allocates 20% to ops; Mahjong/Guandan room cards cost 1 DAI each (deducted on Start, non-refundable), and Happy Beans or /play/ Arcade Coins cannot be withdrawn.",
       "ko": "ailgns.dev 게임 섹션의 순수 소비 및 출금 불가 규정입니다. LGNS 픽셀월(#/pixel)은 결제 LGNS의 80%를 영구 소각하고 20%를 운영에 사용하며, 마작/관단 룸카드(1 DAI, 시작 시 차감·환불 불가)와 해피빈즈·아케이드 코인은 출금이 불가능합니다.",
       "hi": "ailgns.dev गेम्स के शुद्ध-उपभोग व शून्य-निकासी नियम: LGNS पिक्सेल वॉल (#/pixel) भुगतान किए गए LGNS का 80% स्थायी रूप से बर्न व 20% संचालन में लगाता है; महजोंग/गुआनदान रूम कार्ड (1 DAI, Start पर कटौती, नॉन-रिफंडेबल) और हैप्पी बीन्स या /play/ आर्केड कॉइन कभी निकाले नहीं जा सकते।"
+    },
+    {
+      "id": "lp-impermanent-loss-rebalance",
+      "term": "LP Impermanent Loss & Exit Rebalancing",
+      "zh": "恒定乘积（x·y=k）流动性池因双币相对涨跌导致的份额占比动态调整；满 30 天撤押拆回原单币时本金数量随相对汇率增减，与每 3 天结算的 541 AiLGNS 分红分开核算。",
+      "en": "Dynamic token-ratio shift in constant-product (x*y=k) AMM pools when paired assets diverge in price; single-token principal on LP Carpool exit reflects rebalancing and 5% POL unstake rules independently from 3-day 541 yield.",
+      "ko": "불변곱(x*y=k) AMM 풀에서 두 토큰의 상대 가격 변동으로 발생하는 비중 자동 조정 현상으로, 30일 후 단일 토큰 환원 시 원금 수량이 증감하며 541 배당과는 분리 정산됩니다.",
+      "hi": "कॉन्स्टैंट-प्रोडक्ट (x*y=k) AMM पूल में दो टोकन के सापेक्ष मूल्य अंतर से होने वाला अनुपात बदलाव, जो 30-दिन निकासी पर मूल टोकन संख्या को प्रभावित करता है।"
+    },
+    {
+      "id": "vip-one-way-transfer",
+      "term": "VIP One-Way Irreversible Transfer",
+      "zh": "会员中心（ailgns.dev/#/member）的 0 Gas 签名转赠机制：将 VIP 等级与 OTC 累计成交额永久移交新地址，每个地址终身限转出 1 次与接收 1 次，已接收转赠的地址自动隐藏转赠按钮以防二次转手。",
+      "en": "Zero-gas signature migration on ailgns.dev/#/member permanently moving VIP tier and cumulative OTC volume to a new address; strictly capped at one outbound transfer and one inbound receipt per wallet, with the button hidden on inherited VIP wallets.",
+      "ko": "ailgns.dev/#/member 의 0가스 서명 기반 불가역 VIP 등급 및 OTC 누적 거래량 이전 규칙으로, 주소당 1회 송신·1회 수신만 가능하며 양도받은 지갑에서는 버튼이 숨겨집니다.",
+      "hi": "ailgns.dev/#/member पर 0-गैस हस्ताक्षर द्वारा VIP स्तर व OTC वॉल्यूम का स्थायी हस्तांतरण; प्रति पता अधिकतम 1 बार भेजने व 1 बार प्राप्त करने की सीमा।"
     }
   ]
 }

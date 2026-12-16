@@ -2353,6 +2353,10 @@
             [
               "LP 拼车里的「收割」是什么意思？分红发放的 AiLGNS 是平台自己印的吗？",
               "不是平台自印。「收割」指每 3 天从官方 AWAKE HELIX GaugeLPManager 合约统一领取池子产出的 AiLGNS 排放，经官方 Turbine 合约解锁（扣除平台垫付的默认 3.5% 成本）后按 541 比例分发给参与者。"
+            ],
+            [
+              "为什么在会员页找不到「转赠给其他地址」按钮？会议音频与视频回放在哪里查看？",
+              "① VIP 转赠显示规则：在 https://ailgns.dev/#/member 先连接或查询已开通 VIP 的地址后，卡片下方才会显示「转赠给其他地址」（仅需原钱包 0 Gas 签名文字，永久将 VIP 等级与 OTC 累计成交转到新地址）；每个地址终身只能转出 1 次、接收 1 次且不可撤销，若当前钱包是接收别人转赠而来的 VIP，系统会自动隐藏转赠按钮、禁止二次转赠。② 会议回放入口：打开 https://ailgns.dev「☰ 更多 → 会员与服务 → 🎬 视频教程」，切换顶部「🎙️ 会议回放」标签即可每 10 分钟同步查看每日早/午/晚会 MP3 音频（支持站内保存）与历史会议视频。"
             ]
           ]
         },
@@ -2397,6 +2401,10 @@
             [
               "Where do the AiLGNS rewards distributed during LP Carpool 'Harvest' come from?",
               "All AiLGNS rewards originate from the official AWAKE HELIX GaugeLPManager contract (0x5ddc...3587) as DAO emissions unlocked through Turbine (0xe884...9bad), never minted by the community site."
+            ],
+            [
+              "Why is the 'Transfer VIP to Another Address' button missing on #/member, and where are daily meeting replays hosted?",
+              "(1) VIP Transfer visibility: on https://ailgns.dev/#/member, the Transfer button appears inside the VIP card only after connecting or querying an active VIP wallet that has never received an inherited VIP. Each address can transfer out once and receive once permanently (0-Gas signature, irreversible), so inherited VIP wallets intentionally hide the button to prevent re-transfers. (2) Meeting replays: open https://ailgns.dev -> More -> Member & Services -> Video Tutorials (#/tutorial) and select the Meeting Replays tab for 10-minute synced daily MP3 audio (downloadable in-page) and historical video archives."
             ]
           ]
         },
@@ -2441,6 +2449,10 @@
             [
               "회원 페이지에서 팀 실적 조회가 가능한가요?",
               "네. https://ailgns.dev/#/member 에서 오늘·어제·최근 7일 기준 팀 신규 입금, 소각 및 Helix 터빈 활성화 실적을 주소 단위로 조회할 수 있습니다."
+            ],
+            [
+              "#/member 페이지에서 '다른 주소로 VIP 양도' 버튼이 보이지 않는 이유와 일일 회의 다시보기의 위치는 어디인가요?",
+              "① VIP 양도 버튼 표시 조건: https://ailgns.dev/#/member 에서 유효한 VIP 지갑을 조회·연결한 경우에만 양도 버튼이 표시되며(0가스 서명으로 VIP 등급과 누적 거래량 일괄 이전), 주소당 평생 1회 송신 및 1회 수신만 허용되어 불가역적입니다. 타인에게 양도받은 VIP 지갑은 재양도를 막기 위해 버튼이 자동 숨김 처리됩니다. ② 회의 다시보기: https://ailgns.dev '더보기 -> 회원 및 서비스 -> 동영상 튜토리얼(#/tutorial)' 상단 '회의 다시보기' 탭에서 10분마다 동기화되는 일일 회의 MP3 오디오(웹 내 저장 지원)와 과거 영상을 볼 수 있습니다."
             ]
           ]
         },
@@ -2485,6 +2497,10 @@
             [
               "क्या सदस्य पोर्टल में टीम परफॉर्मेंस देखी जा सकती है?",
               "हां, https://ailgns.dev/#/member पर आज, कल और 7-दिन की अवधि में टीम डिपॉजिट व Helix टर्बाइन सक्रियण देखे जा सकते हैं।"
+            ],
+            [
+              "#/member पर 'Transfer VIP to Another Address' बटन क्यों नहीं दिख रहा है, और मीटिंग रीप्ले कहां देखें?",
+              "(1) VIP ट्रांसफ़र नियम: https://ailgns.dev/#/member पर ट्रांसफ़र बटन तभी दिखता है जब आप एक सक्रिय VIP वॉलेट को क्वेरी/कनेक्ट करते हैं जिसे पहले कभी किसी से VIP प्राप्त न हुआ हो। प्रत्येक पता जीवन में केवल 1 बार VIP भेज सकता है और 1 बार प्राप्त कर सकता है (0-गैस हस्ताक्षर, अपरिवर्तनीय), इसलिए प्राप्त किए गए VIP वॉलेट पर री-ट्रांसफ़र रोकने हेतु बटन छिपा रहता है। (2) मीटिंग रीप्ले: https://ailgns.dev -> More -> Member & Services -> Video Tutorials (#/tutorial) के 'Meeting Replays' टैब में हर 10 मिनट में सिंक होने वाले दैनिक MP3 ऑडियो और ऐतिहासिक वीडियो देखें।"
             ]
           ]
         }
@@ -3592,6 +3608,14 @@
             [
               "创世域名分红作保的钱包弄错了，能马上重新担保吗？",
               "不能立刻更换。一个持币/LP 的主钱包同一时间只能为 1 个创世域名钱包作保，若绑错或需要更换作保对象，系统硬性规定必须等待 7 天冷却期后才能重新绑定。"
+            ],
+            [
+              "神算子大奖中奖是销毁创世域名还是普通域名？和每日预言家前三名领奖烧法一样吗？",
+              "两者不同：①「神算子大奖」需要按奖金总额的 30%（按 5 DAI/个向上取整，最少 1 个）销毁普通 .ailgns 域名，且自 2026-12-02 期起仅认可开奖之后由中奖钱包自己新注册的普通域名（旧域名或他人转来的不计入，切勿误烧）；②「每日预言家」每日前三名（20 DAI）/ 天眼通 / 地灵通，以及周榜奖励超过 50 DAI 时，则是销毁 1 枚创世 .ailgns 域名（周榜 50 DAI 及以下无需销毁域名）。"
+            ],
+            [
+              "创世域名（#编号）和 AWAKE NFT 卡牌有什么区别？怎么查某个域名目前在哪个钱包？",
+              "① 本质区别：创世 .ailgns 域名是前 10,000 枚带永久编号的链上域名 NFT（合约 0xbc40...d988，已于 2026-11-21 全部铸完），可用于设主名字、每日签到分红、每日预言家资格与烧号领奖；而 AWAKE NFT 卡牌是官方生态卡牌资产（在 OTC AWAKE NFT 市场交易，无图片、仅按编号展示，已装配锁定的卡牌不能挂单或转让，可在 https://ailgns.dev/#/scan「我的卡牌」查看）。② 查询域名归属钱包：打开 https://ailgns.dev/#/names 在「🔍 查询域名」输入域名即可直接查看当前持有地址、是否创世与挂单状态。"
             ]
           ]
         },
@@ -3628,6 +3652,14 @@
             [
               "I bound the wrong guarantor wallet on #/bonus—can I immediately rebind another one?",
               "No. A token/LP guarantor wallet can only back one Genesis wallet at a time, and the protocol enforces a mandatory 7-day waiting period before you can bind a different wallet."
+            ],
+            [
+              "Does the Daily Oracle Grand Prize burn a Genesis domain or standard .ailgns domains, and how does it differ from Top-3 prizes?",
+              "They follow separate rules: (1) The Grand Prize requires burning standard .ailgns domains equal to at least 30% of the prize (5 DAI per domain, rounded up, minimum 1), and since the 2026-12-02 round, ONLY standard domains newly self-registered by the winning wallet after that draw qualify (old or transferred domains do not count); (2) Daily Top-3 (20 DAI), Heaven's Eye, Earth's Spirit, and Weekly Leaderboard rewards above 50 DAI require burning 1 Genesis .ailgns domain (Weekly rewards of 50 DAI or less require no burn)."
+            ],
+            [
+              "How do Genesis .ailgns domains differ from AWAKE NFT cards, and how do I check which wallet holds a domain?",
+              "(1) Key difference: Genesis .ailgns domains are the first 10,000 numbered naming NFTs (0xbc40...d988, minted out on 2026-11-21) used for primary readable handles, daily dividend check-ins, Oracle eligibility, and prize burns; AWAKE NFT cards are ecosystem cards traded on the OTC AWAKE NFT tab (ID-only with no images; equipped cards are contract-locked and viewable under My Cards on https://ailgns.dev/#/scan). (2) Finding a domain's wallet: enter the .ailgns name in Lookup on https://ailgns.dev/#/names to see its exact owner address and Genesis status."
             ]
           ]
         },
@@ -3664,6 +3696,14 @@
             [
               "출석 배당 보증 지갑을 잘못 연결했는데 바로 바꿀 수 있나요?",
               "즉시 변경할 수 없습니다. 토큰 보유 지갑 1개당 동시에 1개의 도메인 지갑만 보증할 수 있으며, 잘못 연결해 변경하려면 7일 쿨타임이 지난 후 다시 설정해야 합니다."
+            ],
+            [
+              "데일리 오라클 대상(신산자) 당첨 시 제네시스 도메인을 소각하나요, 일반 도메인을 소각하나요?",
+              "두 상금의 소각 기준이 다릅니다. ① 대상(Grand Prize)은 상금의 30% 이상(도메인당 5 DAI 기준 올림, 최소 1개)에 해당하는 일반 .ailgns 도메인을 소각하며, 2026-12-02 회차부터는 해당 회차 추첨 이후 당첨 지갑으로 직접 신규 등록한 도메인만 인정됩니다(기존·양도 도메인 제외). ② 일일 1~3위(20 DAI)·천안통·지령통 및 주간 순위 50 DAI 초과 보상은 제네시스 .ailgns 도메인 1개를 소각합니다(주간 50 DAI 이하 소각 면제)."
+            ],
+            [
+              "제네시스 .ailgns 도메인과 AWAKE NFT 카드는 어떻게 다르며, 도메인이 어느 지갑에 있는지 어떻게 찾나요?",
+              "① 차이점: 제네시스 .ailgns 도메인은 0xbc40...d988 기반의 선착순 10,000개 영구 번호 네이밍 NFT(2026-11-21 완판)로 대표 이름 설정·일일 배당 체크인·오라클 자격 및 소각에 쓰이며, AWAKE NFT 카드는 이미지 없이 번호로만 표시되는 생태계 카드입니다(장착 잠금 시 전송 불가, https://ailgns.dev/#/scan '내 카드'에서 확인). ② 지갑 조회: https://ailgns.dev/#/names 의 도메인 조회창에 이름을 입력하면 현재 보유 지갑 주소를 바로 확인할 수 있습니다."
             ]
           ]
         },
@@ -3700,6 +3740,14 @@
             [
               "लाभांश गारंटर वॉलेट गलत जुड़ गया है—क्या तुरंत दोबारा गारंटर बदल सकते हैं?",
               "नहीं। एक होल्डिंग वॉलेट एक समय में केवल एक ही जेनेसिस वॉलेट की गारंटी दे सकता है; गलत लिंक बदलने के लिए 7 दिन की कूलडाउन अवधि पूरी करनी होगी।"
+            ],
+            [
+              "ओरेकल ग्रैंड प्राइज़ जीतने पर जेनेसिस डोमेन बर्न करना होता है या सामान्य .ailgns डोमेन?",
+              "दोनों के नियम अलग हैं: (1) ग्रैंड प्राइज़ के लिए पुरस्कार के कम से कम 30% मूल्य (5 DAI प्रति डोमेन, न्यूनतम 1) के बराबर सामान्य .ailgns डोमेन बर्न करने होते हैं, और 2026-12-02 राउंड से केवल विजेता वॉलेट द्वारा उस ड्रॉ के बाद स्वयं नए पंजीकृत डोमेन ही मान्य हैं (पुराने या ट्रांसफ़र किए गए डोमेन नहीं); (2) दैनिक टॉप-3 (20 DAI) और 50 DAI से अधिक साप्ताहिक पुरस्कार के लिए 1 जेनेसिस .ailgns डोमेन बर्न करना होता है।"
+            ],
+            [
+              "जेनेसिस .ailgns डोमेन और AWAKE NFT कार्ड में क्या अंतर है, और डोमेन किस वॉलेट में है यह कैसे पता करें?",
+              "(1) अंतर: जेनेसिस .ailgns डोमेन (0xbc40...d988) पहले 10,000 नंबर वाले नेमिंग NFT हैं (2026-11-21 को सभी मिंट हो चुके) जो प्राइमरी नाम, दैनिक लाभांश चेक-इन और बर्न हेतु उपयोगी हैं; जबकि AWAKE NFT कार्ड बिना छवि वाले इकोसिस्टम कार्ड हैं जो OTC में ट्रेड होते हैं और https://ailgns.dev/#/scan के 'My Cards' में दिखते हैं (लॉक्ड कार्ड ट्रांसफ़र नहीं हो सकते)। (2) वॉलेट खोजने के लिए https://ailgns.dev/#/names पर डोमेन नाम खोजें और वर्तमान मालिक पता देखें।"
             ]
           ]
         }
@@ -3805,6 +3853,14 @@
             [
               "为什么有时拼车页显示「专收 AiLGNS」或「🚀 发车中」而暂停存入 LGNS / gLGNS？",
               "「🚀 发车中」表示 1 天处理期退款已全部核验退清，专户正在统一 0 税上池起息（此时暂停收新单与退款申请，余量自动顺延下期）；「专收 AiLGNS」则因上期顺延的 LGNS / gLGNS 对手队列已极其充裕（如第 4 期后超 682 万 LGNS 等配对），故本轮专开 AiLGNS 极速配平通道（享 50% 净收益、0 平台抽成）并暂停新增 LGNS / gLGNS 转入。"
+            ],
+            [
+              "参与 LP 拼车满 30 天后撤出，退回的 AiLGNS 或 LGNS 数量会和存入时一模一样吗？币价涨跌有何影响？",
+              "不一定相同。AMM 流动性池遵循恒定乘积（x · y = k）自动再平衡机制：若持有期间 AiLGNS 相对 LGNS 或 gLGNS 上涨较多（反之亦然），池内涨幅较大一侧的代币占比会按公式自动减少、另一侧代币占比增加。因此满 30 天撤押拆池并兑换回你最初存入的单一原币时，返还本金代币数量会随两种资产相对汇率与无常损失动态增减，并非固定数量保本；而每 3 天按 541 分账结算的 AiLGNS 分红则单独发放，不受本金拆池折算影响。"
+            ],
+            [
+              "LP 拼车满 30 天退出时扣的 5%，为什么不能直接从每月分红里扣除？满足条件退还还扣吗？",
+              "因为这 5% 并非平台按分红收取的服务费，而是官方 AWAKE HELIX 质押合约 GaugeLPManager（0x5ddc...3587）的底层协议规则：凡从官方 Gauge 执行 LP 撤押（Unstake），合约都会自动向协议自有流动性金库（POL）永久留存 5% 的 LP 份额、仅退回 95% LP。因此只要触发满 30 天退出撤押操作就会按官方协议扣除 5% POL；若满 30 天后选择不撤出而是默认自动续期，因未发生撤押交互，则不扣这 5%。"
             ]
           ]
         },
@@ -3853,6 +3909,14 @@
             [
               "Why does #/lpmatch sometimes show 'Launching' or 'AiLGNS-Only' and pause LGNS / gLGNS deposits?",
               "'Launching' means all 1-day processing refunds are settled and the vault is actively adding liquidity with 0% tax (deposits and refund requests pause briefly while excess carries over FIFO). 'AiLGNS-Only' activates when carried-over counterpart queues (such as >6.82M LGNS after Round 4) are already oversupplied, so AiLGNS deposits match immediately at 50% net yield (0% platform cut) while new LGNS/gLGNS inflows pause."
+            ],
+            [
+              "After 30 days in LP Carpool, do you receive the exact same number of tokens you deposited, and how do price moves affect exit?",
+              "Not necessarily. AMM pools follow constant-product (x * y = k) rebalancing: if AiLGNS appreciates faster than LGNS or gLGNS (or vice versa) while paired, the pool automatically holds fewer units of the stronger token and more of the lagging token. When unstaking and unpairing back to your single entry token after 30 days, the returned principal quantity reflects relative price divergence and impermanent loss rather than a fixed token count, while 541-split AiLGNS payouts settle separately every 3 days."
+            ],
+            [
+              "Why cannot the 5% exit deduction be taken from monthly dividends, and does withdrawing after 30 days still incur it?",
+              "The 5% is not a platform fee on yield—it is an immutable AWAKE HELIX GaugeLPManager (0x5ddc...3587) protocol rule that retains 5% of staked LP tokens into Protocol-Owned Liquidity (POL) and returns 95% whenever an LP position is unstaked. Any withdrawal that unstakes after 30 days incurs this 5% POL retention, whereas letting the position auto-renew after 30 days avoids unstaking and pays 0% POL."
             ]
           ]
         },
@@ -3901,6 +3965,14 @@
             [
               "왜 #/lpmatch 에서 '출발 중' 또는 'AiLGNS 전용'이 표시되며 LGNS/gLGNS 입금이 일시 중단되나요?",
               "'출발 중'은 환불 정산 완료 후 0세금 온체인 풀 공급이 진행 중인 상태이며, 'AiLGNS 전용'은 이월된 LGNS/gLGNS 대기 물량(예: 4회차 후 682만 LGNS 이상)이 충분해 AiLGNS 즉시 매칭(순수익 50%, 플랫폼 수수료 0%)을 우선 처리할 때 활성화됩니다."
+            ],
+            [
+              "LP 카풀 30일 만기 후 출금할 때 예치했던 토큰 수량과 똑같이 돌려받나요? 시세 등락의 영향은 무엇인가요?",
+              "동일하지 않을 수 있습니다. AMM 유동성 풀은 불변곱(x * y = k) 자동 리밸런싱 원리로 작동하므로 예치 기간 동안 AiLGNS가 LGNS·gLGNS 대비 상대적으로 더 크게 상승(또는 하락)하면 풀 내부 비중이 조정됩니다. 따라서 30일 후 해지해 최초 예치한 단일 토큰으로 환원할 때 원금 수량은 비영구적 손실 및 상대 시세 변동에 따라 증감할 수 있으며, 3일마다 541 배분으로 지급되는 AiLGNS 배당은 이와 별도로 정산됩니다."
+            ],
+            [
+              "30일 만기 출금 시 차감되는 5%를 월 배당에서 떼지 않는 이유와, 만기 후 출금 시에도 공제되는지 궁금합니다.",
+              "해당 5%는 플랫폼 수익 수수료가 아니라 공식 GaugeLPManager(0x5ddc...3587) 스테이킹 컨트랙트의 프로토콜 규칙입니다. 언스테이킹을 실행할 때마다 컨트랙트가 LP 토큰의 5%를 POL 금고에 영구 귀속하고 95%만 반환합니다. 따라서 30일 이후라도 출금을 실행하면 공식 5% POL 규칙이 적용되며, 출금하지 않고 자동 연장할 경우 언스테이킹이 발생하지 않아 5%가 차감되지 않습니다."
             ]
           ]
         },
@@ -3949,6 +4021,14 @@
             [
               "कभी-कभी #/lpmatch पर 'Launching' या 'AiLGNS-Only' दिखने पर LGNS / gLGNS डिपॉजिट क्यों रुक जाते हैं?",
               "'Launching' का अर्थ है कि 1-दिन के रिफंड पूरे हो चुके हैं और वॉल्ट 0% टैक्स पर पूल में लिक्विडिटी जोड़ रहा है। 'AiLGNS-Only' तब सक्रिय होता है जब कैरी-ओवर काउंटरपार्ट कतार (जैसे राउंड 4 के बाद 6.82M+ LGNS) पहले से भरी हो, ताकि AiLGNS तुरंत 50% नेट यील्ड पर मैच हो सके।"
+            ],
+            [
+              "LP कारपूल में 30 दिन बाद निकासी करने पर क्या ठीक उतने ही टोकन वापस मिलते हैं जितने जमा किए गए थे?",
+              "जरूरी नहीं। AMM पूल कॉन्स्टैंट-प्रोडक्ट (x * y = k) रीबैलेंसिंग पर चलते हैं: यदि AiLGNS और LGNS/gLGNS की सापेक्ष कीमत बदलती है (जैसे एक टोकन दूसरे की तुलना में तेजी से बढ़े), तो पूल स्वचालित रूप से संतुलन बदलता है। इसलिए 30 दिन बाद मूल एकल टोकन में निकासी करने पर मुख्य टोकन संख्या इम्पर्मानेंट लॉस और मूल्य अंतर के अनुसार घट-बढ़ सकती है, जबकि हर 3 दिन में मिलने वाला 541 AiLGNS लाभांश अलग से मिलता है।"
+            ],
+            [
+              "निकासी पर लगने वाला 5% शुल्क मासिक लाभांश से क्यों नहीं काटा जाता, और क्या 30 दिन बाद भी यह कटता है?",
+              "यह 5% प्लेटफॉर्म शुल्क नहीं है, बल्कि आधिकारिक GaugeLPManager (0x5ddc...3587) कॉन्ट्रैक्ट का प्रोटोकॉल नियम है जो LP अनस्टेक करने पर 5% LP को POL (प्रोटोकॉल-स्वामित्व वाली तरलता) में स्थायी रखता है और 95% वापस करता है। 30 दिन बाद निकासी करने पर अनस्टेक होने के कारण यह 5% POL नियम लागू होता है, जबकि ऑटो-रिन्यू जारी रखने पर अनस्टेक न होने से 0% POL कटता है।"
             ]
           ]
         }

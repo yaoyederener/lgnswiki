@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-16T13:18:20Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-16T14:50:28Z
 
 ## Anubis 온체인 도우디주 에스크로(DdzEscrow), 마작/관단 1 DAI 룸카드, 픽셀월 80% 소각 및 게임 포인트 환전 불가 경계 백과
 URL: https://lgnswiki.org/ko/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/
@@ -358,6 +358,9 @@ A: 공식 GaugeLPManager 컨트랙트가 3일마다 지급하는 DAO 배출 보�
 Q: 회원 페이지에서 팀 실적 조회가 가능한가요?
 A: 네. https://ailgns.dev/#/member 에서 오늘·어제·최근 7일 기준 팀 신규 입금, 소각 및 Helix 터빈 활성화 실적을 주소 단위로 조회할 수 있습니다.
 
+Q: #/member 페이지에서 '다른 주소로 VIP 양도' 버튼이 보이지 않는 이유와 일일 회의 다시보기의 위치는 어디인가요?
+A: ① VIP 양도 버튼 표시 조건: https://ailgns.dev/#/member 에서 유효한 VIP 지갑을 조회·연결한 경우에만 양도 버튼이 표시되며(0가스 서명으로 VIP 등급과 누적 거래량 일괄 이전), 주소당 평생 1회 송신 및 1회 수신만 허용되어 불가역적입니다. 타인에게 양도받은 VIP 지갑은 재양도를 막기 위해 버튼이 자동 숨김 처리됩니다. ② 회의 다시보기: https://ailgns.dev '더보기 -> 회원 및 서비스 -> 동영상 튜토리얼(#/tutorial)' 상단 '회의 다시보기' 탭에서 10분마다 동기화되는 일일 회의 MP3 오디오(웹 내 저장 지원)와 과거 영상을 볼 수 있습니다.
+
 ## Helix 비수탁 유동성 도우미(#/earn), 0% 세금 LP 분리 및 6종 수익 계산기 백과
 URL: https://lgnswiki.org/ko/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/
 Companion Action: https://ailgns.dev/#/earn
@@ -529,6 +532,12 @@ A: https://ailgns.dev/#/bonus 에서 타 지갑 보증 기능을 사용하세요
 Q: 출석 배당 보증 지갑을 잘못 연결했는데 바로 바꿀 수 있나요?
 A: 즉시 변경할 수 없습니다. 토큰 보유 지갑 1개당 동시에 1개의 도메인 지갑만 보증할 수 있으며, 잘못 연결해 변경하려면 7일 쿨타임이 지난 후 다시 설정해야 합니다.
 
+Q: 데일리 오라클 대상(신산자) 당첨 시 제네시스 도메인을 소각하나요, 일반 도메인을 소각하나요?
+A: 두 상금의 소각 기준이 다릅니다. ① 대상(Grand Prize)은 상금의 30% 이상(도메인당 5 DAI 기준 올림, 최소 1개)에 해당하는 일반 .ailgns 도메인을 소각하며, 2026-12-02 회차부터는 해당 회차 추첨 이후 당첨 지갑으로 직접 신규 등록한 도메인만 인정됩니다(기존·양도 도메인 제외). ② 일일 1~3위(20 DAI)·천안통·지령통 및 주간 순위 50 DAI 초과 보상은 제네시스 .ailgns 도메인 1개를 소각합니다(주간 50 DAI 이하 소각 면제).
+
+Q: 제네시스 .ailgns 도메인과 AWAKE NFT 카드는 어떻게 다르며, 도메인이 어느 지갑에 있는지 어떻게 찾나요?
+A: ① 차이점: 제네시스 .ailgns 도메인은 0xbc40...d988 기반의 선착순 10,000개 영구 번호 네이밍 NFT(2026-11-21 완판)로 대표 이름 설정·일일 배당 체크인·오라클 자격 및 소각에 쓰이며, AWAKE NFT 카드는 이미지 없이 번호로만 표시되는 생태계 카드입니다(장착 잠금 시 전송 불가, https://ailgns.dev/#/scan '내 카드'에서 확인). ② 지갑 조회: https://ailgns.dev/#/names 의 도메인 조회창에 이름을 입력하면 현재 보유 지갑 주소를 바로 확인할 수 있습니다.
+
 ## LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과
 URL: https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/
 Companion Action: https://ailgns.dev/#/lpmatch
@@ -563,6 +572,12 @@ A: 일반 도메인은 온체인 지갑 식별 기능에 초점을 맞추며, �
 
 Q: 왜 #/lpmatch 에서 '출발 중' 또는 'AiLGNS 전용'이 표시되며 LGNS/gLGNS 입금이 일시 중단되나요?
 A: '출발 중'은 환불 정산 완료 후 0세금 온체인 풀 공급이 진행 중인 상태이며, 'AiLGNS 전용'은 이월된 LGNS/gLGNS 대기 물량(예: 4회차 후 682만 LGNS 이상)이 충분해 AiLGNS 즉시 매칭(순수익 50%, 플랫폼 수수료 0%)을 우선 처리할 때 활성화됩니다.
+
+Q: LP 카풀 30일 만기 후 출금할 때 예치했던 토큰 수량과 똑같이 돌려받나요? 시세 등락의 영향은 무엇인가요?
+A: 동일하지 않을 수 있습니다. AMM 유동성 풀은 불변곱(x * y = k) 자동 리밸런싱 원리로 작동하므로 예치 기간 동안 AiLGNS가 LGNS·gLGNS 대비 상대적으로 더 크게 상승(또는 하락)하면 풀 내부 비중이 조정됩니다. 따라서 30일 후 해지해 최초 예치한 단일 토큰으로 환원할 때 원금 수량은 비영구적 손실 및 상대 시세 변동에 따라 증감할 수 있으며, 3일마다 541 배분으로 지급되는 AiLGNS 배당은 이와 별도로 정산됩니다.
+
+Q: 30일 만기 출금 시 차감되는 5%를 월 배당에서 떼지 않는 이유와, 만기 후 출금 시에도 공제되는지 궁금합니다.
+A: 해당 5%는 플랫폼 수익 수수료가 아니라 공식 GaugeLPManager(0x5ddc...3587) 스테이킹 컨트랙트의 프로토콜 규칙입니다. 언스테이킹을 실행할 때마다 컨트랙트가 LP 토큰의 5%를 POL 금고에 영구 귀속하고 95%만 반환합니다. 따라서 30일 이후라도 출금을 실행하면 공식 5% POL 규칙이 적용되며, 출금하지 않고 자동 연장할 경우 언스테이킹이 발생하지 않아 5%가 차감되지 않습니다.
 
 ## LGNS 및 Origin DeFi 백과: Polygon vs Anubis 컨트랙트와 거래 구조
 URL: https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/
@@ -842,8 +857,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Stolen Genesis Domain Blacklist (被盗创世域名黑名单)**: 도난이 확인된 제네시스 .ailgns 도메인의 토큰 ID 기준 블랙리스트입니다. 어느 지갑으로 이동하든 #/names 마켓 노출·매도 등록·일괄 매입이 차단되고 출석 배당·데일리 오라클·토큰 소각 자격에서 제외되며 수신 주소는 #/scan 에 도난 의심 경고가 표시됩니다.
 - **DdzEscrow (斗地主链上托管合约)**: Anubis 체인(ID 6714)에 배포된 무수탁 3인 도우디주 정산 컨트랙트(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2)입니다. DAI·AiLGNS·LGNS 판돈을 잠금 정산하며 승자 순수익의 2%만 수수료로 공제하고 미충족 만료 시 0% 전액 환불을 지원합니다.
 - **Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)**: ailgns.dev 게임 섹션의 순수 소비 및 출금 불가 규정입니다. LGNS 픽셀월(#/pixel)은 결제 LGNS의 80%를 영구 소각하고 20%를 운영에 사용하며, 마작/관단 룸카드(1 DAI, 시작 시 차감·환불 불가)와 해피빈즈·아케이드 코인은 출금이 불가능합니다.
+- **LP Impermanent Loss & Exit Rebalancing**: 불변곱(x*y=k) AMM 풀에서 두 토큰의 상대 가격 변동으로 발생하는 비중 자동 조정 현상으로, 30일 후 단일 토큰 환원 시 원금 수량이 증감하며 541 배당과는 분리 정산됩니다.
+- **VIP One-Way Irreversible Transfer**: ailgns.dev/#/member 의 0가스 서명 기반 불가역 VIP 등급 및 OTC 누적 거래량 이전 규칙으로, 주소당 1회 송신·1회 수신만 가능하며 양도받은 지갑에서는 버튼이 숨겨집니다.
 
 ## Anti-Scam Threat Profiles
+- **브리지·거래 직후 '무조작 자동 탈취' 원인 및 가짜 자산 복구 대행 사기** (high): 일부 사용자가 브리지 입금이나 거래 직후 본인이 아무 조작도 하지 않았는데 몇 초 만에 DAI나 토큰이 빠져나가는 피해를 겪은 뒤, '브리지 해킹을 역추적해 수수료만 내면 회수해 준다'는 사칭 DM을 받습니다. 방어 수칙: ① 클릭 없이 즉시 빠져나가는 현상은 브리지 오류가 아니라 과거 유출된 니모닉, 기존 무제한 승인(Approve/Permit2) 또는 악성 EIP-7702 스위퍼를 감시하던 자동 봇이 입금을 감지해 즉시 탈취하기 때문입니다; ② 해당 주소로 가스용 DAI를 추가 송금하지 말고 https://ailgns.dev/#/scan 에서 읽기 전용으로 승인과 상대 주소를 점검하세요; ③ 잔여 자산은 즉시 새 니모닉 지갑으로 옮기고 유료 복구 제안 DM은 100% 2차 사기이므로 차단하세요.
 - **가짜 AWAKE HELIX / Origin 초대 링크, 비밀번호 가입 및 'DeBox 유료 입장·대리 심사' 피싱 사기** (high): 사기범이 AWAKE HELIX / Origin LGNS 가입 방법이나 보상 수령용 DeBox 'Ailgns OTC2' 방 입장을 묻는 신규 사용자에게 악성 승인 유도 가짜 초대 링크를 보내거나 '비밀번호 계좌 개설', '유료 입장/친구 목록 대리 작성'을 요구합니다. 방어 수칙: ① origindefi.io 및 awakehelix.io 는 지갑 연결 전용이며 비밀번호 가입이 없습니다. 커뮤니티 제공 AWAKE HELIX 초대 링크는 https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322 입니다(니모닉 절대 입력 금지); ② 공식 DeBox 2방(https://m.debox.pro/group?id=pnydd9dc&code=xh7jo4gp) 입장은 100% 무료이며 유료 입장이나 대리 심사는 사기입니다; ③ 승인 점검은 https://ailgns.dev/#/scan 에서만 확인하세요.
 - **가짜 마작 해피빈즈/아케이드 코인 환전 채널, 도우디주 핵 및 '회의 영상 다운로더 APK' 피싱** (high): 사기범이 DM으로 '해피빈즈·아케이드 코인 고배율 출금 경로', '할인 룸카드 대리 충전', '픽셀월 리베이트'를 미끼로 송금을 요구하거나 '도우디주 승률 보조기'·'일일 회의 영상 다운로더.apk' 설치를 유도해 니모닉 탈취를 시도합니다. 방어 수칙: ① 해피빈즈·연습 빈즈·아케이드 코인은 환전 기능이 전혀 없으며 픽셀월(#/pixel)은 80% 소각으로 배당이 없습니다; ② 도우디주 온체인 실전만 DdzEscrow(0x531cb6...57b2)로 정산되며 https://ailgns.dev/#/scan 에서 확인 가능합니다; ③ 공식 회의 영상은 외부 다운로더 APK를 제공하지 않으니 출처 불명 APK를 절대 설치하지 마세요.
 - **장외 도난 제네시스 .ailgns 도메인 매매 사기 및 '제3자 프로그램' 사칭 협박 피싱** (high): 두 가지 빈발 사기 유형: ① https://ailgns.dev/#/names 마켓을 우회해 DM으로 저렴한 제네시스 .ailgns 도메인을 직거래하자고 유도한 뒤, 도난 블랙리스트(마켓 매도 불가·배당/오라클 자격 박탈) 도메인을 떠넘기는 수법; ② #/scan 장부의 '제3자 프로그램' 체결 표기를 보고 '외부 봇이 지갑을 해킹했으니 링크에서 해제/동결 해제를 서명하라'고 속이는 피싱입니다. 방어 수칙: ① 중고 .ailgns 도메인은 반드시 블랙리스트가 자동 차단되는 공식 마켓(#/names) 및 일괄 매입 컨트랙트로만 거래하고 DM 직거래를 피하세요; ② #/scan 의 '제3자 프로그램'은 공개 OTC 에스크로에서 귀하의 호가로 정상 체결한 외부 차익거래 봇일 뿐 지갑 승인이 전혀 필요하지 않으므로 해제 비용이나 서명 요구는 100% 사기입니다.

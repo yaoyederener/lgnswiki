@@ -516,6 +516,20 @@
           "name": "Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)",
           "description": "Pure-consumption and zero-cashout rules across ailgns.dev games: the LGNS Pixel Wall (#/pixel; Anubis 0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c, Polygon 0x2b0ab121d60f823fffc4cef75af26055df388e2b) burns 80% of paid LGNS and allocates 20% to ops; Mahjong/Guandan room cards cost 1 DAI each (deducted on Start, non-refundable), and Happy Beans or /play/ Arcade Coins cannot be withdrawn.",
           "url": "https://lgnswiki.org/en/glossary/#pixel-wall-and-room-card-boundary"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "lp-impermanent-loss-rebalance",
+          "name": "LP Impermanent Loss & Exit Rebalancing",
+          "description": "Dynamic token-ratio shift in constant-product (x*y=k) AMM pools when paired assets diverge in price; single-token principal on LP Carpool exit reflects rebalancing and 5% POL unstake rules independently from 3-day 541 yield.",
+          "url": "https://lgnswiki.org/en/glossary/#lp-impermanent-loss-rebalance"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "vip-one-way-transfer",
+          "name": "VIP One-Way Irreversible Transfer",
+          "description": "Zero-gas signature migration on ailgns.dev/#/member permanently moving VIP tier and cumulative OTC volume to a new address; strictly capped at one outbound transfer and one inbound receipt per wallet, with the button hidden on inherited VIP wallets.",
+          "url": "https://lgnswiki.org/en/glossary/#vip-one-way-transfer"
         }
       ]
     }

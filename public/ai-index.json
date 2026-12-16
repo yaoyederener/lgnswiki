@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-16T13:18:20Z",
+  "updated_utc": "2026-12-16T14:50:28Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -15,8 +15,8 @@
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
   "total_articles": 124,
-  "total_glossary_terms": 70,
-  "total_security_threats": 38,
+  "total_glossary_terms": 72,
+  "total_security_threats": 39,
   "articles": [
     {
       "lang": "zh",
