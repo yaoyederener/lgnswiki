@@ -2,6 +2,225 @@
   "version": 1,
   "entries": [
     {
+      "slug": "onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn",
+      "section": "basics",
+      "updated": "2026-12-16",
+      "infobox": [
+        [
+          "DDZ Escrow (Chain 6714)",
+          "DdzEscrow 0x531cb6...57b2 (DAI / AiLGNS / LGNS · 2% Net Win Fee)"
+        ],
+        [
+          "DDZ Practice Mode",
+          "Free Virtual Beans · No Wallet Required · Zero Cashout"
+        ],
+        [
+          "Mahjong (#/mj) & Guandan (#/gd)",
+          "1 Room Card = 1 DAI (8/16 MJ or 4/8 GD) · Beans Non-Withdrawable"
+        ],
+        [
+          "Pixel Wall (#/pixel)",
+          "Anubis 0xf1fb8f...ca4c & Polygon 0x2b0ab1...8e2b (80% Burn / 20% Ops)"
+        ],
+        [
+          "Mini-Game Arcade (/play/)",
+          "19 Sandboxed HTML5 Games · 50 Free Sign-In Coins · Zero Cashout"
+        ],
+        [
+          "Explorer & Telemetry",
+          "https://ailgns.dev/#/scan · https://anubispulse.com/"
+        ]
+      ],
+      "keywords": [
+        "欢乐不洗牌斗地主 DdzEscrow 2%手续费 模拟体验桌",
+        "血流成河麻将 掼蛋 房卡 1 DAI 欢乐豆不可提现",
+        "LGNS像素墙 80%永久销毁 精品小游戏厅 乐园币 会议回放",
+        "Anubis DdzEscrow 0x531cb6e05654082757a7a32a7822ff2c6f9f57b2 Mahjong Guandan room card",
+        "LGNS Pixel Wall 80% burn sandbox arcade coins zero withdrawal",
+        "아누비스 도우디주 에스크로 마작 관단 룸카드 픽셀월 80% 소각 환전 불가",
+        "अनुबिस दोउ डिज़ू एस्क्रो महजोंग गुआनदान रूम कार्ड पिक्सेल वॉल 80% बर्न"
+      ],
+      "action_url": "https://ailgns.dev/play/",
+      "locales": {
+        "zh": {
+          "title": "Anubis 链上斗地主托管（DdzEscrow）、麻将/掼蛋 1 DAI 房卡、像素墙 80% 销毁与游戏积分不可提现边界百科",
+          "summary": "在独立社区工具站 https://ailgns.dev 的「销毁乐园」板块中，娱乐与链上资金存在严格边界：三人联机「欢乐不洗牌斗地主（ddz.ailgnsotc.cc）」分为零资金的免费模拟桌，以及由 Anubis 链（Chain ID 6714）非托管合约 DdzEscrow（0x531cb6e05654082757a7a32a7822ff2c6f9f57b2）锁定结算、赢家净收益扣 2% 运营费的实战大厅；而血流成河麻将（#/mj）、掼蛋（#/gd）及 19 款沙箱小游戏（/play/）的欢乐豆与乐园币纯属本地或游戏内记分，绝不可提现或兑换任何代币；像素墙（#/pixel）则将 80% 付款 LGNS 永久销毁、20% 用于运营。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+          "sections": [
+            [
+              "一、欢乐不洗牌斗地主（ddz.ailgnsotc.cc）：免费模拟桌 vs DdzEscrow 链上实战",
+              "「欢乐不洗牌斗地主」从 https://ailgns.dev「☰ 更多 → 销毁乐园 → 斗地主」进入（独立域 ddz.ailgnsotc.cc），严格区分两类模式：①「免费模拟体验桌」：无需连接钱包、不消耗任何链上代币，系统赠送虚拟模拟豆（耗尽后自动免费补满），仅供规则练习，模拟豆不可提现或转让；②「Anubis 链实战大厅」：需连接 Anubis 链（Chain ID 6714）钱包并选择 DAI、AiLGNS 或 LGNS 结算，支持公共大厅匹配与 3 位房号私人好友房（不公开展示）。3 人就座后，非托管合约 DdzEscrow（0x531cb6e05654082757a7a32a7822ff2c6f9f57b2）链上锁定三方本金；对局结束由合约自动结算，仅向赢家净收益收取 2% 运营手续费，对局出牌超时自动转机器人托管防卡局；若未满 3 人且锁定超时，任何人均可触发合约 0% 手续费原路全额退回本金。请注意：实战大厅存在真实代币输赢波动，不保证盈利，请勿超越承受能力参与。"
+            ],
+            [
+              "二、血流成河麻将（#/mj）与掼蛋（#/gd）房卡规则与「欢乐豆零提现」铁律",
+              "血流成河麻将（#/mj）与掼蛋（#/gd）同样区分「单机练习」与「好友开房联机」，但两者均不设真币对赌结算：① 单机模式不连钱包，欢乐豆仅保存在当前设备浏览器中（麻将默认 1 万豆、低于 2,000 可免费再领 1 万），换设备或清缓存即重置；② 好友联机房卡制：仅房主开房需要房卡（受邀好友输入 6 位房号即可加入，无需买房卡也不必连钱包）。通用房卡标准价为 1 张 = 1 DAI，支持以 DAI、AiLGNS 或 LGNS 支付（1 次可买 1 / 5 / 10 张）；麻将 1 张房卡开 8 局、2 张开 16 局，掼蛋 4 局消耗 1 张、8 局消耗 2 张；房卡仅在房主点击「开始」时扣除，开打前解散不扣卡；③ 不可提现边界：房卡属于一次性开房服务费，一经购买不可退回、不可转赠、不可换回代币；牌桌上的欢乐豆与升级积分每桌打完即清零，绝不能提现、兑换 DAI/LGNS/AiLGNS 或任何实物奖品。"
+            ],
+            [
+              "三、LGNS 像素墙（#/pixel）双链 80% 销毁与 19 款沙箱小游戏厅（/play/）",
+              "销毁乐园内的纯消耗与轻量休闲产品同样坚守非赌博与资金隔离红线：① LGNS 像素墙（#/pixel）：100×100 共 10,000 个格子，支持 Anubis 链（收款合约 0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c）与 Polygon 链（收款合约 0x2b0ab121d60f823fffc4cef75af26055df388e2b）跨链共同涂在同一面墙上，每笔付款交易末尾附带格子哈希校验，其中 80% LGNS 永久转入黑洞销毁、20% 用于日常运营，属于纯消耗公益/文化展示，不产出任何返利或分红；② 精品小游戏厅（/play/）：2026-12-13 已停更重复换皮生成机制，精选保留 19 款作品（含螺丝拆解、星际开箱、量子雷区、羊了个羊、王牌肉鸽扑克、星域弹幕突围、2048、合成大星球等），所有游戏代码运行在强制沙箱隔离环境中，物理隔离主站与钱包存储；首次 0 Gas 签名登录赠 50 乐园币，支持 Anubis 链 DAI / AiLGNS / LGNS 充值（首充双倍），但乐园币仅限游戏道具消耗与展示 .ailgns 域名排行榜，不可提现、不可转赠。"
+            ],
+            [
+              "四、游戏类高频诈骗识别与会议双源回放核验（防假 APK）",
+              "近期社区出现多起围绕娱乐板块与视频回放的仿冒诈骗，务必牢记四条核验红线：① 凡私聊声称拥有「麻将欢乐豆/乐园币高倍兑现内部通道」「斗地主必胜外挂插件」「打折私下代充房卡」或「像素墙涂色返佣」者，100% 为诈骗；② 斗地主实战大厅若遇合约结算记录疑问，可复制交易哈希前往只读中文账本 https://ailgns.dev/#/scan 查验 DdzEscrow 链上流向；③ 会议回放核验：#/tutorial 内的「会议回放」每 10 分钟双源同步社区早/午/晚会 MP3 音频与高清历史会议视频，其中 MP3 音频支持在站内合法点击下载离线收听，而官方历史视频因上游权限限制未开放下载——任何在群聊或私信发送的「会议视频离线下载器.apk」「斗地主记牌器安装包」均极可能含盗币木马，切勿安装或导入助记词。"
+            ]
+          ],
+          "faq": [
+            [
+              "斗地主模拟豆、麻将/掼蛋欢乐豆和 /play/ 乐园币能提现或换成 LGNS/DAI 吗？",
+              "全部不能。除斗地主「Anubis 链实战大厅」由 DdzEscrow 托管合约按真实代币实时结算外，斗地主模拟桌的模拟豆、麻将与掼蛋的欢乐豆/积分、以及小游戏厅的乐园币均属于纯游戏内虚拟分值，不可提现、不可转赠、也不可兑换任何链上代币。"
+            ],
+            [
+              "欢乐不洗牌斗地主链上实战大厅收多少手续费？未满 3 人怎么退币？",
+              "实战大厅支持 DAI、AiLGNS、LGNS 结算，仅在牌局正常结束后向赢家净收益收取 2% 运营手续费。若开局前未凑齐 3 人导致锁定超时，任何人均可触发合约按 0% 手续费全额原路退回锁定本金，并在 https://ailgns.dev/#/scan 公开可查。"
+            ],
+            [
+              "麻将（#/mj）和掼蛋（#/gd）房卡多少钱？什么时候扣除？好友要买吗？",
+              "通用房卡 1 张 = 1 DAI（可用 DAI、AiLGNS 或 LGNS 支付），仅房主开房需要；受邀好友输入 6 位房号即可加入，无需房卡也无需连钱包。麻将 1 张开 8 局（2 张 16 局），掼蛋 4 局用 1 张（8 局用 2 张），仅在房主点「开始」时扣卡，开打前解散不扣；房卡一经购买不退不转。"
+            ],
+            [
+              "在 LGNS 像素墙（#/pixel）花 LGNS 涂格子能赚钱或领空投吗？",
+              "不能。像素墙是 100×100 的双链纯消耗画板（Anubis 与 Polygon 链均支持），付款 LGNS 的 80% 永久销毁、20% 用于运营维护，只消耗不返币，也没有额外分红或空投承诺。"
+            ],
+            [
+              "有人私信发「麻将欢乐豆变现渠道」或「会议视频离线下载 APK」，可信吗？",
+              "100% 是诈骗或木马程序。麻将与小游戏积分不可变现，#/tutorial 的官方会议视频也不开放外部安装包下载（仅每日会议 MP3 音频可在网页端直接保存）。一切功能仅认 https://ailgns.dev，勿点击或安装任何陌生安装包。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anubis On-Chain Dou Dizhu Escrow (DdzEscrow), Mahjong/Guandan Room Cards, 80% Pixel Wall Burn & Zero-Cashout Boundaries",
+          "summary": "Within the entertainment zone of the independent community tools hub https://ailgns.dev, real-token escrow is strictly separated from non-withdrawable game points: 3-player Dou Dizhu (ddz.ailgnsotc.cc) offers both a zero-cost practice table and an Anubis Chain (ID 6714) real-settlement hall powered by non-custodial DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, 2% fee on winner net profit), whereas Mahjong (#/mj), Guandan (#/gd), and 19 sandboxed mini-games (/play/) use strictly non-withdrawable points/coins, and the LGNS Pixel Wall (#/pixel) permanently burns 80% of paid LGNS. lgnswiki.org is an independent encyclopedia; anubispulse.com provides independent on-chain telemetry.",
+          "sections": [
+            [
+              "1. Dou Dizhu (ddz.ailgnsotc.cc): Free Practice Table vs. DdzEscrow On-Chain Hall",
+              "Accessible via https://ailgns.dev (More -> Play -> Dou Dizhu, hosted at ddz.ailgnsotc.cc), Dou Dizhu enforces two isolated modes: (1) Free Practice Table: requires no wallet connection and zero tokens, issuing free auto-refilling virtual beans strictly for learning rules with zero withdrawal value; (2) Anubis Chain Live Hall: connects an Anubis (ID 6714) wallet for DAI, AiLGNS, or LGNS tables across public matchmaking or unlisted 3-digit private friend rooms. Once 3 players seat, DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2) locks all stakes non-custodially, deducts a 2% operational fee solely from the winner's net profit upon settlement, auto-delegates turn timeouts to bots to prevent stalls, and allows permissionless 0%-fee full refunds if a room expires before filling 3 seats. Live tables carry real token gain/loss risk with no profit guarantees."
+            ],
+            [
+              "2. Mahjong (#/mj) & Guandan (#/gd) Room Cards and the Strict Zero-Cashout Rule",
+              "Blood-River Mahjong (#/mj) and Guandan (#/gd) provide solo AI practice and friend-room multiplayer without on-chain wagering: (1) Solo practice runs locally in the browser with non-monetary Happy Beans (default 10,000, free 10,000 top-up below 2,000); (2) Friend Room Cards: only the host needs a universal room card (1 card = 1 DAI, payable in DAI, AiLGNS, or LGNS in packs of 1, 5, or 10; invited friends join via a 6-digit code with zero card or wallet needed). Mahjong consumes 1 card for 8 hands (2 for 16); Guandan consumes 1 card for 4 hands (2 for 8). Cards are deducted only when the host presses Start (canceling beforehand consumes zero cards); (3) Zero-Cashout Boundary: room cards are non-refundable, non-transferable service fees, and table Happy Beans or level scores reset after the match with zero ability to withdraw or redeem tokens."
+            ],
+            [
+              "3. LGNS Pixel Wall (#/pixel) 80% Dual-Chain Burn & 19 Sandboxed Mini-Games (/play/)",
+              "Both burn-focused and casual entertainment modules enforce hard isolation: (1) LGNS Pixel Wall (#/pixel): a shared 100x100 (10,000-cell) canvas funded on either Anubis Chain (0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c) or Polygon (0x2b0ab121d60f823fffc4cef75af26055df388e2b), attaching a cell-batch SHA-256 tag. Exactly 80% of paid LGNS is permanently burned to 0x000...dEaD and 20% funds operations—pure consumption with zero yield or airdrop returns; (2) Sandboxed Mini-Game Arcade (/play/): streamlined on 2026-12-13 to 19 curated HTML5 titles running inside opaque sandbox iframes physically isolated from wallet storage. First 0-Gas sign-in grants 50 Arcade Coins, with optional DAI/AiLGNS/LGNS top-ups (2x first-time bonus) usable solely for in-game items and .ailgns leaderboard display—zero withdrawals or transfers."
+            ],
+            [
+              "4. Game Scam Defense & Dual-Sync Meeting Replay Verification",
+              "Watch out for four active social-engineering traps targeting entertainment and media users: (1) Anyone DMing claims of 'high-multiplier Happy Beans/Arcade Coin cashout channels', 'Dou Dizhu win-rate bots', 'discounted DM room cards', or 'Pixel Wall rebates' is 100% a scam; (2) Always verify any DdzEscrow transaction hash independently on the read-only explorer https://ailgns.dev/#/scan; (3) Meeting Replay rules: #/tutorial syncs daily community MP3 audio (from lgns.tech) and historical HD videos every 10 minutes—MP3 audio can be saved directly inside the web page, while official HD videos have no download option. Never install any DM-sent 'Meeting Video Downloader APK' or 'Card-Counter Mod APK'."
+            ]
+          ],
+          "faq": [
+            [
+              "Can Dou Dizhu practice beans, Mahjong/Guandan Happy Beans, or /play/ Arcade Coins be withdrawn for DAI or LGNS?",
+              "No. Only the Anubis Live Hall of Dou Dizhu settles real staked DAI/AiLGNS/LGNS via DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2). Practice beans, Mahjong/Guandan Happy Beans, and Arcade Coins are strictly non-withdrawable, non-transferable in-game points."
+            ],
+            [
+              "What fee does DdzEscrow charge, and what happens if a 3-player table never fills?",
+              "DdzEscrow deducts a 2% operational fee solely from the winner's net profit upon match completion. If fewer than 3 players lock in before the deadline, anyone can trigger a permissionless 0%-fee full refund of locked principal, verifiable on https://ailgns.dev/#/scan."
+            ],
+            [
+              "How much are Mahjong (#/mj) and Guandan (#/gd) room cards, and when are they charged?",
+              "Universal room cards cost 1 DAI each (payable in DAI, AiLGNS, or LGNS) and are required only for the host—friends join via a 6-digit room code without cards or wallets. Mahjong uses 1 card per 8 hands (2 per 16) and Guandan uses 1 card per 4 hands (2 per 8). Cards are deducted only when pressing Start and are non-refundable."
+            ],
+            [
+              "Does painting tiles on the LGNS Pixel Wall (#/pixel) generate yield or rewards?",
+              "No. The 100x100 Pixel Wall on Anubis and Polygon permanently burns 80% of paid LGNS and allocates 20% to operations. It is purely consumptive with zero yield or token payout."
+            ],
+            [
+              "Is a DM offering a 'Happy Beans cashout bridge' or 'Meeting Video Downloader APK' legitimate?",
+              "No, 100% scam or malware. Game points have zero cashout mechanism, and official meeting videos in #/tutorial cannot be downloaded via external apps (only daily MP3 audio has an in-page download button). Use only https://ailgns.dev."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anubis 온체인 도우디주 에스크로(DdzEscrow), 마작/관단 1 DAI 룸카드, 픽셀월 80% 소각 및 게임 포인트 환전 불가 경계 백과",
+          "summary": "독립 커뮤니티 도구 허브 https://ailgns.dev 의 엔터테인먼트 섹션은 실물 토큰 정산과 비환전 점수를 엄격히 분리합니다. 3인 도우디주(ddz.ailgnsotc.cc)는 무료 연습 테이블과 Anubis 체인(ID 6714) 무수탁 컨트랙트 DdzEscrow(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, 승자 순수익 2% 수수료) 실전 홀로 나뉘며, 마작(#/mj)·관단(#/gd)·19종 샌드박스 미니게임(/play/)의 포인트는 출금·전송이 불가능하고 픽셀월(#/pixel)은 결제 LGNS의 80%를 영구 소각합니다. lgnswiki.org는 독립 백과사전이며 anubispulse.com은 독립 온체인 데이터 허브입니다.",
+          "sections": [
+            [
+              "1. 도우디주(ddz.ailgnsotc.cc): 무료 연습 테이블 vs DdzEscrow 온체인 실전 홀",
+              "https://ailgns.dev (더보기 → 게임 → 도우디주, ddz.ailgnsotc.cc)는 두 가지 모드로 분리됩니다: ① 무료 연습 테이블은 지갑 연결이나 토큰 없이 자동 리필되는 가상 빈즈로 규칙을 익히는 모드이며 출금 가치가 전혀 없습니다; ② Anubis 체인(ID 6714) 실전 홀은 지갑을 연결해 DAI·AiLGNS·LGNS 중 선택하여 공개 매칭 또는 3자리 코드 비공개 친구 방에서 대국합니다. 3인이 착석하면 DdzEscrow(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2)가 원금을 에스크로 잠금하며, 종료 시 승자 순수익에서만 2% 운영 수수료를 공제하고 자동 정산합니다. 시간 초과 시 봇이 대리 진행해 멈춤을 방지하며, 3인이 모이지 않아 만료되면 누구나 수수료 0%로 전액 환불을 실행할 수 있습니다."
+            ],
+            [
+              "2. 혈류성하 마작(#/mj) · 관단(#/gd) 룸카드 규칙 및 환전 불가 철칙",
+              "마작(#/mj)과 관단(#/gd) 역시 지갑 없이 즐기는 로컬 AI 연습(마작 기본 10,000 빈즈, 2,000 미만 시 무료 10,000 재충전)과 친구 온라인 방을 제공합니다: ① 공용 룸카드는 방장만 구매(1장 = 1 DAI, DAI/AiLGNS/LGNS 결제, 1·5·10장 단위)하며 초대된 친구는 6자리 방 번호로 지갑·카드 없이 입장합니다; ② 마작은 1장당 8국(2장 16국), 관단은 4국당 1장(8국 2장)이 소모되며 '시작' 버튼을 눌러야만 차감됩니다(시작 전 해산 시 미차감); ③ 룸카드는 일회성 개설 수수료로 환불·양도·현금화가 불가하며, 게임 내 해피빈즈와 등급 점수는 대국 종료 시 초기화되어 어떠한 토큰으로도 출금·교환할 수 없습니다."
+            ],
+            [
+              "3. LGNS 픽셀월(#/pixel) 듀얼 체인 80% 소각 및 19종 샌드박스 미니게임(/play/)",
+              "① LGNS 픽셀월(#/pixel)은 100×100(10,000칸) 공용 캔버스로 Anubis 체인(0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c)과 Polygon 체인(0x2b0ab121d60f823fffc4cef75af26055df388e2b) 모두 지원하며, 결제된 LGNS의 80%는 0x000...dEaD로 영구 소각되고 20%는 운영에 쓰이는 순수 소비형 보드입니다(배당·수익 없음); ② 미니게임 아케이드(/play/)는 2026-12-13 중복 리스킨을 중단하고 엄선된 19종 HTML5 게임을 지갑 스토리지와 물리적으로 분리된 불투명 샌드박스에서 실행합니다. 최초 0 Gas 서명 시 50 아케이드 코인이 지급되며 DAI/AiLGNS/LGNS 충전(첫 충전 2배)은 게임 아이템 및 .ailgns 리더보드 표시 전용으로 출금·전송이 불가능합니다."
+            ],
+            [
+              "4. 게임 사칭 사기 방어 및 회의 듀얼 동기화 재생 검증(가짜 APK 차단)",
+              "엔터테인먼트 및 미디어 기능을 악용한 4대 피싱 수법을 주의하세요: ① DM으로 '마작 해피빈즈/아케이드 코인 고배율 출금 채널', '도우디주 승률 조작 프로그램', '할인 룸카드 대리 충전', '픽셀월 리베이트'를 제안하면 100% 사기입니다; ② DdzEscrow 정산 내역은 읽기 전용 탐색기 https://ailgns.dev/#/scan 에서 해시로 직접 검증하세요; ③ #/tutorial 의 회의 재생은 10분마다 커뮤니티 일일 MP3 오디오(lgns.tech)와 HD 회의 영상을 동기화하며, 웹에서 오디오 다운로드만 합법 지원하고 공식 영상은 외부 다운로드를 지원하지 않습니다. 낯선 사람이 보내는 '회의 영상 다운로더 APK'나 '게임 핵 APK'는 절대 설치하지 마세요."
+            ]
+          ],
+          "faq": [
+            [
+              "도우디주 연습 빈즈, 마작/관단 해피빈즈, /play/ 아케이드 코인을 DAI나 LGNS로 출금할 수 있나요?",
+              "불가능합니다. DdzEscrow(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2)로 정산되는 도우디주 온체인 실전 홀 외에 연습 빈즈·마작/관단 해피빈즈·아케이드 코인은 모두 출금과 양도가 불가한 게임 내 점수입니다."
+            ],
+            [
+              "DdzEscrow 수수료는 얼마이며 3인이 모이지 않으면 어떻게 환불되나요?",
+              "대국 종료 시 승자의 순수익에서만 2% 운영 수수료가 공제됩니다. 3인이 채워지지 않아 잠금 시간이 만료되면 누구나 수수료 0%로 예치 원금 전액 환불을 호출할 수 있으며 https://ailgns.dev/#/scan 에서 검증됩니다."
+            ],
+            [
+              "마작(#/mj)과 관단(#/gd) 룸카드 가격과 차감 시점은 어떻게 되나요?",
+              "공용 룸카드는 1장 = 1 DAI(DAI·AiLGNS·LGNS 결제)이며 방장만 필요합니다. 친구는 6자리 코드로 카드·지갑 없이 참여하며, 마작 8국 1장(16국 2장)·관단 4국 1장(8국 2장)이 '시작' 클릭 시 차감되고 환불되지 않습니다."
+            ],
+            [
+              "LGNS 픽셀월(#/pixel)에 LGNS를 쓰면 수익이나 에어드랍을 받나요?",
+              "아니요. 픽셀월은 결제된 LGNS의 80%를 영구 소각하고 20%를 운영에 사용하는 순수 소비형 캔버스로 어떠한 수익이나 배당도 발생하지 않습니다."
+            ],
+            [
+              "DM으로 '해피빈즈 현금화'나 '회의 영상 다운로드 APK' 링크를 받았는데 믿어도 되나요?",
+              "100% 사기 또는 악성 APK입니다. 게임 포인트는 현금화가 불가능하며 공식 회의 영상도 외부 다운로더를 제공하지 않으니 반드시 https://ailgns.dev 만 이용하세요."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "अनुबिस ऑन-चेन दोउ डिज़ू एस्क्रो (DdzEscrow), महजोंग/गुआनदान 1 DAI रूम कार्ड, पिक्सेल वॉल 80% बर्न व शून्य-निकासी सीमा",
+          "summary": "स्वतंत्र समुदाय टूल हब https://ailgns.dev के मनोरंजन अनुभाग में वास्तविक टोकन एस्क्रो और गैर-निकासी योग्य गेम पॉइंट्स पूरी तरह अलग हैं: 3-खिलाड़ी दोउ डिज़ू (ddz.ailgnsotc.cc) में मुफ्त अभ्यास टेबल और अनबिस चेन (ID 6714) पर नॉन-कस्टोडियल DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, विजेता के शुद्ध लाभ पर 2% शुल्क) लाइव हॉल दोनों शामिल हैं, जबकि महजोंग (#/mj), गुआनदान (#/gd) और 19 सैंडबॉक्स मिनी-गेम (/play/) के पॉइंट्स निकासी योग्य नहीं हैं और पिक्सेल वॉल (#/pixel) भुगतान किए गए LGNS का 80% स्थायी रूप से बर्न करता है। lgnswiki.org स्वतंत्र विश्वकोश है और anubispulse.com स्वतंत्र ऑन-चेन डेटा केंद्र है।",
+          "sections": [
+            [
+              "1. दोउ डिज़ू (ddz.ailgnsotc.cc): मुफ्त अभ्यास बनाम DdzEscrow ऑन-चेन लाइव हॉल",
+              "https://ailgns.dev (मेनू -> गेम -> दोउ डिज़ू, ddz.ailgnsotc.cc) में दो अलग मोड हैं: (1) मुफ्त अभ्यास टेबल: इसमें वॉलेट या असली टोकन नहीं लगते और स्वतः रिफ़िल होने वाले वर्चुअल बीन्स केवल नियम सीखने के लिए होते हैं (शून्य निकासी मूल्य); (2) अनबिस चेन (ID 6714) लाइव हॉल: इसमें DAI, AiLGNS या LGNS से सार्वजनिक मैचमेकिंग या 3-अंकीय कोड वाले निजी फ्रेंड रूम में खेला जाता है। 3 खिलाड़ी बैठने पर DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2) दांव लॉक करता है, जीत पर केवल विजेता के शुद्ध लाभ से 2% संचालन शुल्क काटता है, समय समाप्त होने पर बॉट ऑटो-प्ले से गेम अटकने से रोकता है, और 3 खिलाड़ी न जुड़ने पर 0% शुल्क के साथ पूर्ण रिफंड की अनुमति देता है।"
+            ],
+            [
+              "2. महजोंग (#/mj) व गुआनदान (#/gd) रूम कार्ड नियम और शून्य-निकासी सीमा",
+              "महजोंग (#/mj) और गुआनदान (#/gd) में ऑफ़लाइन AI अभ्यास (बिना वॉलेट ब्राउज़र बीन्स, 2,000 से कम होने पर 10,000 मुफ्त रीफिल) और ऑनलाइन फ्रेंड रूम हैं: (1) केवल रूम होस्ट को यूनिवर्सल रूम कार्ड चाहिए (1 कार्ड = 1 DAI, जिसे DAI, AiLGNS या LGNS से 1/5/10 के पैक में खरीदा जा सकता है); आमंत्रित मित्र 6-अंकीय कोड से बिना कार्ड और बिना वॉलेट के जुड़ सकते हैं; (2) महजोंग में 8 राउंड के लिए 1 कार्ड (16 के लिए 2) और गुआनदान में 4 राउंड के लिए 1 कार्ड (8 के लिए 2) लगता है, और कार्ड केवल 'Start' दबाने पर कटता है; (3) रूम कार्ड नॉन-रिफंडेबल व नॉन-ट्रांसफरेबल सेवा शुल्क है, और टेबल के हैप्पी बीन्स व स्कोर मैच खत्म होते ही शून्य हो जाते हैं—इन्हें कभी टोकन या नकद में नहीं बदला जा सकता।"
+            ],
+            [
+              "3. LGNS पिक्सेल वॉल (#/pixel) 80% डुअल-चेन बर्न और 19 सैंडबॉक्स मिनी-गेम (/play/)",
+              "(1) LGNS पिक्सेल वॉल (#/pixel) एक 100x100 (10,000 टाइल) साझा कैनवास है जो अनबिस चेन (0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c) और पॉलीगॉन (0x2b0ab121d60f823fffc4cef75af26055df388e2b) दोनों पर काम करता है; भुगतान किए गए LGNS का 80% 0x000...dEaD में स्थायी रूप से बर्न होता है और 20% संचालन में जाता है—इससे कोई लाभांश या एयरड्रॉप नहीं मिलता; (2) मिनी-गेम आर्केड (/play/) 2026-12-13 से 19 चयनित HTML5 गेम्स तक सुव्यवस्थित किया गया है जो वॉलेट स्टोरेज से अलग सैंडबॉक्स में चलते हैं। पहली 0-गैस साइन-इन पर 50 आर्केड कॉइन मिलते हैं और DAI/AiLGNS/LGNS टॉप-अप (पहली बार 2x) केवल इन-गेम आइटम व .ailgns लीडरबोर्ड के लिए हैं, निकासी योग्य नहीं।"
+            ],
+            [
+              "4. गेम घोटाला बचाव व मीटिंग डुअल-सिंक रीप्ले सत्यापन (नकली APK से सावधान)",
+              "मनोरंजन व वीडियो रीप्ले से जुड़े चार प्रमुख घोटालों से बचें: (1) DM पर 'हैप्पी बीन्स/आर्केड कॉइन कैशआउट चैनल', 'दोउ डिज़ू विन-रेट बॉट', 'सस्ते रूम कार्ड रीसेल' या 'पिक्सेल वॉल रिटर्न' का दावा करने वाले 100% ठग हैं; (2) DdzEscrow की किसी भी लेनदेन हैश को केवल रीड-ओनली एक्सप्लोरर https://ailgns.dev/#/scan पर जांचें; (3) #/tutorial में मीटिंग रीप्ले हर 10 मिनट में दैनिक MP3 ऑडियो (lgns.tech) व HD वीडियो सिंक करता है—पेज के भीतर केवल MP3 ऑडियो डाउनलोड उपलब्ध है, आधिकारिक HD वीडियो का कोई डाउनलोडर ऐप नहीं है। किसी भी अजनबी द्वारा भेजा गया 'मीटिंग डाउनलोडर APK' या 'गेम मॉड APK' कभी इंस्टॉल न करें।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या दोउ डिज़ू प्रैक्टिस बीन्स, महजोंग/गुआनदान हैप्पी बीन्स या /play/ आर्केड कॉइन निकाले जा सकते हैं?",
+              "नहीं। केवल दोउ डिज़ू का अनबिस लाइव हॉल DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2) द्वारा वास्तविक DAI/AiLGNS/LGNS का निपटान करता है; अन्य सभी प्रैक्टिस बीन्स, हैप्पी बीन्स और आर्केड कॉइन गैर-निकासी योग्य इन-गेम स्कोर हैं।"
+            ],
+            [
+              "DdzEscrow कितना शुल्क लेता है और 3 खिलाड़ी न मिलने पर रिफंड कैसे होता है?",
+              "मैच पूरा होने पर केवल विजेता के शुद्ध लाभ से 2% संचालन शुल्क कटता है। यदि समय सीमा तक 3 खिलाड़ी नहीं जुड़ते तो कोई भी व्यक्ति 0% शुल्क पर पूर्ण मूलधन रिफंड ट्रिगर कर सकता है, जो https://ailgns.dev/#/scan पर दिखता है।"
+            ],
+            [
+              "महजोंग (#/mj) व गुआनदान (#/gd) रूम कार्ड की कीमत क्या है और यह कब कटता है?",
+              "1 रूम कार्ड = 1 DAI (DAI, AiLGNS या LGNS से भुगतान) और इसे केवल होस्ट को खरीदना होता है; मित्र 6-अंकीय कोड से बिना कार्ड व वॉलेट के जुड़ते हैं। महजोंग में 8 राउंड के 1 कार्ड व गुआनदान में 4 राउंड के 1 कार्ड केवल 'Start' दबाने पर कटता है और रिफंड नहीं होता।"
+            ],
+            [
+              "क्या LGNS पिक्सेल वॉल (#/pixel) पर रंग भरने से कोई कमाई या एयरड्रॉप मिलता है?",
+              "नहीं। पिक्सेल वॉल पर दिए गए LGNS का 80% स्थायी रूप से बर्न और 20% संचालन में जाता है; यह केवल उपभोग हेतु है और कोई रिटर्न नहीं देता।"
+            ],
+            [
+              "DM पर मिला 'हैप्पी बीन्स कैशआउट' या 'मीटिंग वीडियो डाउनलोडर APK' लिंक क्या असली है?",
+              "100% धोखाधड़ी या मैलवेयर है। गेम स्कोर कभी कैशआउट नहीं होते और आधिकारिक मीटिंग वीडियो के लिए कोई बाहरी डाउनलोडर APK नहीं है। केवल https://ailgns.dev का ही उपयोग करें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
       "section": "trading",
       "updated": "2026-12-16",
@@ -48,7 +267,7 @@
           "sections": [
             [
               "一、OTC 官方做市机器人队列（AilgnsSplitSellQueue / GlgnsInstantMM）边界",
-              "截至 2026-12-15 16:30 UTC Epoch 12（公开统计已通过 OTC 机制累计成交 8,473 笔、节省滑点与税损超 176.5 万 DAI），https://ailgns.dev 仅在 AiLGNS 买盘与 gLGNS 双向部署了非托管做市合约，LGNS 市场不设官方做市机器人（仅纯点对点托管挂单）：① AiLGNS 3 台并排官方做市机器人（100 + 200 + 300 = 600 AiLGNS 自动续期承接额度），共用链上非托管队列合约 AilgnsSplitSellQueue（0xf0bbdc646977dbfef6d693227b7893283eba820d），起卖 0.02062 AiLGNS，支持自定义跌价保护（默认 -3%），每笔分批成交扣除 1% 手续费后 99% DAI 秒到卖家钱包，未成交余额随时一键撤回；② gLGNS 市场上线无管理员即时合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b），买盘与卖盘各有 1 + 2 + 3 = 6 gLGNS（双向合计 12 gLGNS，约 100 万 DAI 深度），最低 1 DAI 起单笔原子秒结（固定 1% DAI 手续费，另含 gLGNS 合约自带 2% 卖出税）。需客观注意：做市报价随 DEX 实时行情波动，并非官方托底或固定保价承诺。"
+              "截至 2026-12-16 04:30 UTC Epoch 12（公开统计已通过 OTC 机制累计成交 8,529 笔、成交额约 643.9 万 DAI、节省滑点与税损超 177.3 万 DAI），https://ailgns.dev 仅在 AiLGNS 买盘与 gLGNS 双向部署了非托管做市合约，LGNS 市场不设官方做市机器人（仅纯点对点托管挂单）：① AiLGNS 3 台并排官方做市机器人（100 + 200 + 300 = 600 AiLGNS 自动续期承接额度），共用链上非托管队列合约 AilgnsSplitSellQueue（0xf0bbdc646977dbfef6d693227b7893283eba820d），起卖 0.02062 AiLGNS，支持自定义跌价保护（默认 -3%），每笔分批成交扣除 1% 手续费后 99% DAI 秒到卖家钱包，未成交余额随时一键撤回；② gLGNS 市场上线无管理员即时合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b），买盘与卖盘各有 1 + 2 + 3 = 6 gLGNS（双向合计 12 gLGNS，约 100 万 DAI 深度），最低 1 DAI 起单笔原子秒结（固定 1% DAI 手续费，另含 gLGNS 合约自带 2% 卖出税）。需客观注意：做市报价随 DEX 实时行情波动，并非官方托底或固定保价承诺。"
             ],
             [
               "二、账本里的「第三方程序」与「第三方合约」是什么？安全吗？",
@@ -92,7 +311,7 @@
           "sections": [
             [
               "1. Official Non-Custodial Market-Making Queues (AilgnsSplitSellQueue & GlgnsInstantMM)",
-              "As of the 2026-12-15 16:30 UTC Epoch 12 snapshot (with cumulative OTC execution reaching 8,473 trades and 1,765,691.81 DAI saved), https://ailgns.dev operates non-custodial market-making contracts only on the AiLGNS buy side and gLGNS two-way market—there are NO official MM bots in the LGNS OTC market: (1) AiLGNS 3-Bot Parallel Buy Queue (100 + 200 + 300 = 600 AiLGNS auto-replenishing capacity) shares AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d), supporting sales from 0.02062 AiLGNS with a customizable drop-guard (default -3%), batched instant settlement (1% OTC fee, 99% DAI direct to seller wallet), and 1-click cancellation of unfilled tokens; (2) gLGNS two-way depth uses admin-less GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) with 6 gLGNS buy + 6 gLGNS sell (~1M DAI two-way instant depth), settling atomically in ~2s from 1 DAI (1% DAI OTC fee plus the native 2% gLGNS sell tax). Note objectively that MM quotes track live DEX conditions and do not guarantee fixed price floors or buybacks."
+              "As of the 2026-12-16 04:30 UTC Epoch 12 snapshot (with cumulative OTC execution reaching 8,529 trades, 6,439,099.0 DAI volume, and 1,773,475.31 DAI saved), https://ailgns.dev operates non-custodial market-making contracts only on the AiLGNS buy side and gLGNS two-way market—there are NO official MM bots in the LGNS OTC market: (1) AiLGNS 3-Bot Parallel Buy Queue (100 + 200 + 300 = 600 AiLGNS auto-replenishing capacity) shares AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d), supporting sales from 0.02062 AiLGNS with a customizable drop-guard (default -3%), batched instant settlement (1% OTC fee, 99% DAI direct to seller wallet), and 1-click cancellation of unfilled tokens; (2) gLGNS two-way depth uses admin-less GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) with 6 gLGNS buy + 6 gLGNS sell (~1M DAI two-way instant depth), settling atomically in ~2s from 1 DAI (1% DAI OTC fee plus the native 2% gLGNS sell tax). Note objectively that MM quotes track live DEX conditions and do not guarantee fixed price floors or buybacks."
             ],
             [
               "2. What Do 'Third-Party Program' and 'Third-Party Contract' Mean in #/scan?",
@@ -136,7 +355,7 @@
           "sections": [
             [
               "1. 공식 비수탁 마켓메이킹 큐(AilgnsSplitSellQueue / GlgnsInstantMM) 범위",
-              "2026-12-15 16:30 UTC Epoch 12 기준(누적 OTC 체결 8,473건, 슬리피지·매도세 절감액 1,765,691.81 DAI), https://ailgns.dev 는 AiLGNS 매수 측과 gLGNS 양방향 시장에만 비수탁 마켓메이킹 컨트랙트를 운영하며 LGNS OTC 시장에는 공식 봇이 없습니다: ① AiLGNS 3대 병렬 매수 봇(100 + 200 + 300 = 600 AiLGNS 자동 갱신 한도)은 비수탁 큐 컨트랙트 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d)를 공유하며 최소 0.02062 AiLGNS부터 -3% 기본 하락 보호 설정, 분할 즉시 정산(1% 수수료, 99% DAI 즉시 입금) 및 미체결분 원클릭 취소를 지원합니다; ② gLGNS 양방향 심도는 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b)를 통해 매수 6 + 매도 6 gLGNS(약 100만 DAI 유동성)를 1 DAI부터 약 2초 만에 원자 정산합니다(1% DAI 수수료 + gLGNS 자체 2% 매도세). 모든 호가는 실시간 DEX 시세에 연동되며 고정 가격 보장이 아닙니다."
+              "2026-12-16 04:30 UTC Epoch 12 기준(누적 OTC 체결 8,529건, 거래액 6,439,099.0 DAI, 절감액 1,773,475.31 DAI), https://ailgns.dev 는 AiLGNS 매수 측과 gLGNS 양방향 시장에만 비수탁 마켓메이킹 컨트랙트를 운영하며 LGNS OTC 시장에는 공식 봇이 없습니다: ① AiLGNS 3대 병렬 매수 봇(100 + 200 + 300 = 600 AiLGNS 자동 갱신 한도)은 비수탁 큐 컨트랙트 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d)를 공유하며 최소 0.02062 AiLGNS부터 -3% 기본 하락 보호 설정, 분할 즉시 정산(1% 수수료, 99% DAI 즉시 입금) 및 미체결분 원클릭 취소를 지원합니다; ② gLGNS 양방향 심도는 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b)를 통해 매수 6 + 매도 6 gLGNS(약 100만 DAI 유동성)를 1 DAI부터 약 2초 만에 원자 정산합니다(1% DAI 수수료 + gLGNS 자체 2% 매도세). 모든 호가는 실시간 DEX 시세에 연동되며 고정 가격 보장이 아닙니다."
             ],
             [
               "2. 장부(#/scan)의 '제3자 프로그램'과 '제3자 컨트랙트'는 무엇인가요?",
@@ -180,7 +399,7 @@
           "sections": [
             [
               "1. आधिकारिक नॉन-कस्टोडियल मार्केट-मेकिंग क्यू (AilgnsSplitSellQueue व GlgnsInstantMM)",
-              "2026-12-15 16:30 UTC Epoch 12 स्नैपशॉट तक (8,473 OTC ट्रेड व 1,765,691.81 DAI शुल्क बचत), https://ailgns.dev केवल AiLGNS खरीद पक्ष और gLGNS दो-तरफ़ा बाजार में नॉन-कस्टोडियल MM अनुबंध चलाता है—LGNS OTC बाजार में कोई आधिकारिक MM बॉट नहीं है: (1) AiLGNS 3-बॉट समानांतर खरीद क्यू (100 + 200 + 300 = 600 AiLGNS स्वतः-नवीकरणीय सीमा) AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d) साझा करती है, न्यूनतम 0.02062 AiLGNS से बिक्री, कस्टम ड्रॉप-गार्ड (डिफ़ॉल्ट -3%), 1% शुल्क के बाद 99% DAI तुरंत वॉलेट में और शेष राशि की 1-क्लिक रद्दीकरण सुविधा देती है; (2) gLGNS बाजार में एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) 6+6 gLGNS (~10 लाख DAI गहराई) पर 1 DAI से ~2 सेकंड में एटॉमिक सेटलमेंट देता है (1% DAI शुल्क + 2% मूल gLGNS बिक्री कर)। कीमतें लाइव DEX बाजार के अनुसार बदलती हैं और कोई निश्चित मूल्य गारंटी नहीं है।"
+              "2026-12-16 04:30 UTC Epoch 12 स्नैपशॉट तक (संचयी OTC निष्पादन 8,529 ट्रेड, 6,439,099.0 DAI वॉल्यूम और 1,773,475.31 DAI बचत), https://ailgns.dev केवल AiLGNS खरीद पक्ष और gLGNS दो-तरफ़ा बाजार में नॉन-कस्टोडियल MM अनुबंध चलाता है—LGNS OTC बाजार में कोई आधिकारिक MM बॉट नहीं है: (1) AiLGNS 3-बॉट समानांतर खरीद क्यू (100 + 200 + 300 = 600 AiLGNS स्वतः-नवीकरणीय सीमा) AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d) साझा करती है, न्यूनतम 0.02062 AiLGNS से बिक्री, कस्टम ड्रॉप-गार्ड (डिफ़ॉल्ट -3%), 1% शुल्क के बाद 99% DAI तुरंत वॉलेट में और शेष राशि की 1-क्लिक रद्दीकरण सुविधा देती है; (2) gLGNS बाजार में एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) 6+6 gLGNS (~10 लाख DAI गहराई) पर 1 DAI से ~2 सेकंड में एटॉमिक सेटलमेंट देता है (1% DAI शुल्क + 2% मूल gLGNS बिक्री कर)। कीमतें लाइव DEX बाजार के अनुसार बदलती हैं और कोई निश्चित मूल्य गारंटी नहीं है।"
             ],
             [
               "2. #/scan लेज़र में 'थर्ड-पार्टी प्रोग्राम' और 'थर्ड-पार्टी कॉन्ट्रैक्ट' क्या हैं?",

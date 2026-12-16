@@ -502,6 +502,20 @@
           "name": "Stolen Genesis Domain Blacklist (被盗创世域名黑名单)",
           "description": "Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from Genesis check-in dividends, Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.",
           "url": "https://lgnswiki.org/en/glossary/#stolen-genesis-domain-blacklist"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ddz-escrow-contract",
+          "name": "DdzEscrow (斗地主链上托管合约)",
+          "description": "Non-custodial 3-player Dou Dizhu settlement contract on Anubis Chain (ID 6714) at 0x531cb6e05654082757a7a32a7822ff2c6f9f57b2: escrows DAI, AiLGNS, or LGNS stakes for live tables, takes a 2% operational fee solely on the winner's net profit, and allows permissionless 0%-fee full refunds when rooms expire unfilled; fully isolated from the zero-token practice table.",
+          "url": "https://lgnswiki.org/en/glossary/#ddz-escrow-contract"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "pixel-wall-and-room-card-boundary",
+          "name": "Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)",
+          "description": "Pure-consumption and zero-cashout rules across ailgns.dev games: the LGNS Pixel Wall (#/pixel; Anubis 0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c, Polygon 0x2b0ab121d60f823fffc4cef75af26055df388e2b) burns 80% of paid LGNS and allocates 20% to ops; Mahjong/Guandan room cards cost 1 DAI each (deducted on Start, non-refundable), and Happy Beans or /play/ Arcade Coins cannot be withdrawn.",
+          "url": "https://lgnswiki.org/en/glossary/#pixel-wall-and-room-card-boundary"
         }
       ]
     }

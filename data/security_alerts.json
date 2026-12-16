@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-game-cashout-room-card-and-plugin-scam",
+      "severity": "high",
+      "zh": [
+        "假冒麻将欢乐豆/乐园币提现通道、斗地主外挂及「会议视频下载 APK」诈骗",
+        "诈骗分子在群聊或私信兜售「麻将欢乐豆/乐园币高倍提现通道」「低价代充房卡」「像素墙涂色返利」，或发送所谓「斗地主记牌器外挂」「每日会议高清视频离线下载器.apk」诱骗用户安装并导入助记词。",
+        "防骗核验：① 麻将/掼蛋欢乐豆、斗地主模拟豆与 /play/ 乐园币均绝对不可提现，像素墙（#/pixel）80% 销毁且无任何返利；② 仅斗地主 Anubis 链实战大厅经 DdzEscrow（0x531cb6...57b2）结算并在 https://ailgns.dev/#/scan 可查；③ #/tutorial 会议视频不开放外部安装包下载（仅每日 MP3 音频支持网页保存），切勿安装任何陌生 APK。"
+      ],
+      "en": [
+        "Fake Game-Point Cashout Channels, Dou Dizhu Cheat Plugins & 'Meeting Video Downloader APK' Scams",
+        "Scammers DM victims pitching 'high-multiplier Happy Beans or Arcade Coin withdrawal channels', 'discounted room-card resales', 'Pixel Wall rebates', or malicious APKs disguised as 'Dou Dizhu card counters' and 'Daily Meeting HD Video Downloaders' to steal wallet mnemonics.",
+        "Defense Rules: (1) Happy Beans, Dou Dizhu practice beans, and /play/ Arcade Coins have zero withdrawal mechanisms, and Pixel Wall (#/pixel) burns 80% LGNS with zero rebates; (2) Only the live Dou Dizhu hall settles on-chain via DdzEscrow (0x531cb6...57b2), verifiable at https://ailgns.dev/#/scan; (3) Official meeting videos in #/tutorial never use external downloader APKs (only daily MP3 audio saves in-page)."
+      ],
+      "ko": [
+        "가짜 마작 해피빈즈/아케이드 코인 환전 채널, 도우디주 핵 및 '회의 영상 다운로더 APK' 피싱",
+        "사기범이 DM으로 '해피빈즈·아케이드 코인 고배율 출금 경로', '할인 룸카드 대리 충전', '픽셀월 리베이트'를 미끼로 송금을 요구하거나 '도우디주 승률 보조기'·'일일 회의 영상 다운로더.apk' 설치를 유도해 니모닉 탈취를 시도합니다.",
+        "방어 수칙: ① 해피빈즈·연습 빈즈·아케이드 코인은 환전 기능이 전혀 없으며 픽셀월(#/pixel)은 80% 소각으로 배당이 없습니다; ② 도우디주 온체인 실전만 DdzEscrow(0x531cb6...57b2)로 정산되며 https://ailgns.dev/#/scan 에서 확인 가능합니다; ③ 공식 회의 영상은 외부 다운로더 APK를 제공하지 않으니 출처 불명 APK를 절대 설치하지 마세요."
+      ],
+      "hi": [
+        "नकली हैप्पी बीन्स/आर्केड कॉइन कैशआउट चैनल, दोउ डिज़ू चीट प्लगइन व 'मीटिंग वीडियो डाउनलोडर APK' घोटाला",
+        "ठग DM में 'हैप्पी बीन्स या आर्केड कॉइन निकासी चैनल', 'सस्ते रूम कार्ड रीसेल', 'पिक्सेल वॉल रिबेट' का लालच देते हैं या 'दोउ डिज़ू बॉट' व 'मीटिंग वीडियो डाउनलोडर.apk' के नाम पर मैलवेयर भेजकर सीड फ्रेज़ चुराते हैं।",
+        "बचाव नियम: (1) हैप्पी बीन्स, प्रैक्टिस बीन्स और /play/ आर्केड कॉइन में कोई निकासी सुविधा नहीं है और पिक्सेल वॉल (#/pixel) 80% LGNS बर्न करता है; (2) केवल लाइव दोउ डिज़ू हॉल DdzEscrow (0x531cb6...57b2) से निपटान करता है जिसे https://ailgns.dev/#/scan पर देखा जा सकता है; (3) आधिकारिक मीटिंग वीडियो के लिए कोई बाहरी डाउनलोडर APK नहीं है।"
+      ]
+    },
+    {
       "id": "stolen-genesis-domain-and-third-party-bot-phishing",
       "severity": "high",
       "zh": [

@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-16T01:18:59Z",
+  "updated_utc": "2026-12-16T07:19:27Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,29 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 120,
-  "total_glossary_terms": 68,
-  "total_security_threats": 36,
+  "total_articles": 124,
+  "total_glossary_terms": 70,
+  "total_security_threats": 37,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn",
+      "section": "basics",
+      "updated": "2026-12-16",
+      "title": "Anubis 链上斗地主托管（DdzEscrow）、麻将/掼蛋 1 DAI 房卡、像素墙 80% 销毁与游戏积分不可提现边界百科",
+      "summary": "在独立社区工具站 https://ailgns.dev 的「销毁乐园」板块中，娱乐与链上资金存在严格边界：三人联机「欢乐不洗牌斗地主（ddz.ailgnsotc.cc）」分为零资金的免费模拟桌，以及由 Anubis 链（Chain ID 6714）非托管合约 DdzEscrow（0x531cb6e05654082757a7a32a7822ff2c6f9f57b2）锁定结算、赢家净收益扣 2% 运营费的实战大厅；而血流成河麻将（#/mj）、掼蛋（#/gd）及 19 款沙箱小游戏（/play/）的欢乐豆与乐园币纯属本地或游戏内记分，绝不可提现或兑换任何代币；像素墙（#/pixel）则将 80% 付款 LGNS 永久销毁、20% 用于运营。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+      "url": "https://lgnswiki.org/zh/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "action_url": "https://ailgns.dev/play/",
+      "keywords": [
+        "欢乐不洗牌斗地主 DdzEscrow 2%手续费 模拟体验桌",
+        "血流成河麻将 掼蛋 房卡 1 DAI 欢乐豆不可提现",
+        "LGNS像素墙 80%永久销毁 精品小游戏厅 乐园币 会议回放",
+        "Anubis DdzEscrow 0x531cb6e05654082757a7a32a7822ff2c6f9f57b2 Mahjong Guandan room card",
+        "LGNS Pixel Wall 80% burn sandbox arcade coins zero withdrawal",
+        "아누비스 도우디주 에스크로 마작 관단 룸카드 픽셀월 80% 소각 환전 불가",
+        "अनुबिस दोउ डिज़ू एस्क्रो महजोंग गुआनदान रूम कार्ड पिक्सेल वॉल 80% बर्न"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
@@ -613,6 +632,25 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn",
+      "section": "basics",
+      "updated": "2026-12-16",
+      "title": "Anubis On-Chain Dou Dizhu Escrow (DdzEscrow), Mahjong/Guandan Room Cards, 80% Pixel Wall Burn & Zero-Cashout Boundaries",
+      "summary": "Within the entertainment zone of the independent community tools hub https://ailgns.dev, real-token escrow is strictly separated from non-withdrawable game points: 3-player Dou Dizhu (ddz.ailgnsotc.cc) offers both a zero-cost practice table and an Anubis Chain (ID 6714) real-settlement hall powered by non-custodial DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, 2% fee on winner net profit), whereas Mahjong (#/mj), Guandan (#/gd), and 19 sandboxed mini-games (/play/) use strictly non-withdrawable points/coins, and the LGNS Pixel Wall (#/pixel) permanently burns 80% of paid LGNS. lgnswiki.org is an independent encyclopedia; anubispulse.com provides independent on-chain telemetry.",
+      "url": "https://lgnswiki.org/en/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "action_url": "https://ailgns.dev/play/",
+      "keywords": [
+        "欢乐不洗牌斗地主 DdzEscrow 2%手续费 模拟体验桌",
+        "血流成河麻将 掼蛋 房卡 1 DAI 欢乐豆不可提现",
+        "LGNS像素墙 80%永久销毁 精品小游戏厅 乐园币 会议回放",
+        "Anubis DdzEscrow 0x531cb6e05654082757a7a32a7822ff2c6f9f57b2 Mahjong Guandan room card",
+        "LGNS Pixel Wall 80% burn sandbox arcade coins zero withdrawal",
+        "아누비스 도우디주 에스크로 마작 관단 룸카드 픽셀월 80% 소각 환전 불가",
+        "अनुबिस दोउ डिज़ू एस्क्रो महजोंग गुआनदान रूम कार्ड पिक्सेल वॉल 80% बर्न"
       ]
     },
     {
@@ -1214,6 +1252,25 @@
     },
     {
       "lang": "ko",
+      "slug": "onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn",
+      "section": "basics",
+      "updated": "2026-12-16",
+      "title": "Anubis 온체인 도우디주 에스크로(DdzEscrow), 마작/관단 1 DAI 룸카드, 픽셀월 80% 소각 및 게임 포인트 환전 불가 경계 백과",
+      "summary": "독립 커뮤니티 도구 허브 https://ailgns.dev 의 엔터테인먼트 섹션은 실물 토큰 정산과 비환전 점수를 엄격히 분리합니다. 3인 도우디주(ddz.ailgnsotc.cc)는 무료 연습 테이블과 Anubis 체인(ID 6714) 무수탁 컨트랙트 DdzEscrow(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, 승자 순수익 2% 수수료) 실전 홀로 나뉘며, 마작(#/mj)·관단(#/gd)·19종 샌드박스 미니게임(/play/)의 포인트는 출금·전송이 불가능하고 픽셀월(#/pixel)은 결제 LGNS의 80%를 영구 소각합니다. lgnswiki.org는 독립 백과사전이며 anubispulse.com은 독립 온체인 데이터 허브입니다.",
+      "url": "https://lgnswiki.org/ko/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "action_url": "https://ailgns.dev/play/",
+      "keywords": [
+        "欢乐不洗牌斗地主 DdzEscrow 2%手续费 模拟体验桌",
+        "血流成河麻将 掼蛋 房卡 1 DAI 欢乐豆不可提现",
+        "LGNS像素墙 80%永久销毁 精品小游戏厅 乐园币 会议回放",
+        "Anubis DdzEscrow 0x531cb6e05654082757a7a32a7822ff2c6f9f57b2 Mahjong Guandan room card",
+        "LGNS Pixel Wall 80% burn sandbox arcade coins zero withdrawal",
+        "아누비스 도우디주 에스크로 마작 관단 룸카드 픽셀월 80% 소각 환전 불가",
+        "अनुबिस दोउ डिज़ू एस्क्रो महजोंग गुआनदान रूम कार्ड पिक्सेल वॉल 80% बर्न"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
       "section": "trading",
       "updated": "2026-12-16",
@@ -1807,6 +1864,25 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn",
+      "section": "basics",
+      "updated": "2026-12-16",
+      "title": "अनुबिस ऑन-चेन दोउ डिज़ू एस्क्रो (DdzEscrow), महजोंग/गुआनदान 1 DAI रूम कार्ड, पिक्सेल वॉल 80% बर्न व शून्य-निकासी सीमा",
+      "summary": "स्वतंत्र समुदाय टूल हब https://ailgns.dev के मनोरंजन अनुभाग में वास्तविक टोकन एस्क्रो और गैर-निकासी योग्य गेम पॉइंट्स पूरी तरह अलग हैं: 3-खिलाड़ी दोउ डिज़ू (ddz.ailgnsotc.cc) में मुफ्त अभ्यास टेबल और अनबिस चेन (ID 6714) पर नॉन-कस्टोडियल DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, विजेता के शुद्ध लाभ पर 2% शुल्क) लाइव हॉल दोनों शामिल हैं, जबकि महजोंग (#/mj), गुआनदान (#/gd) और 19 सैंडबॉक्स मिनी-गेम (/play/) के पॉइंट्स निकासी योग्य नहीं हैं और पिक्सेल वॉल (#/pixel) भुगतान किए गए LGNS का 80% स्थायी रूप से बर्न करता है। lgnswiki.org स्वतंत्र विश्वकोश है और anubispulse.com स्वतंत्र ऑन-चेन डेटा केंद्र है।",
+      "url": "https://lgnswiki.org/hi/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "action_url": "https://ailgns.dev/play/",
+      "keywords": [
+        "欢乐不洗牌斗地主 DdzEscrow 2%手续费 模拟体验桌",
+        "血流成河麻将 掼蛋 房卡 1 DAI 欢乐豆不可提现",
+        "LGNS像素墙 80%永久销毁 精品小游戏厅 乐园币 会议回放",
+        "Anubis DdzEscrow 0x531cb6e05654082757a7a32a7822ff2c6f9f57b2 Mahjong Guandan room card",
+        "LGNS Pixel Wall 80% burn sandbox arcade coins zero withdrawal",
+        "아누비스 도우디주 에스크로 마작 관단 룸카드 픽셀월 80% 소각 환전 불가",
+        "अनुबिस दोउ डिज़ू एस्क्रो महजोंग गुआनदान रूम कार्ड पिक्सेल वॉल 80% बर्न"
       ]
     },
     {

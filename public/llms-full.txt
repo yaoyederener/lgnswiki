@@ -1,12 +1,44 @@
 # LGNSWiki Full Multilingual Encyclopedia Corpus
-Updated: 2026-12-16T01:18:59Z
+Updated: 2026-12-16T07:19:27Z
 Companion Hub: https://ailgns.dev/
 Telemetry: https://anubispulse.com/
 
 ---
 
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-16T01:18:59Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-16T07:19:27Z
+
+## Anubis 链上斗地主托管（DdzEscrow）、麻将/掼蛋 1 DAI 房卡、像素墙 80% 销毁与游戏积分不可提现边界百科
+URL: https://lgnswiki.org/zh/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/
+Companion Action: https://ailgns.dev/play/
+Summary: 在独立社区工具站 https://ailgns.dev 的「销毁乐园」板块中，娱乐与链上资金存在严格边界：三人联机「欢乐不洗牌斗地主（ddz.ailgnsotc.cc）」分为零资金的免费模拟桌，以及由 Anubis 链（Chain ID 6714）非托管合约 DdzEscrow（0x531cb6e05654082757a7a32a7822ff2c6f9f57b2）锁定结算、赢家净收益扣 2% 运营费的实战大厅；而血流成河麻将（#/mj）、掼蛋（#/gd）及 19 款沙箱小游戏（/play/）的欢乐豆与乐园币纯属本地或游戏内记分，绝不可提现或兑换任何代币；像素墙（#/pixel）则将 80% 付款 LGNS 永久销毁、20% 用于运营。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。
+
+### 一、欢乐不洗牌斗地主（ddz.ailgnsotc.cc）：免费模拟桌 vs DdzEscrow 链上实战
+「欢乐不洗牌斗地主」从 https://ailgns.dev「☰ 更多 → 销毁乐园 → 斗地主」进入（独立域 ddz.ailgnsotc.cc），严格区分两类模式：①「免费模拟体验桌」：无需连接钱包、不消耗任何链上代币，系统赠送虚拟模拟豆（耗尽后自动免费补满），仅供规则练习，模拟豆不可提现或转让；②「Anubis 链实战大厅」：需连接 Anubis 链（Chain ID 6714）钱包并选择 DAI、AiLGNS 或 LGNS 结算，支持公共大厅匹配与 3 位房号私人好友房（不公开展示）。3 人就座后，非托管合约 DdzEscrow（0x531cb6e05654082757a7a32a7822ff2c6f9f57b2）链上锁定三方本金；对局结束由合约自动结算，仅向赢家净收益收取 2% 运营手续费，对局出牌超时自动转机器人托管防卡局；若未满 3 人且锁定超时，任何人均可触发合约 0% 手续费原路全额退回本金。请注意：实战大厅存在真实代币输赢波动，不保证盈利，请勿超越承受能力参与。
+
+### 二、血流成河麻将（#/mj）与掼蛋（#/gd）房卡规则与「欢乐豆零提现」铁律
+血流成河麻将（#/mj）与掼蛋（#/gd）同样区分「单机练习」与「好友开房联机」，但两者均不设真币对赌结算：① 单机模式不连钱包，欢乐豆仅保存在当前设备浏览器中（麻将默认 1 万豆、低于 2,000 可免费再领 1 万），换设备或清缓存即重置；② 好友联机房卡制：仅房主开房需要房卡（受邀好友输入 6 位房号即可加入，无需买房卡也不必连钱包）。通用房卡标准价为 1 张 = 1 DAI，支持以 DAI、AiLGNS 或 LGNS 支付（1 次可买 1 / 5 / 10 张）；麻将 1 张房卡开 8 局、2 张开 16 局，掼蛋 4 局消耗 1 张、8 局消耗 2 张；房卡仅在房主点击「开始」时扣除，开打前解散不扣卡；③ 不可提现边界：房卡属于一次性开房服务费，一经购买不可退回、不可转赠、不可换回代币；牌桌上的欢乐豆与升级积分每桌打完即清零，绝不能提现、兑换 DAI/LGNS/AiLGNS 或任何实物奖品。
+
+### 三、LGNS 像素墙（#/pixel）双链 80% 销毁与 19 款沙箱小游戏厅（/play/）
+销毁乐园内的纯消耗与轻量休闲产品同样坚守非赌博与资金隔离红线：① LGNS 像素墙（#/pixel）：100×100 共 10,000 个格子，支持 Anubis 链（收款合约 0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c）与 Polygon 链（收款合约 0x2b0ab121d60f823fffc4cef75af26055df388e2b）跨链共同涂在同一面墙上，每笔付款交易末尾附带格子哈希校验，其中 80% LGNS 永久转入黑洞销毁、20% 用于日常运营，属于纯消耗公益/文化展示，不产出任何返利或分红；② 精品小游戏厅（/play/）：2026-12-13 已停更重复换皮生成机制，精选保留 19 款作品（含螺丝拆解、星际开箱、量子雷区、羊了个羊、王牌肉鸽扑克、星域弹幕突围、2048、合成大星球等），所有游戏代码运行在强制沙箱隔离环境中，物理隔离主站与钱包存储；首次 0 Gas 签名登录赠 50 乐园币，支持 Anubis 链 DAI / AiLGNS / LGNS 充值（首充双倍），但乐园币仅限游戏道具消耗与展示 .ailgns 域名排行榜，不可提现、不可转赠。
+
+### 四、游戏类高频诈骗识别与会议双源回放核验（防假 APK）
+近期社区出现多起围绕娱乐板块与视频回放的仿冒诈骗，务必牢记四条核验红线：① 凡私聊声称拥有「麻将欢乐豆/乐园币高倍兑现内部通道」「斗地主必胜外挂插件」「打折私下代充房卡」或「像素墙涂色返佣」者，100% 为诈骗；② 斗地主实战大厅若遇合约结算记录疑问，可复制交易哈希前往只读中文账本 https://ailgns.dev/#/scan 查验 DdzEscrow 链上流向；③ 会议回放核验：#/tutorial 内的「会议回放」每 10 分钟双源同步社区早/午/晚会 MP3 音频与高清历史会议视频，其中 MP3 音频支持在站内合法点击下载离线收听，而官方历史视频因上游权限限制未开放下载——任何在群聊或私信发送的「会议视频离线下载器.apk」「斗地主记牌器安装包」均极可能含盗币木马，切勿安装或导入助记词。
+
+Q: 斗地主模拟豆、麻将/掼蛋欢乐豆和 /play/ 乐园币能提现或换成 LGNS/DAI 吗？
+A: 全部不能。除斗地主「Anubis 链实战大厅」由 DdzEscrow 托管合约按真实代币实时结算外，斗地主模拟桌的模拟豆、麻将与掼蛋的欢乐豆/积分、以及小游戏厅的乐园币均属于纯游戏内虚拟分值，不可提现、不可转赠、也不可兑换任何链上代币。
+
+Q: 欢乐不洗牌斗地主链上实战大厅收多少手续费？未满 3 人怎么退币？
+A: 实战大厅支持 DAI、AiLGNS、LGNS 结算，仅在牌局正常结束后向赢家净收益收取 2% 运营手续费。若开局前未凑齐 3 人导致锁定超时，任何人均可触发合约按 0% 手续费全额原路退回锁定本金，并在 https://ailgns.dev/#/scan 公开可查。
+
+Q: 麻将（#/mj）和掼蛋（#/gd）房卡多少钱？什么时候扣除？好友要买吗？
+A: 通用房卡 1 张 = 1 DAI（可用 DAI、AiLGNS 或 LGNS 支付），仅房主开房需要；受邀好友输入 6 位房号即可加入，无需房卡也无需连钱包。麻将 1 张开 8 局（2 张 16 局），掼蛋 4 局用 1 张（8 局用 2 张），仅在房主点「开始」时扣卡，开打前解散不扣；房卡一经购买不退不转。
+
+Q: 在 LGNS 像素墙（#/pixel）花 LGNS 涂格子能赚钱或领空投吗？
+A: 不能。像素墙是 100×100 的双链纯消耗画板（Anubis 与 Polygon 链均支持），付款 LGNS 的 80% 永久销毁、20% 用于运营维护，只消耗不返币，也没有额外分红或空投承诺。
+
+Q: 有人私信发「麻将欢乐豆变现渠道」或「会议视频离线下载 APK」，可信吗？
+A: 100% 是诈骗或木马程序。麻将与小游戏积分不可变现，#/tutorial 的官方会议视频也不开放外部安装包下载（仅每日会议 MP3 音频可在网页端直接保存）。一切功能仅认 https://ailgns.dev，勿点击或安装任何陌生安装包。
 
 ## OTC 官方做市队列（600 额度）、第三方套利程序识别、最快成交推荐价与点对点借贷规则百科
 URL: https://lgnswiki.org/zh/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/
@@ -14,7 +46,7 @@ Companion Action: https://ailgns.dev/#/otc
 Summary: 在独立社区工具站 https://ailgns.dev/#/otc 与只读中文账本 https://ailgns.dev/#/scan 中，OTC 成交对手方分为普通点对点挂单、官方做市机器人队列（AiLGNS 3 台合计 600 额度 AilgnsSplitSellQueue 与 gLGNS 双向 6+6 GlgnsInstantMM）及外部「第三方程序 / 第三方合约」三类。本词条客观拆解这三类做市与吃单主体的链上边界、2026-12-15 上线的「最快成交推荐价」与 -5%～+5% 价格护栏，以及 #/lend 点对点抵押借贷（无价格强平、到期无宽限期）的完整合约参数。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。
 
 ### 一、OTC 官方做市机器人队列（AilgnsSplitSellQueue / GlgnsInstantMM）边界
-截至 2026-12-15 16:30 UTC Epoch 12（公开统计已通过 OTC 机制累计成交 8,473 笔、节省滑点与税损超 176.5 万 DAI），https://ailgns.dev 仅在 AiLGNS 买盘与 gLGNS 双向部署了非托管做市合约，LGNS 市场不设官方做市机器人（仅纯点对点托管挂单）：① AiLGNS 3 台并排官方做市机器人（100 + 200 + 300 = 600 AiLGNS 自动续期承接额度），共用链上非托管队列合约 AilgnsSplitSellQueue（0xf0bbdc646977dbfef6d693227b7893283eba820d），起卖 0.02062 AiLGNS，支持自定义跌价保护（默认 -3%），每笔分批成交扣除 1% 手续费后 99% DAI 秒到卖家钱包，未成交余额随时一键撤回；② gLGNS 市场上线无管理员即时合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b），买盘与卖盘各有 1 + 2 + 3 = 6 gLGNS（双向合计 12 gLGNS，约 100 万 DAI 深度），最低 1 DAI 起单笔原子秒结（固定 1% DAI 手续费，另含 gLGNS 合约自带 2% 卖出税）。需客观注意：做市报价随 DEX 实时行情波动，并非官方托底或固定保价承诺。
+截至 2026-12-16 04:30 UTC Epoch 12（公开统计已通过 OTC 机制累计成交 8,529 笔、成交额约 643.9 万 DAI、节省滑点与税损超 177.3 万 DAI），https://ailgns.dev 仅在 AiLGNS 买盘与 gLGNS 双向部署了非托管做市合约，LGNS 市场不设官方做市机器人（仅纯点对点托管挂单）：① AiLGNS 3 台并排官方做市机器人（100 + 200 + 300 = 600 AiLGNS 自动续期承接额度），共用链上非托管队列合约 AilgnsSplitSellQueue（0xf0bbdc646977dbfef6d693227b7893283eba820d），起卖 0.02062 AiLGNS，支持自定义跌价保护（默认 -3%），每笔分批成交扣除 1% 手续费后 99% DAI 秒到卖家钱包，未成交余额随时一键撤回；② gLGNS 市场上线无管理员即时合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b），买盘与卖盘各有 1 + 2 + 3 = 6 gLGNS（双向合计 12 gLGNS，约 100 万 DAI 深度），最低 1 DAI 起单笔原子秒结（固定 1% DAI 手续费，另含 gLGNS 合约自带 2% 卖出税）。需客观注意：做市报价随 DEX 实时行情波动，并非官方托底或固定保价承诺。
 
 ### 二、账本里的「第三方程序」与「第三方合约」是什么？安全吗？
 当挂单人在 https://ailgns.dev/#/scan 查询已成交记录时，对手方有时会显示灰牌「第三方程序」或虚线「第三方合约」。其客观机制如下：① 市场公开性：OTC 托管合约（AiLGNS 为 0x4e730be6d46be71223ded5a32dc45799f6d4bc15，LGNS 为 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818）向 Anubis 全链（Chain ID 6714）公开撮合，任何人或外部脚本都能按公开挂单价来吃单；② 标签含义：「第三方程序」指已在链上核实过的外部独立自动套利程序（如 0x4e2b...9bcc、0x7a28...5221 等，买入后通常去 DEX 转手赚取微薄价差），「第三方合约」指尚未归类的外部合约——两者均不是 ailgns.dev 部署，也不代表官方合作或背书；③ 资产边界：不论吃单方是谁，交易都必须经由公开 OTC 托管合约原子执行，严格按挂单人自己设定的单价结算、DAI 或代币当场进挂单人钱包，挂单人无需向吃单方签署任何 ERC-20 授权。若不希望挂单被外部套利程序吃走，建议发布前先对照 DEX 实时行情与卖税校准挂单价。
@@ -839,8 +871,11 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **OTC Fastest-Fill Recommended Price**: 2026-12-15 上线的 OTC（#/otc）与专业盘口（#/trade）默认挂单推荐价规则：发布挂单或切换方向时，买单自动预填比买一高 1 档且不高于卖一的价格，卖单自动预填比卖一低 1 档且不低于买一的价格（并约束在 -5%～+5% / LP ±10% 合法区间内），助挂单直接排第 1 位最快成交，随时可手改或一键填回。
 - **Third-Party Arbitrage Bot (第三方程序 / 第三方合约)**: 只读账本（#/scan）中对非官方、非本站部署的外部自动吃单主体的分类标注：「第三方程序」为已在链上核实通过公开 OTC 托管合约吃单并在 DEX 转手赚价差的独立外部机器人（如 0x4e2b...9bcc）；「第三方合约」为尚未归类的外部调用合约。两者均按挂单人自己设定的价格原子交割，无需挂单人授权，也不代表平台合作或背书。
 - **Stolen Genesis Domain Blacklist (被盗创世域名黑名单)**: 针对核实被盗创世 .ailgns 域名的链上编号级风控名单（认域名不认地址）：无论转至哪个钱包，名单内域名均在 #/names 市场隐藏、禁止挂单出售与一键扫单，不计入每日预言家持仓资格、创世签到分红与发币销毁资格；接收赃物的地址在 #/scan 标为「⚠️ 涉嫌盗号钱包」。
+- **DdzEscrow (斗地主链上托管合约)**: 部署于 Anubis 链（Chain ID 6714）的无托管三人斗地主结算合约（0x531cb6e05654082757a7a32a7822ff2c6f9f57b2）：支持 DAI、AiLGNS、LGNS 锁定本金与实时结算，仅向赢家净收益收取 2% 运营费，未满 3 人锁定超时可免许可 0% 手续费全额退回；与零资金的「免费模拟体验桌」完全隔离。
+- **Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)**: ailgns.dev 娱乐板块的纯消耗与非提现规则：LGNS 像素墙（#/pixel，Anubis 0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c / Polygon 0x2b0ab121d60f823fffc4cef75af26055df388e2b）将 80% 付款 LGNS 永久销毁、20% 运营；麻将/掼蛋通用房卡 1 张 = 1 DAI（按开始才扣，不可退转），桌内欢乐豆及 /play/ 乐园币均不可提现。
 
 ## Anti-Scam Threat Profiles
+- **假冒麻将欢乐豆/乐园币提现通道、斗地主外挂及「会议视频下载 APK」诈骗** (high): 诈骗分子在群聊或私信兜售「麻将欢乐豆/乐园币高倍提现通道」「低价代充房卡」「像素墙涂色返利」，或发送所谓「斗地主记牌器外挂」「每日会议高清视频离线下载器.apk」诱骗用户安装并导入助记词。 防骗核验：① 麻将/掼蛋欢乐豆、斗地主模拟豆与 /play/ 乐园币均绝对不可提现，像素墙（#/pixel）80% 销毁且无任何返利；② 仅斗地主 Anubis 链实战大厅经 DdzEscrow（0x531cb6...57b2）结算并在 https://ailgns.dev/#/scan 可查；③ #/tutorial 会议视频不开放外部安装包下载（仅每日 MP3 音频支持网页保存），切勿安装任何陌生 APK。
 - **私下低价收购「被盗创世 .ailgns 域名」陷阱与借账本「第三方程序」标签恐吓诈骗** (high): 两类高频风险：① 骗子或销赃者绕开 https://ailgns.dev/#/names 市场，在私聊或场外低价兜售已被列入「被盗创世域名黑名单」的 .ailgns 域名（买方付款后才发现无法在市场挂单、也不算创世/预言家/分红资格）；② 骗子看到用户在 #/scan 账本出现「第三方程序」吃单记录，冒充客服恐吓「你的钱包被外部机器人入侵了，快点链接授权解除/交解冻费」。 防骗核验：① 购买二手 .ailgns 域名务必走站内域名市场与批量扫单合约（系统自动屏蔽黑名单域名，且无管理员、交易原子交割），切勿私下点对点直接转账买号；② 账本里的「第三方程序 / 第三方合约」只是外部脚本按你挂的价格在 OTC 托管合约里买了币，DAI 已进你钱包且未给对方任何授权，绝不需要花钱“解绑”；发现异常随时在 https://ailgns.dev/#/scan 检查授权并仅通过官方页面提交工单。
 - **假冒「OTC 推荐最快成交插队费 / 内部做市机器人加急通道」私聊诈骗** (high): 骗子借 2026-12-15 OTC 与盘口「默认最快成交推荐价」升级热点，在社群私聊挂单用户，谎称「交一笔优先撮合费就能把买单/卖单插到机器人前面秒成交」或发来仿冒盘口钓鱼链接，实则骗走转账资金或诱签恶意合约授权。 防骗核验：① https://ailgns.dev/#/otc 与 #/trade 的最快成交推荐价由前端开源公式自动计算并免费预填（买一 +1 档 / 卖一 -1 档，挂单方 0 手续费），绝不存在任何收费“插队/优先撮合”服务；② 所有 OTC 挂单均通过链上非托管托管合约（AiLGNS: 0x4e73...bc15，LGNS: 0xb6a7...8818）公开排队，严禁向个人地址转账；③ 如遇异常请使用 https://ailgns.dev/#/scan 检查流水与授权。
 - **假冒「加急解除 LP 打款中 / 强制解锁已装配 NFT / 清除 7702 限制」私聊代办诈骗** (high): 骗子紧盯客户询问「LP 分红一直打款中」「AWAKE NFT 交易被链上拒绝」或「7702 提示」，私聊冒充官方技术声称可“付费加急打款”或发送所谓“NFT 强制解锁 / 7702 清理工具”钓鱼网址，实则骗取 Gas 费、私钥或诱签恶意扫币授权。 防骗核验：① LP 拼车待打款仅经 AilgnsBatchTransferV2 批量队列或通过 https://ailgns.dev/#/lpmatch 「我的份额」顶部自担声明/官方工单（#/feedback）核验，绝无“付费加急通道”；② 已装配（transfer locked）的 AWAKE NFT 由官方代币合约锁定，任何第三方网站都无法代解锁；③ 所有合约交互与授权排查请只认 https://ailgns.dev/#/scan。
@@ -881,7 +916,39 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 ---
 
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-16T01:18:59Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-16T07:19:27Z
+
+## Anubis On-Chain Dou Dizhu Escrow (DdzEscrow), Mahjong/Guandan Room Cards, 80% Pixel Wall Burn & Zero-Cashout Boundaries
+URL: https://lgnswiki.org/en/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/
+Companion Action: https://ailgns.dev/play/
+Summary: Within the entertainment zone of the independent community tools hub https://ailgns.dev, real-token escrow is strictly separated from non-withdrawable game points: 3-player Dou Dizhu (ddz.ailgnsotc.cc) offers both a zero-cost practice table and an Anubis Chain (ID 6714) real-settlement hall powered by non-custodial DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, 2% fee on winner net profit), whereas Mahjong (#/mj), Guandan (#/gd), and 19 sandboxed mini-games (/play/) use strictly non-withdrawable points/coins, and the LGNS Pixel Wall (#/pixel) permanently burns 80% of paid LGNS. lgnswiki.org is an independent encyclopedia; anubispulse.com provides independent on-chain telemetry.
+
+### 1. Dou Dizhu (ddz.ailgnsotc.cc): Free Practice Table vs. DdzEscrow On-Chain Hall
+Accessible via https://ailgns.dev (More -> Play -> Dou Dizhu, hosted at ddz.ailgnsotc.cc), Dou Dizhu enforces two isolated modes: (1) Free Practice Table: requires no wallet connection and zero tokens, issuing free auto-refilling virtual beans strictly for learning rules with zero withdrawal value; (2) Anubis Chain Live Hall: connects an Anubis (ID 6714) wallet for DAI, AiLGNS, or LGNS tables across public matchmaking or unlisted 3-digit private friend rooms. Once 3 players seat, DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2) locks all stakes non-custodially, deducts a 2% operational fee solely from the winner's net profit upon settlement, auto-delegates turn timeouts to bots to prevent stalls, and allows permissionless 0%-fee full refunds if a room expires before filling 3 seats. Live tables carry real token gain/loss risk with no profit guarantees.
+
+### 2. Mahjong (#/mj) & Guandan (#/gd) Room Cards and the Strict Zero-Cashout Rule
+Blood-River Mahjong (#/mj) and Guandan (#/gd) provide solo AI practice and friend-room multiplayer without on-chain wagering: (1) Solo practice runs locally in the browser with non-monetary Happy Beans (default 10,000, free 10,000 top-up below 2,000); (2) Friend Room Cards: only the host needs a universal room card (1 card = 1 DAI, payable in DAI, AiLGNS, or LGNS in packs of 1, 5, or 10; invited friends join via a 6-digit code with zero card or wallet needed). Mahjong consumes 1 card for 8 hands (2 for 16); Guandan consumes 1 card for 4 hands (2 for 8). Cards are deducted only when the host presses Start (canceling beforehand consumes zero cards); (3) Zero-Cashout Boundary: room cards are non-refundable, non-transferable service fees, and table Happy Beans or level scores reset after the match with zero ability to withdraw or redeem tokens.
+
+### 3. LGNS Pixel Wall (#/pixel) 80% Dual-Chain Burn & 19 Sandboxed Mini-Games (/play/)
+Both burn-focused and casual entertainment modules enforce hard isolation: (1) LGNS Pixel Wall (#/pixel): a shared 100x100 (10,000-cell) canvas funded on either Anubis Chain (0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c) or Polygon (0x2b0ab121d60f823fffc4cef75af26055df388e2b), attaching a cell-batch SHA-256 tag. Exactly 80% of paid LGNS is permanently burned to 0x000...dEaD and 20% funds operations—pure consumption with zero yield or airdrop returns; (2) Sandboxed Mini-Game Arcade (/play/): streamlined on 2026-12-13 to 19 curated HTML5 titles running inside opaque sandbox iframes physically isolated from wallet storage. First 0-Gas sign-in grants 50 Arcade Coins, with optional DAI/AiLGNS/LGNS top-ups (2x first-time bonus) usable solely for in-game items and .ailgns leaderboard display—zero withdrawals or transfers.
+
+### 4. Game Scam Defense & Dual-Sync Meeting Replay Verification
+Watch out for four active social-engineering traps targeting entertainment and media users: (1) Anyone DMing claims of 'high-multiplier Happy Beans/Arcade Coin cashout channels', 'Dou Dizhu win-rate bots', 'discounted DM room cards', or 'Pixel Wall rebates' is 100% a scam; (2) Always verify any DdzEscrow transaction hash independently on the read-only explorer https://ailgns.dev/#/scan; (3) Meeting Replay rules: #/tutorial syncs daily community MP3 audio (from lgns.tech) and historical HD videos every 10 minutes—MP3 audio can be saved directly inside the web page, while official HD videos have no download option. Never install any DM-sent 'Meeting Video Downloader APK' or 'Card-Counter Mod APK'.
+
+Q: Can Dou Dizhu practice beans, Mahjong/Guandan Happy Beans, or /play/ Arcade Coins be withdrawn for DAI or LGNS?
+A: No. Only the Anubis Live Hall of Dou Dizhu settles real staked DAI/AiLGNS/LGNS via DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2). Practice beans, Mahjong/Guandan Happy Beans, and Arcade Coins are strictly non-withdrawable, non-transferable in-game points.
+
+Q: What fee does DdzEscrow charge, and what happens if a 3-player table never fills?
+A: DdzEscrow deducts a 2% operational fee solely from the winner's net profit upon match completion. If fewer than 3 players lock in before the deadline, anyone can trigger a permissionless 0%-fee full refund of locked principal, verifiable on https://ailgns.dev/#/scan.
+
+Q: How much are Mahjong (#/mj) and Guandan (#/gd) room cards, and when are they charged?
+A: Universal room cards cost 1 DAI each (payable in DAI, AiLGNS, or LGNS) and are required only for the host—friends join via a 6-digit room code without cards or wallets. Mahjong uses 1 card per 8 hands (2 per 16) and Guandan uses 1 card per 4 hands (2 per 8). Cards are deducted only when pressing Start and are non-refundable.
+
+Q: Does painting tiles on the LGNS Pixel Wall (#/pixel) generate yield or rewards?
+A: No. The 100x100 Pixel Wall on Anubis and Polygon permanently burns 80% of paid LGNS and allocates 20% to operations. It is purely consumptive with zero yield or token payout.
+
+Q: Is a DM offering a 'Happy Beans cashout bridge' or 'Meeting Video Downloader APK' legitimate?
+A: No, 100% scam or malware. Game points have zero cashout mechanism, and official meeting videos in #/tutorial cannot be downloaded via external apps (only daily MP3 audio has an in-page download button). Use only https://ailgns.dev.
 
 ## OTC Official 3-Bot MM Queues (600 Cap), Third-Party Arbitrage Bots, Fastest-Fill Pricing & P2P Lending Rules
 URL: https://lgnswiki.org/en/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/
@@ -889,7 +956,7 @@ Companion Action: https://ailgns.dev/#/otc
 Summary: Across the independent community tools hub https://ailgns.dev/#/otc and read-only explorer https://ailgns.dev/#/scan, OTC counterparties fall into three distinct categories: standard peer-to-peer makers/takers, official non-custodial market-making contracts (AilgnsSplitSellQueue with 600 AiLGNS queued capacity across 3 bots and GlgnsInstantMM with 6+6 gLGNS two-way instant depth), and external 'Third-Party Program / Third-Party Contract' arbitrage callers. This encyclopedia entry details their exact on-chain execution boundaries, the 2026-12-15 Fastest-Fill Recommended Price and -5% to +5% orderbook guards, plus the fixed-term P2P collateral lending rules at #/lend. lgnswiki.org is an independent open encyclopedia; anubispulse.com provides independent on-chain telemetry.
 
 ### 1. Official Non-Custodial Market-Making Queues (AilgnsSplitSellQueue & GlgnsInstantMM)
-As of the 2026-12-15 16:30 UTC Epoch 12 snapshot (with cumulative OTC execution reaching 8,473 trades and 1,765,691.81 DAI saved), https://ailgns.dev operates non-custodial market-making contracts only on the AiLGNS buy side and gLGNS two-way market—there are NO official MM bots in the LGNS OTC market: (1) AiLGNS 3-Bot Parallel Buy Queue (100 + 200 + 300 = 600 AiLGNS auto-replenishing capacity) shares AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d), supporting sales from 0.02062 AiLGNS with a customizable drop-guard (default -3%), batched instant settlement (1% OTC fee, 99% DAI direct to seller wallet), and 1-click cancellation of unfilled tokens; (2) gLGNS two-way depth uses admin-less GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) with 6 gLGNS buy + 6 gLGNS sell (~1M DAI two-way instant depth), settling atomically in ~2s from 1 DAI (1% DAI OTC fee plus the native 2% gLGNS sell tax). Note objectively that MM quotes track live DEX conditions and do not guarantee fixed price floors or buybacks.
+As of the 2026-12-16 04:30 UTC Epoch 12 snapshot (with cumulative OTC execution reaching 8,529 trades, 6,439,099.0 DAI volume, and 1,773,475.31 DAI saved), https://ailgns.dev operates non-custodial market-making contracts only on the AiLGNS buy side and gLGNS two-way market—there are NO official MM bots in the LGNS OTC market: (1) AiLGNS 3-Bot Parallel Buy Queue (100 + 200 + 300 = 600 AiLGNS auto-replenishing capacity) shares AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d), supporting sales from 0.02062 AiLGNS with a customizable drop-guard (default -3%), batched instant settlement (1% OTC fee, 99% DAI direct to seller wallet), and 1-click cancellation of unfilled tokens; (2) gLGNS two-way depth uses admin-less GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) with 6 gLGNS buy + 6 gLGNS sell (~1M DAI two-way instant depth), settling atomically in ~2s from 1 DAI (1% DAI OTC fee plus the native 2% gLGNS sell tax). Note objectively that MM quotes track live DEX conditions and do not guarantee fixed price floors or buybacks.
 
 ### 2. What Do 'Third-Party Program' and 'Third-Party Contract' Mean in #/scan?
 When inspecting fills on https://ailgns.dev/#/scan, sellers sometimes see gray badges labeled 'Third-Party Program' or dashed 'Third-Party Contract'. Their on-chain behavior is strictly bounded: (1) Public Escrow Access: OTC escrow contracts (AiLGNS 0x4e730be6d46be71223ded5a32dc45799f6d4bc15, LGNS 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818) are open on Anubis Chain (ID 6714), allowing any user or external script to fill listed orders at the posted price; (2) Label Scope: 'Third-Party Program' denotes external independent arbitrage bots verified on-chain (e.g., 0x4e2b...9bcc, 0x7a28...5221) that capture spreads against DEX pools, whereas 'Third-Party Contract' denotes unclassified external contracts interacting with the escrow—neither is operated by nor partnered with ailgns.dev; (3) Zero Maker Approval Risk: Because settlement happens atomically inside the public OTC escrow at the exact price the maker posted, proceeds arrive immediately in the maker's wallet and the maker never grants ERC-20 approvals to the taker. Always benchmark live DEX prices before listing to avoid underpricing.
@@ -1708,8 +1775,11 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 - **OTC Fastest-Fill Recommended Price**: Order-entry prefill rule introduced on 2026-12-15 across https://ailgns.dev/#/otc and #/trade: buy orders auto-prefill 1 tick above the top bid (capped at the best ask) and sell orders auto-prefill 1 tick below the best ask (floored at the best bid), clamped within the valid -5% to +5% (and LP +/-10%) band to rank first for rapid execution while remaining editable.
 - **Third-Party Arbitrage Bot (第三方程序 / 第三方合约)**: Classification labels in https://ailgns.dev/#/scan for external callers filling public OTC escrow orders: 'Third-Party Program' identifies verified independent arbitrage bots (e.g., 0x4e2b...9bcc) capturing OTC-to-DEX spreads, while 'Third-Party Contract' flags unclassified external contracts. Both settle atomically at the maker's exact posted price with zero maker approvals required and no site affiliation.
 - **Stolen Genesis Domain Blacklist (被盗创世域名黑名单)**: Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from Genesis check-in dividends, Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.
+- **DdzEscrow (斗地主链上托管合约)**: Non-custodial 3-player Dou Dizhu settlement contract on Anubis Chain (ID 6714) at 0x531cb6e05654082757a7a32a7822ff2c6f9f57b2: escrows DAI, AiLGNS, or LGNS stakes for live tables, takes a 2% operational fee solely on the winner's net profit, and allows permissionless 0%-fee full refunds when rooms expire unfilled; fully isolated from the zero-token practice table.
+- **Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)**: Pure-consumption and zero-cashout rules across ailgns.dev games: the LGNS Pixel Wall (#/pixel; Anubis 0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c, Polygon 0x2b0ab121d60f823fffc4cef75af26055df388e2b) burns 80% of paid LGNS and allocates 20% to ops; Mahjong/Guandan room cards cost 1 DAI each (deducted on Start, non-refundable), and Happy Beans or /play/ Arcade Coins cannot be withdrawn.
 
 ## Anti-Scam Threat Profiles
+- **Fake Game-Point Cashout Channels, Dou Dizhu Cheat Plugins & 'Meeting Video Downloader APK' Scams** (high): Scammers DM victims pitching 'high-multiplier Happy Beans or Arcade Coin withdrawal channels', 'discounted room-card resales', 'Pixel Wall rebates', or malicious APKs disguised as 'Dou Dizhu card counters' and 'Daily Meeting HD Video Downloaders' to steal wallet mnemonics. Defense Rules: (1) Happy Beans, Dou Dizhu practice beans, and /play/ Arcade Coins have zero withdrawal mechanisms, and Pixel Wall (#/pixel) burns 80% LGNS with zero rebates; (2) Only the live Dou Dizhu hall settles on-chain via DdzEscrow (0x531cb6...57b2), verifiable at https://ailgns.dev/#/scan; (3) Official meeting videos in #/tutorial never use external downloader APKs (only daily MP3 audio saves in-page).
 - **Off-Market Stolen Genesis .ailgns Domain Traps & 'Third-Party Program' Scare-Phishing** (high): Two active social-engineering scams: (1) Sellers DM victims offering cheap Genesis .ailgns domains via direct wallet transfer outside https://ailgns.dev/#/names—once paid, the buyer discovers the domain ID is on the Stolen Domain Blacklist (blocked from listing, ineligible for Genesis dividends, Daily Oracle, or token-launch burns); (2) Scammers spot 'Third-Party Program' fills in #/scan and impersonate support claiming 'your wallet was infiltrated by an external bot, click this link to revoke/unfreeze'. Defense Rules: (1) Only buy secondary .ailgns domains through the in-site #/names market or AilgnsNameSweepRouter (which automatically filters out blacklisted domains via atomic escrow)—never buy domains via off-market DMs; (2) A 'Third-Party Program' badge in #/scan only means an external arbitrage caller filled your public OTC order at your posted price with zero wallet approval—ignore anyone demanding fees or signatures to 'remove' it.
 - **Fake 'OTC Priority Fill Queue / Insider Bot Fast-Track Fee' DM Scams** (high): Scammers exploit the 2026-12-15 OTC & #/trade Default Fastest-Fill Recommended Price update by DMing makers with bogus claims of 'paid priority queue matching ahead of market-making bots' or sending spoofed orderbook phishing links to steal transfers or drainer approvals. Defense Rules: (1) The fastest-fill recommended price inside https://ailgns.dev/#/otc and #/trade is calculated free and client-side (1 tick better than best bid/ask, 0% maker fee)—there is no paid queue-jumping or priority fill fee; (2) Real OTC orders settle strictly via public escrow contracts (AiLGNS 0x4e73...bc15, LGNS 0xb6a7...8818), never private wallet transfers; (3) Verify all fills and approvals at https://ailgns.dev/#/scan.
 - **Fake 'Expedite Pending Payout / Force-Unlock Equipped NFT / Clear 7702 Alert' DM Scams** (high): Scammers target users asking about 'Payout Pending' delays, AWAKE NFT 'transfer locked' reverts, or EIP-7702 banners by DMing bogus paid expedite services or phishing 'NFT unlock / 7702 clear' DApp links to steal funds or drain approvals. Defense Rules: (1) LP Carpool payouts execute strictly via AilgnsBatchTransferV2 batch queues or official 0-gas waivers and tickets inside https://ailgns.dev/#/lpmatch and #/feedback—no paid expedite exists; (2) Equipped AWAKE NFTs are locked at the official NFT contract level and cannot be unlocked by any third-party link; (3) Verify all contracts and revoke approvals solely at https://ailgns.dev/#/scan.
@@ -1750,7 +1820,39 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 ---
 
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-16T01:18:59Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-16T07:19:27Z
+
+## Anubis 온체인 도우디주 에스크로(DdzEscrow), 마작/관단 1 DAI 룸카드, 픽셀월 80% 소각 및 게임 포인트 환전 불가 경계 백과
+URL: https://lgnswiki.org/ko/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/
+Companion Action: https://ailgns.dev/play/
+Summary: 독립 커뮤니티 도구 허브 https://ailgns.dev 의 엔터테인먼트 섹션은 실물 토큰 정산과 비환전 점수를 엄격히 분리합니다. 3인 도우디주(ddz.ailgnsotc.cc)는 무료 연습 테이블과 Anubis 체인(ID 6714) 무수탁 컨트랙트 DdzEscrow(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, 승자 순수익 2% 수수료) 실전 홀로 나뉘며, 마작(#/mj)·관단(#/gd)·19종 샌드박스 미니게임(/play/)의 포인트는 출금·전송이 불가능하고 픽셀월(#/pixel)은 결제 LGNS의 80%를 영구 소각합니다. lgnswiki.org는 독립 백과사전이며 anubispulse.com은 독립 온체인 데이터 허브입니다.
+
+### 1. 도우디주(ddz.ailgnsotc.cc): 무료 연습 테이블 vs DdzEscrow 온체인 실전 홀
+https://ailgns.dev (더보기 → 게임 → 도우디주, ddz.ailgnsotc.cc)는 두 가지 모드로 분리됩니다: ① 무료 연습 테이블은 지갑 연결이나 토큰 없이 자동 리필되는 가상 빈즈로 규칙을 익히는 모드이며 출금 가치가 전혀 없습니다; ② Anubis 체인(ID 6714) 실전 홀은 지갑을 연결해 DAI·AiLGNS·LGNS 중 선택하여 공개 매칭 또는 3자리 코드 비공개 친구 방에서 대국합니다. 3인이 착석하면 DdzEscrow(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2)가 원금을 에스크로 잠금하며, 종료 시 승자 순수익에서만 2% 운영 수수료를 공제하고 자동 정산합니다. 시간 초과 시 봇이 대리 진행해 멈춤을 방지하며, 3인이 모이지 않아 만료되면 누구나 수수료 0%로 전액 환불을 실행할 수 있습니다.
+
+### 2. 혈류성하 마작(#/mj) · 관단(#/gd) 룸카드 규칙 및 환전 불가 철칙
+마작(#/mj)과 관단(#/gd) 역시 지갑 없이 즐기는 로컬 AI 연습(마작 기본 10,000 빈즈, 2,000 미만 시 무료 10,000 재충전)과 친구 온라인 방을 제공합니다: ① 공용 룸카드는 방장만 구매(1장 = 1 DAI, DAI/AiLGNS/LGNS 결제, 1·5·10장 단위)하며 초대된 친구는 6자리 방 번호로 지갑·카드 없이 입장합니다; ② 마작은 1장당 8국(2장 16국), 관단은 4국당 1장(8국 2장)이 소모되며 '시작' 버튼을 눌러야만 차감됩니다(시작 전 해산 시 미차감); ③ 룸카드는 일회성 개설 수수료로 환불·양도·현금화가 불가하며, 게임 내 해피빈즈와 등급 점수는 대국 종료 시 초기화되어 어떠한 토큰으로도 출금·교환할 수 없습니다.
+
+### 3. LGNS 픽셀월(#/pixel) 듀얼 체인 80% 소각 및 19종 샌드박스 미니게임(/play/)
+① LGNS 픽셀월(#/pixel)은 100×100(10,000칸) 공용 캔버스로 Anubis 체인(0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c)과 Polygon 체인(0x2b0ab121d60f823fffc4cef75af26055df388e2b) 모두 지원하며, 결제된 LGNS의 80%는 0x000...dEaD로 영구 소각되고 20%는 운영에 쓰이는 순수 소비형 보드입니다(배당·수익 없음); ② 미니게임 아케이드(/play/)는 2026-12-13 중복 리스킨을 중단하고 엄선된 19종 HTML5 게임을 지갑 스토리지와 물리적으로 분리된 불투명 샌드박스에서 실행합니다. 최초 0 Gas 서명 시 50 아케이드 코인이 지급되며 DAI/AiLGNS/LGNS 충전(첫 충전 2배)은 게임 아이템 및 .ailgns 리더보드 표시 전용으로 출금·전송이 불가능합니다.
+
+### 4. 게임 사칭 사기 방어 및 회의 듀얼 동기화 재생 검증(가짜 APK 차단)
+엔터테인먼트 및 미디어 기능을 악용한 4대 피싱 수법을 주의하세요: ① DM으로 '마작 해피빈즈/아케이드 코인 고배율 출금 채널', '도우디주 승률 조작 프로그램', '할인 룸카드 대리 충전', '픽셀월 리베이트'를 제안하면 100% 사기입니다; ② DdzEscrow 정산 내역은 읽기 전용 탐색기 https://ailgns.dev/#/scan 에서 해시로 직접 검증하세요; ③ #/tutorial 의 회의 재생은 10분마다 커뮤니티 일일 MP3 오디오(lgns.tech)와 HD 회의 영상을 동기화하며, 웹에서 오디오 다운로드만 합법 지원하고 공식 영상은 외부 다운로드를 지원하지 않습니다. 낯선 사람이 보내는 '회의 영상 다운로더 APK'나 '게임 핵 APK'는 절대 설치하지 마세요.
+
+Q: 도우디주 연습 빈즈, 마작/관단 해피빈즈, /play/ 아케이드 코인을 DAI나 LGNS로 출금할 수 있나요?
+A: 불가능합니다. DdzEscrow(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2)로 정산되는 도우디주 온체인 실전 홀 외에 연습 빈즈·마작/관단 해피빈즈·아케이드 코인은 모두 출금과 양도가 불가한 게임 내 점수입니다.
+
+Q: DdzEscrow 수수료는 얼마이며 3인이 모이지 않으면 어떻게 환불되나요?
+A: 대국 종료 시 승자의 순수익에서만 2% 운영 수수료가 공제됩니다. 3인이 채워지지 않아 잠금 시간이 만료되면 누구나 수수료 0%로 예치 원금 전액 환불을 호출할 수 있으며 https://ailgns.dev/#/scan 에서 검증됩니다.
+
+Q: 마작(#/mj)과 관단(#/gd) 룸카드 가격과 차감 시점은 어떻게 되나요?
+A: 공용 룸카드는 1장 = 1 DAI(DAI·AiLGNS·LGNS 결제)이며 방장만 필요합니다. 친구는 6자리 코드로 카드·지갑 없이 참여하며, 마작 8국 1장(16국 2장)·관단 4국 1장(8국 2장)이 '시작' 클릭 시 차감되고 환불되지 않습니다.
+
+Q: LGNS 픽셀월(#/pixel)에 LGNS를 쓰면 수익이나 에어드랍을 받나요?
+A: 아니요. 픽셀월은 결제된 LGNS의 80%를 영구 소각하고 20%를 운영에 사용하는 순수 소비형 캔버스로 어떠한 수익이나 배당도 발생하지 않습니다.
+
+Q: DM으로 '해피빈즈 현금화'나 '회의 영상 다운로드 APK' 링크를 받았는데 믿어도 되나요?
+A: 100% 사기 또는 악성 APK입니다. 게임 포인트는 현금화가 불가능하며 공식 회의 영상도 외부 다운로더를 제공하지 않으니 반드시 https://ailgns.dev 만 이용하세요.
 
 ## OTC 공식 마켓메이킹 큐(600 한도), 제3자 차익거래 프로그램, 최속 체결 추천가 및 P2P 대출 백과
 URL: https://lgnswiki.org/ko/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/
@@ -1758,7 +1860,7 @@ Companion Action: https://ailgns.dev/#/otc
 Summary: 독립 커뮤니티 도구 허브 https://ailgns.dev/#/otc 와 읽기 전용 탐색기 https://ailgns.dev/#/scan 에서 OTC 거래 상대방은 일반 P2P 메이커/테이커, 공식 비수탁 마켓메이킹 컨트랙트(AiLGNS 3대 합산 600 한도 AilgnsSplitSellQueue 및 gLGNS 양방향 6+6 GlgnsInstantMM), 외부 '제3자 프로그램 / 제3자 컨트랙트'의 세 유형으로 나뉩니다. 본 문서는 각 주체의 온체인 권한 경계, 2026-12-15 최속 체결 추천가 및 -5%~+5% 가격 보호, 그리고 #/lend P2P 담보 대출(가격 청산 없음, 만기 유예기간 없음)의 정확한 규칙을 정리합니다. lgnswiki.org는 독립 오픈 백과이며 anubispulse.com은 독립 온체인 데이터 허브입니다.
 
 ### 1. 공식 비수탁 마켓메이킹 큐(AilgnsSplitSellQueue / GlgnsInstantMM) 범위
-2026-12-15 16:30 UTC Epoch 12 기준(누적 OTC 체결 8,473건, 슬리피지·매도세 절감액 1,765,691.81 DAI), https://ailgns.dev 는 AiLGNS 매수 측과 gLGNS 양방향 시장에만 비수탁 마켓메이킹 컨트랙트를 운영하며 LGNS OTC 시장에는 공식 봇이 없습니다: ① AiLGNS 3대 병렬 매수 봇(100 + 200 + 300 = 600 AiLGNS 자동 갱신 한도)은 비수탁 큐 컨트랙트 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d)를 공유하며 최소 0.02062 AiLGNS부터 -3% 기본 하락 보호 설정, 분할 즉시 정산(1% 수수료, 99% DAI 즉시 입금) 및 미체결분 원클릭 취소를 지원합니다; ② gLGNS 양방향 심도는 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b)를 통해 매수 6 + 매도 6 gLGNS(약 100만 DAI 유동성)를 1 DAI부터 약 2초 만에 원자 정산합니다(1% DAI 수수료 + gLGNS 자체 2% 매도세). 모든 호가는 실시간 DEX 시세에 연동되며 고정 가격 보장이 아닙니다.
+2026-12-16 04:30 UTC Epoch 12 기준(누적 OTC 체결 8,529건, 거래액 6,439,099.0 DAI, 절감액 1,773,475.31 DAI), https://ailgns.dev 는 AiLGNS 매수 측과 gLGNS 양방향 시장에만 비수탁 마켓메이킹 컨트랙트를 운영하며 LGNS OTC 시장에는 공식 봇이 없습니다: ① AiLGNS 3대 병렬 매수 봇(100 + 200 + 300 = 600 AiLGNS 자동 갱신 한도)은 비수탁 큐 컨트랙트 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d)를 공유하며 최소 0.02062 AiLGNS부터 -3% 기본 하락 보호 설정, 분할 즉시 정산(1% 수수료, 99% DAI 즉시 입금) 및 미체결분 원클릭 취소를 지원합니다; ② gLGNS 양방향 심도는 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b)를 통해 매수 6 + 매도 6 gLGNS(약 100만 DAI 유동성)를 1 DAI부터 약 2초 만에 원자 정산합니다(1% DAI 수수료 + gLGNS 자체 2% 매도세). 모든 호가는 실시간 DEX 시세에 연동되며 고정 가격 보장이 아닙니다.
 
 ### 2. 장부(#/scan)의 '제3자 프로그램'과 '제3자 컨트랙트'는 무엇인가요?
 #/scan 에서 체결 내역을 확인할 때 거래 상대방이 회색 배지 '제3자 프로그램' 또는 점선 '제3자 컨트랙트'로 표시될 수 있습니다: ① 공개 에스크로 구조: OTC 에스크로(AiLGNS 0x4e730be6d46be71223ded5a32dc45799f6d4bc15, LGNS 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818)는 Anubis 체인(ID 6714)에 완전 공개되어 있어 누구나 게시된 호가로 체결할 수 있습니다; ② 라벨 구분: '제3자 프로그램'은 DEX 차익거래를 수행하는 검증된 외부 독립 봇(예: 0x4e2b...9bcc, 0x7a28...5221 등)이며 '제3자 컨트랙트'는 미분류 외부 컨트랙트로, 둘 다 ailgns.dev 운영이나 공식 제휴가 아닙니다; ③ 권한 안전: 체결은 에스크로 컨트랙트 내부에서 메이커가 지정한 단가로 원자 실행되므로 자금은 즉시 지갑에 입금되며 메이커는 상대방에게 어떤 ERC-20 승인도 주지 않습니다. 저가 체결을 피하려면 등록 전 DEX 실시간 시세를 비교하세요.
@@ -2559,8 +2661,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **OTC Fastest-Fill Recommended Price**: 2026-12-15 OTC(#/otc) 및 프로 호가창(#/trade)에 적용된 기본 최속 체결 추천가 규칙입니다. 매수 시 1순위 매수가보다 1호가 위(최저 매도가 이하), 매도 시 1순위 매도가보다 1호가 아래(최고 매수가 이상)로 합법 구간(-5%~+5%, LP ±10%) 내 최우선 호가가 자동 입력되며 언제든 수정할 수 있습니다.
 - **Third-Party Arbitrage Bot (第三方程序 / 第三方合约)**: 읽기 전용 탐색기(#/scan)에서 공개 OTC 에스크로 주문을 체결하는 외부 자동 거래 주체에 대한 라벨입니다. '제3자 프로그램'은 DEX 차익거래를 수행하는 검증된 외부 독립 봇을, '제3자 컨트랙트'는 미분류 외부 컨트랙트를 뜻하며 모두 메이커가 지정한 단가로 승인 없이 원자 체결됩니다.
 - **Stolen Genesis Domain Blacklist (被盗创世域名黑名单)**: 도난이 확인된 제네시스 .ailgns 도메인의 토큰 ID 기준 블랙리스트입니다. 어느 지갑으로 이동하든 #/names 마켓 노출·매도 등록·일괄 매입이 차단되고 출석 배당·데일리 오라클·토큰 소각 자격에서 제외되며 수신 주소는 #/scan 에 도난 의심 경고가 표시됩니다.
+- **DdzEscrow (斗地主链上托管合约)**: Anubis 체인(ID 6714)에 배포된 무수탁 3인 도우디주 정산 컨트랙트(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2)입니다. DAI·AiLGNS·LGNS 판돈을 잠금 정산하며 승자 순수익의 2%만 수수료로 공제하고 미충족 만료 시 0% 전액 환불을 지원합니다.
+- **Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)**: ailgns.dev 게임 섹션의 순수 소비 및 출금 불가 규정입니다. LGNS 픽셀월(#/pixel)은 결제 LGNS의 80%를 영구 소각하고 20%를 운영에 사용하며, 마작/관단 룸카드(1 DAI, 시작 시 차감·환불 불가)와 해피빈즈·아케이드 코인은 출금이 불가능합니다.
 
 ## Anti-Scam Threat Profiles
+- **가짜 마작 해피빈즈/아케이드 코인 환전 채널, 도우디주 핵 및 '회의 영상 다운로더 APK' 피싱** (high): 사기범이 DM으로 '해피빈즈·아케이드 코인 고배율 출금 경로', '할인 룸카드 대리 충전', '픽셀월 리베이트'를 미끼로 송금을 요구하거나 '도우디주 승률 보조기'·'일일 회의 영상 다운로더.apk' 설치를 유도해 니모닉 탈취를 시도합니다. 방어 수칙: ① 해피빈즈·연습 빈즈·아케이드 코인은 환전 기능이 전혀 없으며 픽셀월(#/pixel)은 80% 소각으로 배당이 없습니다; ② 도우디주 온체인 실전만 DdzEscrow(0x531cb6...57b2)로 정산되며 https://ailgns.dev/#/scan 에서 확인 가능합니다; ③ 공식 회의 영상은 외부 다운로더 APK를 제공하지 않으니 출처 불명 APK를 절대 설치하지 마세요.
 - **장외 도난 제네시스 .ailgns 도메인 매매 사기 및 '제3자 프로그램' 사칭 협박 피싱** (high): 두 가지 빈발 사기 유형: ① https://ailgns.dev/#/names 마켓을 우회해 DM으로 저렴한 제네시스 .ailgns 도메인을 직거래하자고 유도한 뒤, 도난 블랙리스트(마켓 매도 불가·배당/오라클 자격 박탈) 도메인을 떠넘기는 수법; ② #/scan 장부의 '제3자 프로그램' 체결 표기를 보고 '외부 봇이 지갑을 해킹했으니 링크에서 해제/동결 해제를 서명하라'고 속이는 피싱입니다. 방어 수칙: ① 중고 .ailgns 도메인은 반드시 블랙리스트가 자동 차단되는 공식 마켓(#/names) 및 일괄 매입 컨트랙트로만 거래하고 DM 직거래를 피하세요; ② #/scan 의 '제3자 프로그램'은 공개 OTC 에스크로에서 귀하의 호가로 정상 체결한 외부 차익거래 봇일 뿐 지갑 승인이 전혀 필요하지 않으므로 해제 비용이나 서명 요구는 100% 사기입니다.
 - **가짜 'OTC 최속 체결 우선순위 / 봇 선점 수수료' DM 사기** (high): 사기범들이 2026-12-15 OTC 및 #/trade '기본 최속 체결 추천가' 업데이트를 악용해 '별도 수수료를 내면 마켓메이킹 봇보다 먼저 체결해 준다'고 속이거나 가짜 호가창 피싱 링크를 보내 자금과 승인을 탈취합니다. 대응 원칙: (1) https://ailgns.dev/#/otc 및 #/trade 의 최속 체결 추천가는 무료로 자동 계산되며(메이커 수수료 0%) 유료 우선 체결 서비스는 존재하지 않습니다; (2) 모든 OTC 주문은 공개 에스크로 컨트랙트(AiLGNS 0x4e73...bc15, LGNS 0xb6a7...8818)로만 체결되며 개인 주소 송금을 요구하지 않습니다; (3) 체결 및 승인은 https://ailgns.dev/#/scan 에서만 검증하세요.
 - **가짜 'LP 지급 대기 가속 / 장착 NFT 강제 해제 / 7702 제한 해제' DM 사기** (high): 사기범들이 '배당 지급 대기 중', 'AWAKE NFT 온체인 거부(장착 잠금)', '7702 경고' 문의를 노려 유료 가속 서비스나 가짜 'NFT 잠금 해제·7702 초기화' 피싱 링크를 보내 자금과 승인을 탈취합니다. 대응 원칙: (1) LP 카풀 지급은 AilgnsBatchTransferV2 배치 큐와 https://ailgns.dev/#/lpmatch 내 자가 서명 및 공식 티켓(#/feedback)으로만 처리되며 유료 가속은 없습니다; (2) 장착된 AWAKE NFT 잠금은 공식 NFT 컨트랙트 규칙이므로 제3자 사이트로 해제할 수 없습니다; (3) 모든 컨트랙트 및 승인 점검은 https://ailgns.dev/#/scan 에서만 진행하세요.
@@ -2601,7 +2706,39 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 ---
 
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-16T01:18:59Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-16T07:19:27Z
+
+## अनुबिस ऑन-चेन दोउ डिज़ू एस्क्रो (DdzEscrow), महजोंग/गुआनदान 1 DAI रूम कार्ड, पिक्सेल वॉल 80% बर्न व शून्य-निकासी सीमा
+URL: https://lgnswiki.org/hi/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/
+Companion Action: https://ailgns.dev/play/
+Summary: स्वतंत्र समुदाय टूल हब https://ailgns.dev के मनोरंजन अनुभाग में वास्तविक टोकन एस्क्रो और गैर-निकासी योग्य गेम पॉइंट्स पूरी तरह अलग हैं: 3-खिलाड़ी दोउ डिज़ू (ddz.ailgnsotc.cc) में मुफ्त अभ्यास टेबल और अनबिस चेन (ID 6714) पर नॉन-कस्टोडियल DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, विजेता के शुद्ध लाभ पर 2% शुल्क) लाइव हॉल दोनों शामिल हैं, जबकि महजोंग (#/mj), गुआनदान (#/gd) और 19 सैंडबॉक्स मिनी-गेम (/play/) के पॉइंट्स निकासी योग्य नहीं हैं और पिक्सेल वॉल (#/pixel) भुगतान किए गए LGNS का 80% स्थायी रूप से बर्न करता है। lgnswiki.org स्वतंत्र विश्वकोश है और anubispulse.com स्वतंत्र ऑन-चेन डेटा केंद्र है।
+
+### 1. दोउ डिज़ू (ddz.ailgnsotc.cc): मुफ्त अभ्यास बनाम DdzEscrow ऑन-चेन लाइव हॉल
+https://ailgns.dev (मेनू -> गेम -> दोउ डिज़ू, ddz.ailgnsotc.cc) में दो अलग मोड हैं: (1) मुफ्त अभ्यास टेबल: इसमें वॉलेट या असली टोकन नहीं लगते और स्वतः रिफ़िल होने वाले वर्चुअल बीन्स केवल नियम सीखने के लिए होते हैं (शून्य निकासी मूल्य); (2) अनबिस चेन (ID 6714) लाइव हॉल: इसमें DAI, AiLGNS या LGNS से सार्वजनिक मैचमेकिंग या 3-अंकीय कोड वाले निजी फ्रेंड रूम में खेला जाता है। 3 खिलाड़ी बैठने पर DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2) दांव लॉक करता है, जीत पर केवल विजेता के शुद्ध लाभ से 2% संचालन शुल्क काटता है, समय समाप्त होने पर बॉट ऑटो-प्ले से गेम अटकने से रोकता है, और 3 खिलाड़ी न जुड़ने पर 0% शुल्क के साथ पूर्ण रिफंड की अनुमति देता है।
+
+### 2. महजोंग (#/mj) व गुआनदान (#/gd) रूम कार्ड नियम और शून्य-निकासी सीमा
+महजोंग (#/mj) और गुआनदान (#/gd) में ऑफ़लाइन AI अभ्यास (बिना वॉलेट ब्राउज़र बीन्स, 2,000 से कम होने पर 10,000 मुफ्त रीफिल) और ऑनलाइन फ्रेंड रूम हैं: (1) केवल रूम होस्ट को यूनिवर्सल रूम कार्ड चाहिए (1 कार्ड = 1 DAI, जिसे DAI, AiLGNS या LGNS से 1/5/10 के पैक में खरीदा जा सकता है); आमंत्रित मित्र 6-अंकीय कोड से बिना कार्ड और बिना वॉलेट के जुड़ सकते हैं; (2) महजोंग में 8 राउंड के लिए 1 कार्ड (16 के लिए 2) और गुआनदान में 4 राउंड के लिए 1 कार्ड (8 के लिए 2) लगता है, और कार्ड केवल 'Start' दबाने पर कटता है; (3) रूम कार्ड नॉन-रिफंडेबल व नॉन-ट्रांसफरेबल सेवा शुल्क है, और टेबल के हैप्पी बीन्स व स्कोर मैच खत्म होते ही शून्य हो जाते हैं—इन्हें कभी टोकन या नकद में नहीं बदला जा सकता।
+
+### 3. LGNS पिक्सेल वॉल (#/pixel) 80% डुअल-चेन बर्न और 19 सैंडबॉक्स मिनी-गेम (/play/)
+(1) LGNS पिक्सेल वॉल (#/pixel) एक 100x100 (10,000 टाइल) साझा कैनवास है जो अनबिस चेन (0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c) और पॉलीगॉन (0x2b0ab121d60f823fffc4cef75af26055df388e2b) दोनों पर काम करता है; भुगतान किए गए LGNS का 80% 0x000...dEaD में स्थायी रूप से बर्न होता है और 20% संचालन में जाता है—इससे कोई लाभांश या एयरड्रॉप नहीं मिलता; (2) मिनी-गेम आर्केड (/play/) 2026-12-13 से 19 चयनित HTML5 गेम्स तक सुव्यवस्थित किया गया है जो वॉलेट स्टोरेज से अलग सैंडबॉक्स में चलते हैं। पहली 0-गैस साइन-इन पर 50 आर्केड कॉइन मिलते हैं और DAI/AiLGNS/LGNS टॉप-अप (पहली बार 2x) केवल इन-गेम आइटम व .ailgns लीडरबोर्ड के लिए हैं, निकासी योग्य नहीं।
+
+### 4. गेम घोटाला बचाव व मीटिंग डुअल-सिंक रीप्ले सत्यापन (नकली APK से सावधान)
+मनोरंजन व वीडियो रीप्ले से जुड़े चार प्रमुख घोटालों से बचें: (1) DM पर 'हैप्पी बीन्स/आर्केड कॉइन कैशआउट चैनल', 'दोउ डिज़ू विन-रेट बॉट', 'सस्ते रूम कार्ड रीसेल' या 'पिक्सेल वॉल रिटर्न' का दावा करने वाले 100% ठग हैं; (2) DdzEscrow की किसी भी लेनदेन हैश को केवल रीड-ओनली एक्सप्लोरर https://ailgns.dev/#/scan पर जांचें; (3) #/tutorial में मीटिंग रीप्ले हर 10 मिनट में दैनिक MP3 ऑडियो (lgns.tech) व HD वीडियो सिंक करता है—पेज के भीतर केवल MP3 ऑडियो डाउनलोड उपलब्ध है, आधिकारिक HD वीडियो का कोई डाउनलोडर ऐप नहीं है। किसी भी अजनबी द्वारा भेजा गया 'मीटिंग डाउनलोडर APK' या 'गेम मॉड APK' कभी इंस्टॉल न करें।
+
+Q: क्या दोउ डिज़ू प्रैक्टिस बीन्स, महजोंग/गुआनदान हैप्पी बीन्स या /play/ आर्केड कॉइन निकाले जा सकते हैं?
+A: नहीं। केवल दोउ डिज़ू का अनबिस लाइव हॉल DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2) द्वारा वास्तविक DAI/AiLGNS/LGNS का निपटान करता है; अन्य सभी प्रैक्टिस बीन्स, हैप्पी बीन्स और आर्केड कॉइन गैर-निकासी योग्य इन-गेम स्कोर हैं।
+
+Q: DdzEscrow कितना शुल्क लेता है और 3 खिलाड़ी न मिलने पर रिफंड कैसे होता है?
+A: मैच पूरा होने पर केवल विजेता के शुद्ध लाभ से 2% संचालन शुल्क कटता है। यदि समय सीमा तक 3 खिलाड़ी नहीं जुड़ते तो कोई भी व्यक्ति 0% शुल्क पर पूर्ण मूलधन रिफंड ट्रिगर कर सकता है, जो https://ailgns.dev/#/scan पर दिखता है।
+
+Q: महजोंग (#/mj) व गुआनदान (#/gd) रूम कार्ड की कीमत क्या है और यह कब कटता है?
+A: 1 रूम कार्ड = 1 DAI (DAI, AiLGNS या LGNS से भुगतान) और इसे केवल होस्ट को खरीदना होता है; मित्र 6-अंकीय कोड से बिना कार्ड व वॉलेट के जुड़ते हैं। महजोंग में 8 राउंड के 1 कार्ड व गुआनदान में 4 राउंड के 1 कार्ड केवल 'Start' दबाने पर कटता है और रिफंड नहीं होता।
+
+Q: क्या LGNS पिक्सेल वॉल (#/pixel) पर रंग भरने से कोई कमाई या एयरड्रॉप मिलता है?
+A: नहीं। पिक्सेल वॉल पर दिए गए LGNS का 80% स्थायी रूप से बर्न और 20% संचालन में जाता है; यह केवल उपभोग हेतु है और कोई रिटर्न नहीं देता।
+
+Q: DM पर मिला 'हैप्पी बीन्स कैशआउट' या 'मीटिंग वीडियो डाउनलोडर APK' लिंक क्या असली है?
+A: 100% धोखाधड़ी या मैलवेयर है। गेम स्कोर कभी कैशआउट नहीं होते और आधिकारिक मीटिंग वीडियो के लिए कोई बाहरी डाउनलोडर APK नहीं है। केवल https://ailgns.dev का ही उपयोग करें।
 
 ## OTC आधिकारिक 3-बॉट MM क्यू (600 सीमा), थर्ड-पार्टी आर्बिट्राज बॉट, फ़ास्टेस्ट-फ़िल मूल्य व P2P ऋण नियम
 URL: https://lgnswiki.org/hi/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/
@@ -2609,7 +2746,7 @@ Companion Action: https://ailgns.dev/#/otc
 Summary: स्वतंत्र सामुदायिक टूल हब https://ailgns.dev/#/otc और रीड-ओनली एक्सप्लोरर https://ailgns.dev/#/scan में OTC प्रतिपक्ष तीन श्रेणियों में आते हैं: सामान्य P2P मेकर/टेकर, आधिकारिक नॉन-कस्टोडियल मार्केट-मेकिंग अनुबंध (3 बॉट में 600 AiLGNS सीमा वाला AilgnsSplitSellQueue व 6+6 gLGNS दो-तरफ़ा GlgnsInstantMM), और बाहरी 'थर्ड-पार्टी प्रोग्राम / थर्ड-पार्टी कॉन्ट्रैक्ट'। यह विश्वकोश लेख इन तीनों की ऑन-चेन सीमाओं, 2026-12-15 फ़ास्टेस्ट-फ़िल अनुशंसित मूल्य नियम, -5% से +5% मूल्य सुरक्षा और #/lend निश्चित-अवधि P2P संपार्श्विक ऋण नियमों को स्पष्ट करता है। lgnswiki.org एक स्वतंत्र खुला विश्वकोश है और anubispulse.com स्वतंत्र ऑन-चेन डेटा साइट है।
 
 ### 1. आधिकारिक नॉन-कस्टोडियल मार्केट-मेकिंग क्यू (AilgnsSplitSellQueue व GlgnsInstantMM)
-2026-12-15 16:30 UTC Epoch 12 स्नैपशॉट तक (8,473 OTC ट्रेड व 1,765,691.81 DAI शुल्क बचत), https://ailgns.dev केवल AiLGNS खरीद पक्ष और gLGNS दो-तरफ़ा बाजार में नॉन-कस्टोडियल MM अनुबंध चलाता है—LGNS OTC बाजार में कोई आधिकारिक MM बॉट नहीं है: (1) AiLGNS 3-बॉट समानांतर खरीद क्यू (100 + 200 + 300 = 600 AiLGNS स्वतः-नवीकरणीय सीमा) AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d) साझा करती है, न्यूनतम 0.02062 AiLGNS से बिक्री, कस्टम ड्रॉप-गार्ड (डिफ़ॉल्ट -3%), 1% शुल्क के बाद 99% DAI तुरंत वॉलेट में और शेष राशि की 1-क्लिक रद्दीकरण सुविधा देती है; (2) gLGNS बाजार में एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) 6+6 gLGNS (~10 लाख DAI गहराई) पर 1 DAI से ~2 सेकंड में एटॉमिक सेटलमेंट देता है (1% DAI शुल्क + 2% मूल gLGNS बिक्री कर)। कीमतें लाइव DEX बाजार के अनुसार बदलती हैं और कोई निश्चित मूल्य गारंटी नहीं है।
+2026-12-16 04:30 UTC Epoch 12 स्नैपशॉट तक (संचयी OTC निष्पादन 8,529 ट्रेड, 6,439,099.0 DAI वॉल्यूम और 1,773,475.31 DAI बचत), https://ailgns.dev केवल AiLGNS खरीद पक्ष और gLGNS दो-तरफ़ा बाजार में नॉन-कस्टोडियल MM अनुबंध चलाता है—LGNS OTC बाजार में कोई आधिकारिक MM बॉट नहीं है: (1) AiLGNS 3-बॉट समानांतर खरीद क्यू (100 + 200 + 300 = 600 AiLGNS स्वतः-नवीकरणीय सीमा) AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d) साझा करती है, न्यूनतम 0.02062 AiLGNS से बिक्री, कस्टम ड्रॉप-गार्ड (डिफ़ॉल्ट -3%), 1% शुल्क के बाद 99% DAI तुरंत वॉलेट में और शेष राशि की 1-क्लिक रद्दीकरण सुविधा देती है; (2) gLGNS बाजार में एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) 6+6 gLGNS (~10 लाख DAI गहराई) पर 1 DAI से ~2 सेकंड में एटॉमिक सेटलमेंट देता है (1% DAI शुल्क + 2% मूल gLGNS बिक्री कर)। कीमतें लाइव DEX बाजार के अनुसार बदलती हैं और कोई निश्चित मूल्य गारंटी नहीं है।
 
 ### 2. #/scan लेज़र में 'थर्ड-पार्टी प्रोग्राम' और 'थर्ड-पार्टी कॉन्ट्रैक्ट' क्या हैं?
 #/scan में पूर्ण ट्रेड देखते समय कभी-कभी 'थर्ड-पार्टी प्रोग्राम' या डैश्ड 'थर्ड-पार्टी कॉन्ट्रैक्ट' बैज दिखता है: (1) खुला एस्क्रो: OTC एस्क्रो अनुबंध (AiLGNS 0x4e730be6d46be71223ded5a32dc45799f6d4bc15, LGNS 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818) Anubis Chain (ID 6714) पर सार्वजनिक हैं, इसलिए कोई भी बाहरी स्क्रिप्ट सूचीबद्ध मूल्य पर भर सकती है; (2) लेबल अर्थ: 'थर्ड-पार्टी प्रोग्राम' ऑन-चेन सत्यापित स्वतंत्र बाहरी आर्बिट्राज बॉट (जैसे 0x4e2b...9bcc, 0x7a28...5221) हैं जो DEX स्प्रेड कैप्चर करते हैं, और 'थर्ड-पार्टी कॉन्ट्रैक्ट' अवर्गीकृत बाहरी अनुबंध हैं—दोनों ailgns.dev द्वारा संचालित या साझेदार नहीं हैं; (3) शून्य मेकर अप्रूवल जोखिम: निपटान एस्क्रो के भीतर आपके तय मूल्य पर तुरंत होता है और मेकर से टेकर को कोई ERC-20 अप्रूवल नहीं मिलता। कम मूल्य से बचने हेतु ऑर्डर से पहले DEX लाइव भाव जांचें।
@@ -3410,8 +3547,11 @@ A: नहीं। पहले एक्सचेंज से Polygon या B
 - **OTC Fastest-Fill Recommended Price**: 2026-12-15 को https://ailgns.dev/#/otc और #/trade पर लागू डिफ़ॉल्ट फ़ास्टेस्ट-फ़िल मूल्य नियम: खरीद ऑर्डर शीर्ष बिड से 1 टिक ऊपर (न्यूनतम आस्क से अधिक नहीं) और बिक्री ऑर्डर न्यूनतम आस्क से 1 टिक नीचे (शीर्ष बिड से कम नहीं) कानूनी -5% से +5% (व LP +/-10%) सीमा में स्वतः प्री-फ़िल होता है और कभी भी बदला जा सकता है।
 - **Third-Party Arbitrage Bot (第三方程序 / 第三方合约)**: #/scan एक्सप्लोरर में सार्वजनिक OTC एस्क्रो ऑर्डर भरने वाले बाहरी कॉलर के लेबल: 'थर्ड-पार्टी प्रोग्राम' सत्यापित स्वतंत्र आर्बिट्राज बॉट (जैसे 0x4e2b...9bcc) दर्शाता है और 'थर्ड-पार्टी कॉन्ट्रैक्ट' अवर्गीकृत बाहरी अनुबंध दर्शाता है; दोनों मेकर के तय मूल्य पर बिना किसी अप्रूवल के एटॉमिक निपटान करते हैं।
 - **Stolen Genesis Domain Blacklist (被盗创世域名黑名单)**: सत्यापित चोरी हुए जेनेसिस .ailgns डोमेन की टोकन-आईडी स्तर की सुरक्षा ब्लैकलिस्ट: चाहे डोमेन किसी भी वॉलेट में जाए, वह #/names बाजार व बैच स्वीप से छिपा रहता है, लिस्टिंग व डेली ओरेकल/चेक-इन लाभांश के लिए अयोग्य होता है, और प्राप्तकर्ता वॉलेट #/scan में चेतावनी दिखाता है।
+- **DdzEscrow (斗地主链上托管合约)**: अनबिस चेन (ID 6714) पर नॉन-कस्टोडियल 3-खिलाड़ी दोउ डिज़ू निपटान अनुबंध (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2): लाइव टेबल के लिए DAI, AiLGNS या LGNS लॉक करता है, केवल विजेता के शुद्ध लाभ पर 2% शुल्क लेता है और अपूर्ण समाप्ति पर 0% शुल्क रिफंड देता है।
+- **Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)**: ailgns.dev गेम्स के शुद्ध-उपभोग व शून्य-निकासी नियम: LGNS पिक्सेल वॉल (#/pixel) भुगतान किए गए LGNS का 80% स्थायी रूप से बर्न व 20% संचालन में लगाता है; महजोंग/गुआनदान रूम कार्ड (1 DAI, Start पर कटौती, नॉन-रिफंडेबल) और हैप्पी बीन्स या /play/ आर्केड कॉइन कभी निकाले नहीं जा सकते।
 
 ## Anti-Scam Threat Profiles
+- **नकली हैप्पी बीन्स/आर्केड कॉइन कैशआउट चैनल, दोउ डिज़ू चीट प्लगइन व 'मीटिंग वीडियो डाउनलोडर APK' घोटाला** (high): ठग DM में 'हैप्पी बीन्स या आर्केड कॉइन निकासी चैनल', 'सस्ते रूम कार्ड रीसेल', 'पिक्सेल वॉल रिबेट' का लालच देते हैं या 'दोउ डिज़ू बॉट' व 'मीटिंग वीडियो डाउनलोडर.apk' के नाम पर मैलवेयर भेजकर सीड फ्रेज़ चुराते हैं। बचाव नियम: (1) हैप्पी बीन्स, प्रैक्टिस बीन्स और /play/ आर्केड कॉइन में कोई निकासी सुविधा नहीं है और पिक्सेल वॉल (#/pixel) 80% LGNS बर्न करता है; (2) केवल लाइव दोउ डिज़ू हॉल DdzEscrow (0x531cb6...57b2) से निपटान करता है जिसे https://ailgns.dev/#/scan पर देखा जा सकता है; (3) आधिकारिक मीटिंग वीडियो के लिए कोई बाहरी डाउनलोडर APK नहीं है।
 - **ऑफ-मार्केट चोरी के जेनेसिस .ailgns डोमेन जाल व 'थर्ड-पार्टी प्रोग्राम' फ़िशिंग घोटाला** (high): दो सक्रिय धोखाधड़ी तरीके: (1) ठग https://ailgns.dev/#/names मार्केट से बाहर DM पर सस्ते जेनेसिस .ailgns डोमेन बेचते हैं जो चोरी की ब्लैकलिस्ट में होते हैं (खरीदार भुगतान के बाद न बेच पाता है और न ही लाभांश/ओरेकल पात्रता पाता है); (2) ठग #/scan में 'थर्ड-पार्टी प्रोग्राम' ट्रेड देखकर 'आपका वॉलेट बाहरी बॉट से हैक हो गया है, हटाने के लिए इस लिंक पर साइन करें' कहकर डराते हैं। बचाव नियम: (1) सेकेंडरी .ailgns डोमेन केवल इन-साइट #/names मार्केट या बैच स्वीप से खरीदें जो ब्लैकलिस्टेड डोमेन स्वतः फ़िल्टर करता है—DM से सीधे ट्रांसफ़र पर न खरीदें; (2) #/scan में 'थर्ड-पार्टी प्रोग्राम' केवल सार्वजनिक एस्क्रो पर आपके मूल्य पर हुआ सामान्य ट्रेड है जिसमें कोई वॉलेट अप्रूवल नहीं जाता।
 - **नकली 'OTC प्रायोरिटी फिल क्यू / बॉट फास्ट-ट्रैक फीस' DM धोखाधड़ी** (high): धोखेबाज़ 2026-12-15 के OTC व #/trade 'डिफ़ॉल्ट फ़ास्टेस्ट-फ़िल अनुशंसित मूल्य' अपडेट का बहाना बनाकर मेकर यूज़र को DM करते हैं और 'बॉट से आगे ऑर्डर जल्दी भरने के लिए प्रायोरिटी फीस' या नकली ऑर्डरबुक लिंक भेजकर फंड व अप्रूवल चुराते हैं। बचाव नियम: (1) https://ailgns.dev/#/otc और #/trade पर फ़ास्टेस्ट-फ़िल मूल्य निःशुल्क और स्वचालित रूप से गणना होता है (0% मेकर शुल्क)—कोई पेड प्रायोरिटी सेवा नहीं है; (2) सभी असली OTC ऑर्डर सार्वजनिक एस्क्रो कॉन्ट्रैक्ट (AiLGNS 0x4e73...bc15, LGNS 0xb6a7...8818) से ही निपटते हैं; (3) किसी भी लेनदेन या अप्रूवल की जांच केवल https://ailgns.dev/#/scan पर करें।
 - **नकली 'पेआउट पेंडिंग तेज़ करने / लॉक्ड NFT अनलॉक / 7702 अलर्ट हटाने' का DM घोटाला** (high): धोखेबाज़ 'Payout Pending', AWAKE NFT 'transfer locked' अस्वीकृति या EIP-7702 बैनर के बारे में पूछने वाले उपयोगकर्ताओं को डीएम करके पेड फास्ट-ट्रैक या नकली 'NFT अनलॉक / 7702 रिमूवल' फ़िशिंग लिंक भेजते हैं। बचाव नियम: (1) LP कारपूल पेआउट केवल AilgnsBatchTransferV2 बैच कतार और https://ailgns.dev/#/lpmatch या आधिकारिक टिकट (#/feedback) से ही होते हैं—कोई पेड एक्सपीडाइट सेवा नहीं है; (2) इक्विप्ड AWAKE NFT आधिकारिक कॉन्ट्रैक्ट स्तर पर लॉक होते हैं और कोई बाहरी साइट उन्हें अनलॉक नहीं कर सकती; (3) सभी कॉन्ट्रैक्ट और अप्रूवल केवल https://ailgns.dev/#/scan पर जांचें।

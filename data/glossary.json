@@ -544,6 +544,22 @@
       "en": "Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from Genesis check-in dividends, Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.",
       "ko": "도난이 확인된 제네시스 .ailgns 도메인의 토큰 ID 기준 블랙리스트입니다. 어느 지갑으로 이동하든 #/names 마켓 노출·매도 등록·일괄 매입이 차단되고 출석 배당·데일리 오라클·토큰 소각 자격에서 제외되며 수신 주소는 #/scan 에 도난 의심 경고가 표시됩니다.",
       "hi": "सत्यापित चोरी हुए जेनेसिस .ailgns डोमेन की टोकन-आईडी स्तर की सुरक्षा ब्लैकलिस्ट: चाहे डोमेन किसी भी वॉलेट में जाए, वह #/names बाजार व बैच स्वीप से छिपा रहता है, लिस्टिंग व डेली ओरेकल/चेक-इन लाभांश के लिए अयोग्य होता है, और प्राप्तकर्ता वॉलेट #/scan में चेतावनी दिखाता है।"
+    },
+    {
+      "id": "ddz-escrow-contract",
+      "term": "DdzEscrow (斗地主链上托管合约)",
+      "zh": "部署于 Anubis 链（Chain ID 6714）的无托管三人斗地主结算合约（0x531cb6e05654082757a7a32a7822ff2c6f9f57b2）：支持 DAI、AiLGNS、LGNS 锁定本金与实时结算，仅向赢家净收益收取 2% 运营费，未满 3 人锁定超时可免许可 0% 手续费全额退回；与零资金的「免费模拟体验桌」完全隔离。",
+      "en": "Non-custodial 3-player Dou Dizhu settlement contract on Anubis Chain (ID 6714) at 0x531cb6e05654082757a7a32a7822ff2c6f9f57b2: escrows DAI, AiLGNS, or LGNS stakes for live tables, takes a 2% operational fee solely on the winner's net profit, and allows permissionless 0%-fee full refunds when rooms expire unfilled; fully isolated from the zero-token practice table.",
+      "ko": "Anubis 체인(ID 6714)에 배포된 무수탁 3인 도우디주 정산 컨트랙트(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2)입니다. DAI·AiLGNS·LGNS 판돈을 잠금 정산하며 승자 순수익의 2%만 수수료로 공제하고 미충족 만료 시 0% 전액 환불을 지원합니다.",
+      "hi": "अनबिस चेन (ID 6714) पर नॉन-कस्टोडियल 3-खिलाड़ी दोउ डिज़ू निपटान अनुबंध (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2): लाइव टेबल के लिए DAI, AiLGNS या LGNS लॉक करता है, केवल विजेता के शुद्ध लाभ पर 2% शुल्क लेता है और अपूर्ण समाप्ति पर 0% शुल्क रिफंड देता है।"
+    },
+    {
+      "id": "pixel-wall-and-room-card-boundary",
+      "term": "Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)",
+      "zh": "ailgns.dev 娱乐板块的纯消耗与非提现规则：LGNS 像素墙（#/pixel，Anubis 0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c / Polygon 0x2b0ab121d60f823fffc4cef75af26055df388e2b）将 80% 付款 LGNS 永久销毁、20% 运营；麻将/掼蛋通用房卡 1 张 = 1 DAI（按开始才扣，不可退转），桌内欢乐豆及 /play/ 乐园币均不可提现。",
+      "en": "Pure-consumption and zero-cashout rules across ailgns.dev games: the LGNS Pixel Wall (#/pixel; Anubis 0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c, Polygon 0x2b0ab121d60f823fffc4cef75af26055df388e2b) burns 80% of paid LGNS and allocates 20% to ops; Mahjong/Guandan room cards cost 1 DAI each (deducted on Start, non-refundable), and Happy Beans or /play/ Arcade Coins cannot be withdrawn.",
+      "ko": "ailgns.dev 게임 섹션의 순수 소비 및 출금 불가 규정입니다. LGNS 픽셀월(#/pixel)은 결제 LGNS의 80%를 영구 소각하고 20%를 운영에 사용하며, 마작/관단 룸카드(1 DAI, 시작 시 차감·환불 불가)와 해피빈즈·아케이드 코인은 출금이 불가능합니다.",
+      "hi": "ailgns.dev गेम्स के शुद्ध-उपभोग व शून्य-निकासी नियम: LGNS पिक्सेल वॉल (#/pixel) भुगतान किए गए LGNS का 80% स्थायी रूप से बर्न व 20% संचालन में लगाता है; महजोंग/गुआनदान रूम कार्ड (1 DAI, Start पर कटौती, नॉन-रिफंडेबल) और हैप्पी बीन्स या /play/ आर्केड कॉइन कभी निकाले नहीं जा सकते।"
     }
   ]
 }

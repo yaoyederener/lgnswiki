@@ -1,9 +1,51 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-16T01:18:59Z",
-  "total_answers": 968,
+  "updated_utc": "2026-12-16T07:19:27Z",
+  "total_answers": 1004,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "斗地主模拟豆、麻将/掼蛋欢乐豆和 /play/ 乐园币能提现或换成 LGNS/DAI 吗？",
+      "answer": "全部不能。除斗地主「Anubis 链实战大厅」由 DdzEscrow 托管合约按真实代币实时结算外，斗地主模拟桌的模拟豆、麻将与掼蛋的欢乐豆/积分、以及小游戏厅的乐园币均属于纯游戏内虚拟分值，不可提现、不可转赠、也不可兑换任何链上代币。",
+      "source_url": "https://lgnswiki.org/zh/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "zh",
+      "question": "欢乐不洗牌斗地主链上实战大厅收多少手续费？未满 3 人怎么退币？",
+      "answer": "实战大厅支持 DAI、AiLGNS、LGNS 结算，仅在牌局正常结束后向赢家净收益收取 2% 运营手续费。若开局前未凑齐 3 人导致锁定超时，任何人均可触发合约按 0% 手续费全额原路退回锁定本金，并在 https://ailgns.dev/#/scan 公开可查。",
+      "source_url": "https://lgnswiki.org/zh/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "zh",
+      "question": "麻将（#/mj）和掼蛋（#/gd）房卡多少钱？什么时候扣除？好友要买吗？",
+      "answer": "通用房卡 1 张 = 1 DAI（可用 DAI、AiLGNS 或 LGNS 支付），仅房主开房需要；受邀好友输入 6 位房号即可加入，无需房卡也无需连钱包。麻将 1 张开 8 局（2 张 16 局），掼蛋 4 局用 1 张（8 局用 2 张），仅在房主点「开始」时扣卡，开打前解散不扣；房卡一经购买不退不转。",
+      "source_url": "https://lgnswiki.org/zh/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "zh",
+      "question": "在 LGNS 像素墙（#/pixel）花 LGNS 涂格子能赚钱或领空投吗？",
+      "answer": "不能。像素墙是 100×100 的双链纯消耗画板（Anubis 与 Polygon 链均支持），付款 LGNS 的 80% 永久销毁、20% 用于运营维护，只消耗不返币，也没有额外分红或空投承诺。",
+      "source_url": "https://lgnswiki.org/zh/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "zh",
+      "question": "有人私信发「麻将欢乐豆变现渠道」或「会议视频离线下载 APK」，可信吗？",
+      "answer": "100% 是诈骗或木马程序。麻将与小游戏积分不可变现，#/tutorial 的官方会议视频也不开放外部安装包下载（仅每日会议 MP3 音频可在网页端直接保存）。一切功能仅认 https://ailgns.dev，勿点击或安装任何陌生安装包。",
+      "source_url": "https://lgnswiki.org/zh/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "zh",
+      "question": "Anubis 链上斗地主托管（DdzEscrow）、麻将/掼蛋 1 DAI 房卡、像素墙 80% 销毁与游戏积分不可提现边界百科",
+      "answer": "在独立社区工具站 https://ailgns.dev 的「销毁乐园」板块中，娱乐与链上资金存在严格边界：三人联机「欢乐不洗牌斗地主（ddz.ailgnsotc.cc）」分为零资金的免费模拟桌，以及由 Anubis 链（Chain ID 6714）非托管合约 DdzEscrow（0x531cb6e05654082757a7a32a7822ff2c6f9f57b2）锁定结算、赢家净收益扣 2% 运营费的实战大厅；而血流成河麻将（#/mj）、掼蛋（#/gd）及 19 款沙箱小游戏（/play/）的欢乐豆与乐园币纯属本地或游戏内记分，绝不可提现或兑换任何代币；像素墙（#/pixel）则将 80% 付款 LGNS 永久销毁、20% 用于运营。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+      "source_url": "https://lgnswiki.org/zh/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
     {
       "lang": "zh",
       "question": "在 #/scan 账本看到自己的 OTC 挂单被「第三方程序」或「第三方合约」买走，钱包会被盗吗？",
@@ -1469,6 +1511,27 @@
     },
     {
       "lang": "zh",
+      "question": "What is DdzEscrow (斗地主链上托管合约)?",
+      "answer": "部署于 Anubis 链（Chain ID 6714）的无托管三人斗地主结算合约（0x531cb6e05654082757a7a32a7822ff2c6f9f57b2）：支持 DAI、AiLGNS、LGNS 锁定本金与实时结算，仅向赢家净收益收取 2% 运营费，未满 3 人锁定超时可免许可 0% 手续费全额退回；与零资金的「免费模拟体验桌」完全隔离。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#ddz-escrow-contract",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)?",
+      "answer": "ailgns.dev 娱乐板块的纯消耗与非提现规则：LGNS 像素墙（#/pixel，Anubis 0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c / Polygon 0x2b0ab121d60f823fffc4cef75af26055df388e2b）将 80% 付款 LGNS 永久销毁、20% 运营；麻将/掼蛋通用房卡 1 张 = 1 DAI（按开始才扣，不可退转），桌内欢乐豆及 /play/ 乐园币均不可提现。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#pixel-wall-and-room-card-boundary",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒麻将欢乐豆/乐园币提现通道、斗地主外挂及「会议视频下载 APK」诈骗",
+      "answer": "诈骗分子在群聊或私信兜售「麻将欢乐豆/乐园币高倍提现通道」「低价代充房卡」「像素墙涂色返利」，或发送所谓「斗地主记牌器外挂」「每日会议高清视频离线下载器.apk」诱骗用户安装并导入助记词。 防骗核验：① 麻将/掼蛋欢乐豆、斗地主模拟豆与 /play/ 乐园币均绝对不可提现，像素墙（#/pixel）80% 销毁且无任何返利；② 仅斗地主 Anubis 链实战大厅经 DdzEscrow（0x531cb6...57b2）结算并在 https://ailgns.dev/#/scan 可查；③ #/tutorial 会议视频不开放外部安装包下载（仅每日 MP3 音频支持网页保存），切勿安装任何陌生 APK。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-game-cashout-room-card-and-plugin-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "私下低价收购「被盗创世 .ailgns 域名」陷阱与借账本「第三方程序」标签恐吓诈骗",
       "answer": "两类高频风险：① 骗子或销赃者绕开 https://ailgns.dev/#/names 市场，在私聊或场外低价兜售已被列入「被盗创世域名黑名单」的 .ailgns 域名（买方付款后才发现无法在市场挂单、也不算创世/预言家/分红资格）；② 骗子看到用户在 #/scan 账本出现「第三方程序」吃单记录，冒充客服恐吓「你的钱包被外部机器人入侵了，快点链接授权解除/交解冻费」。 防骗核验：① 购买二手 .ailgns 域名务必走站内域名市场与批量扫单合约（系统自动屏蔽黑名单域名，且无管理员、交易原子交割），切勿私下点对点直接转账买号；② 账本里的「第三方程序 / 第三方合约」只是外部脚本按你挂的价格在 OTC 托管合约里买了币，DAI 已进你钱包且未给对方任何授权，绝不需要花钱“解绑”；发现异常随时在 https://ailgns.dev/#/scan 检查授权并仅通过官方页面提交工单。",
       "source_url": "https://lgnswiki.org/zh/security/#stolen-genesis-domain-and-third-party-bot-phishing",
@@ -1718,6 +1781,48 @@
       "answer": "官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "Can Dou Dizhu practice beans, Mahjong/Guandan Happy Beans, or /play/ Arcade Coins be withdrawn for DAI or LGNS?",
+      "answer": "No. Only the Anubis Live Hall of Dou Dizhu settles real staked DAI/AiLGNS/LGNS via DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2). Practice beans, Mahjong/Guandan Happy Beans, and Arcade Coins are strictly non-withdrawable, non-transferable in-game points.",
+      "source_url": "https://lgnswiki.org/en/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "en",
+      "question": "What fee does DdzEscrow charge, and what happens if a 3-player table never fills?",
+      "answer": "DdzEscrow deducts a 2% operational fee solely from the winner's net profit upon match completion. If fewer than 3 players lock in before the deadline, anyone can trigger a permissionless 0%-fee full refund of locked principal, verifiable on https://ailgns.dev/#/scan.",
+      "source_url": "https://lgnswiki.org/en/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "en",
+      "question": "How much are Mahjong (#/mj) and Guandan (#/gd) room cards, and when are they charged?",
+      "answer": "Universal room cards cost 1 DAI each (payable in DAI, AiLGNS, or LGNS) and are required only for the host—friends join via a 6-digit room code without cards or wallets. Mahjong uses 1 card per 8 hands (2 per 16) and Guandan uses 1 card per 4 hands (2 per 8). Cards are deducted only when pressing Start and are non-refundable.",
+      "source_url": "https://lgnswiki.org/en/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "en",
+      "question": "Does painting tiles on the LGNS Pixel Wall (#/pixel) generate yield or rewards?",
+      "answer": "No. The 100x100 Pixel Wall on Anubis and Polygon permanently burns 80% of paid LGNS and allocates 20% to operations. It is purely consumptive with zero yield or token payout.",
+      "source_url": "https://lgnswiki.org/en/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "en",
+      "question": "Is a DM offering a 'Happy Beans cashout bridge' or 'Meeting Video Downloader APK' legitimate?",
+      "answer": "No, 100% scam or malware. Game points have zero cashout mechanism, and official meeting videos in #/tutorial cannot be downloaded via external apps (only daily MP3 audio has an in-page download button). Use only https://ailgns.dev.",
+      "source_url": "https://lgnswiki.org/en/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "en",
+      "question": "Anubis On-Chain Dou Dizhu Escrow (DdzEscrow), Mahjong/Guandan Room Cards, 80% Pixel Wall Burn & Zero-Cashout Boundaries",
+      "answer": "Within the entertainment zone of the independent community tools hub https://ailgns.dev, real-token escrow is strictly separated from non-withdrawable game points: 3-player Dou Dizhu (ddz.ailgnsotc.cc) offers both a zero-cost practice table and an Anubis Chain (ID 6714) real-settlement hall powered by non-custodial DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, 2% fee on winner net profit), whereas Mahjong (#/mj), Guandan (#/gd), and 19 sandboxed mini-games (/play/) use strictly non-withdrawable points/coins, and the LGNS Pixel Wall (#/pixel) permanently burns 80% of paid LGNS. lgnswiki.org is an independent encyclopedia; anubispulse.com provides independent on-chain telemetry.",
+      "source_url": "https://lgnswiki.org/en/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
     },
     {
       "lang": "en",
@@ -3170,6 +3275,27 @@
     },
     {
       "lang": "en",
+      "question": "What is DdzEscrow (斗地主链上托管合约)?",
+      "answer": "Non-custodial 3-player Dou Dizhu settlement contract on Anubis Chain (ID 6714) at 0x531cb6e05654082757a7a32a7822ff2c6f9f57b2: escrows DAI, AiLGNS, or LGNS stakes for live tables, takes a 2% operational fee solely on the winner's net profit, and allows permissionless 0%-fee full refunds when rooms expire unfilled; fully isolated from the zero-token practice table.",
+      "source_url": "https://lgnswiki.org/en/glossary/#ddz-escrow-contract",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)?",
+      "answer": "Pure-consumption and zero-cashout rules across ailgns.dev games: the LGNS Pixel Wall (#/pixel; Anubis 0xf1fb8f098979dc29a3020070ac93ef24f1b2ca4c, Polygon 0x2b0ab121d60f823fffc4cef75af26055df388e2b) burns 80% of paid LGNS and allocates 20% to ops; Mahjong/Guandan room cards cost 1 DAI each (deducted on Start, non-refundable), and Happy Beans or /play/ Arcade Coins cannot be withdrawn.",
+      "source_url": "https://lgnswiki.org/en/glossary/#pixel-wall-and-room-card-boundary",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake Game-Point Cashout Channels, Dou Dizhu Cheat Plugins & 'Meeting Video Downloader APK' Scams",
+      "answer": "Scammers DM victims pitching 'high-multiplier Happy Beans or Arcade Coin withdrawal channels', 'discounted room-card resales', 'Pixel Wall rebates', or malicious APKs disguised as 'Dou Dizhu card counters' and 'Daily Meeting HD Video Downloaders' to steal wallet mnemonics. Defense Rules: (1) Happy Beans, Dou Dizhu practice beans, and /play/ Arcade Coins have zero withdrawal mechanisms, and Pixel Wall (#/pixel) burns 80% LGNS with zero rebates; (2) Only the live Dou Dizhu hall settles on-chain via DdzEscrow (0x531cb6...57b2), verifiable at https://ailgns.dev/#/scan; (3) Official meeting videos in #/tutorial never use external downloader APKs (only daily MP3 audio saves in-page).",
+      "source_url": "https://lgnswiki.org/en/security/#fake-game-cashout-room-card-and-plugin-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Off-Market Stolen Genesis .ailgns Domain Traps & 'Third-Party Program' Scare-Phishing",
       "answer": "Two active social-engineering scams: (1) Sellers DM victims offering cheap Genesis .ailgns domains via direct wallet transfer outside https://ailgns.dev/#/names—once paid, the buyer discovers the domain ID is on the Stolen Domain Blacklist (blocked from listing, ineligible for Genesis dividends, Daily Oracle, or token-launch burns); (2) Scammers spot 'Third-Party Program' fills in #/scan and impersonate support claiming 'your wallet was infiltrated by an external bot, click this link to revoke/unfreeze'. Defense Rules: (1) Only buy secondary .ailgns domains through the in-site #/names market or AilgnsNameSweepRouter (which automatically filters out blacklisted domains via atomic escrow)—never buy domains via off-market DMs; (2) A 'Third-Party Program' badge in #/scan only means an external arbitrage caller filled your public OTC order at your posted price with zero wallet approval—ignore anyone demanding fees or signatures to 'remove' it.",
       "source_url": "https://lgnswiki.org/en/security/#stolen-genesis-domain-and-third-party-bot-phishing",
@@ -3419,6 +3545,48 @@
       "answer": "Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT. Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20).",
       "source_url": "https://lgnswiki.org/en/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "도우디주 연습 빈즈, 마작/관단 해피빈즈, /play/ 아케이드 코인을 DAI나 LGNS로 출금할 수 있나요?",
+      "answer": "불가능합니다. DdzEscrow(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2)로 정산되는 도우디주 온체인 실전 홀 외에 연습 빈즈·마작/관단 해피빈즈·아케이드 코인은 모두 출금과 양도가 불가한 게임 내 점수입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "ko",
+      "question": "DdzEscrow 수수료는 얼마이며 3인이 모이지 않으면 어떻게 환불되나요?",
+      "answer": "대국 종료 시 승자의 순수익에서만 2% 운영 수수료가 공제됩니다. 3인이 채워지지 않아 잠금 시간이 만료되면 누구나 수수료 0%로 예치 원금 전액 환불을 호출할 수 있으며 https://ailgns.dev/#/scan 에서 검증됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "ko",
+      "question": "마작(#/mj)과 관단(#/gd) 룸카드 가격과 차감 시점은 어떻게 되나요?",
+      "answer": "공용 룸카드는 1장 = 1 DAI(DAI·AiLGNS·LGNS 결제)이며 방장만 필요합니다. 친구는 6자리 코드로 카드·지갑 없이 참여하며, 마작 8국 1장(16국 2장)·관단 4국 1장(8국 2장)이 '시작' 클릭 시 차감되고 환불되지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "ko",
+      "question": "LGNS 픽셀월(#/pixel)에 LGNS를 쓰면 수익이나 에어드랍을 받나요?",
+      "answer": "아니요. 픽셀월은 결제된 LGNS의 80%를 영구 소각하고 20%를 운영에 사용하는 순수 소비형 캔버스로 어떠한 수익이나 배당도 발생하지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "ko",
+      "question": "DM으로 '해피빈즈 현금화'나 '회의 영상 다운로드 APK' 링크를 받았는데 믿어도 되나요?",
+      "answer": "100% 사기 또는 악성 APK입니다. 게임 포인트는 현금화가 불가능하며 공식 회의 영상도 외부 다운로더를 제공하지 않으니 반드시 https://ailgns.dev 만 이용하세요.",
+      "source_url": "https://lgnswiki.org/ko/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "ko",
+      "question": "Anubis 온체인 도우디주 에스크로(DdzEscrow), 마작/관단 1 DAI 룸카드, 픽셀월 80% 소각 및 게임 포인트 환전 불가 경계 백과",
+      "answer": "독립 커뮤니티 도구 허브 https://ailgns.dev 의 엔터테인먼트 섹션은 실물 토큰 정산과 비환전 점수를 엄격히 분리합니다. 3인 도우디주(ddz.ailgnsotc.cc)는 무료 연습 테이블과 Anubis 체인(ID 6714) 무수탁 컨트랙트 DdzEscrow(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, 승자 순수익 2% 수수료) 실전 홀로 나뉘며, 마작(#/mj)·관단(#/gd)·19종 샌드박스 미니게임(/play/)의 포인트는 출금·전송이 불가능하고 픽셀월(#/pixel)은 결제 LGNS의 80%를 영구 소각합니다. lgnswiki.org는 독립 백과사전이며 anubispulse.com은 독립 온체인 데이터 허브입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
     },
     {
       "lang": "ko",
@@ -4850,6 +5018,27 @@
     },
     {
       "lang": "ko",
+      "question": "What is DdzEscrow (斗地主链上托管合约)?",
+      "answer": "Anubis 체인(ID 6714)에 배포된 무수탁 3인 도우디주 정산 컨트랙트(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2)입니다. DAI·AiLGNS·LGNS 판돈을 잠금 정산하며 승자 순수익의 2%만 수수료로 공제하고 미충족 만료 시 0% 전액 환불을 지원합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#ddz-escrow-contract",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)?",
+      "answer": "ailgns.dev 게임 섹션의 순수 소비 및 출금 불가 규정입니다. LGNS 픽셀월(#/pixel)은 결제 LGNS의 80%를 영구 소각하고 20%를 운영에 사용하며, 마작/관단 룸카드(1 DAI, 시작 시 차감·환불 불가)와 해피빈즈·아케이드 코인은 출금이 불가능합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#pixel-wall-and-room-card-boundary",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 마작 해피빈즈/아케이드 코인 환전 채널, 도우디주 핵 및 '회의 영상 다운로더 APK' 피싱",
+      "answer": "사기범이 DM으로 '해피빈즈·아케이드 코인 고배율 출금 경로', '할인 룸카드 대리 충전', '픽셀월 리베이트'를 미끼로 송금을 요구하거나 '도우디주 승률 보조기'·'일일 회의 영상 다운로더.apk' 설치를 유도해 니모닉 탈취를 시도합니다. 방어 수칙: ① 해피빈즈·연습 빈즈·아케이드 코인은 환전 기능이 전혀 없으며 픽셀월(#/pixel)은 80% 소각으로 배당이 없습니다; ② 도우디주 온체인 실전만 DdzEscrow(0x531cb6...57b2)로 정산되며 https://ailgns.dev/#/scan 에서 확인 가능합니다; ③ 공식 회의 영상은 외부 다운로더 APK를 제공하지 않으니 출처 불명 APK를 절대 설치하지 마세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-game-cashout-room-card-and-plugin-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "장외 도난 제네시스 .ailgns 도메인 매매 사기 및 '제3자 프로그램' 사칭 협박 피싱",
       "answer": "두 가지 빈발 사기 유형: ① https://ailgns.dev/#/names 마켓을 우회해 DM으로 저렴한 제네시스 .ailgns 도메인을 직거래하자고 유도한 뒤, 도난 블랙리스트(마켓 매도 불가·배당/오라클 자격 박탈) 도메인을 떠넘기는 수법; ② #/scan 장부의 '제3자 프로그램' 체결 표기를 보고 '외부 봇이 지갑을 해킹했으니 링크에서 해제/동결 해제를 서명하라'고 속이는 피싱입니다. 방어 수칙: ① 중고 .ailgns 도메인은 반드시 블랙리스트가 자동 차단되는 공식 마켓(#/names) 및 일괄 매입 컨트랙트로만 거래하고 DM 직거래를 피하세요; ② #/scan 의 '제3자 프로그램'은 공개 OTC 에스크로에서 귀하의 호가로 정상 체결한 외부 차익거래 봇일 뿐 지갑 승인이 전혀 필요하지 않으므로 해제 비용이나 서명 요구는 100% 사기입니다.",
       "source_url": "https://lgnswiki.org/ko/security/#stolen-genesis-domain-and-third-party-bot-phishing",
@@ -5099,6 +5288,48 @@
       "answer": "공식 Anubis→Polygon 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속이나 시드 구문을 요구합니다. 또한 TRON TRC20 USDT는 지원되지 않습니다. 7,200블록 확정은 누구도 앞당길 수 없으며, 진행 상태는 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서만 조회하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या दोउ डिज़ू प्रैक्टिस बीन्स, महजोंग/गुआनदान हैप्पी बीन्स या /play/ आर्केड कॉइन निकाले जा सकते हैं?",
+      "answer": "नहीं। केवल दोउ डिज़ू का अनबिस लाइव हॉल DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2) द्वारा वास्तविक DAI/AiLGNS/LGNS का निपटान करता है; अन्य सभी प्रैक्टिस बीन्स, हैप्पी बीन्स और आर्केड कॉइन गैर-निकासी योग्य इन-गेम स्कोर हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "hi",
+      "question": "DdzEscrow कितना शुल्क लेता है और 3 खिलाड़ी न मिलने पर रिफंड कैसे होता है?",
+      "answer": "मैच पूरा होने पर केवल विजेता के शुद्ध लाभ से 2% संचालन शुल्क कटता है। यदि समय सीमा तक 3 खिलाड़ी नहीं जुड़ते तो कोई भी व्यक्ति 0% शुल्क पर पूर्ण मूलधन रिफंड ट्रिगर कर सकता है, जो https://ailgns.dev/#/scan पर दिखता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "hi",
+      "question": "महजोंग (#/mj) व गुआनदान (#/gd) रूम कार्ड की कीमत क्या है और यह कब कटता है?",
+      "answer": "1 रूम कार्ड = 1 DAI (DAI, AiLGNS या LGNS से भुगतान) और इसे केवल होस्ट को खरीदना होता है; मित्र 6-अंकीय कोड से बिना कार्ड व वॉलेट के जुड़ते हैं। महजोंग में 8 राउंड के 1 कार्ड व गुआनदान में 4 राउंड के 1 कार्ड केवल 'Start' दबाने पर कटता है और रिफंड नहीं होता।",
+      "source_url": "https://lgnswiki.org/hi/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या LGNS पिक्सेल वॉल (#/pixel) पर रंग भरने से कोई कमाई या एयरड्रॉप मिलता है?",
+      "answer": "नहीं। पिक्सेल वॉल पर दिए गए LGNS का 80% स्थायी रूप से बर्न और 20% संचालन में जाता है; यह केवल उपभोग हेतु है और कोई रिटर्न नहीं देता।",
+      "source_url": "https://lgnswiki.org/hi/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "hi",
+      "question": "DM पर मिला 'हैप्पी बीन्स कैशआउट' या 'मीटिंग वीडियो डाउनलोडर APK' लिंक क्या असली है?",
+      "answer": "100% धोखाधड़ी या मैलवेयर है। गेम स्कोर कभी कैशआउट नहीं होते और आधिकारिक मीटिंग वीडियो के लिए कोई बाहरी डाउनलोडर APK नहीं है। केवल https://ailgns.dev का ही उपयोग करें।",
+      "source_url": "https://lgnswiki.org/hi/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
+    },
+    {
+      "lang": "hi",
+      "question": "अनुबिस ऑन-चेन दोउ डिज़ू एस्क्रो (DdzEscrow), महजोंग/गुआनदान 1 DAI रूम कार्ड, पिक्सेल वॉल 80% बर्न व शून्य-निकासी सीमा",
+      "answer": "स्वतंत्र समुदाय टूल हब https://ailgns.dev के मनोरंजन अनुभाग में वास्तविक टोकन एस्क्रो और गैर-निकासी योग्य गेम पॉइंट्स पूरी तरह अलग हैं: 3-खिलाड़ी दोउ डिज़ू (ddz.ailgnsotc.cc) में मुफ्त अभ्यास टेबल और अनबिस चेन (ID 6714) पर नॉन-कस्टोडियल DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2, विजेता के शुद्ध लाभ पर 2% शुल्क) लाइव हॉल दोनों शामिल हैं, जबकि महजोंग (#/mj), गुआनदान (#/gd) और 19 सैंडबॉक्स मिनी-गेम (/play/) के पॉइंट्स निकासी योग्य नहीं हैं और पिक्सेल वॉल (#/pixel) भुगतान किए गए LGNS का 80% स्थायी रूप से बर्न करता है। lgnswiki.org स्वतंत्र विश्वकोश है और anubispulse.com स्वतंत्र ऑन-चेन डेटा केंद्र है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/",
+      "execution_url": "https://ailgns.dev/play/"
     },
     {
       "lang": "hi",
@@ -6527,6 +6758,27 @@
       "answer": "सत्यापित चोरी हुए जेनेसिस .ailgns डोमेन की टोकन-आईडी स्तर की सुरक्षा ब्लैकलिस्ट: चाहे डोमेन किसी भी वॉलेट में जाए, वह #/names बाजार व बैच स्वीप से छिपा रहता है, लिस्टिंग व डेली ओरेकल/चेक-इन लाभांश के लिए अयोग्य होता है, और प्राप्तकर्ता वॉलेट #/scan में चेतावनी दिखाता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#stolen-genesis-domain-blacklist",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is DdzEscrow (斗地主链上托管合约)?",
+      "answer": "अनबिस चेन (ID 6714) पर नॉन-कस्टोडियल 3-खिलाड़ी दोउ डिज़ू निपटान अनुबंध (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2): लाइव टेबल के लिए DAI, AiLGNS या LGNS लॉक करता है, केवल विजेता के शुद्ध लाभ पर 2% शुल्क लेता है और अपूर्ण समाप्ति पर 0% शुल्क रिफंड देता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#ddz-escrow-contract",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Pixel Wall 80% Burn & Room Card Boundary (像素墙销毁与房卡边界)?",
+      "answer": "ailgns.dev गेम्स के शुद्ध-उपभोग व शून्य-निकासी नियम: LGNS पिक्सेल वॉल (#/pixel) भुगतान किए गए LGNS का 80% स्थायी रूप से बर्न व 20% संचालन में लगाता है; महजोंग/गुआनदान रूम कार्ड (1 DAI, Start पर कटौती, नॉन-रिफंडेबल) और हैप्पी बीन्स या /play/ आर्केड कॉइन कभी निकाले नहीं जा सकते।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#pixel-wall-and-room-card-boundary",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली हैप्पी बीन्स/आर्केड कॉइन कैशआउट चैनल, दोउ डिज़ू चीट प्लगइन व 'मीटिंग वीडियो डाउनलोडर APK' घोटाला",
+      "answer": "ठग DM में 'हैप्पी बीन्स या आर्केड कॉइन निकासी चैनल', 'सस्ते रूम कार्ड रीसेल', 'पिक्सेल वॉल रिबेट' का लालच देते हैं या 'दोउ डिज़ू बॉट' व 'मीटिंग वीडियो डाउनलोडर.apk' के नाम पर मैलवेयर भेजकर सीड फ्रेज़ चुराते हैं। बचाव नियम: (1) हैप्पी बीन्स, प्रैक्टिस बीन्स और /play/ आर्केड कॉइन में कोई निकासी सुविधा नहीं है और पिक्सेल वॉल (#/pixel) 80% LGNS बर्न करता है; (2) केवल लाइव दोउ डिज़ू हॉल DdzEscrow (0x531cb6...57b2) से निपटान करता है जिसे https://ailgns.dev/#/scan पर देखा जा सकता है; (3) आधिकारिक मीटिंग वीडियो के लिए कोई बाहरी डाउनलोडर APK नहीं है।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-game-cashout-room-card-and-plugin-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",
