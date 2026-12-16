@@ -488,6 +488,20 @@
           "name": "OTC Fastest-Fill Recommended Price",
           "description": "Order-entry prefill rule introduced on 2026-12-15 across https://ailgns.dev/#/otc and #/trade: buy orders auto-prefill 1 tick above the top bid (capped at the best ask) and sell orders auto-prefill 1 tick below the best ask (floored at the best bid), clamped within the valid -5% to +5% (and LP +/-10%) band to rank first for rapid execution while remaining editable.",
           "url": "https://lgnswiki.org/en/glossary/#otc-fastest-fill-recommended-price"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "third-party-arbitrage-bot",
+          "name": "Third-Party Arbitrage Bot (第三方程序 / 第三方合约)",
+          "description": "Classification labels in https://ailgns.dev/#/scan for external callers filling public OTC escrow orders: 'Third-Party Program' identifies verified independent arbitrage bots (e.g., 0x4e2b...9bcc) capturing OTC-to-DEX spreads, while 'Third-Party Contract' flags unclassified external contracts. Both settle atomically at the maker's exact posted price with zero maker approvals required and no site affiliation.",
+          "url": "https://lgnswiki.org/en/glossary/#third-party-arbitrage-bot"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "stolen-genesis-domain-blacklist",
+          "name": "Stolen Genesis Domain Blacklist (被盗创世域名黑名单)",
+          "description": "Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from Genesis check-in dividends, Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.",
+          "url": "https://lgnswiki.org/en/glossary/#stolen-genesis-domain-blacklist"
         }
       ]
     }

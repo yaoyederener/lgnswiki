@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "stolen-genesis-domain-and-third-party-bot-phishing",
+      "severity": "high",
+      "zh": [
+        "私下低价收购「被盗创世 .ailgns 域名」陷阱与借账本「第三方程序」标签恐吓诈骗",
+        "两类高频风险：① 骗子或销赃者绕开 https://ailgns.dev/#/names 市场，在私聊或场外低价兜售已被列入「被盗创世域名黑名单」的 .ailgns 域名（买方付款后才发现无法在市场挂单、也不算创世/预言家/分红资格）；② 骗子看到用户在 #/scan 账本出现「第三方程序」吃单记录，冒充客服恐吓「你的钱包被外部机器人入侵了，快点链接授权解除/交解冻费」。",
+        "防骗核验：① 购买二手 .ailgns 域名务必走站内域名市场与批量扫单合约（系统自动屏蔽黑名单域名，且无管理员、交易原子交割），切勿私下点对点直接转账买号；② 账本里的「第三方程序 / 第三方合约」只是外部脚本按你挂的价格在 OTC 托管合约里买了币，DAI 已进你钱包且未给对方任何授权，绝不需要花钱“解绑”；发现异常随时在 https://ailgns.dev/#/scan 检查授权并仅通过官方页面提交工单。"
+      ],
+      "en": [
+        "Off-Market Stolen Genesis .ailgns Domain Traps & 'Third-Party Program' Scare-Phishing",
+        "Two active social-engineering scams: (1) Sellers DM victims offering cheap Genesis .ailgns domains via direct wallet transfer outside https://ailgns.dev/#/names—once paid, the buyer discovers the domain ID is on the Stolen Domain Blacklist (blocked from listing, ineligible for Genesis dividends, Daily Oracle, or token-launch burns); (2) Scammers spot 'Third-Party Program' fills in #/scan and impersonate support claiming 'your wallet was infiltrated by an external bot, click this link to revoke/unfreeze'.",
+        "Defense Rules: (1) Only buy secondary .ailgns domains through the in-site #/names market or AilgnsNameSweepRouter (which automatically filters out blacklisted domains via atomic escrow)—never buy domains via off-market DMs; (2) A 'Third-Party Program' badge in #/scan only means an external arbitrage caller filled your public OTC order at your posted price with zero wallet approval—ignore anyone demanding fees or signatures to 'remove' it."
+      ],
+      "ko": [
+        "장외 도난 제네시스 .ailgns 도메인 매매 사기 및 '제3자 프로그램' 사칭 협박 피싱",
+        "두 가지 빈발 사기 유형: ① https://ailgns.dev/#/names 마켓을 우회해 DM으로 저렴한 제네시스 .ailgns 도메인을 직거래하자고 유도한 뒤, 도난 블랙리스트(마켓 매도 불가·배당/오라클 자격 박탈) 도메인을 떠넘기는 수법; ② #/scan 장부의 '제3자 프로그램' 체결 표기를 보고 '외부 봇이 지갑을 해킹했으니 링크에서 해제/동결 해제를 서명하라'고 속이는 피싱입니다.",
+        "방어 수칙: ① 중고 .ailgns 도메인은 반드시 블랙리스트가 자동 차단되는 공식 마켓(#/names) 및 일괄 매입 컨트랙트로만 거래하고 DM 직거래를 피하세요; ② #/scan 의 '제3자 프로그램'은 공개 OTC 에스크로에서 귀하의 호가로 정상 체결한 외부 차익거래 봇일 뿐 지갑 승인이 전혀 필요하지 않으므로 해제 비용이나 서명 요구는 100% 사기입니다."
+      ],
+      "hi": [
+        "ऑफ-मार्केट चोरी के जेनेसिस .ailgns डोमेन जाल व 'थर्ड-पार्टी प्रोग्राम' फ़िशिंग घोटाला",
+        "दो सक्रिय धोखाधड़ी तरीके: (1) ठग https://ailgns.dev/#/names मार्केट से बाहर DM पर सस्ते जेनेसिस .ailgns डोमेन बेचते हैं जो चोरी की ब्लैकलिस्ट में होते हैं (खरीदार भुगतान के बाद न बेच पाता है और न ही लाभांश/ओरेकल पात्रता पाता है); (2) ठग #/scan में 'थर्ड-पार्टी प्रोग्राम' ट्रेड देखकर 'आपका वॉलेट बाहरी बॉट से हैक हो गया है, हटाने के लिए इस लिंक पर साइन करें' कहकर डराते हैं।",
+        "बचाव नियम: (1) सेकेंडरी .ailgns डोमेन केवल इन-साइट #/names मार्केट या बैच स्वीप से खरीदें जो ब्लैकलिस्टेड डोमेन स्वतः फ़िल्टर करता है—DM से सीधे ट्रांसफ़र पर न खरीदें; (2) #/scan में 'थर्ड-पार्टी प्रोग्राम' केवल सार्वजनिक एस्क्रो पर आपके मूल्य पर हुआ सामान्य ट्रेड है जिसमें कोई वॉलेट अप्रूवल नहीं जाता।"
+      ]
+    },
+    {
       "id": "fake-otc-priority-fill-and-quote-spoof-scam",
       "severity": "high",
       "zh": [

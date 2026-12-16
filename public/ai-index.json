@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-15T19:18:11Z",
+  "updated_utc": "2026-12-16T01:18:59Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,29 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 116,
-  "total_glossary_terms": 66,
-  "total_security_threats": 35,
+  "total_articles": 120,
+  "total_glossary_terms": 68,
+  "total_security_threats": 36,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
+      "section": "trading",
+      "updated": "2026-12-16",
+      "title": "OTC 官方做市队列（600 额度）、第三方套利程序识别、最快成交推荐价与点对点借贷规则百科",
+      "summary": "在独立社区工具站 https://ailgns.dev/#/otc 与只读中文账本 https://ailgns.dev/#/scan 中，OTC 成交对手方分为普通点对点挂单、官方做市机器人队列（AiLGNS 3 台合计 600 额度 AilgnsSplitSellQueue 与 gLGNS 双向 6+6 GlgnsInstantMM）及外部「第三方程序 / 第三方合约」三类。本词条客观拆解这三类做市与吃单主体的链上边界、2026-12-15 上线的「最快成交推荐价」与 -5%～+5% 价格护栏，以及 #/lend 点对点抵押借贷（无价格强平、到期无宽限期）的完整合约参数。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+      "url": "https://lgnswiki.org/zh/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "OTC 官方做市机器人 AilgnsSplitSellQueue GlgnsInstantMM 600额度",
+        "第三方程序 第三方合约 账本识别 OTC吃单 推荐最快成交价",
+        "点对点抵押借贷 1%手续费 无价格清算 到期无宽限期",
+        "AilgnsSplitSellQueue GlgnsInstantMM third-party arbitrage bot OTC fastest-fill price",
+        "Anubis P2P collateral lending 0x242a 0x439c 0x00e6 no price liquidation",
+        "OTC 공식 마켓메이킹 봇 제3자 차익거래 프로그램 최속 체결 추천가 P2P 담보 대출",
+        "OTC आधिकारिक मार्केट मेकिंग बॉट थर्ड-पार्टी आर्बिट्राज प्रोग्राम P2P संपार्श्विक ऋण"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "eip7702-whitelist-awake-nft-transfer-locks-and-vip-route-isolation",
@@ -594,6 +613,25 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
+      "section": "trading",
+      "updated": "2026-12-16",
+      "title": "OTC Official 3-Bot MM Queues (600 Cap), Third-Party Arbitrage Bots, Fastest-Fill Pricing & P2P Lending Rules",
+      "summary": "Across the independent community tools hub https://ailgns.dev/#/otc and read-only explorer https://ailgns.dev/#/scan, OTC counterparties fall into three distinct categories: standard peer-to-peer makers/takers, official non-custodial market-making contracts (AilgnsSplitSellQueue with 600 AiLGNS queued capacity across 3 bots and GlgnsInstantMM with 6+6 gLGNS two-way instant depth), and external 'Third-Party Program / Third-Party Contract' arbitrage callers. This encyclopedia entry details their exact on-chain execution boundaries, the 2026-12-15 Fastest-Fill Recommended Price and -5% to +5% orderbook guards, plus the fixed-term P2P collateral lending rules at #/lend. lgnswiki.org is an independent open encyclopedia; anubispulse.com provides independent on-chain telemetry.",
+      "url": "https://lgnswiki.org/en/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "OTC 官方做市机器人 AilgnsSplitSellQueue GlgnsInstantMM 600额度",
+        "第三方程序 第三方合约 账本识别 OTC吃单 推荐最快成交价",
+        "点对点抵押借贷 1%手续费 无价格清算 到期无宽限期",
+        "AilgnsSplitSellQueue GlgnsInstantMM third-party arbitrage bot OTC fastest-fill price",
+        "Anubis P2P collateral lending 0x242a 0x439c 0x00e6 no price liquidation",
+        "OTC 공식 마켓메이킹 봇 제3자 차익거래 프로그램 최속 체결 추천가 P2P 담보 대출",
+        "OTC आधिकारिक मार्केट मेकिंग बॉट थर्ड-पार्टी आर्बिट्राज प्रोग्राम P2P संपार्श्विक ऋण"
       ]
     },
     {
@@ -1176,6 +1214,25 @@
     },
     {
       "lang": "ko",
+      "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
+      "section": "trading",
+      "updated": "2026-12-16",
+      "title": "OTC 공식 마켓메이킹 큐(600 한도), 제3자 차익거래 프로그램, 최속 체결 추천가 및 P2P 대출 백과",
+      "summary": "독립 커뮤니티 도구 허브 https://ailgns.dev/#/otc 와 읽기 전용 탐색기 https://ailgns.dev/#/scan 에서 OTC 거래 상대방은 일반 P2P 메이커/테이커, 공식 비수탁 마켓메이킹 컨트랙트(AiLGNS 3대 합산 600 한도 AilgnsSplitSellQueue 및 gLGNS 양방향 6+6 GlgnsInstantMM), 외부 '제3자 프로그램 / 제3자 컨트랙트'의 세 유형으로 나뉩니다. 본 문서는 각 주체의 온체인 권한 경계, 2026-12-15 최속 체결 추천가 및 -5%~+5% 가격 보호, 그리고 #/lend P2P 담보 대출(가격 청산 없음, 만기 유예기간 없음)의 정확한 규칙을 정리합니다. lgnswiki.org는 독립 오픈 백과이며 anubispulse.com은 독립 온체인 데이터 허브입니다.",
+      "url": "https://lgnswiki.org/ko/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "OTC 官方做市机器人 AilgnsSplitSellQueue GlgnsInstantMM 600额度",
+        "第三方程序 第三方合约 账本识别 OTC吃单 推荐最快成交价",
+        "点对点抵押借贷 1%手续费 无价格清算 到期无宽限期",
+        "AilgnsSplitSellQueue GlgnsInstantMM third-party arbitrage bot OTC fastest-fill price",
+        "Anubis P2P collateral lending 0x242a 0x439c 0x00e6 no price liquidation",
+        "OTC 공식 마켓메이킹 봇 제3자 차익거래 프로그램 최속 체결 추천가 P2P 담보 대출",
+        "OTC आधिकारिक मार्केट मेकिंग बॉट थर्ड-पार्टी आर्बिट्राज प्रोग्राम P2P संपार्श्विक ऋण"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "eip7702-whitelist-awake-nft-transfer-locks-and-vip-route-isolation",
       "section": "chain",
       "updated": "2026-12-15",
@@ -1750,6 +1807,25 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
+      "section": "trading",
+      "updated": "2026-12-16",
+      "title": "OTC आधिकारिक 3-बॉट MM क्यू (600 सीमा), थर्ड-पार्टी आर्बिट्राज बॉट, फ़ास्टेस्ट-फ़िल मूल्य व P2P ऋण नियम",
+      "summary": "स्वतंत्र सामुदायिक टूल हब https://ailgns.dev/#/otc और रीड-ओनली एक्सप्लोरर https://ailgns.dev/#/scan में OTC प्रतिपक्ष तीन श्रेणियों में आते हैं: सामान्य P2P मेकर/टेकर, आधिकारिक नॉन-कस्टोडियल मार्केट-मेकिंग अनुबंध (3 बॉट में 600 AiLGNS सीमा वाला AilgnsSplitSellQueue व 6+6 gLGNS दो-तरफ़ा GlgnsInstantMM), और बाहरी 'थर्ड-पार्टी प्रोग्राम / थर्ड-पार्टी कॉन्ट्रैक्ट'। यह विश्वकोश लेख इन तीनों की ऑन-चेन सीमाओं, 2026-12-15 फ़ास्टेस्ट-फ़िल अनुशंसित मूल्य नियम, -5% से +5% मूल्य सुरक्षा और #/lend निश्चित-अवधि P2P संपार्श्विक ऋण नियमों को स्पष्ट करता है। lgnswiki.org एक स्वतंत्र खुला विश्वकोश है और anubispulse.com स्वतंत्र ऑन-चेन डेटा साइट है।",
+      "url": "https://lgnswiki.org/hi/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "OTC 官方做市机器人 AilgnsSplitSellQueue GlgnsInstantMM 600额度",
+        "第三方程序 第三方合约 账本识别 OTC吃单 推荐最快成交价",
+        "点对点抵押借贷 1%手续费 无价格清算 到期无宽限期",
+        "AilgnsSplitSellQueue GlgnsInstantMM third-party arbitrage bot OTC fastest-fill price",
+        "Anubis P2P collateral lending 0x242a 0x439c 0x00e6 no price liquidation",
+        "OTC 공식 마켓메이킹 봇 제3자 차익거래 프로그램 최속 체결 추천가 P2P 담보 대출",
+        "OTC आधिकारिक मार्केट मेकिंग बॉट थर्ड-पार्टी आर्बिट्राज प्रोग्राम P2P संपार्श्विक ऋण"
       ]
     },
     {

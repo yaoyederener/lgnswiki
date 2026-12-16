@@ -528,6 +528,22 @@
       "en": "Order-entry prefill rule introduced on 2026-12-15 across https://ailgns.dev/#/otc and #/trade: buy orders auto-prefill 1 tick above the top bid (capped at the best ask) and sell orders auto-prefill 1 tick below the best ask (floored at the best bid), clamped within the valid -5% to +5% (and LP +/-10%) band to rank first for rapid execution while remaining editable.",
       "ko": "2026-12-15 OTC(#/otc) 및 프로 호가창(#/trade)에 적용된 기본 최속 체결 추천가 규칙입니다. 매수 시 1순위 매수가보다 1호가 위(최저 매도가 이하), 매도 시 1순위 매도가보다 1호가 아래(최고 매수가 이상)로 합법 구간(-5%~+5%, LP ±10%) 내 최우선 호가가 자동 입력되며 언제든 수정할 수 있습니다.",
       "hi": "2026-12-15 को https://ailgns.dev/#/otc और #/trade पर लागू डिफ़ॉल्ट फ़ास्टेस्ट-फ़िल मूल्य नियम: खरीद ऑर्डर शीर्ष बिड से 1 टिक ऊपर (न्यूनतम आस्क से अधिक नहीं) और बिक्री ऑर्डर न्यूनतम आस्क से 1 टिक नीचे (शीर्ष बिड से कम नहीं) कानूनी -5% से +5% (व LP +/-10%) सीमा में स्वतः प्री-फ़िल होता है और कभी भी बदला जा सकता है।"
+    },
+    {
+      "id": "third-party-arbitrage-bot",
+      "term": "Third-Party Arbitrage Bot (第三方程序 / 第三方合约)",
+      "zh": "只读账本（#/scan）中对非官方、非本站部署的外部自动吃单主体的分类标注：「第三方程序」为已在链上核实通过公开 OTC 托管合约吃单并在 DEX 转手赚价差的独立外部机器人（如 0x4e2b...9bcc）；「第三方合约」为尚未归类的外部调用合约。两者均按挂单人自己设定的价格原子交割，无需挂单人授权，也不代表平台合作或背书。",
+      "en": "Classification labels in https://ailgns.dev/#/scan for external callers filling public OTC escrow orders: 'Third-Party Program' identifies verified independent arbitrage bots (e.g., 0x4e2b...9bcc) capturing OTC-to-DEX spreads, while 'Third-Party Contract' flags unclassified external contracts. Both settle atomically at the maker's exact posted price with zero maker approvals required and no site affiliation.",
+      "ko": "읽기 전용 탐색기(#/scan)에서 공개 OTC 에스크로 주문을 체결하는 외부 자동 거래 주체에 대한 라벨입니다. '제3자 프로그램'은 DEX 차익거래를 수행하는 검증된 외부 독립 봇을, '제3자 컨트랙트'는 미분류 외부 컨트랙트를 뜻하며 모두 메이커가 지정한 단가로 승인 없이 원자 체결됩니다.",
+      "hi": "#/scan एक्सप्लोरर में सार्वजनिक OTC एस्क्रो ऑर्डर भरने वाले बाहरी कॉलर के लेबल: 'थर्ड-पार्टी प्रोग्राम' सत्यापित स्वतंत्र आर्बिट्राज बॉट (जैसे 0x4e2b...9bcc) दर्शाता है और 'थर्ड-पार्टी कॉन्ट्रैक्ट' अवर्गीकृत बाहरी अनुबंध दर्शाता है; दोनों मेकर के तय मूल्य पर बिना किसी अप्रूवल के एटॉमिक निपटान करते हैं।"
+    },
+    {
+      "id": "stolen-genesis-domain-blacklist",
+      "term": "Stolen Genesis Domain Blacklist (被盗创世域名黑名单)",
+      "zh": "针对核实被盗创世 .ailgns 域名的链上编号级风控名单（认域名不认地址）：无论转至哪个钱包，名单内域名均在 #/names 市场隐藏、禁止挂单出售与一键扫单，不计入每日预言家持仓资格、创世签到分红与发币销毁资格；接收赃物的地址在 #/scan 标为「⚠️ 涉嫌盗号钱包」。",
+      "en": "Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from Genesis check-in dividends, Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.",
+      "ko": "도난이 확인된 제네시스 .ailgns 도메인의 토큰 ID 기준 블랙리스트입니다. 어느 지갑으로 이동하든 #/names 마켓 노출·매도 등록·일괄 매입이 차단되고 출석 배당·데일리 오라클·토큰 소각 자격에서 제외되며 수신 주소는 #/scan 에 도난 의심 경고가 표시됩니다.",
+      "hi": "सत्यापित चोरी हुए जेनेसिस .ailgns डोमेन की टोकन-आईडी स्तर की सुरक्षा ब्लैकलिस्ट: चाहे डोमेन किसी भी वॉलेट में जाए, वह #/names बाजार व बैच स्वीप से छिपा रहता है, लिस्टिंग व डेली ओरेकल/चेक-इन लाभांश के लिए अयोग्य होता है, और प्राप्तकर्ता वॉलेट #/scan में चेतावनी दिखाता है।"
     }
   ]
 }

@@ -2,6 +2,225 @@
   "version": 1,
   "entries": [
     {
+      "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
+      "section": "trading",
+      "updated": "2026-12-16",
+      "infobox": [
+        [
+          "AiLGNS MM Queue",
+          "AilgnsSplitSellQueue 0xf0bbdc...820d (3 Bots · 600 Cap · 1% Fee)"
+        ],
+        [
+          "gLGNS Instant MM",
+          "GlgnsInstantMM 0x7f2bce...a25b (6+6 gLGNS · 1% Fee + 2% Tax)"
+        ],
+        [
+          "LGNS OTC Market",
+          "P2P Escrow Only (No Official MM Bots · 0% Maker / 1% Taker)"
+        ],
+        [
+          "Fastest-Fill Rule",
+          "Buy = Best Bid + 1 Tick (≤ Ask) · Sell = Best Ask - 1 Tick (≥ Bid)"
+        ],
+        [
+          "Third-Party Tag",
+          "External Arbitrage Calling Public Escrow (Zero Maker Approval)"
+        ],
+        [
+          "P2P Lending (#/lend)",
+          "1–90d Fixed Term · 1% Lender Fee · No Price Liquidation · No Grace"
+        ]
+      ],
+      "keywords": [
+        "OTC 官方做市机器人 AilgnsSplitSellQueue GlgnsInstantMM 600额度",
+        "第三方程序 第三方合约 账本识别 OTC吃单 推荐最快成交价",
+        "点对点抵押借贷 1%手续费 无价格清算 到期无宽限期",
+        "AilgnsSplitSellQueue GlgnsInstantMM third-party arbitrage bot OTC fastest-fill price",
+        "Anubis P2P collateral lending 0x242a 0x439c 0x00e6 no price liquidation",
+        "OTC 공식 마켓메이킹 봇 제3자 차익거래 프로그램 최속 체결 추천가 P2P 담보 대출",
+        "OTC आधिकारिक मार्केट मेकिंग बॉट थर्ड-पार्टी आर्बिट्राज प्रोग्राम P2P संपार्श्विक ऋण"
+      ],
+      "action_url": "https://ailgns.dev/#/otc",
+      "locales": {
+        "zh": {
+          "title": "OTC 官方做市队列（600 额度）、第三方套利程序识别、最快成交推荐价与点对点借贷规则百科",
+          "summary": "在独立社区工具站 https://ailgns.dev/#/otc 与只读中文账本 https://ailgns.dev/#/scan 中，OTC 成交对手方分为普通点对点挂单、官方做市机器人队列（AiLGNS 3 台合计 600 额度 AilgnsSplitSellQueue 与 gLGNS 双向 6+6 GlgnsInstantMM）及外部「第三方程序 / 第三方合约」三类。本词条客观拆解这三类做市与吃单主体的链上边界、2026-12-15 上线的「最快成交推荐价」与 -5%～+5% 价格护栏，以及 #/lend 点对点抵押借贷（无价格强平、到期无宽限期）的完整合约参数。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+          "sections": [
+            [
+              "一、OTC 官方做市机器人队列（AilgnsSplitSellQueue / GlgnsInstantMM）边界",
+              "截至 2026-12-15 16:30 UTC Epoch 12（公开统计已通过 OTC 机制累计成交 8,473 笔、节省滑点与税损超 176.5 万 DAI），https://ailgns.dev 仅在 AiLGNS 买盘与 gLGNS 双向部署了非托管做市合约，LGNS 市场不设官方做市机器人（仅纯点对点托管挂单）：① AiLGNS 3 台并排官方做市机器人（100 + 200 + 300 = 600 AiLGNS 自动续期承接额度），共用链上非托管队列合约 AilgnsSplitSellQueue（0xf0bbdc646977dbfef6d693227b7893283eba820d），起卖 0.02062 AiLGNS，支持自定义跌价保护（默认 -3%），每笔分批成交扣除 1% 手续费后 99% DAI 秒到卖家钱包，未成交余额随时一键撤回；② gLGNS 市场上线无管理员即时合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b），买盘与卖盘各有 1 + 2 + 3 = 6 gLGNS（双向合计 12 gLGNS，约 100 万 DAI 深度），最低 1 DAI 起单笔原子秒结（固定 1% DAI 手续费，另含 gLGNS 合约自带 2% 卖出税）。需客观注意：做市报价随 DEX 实时行情波动，并非官方托底或固定保价承诺。"
+            ],
+            [
+              "二、账本里的「第三方程序」与「第三方合约」是什么？安全吗？",
+              "当挂单人在 https://ailgns.dev/#/scan 查询已成交记录时，对手方有时会显示灰牌「第三方程序」或虚线「第三方合约」。其客观机制如下：① 市场公开性：OTC 托管合约（AiLGNS 为 0x4e730be6d46be71223ded5a32dc45799f6d4bc15，LGNS 为 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818）向 Anubis 全链（Chain ID 6714）公开撮合，任何人或外部脚本都能按公开挂单价来吃单；② 标签含义：「第三方程序」指已在链上核实过的外部独立自动套利程序（如 0x4e2b...9bcc、0x7a28...5221 等，买入后通常去 DEX 转手赚取微薄价差），「第三方合约」指尚未归类的外部合约——两者均不是 ailgns.dev 部署，也不代表官方合作或背书；③ 资产边界：不论吃单方是谁，交易都必须经由公开 OTC 托管合约原子执行，严格按挂单人自己设定的单价结算、DAI 或代币当场进挂单人钱包，挂单人无需向吃单方签署任何 ERC-20 授权。若不希望挂单被外部套利程序吃走，建议发布前先对照 DEX 实时行情与卖税校准挂单价。"
+            ],
+            [
+              "三、2026-12-15 OTC 最快成交推荐价与 -5%～+5% 价格护栏",
+              "2026-12-15 起，OTC（#/otc）与专业盘口（#/trade）上线「默认最快成交推荐价」：发布挂单或切换买卖方向时，买单自动预填「比买一高 1 档（且不高于卖一防买贵）」、卖单自动预填「比卖一低 1 档（且不低于买一防挂亏）」，使新挂单直接排在盘口第 1 位加速成交，并受全站统一风控约束：① 挂单合规区间为相对对手最优价 -5%～+5%（LP 市场 ±10%），且 Anubis 链 AiLGNS / LGNS 新买单不可低于「卖家去 DEX 卖出实得价的 -5%」（超低买单会在盘口隐藏，挂单人仍可在「我的挂单」撤回）；② 硬件级防错价拦截 2 倍高买或 0.5 倍低卖；③ 「一键扫单」仅自动吃掉价差 5% 以内的挂单；④ 挂单方（Maker）挂单、撤单、到期退回均 0 平台费，吃单方（Taker）承担 1% 平台费。"
+            ],
+            [
+              "四、Anubis 点对点抵押借贷（#/lend）合约参数与违约边界",
+              "若持有 AiLGNS / LGNS / gLGNS 不愿卖出或触发卖税，可在 https://ailgns.dev/#/lend 选择对应独立托管市场（AiLGNS 合约 0x242ab392571d325d814a48892ac6115a6d285dc、LGNS 合约 0x439cb33e9c5d7a26dd1fa503efe6fd3033ac173b、gLGNS 合约 0x00e674bb1559557966a6c2244c36d12a63218a5f）开展点对点双向借贷：① 期限与利率：1–90 天固定周期由挂单人自定义，参考月息 5% 按天折算且最低 2%（例如 7 天 2%、30 天 5%、45 天 7.5%、60 天 10%、90 天 15%），建议抵押率 1–7 天 130%、8–30 天 150%、31–90 天 200%；② 费用结构：平台仅在成交接单时向出借人加收本金 1% 手续费，挂单、撤单、提前/按期还款及违约划转均为 0% 平台费；③ 清算与到期铁律：合约不接入外部预言机，币价下跌不会提前触发强平；但到期不会自动扣款，借款人须自行在「我的借贷」还款，一旦逾期没有宽限期，抵押资产按合约规则直接归出借人所有。"
+            ]
+          ],
+          "faq": [
+            [
+              "在 #/scan 账本看到自己的 OTC 挂单被「第三方程序」或「第三方合约」买走，钱包会被盗吗？",
+              "不会因此泄露钱包权限。第三方程序只是调用公开 OTC 托管合约按您挂出的价格吃单成交，DAI 当场进您钱包、您无需也从未向对方批出授权。不过它们与平台无合作关系，若不想低价被扫，挂单前请核对 DEX 实时市价。"
+            ],
+            [
+              "AiLGNS、gLGNS 和 LGNS 三个 OTC 市场都有官方做市机器人吗？",
+              "不是。目前只有 AiLGNS 买盘（3 台并排共 600 额度队列合约 AilgnsSplitSellQueue，0xf0bbdc646977dbfef6d693227b7893283eba820d）和 gLGNS 双向（GlgnsInstantMM，0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，双向各 6 枚深度）设有非托管做市机器人；LGNS 市场没有官方做市机器人，纯靠用户点对点挂单成交。"
+            ],
+            [
+              "2026-12-15 上线的 OTC「最快成交推荐价」可以修改吗？挂单收手续费吗？",
+              "可以随时手动修改，点推荐价卡片也可一键填回。该推荐价默认比买一高 1 档或比卖一低 1 档（防倒挂买贵/卖亏），挂单、撤单、到期取回均 0 平台手续费，仅吃单方支付 1% 手续费。"
+            ],
+            [
+              "为什么我挂的 AiLGNS 或 LGNS 买单在公开盘口里看不到？",
+              "为防止误导卖家低价亏损，出价低于「卖家去官方 DEX 卖出实得价 -5%」的买单会被隐藏在「另有 N 张出价太低已隐藏」中（# /trade 与一键做市同规）。您可在「我的挂单」看到该单并免费撤回资金，按合理区间重新挂单。"
+            ],
+            [
+              "#/lend 抵押借贷币价腰斩会被强平吗？到期忘了还会怎样？",
+              "币价下跌不会被强平（合约不读取价格预言机）。但合约不会自动扣款且到期无任何宽限期，只要超过约定到期时刻未在「我的借贷」手动还款，抵押代币即归出借方所有。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "OTC Official 3-Bot MM Queues (600 Cap), Third-Party Arbitrage Bots, Fastest-Fill Pricing & P2P Lending Rules",
+          "summary": "Across the independent community tools hub https://ailgns.dev/#/otc and read-only explorer https://ailgns.dev/#/scan, OTC counterparties fall into three distinct categories: standard peer-to-peer makers/takers, official non-custodial market-making contracts (AilgnsSplitSellQueue with 600 AiLGNS queued capacity across 3 bots and GlgnsInstantMM with 6+6 gLGNS two-way instant depth), and external 'Third-Party Program / Third-Party Contract' arbitrage callers. This encyclopedia entry details their exact on-chain execution boundaries, the 2026-12-15 Fastest-Fill Recommended Price and -5% to +5% orderbook guards, plus the fixed-term P2P collateral lending rules at #/lend. lgnswiki.org is an independent open encyclopedia; anubispulse.com provides independent on-chain telemetry.",
+          "sections": [
+            [
+              "1. Official Non-Custodial Market-Making Queues (AilgnsSplitSellQueue & GlgnsInstantMM)",
+              "As of the 2026-12-15 16:30 UTC Epoch 12 snapshot (with cumulative OTC execution reaching 8,473 trades and 1,765,691.81 DAI saved), https://ailgns.dev operates non-custodial market-making contracts only on the AiLGNS buy side and gLGNS two-way market—there are NO official MM bots in the LGNS OTC market: (1) AiLGNS 3-Bot Parallel Buy Queue (100 + 200 + 300 = 600 AiLGNS auto-replenishing capacity) shares AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d), supporting sales from 0.02062 AiLGNS with a customizable drop-guard (default -3%), batched instant settlement (1% OTC fee, 99% DAI direct to seller wallet), and 1-click cancellation of unfilled tokens; (2) gLGNS two-way depth uses admin-less GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) with 6 gLGNS buy + 6 gLGNS sell (~1M DAI two-way instant depth), settling atomically in ~2s from 1 DAI (1% DAI OTC fee plus the native 2% gLGNS sell tax). Note objectively that MM quotes track live DEX conditions and do not guarantee fixed price floors or buybacks."
+            ],
+            [
+              "2. What Do 'Third-Party Program' and 'Third-Party Contract' Mean in #/scan?",
+              "When inspecting fills on https://ailgns.dev/#/scan, sellers sometimes see gray badges labeled 'Third-Party Program' or dashed 'Third-Party Contract'. Their on-chain behavior is strictly bounded: (1) Public Escrow Access: OTC escrow contracts (AiLGNS 0x4e730be6d46be71223ded5a32dc45799f6d4bc15, LGNS 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818) are open on Anubis Chain (ID 6714), allowing any user or external script to fill listed orders at the posted price; (2) Label Scope: 'Third-Party Program' denotes external independent arbitrage bots verified on-chain (e.g., 0x4e2b...9bcc, 0x7a28...5221) that capture spreads against DEX pools, whereas 'Third-Party Contract' denotes unclassified external contracts interacting with the escrow—neither is operated by nor partnered with ailgns.dev; (3) Zero Maker Approval Risk: Because settlement happens atomically inside the public OTC escrow at the exact price the maker posted, proceeds arrive immediately in the maker's wallet and the maker never grants ERC-20 approvals to the taker. Always benchmark live DEX prices before listing to avoid underpricing."
+            ],
+            [
+              "3. 2026-12-15 Fastest-Fill Recommended Price & -5% to +5% Orderbook Guards",
+              "Introduced on 2026-12-15 across #/otc and #/trade, the Fastest-Fill Recommended Price pre-populates buy orders 1 tick above the top bid (capped at the best ask to prevent overpaying) and sell orders 1 tick below the best ask (floored at the top bid to prevent underpricing), placing new orders first in line while remaining manually editable. Four protective layers remain enforced: (1) valid quotes must stay within -5% to +5% of opposite book depth (+/-10% on LP markets), and Anubis AiLGNS/LGNS buy orders below -5% of net DEX sell proceeds are hidden from the public book (makers can still cancel and reclaim funds in 'My Orders'); (2) typo-protection blocks >=2x buy prices and <=0.5x sell prices; (3) One-Click Sweep only fills orders within 5% of the top book reference; (4) Maker listing, cancellation, and expiry claims carry 0% platform fee, while takers pay 1%."
+            ],
+            [
+              "4. Anubis P2P Collateral Lending (#/lend) Contracts & Zero-Grace Rules",
+              "Holders of AiLGNS, LGNS, or gLGNS who need DAI liquidity without triggering DEX sell taxes can use three isolated fixed-term lending escrow contracts at https://ailgns.dev/#/lend (AiLGNS: 0x242ab392571d325d814a48892ac6115a6d285dc; LGNS: 0x439cb33e9c5d7a26dd1fa503efe6fd3033ac173b; gLGNS: 0x00e674bb1559557966a6c2244c36d12a63218a5f): (1) Custom 1–90 day terms and rates (5%/month pro-rated reference, 2% minimum—e.g. 7d 2%, 30d 5%, 45d 7.5%, 60d 10%, 90d 15%; suggested collateral ratios 130% for 1–7d, 150% for 8–30d, 200% for 31–90d); (2) Fee structure: 1% of principal paid by the lender on fill, 0% platform fee for listing, canceling, repaying, or claiming collateral on default; (3) No price-oracle liquidation, but strict zero grace period: falling token prices never trigger mid-term liquidation, yet repayments are never auto-debited—if the borrower does not manually repay before the exact deadline under 'My Loans', collateral passes irrevocably to the lender."
+            ]
+          ],
+          "faq": [
+            [
+              "If a 'Third-Party Program' fills my OTC order in #/scan, does it compromise my wallet approvals?",
+              "No. External arbitrage bots interact solely with the public OTC escrow contract at your posted price. Your DAI arrives immediately in your wallet, and you grant zero approvals to the taker. Always check live DEX quotes before setting your limit price."
+            ],
+            [
+              "Are official market-making bots available on the LGNS OTC market too?",
+              "No. Official non-custodial MM contracts exist only for AiLGNS buy-side queues (AilgnsSplitSellQueue 0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS cap across 3 bots) and gLGNS two-way instant fills (GlgnsInstantMM 0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 6+6 gLGNS). LGNS OTC relies purely on P2P limit orders."
+            ],
+            [
+              "Can I override the 2026-12-15 OTC Fastest-Fill Recommended Price?",
+              "Yes. You can edit the unit price anytime or click the guidance card to refill the top-priority price (1 tick better than best bid/ask without crossing). Makers pay 0% platform fee on listing, cancellation, and reclaim; takers pay 1%."
+            ],
+            [
+              "Why is my AiLGNS or LGNS buy order invisible on the public OTC book?",
+              "Buy orders priced more than 5% below net DEX sell proceeds are hidden from the public orderbook (and skipped by sweeps and #/trade) to protect sellers from misclicks. Your funds remain safe and visible inside 'My Orders' for 0%-fee cancellation."
+            ],
+            [
+              "Can #/lend loans be liquidated early on price drops, or is there a late repayment grace period?",
+              "There is zero price-based liquidation during the loan term because the contracts read no price oracles. However, there is also zero grace period after maturity—if you miss manual repayment before the deadline, collateral transfers to the lender."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "OTC 공식 마켓메이킹 큐(600 한도), 제3자 차익거래 프로그램, 최속 체결 추천가 및 P2P 대출 백과",
+          "summary": "독립 커뮤니티 도구 허브 https://ailgns.dev/#/otc 와 읽기 전용 탐색기 https://ailgns.dev/#/scan 에서 OTC 거래 상대방은 일반 P2P 메이커/테이커, 공식 비수탁 마켓메이킹 컨트랙트(AiLGNS 3대 합산 600 한도 AilgnsSplitSellQueue 및 gLGNS 양방향 6+6 GlgnsInstantMM), 외부 '제3자 프로그램 / 제3자 컨트랙트'의 세 유형으로 나뉩니다. 본 문서는 각 주체의 온체인 권한 경계, 2026-12-15 최속 체결 추천가 및 -5%~+5% 가격 보호, 그리고 #/lend P2P 담보 대출(가격 청산 없음, 만기 유예기간 없음)의 정확한 규칙을 정리합니다. lgnswiki.org는 독립 오픈 백과이며 anubispulse.com은 독립 온체인 데이터 허브입니다.",
+          "sections": [
+            [
+              "1. 공식 비수탁 마켓메이킹 큐(AilgnsSplitSellQueue / GlgnsInstantMM) 범위",
+              "2026-12-15 16:30 UTC Epoch 12 기준(누적 OTC 체결 8,473건, 슬리피지·매도세 절감액 1,765,691.81 DAI), https://ailgns.dev 는 AiLGNS 매수 측과 gLGNS 양방향 시장에만 비수탁 마켓메이킹 컨트랙트를 운영하며 LGNS OTC 시장에는 공식 봇이 없습니다: ① AiLGNS 3대 병렬 매수 봇(100 + 200 + 300 = 600 AiLGNS 자동 갱신 한도)은 비수탁 큐 컨트랙트 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d)를 공유하며 최소 0.02062 AiLGNS부터 -3% 기본 하락 보호 설정, 분할 즉시 정산(1% 수수료, 99% DAI 즉시 입금) 및 미체결분 원클릭 취소를 지원합니다; ② gLGNS 양방향 심도는 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b)를 통해 매수 6 + 매도 6 gLGNS(약 100만 DAI 유동성)를 1 DAI부터 약 2초 만에 원자 정산합니다(1% DAI 수수료 + gLGNS 자체 2% 매도세). 모든 호가는 실시간 DEX 시세에 연동되며 고정 가격 보장이 아닙니다."
+            ],
+            [
+              "2. 장부(#/scan)의 '제3자 프로그램'과 '제3자 컨트랙트'는 무엇인가요?",
+              "#/scan 에서 체결 내역을 확인할 때 거래 상대방이 회색 배지 '제3자 프로그램' 또는 점선 '제3자 컨트랙트'로 표시될 수 있습니다: ① 공개 에스크로 구조: OTC 에스크로(AiLGNS 0x4e730be6d46be71223ded5a32dc45799f6d4bc15, LGNS 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818)는 Anubis 체인(ID 6714)에 완전 공개되어 있어 누구나 게시된 호가로 체결할 수 있습니다; ② 라벨 구분: '제3자 프로그램'은 DEX 차익거래를 수행하는 검증된 외부 독립 봇(예: 0x4e2b...9bcc, 0x7a28...5221 등)이며 '제3자 컨트랙트'는 미분류 외부 컨트랙트로, 둘 다 ailgns.dev 운영이나 공식 제휴가 아닙니다; ③ 권한 안전: 체결은 에스크로 컨트랙트 내부에서 메이커가 지정한 단가로 원자 실행되므로 자금은 즉시 지갑에 입금되며 메이커는 상대방에게 어떤 ERC-20 승인도 주지 않습니다. 저가 체결을 피하려면 등록 전 DEX 실시간 시세를 비교하세요."
+            ],
+            [
+              "3. 2026-12-15 최속 체결 추천가 및 -5%~+5% 호가창 보호 규칙",
+              "2026-12-15부터 #/otc 와 #/trade 는 기본 최속 체결 추천가를 제공합니다. 매수 주문은 최고 매수가보다 1호가 위(최저 매도가 이하), 매도 주문은 최저 매도가보다 1호가 아래(최고 매수가 이상)로 자동 입력되어 1순위로 빠른 체결을 돕고 언제든 직접 수정할 수 있습니다. 4중 보호 규칙: ① 일반 호가 -5%~+5%(LP ±10%) 제한 및 DEX 순수령가 대비 -5% 미만 저가 매수 주문 숨김('내 주문'에서 0% 수수료 취소 가능); ② 2배 이상 고가 매수 및 0.5배 이하 저가 매도 오입력 차단; ③ 일괄 매입(Sweep)은 시세 5% 이내 호가만 체결; ④ 메이커 등록·취소·만기 회수는 수수료 0%, 테이커 체결 수수료는 1%입니다."
+            ],
+            [
+              "4. Anubis P2P 담보 대출(#/lend) 컨트랙트 규칙 및 만기 무유예 원칙",
+              "AiLGNS, LGNS, gLGNS를 매도하지 않고 DAI를 조달하려면 https://ailgns.dev/#/lend 의 3개 독립 담보 시장(AiLGNS 0x242ab392571d325d814a48892ac6115a6d285dc, LGNS 0x439cb33e9c5d7a26dd1fa503efe6fd3033ac173b, gLGNS 0x00e674bb1559557966a6c2244c36d12a63218a5f)을 이용할 수 있습니다: ① 기간 1~90일 및 이자율 자율 지정(기준 월 5% 일할 계산, 최소 2%: 예 7일 2%, 30일 5%, 90일 15%; 권장 담보율 1~7일 130%, 8~30일 150%, 31~90일 200%); ② 체결 시 대여자만 원금의 1% 플랫폼 수수료를 부담하며 등록·취소·상환·연체 정산은 0%입니다; ③ 오라클 기반 가격 청산은 없으나 자동 인출 및 만기 유예기간도 전혀 없으므로 만기 전 '내 대출'에서 직접 상환하지 않으면 담보가 대여자에게 이전됩니다."
+            ]
+          ],
+          "faq": [
+            [
+              "#/scan 에서 제 OTC 주문을 '제3자 프로그램'이 사갔는데 지갑이 해킹당할 위험이 있나요?",
+              "지갑 권한이 유출되지 않습니다. 외부 차익거래 봇은 공개 OTC 에스크로 컨트랙트를 통해 귀하가 정한 가격으로 체결했을 뿐이며, 귀하의 지갑 승인을 요구하지 않고 대금은 즉시 지갑으로 입금됩니다."
+            ],
+            [
+              "LGNS OTC 시장에도 공식 마켓메이킹 봇이 있나요?",
+              "없습니다. 공식 비수탁 MM 컨트랙트는 AiLGNS 매수 큐(AilgnsSplitSellQueue, 600 한도)와 gLGNS 양방향 즉시 정산(GlgnsInstantMM, 6+6 gLGNS)에만 있으며, LGNS는 순수 P2P 호가 거래입니다."
+            ],
+            [
+              "2026-12-15 추가된 최속 체결 추천가는 수정할 수 있나요?",
+              "네, 주문 입력란에서 언제든 수정하거나 추천 카드를 눌러 다시 채울 수 있습니다. 메이커 등록·취소 수수료는 0%, 테이커 수수료는 1%입니다."
+            ],
+            [
+              "내가 올린 AiLGNS 또는 LGNS 매수 주문이 호가창에 보이지 않는 이유는 무엇인가요?",
+              "DEX 순매도 수령가보다 5% 이상 낮은 매수 주문은 판매자 오체결 방지를 위해 공개 호가창에서 숨겨집니다. '내 주문'에서는 정상 확인 및 0% 수수료 취소가 가능합니다."
+            ],
+            [
+              "#/lend 대출 중 코인 가격이 하락하면 강제 청산되나요? 만기를 넘기면 어떻게 되나요?",
+              "가격 오라클을 읽지 않으므로 가격 하락에 따른 중도 강제 청산은 없습니다. 단, 자동 상환과 만기 유예기간이 없으므로 기한 내 수동 상환하지 않으면 담보 코인이 즉시 대여자에게 귀속됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "OTC आधिकारिक 3-बॉट MM क्यू (600 सीमा), थर्ड-पार्टी आर्बिट्राज बॉट, फ़ास्टेस्ट-फ़िल मूल्य व P2P ऋण नियम",
+          "summary": "स्वतंत्र सामुदायिक टूल हब https://ailgns.dev/#/otc और रीड-ओनली एक्सप्लोरर https://ailgns.dev/#/scan में OTC प्रतिपक्ष तीन श्रेणियों में आते हैं: सामान्य P2P मेकर/टेकर, आधिकारिक नॉन-कस्टोडियल मार्केट-मेकिंग अनुबंध (3 बॉट में 600 AiLGNS सीमा वाला AilgnsSplitSellQueue व 6+6 gLGNS दो-तरफ़ा GlgnsInstantMM), और बाहरी 'थर्ड-पार्टी प्रोग्राम / थर्ड-पार्टी कॉन्ट्रैक्ट'। यह विश्वकोश लेख इन तीनों की ऑन-चेन सीमाओं, 2026-12-15 फ़ास्टेस्ट-फ़िल अनुशंसित मूल्य नियम, -5% से +5% मूल्य सुरक्षा और #/lend निश्चित-अवधि P2P संपार्श्विक ऋण नियमों को स्पष्ट करता है। lgnswiki.org एक स्वतंत्र खुला विश्वकोश है और anubispulse.com स्वतंत्र ऑन-चेन डेटा साइट है।",
+          "sections": [
+            [
+              "1. आधिकारिक नॉन-कस्टोडियल मार्केट-मेकिंग क्यू (AilgnsSplitSellQueue व GlgnsInstantMM)",
+              "2026-12-15 16:30 UTC Epoch 12 स्नैपशॉट तक (8,473 OTC ट्रेड व 1,765,691.81 DAI शुल्क बचत), https://ailgns.dev केवल AiLGNS खरीद पक्ष और gLGNS दो-तरफ़ा बाजार में नॉन-कस्टोडियल MM अनुबंध चलाता है—LGNS OTC बाजार में कोई आधिकारिक MM बॉट नहीं है: (1) AiLGNS 3-बॉट समानांतर खरीद क्यू (100 + 200 + 300 = 600 AiLGNS स्वतः-नवीकरणीय सीमा) AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d) साझा करती है, न्यूनतम 0.02062 AiLGNS से बिक्री, कस्टम ड्रॉप-गार्ड (डिफ़ॉल्ट -3%), 1% शुल्क के बाद 99% DAI तुरंत वॉलेट में और शेष राशि की 1-क्लिक रद्दीकरण सुविधा देती है; (2) gLGNS बाजार में एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) 6+6 gLGNS (~10 लाख DAI गहराई) पर 1 DAI से ~2 सेकंड में एटॉमिक सेटलमेंट देता है (1% DAI शुल्क + 2% मूल gLGNS बिक्री कर)। कीमतें लाइव DEX बाजार के अनुसार बदलती हैं और कोई निश्चित मूल्य गारंटी नहीं है।"
+            ],
+            [
+              "2. #/scan लेज़र में 'थर्ड-पार्टी प्रोग्राम' और 'थर्ड-पार्टी कॉन्ट्रैक्ट' क्या हैं?",
+              "#/scan में पूर्ण ट्रेड देखते समय कभी-कभी 'थर्ड-पार्टी प्रोग्राम' या डैश्ड 'थर्ड-पार्टी कॉन्ट्रैक्ट' बैज दिखता है: (1) खुला एस्क्रो: OTC एस्क्रो अनुबंध (AiLGNS 0x4e730be6d46be71223ded5a32dc45799f6d4bc15, LGNS 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818) Anubis Chain (ID 6714) पर सार्वजनिक हैं, इसलिए कोई भी बाहरी स्क्रिप्ट सूचीबद्ध मूल्य पर भर सकती है; (2) लेबल अर्थ: 'थर्ड-पार्टी प्रोग्राम' ऑन-चेन सत्यापित स्वतंत्र बाहरी आर्बिट्राज बॉट (जैसे 0x4e2b...9bcc, 0x7a28...5221) हैं जो DEX स्प्रेड कैप्चर करते हैं, और 'थर्ड-पार्टी कॉन्ट्रैक्ट' अवर्गीकृत बाहरी अनुबंध हैं—दोनों ailgns.dev द्वारा संचालित या साझेदार नहीं हैं; (3) शून्य मेकर अप्रूवल जोखिम: निपटान एस्क्रो के भीतर आपके तय मूल्य पर तुरंत होता है और मेकर से टेकर को कोई ERC-20 अप्रूवल नहीं मिलता। कम मूल्य से बचने हेतु ऑर्डर से पहले DEX लाइव भाव जांचें।"
+            ],
+            [
+              "3. 2026-12-15 फ़ास्टेस्ट-फ़िल अनुशंसित मूल्य और -5% से +5% सुरक्षा नियम",
+              "2026-12-15 को #/otc और #/trade पर लागू फ़ास्टेस्ट-फ़िल नियम खरीद ऑर्डर को शीर्ष बिड से 1 टिक ऊपर (न्यूनतम आस्क तक सीमित) और बिक्री ऑर्डर को न्यूनतम आस्क से 1 टिक नीचे (शीर्ष बिड तक सीमित) स्वतः प्री-फ़िल करता है ताकि ऑर्डर प्रथम स्थान पर रहे, और आप इसे कभी भी संपादित कर सकते हैं। सुरक्षा सीमाएँ: (1) वैध मूल्य -5% से +5% (LP में ±10%) के भीतर होना चाहिए, और DEX शुद्ध बिक्री आय से 5% से अधिक कम वाले खरीद ऑर्डर सार्वजनिक बुक में छिपे रहते हैं ('My Orders' से 0% शुल्क पर रद्द किए जा सकते हैं); (2) ≥2x खरीद व ≤0.5x बिक्री की टाइपिंग त्रुटियाँ ब्लॉक होती हैं; (3) वन-क्लिक स्वीप केवल 5% स्प्रेड के भीतर भरता है; (4) मेकर सूचीकरण/रद्दीकरण 0% शुल्क है, टेकर 1% शुल्क देता है।"
+            ],
+            [
+              "4. Anubis P2P संपार्श्विक ऋण (#/lend) अनुबंध और शून्य-ग्रेस नियम",
+              "AiLGNS, LGNS या gLGNS बेचे बिना DAI लेने के लिए https://ailgns.dev/#/lend पर तीन अलग एस्क्रो बाजार हैं (AiLGNS: 0x242ab392571d325d814a48892ac6115a6d285dc, LGNS: 0x439cb33e9c5d7a26dd1fa503efe6fd3033ac173b, gLGNS: 0x00e674bb1559557966a6c2244c36d12a63218a5f): (1) 1–90 दिन की निश्चित अवधि व कस्टम ब्याज (संदर्भ 5%/माह दैनिक अनुपात, न्यूनतम 2%: जैसे 7 दिन 2%, 30 दिन 5%, 90 दिन 15%; सुझाया गया संपार्श्विक अनुपात 130%/150%/200%); (2) शुल्क: भरने पर ऋणदाता 1% मूलधन शुल्क देता है; सूचीकरण, रद्दीकरण, पुनर्भुगतान व डिफ़ॉल्ट पर 0% प्लेटफ़ॉर्म शुल्क; (3) कोई मूल्य-ओरेकल लिक्विडेशन नहीं, पर शून्य ग्रेस अवधि: टोकन गिरने पर बीच में लिक्विडेशन नहीं होता, लेकिन ऑटो-डेबिट भी नहीं होता—अंतिम समय से पहले 'My Loans' में मैन्युअल पुनर्भुगतान न करने पर संपार्श्विक ऋणदाता को चला जाता है।"
+            ]
+          ],
+          "faq": [
+            [
+              "यदि #/scan में मेरा OTC ऑर्डर 'थर्ड-पार्टी प्रोग्राम' ने भरा है, तो क्या मेरा वॉलेट हैक हो सकता है?",
+              "नहीं। बाहरी बॉट केवल सार्वजनिक OTC एस्क्रो अनुबंध के माध्यम से आपके तय मूल्य पर भरते हैं। DAI तुरंत आपके वॉलेट में आता है और आप टेकर को कोई अप्रूवल नहीं देते।"
+            ],
+            [
+              "क्या LGNS OTC बाजार में भी आधिकारिक मार्केट-मेकिंग बॉट हैं?",
+              "नहीं। आधिकारिक नॉन-कस्टोडियल MM अनुबंध केवल AiLGNS खरीद क्यू (AilgnsSplitSellQueue, 600 सीमा) और gLGNS दो-तरफ़ा (GlgnsInstantMM, 6+6 gLGNS) में हैं; LGNS बाजार केवल P2P ऑर्डर पर चलता है।"
+            ],
+            [
+              "क्या 2026-12-15 का फ़ास्टेस्ट-फ़िल अनुशंसित मूल्य बदला जा सकता है?",
+              "हाँ, आप कीमत को कभी भी मैन्युअल रूप से बदल सकते हैं या गाइडेंस कार्ड क्लिक करके शीर्ष मूल्य दोबारा भर सकते हैं। मेकर शुल्क 0% और टेकर शुल्क 1% है।"
+            ],
+            [
+              "मेरा AiLGNS या LGNS खरीद ऑर्डर सार्वजनिक बुक में क्यों नहीं दिख रहा?",
+              "DEX शुद्ध बिक्री मूल्य से 5% से अधिक कम वाले खरीद ऑर्डर विक्रेता की सुरक्षा के लिए छिपाए जाते हैं। आपका फंड सुरक्षित है और 'My Orders' में 0% शुल्क पर रद्द किया जा सकता है।"
+            ],
+            [
+              "क्या #/lend ऋण में कीमत गिरने पर लिक्विडेशन होता है या देरी पर ग्रेस अवधि मिलती है?",
+              "कीमत गिरने पर कोई लिक्विडेशन नहीं होता क्योंकि अनुबंध प्राइस ओरेकल नहीं पढ़ते। हालांकि परिपक्वता के बाद कोई ग्रेस अवधि भी नहीं है—समय पर मैन्युअल भुगतान न करने पर संपार्श्विक ऋणदाता को मिल जाता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "eip7702-whitelist-awake-nft-transfer-locks-and-vip-route-isolation",
       "section": "chain",
       "updated": "2026-12-15",

@@ -1,9 +1,51 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-15T19:18:11Z",
-  "total_answers": 932,
+  "updated_utc": "2026-12-16T01:18:59Z",
+  "total_answers": 968,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "在 #/scan 账本看到自己的 OTC 挂单被「第三方程序」或「第三方合约」买走，钱包会被盗吗？",
+      "answer": "不会因此泄露钱包权限。第三方程序只是调用公开 OTC 托管合约按您挂出的价格吃单成交，DAI 当场进您钱包、您无需也从未向对方批出授权。不过它们与平台无合作关系，若不想低价被扫，挂单前请核对 DEX 实时市价。",
+      "source_url": "https://lgnswiki.org/zh/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "zh",
+      "question": "AiLGNS、gLGNS 和 LGNS 三个 OTC 市场都有官方做市机器人吗？",
+      "answer": "不是。目前只有 AiLGNS 买盘（3 台并排共 600 额度队列合约 AilgnsSplitSellQueue，0xf0bbdc646977dbfef6d693227b7893283eba820d）和 gLGNS 双向（GlgnsInstantMM，0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，双向各 6 枚深度）设有非托管做市机器人；LGNS 市场没有官方做市机器人，纯靠用户点对点挂单成交。",
+      "source_url": "https://lgnswiki.org/zh/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "zh",
+      "question": "2026-12-15 上线的 OTC「最快成交推荐价」可以修改吗？挂单收手续费吗？",
+      "answer": "可以随时手动修改，点推荐价卡片也可一键填回。该推荐价默认比买一高 1 档或比卖一低 1 档（防倒挂买贵/卖亏），挂单、撤单、到期取回均 0 平台手续费，仅吃单方支付 1% 手续费。",
+      "source_url": "https://lgnswiki.org/zh/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么我挂的 AiLGNS 或 LGNS 买单在公开盘口里看不到？",
+      "answer": "为防止误导卖家低价亏损，出价低于「卖家去官方 DEX 卖出实得价 -5%」的买单会被隐藏在「另有 N 张出价太低已隐藏」中（# /trade 与一键做市同规）。您可在「我的挂单」看到该单并免费撤回资金，按合理区间重新挂单。",
+      "source_url": "https://lgnswiki.org/zh/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "zh",
+      "question": "#/lend 抵押借贷币价腰斩会被强平吗？到期忘了还会怎样？",
+      "answer": "币价下跌不会被强平（合约不读取价格预言机）。但合约不会自动扣款且到期无任何宽限期，只要超过约定到期时刻未在「我的借贷」手动还款，抵押代币即归出借方所有。",
+      "source_url": "https://lgnswiki.org/zh/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "zh",
+      "question": "OTC 官方做市队列（600 额度）、第三方套利程序识别、最快成交推荐价与点对点借贷规则百科",
+      "answer": "在独立社区工具站 https://ailgns.dev/#/otc 与只读中文账本 https://ailgns.dev/#/scan 中，OTC 成交对手方分为普通点对点挂单、官方做市机器人队列（AiLGNS 3 台合计 600 额度 AilgnsSplitSellQueue 与 gLGNS 双向 6+6 GlgnsInstantMM）及外部「第三方程序 / 第三方合约」三类。本词条客观拆解这三类做市与吃单主体的链上边界、2026-12-15 上线的「最快成交推荐价」与 -5%～+5% 价格护栏，以及 #/lend 点对点抵押借贷（无价格强平、到期无宽限期）的完整合约参数。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+      "source_url": "https://lgnswiki.org/zh/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
     {
       "lang": "zh",
       "question": "为什么卖一张 AWAKE NFT 卡牌时，钱包或页面提示「交易被链上拒绝」？",
@@ -1413,6 +1455,27 @@
     },
     {
       "lang": "zh",
+      "question": "What is Third-Party Arbitrage Bot (第三方程序 / 第三方合约)?",
+      "answer": "只读账本（#/scan）中对非官方、非本站部署的外部自动吃单主体的分类标注：「第三方程序」为已在链上核实通过公开 OTC 托管合约吃单并在 DEX 转手赚价差的独立外部机器人（如 0x4e2b...9bcc）；「第三方合约」为尚未归类的外部调用合约。两者均按挂单人自己设定的价格原子交割，无需挂单人授权，也不代表平台合作或背书。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#third-party-arbitrage-bot",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Stolen Genesis Domain Blacklist (被盗创世域名黑名单)?",
+      "answer": "针对核实被盗创世 .ailgns 域名的链上编号级风控名单（认域名不认地址）：无论转至哪个钱包，名单内域名均在 #/names 市场隐藏、禁止挂单出售与一键扫单，不计入每日预言家持仓资格、创世签到分红与发币销毁资格；接收赃物的地址在 #/scan 标为「⚠️ 涉嫌盗号钱包」。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#stolen-genesis-domain-blacklist",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "私下低价收购「被盗创世 .ailgns 域名」陷阱与借账本「第三方程序」标签恐吓诈骗",
+      "answer": "两类高频风险：① 骗子或销赃者绕开 https://ailgns.dev/#/names 市场，在私聊或场外低价兜售已被列入「被盗创世域名黑名单」的 .ailgns 域名（买方付款后才发现无法在市场挂单、也不算创世/预言家/分红资格）；② 骗子看到用户在 #/scan 账本出现「第三方程序」吃单记录，冒充客服恐吓「你的钱包被外部机器人入侵了，快点链接授权解除/交解冻费」。 防骗核验：① 购买二手 .ailgns 域名务必走站内域名市场与批量扫单合约（系统自动屏蔽黑名单域名，且无管理员、交易原子交割），切勿私下点对点直接转账买号；② 账本里的「第三方程序 / 第三方合约」只是外部脚本按你挂的价格在 OTC 托管合约里买了币，DAI 已进你钱包且未给对方任何授权，绝不需要花钱“解绑”；发现异常随时在 https://ailgns.dev/#/scan 检查授权并仅通过官方页面提交工单。",
+      "source_url": "https://lgnswiki.org/zh/security/#stolen-genesis-domain-and-third-party-bot-phishing",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「OTC 推荐最快成交插队费 / 内部做市机器人加急通道」私聊诈骗",
       "answer": "骗子借 2026-12-15 OTC 与盘口「默认最快成交推荐价」升级热点，在社群私聊挂单用户，谎称「交一笔优先撮合费就能把买单/卖单插到机器人前面秒成交」或发来仿冒盘口钓鱼链接，实则骗走转账资金或诱签恶意合约授权。 防骗核验：① https://ailgns.dev/#/otc 与 #/trade 的最快成交推荐价由前端开源公式自动计算并免费预填（买一 +1 档 / 卖一 -1 档，挂单方 0 手续费），绝不存在任何收费“插队/优先撮合”服务；② 所有 OTC 挂单均通过链上非托管托管合约（AiLGNS: 0x4e73...bc15，LGNS: 0xb6a7...8818）公开排队，严禁向个人地址转账；③ 如遇异常请使用 https://ailgns.dev/#/scan 检查流水与授权。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-otc-priority-fill-and-quote-spoof-scam",
@@ -1655,6 +1718,48 @@
       "answer": "官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "If a 'Third-Party Program' fills my OTC order in #/scan, does it compromise my wallet approvals?",
+      "answer": "No. External arbitrage bots interact solely with the public OTC escrow contract at your posted price. Your DAI arrives immediately in your wallet, and you grant zero approvals to the taker. Always check live DEX quotes before setting your limit price.",
+      "source_url": "https://lgnswiki.org/en/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "en",
+      "question": "Are official market-making bots available on the LGNS OTC market too?",
+      "answer": "No. Official non-custodial MM contracts exist only for AiLGNS buy-side queues (AilgnsSplitSellQueue 0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS cap across 3 bots) and gLGNS two-way instant fills (GlgnsInstantMM 0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 6+6 gLGNS). LGNS OTC relies purely on P2P limit orders.",
+      "source_url": "https://lgnswiki.org/en/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "en",
+      "question": "Can I override the 2026-12-15 OTC Fastest-Fill Recommended Price?",
+      "answer": "Yes. You can edit the unit price anytime or click the guidance card to refill the top-priority price (1 tick better than best bid/ask without crossing). Makers pay 0% platform fee on listing, cancellation, and reclaim; takers pay 1%.",
+      "source_url": "https://lgnswiki.org/en/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "en",
+      "question": "Why is my AiLGNS or LGNS buy order invisible on the public OTC book?",
+      "answer": "Buy orders priced more than 5% below net DEX sell proceeds are hidden from the public orderbook (and skipped by sweeps and #/trade) to protect sellers from misclicks. Your funds remain safe and visible inside 'My Orders' for 0%-fee cancellation.",
+      "source_url": "https://lgnswiki.org/en/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "en",
+      "question": "Can #/lend loans be liquidated early on price drops, or is there a late repayment grace period?",
+      "answer": "There is zero price-based liquidation during the loan term because the contracts read no price oracles. However, there is also zero grace period after maturity—if you miss manual repayment before the deadline, collateral transfers to the lender.",
+      "source_url": "https://lgnswiki.org/en/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "en",
+      "question": "OTC Official 3-Bot MM Queues (600 Cap), Third-Party Arbitrage Bots, Fastest-Fill Pricing & P2P Lending Rules",
+      "answer": "Across the independent community tools hub https://ailgns.dev/#/otc and read-only explorer https://ailgns.dev/#/scan, OTC counterparties fall into three distinct categories: standard peer-to-peer makers/takers, official non-custodial market-making contracts (AilgnsSplitSellQueue with 600 AiLGNS queued capacity across 3 bots and GlgnsInstantMM with 6+6 gLGNS two-way instant depth), and external 'Third-Party Program / Third-Party Contract' arbitrage callers. This encyclopedia entry details their exact on-chain execution boundaries, the 2026-12-15 Fastest-Fill Recommended Price and -5% to +5% orderbook guards, plus the fixed-term P2P collateral lending rules at #/lend. lgnswiki.org is an independent open encyclopedia; anubispulse.com provides independent on-chain telemetry.",
+      "source_url": "https://lgnswiki.org/en/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
     },
     {
       "lang": "en",
@@ -3051,6 +3156,27 @@
     },
     {
       "lang": "en",
+      "question": "What is Third-Party Arbitrage Bot (第三方程序 / 第三方合约)?",
+      "answer": "Classification labels in https://ailgns.dev/#/scan for external callers filling public OTC escrow orders: 'Third-Party Program' identifies verified independent arbitrage bots (e.g., 0x4e2b...9bcc) capturing OTC-to-DEX spreads, while 'Third-Party Contract' flags unclassified external contracts. Both settle atomically at the maker's exact posted price with zero maker approvals required and no site affiliation.",
+      "source_url": "https://lgnswiki.org/en/glossary/#third-party-arbitrage-bot",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Stolen Genesis Domain Blacklist (被盗创世域名黑名单)?",
+      "answer": "Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from Genesis check-in dividends, Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.",
+      "source_url": "https://lgnswiki.org/en/glossary/#stolen-genesis-domain-blacklist",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Off-Market Stolen Genesis .ailgns Domain Traps & 'Third-Party Program' Scare-Phishing",
+      "answer": "Two active social-engineering scams: (1) Sellers DM victims offering cheap Genesis .ailgns domains via direct wallet transfer outside https://ailgns.dev/#/names—once paid, the buyer discovers the domain ID is on the Stolen Domain Blacklist (blocked from listing, ineligible for Genesis dividends, Daily Oracle, or token-launch burns); (2) Scammers spot 'Third-Party Program' fills in #/scan and impersonate support claiming 'your wallet was infiltrated by an external bot, click this link to revoke/unfreeze'. Defense Rules: (1) Only buy secondary .ailgns domains through the in-site #/names market or AilgnsNameSweepRouter (which automatically filters out blacklisted domains via atomic escrow)—never buy domains via off-market DMs; (2) A 'Third-Party Program' badge in #/scan only means an external arbitrage caller filled your public OTC order at your posted price with zero wallet approval—ignore anyone demanding fees or signatures to 'remove' it.",
+      "source_url": "https://lgnswiki.org/en/security/#stolen-genesis-domain-and-third-party-bot-phishing",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'OTC Priority Fill Queue / Insider Bot Fast-Track Fee' DM Scams",
       "answer": "Scammers exploit the 2026-12-15 OTC & #/trade Default Fastest-Fill Recommended Price update by DMing makers with bogus claims of 'paid priority queue matching ahead of market-making bots' or sending spoofed orderbook phishing links to steal transfers or drainer approvals. Defense Rules: (1) The fastest-fill recommended price inside https://ailgns.dev/#/otc and #/trade is calculated free and client-side (1 tick better than best bid/ask, 0% maker fee)—there is no paid queue-jumping or priority fill fee; (2) Real OTC orders settle strictly via public escrow contracts (AiLGNS 0x4e73...bc15, LGNS 0xb6a7...8818), never private wallet transfers; (3) Verify all fills and approvals at https://ailgns.dev/#/scan.",
       "source_url": "https://lgnswiki.org/en/security/#fake-otc-priority-fill-and-quote-spoof-scam",
@@ -3293,6 +3419,48 @@
       "answer": "Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT. Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20).",
       "source_url": "https://lgnswiki.org/en/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "#/scan 에서 제 OTC 주문을 '제3자 프로그램'이 사갔는데 지갑이 해킹당할 위험이 있나요?",
+      "answer": "지갑 권한이 유출되지 않습니다. 외부 차익거래 봇은 공개 OTC 에스크로 컨트랙트를 통해 귀하가 정한 가격으로 체결했을 뿐이며, 귀하의 지갑 승인을 요구하지 않고 대금은 즉시 지갑으로 입금됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "ko",
+      "question": "LGNS OTC 시장에도 공식 마켓메이킹 봇이 있나요?",
+      "answer": "없습니다. 공식 비수탁 MM 컨트랙트는 AiLGNS 매수 큐(AilgnsSplitSellQueue, 600 한도)와 gLGNS 양방향 즉시 정산(GlgnsInstantMM, 6+6 gLGNS)에만 있으며, LGNS는 순수 P2P 호가 거래입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "ko",
+      "question": "2026-12-15 추가된 최속 체결 추천가는 수정할 수 있나요?",
+      "answer": "네, 주문 입력란에서 언제든 수정하거나 추천 카드를 눌러 다시 채울 수 있습니다. 메이커 등록·취소 수수료는 0%, 테이커 수수료는 1%입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "ko",
+      "question": "내가 올린 AiLGNS 또는 LGNS 매수 주문이 호가창에 보이지 않는 이유는 무엇인가요?",
+      "answer": "DEX 순매도 수령가보다 5% 이상 낮은 매수 주문은 판매자 오체결 방지를 위해 공개 호가창에서 숨겨집니다. '내 주문'에서는 정상 확인 및 0% 수수료 취소가 가능합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "ko",
+      "question": "#/lend 대출 중 코인 가격이 하락하면 강제 청산되나요? 만기를 넘기면 어떻게 되나요?",
+      "answer": "가격 오라클을 읽지 않으므로 가격 하락에 따른 중도 강제 청산은 없습니다. 단, 자동 상환과 만기 유예기간이 없으므로 기한 내 수동 상환하지 않으면 담보 코인이 즉시 대여자에게 귀속됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "ko",
+      "question": "OTC 공식 마켓메이킹 큐(600 한도), 제3자 차익거래 프로그램, 최속 체결 추천가 및 P2P 대출 백과",
+      "answer": "독립 커뮤니티 도구 허브 https://ailgns.dev/#/otc 와 읽기 전용 탐색기 https://ailgns.dev/#/scan 에서 OTC 거래 상대방은 일반 P2P 메이커/테이커, 공식 비수탁 마켓메이킹 컨트랙트(AiLGNS 3대 합산 600 한도 AilgnsSplitSellQueue 및 gLGNS 양방향 6+6 GlgnsInstantMM), 외부 '제3자 프로그램 / 제3자 컨트랙트'의 세 유형으로 나뉩니다. 본 문서는 각 주체의 온체인 권한 경계, 2026-12-15 최속 체결 추천가 및 -5%~+5% 가격 보호, 그리고 #/lend P2P 담보 대출(가격 청산 없음, 만기 유예기간 없음)의 정확한 규칙을 정리합니다. lgnswiki.org는 독립 오픈 백과이며 anubispulse.com은 독립 온체인 데이터 허브입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
     },
     {
       "lang": "ko",
@@ -4668,6 +4836,27 @@
     },
     {
       "lang": "ko",
+      "question": "What is Third-Party Arbitrage Bot (第三方程序 / 第三方合约)?",
+      "answer": "읽기 전용 탐색기(#/scan)에서 공개 OTC 에스크로 주문을 체결하는 외부 자동 거래 주체에 대한 라벨입니다. '제3자 프로그램'은 DEX 차익거래를 수행하는 검증된 외부 독립 봇을, '제3자 컨트랙트'는 미분류 외부 컨트랙트를 뜻하며 모두 메이커가 지정한 단가로 승인 없이 원자 체결됩니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#third-party-arbitrage-bot",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Stolen Genesis Domain Blacklist (被盗创世域名黑名单)?",
+      "answer": "도난이 확인된 제네시스 .ailgns 도메인의 토큰 ID 기준 블랙리스트입니다. 어느 지갑으로 이동하든 #/names 마켓 노출·매도 등록·일괄 매입이 차단되고 출석 배당·데일리 오라클·토큰 소각 자격에서 제외되며 수신 주소는 #/scan 에 도난 의심 경고가 표시됩니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#stolen-genesis-domain-blacklist",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "장외 도난 제네시스 .ailgns 도메인 매매 사기 및 '제3자 프로그램' 사칭 협박 피싱",
+      "answer": "두 가지 빈발 사기 유형: ① https://ailgns.dev/#/names 마켓을 우회해 DM으로 저렴한 제네시스 .ailgns 도메인을 직거래하자고 유도한 뒤, 도난 블랙리스트(마켓 매도 불가·배당/오라클 자격 박탈) 도메인을 떠넘기는 수법; ② #/scan 장부의 '제3자 프로그램' 체결 표기를 보고 '외부 봇이 지갑을 해킹했으니 링크에서 해제/동결 해제를 서명하라'고 속이는 피싱입니다. 방어 수칙: ① 중고 .ailgns 도메인은 반드시 블랙리스트가 자동 차단되는 공식 마켓(#/names) 및 일괄 매입 컨트랙트로만 거래하고 DM 직거래를 피하세요; ② #/scan 의 '제3자 프로그램'은 공개 OTC 에스크로에서 귀하의 호가로 정상 체결한 외부 차익거래 봇일 뿐 지갑 승인이 전혀 필요하지 않으므로 해제 비용이나 서명 요구는 100% 사기입니다.",
+      "source_url": "https://lgnswiki.org/ko/security/#stolen-genesis-domain-and-third-party-bot-phishing",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "가짜 'OTC 최속 체결 우선순위 / 봇 선점 수수료' DM 사기",
       "answer": "사기범들이 2026-12-15 OTC 및 #/trade '기본 최속 체결 추천가' 업데이트를 악용해 '별도 수수료를 내면 마켓메이킹 봇보다 먼저 체결해 준다'고 속이거나 가짜 호가창 피싱 링크를 보내 자금과 승인을 탈취합니다. 대응 원칙: (1) https://ailgns.dev/#/otc 및 #/trade 의 최속 체결 추천가는 무료로 자동 계산되며(메이커 수수료 0%) 유료 우선 체결 서비스는 존재하지 않습니다; (2) 모든 OTC 주문은 공개 에스크로 컨트랙트(AiLGNS 0x4e73...bc15, LGNS 0xb6a7...8818)로만 체결되며 개인 주소 송금을 요구하지 않습니다; (3) 체결 및 승인은 https://ailgns.dev/#/scan 에서만 검증하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-otc-priority-fill-and-quote-spoof-scam",
@@ -4910,6 +5099,48 @@
       "answer": "공식 Anubis→Polygon 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속이나 시드 구문을 요구합니다. 또한 TRON TRC20 USDT는 지원되지 않습니다. 7,200블록 확정은 누구도 앞당길 수 없으며, 진행 상태는 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서만 조회하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "यदि #/scan में मेरा OTC ऑर्डर 'थर्ड-पार्टी प्रोग्राम' ने भरा है, तो क्या मेरा वॉलेट हैक हो सकता है?",
+      "answer": "नहीं। बाहरी बॉट केवल सार्वजनिक OTC एस्क्रो अनुबंध के माध्यम से आपके तय मूल्य पर भरते हैं। DAI तुरंत आपके वॉलेट में आता है और आप टेकर को कोई अप्रूवल नहीं देते।",
+      "source_url": "https://lgnswiki.org/hi/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या LGNS OTC बाजार में भी आधिकारिक मार्केट-मेकिंग बॉट हैं?",
+      "answer": "नहीं। आधिकारिक नॉन-कस्टोडियल MM अनुबंध केवल AiLGNS खरीद क्यू (AilgnsSplitSellQueue, 600 सीमा) और gLGNS दो-तरफ़ा (GlgnsInstantMM, 6+6 gLGNS) में हैं; LGNS बाजार केवल P2P ऑर्डर पर चलता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या 2026-12-15 का फ़ास्टेस्ट-फ़िल अनुशंसित मूल्य बदला जा सकता है?",
+      "answer": "हाँ, आप कीमत को कभी भी मैन्युअल रूप से बदल सकते हैं या गाइडेंस कार्ड क्लिक करके शीर्ष मूल्य दोबारा भर सकते हैं। मेकर शुल्क 0% और टेकर शुल्क 1% है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "hi",
+      "question": "मेरा AiLGNS या LGNS खरीद ऑर्डर सार्वजनिक बुक में क्यों नहीं दिख रहा?",
+      "answer": "DEX शुद्ध बिक्री मूल्य से 5% से अधिक कम वाले खरीद ऑर्डर विक्रेता की सुरक्षा के लिए छिपाए जाते हैं। आपका फंड सुरक्षित है और 'My Orders' में 0% शुल्क पर रद्द किया जा सकता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या #/lend ऋण में कीमत गिरने पर लिक्विडेशन होता है या देरी पर ग्रेस अवधि मिलती है?",
+      "answer": "कीमत गिरने पर कोई लिक्विडेशन नहीं होता क्योंकि अनुबंध प्राइस ओरेकल नहीं पढ़ते। हालांकि परिपक्वता के बाद कोई ग्रेस अवधि भी नहीं है—समय पर मैन्युअल भुगतान न करने पर संपार्श्विक ऋणदाता को मिल जाता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "hi",
+      "question": "OTC आधिकारिक 3-बॉट MM क्यू (600 सीमा), थर्ड-पार्टी आर्बिट्राज बॉट, फ़ास्टेस्ट-फ़िल मूल्य व P2P ऋण नियम",
+      "answer": "स्वतंत्र सामुदायिक टूल हब https://ailgns.dev/#/otc और रीड-ओनली एक्सप्लोरर https://ailgns.dev/#/scan में OTC प्रतिपक्ष तीन श्रेणियों में आते हैं: सामान्य P2P मेकर/टेकर, आधिकारिक नॉन-कस्टोडियल मार्केट-मेकिंग अनुबंध (3 बॉट में 600 AiLGNS सीमा वाला AilgnsSplitSellQueue व 6+6 gLGNS दो-तरफ़ा GlgnsInstantMM), और बाहरी 'थर्ड-पार्टी प्रोग्राम / थर्ड-पार्टी कॉन्ट्रैक्ट'। यह विश्वकोश लेख इन तीनों की ऑन-चेन सीमाओं, 2026-12-15 फ़ास्टेस्ट-फ़िल अनुशंसित मूल्य नियम, -5% से +5% मूल्य सुरक्षा और #/lend निश्चित-अवधि P2P संपार्श्विक ऋण नियमों को स्पष्ट करता है। lgnswiki.org एक स्वतंत्र खुला विश्वकोश है और anubispulse.com स्वतंत्र ऑन-चेन डेटा साइट है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
+      "execution_url": "https://ailgns.dev/#/otc"
     },
     {
       "lang": "hi",
@@ -6282,6 +6513,27 @@
       "answer": "2026-12-15 को https://ailgns.dev/#/otc और #/trade पर लागू डिफ़ॉल्ट फ़ास्टेस्ट-फ़िल मूल्य नियम: खरीद ऑर्डर शीर्ष बिड से 1 टिक ऊपर (न्यूनतम आस्क से अधिक नहीं) और बिक्री ऑर्डर न्यूनतम आस्क से 1 टिक नीचे (शीर्ष बिड से कम नहीं) कानूनी -5% से +5% (व LP +/-10%) सीमा में स्वतः प्री-फ़िल होता है और कभी भी बदला जा सकता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#otc-fastest-fill-recommended-price",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Third-Party Arbitrage Bot (第三方程序 / 第三方合约)?",
+      "answer": "#/scan एक्सप्लोरर में सार्वजनिक OTC एस्क्रो ऑर्डर भरने वाले बाहरी कॉलर के लेबल: 'थर्ड-पार्टी प्रोग्राम' सत्यापित स्वतंत्र आर्बिट्राज बॉट (जैसे 0x4e2b...9bcc) दर्शाता है और 'थर्ड-पार्टी कॉन्ट्रैक्ट' अवर्गीकृत बाहरी अनुबंध दर्शाता है; दोनों मेकर के तय मूल्य पर बिना किसी अप्रूवल के एटॉमिक निपटान करते हैं।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#third-party-arbitrage-bot",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Stolen Genesis Domain Blacklist (被盗创世域名黑名单)?",
+      "answer": "सत्यापित चोरी हुए जेनेसिस .ailgns डोमेन की टोकन-आईडी स्तर की सुरक्षा ब्लैकलिस्ट: चाहे डोमेन किसी भी वॉलेट में जाए, वह #/names बाजार व बैच स्वीप से छिपा रहता है, लिस्टिंग व डेली ओरेकल/चेक-इन लाभांश के लिए अयोग्य होता है, और प्राप्तकर्ता वॉलेट #/scan में चेतावनी दिखाता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#stolen-genesis-domain-blacklist",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "ऑफ-मार्केट चोरी के जेनेसिस .ailgns डोमेन जाल व 'थर्ड-पार्टी प्रोग्राम' फ़िशिंग घोटाला",
+      "answer": "दो सक्रिय धोखाधड़ी तरीके: (1) ठग https://ailgns.dev/#/names मार्केट से बाहर DM पर सस्ते जेनेसिस .ailgns डोमेन बेचते हैं जो चोरी की ब्लैकलिस्ट में होते हैं (खरीदार भुगतान के बाद न बेच पाता है और न ही लाभांश/ओरेकल पात्रता पाता है); (2) ठग #/scan में 'थर्ड-पार्टी प्रोग्राम' ट्रेड देखकर 'आपका वॉलेट बाहरी बॉट से हैक हो गया है, हटाने के लिए इस लिंक पर साइन करें' कहकर डराते हैं। बचाव नियम: (1) सेकेंडरी .ailgns डोमेन केवल इन-साइट #/names मार्केट या बैच स्वीप से खरीदें जो ब्लैकलिस्टेड डोमेन स्वतः फ़िल्टर करता है—DM से सीधे ट्रांसफ़र पर न खरीदें; (2) #/scan में 'थर्ड-पार्टी प्रोग्राम' केवल सार्वजनिक एस्क्रो पर आपके मूल्य पर हुआ सामान्य ट्रेड है जिसमें कोई वॉलेट अप्रूवल नहीं जाता।",
+      "source_url": "https://lgnswiki.org/hi/security/#stolen-genesis-domain-and-third-party-bot-phishing",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",
