@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-perp-relay-route-and-depository-phishing",
+      "severity": "high",
+      "zh": [
+        "假冒永续合约「专属跨链充值 / 人工加速解冻金库」钓鱼诈骗",
+        "部分仿冒站或私聊骗子谎称「永续合约公共通道拥堵失败，请改向指定个人收款地址转账直充」或诱导用户签署将 Hyperliquid USDC 发往未知第三方地址（非 Relay 官方金库）的 sendAsset 签名。",
+        "防骗核验：① https://ailgns.dev/#/perp 已于 2026-12-16 迁移至 Relay 官方 /quote/v3 专属通道，多链路由锁定官方白名单且 0 Gas 快提硬编码锁定 Relay 官方 Hyperliquid 金库 0x66cf0aace1b4e562593bec10ec7868fba9932224；② 钱包弹出签名时务必核对目标金库或路由合约，绝不向私聊发来的任何 EOA 地址转账充值或签署未知 destination 的 sendAsset；③ 任何报错均以页面中文提示与 https://ailgns.dev/#/scan 只读核验为准。"
+      ],
+      "en": [
+        "Fake Perpetuals 'Priority Bridge Address' & Spoofed Hyperliquid Depository Phishing",
+        "Phishing clones and DM scammers claim 'the public perpetuals bridge is rate-limited—send USDT/DAI to this priority wallet instead' or trick traders into signing a Hyperliquid sendAsset payload targeting an attacker-controlled destination.",
+        "Defense Rules: (1) Since 2026-12-16, https://ailgns.dev/#/perp uses Relay's authenticated /quote/v3 channel with strict router allowlists and locks 0-gas fast withdrawals exclusively to Relay's official Hyperliquid depository (0x66cf0aace1b4e562593bec10ec7868fba9932224); (2) Always inspect EIP-712 sendAsset destination fields and ERC-20 approve amounts before signing; (3) Never send funds to DM-provided EOA wallets for 'manual bridge top-ups' and verify Anubis transactions read-only at https://ailgns.dev/#/scan."
+      ],
+      "ko": [
+        "가짜 무기한 선물 '전용 브릿지 주소·수동 금고 해제' 피싱 사기",
+        "피싱 사이트나 DM 사기꾼이 '선물 입금 채널 한도 초과로 전용 지갑에 직접 송금해야 반영된다'고 속이거나, 공격자 주소가 목적지(destination)로 적힌 Hyperliquid sendAsset 서명을 유도합니다.",
+        "방어 수칙: ① https://ailgns.dev/#/perp 는 2026-12-16부터 Relay 인증 /quote/v3 전용 채널을 사용하며 출금 목적지를 Relay 공식 Hyperliquid 금고(0x66cf0aace1b4e562593bec10ec7868fba9932224)로 강제 제한합니다; ② 서명 전 EIP-712 sendAsset 의 destination 과 approve 수량을 반드시 확인하세요; ③ DM으로 전달된 개인 지갑 송금은 100% 사기이므로 차단하고 https://ailgns.dev/#/scan 에서 읽기 전용으로 검증하세요."
+      ],
+      "hi": [
+        "नकली पर्पेचुअल 'प्रायोरिटी ब्रिज वॉलेट' और स्पूफ़्ड Hyperliquid डिपॉजिटरी फ़िशिंग",
+        "फ़िशिंग साइट्स और DM ठग दावा करते हैं कि 'पब्लिक ब्रिज व्यस्त है, इस प्राथमिकता पते पर सीधे फंड भेजें' या उपयोगकर्ताओं को हमलावर के पते वाले Hyperliquid sendAsset पेलोड पर हस्ताक्षर करने के लिए फंसाते हैं।",
+        "बचाव नियम: (1) 16 दिसंबर 2026 से https://ailgns.dev/#/perp Relay के प्रमाणित /quote/v3 चैनल व राउटर अलाउलिस्ट का उपयोग करता है और 0-गैस निकासी को केवल Relay की आधिकारिक Hyperliquid डिपॉजिटरी (0x66cf0aace1b4e562593bec10ec7868fba9932224) तक सीमित रखता है; (2) हस्ताक्षर से पहले sendAsset का destination व approve मात्रा जांचें; (3) DM से मिले किसी भी EOA पते पर फंड न भेजें और https://ailgns.dev/#/scan पर जांच करें।"
+      ]
+    },
+    {
       "id": "fake-bridge-arrival-drain-and-recovery-scam",
       "severity": "high",
       "zh": [

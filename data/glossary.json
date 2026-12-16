@@ -576,6 +576,14 @@
       "en": "Zero-gas signature migration on ailgns.dev/#/member permanently moving VIP tier and cumulative OTC volume to a new address; strictly capped at one outbound transfer and one inbound receipt per wallet, with the button hidden on inherited VIP wallets.",
       "ko": "ailgns.dev/#/member 의 0가스 서명 기반 불가역 VIP 등급 및 OTC 누적 거래량 이전 규칙으로, 주소당 1회 송신·1회 수신만 가능하며 양도받은 지갑에서는 버튼이 숨겨집니다.",
       "hi": "ailgns.dev/#/member पर 0-गैस हस्ताक्षर द्वारा VIP स्तर व OTC वॉल्यूम का स्थायी हस्तांतरण; प्रति पता अधिकतम 1 बार भेजने व 1 बार प्राप्त करने की सीमा।"
+    },
+    {
+      "id": "relay-v3-depository-allowlist",
+      "term": "Relay /quote/v3 & Hyperliquid Depository Allowlist",
+      "zh": "2026-12-16 ailgns.dev/#/perp 升级的 Relay 官方新版 /quote/v3 专属路由与防钓鱼白名单校验：多链直充锁定官方路由（RELAY_ROUTERS）与精确 ERC-20 approve 额度，Anubis 直充核验 transfer(address,uint256) 指令与目的链 1337，0 Gas 快提强制锁定 Relay 官方 Hyperliquid 金库（0x66cf0aace1b4e562593bec10ec7868fba9932224）并叠加稳定币 >= 90% 滑点下限保护。",
+      "en": "The 2026-12-16 Relay /quote/v3 upgrade on ailgns.dev/#/perp enforcing official router allowlists (RELAY_ROUTERS), exact ERC-20 approval amounts, Anubis transfer calldata verification, Relay's Hyperliquid depository allowlist (0x66cf0aace1b4e562593bec10ec7868fba9932224) on 0-gas withdrawals, and a >=90% stablecoin slippage floor.",
+      "ko": "2026-12-16 ailgns.dev/#/perp 에 적용된 Relay /quote/v3 전용 채널 및 화이트리스트 검증으로, 공식 라우터·정밀 승인 수량·Anubis 전송 바이트·Relay Hyperliquid 금고(0x66cf0aace1b4e562593bec10ec7868fba9932224)와 스테이블코인 >=90% 슬리피지 하한을 강제합니다.",
+      "hi": "16 दिसंबर 2026 को ailgns.dev/#/perp पर लागू Relay /quote/v3 अपग्रेड, जो आधिकारिक राउटर अलाउलिस्ट, सटीक ERC-20 अप्रूवल, Anubis ट्रांसफर कॉलडाटा, Relay Hyperliquid डिपॉजिटरी (0x66cf0aace1b4e562593bec10ec7868fba9932224) और >=90% स्टेबलकॉइन स्लिपेज फ्लोर लागू करता है।"
     }
   ]
 }

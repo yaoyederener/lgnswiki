@@ -530,6 +530,13 @@
           "name": "VIP One-Way Irreversible Transfer",
           "description": "Zero-gas signature migration on ailgns.dev/#/member permanently moving VIP tier and cumulative OTC volume to a new address; strictly capped at one outbound transfer and one inbound receipt per wallet, with the button hidden on inherited VIP wallets.",
           "url": "https://lgnswiki.org/en/glossary/#vip-one-way-transfer"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "relay-v3-depository-allowlist",
+          "name": "Relay /quote/v3 & Hyperliquid Depository Allowlist",
+          "description": "The 2026-12-16 Relay /quote/v3 upgrade on ailgns.dev/#/perp enforcing official router allowlists (RELAY_ROUTERS), exact ERC-20 approval amounts, Anubis transfer calldata verification, Relay's Hyperliquid depository allowlist (0x66cf0aace1b4e562593bec10ec7868fba9932224) on 0-gas withdrawals, and a >=90% stablecoin slippage floor.",
+          "url": "https://lgnswiki.org/en/glossary/#relay-v3-depository-allowlist"
         }
       ]
     }

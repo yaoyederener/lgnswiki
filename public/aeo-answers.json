@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-16T14:50:28Z",
-  "total_answers": 1040,
+  "updated_utc": "2026-12-16T19:18:06Z",
+  "total_answers": 1052,
   "answers": [
     {
       "lang": "zh",
@@ -175,7 +175,7 @@
     {
       "lang": "zh",
       "question": "AiLGNS、gLGNS 和 LGNS 之间有固定兑换比例吗？怎么互相转换最省费？",
-      "answer": "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-16 04:30 UTC 参考：1 AiLGNS ≈ 922.23 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。",
+      "answer": "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-16 16:30 UTC 参考：1 AiLGNS ≈ 923.00 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -217,7 +217,7 @@
     {
       "lang": "zh",
       "question": "AiLGNS ⇄ gLGNS ⇄ LGNS 换算与 OTC 闪兑（#/otc/swap）、盘口价格保护及钱包隐身代币排查百科",
-      "answer": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-16 04:30 UTC Epoch 12 快照：1 AiLGNS ≈ 922.23 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 84,737.82 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
+      "answer": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-16 16:30 UTC Epoch 12 快照：1 AiLGNS ≈ 923.00 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 84,808.11 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -622,8 +622,15 @@
     },
     {
       "lang": "zh",
+      "question": "2026-12-16 升级的 Relay v3 专属通道与金库白名单校验保护什么风险？",
+      "answer": "升级至 Relay 官方 /quote/v3 专属通道后，一方面避免了公共限流导致的报价中断，另一方面前后端会硬校验多链路由白名单、精确 ERC-20 授权额度、Anubis 中转 transfer 指令及快提目标金库（0x66cf0aace1b4e562593bec10ec7868fba9932224）与稳定币 >=90% 滑点底线，防止钓鱼篡改收款方或极端滑点损耗。",
+      "source_url": "https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/",
+      "execution_url": "https://ailgns.dev/#/perp"
+    },
+    {
+      "lang": "zh",
       "question": "无 KYC 永续合约强平价格计算、Builder 费率与 Anubis 链直充提现机制百科",
-      "answer": "社区工具站 ailgns.dev/#/perp 提供非托管、免 KYC 的 Hyperliquid 主网永续合约前端（支持 BTC、ETH、SOL、HYPE、PAXG 等 230+ 币种最高 40 倍杠杆，最低开仓名义价值 10.5 USDC）。开仓强平估算按维持保证金率 MMR = max(0.5%, 1 / (2 × 币种最大杠杆)) 计算：做多参考强平价 = 开仓价 × (1 - 1/杠杆 + MMR)，做空参考强平价 = 开仓价 × (1 + 1/杠杆 - MMR)。用户可直接用 Anubis 链 DAI（>=15）、AiLGNS 或 LGNS 经 OTC 零卖税自动扫单、GaleBridge 与 Relay 跨链直充（0.3% 服务费），并支持 0 Gas 提现回 Anubis DAI（>=10.5 USDC）。独立开放百科 lgnswiki.org 负责机制与防骗科普，实时链上指标由 anubispulse.com 发布，执行终端位于 ailgns.dev。",
+      "answer": "社区工具站 ailgns.dev/#/perp 提供非托管、免 KYC 的 Hyperliquid 主网永续合约前端（支持 BTC、ETH、SOL、HYPE、PAXG 等 230+ 币种最高 40 倍杠杆，最低开仓名义价值 10.5 USDC）。开仓强平估算按维持保证金率 MMR = max(0.5%, 1 / (2 × 币种最大杠杆)) 计算：做多参考强平价 = 开仓价 × (1 - 1/杠杆 + MMR)，做空参考强平价 = 开仓价 × (1 + 1/杠杆 - MMR)。2026-12-16 跨链充提已升级至 Relay 官方 /quote/v3 专属通道，锁定官方路由白名单、精确 ERC-20 授权、Anubis 中转转账指令核验及 Relay Hyperliquid 官方金库（0x66cf0aace1b4e562593bec10ec7868fba9932224）与稳定币滑点下限保护。独立开放百科 lgnswiki.org 负责机制与防骗科普，实时链上指标由 anubispulse.com 发布，执行终端位于 ailgns.dev。",
       "source_url": "https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/",
       "execution_url": "https://ailgns.dev/#/perp"
     },
@@ -1574,6 +1581,20 @@
     },
     {
       "lang": "zh",
+      "question": "What is Relay /quote/v3 & Hyperliquid Depository Allowlist?",
+      "answer": "2026-12-16 ailgns.dev/#/perp 升级的 Relay 官方新版 /quote/v3 专属路由与防钓鱼白名单校验：多链直充锁定官方路由（RELAY_ROUTERS）与精确 ERC-20 approve 额度，Anubis 直充核验 transfer(address,uint256) 指令与目的链 1337，0 Gas 快提强制锁定 Relay 官方 Hyperliquid 金库（0x66cf0aace1b4e562593bec10ec7868fba9932224）并叠加稳定币 >= 90% 滑点下限保护。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#relay-v3-depository-allowlist",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒永续合约「专属跨链充值 / 人工加速解冻金库」钓鱼诈骗",
+      "answer": "部分仿冒站或私聊骗子谎称「永续合约公共通道拥堵失败，请改向指定个人收款地址转账直充」或诱导用户签署将 Hyperliquid USDC 发往未知第三方地址（非 Relay 官方金库）的 sendAsset 签名。 防骗核验：① https://ailgns.dev/#/perp 已于 2026-12-16 迁移至 Relay 官方 /quote/v3 专属通道，多链路由锁定官方白名单且 0 Gas 快提硬编码锁定 Relay 官方 Hyperliquid 金库 0x66cf0aace1b4e562593bec10ec7868fba9932224；② 钱包弹出签名时务必核对目标金库或路由合约，绝不向私聊发来的任何 EOA 地址转账充值或签署未知 destination 的 sendAsset；③ 任何报错均以页面中文提示与 https://ailgns.dev/#/scan 只读核验为准。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-perp-relay-route-and-depository-phishing",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "跨链/交易到账后「本人未操作却秒被转走」成因及假冒追回诈骗",
       "answer": "部分用户在交易卖出或跨链桥 DAI 刚到账的几秒内发现币在「本人毫无操作」的情况下被自动转空，随后又收到私聊冒充技术声称「跨链通道卡单被黑客截胡，交一笔追踪解冻费即可原路拦截追回」。 防骗核验：① 链上「未点击却自动转走」绝大多数并非跨链桥本身漏洞，而是该地址此前已泄露助记词/私钥、或曾在钓鱼站点签过无限授权 / Permit2 / 恶意 EIP-7702 扫币合约，自动化监控脚本检测到跨链 DAI 或新币入账即秒转；② 切勿向该钱包继续充值 DAI 作 Gas，立即打开 https://ailgns.dev/#/scan 只读核查授权与交易对手；③ 将其余链上资产迁往全新助记词钱包，任何声称收费“拦截跨链/追回已上链盗币”的私聊均属二次诈骗。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-bridge-arrival-drain-and-recovery-scam",
@@ -2016,7 +2037,7 @@
     {
       "lang": "en",
       "question": "Is there a fixed exchange rate between AiLGNS, gLGNS, and LGNS?",
-      "answer": "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-16 04:30 UTC snapshot: 1 AiLGNS ≈ 922.23 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax.",
+      "answer": "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-16 16:30 UTC snapshot: 1 AiLGNS ≈ 923.00 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -2058,7 +2079,7 @@
     {
       "lang": "en",
       "question": "AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide",
-      "answer": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-16 04:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 922.23 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,737.82 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
+      "answer": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-16 16:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 923.00 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,808.11 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -2463,8 +2484,15 @@
     },
     {
       "lang": "en",
+      "question": "What do the 2026-12-16 Relay /quote/v3 allowlist and slippage floor checks protect against?",
+      "answer": "Beyond fixing public quote rate limits via an authenticated channel, the backend verifies official Relay routers, exact-amount approvals, Anubis ERC-20 transfer calldata, Relay's Hyperliquid depository (0x66cf0aace1b4e562593bec10ec7868fba9932224), and a >=90% stablecoin withdrawal floor so spoofed recipients or abnormal slippage quotes are blocked before signing.",
+      "source_url": "https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/",
+      "execution_url": "https://ailgns.dev/#/perp"
+    },
+    {
+      "lang": "en",
       "question": "No-KYC Perpetuals Liquidation Math, Builder Fee & Anubis Auto-Bridge Mechanics (#/perp)",
-      "answer": "The non-custodial, zero-KYC perpetuals terminal at https://ailgns.dev/#/perp routes directly to Hyperliquid Mainnet (230+ markets up to 40x leverage, 10.5 USDC minimum notional). Estimated liquidation price uses Maintenance Margin Rate MMR = max(0.5%, 1 / (2 × MaxLeverage)): Long liq ≈ refPx × (1 - 1/lev + MMR), Short liq ≈ refPx × (1 + 1/lev - MMR). Anubis DAI (>=15), AiLGNS, and LGNS auto-bridge into margin via zero-sell-tax OTC sweep, GaleBridge, and Relay (0.3% service fee) with 0-gas withdrawals back to Anubis DAI (>=10.5 USDC). LGNSWiki (lgnswiki.org) documents protocol math and safety checks, live Anubis metrics run on anubispulse.com, and execution tools live on ailgns.dev.",
+      "answer": "The non-custodial, zero-KYC perpetuals terminal at https://ailgns.dev/#/perp routes directly to Hyperliquid Mainnet (230+ markets up to 40x leverage, 10.5 USDC minimum notional). Estimated liquidation price uses Maintenance Margin Rate MMR = max(0.5%, 1 / (2 × MaxLeverage)): Long liq ≈ refPx × (1 - 1/lev + MMR), Short liq ≈ refPx × (1 + 1/lev - MMR). Upgraded on 2026-12-16 to Relay's authenticated /quote/v3 channel, deposits and 0-gas withdrawals enforce official Relay router allowlists, exact ERC-20 approvals, Anubis calldata checks, Relay's Hyperliquid depository allowlist (0x66cf0aace1b4e562593bec10ec7868fba9932224), and stablecoin slippage floors. LGNSWiki (lgnswiki.org) documents protocol math and safety checks, live Anubis metrics run on anubispulse.com, and execution tools live on ailgns.dev.",
       "source_url": "https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/",
       "execution_url": "https://ailgns.dev/#/perp"
     },
@@ -3401,6 +3429,20 @@
     },
     {
       "lang": "en",
+      "question": "What is Relay /quote/v3 & Hyperliquid Depository Allowlist?",
+      "answer": "The 2026-12-16 Relay /quote/v3 upgrade on ailgns.dev/#/perp enforcing official router allowlists (RELAY_ROUTERS), exact ERC-20 approval amounts, Anubis transfer calldata verification, Relay's Hyperliquid depository allowlist (0x66cf0aace1b4e562593bec10ec7868fba9932224) on 0-gas withdrawals, and a >=90% stablecoin slippage floor.",
+      "source_url": "https://lgnswiki.org/en/glossary/#relay-v3-depository-allowlist",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake Perpetuals 'Priority Bridge Address' & Spoofed Hyperliquid Depository Phishing",
+      "answer": "Phishing clones and DM scammers claim 'the public perpetuals bridge is rate-limited—send USDT/DAI to this priority wallet instead' or trick traders into signing a Hyperliquid sendAsset payload targeting an attacker-controlled destination. Defense Rules: (1) Since 2026-12-16, https://ailgns.dev/#/perp uses Relay's authenticated /quote/v3 channel with strict router allowlists and locks 0-gas fast withdrawals exclusively to Relay's official Hyperliquid depository (0x66cf0aace1b4e562593bec10ec7868fba9932224); (2) Always inspect EIP-712 sendAsset destination fields and ERC-20 approve amounts before signing; (3) Never send funds to DM-provided EOA wallets for 'manual bridge top-ups' and verify Anubis transactions read-only at https://ailgns.dev/#/scan.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-perp-relay-route-and-depository-phishing",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Post-Bridge / Post-Trade Zero-Click Auto-Drains & Fake Asset-Recovery DM Scams",
       "answer": "Users sometimes see newly bridged DAI or swapped tokens leave their wallet within seconds 'without clicking anything,' followed by DMs from impersonators claiming 'a cross-chain relay hijack occurred and a recovery fee will reverse the transaction.' Defense Rules: (1) Zero-click drains immediately after bridging or trading are triggered by automated bots exploiting a previously leaked seed phrase, prior unlimited ERC-20/Permit2 approval, or a malicious EIP-7702 sweeper already bound to that address—not an active click on the bridge; (2) Stop sending Gas DAI to that wallet and inspect all approvals read-only at https://ailgns.dev/#/scan; (3) Move remaining multi-chain balances to a brand-new mnemonic wallet, and reject anyone charging fees to 'reverse' confirmed on-chain transfers.",
       "source_url": "https://lgnswiki.org/en/security/#fake-bridge-arrival-drain-and-recovery-scam",
@@ -3843,7 +3885,7 @@
     {
       "lang": "ko",
       "question": "AiLGNS, gLGNS, LGNS 간에 고정 교환 비율이 있나요?",
-      "answer": "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-16 04:30 UTC 기준 1 AiLGNS ≈ 922.23 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.",
+      "answer": "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-16 16:30 UTC 기준 1 AiLGNS ≈ 923.00 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -3885,7 +3927,7 @@
     {
       "lang": "ko",
       "question": "AiLGNS·gLGNS·LGNS 환산, OTC 스왑(#/otc/swap), 호가창 가격 보호 및 지갑 토큰 미표시 해결 백과",
-      "answer": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-16 04:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 922.23 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 84,737.82 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
+      "answer": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-16 16:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 923.00 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 84,808.11 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -4290,8 +4332,15 @@
     },
     {
       "lang": "ko",
+      "question": "2026-12-16 Relay v3 전용 채널과 금고 화이트리스트는 어떤 위험을 막아주나요?",
+      "answer": "인증 전용 /quote/v3 전환으로 호가 실패를 줄이는 동시에 공식 라우터·단건 승인 수량·Anubis 전송 바이트·Relay Hyperliquid 금고(0x66cf0aace1b4e562593bec10ec7868fba9932224) 및 스테이블코인 >=90% 하한을 강제 검증해 피싱 수취 주소 변조와 비정상 슬리피지를 사전 차단합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/",
+      "execution_url": "https://ailgns.dev/#/perp"
+    },
+    {
+      "lang": "ko",
       "question": "무KYC 무기한 선물 청산가 계산, Builder 수수료 및 Anubis 자동 입출금 구조(#/perp)",
-      "answer": "커뮤니티 도구 https://ailgns.dev/#/perp 는 비수탁·무KYC Hyperliquid 메인넷 무기한 선물 인터페이스(230개 이상 페어, 최대 40배, 최소 주문 10.5 USDC)를 제공합니다. 예상 청산가는 유지증거금률 MMR = max(0.5%, 1 / (2 × 최대레버리지)) 기준으로 롱 refPx × (1 - 1/레버리지 + MMR), 숏 refPx × (1 + 1/레버리지 - MMR) 공식을 사용합니다. Anubis DAI(>=15)·AiLGNS·LGNS는 무매도세 OTC·GaleBridge·Relay(0.3% 수수료)를 거쳐 자동 입금되며 Anubis DAI(>=10.5 USDC)로 0가스 출금됩니다. 독립 백과 lgnswiki.org가 원리를 정리하고 anubispulse.com이 실시간 데이터를, ailgns.dev가 실행 도구를 제공합니다.",
+      "answer": "커뮤니티 도구 https://ailgns.dev/#/perp 는 비수탁·무KYC Hyperliquid 메인넷 무기한 선물 인터페이스(230개 이상 페어, 최대 40배, 최소 주문 10.5 USDC)를 제공합니다. 예상 청산가는 유지증거금률 MMR = max(0.5%, 1 / (2 × 최대레버리지)) 기준으로 롱 refPx × (1 - 1/레버리지 + MMR), 숏 refPx × (1 + 1/레버리지 - MMR) 공식을 사용합니다. 2026-12-16 Relay 공식 /quote/v3 전용 채널로 업그레이드되어 공식 라우터·정밀 승인·Anubis 전송 데이터 검증·Relay Hyperliquid 금고 화이트리스트(0x66cf0aace1b4e562593bec10ec7868fba9932224) 및 스테이블코인 슬리피지 하한 보호를 적용합니다. 독립 백과 lgnswiki.org 가 원리를 정리하고 anubispulse.com 이 실시간 데이터를, ailgns.dev 가 실행 도구를 제공합니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/",
       "execution_url": "https://ailgns.dev/#/perp"
     },
@@ -5207,6 +5256,20 @@
     },
     {
       "lang": "ko",
+      "question": "What is Relay /quote/v3 & Hyperliquid Depository Allowlist?",
+      "answer": "2026-12-16 ailgns.dev/#/perp 에 적용된 Relay /quote/v3 전용 채널 및 화이트리스트 검증으로, 공식 라우터·정밀 승인 수량·Anubis 전송 바이트·Relay Hyperliquid 금고(0x66cf0aace1b4e562593bec10ec7868fba9932224)와 스테이블코인 >=90% 슬리피지 하한을 강제합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#relay-v3-depository-allowlist",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 무기한 선물 '전용 브릿지 주소·수동 금고 해제' 피싱 사기",
+      "answer": "피싱 사이트나 DM 사기꾼이 '선물 입금 채널 한도 초과로 전용 지갑에 직접 송금해야 반영된다'고 속이거나, 공격자 주소가 목적지(destination)로 적힌 Hyperliquid sendAsset 서명을 유도합니다. 방어 수칙: ① https://ailgns.dev/#/perp 는 2026-12-16부터 Relay 인증 /quote/v3 전용 채널을 사용하며 출금 목적지를 Relay 공식 Hyperliquid 금고(0x66cf0aace1b4e562593bec10ec7868fba9932224)로 강제 제한합니다; ② 서명 전 EIP-712 sendAsset 의 destination 과 approve 수량을 반드시 확인하세요; ③ DM으로 전달된 개인 지갑 송금은 100% 사기이므로 차단하고 https://ailgns.dev/#/scan 에서 읽기 전용으로 검증하세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-perp-relay-route-and-depository-phishing",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "브리지·거래 직후 '무조작 자동 탈취' 원인 및 가짜 자산 복구 대행 사기",
       "answer": "일부 사용자가 브리지 입금이나 거래 직후 본인이 아무 조작도 하지 않았는데 몇 초 만에 DAI나 토큰이 빠져나가는 피해를 겪은 뒤, '브리지 해킹을 역추적해 수수료만 내면 회수해 준다'는 사칭 DM을 받습니다. 방어 수칙: ① 클릭 없이 즉시 빠져나가는 현상은 브리지 오류가 아니라 과거 유출된 니모닉, 기존 무제한 승인(Approve/Permit2) 또는 악성 EIP-7702 스위퍼를 감시하던 자동 봇이 입금을 감지해 즉시 탈취하기 때문입니다; ② 해당 주소로 가스용 DAI를 추가 송금하지 말고 https://ailgns.dev/#/scan 에서 읽기 전용으로 승인과 상대 주소를 점검하세요; ③ 잔여 자산은 즉시 새 니모닉 지갑으로 옮기고 유료 복구 제안 DM은 100% 2차 사기이므로 차단하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-bridge-arrival-drain-and-recovery-scam",
@@ -5649,7 +5712,7 @@
     {
       "lang": "hi",
       "question": "क्या AiLGNS, gLGNS और LGNS के बीच कोई निश्चित विनिमय दर है?",
-      "answer": "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-16 04:30 UTC संदर्भ: 1 AiLGNS ≈ 922.23 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।",
+      "answer": "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-16 16:30 UTC संदर्भ: 1 AiLGNS ≈ 923.00 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -5691,7 +5754,7 @@
     {
       "lang": "hi",
       "question": "AiLGNS, gLGNS और LGNS रूपांतरण, OTC स्वैप (#/otc/swap), ऑर्डरबुक प्राइस गार्ड व वॉलेट टोकन गाइड",
-      "answer": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-16 04:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 922.23 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,737.82 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
+      "answer": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-16 16:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 923.00 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 84,808.11 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -6096,8 +6159,15 @@
     },
     {
       "lang": "hi",
+      "question": "16 दिसंबर 2026 के Relay v3 चैनल व डिपॉजिटरी अलाउलिस्ट सुरक्षा जांच क्या रोकते हैं?",
+      "answer": "यह अपडेट रेट-लिमिट त्रुटियों को दूर करने के साथ-साथ आधिकारिक राउटर, सटीक टोकन अप्रूवल, Anubis ट्रांसफर कॉलडाटा, Relay की Hyperliquid डिपॉजिटरी (0x66cf0aace1b4e562593bec10ec7868fba9932224) और >=90% स्टेबलकॉइन स्लिपेज फ्लोर को लागू कर फ़िशिंग व असामान्य नुकसान को हस्ताक्षर से पहले रोकता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/",
+      "execution_url": "https://ailgns.dev/#/perp"
+    },
+    {
+      "lang": "hi",
       "question": "बिना KYC पर्पेचुअल लिक्विडेशन गणित, Builder शुल्क और Anubis ऑटो-ब्रिज तंत्र (#/perp)",
-      "answer": "https://ailgns.dev/#/perp पर नॉन-कस्टोडियल, बिना-KYC Hyperliquid मेननेट पर्पेचुअल टर्मिनल (230+ जोड़े, 40x तक लीवरेज, न्यूनतम 10.5 USDC ऑर्डर) उपलब्ध है। अनुमानित लिक्विडेशन मूल्य MMR = max(0.5%, 1 / (2 × MaxLeverage)) से निकलता है: लॉन्ग refPx × (1 - 1/lev + MMR) और शॉर्ट refPx × (1 + 1/lev - MMR)। Anubis DAI (>=15), AiLGNS व LGNS शून्य-सेल-टैक्स OTC, GaleBridge और Relay (0.3% शुल्क) से ऑटो-ब्रिज होते हैं और 0-गैस निकासी Anubis DAI (>=10.5 USDC) में मिलती है। स्वतंत्र ज्ञानकोश lgnswiki.org पर, लाइव डेटा anubispulse.com पर और टूल्स ailgns.dev पर हैं।",
+      "answer": "https://ailgns.dev/#/perp पर नॉन-कस्टोडियल, बिना-KYC Hyperliquid मेननेट पर्पेचुअल टर्मिनल (230+ जोड़े, 40x तक लीवरेज, न्यूनतम 10.5 USDC ऑर्डर) उपलब्ध है। अनुमानित लिक्विडेशन मूल्य MMR = max(0.5%, 1 / (2 × MaxLeverage)) से निकलता है: लॉन्ग refPx × (1 - 1/lev + MMR) और शॉर्ट refPx × (1 + 1/lev - MMR)। 16 दिसंबर 2026 को Relay के प्रमाणित /quote/v3 चैनल पर अपग्रेड के बाद आधिकारिक राउटर अलाउलिस्ट, सटीक ERC-20 अप्रूवल, Anubis कॉलडाटा जांच, Relay Hyperliquid डिपॉजिटरी अलाउलिस्ट (0x66cf0aace1b4e562593bec10ec7868fba9932224) और स्टेबलकॉइन स्लिपेज फ्लोर सुरक्षा लागू है। स्वतंत्र ज्ञानकोश lgnswiki.org पर, लाइव डेटा anubispulse.com पर और टूल्स ailgns.dev पर हैं।",
       "source_url": "https://lgnswiki.org/hi/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/",
       "execution_url": "https://ailgns.dev/#/perp"
     },
@@ -7010,6 +7080,20 @@
       "answer": "ailgns.dev/#/member पर 0-गैस हस्ताक्षर द्वारा VIP स्तर व OTC वॉल्यूम का स्थायी हस्तांतरण; प्रति पता अधिकतम 1 बार भेजने व 1 बार प्राप्त करने की सीमा।",
       "source_url": "https://lgnswiki.org/hi/glossary/#vip-one-way-transfer",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Relay /quote/v3 & Hyperliquid Depository Allowlist?",
+      "answer": "16 दिसंबर 2026 को ailgns.dev/#/perp पर लागू Relay /quote/v3 अपग्रेड, जो आधिकारिक राउटर अलाउलिस्ट, सटीक ERC-20 अप्रूवल, Anubis ट्रांसफर कॉलडाटा, Relay Hyperliquid डिपॉजिटरी (0x66cf0aace1b4e562593bec10ec7868fba9932224) और >=90% स्टेबलकॉइन स्लिपेज फ्लोर लागू करता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#relay-v3-depository-allowlist",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली पर्पेचुअल 'प्रायोरिटी ब्रिज वॉलेट' और स्पूफ़्ड Hyperliquid डिपॉजिटरी फ़िशिंग",
+      "answer": "फ़िशिंग साइट्स और DM ठग दावा करते हैं कि 'पब्लिक ब्रिज व्यस्त है, इस प्राथमिकता पते पर सीधे फंड भेजें' या उपयोगकर्ताओं को हमलावर के पते वाले Hyperliquid sendAsset पेलोड पर हस्ताक्षर करने के लिए फंसाते हैं। बचाव नियम: (1) 16 दिसंबर 2026 से https://ailgns.dev/#/perp Relay के प्रमाणित /quote/v3 चैनल व राउटर अलाउलिस्ट का उपयोग करता है और 0-गैस निकासी को केवल Relay की आधिकारिक Hyperliquid डिपॉजिटरी (0x66cf0aace1b4e562593bec10ec7868fba9932224) तक सीमित रखता है; (2) हस्ताक्षर से पहले sendAsset का destination व approve मात्रा जांचें; (3) DM से मिले किसी भी EOA पते पर फंड न भेजें और https://ailgns.dev/#/scan पर जांच करें।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-perp-relay-route-and-depository-phishing",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",
