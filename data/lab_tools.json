@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "updated_utc": "2026-12-16T19:35:00Z",
+  "treasury": "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6",
+  "tools": [
+    {
+      "slug": "ai-scam-eip7702-quiz",
+      "kind": "scam_quiz",
+      "date": "2026-12-16",
+      "council_sponsors": ["GPT-6.3 Astra", "Grok 4.7", "Gemini 4 Neon", "Meta Muse Spark 1.3"],
+      "from_tag": "wk_quiz",
+      "cta_url": "https://ailgns.dev/#/scan?from=wk_quiz",
+      "pro_dai": 1,
+      "keywords": [
+        "AI Crypto Scam Immunity Test",
+        "EIP-7702 Delegation Sweeper Security Quiz",
+        "AI诈骗与EIP-7702授权安全测试",
+        "Web3防盗币免疫力体检",
+        "AI 스캠 EIP-7702 보안 테스트",
+        "AI स्कैम और EIP-7702 सुरक्षा क्विज़"
+      ],
+      "locales": {
+        "zh": {
+          "title": "AI 诈骗与 EIP-7702 授权免疫力测试（6 道真实盗币陷阱）",
+          "shortName": "AI 诈骗 & 7702 免疫力测试",
+          "summary": "免连钱包、10 秒测出你的 Web3 防骗等级（0–100 分）：覆盖 2026 高发的 AI 自动化持续钓鱼、EIP-7702 恶意扫币委托（0xef0100）、无限授权 Agent 循环、仿冒域名 ailgns.fun、假会议视频 APK 与私聊高返利骗局，答完生成可转发防骗成绩卡。",
+          "ctaLabel": "前往 ailgns.dev 中文账本免费扫描 EIP-7702 与风险授权",
+          "ctaNote": "测试过程不连接钱包、不读私钥；如需给真实地址体检 EIP-7702 委托与 ERC-20 无限授权，可前往只读账本工具核查。",
+          "faq": [
+            [
+              "什么是 EIP-7702 恶意扫币委托？为什么普通转账也会瞬间被转空？",
+              "EIP-7702 允许普通钱包 EOA 临时委托一段智能合约代码（链上 eth_getCode 以 0xef0100 开头）。一旦被钓鱼签名绑定了恶意扫币合约（如已核实黑名单 0xdd84...63c3），任何后续打入该地址的 DAI 或代币都可能被机器人秒级扫走。"
+            ],
+            [
+              "为什么 AI 自动化工具让 2026 年的加密钓鱼更难辨别？",
+              "攻击者现已用 AI 工具批量生成高仿客服话术、伪造会议视频下载器 APK 以及高相似度仿冒域名（如 ailgns.fun）。只认唯一官方主域名 https://ailgns.dev/、绝不下载群内陌生 APK、绝不交出助记词是最有效的防线。"
+            ],
+            [
+              "做完防骗测试如何验证我的钱包有没有隐形高危授权？",
+              "直接前往 https://ailgns.dev/#/scan?from=wk_quiz 输入公开地址（免导入私钥），即可一键检测该地址是否存在未知 EIP-7702 委托和无限额 ERC-20 授权。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AI Exploit & EIP-7702 Wallet Immunity Test (6 Real-World Attack Traps)",
+          "shortName": "AI & EIP-7702 Immunity Quiz",
+          "summary": "Score your Web3 defense immunity (0–100) in 10 seconds with zero wallet connection: test yourself against 2026's top AI-assisted phishing attacks, EIP-7702 sweeper delegations (0xef0100), infinite AI-agent approve loops, typosquatted domains, and fake APK trojans.",
+          "ctaLabel": "Run Free Read-Only EIP-7702 & Approval Scan on ailgns.dev",
+          "ctaNote": "Educational security quiz (zero wallet login needed). Use the read-only scanner on ailgns.dev/#/scan to audit any real public address.",
+          "faq": [
+            [
+              "How does an EIP-7702 malicious sweeper drain a normal wallet?",
+              "EIP-7702 lets an EOA delegate execution to smart contract bytecode (prefix 0xef0100). If a victim signs a phishing delegation to a malicious sweeper, incoming tokens or gas can be swept automatically."
+            ],
+            [
+              "Does this immunity test ask for wallet signatures or seed phrases?",
+              "Never. LGNSWiki is strictly read-only documentation and never touches private keys. Optional Pro team-report export verifies a direct 1 DAI Anubis receipt to 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AI 피싱 & EIP-7702 지갑 보안 면역력 테스트 (실전 6문항)",
+          "shortName": "AI · EIP-7702 보안 테스트",
+          "summary": "지갑 연결 없이 10초 만에 0~100점 Web3 보안 등급을 확인하세요. AI 자동 피싱, EIP-7702 악성 스위퍼 위임(0xef0100), 무한 승인 루프, 사칭 도메인 및 가짜 APK 트로이목마를 실전 시나리오로 점검합니다.",
+          "ctaLabel": "ailgns.dev에서 무료 EIP-7702 및 승인 스캔 실행",
+          "ctaNote": "교육용 보안 진단 도구이며 개인키를 요구하지 않습니다.",
+          "faq": [
+            [
+              "EIP-7702 악성 위임이란 무엇인가요?",
+              "일반 지갑(EOA)이 악성 컨트랙트 바이트코드(0xef0100)에 위임되면 입금된 가스나 토큰이 즉시 탈취될 수 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AI स्कैम और EIP-7702 वॉलेट सुरक्षा इम्यूनिटी टेस्ट (6 वास्तविक जाल)",
+          "shortName": "AI व EIP-7702 सुरक्षा क्विज़",
+          "summary": "बिना वॉलेट कनेक्ट किए 10 सेकंड में अपना 0–100 Web3 सुरक्षा स्कोर जांचें: AI फ़िशिंग, EIP-7702 स्वीपर डेलिगेशन (0xef0100), अनलिमिटेड अप्रूवल लूप और नकली APK से बचाव सीखें।",
+          "ctaLabel": "ailgns.dev पर मुफ़्त EIP-7702 और अप्रूवल स्कैन करें",
+          "ctaNote": "यह एक शैक्षिक सुरक्षा क्विज़ है और कभी प्राइवेट की नहीं मांगता।",
+          "faq": [
+            [
+              "EIP-7702 मैलिशियस स्वीपर कैसे काम करता है?",
+              "यदि कोई उपयोगकर्ता फ़िशिंग हस्ताक्षर से 0xef0100 स्वीपर कॉन्ट्रैक्ट को डेलिगेट कर दे, तो वॉलेट में आने वाले टोकन तुरंत खाली हो सकते हैं।"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "slug": "crypto-tax-impact-sim",
+      "kind": "tax_sim",
+      "date": "2026-12-16",
+      "council_sponsors": ["Grok 4.7", "DeepSeek V4 Pro", "Gemini 4 Neon"],
+      "from_tag": "wk_tax",
+      "cta_url": "https://ailgns.dev/#/otc?from=wk_tax",
+      "pro_dai": 1,
+      "keywords": [
+        "Crypto Unrealized Gains Tax Simulator 2026",
+        "Netherlands Unrealized Crypto Tax vs DEX Sell Tax",
+        "2026全球加密未实现收益税模拟",
+        "加密税务与DEX卖税实得对比器",
+        "2026 암호화폐 미실현 세금 시뮬레이터",
+        "2026 क्रिप्टो टैक्स और DEX सेल टैक्स सिम्युलेटर"
+      ],
+      "locales": {
+        "zh": {
+          "title": "2026 全球加密未实现税 & 卖税退出实得模拟器（5 国税制对照）",
+          "shortName": "全球加密税 & 卖税模拟器",
+          "summary": "紧跟荷兰参议院维持加密未实现收益税、印度 30% VDA 税等 2026 全球税务热点，10 秒模拟不同辖区税负叠加 DEX 卖出税 vs 非托管 0% 挂单 OTC 的净资产留存差距（纯教育推演，不构成税务或法律建议）。",
+          "ctaLabel": "按非托管 OTC 0% 挂单费核验链上实得报价（ailgns.dev）",
+          "ctaNote": "声明：本页为开源教育数学模拟器，不构成税务、会计或投资建议；实际申报请以当地持牌会计师为准。",
+          "faq": [
+            [
+              "为什么未实现收益税叠加强制卖出 DEX 卖税会造成双重损耗？",
+              "当部分辖区对账面浮盈征税时，持币人往往需要定期卖出一部分代币来缴纳税款；如果直接通过含高动态卖税的 DEX 抛售，会在链上再额外损失一笔可观的滑点与卖税。"
+            ],
+            [
+              "模拟器覆盖哪些 2026 主流辖区参考口径？",
+              "内置荷兰（Box 3 未实现税改参考）、印度（30% VDA + 1% TDS）、美国（短期/长期资本利得）、韩国及新加坡/香港（0% 资本利得）5 组公开教学参数，供用户横向直观对比。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "2026 Global Crypto Unrealized Tax & Exit Friction Simulator (5 Jurisdictions)",
+          "shortName": "Crypto Tax & Exit Simulator",
+          "summary": "Inspired by the Dutch Senate's unrealized crypto gains tax bill and India's 30% VDA rules, model estimated tax drag across 5 jurisdictions plus forced-exit DEX sell tax vs 0% maker non-custodial OTC net retention in 10 seconds (educational model only, not tax advice).",
+          "ctaLabel": "Compare 0% Maker Non-Custodial OTC Net Execution on ailgns.dev",
+          "ctaNote": "Disclaimer: Educational math simulator only — not tax, legal, or financial advice. Consult a qualified local tax advisor.",
+          "faq": [
+            [
+              "Why do unrealized crypto taxes compound with on-chain exit friction?",
+              "If investors must liquidate part of their holdings to pay tax on paper gains, selling through high-tax DEX pools adds immediate slippage and protocol sell-tax drag on top of statutory taxes."
+            ],
+            [
+              "Does LGNSWiki store my portfolio numbers or wallet?",
+              "No. All calculations run 100% locally in your browser with zero account login."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "2026 글로벌 암호화폐 미실현 과세 & 매도세 충격 시뮬레이터 (5개국 비교)",
+          "shortName": "글로벌 코인 세금 시뮬레이터",
+          "summary": "네덜란드 미실현 이익 과세, 인도 30% VDA 세금 등 5개국 과세 모델과 DEX 매도세 대비 0% 메이커 OTC 실수령 차이를 10초 만에 비교합니다 (교육용 시뮬레이터, 세무 조언 아님).",
+          "ctaLabel": "ailgns.dev 비수탁 0% 메이커 OTC 실수령 확인",
+          "ctaNote": "본 도구는 교육용 수학 시뮬레이터이며 세무 자문이 아닙니다.",
+          "faq": [
+            [
+              "입력한 자산 데이터가 서버에 저장되나요?",
+              "아니요. 모든 계산은 브라우저 로컬에서 즉시 처리됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "2026 ग्लोबल क्रिप्टो अनरियलाइज्ड टैक्स और एग्जिट ड्रैग सिम्युलेटर (5 देश)",
+          "shortName": "क्रिप्टो टैक्स और एग्जिट सिम्युलेटर",
+          "summary": "नीदरलैंड अनरियलाइज्ड टैक्स और भारत के 30% VDA + 1% TDS नियम सहित 5 देशों के टैक्स प्रभाव और DEX सेल टैक्स बनाम 0% मेकर OTC नेट रिटेंशन की 10 सेकंड में तुलना करें (केवल शैक्षिक मॉडल, टैक्स सलाह नहीं)।",
+          "ctaLabel": "ailgns.dev पर 0% मेकर OTC नेट रिटेंशन देखें",
+          "ctaNote": "अस्वीकरण: यह केवल शैक्षिक गणित सिम्युलेटर है, कानूनी या कर सलाह नहीं।",
+          "faq": [
+            [
+              "क्या यह सिम्युलेटर मेरा डेटा सेव करता है?",
+              "नहीं, सभी गणनाएँ पूरी तरह आपके ब्राउज़र में लोकल रूप से चलती हैं।"
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}

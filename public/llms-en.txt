@@ -1,5 +1,5 @@
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-16T19:18:06Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-16T20:15:10Z
 
 ## Anubis On-Chain Dou Dizhu Escrow (DdzEscrow), Mahjong/Guandan Room Cards, 80% Pixel Wall Burn & Zero-Cashout Boundaries
 URL: https://lgnswiki.org/en/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/
@@ -923,3 +923,11 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 - **Clipboard Malware Swapping 0x Addresses** (medium): Infected devices silently replace copied 42-character hex addresses with lookalike attacker wallets. Double-check at least 6–8 leading & trailing characters or resolve verified .ailgns names via https://ailgns.dev/#/scan .
 - **ailgns.fun Spoof Site & Fake AILGNS (0xdf14...2092) Approval Drainer** (critical): The phishing site ailgns.fun sells fake AILGNS (0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092) and uses flagged wallet 0x8da1aad78fdc8348b43d64dad1b612a1f957caff to drain real AiLGNS via previously signed approvals. Never visit or sign on ailgns.fun (valid hub is ailgns.dev plus 5 ailgnsotc.* mirrors). If you interacted with it, revoke all flagged and unfamiliar allowances at https://ailgns.dev/#/scan/~/appr immediately.
 - **Fake 'Bridge Acceleration' DM Scams & TRC20 Misrouting** (high): Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT. Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20).
+## [Interactive Lab] AI Exploit & EIP-7702 Wallet Immunity Test (6 Real-World Attack Traps)
+URL: https://lgnswiki.org/en/lab/ai-scam-eip7702-quiz/
+Summary: Score your Web3 defense immunity (0–100) in 10 seconds with zero wallet connection: test yourself against 2026's top AI-assisted phishing attacks, EIP-7702 sweeper delegations (0xef0100), infinite AI-agent approve loops, typosquatted domains, and fake APK trojans.
+
+## [Interactive Lab] 2026 Global Crypto Unrealized Tax & Exit Friction Simulator (5 Jurisdictions)
+URL: https://lgnswiki.org/en/lab/crypto-tax-impact-sim/
+Summary: Inspired by the Dutch Senate's unrealized crypto gains tax bill and India's 30% VDA rules, model estimated tax drag across 5 jurisdictions plus forced-exit DEX sell tax vs 0% maker non-custodial OTC net retention in 10 seconds (educational model only, not tax advice).
+

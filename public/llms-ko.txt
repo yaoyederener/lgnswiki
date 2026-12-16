@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-16T19:18:06Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-16T20:15:10Z
 
 ## Anubis 온체인 도우디주 에스크로(DdzEscrow), 마작/관단 1 DAI 룸카드, 픽셀월 80% 소각 및 게임 포인트 환전 불가 경계 백과
 URL: https://lgnswiki.org/ko/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/
@@ -905,3 +905,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **클립보드 악성코드 주소 변조** (medium): 복사한 0x 주소를 유사한 공격자 주소로 몰래 바꿔치기하는 수법입니다. 앞뒤 6~8자리를 반드시 대조하고 .ailgns 도메인을 활용하세요.
 - **ailgns.fun 피싱 사이트 및 가짜 AILGNS(0xdf14...2092) 승인 탈취** (critical): 피싱 사이트 ailgns.fun은 가짜 AILGNS(0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092)를 판매하며 경고 지갑 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 로 기존 승인을 악용해 실제 AiLGNS를 탈취합니다. ailgns.fun 접속 및 서명을 절대 금지하며(공식 도메인: ailgns.dev 및 5개 ailgnsotc.* 미러), 이미 승인했다면 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요.
 - **크로스체인 브릿지 '유료 가속 해제' 사기 및 TRC20 오송금** (high): 공식 Anubis→Polygon 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속이나 시드 구문을 요구합니다. 또한 TRON TRC20 USDT는 지원되지 않습니다. 7,200블록 확정은 누구도 앞당길 수 없으며, 진행 상태는 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서만 조회하세요.
+## [Interactive Lab] AI 피싱 & EIP-7702 지갑 보안 면역력 테스트 (실전 6문항)
+URL: https://lgnswiki.org/ko/lab/ai-scam-eip7702-quiz/
+Summary: 지갑 연결 없이 10초 만에 0~100점 Web3 보안 등급을 확인하세요. AI 자동 피싱, EIP-7702 악성 스위퍼 위임(0xef0100), 무한 승인 루프, 사칭 도메인 및 가짜 APK 트로이목마를 실전 시나리오로 점검합니다.
+
+## [Interactive Lab] 2026 글로벌 암호화폐 미실현 과세 & 매도세 충격 시뮬레이터 (5개국 비교)
+URL: https://lgnswiki.org/ko/lab/crypto-tax-impact-sim/
+Summary: 네덜란드 미실현 이익 과세, 인도 30% VDA 세금 등 5개국 과세 모델과 DEX 매도세 대비 0% 메이커 OTC 실수령 차이를 10초 만에 비교합니다 (교육용 시뮬레이터, 세무 조언 아님).
+

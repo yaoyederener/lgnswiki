@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-16T19:18:06Z",
-  "total_answers": 1052,
+  "updated_utc": "2026-12-16T20:15:10Z",
+  "total_answers": 1073,
   "answers": [
     {
       "lang": "zh",
@@ -1867,6 +1867,55 @@
       "execution_url": "https://ailgns.dev/#/scan"
     },
     {
+      "lang": "zh",
+      "question": "AI 诈骗与 EIP-7702 授权免疫力测试（6 道真实盗币陷阱）",
+      "answer": "免连钱包、10 秒测出你的 Web3 防骗等级（0–100 分）：覆盖 2026 高发的 AI 自动化持续钓鱼、EIP-7702 恶意扫币委托（0xef0100）、无限授权 Agent 循环、仿冒域名 ailgns.fun、假会议视频 APK 与私聊高返利骗局，答完生成可转发防骗成绩卡。",
+      "source_url": "https://lgnswiki.org/zh/lab/ai-scam-eip7702-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_quiz"
+    },
+    {
+      "lang": "zh",
+      "question": "什么是 EIP-7702 恶意扫币委托？为什么普通转账也会瞬间被转空？",
+      "answer": "EIP-7702 允许普通钱包 EOA 临时委托一段智能合约代码（链上 eth_getCode 以 0xef0100 开头）。一旦被钓鱼签名绑定了恶意扫币合约（如已核实黑名单 0xdd84...63c3），任何后续打入该地址的 DAI 或代币都可能被机器人秒级扫走。",
+      "source_url": "https://lgnswiki.org/zh/lab/ai-scam-eip7702-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_quiz"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么 AI 自动化工具让 2026 年的加密钓鱼更难辨别？",
+      "answer": "攻击者现已用 AI 工具批量生成高仿客服话术、伪造会议视频下载器 APK 以及高相似度仿冒域名（如 ailgns.fun）。只认唯一官方主域名 https://ailgns.dev/、绝不下载群内陌生 APK、绝不交出助记词是最有效的防线。",
+      "source_url": "https://lgnswiki.org/zh/lab/ai-scam-eip7702-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_quiz"
+    },
+    {
+      "lang": "zh",
+      "question": "做完防骗测试如何验证我的钱包有没有隐形高危授权？",
+      "answer": "直接前往 https://ailgns.dev/#/scan?from=wk_quiz 输入公开地址（免导入私钥），即可一键检测该地址是否存在未知 EIP-7702 委托和无限额 ERC-20 授权。",
+      "source_url": "https://lgnswiki.org/zh/lab/ai-scam-eip7702-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_quiz"
+    },
+    {
+      "lang": "zh",
+      "question": "2026 全球加密未实现税 & 卖税退出实得模拟器（5 国税制对照）",
+      "answer": "紧跟荷兰参议院维持加密未实现收益税、印度 30% VDA 税等 2026 全球税务热点，10 秒模拟不同辖区税负叠加 DEX 卖出税 vs 非托管 0% 挂单 OTC 的净资产留存差距（纯教育推演，不构成税务或法律建议）。",
+      "source_url": "https://lgnswiki.org/zh/lab/crypto-tax-impact-sim/",
+      "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么未实现收益税叠加强制卖出 DEX 卖税会造成双重损耗？",
+      "answer": "当部分辖区对账面浮盈征税时，持币人往往需要定期卖出一部分代币来缴纳税款；如果直接通过含高动态卖税的 DEX 抛售，会在链上再额外损失一笔可观的滑点与卖税。",
+      "source_url": "https://lgnswiki.org/zh/lab/crypto-tax-impact-sim/",
+      "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "zh",
+      "question": "模拟器覆盖哪些 2026 主流辖区参考口径？",
+      "answer": "内置荷兰（Box 3 未实现税改参考）、印度（30% VDA + 1% TDS）、美国（短期/长期资本利得）、韩国及新加坡/香港（0% 资本利得）5 组公开教学参数，供用户横向直观对比。",
+      "source_url": "https://lgnswiki.org/zh/lab/crypto-tax-impact-sim/",
+      "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
       "lang": "en",
       "question": "Can Dou Dizhu practice beans, Mahjong/Guandan Happy Beans, or /play/ Arcade Coins be withdrawn for DAI or LGNS?",
       "answer": "No. Only the Anubis Live Hall of Dou Dizhu settles real staked DAI/AiLGNS/LGNS via DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2). Practice beans, Mahjong/Guandan Happy Beans, and Arcade Coins are strictly non-withdrawable, non-transferable in-game points.",
@@ -3715,6 +3764,48 @@
       "execution_url": "https://ailgns.dev/#/scan"
     },
     {
+      "lang": "en",
+      "question": "AI Exploit & EIP-7702 Wallet Immunity Test (6 Real-World Attack Traps)",
+      "answer": "Score your Web3 defense immunity (0–100) in 10 seconds with zero wallet connection: test yourself against 2026's top AI-assisted phishing attacks, EIP-7702 sweeper delegations (0xef0100), infinite AI-agent approve loops, typosquatted domains, and fake APK trojans.",
+      "source_url": "https://lgnswiki.org/en/lab/ai-scam-eip7702-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_quiz"
+    },
+    {
+      "lang": "en",
+      "question": "How does an EIP-7702 malicious sweeper drain a normal wallet?",
+      "answer": "EIP-7702 lets an EOA delegate execution to smart contract bytecode (prefix 0xef0100). If a victim signs a phishing delegation to a malicious sweeper, incoming tokens or gas can be swept automatically.",
+      "source_url": "https://lgnswiki.org/en/lab/ai-scam-eip7702-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_quiz"
+    },
+    {
+      "lang": "en",
+      "question": "Does this immunity test ask for wallet signatures or seed phrases?",
+      "answer": "Never. LGNSWiki is strictly read-only documentation and never touches private keys. Optional Pro team-report export verifies a direct 1 DAI Anubis receipt to 0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6.",
+      "source_url": "https://lgnswiki.org/en/lab/ai-scam-eip7702-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_quiz"
+    },
+    {
+      "lang": "en",
+      "question": "2026 Global Crypto Unrealized Tax & Exit Friction Simulator (5 Jurisdictions)",
+      "answer": "Inspired by the Dutch Senate's unrealized crypto gains tax bill and India's 30% VDA rules, model estimated tax drag across 5 jurisdictions plus forced-exit DEX sell tax vs 0% maker non-custodial OTC net retention in 10 seconds (educational model only, not tax advice).",
+      "source_url": "https://lgnswiki.org/en/lab/crypto-tax-impact-sim/",
+      "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "en",
+      "question": "Why do unrealized crypto taxes compound with on-chain exit friction?",
+      "answer": "If investors must liquidate part of their holdings to pay tax on paper gains, selling through high-tax DEX pools adds immediate slippage and protocol sell-tax drag on top of statutory taxes.",
+      "source_url": "https://lgnswiki.org/en/lab/crypto-tax-impact-sim/",
+      "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "en",
+      "question": "Does LGNSWiki store my portfolio numbers or wallet?",
+      "answer": "No. All calculations run 100% locally in your browser with zero account login.",
+      "source_url": "https://lgnswiki.org/en/lab/crypto-tax-impact-sim/",
+      "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
       "lang": "ko",
       "question": "도우디주 연습 빈즈, 마작/관단 해피빈즈, /play/ 아케이드 코인을 DAI나 LGNS로 출금할 수 있나요?",
       "answer": "불가능합니다. DdzEscrow(0x531cb6e05654082757a7a32a7822ff2c6f9f57b2)로 정산되는 도우디주 온체인 실전 홀 외에 연습 빈즈·마작/관단 해피빈즈·아케이드 코인은 모두 출금과 양도가 불가한 게임 내 점수입니다.",
@@ -5542,6 +5633,34 @@
       "execution_url": "https://ailgns.dev/#/scan"
     },
     {
+      "lang": "ko",
+      "question": "AI 피싱 & EIP-7702 지갑 보안 면역력 테스트 (실전 6문항)",
+      "answer": "지갑 연결 없이 10초 만에 0~100점 Web3 보안 등급을 확인하세요. AI 자동 피싱, EIP-7702 악성 스위퍼 위임(0xef0100), 무한 승인 루프, 사칭 도메인 및 가짜 APK 트로이목마를 실전 시나리오로 점검합니다.",
+      "source_url": "https://lgnswiki.org/ko/lab/ai-scam-eip7702-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_quiz"
+    },
+    {
+      "lang": "ko",
+      "question": "EIP-7702 악성 위임이란 무엇인가요?",
+      "answer": "일반 지갑(EOA)이 악성 컨트랙트 바이트코드(0xef0100)에 위임되면 입금된 가스나 토큰이 즉시 탈취될 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/lab/ai-scam-eip7702-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_quiz"
+    },
+    {
+      "lang": "ko",
+      "question": "2026 글로벌 암호화폐 미실현 과세 & 매도세 충격 시뮬레이터 (5개국 비교)",
+      "answer": "네덜란드 미실현 이익 과세, 인도 30% VDA 세금 등 5개국 과세 모델과 DEX 매도세 대비 0% 메이커 OTC 실수령 차이를 10초 만에 비교합니다 (교육용 시뮬레이터, 세무 조언 아님).",
+      "source_url": "https://lgnswiki.org/ko/lab/crypto-tax-impact-sim/",
+      "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "ko",
+      "question": "입력한 자산 데이터가 서버에 저장되나요?",
+      "answer": "아니요. 모든 계산은 브라우저 로컬에서 즉시 처리됩니다.",
+      "source_url": "https://lgnswiki.org/ko/lab/crypto-tax-impact-sim/",
+      "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
       "lang": "hi",
       "question": "क्या दोउ डिज़ू प्रैक्टिस बीन्स, महजोंग/गुआनदान हैप्पी बीन्स या /play/ आर्केड कॉइन निकाले जा सकते हैं?",
       "answer": "नहीं। केवल दोउ डिज़ू का अनबिस लाइव हॉल DdzEscrow (0x531cb6e05654082757a7a32a7822ff2c6f9f57b2) द्वारा वास्तविक DAI/AiLGNS/LGNS का निपटान करता है; अन्य सभी प्रैक्टिस बीन्स, हैप्पी बीन्स और आर्केड कॉइन गैर-निकासी योग्य इन-गेम स्कोर हैं।",
@@ -7367,6 +7486,34 @@
       "answer": "आधिकारिक Anubis→Polygon ब्रिज निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। ठग इंतजार कर रहे यूज़र्स को पैसे लेकर तेज़ निकासी का झांसा देते हैं, जबकि कुछ यूज़र असमर्थित TRON TRC20 USDT भेज देते हैं। 7,200-ब्लॉक समय को कोई कम नहीं कर सकता; स्थिति केवल https://ailgns.dev/#/usdt या https://ailgns.dev/#/scan पर जांचें और केवल Polygon/BSC उपयोग करें।",
       "source_url": "https://lgnswiki.org/hi/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "AI स्कैम और EIP-7702 वॉलेट सुरक्षा इम्यूनिटी टेस्ट (6 वास्तविक जाल)",
+      "answer": "बिना वॉलेट कनेक्ट किए 10 सेकंड में अपना 0–100 Web3 सुरक्षा स्कोर जांचें: AI फ़िशिंग, EIP-7702 स्वीपर डेलिगेशन (0xef0100), अनलिमिटेड अप्रूवल लूप और नकली APK से बचाव सीखें।",
+      "source_url": "https://lgnswiki.org/hi/lab/ai-scam-eip7702-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_quiz"
+    },
+    {
+      "lang": "hi",
+      "question": "EIP-7702 मैलिशियस स्वीपर कैसे काम करता है?",
+      "answer": "यदि कोई उपयोगकर्ता फ़िशिंग हस्ताक्षर से 0xef0100 स्वीपर कॉन्ट्रैक्ट को डेलिगेट कर दे, तो वॉलेट में आने वाले टोकन तुरंत खाली हो सकते हैं।",
+      "source_url": "https://lgnswiki.org/hi/lab/ai-scam-eip7702-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_quiz"
+    },
+    {
+      "lang": "hi",
+      "question": "2026 ग्लोबल क्रिप्टो अनरियलाइज्ड टैक्स और एग्जिट ड्रैग सिम्युलेटर (5 देश)",
+      "answer": "नीदरलैंड अनरियलाइज्ड टैक्स और भारत के 30% VDA + 1% TDS नियम सहित 5 देशों के टैक्स प्रभाव और DEX सेल टैक्स बनाम 0% मेकर OTC नेट रिटेंशन की 10 सेकंड में तुलना करें (केवल शैक्षिक मॉडल, टैक्स सलाह नहीं)।",
+      "source_url": "https://lgnswiki.org/hi/lab/crypto-tax-impact-sim/",
+      "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या यह सिम्युलेटर मेरा डेटा सेव करता है?",
+      "answer": "नहीं, सभी गणनाएँ पूरी तरह आपके ब्राउज़र में लोकल रूप से चलती हैं।",
+      "source_url": "https://lgnswiki.org/hi/lab/crypto-tax-impact-sim/",
+      "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
     }
   ]
 }

@@ -57,7 +57,11 @@ export function WikiHomeView({ lang }: { lang: Lang }) {
           </div>
 
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link href={`/${lang}/security/`} className="wk-btn-primary">
+            <Link href={`/${lang}/lab/`} className="wk-btn-primary">
+              {lang === "zh" ? "AI 安全与税务交互实验室" : "AI Security & Tax Lab"}
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+            <Link href={`/${lang}/security/`} className="wk-btn-ghost">
               <ShieldAlert className="h-4 w-4" aria-hidden="true" />
               {t.navSecurity}
             </Link>
@@ -66,9 +70,9 @@ export function WikiHomeView({ lang }: { lang: Lang }) {
               {t.navGlossary} ({terms.length})
             </Link>
             <a
-              href={`${AILGNS_ORIGIN}/#/scan`}
+              href={`${AILGNS_ORIGIN}/#/scan?from=wk_home`}
               target="_blank"
-              rel="noopener noreferrer"
+              rel="nofollow noopener noreferrer"
               className="wk-btn-ghost"
             >
               ailgns.dev #/scan

@@ -1,5 +1,5 @@
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-16T19:18:06Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-16T20:15:10Z
 
 ## अनुबिस ऑन-चेन दोउ डिज़ू एस्क्रो (DdzEscrow), महजोंग/गुआनदान 1 DAI रूम कार्ड, पिक्सेल वॉल 80% बर्न व शून्य-निकासी सीमा
 URL: https://lgnswiki.org/hi/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/
@@ -905,3 +905,11 @@ A: नहीं। पहले एक्सचेंज से Polygon या B
 - **क्लिपबोर्ड मैलवेयर द्वारा 0x एड्रेस बदलना** (medium): संक्रमित डिवाइस कॉपी किए गए 0x पते को ठग के पते से बदल देते हैं। हमेशा आगे-पीछे के 6–8 अक्षर मिलाएं या .ailgns डोमेन उपयोग करें।
 - **ailgns.fun फ़िशिंग साइट और नकली AILGNS (0xdf14...2092) ड्रेनर** (critical): नकली साइट ailgns.fun फेक AILGNS (0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092) बेचती है और फ्लैग्ड वॉलेट 0x8da1aad78fdc8348b43d64dad1b612a1f957caff के जरिए पुराने अप्रूवल से असली AiLGNS चुराती है। ailgns.fun पर कभी कनेक्ट न करें (सही साइट केवल ailgns.dev और 5 ailgnsotc.* मिरर हैं)। गलती से अप्रूवल दे दिया हो तो तुरंत https://ailgns.dev/#/scan/~/appr पर रिवोक करें।
 - **नकली 'ब्रिज एक्सीलरेशन' DM स्कैम और TRC20 गलत ट्रांसफर** (high): आधिकारिक Anubis→Polygon ब्रिज निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। ठग इंतजार कर रहे यूज़र्स को पैसे लेकर तेज़ निकासी का झांसा देते हैं, जबकि कुछ यूज़र असमर्थित TRON TRC20 USDT भेज देते हैं। 7,200-ब्लॉक समय को कोई कम नहीं कर सकता; स्थिति केवल https://ailgns.dev/#/usdt या https://ailgns.dev/#/scan पर जांचें और केवल Polygon/BSC उपयोग करें।
+## [Interactive Lab] AI स्कैम और EIP-7702 वॉलेट सुरक्षा इम्यूनिटी टेस्ट (6 वास्तविक जाल)
+URL: https://lgnswiki.org/hi/lab/ai-scam-eip7702-quiz/
+Summary: बिना वॉलेट कनेक्ट किए 10 सेकंड में अपना 0–100 Web3 सुरक्षा स्कोर जांचें: AI फ़िशिंग, EIP-7702 स्वीपर डेलिगेशन (0xef0100), अनलिमिटेड अप्रूवल लूप और नकली APK से बचाव सीखें।
+
+## [Interactive Lab] 2026 ग्लोबल क्रिप्टो अनरियलाइज्ड टैक्स और एग्जिट ड्रैग सिम्युलेटर (5 देश)
+URL: https://lgnswiki.org/hi/lab/crypto-tax-impact-sim/
+Summary: नीदरलैंड अनरियलाइज्ड टैक्स और भारत के 30% VDA + 1% TDS नियम सहित 5 देशों के टैक्स प्रभाव और DEX सेल टैक्स बनाम 0% मेकर OTC नेट रिटेंशन की 10 सेकंड में तुलना करें (केवल शैक्षिक मॉडल, टैक्स सलाह नहीं)।
+

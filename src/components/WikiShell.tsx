@@ -1,11 +1,11 @@
 import Link from "next/link";
-import { ArrowUpRight, BookMarked, BookOpen, ShieldAlert } from "lucide-react";
+import { ArrowUpRight, BookMarked, BookOpen, FlaskConical, ShieldAlert } from "lucide-react";
 import { getEntries } from "@/lib/data";
 import { AILGNS_ORIGIN, LANGS, LANG_META, PULSE_ORIGIN, WIKI_UI, type Lang } from "@/lib/i18n";
 
 interface WikiShellProps {
   lang: Lang;
-  activeNav: "home" | "glossary" | "security" | "entry";
+  activeNav: "home" | "glossary" | "security" | "lab" | "entry";
   activeSlug?: string;
   children: React.ReactNode;
 }
@@ -13,6 +13,7 @@ interface WikiShellProps {
 export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellProps) {
   const t = WIKI_UI[lang];
   const entries = getEntries();
+  const labLabel = lang === "zh" ? "AI 安全实验室" : lang === "ko" ? "AI 랩" : lang === "hi" ? "AI लैब" : "AI Lab";
 
   const groups = [
     { key: "basics", label: t.secBasics },
@@ -24,6 +25,8 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
   function langHref(target: Lang) {
     if (activeNav === "glossary") return `/${target}/glossary/`;
     if (activeNav === "security") return `/${target}/security/`;
+    if (activeNav === "lab" && activeSlug) return `/${target}/lab/${activeSlug}/`;
+    if (activeNav === "lab") return `/${target}/lab/`;
     if (activeNav === "entry" && activeSlug) return `/${target}/wiki/${activeSlug}/`;
     return `/${target}/`;
   }
@@ -84,6 +87,17 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
               >
                 <ShieldAlert className="h-3.5 w-3.5" aria-hidden="true" />
                 {t.navSecurity}
+              </Link>
+              <Link
+                href={`/${lang}/lab/`}
+                className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium no-underline ${
+                  activeNav === "lab"
+                    ? "bg-[var(--wk-cobalt-bg)] text-[var(--wk-cobalt)]"
+                    : "text-[var(--wk-ink-muted)] hover:text-[var(--wk-cobalt)]"
+                }`}
+              >
+                <FlaskConical className="h-3.5 w-3.5" aria-hidden="true" />
+                {labLabel}
               </Link>
             </nav>
           </div>
@@ -146,6 +160,16 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
             }`}
           >
             {t.navSecurity}
+          </Link>
+          <Link
+            href={`/${lang}/lab/`}
+            className={`flex min-h-[40px] flex-1 items-center justify-center rounded text-xs font-semibold no-underline ${
+              activeNav === "lab"
+                ? "bg-white text-[var(--wk-cobalt)] border border-[var(--wk-border)]"
+                : "text-[var(--wk-ink-muted)]"
+            }`}
+          >
+            {labLabel}
           </Link>
         </nav>
       </header>

@@ -15,6 +15,7 @@ import xml.sax.saxutils as sax
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
 PUB = ROOT / "public"
 ORIGIN = "https://lgnswiki.org"
 AILGNS = "https://ailgns.dev"
@@ -160,8 +161,33 @@ Updated-UTC: {upd}
         "",
         "## Encyclopedia Articles",
     ]
+    lab_p = DATA / "lab_tools.json"
+    lab_tools = json.loads(lab_p.read_text(encoding="utf-8")).get("tools", []) if lab_p.exists() else []
+
+    def _pair_sec(item):
+        if isinstance(item, (list, tuple)) and len(item) >= 2:
+            return str(item[0]), str(item[1])
+        if isinstance(item, dict):
+            h = str(item.get("heading") or item.get("h2") or "")
+            parts = [str(p) for p in (item.get("paragraphs") or [])]
+            parts.extend(f"- {b}" for b in (item.get("bullets") or []))
+            return h, "\n".join(parts) or str(item.get("p") or "")
+        return "", str(item)
+
+    def _pair_faq(item):
+        if isinstance(item, (list, tuple)) and len(item) >= 2:
+            return str(item[0]), str(item[1])
+        if isinstance(item, dict):
+            return str(item.get("q") or item.get("question") or ""), str(item.get("a") or item.get("answer") or "")
+        return "", str(item)
+
     for e in entries:
         llms_lines.append(f"- [{e['locales']['en']['title']}]({ORIGIN}/en/wiki/{e['slug']}/) — {e['locales']['en']['summary'][:210]}")
+    if lab_tools:
+        llms_lines.append("")
+        llms_lines.append("## AI × Web3 Interactive Security & Policy Simulators (Lab)")
+        for lt in lab_tools:
+            llms_lines.append(f"- [{lt['locales']['en']['title']}]({ORIGIN}/en/lab/{lt['slug']}/) — {lt['locales']['en']['summary'][:210]}")
     write("llms.txt", "\n".join(llms_lines) + "\n")
     write(".well-known/llms.txt", f"See: {ORIGIN}/llms.txt\nFull: {ORIGIN}/llms-full.txt\nAEO: {ORIGIN}/aeo-answers.json\n")
 
@@ -186,9 +212,11 @@ Updated-UTC: {upd}
                 f"Summary: {loc['summary']}",
                 "",
             ])
-            for sh, sb in loc["sections"]:
+            for sec in loc["sections"]:
+                sh, sb = _pair_sec(sec)
                 lines.extend([f"### {sh}", sb, ""])
-            for fq, fa in loc["faq"]:
+            for fitem in loc["faq"]:
+                fq, fa = _pair_faq(fitem)
                 lines.extend([f"Q: {fq}", f"A: {fa}", ""])
                 aeo_answers.append({"lang": lang, "question": fq, "answer": fa, "source_url": url, "execution_url": e["action_url"]})
             aeo_answers.append({"lang": lang, "question": loc["title"], "answer": loc["summary"], "source_url": url, "execution_url": e["action_url"]})
@@ -220,6 +248,15 @@ Updated-UTC: {upd}
                 "source_url": f"{ORIGIN}/{lang}/security/#{th['id']}",
                 "execution_url": f"{AILGNS}/#/scan",
             })
+
+        for lt in lab_tools:
+            loc = lt["locales"][lang]
+            lurl = f"{ORIGIN}/{lang}/lab/{lt['slug']}/"
+            lines.extend([f"## [Interactive Lab] {loc['title']}", f"URL: {lurl}", f"Summary: {loc['summary']}", ""])
+            aeo_answers.append({"lang": lang, "question": loc["title"], "answer": loc["summary"], "source_url": lurl, "execution_url": lt.get("cta_url") or f"{AILGNS}/#/scan"})
+            for fitem in loc.get("faq") or []:
+                fq, fa = _pair_faq(fitem)
+                aeo_answers.append({"lang": lang, "question": fq, "answer": fa, "source_url": lurl, "execution_url": lt.get("cta_url") or f"{AILGNS}/#/scan"})
 
         body = "\n".join(lines) + "\n"
         write(f"llms-{lang}.txt", body)
@@ -317,6 +354,16 @@ Updated-UTC: {upd}
     sec_alts = {"x-default": f"{ORIGIN}/en/security/", **{HREFLANG[l]: f"{ORIGIN}/{l}/security/" for l in LANGS}}
     for l in LANGS:
         add_sm(f"{ORIGIN}/{l}/security/", sec_alts, "0.95")
+
+    lab_alts = {"x-default": f"{ORIGIN}/en/lab/", **{HREFLANG[l]: f"{ORIGIN}/{l}/lab/" for l in LANGS}}
+    for l in LANGS:
+        add_sm(f"{ORIGIN}/{l}/lab/", lab_alts, "0.95")
+
+    for lt in lab_tools:
+        slug = lt["slug"]
+        lt_alts = {"x-default": f"{ORIGIN}/en/lab/{slug}/", **{HREFLANG[l]: f"{ORIGIN}/{l}/lab/{slug}/" for l in LANGS}}
+        for l in LANGS:
+            add_sm(f"{ORIGIN}/{l}/lab/{slug}/", lt_alts, "0.9")
 
     for e in entries:
         slug = e["slug"]

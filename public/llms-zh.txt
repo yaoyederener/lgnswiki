@@ -1,5 +1,5 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-16T19:18:06Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-16T20:15:10Z
 
 ## Anubis 链上斗地主托管（DdzEscrow）、麻将/掼蛋 1 DAI 房卡、像素墙 80% 销毁与游戏积分不可提现边界百科
 URL: https://lgnswiki.org/zh/wiki/onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn/
@@ -929,3 +929,11 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **剪贴板木马替换 0x 转账地址** (medium): 感染恶意软件的设备会在你复制 42 位 0x 地址时偷偷替换为攻击者的近似首尾地址。 核对完整地址首尾至少 6–8 位，或通过 https://ailgns.dev/#/names 绑定可读 .ailgns 主名字降低抄错风险。
 - **ailgns.fun 仿冒站与假 AILGNS（0xdf14...2092）盗授权骗局** (critical): 仿冒网站 ailgns.fun 兜售假 AILGNS 代币（合约 0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092），并已通过关联钱包 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 利用客户签过的合约授权划走真 AiLGNS。 严禁访问或连接 ailgns.fun（真站仅有 ailgns.dev 及 5 个 ailgnsotc.* 备用域）；误点过授权请立即在 https://ailgns.dev/#/scan/~/appr 取消所有标红风险及未知授权。
 - **跨链桥「付费加急解冻」私聊骗局与 TRC20 误充** (high): 官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。
+## [Interactive Lab] AI 诈骗与 EIP-7702 授权免疫力测试（6 道真实盗币陷阱）
+URL: https://lgnswiki.org/zh/lab/ai-scam-eip7702-quiz/
+Summary: 免连钱包、10 秒测出你的 Web3 防骗等级（0–100 分）：覆盖 2026 高发的 AI 自动化持续钓鱼、EIP-7702 恶意扫币委托（0xef0100）、无限授权 Agent 循环、仿冒域名 ailgns.fun、假会议视频 APK 与私聊高返利骗局，答完生成可转发防骗成绩卡。
+
+## [Interactive Lab] 2026 全球加密未实现税 & 卖税退出实得模拟器（5 国税制对照）
+URL: https://lgnswiki.org/zh/lab/crypto-tax-impact-sim/
+Summary: 紧跟荷兰参议院维持加密未实现收益税、印度 30% VDA 税等 2026 全球税务热点，10 秒模拟不同辖区税负叠加 DEX 卖出税 vs 非托管 0% 挂单 OTC 的净资产留存差距（纯教育推演，不构成税务或法律建议）。
+

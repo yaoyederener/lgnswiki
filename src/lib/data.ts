@@ -1,6 +1,7 @@
 import entriesRaw from "../../data/wiki_entries.json";
 import glossaryRaw from "../../data/glossary.json";
 import threatsRaw from "../../data/security_alerts.json";
+import labToolsRaw from "../../data/lab_tools.json";
 import type { Lang } from "./i18n";
 
 export interface WikiEntryLocale {
@@ -50,6 +51,41 @@ export function getGlossary(): GlossaryTerm[] {
   return (glossaryRaw as unknown as { terms: GlossaryTerm[] }).terms;
 }
 
+export interface WikiLabToolLocale {
+  title: string;
+  shortName: string;
+  summary: string;
+  ctaLabel: string;
+  ctaNote: string;
+  faq: [string, string][];
+}
+
+export interface WikiLabTool {
+  slug: string;
+  kind: "scam_quiz" | "tax_sim" | "custom_quiz";
+  date: string;
+  council_sponsors: string[];
+  from_tag: string;
+  cta_url: string;
+  pro_dai?: number;
+  custom_questions?: Array<{
+    id: string;
+    safeIdx: number;
+    zh: { q: string; opts: string[]; explain: string };
+    en: { q: string; opts: string[]; explain: string };
+  }>;
+  keywords: string[];
+  locales: Record<Lang, WikiLabToolLocale>;
+}
+
 export function getThreats(): SecurityThreat[] {
   return (threatsRaw as unknown as { threats: SecurityThreat[] }).threats;
+}
+
+export function getLabTools(): WikiLabTool[] {
+  return (labToolsRaw as unknown as { tools: WikiLabTool[] }).tools || [];
+}
+
+export function getLabToolBySlug(slug: string): WikiLabTool | undefined {
+  return getLabTools().find((t) => t.slug === slug);
 }

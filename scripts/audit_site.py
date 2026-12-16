@@ -38,6 +38,15 @@ def audit_local() -> int:
             json.loads((OUT / jf).read_text(encoding="utf-8"))
         except Exception as e:
             fails.append(f"invalid json {jf}: {e}")
+    # Immutable treasury address lock guard
+    t_src = ROOT / "src" / "lib" / "treasury.ts"
+    if t_src.exists() and "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6" not in t_src.read_text(encoding="utf-8"):
+        fails.append("CRITICAL: TREASURY_ADDRESS missing or mutated in src/lib/treasury.ts")
+    lt_json = ROOT / "data" / "lab_tools.json"
+    if lt_json.exists():
+        ld = json.loads(lt_json.read_text(encoding="utf-8"))
+        if str(ld.get("treasury", "")).lower() != "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6":
+            fails.append("CRITICAL: lab_tools.json treasury address mismatch")
     htmls = [p for p in OUT.rglob("index.html") if "404" not in str(p)]
     ld_ok = sum(1 for h in htmls if "application/ld+json" in h.read_text(encoding="utf-8"))
     for h in htmls:
