@@ -52,10 +52,10 @@
     {
       "id": "otc-escrow",
       "term": "Non-Custodial OTC Escrow",
-      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-15 04:30 UTC 累计 8,355 笔成交、省费超 174.6 万 DAI）。",
-      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.75M DAI saved across 8,355 trades as of 2026-12-15 04:30 UTC).",
-      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-15 04:30 UTC 기준 8,355건 체결·174.6만 DAI 이상 절감).",
-      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-15 04:30 UTC तक 8,355 ट्रेड में ~$1.75M DAI की बचत।"
+      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-16 04:30 UTC 累计 8,529 笔成交、省费超 177.3 万 DAI）。",
+      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.77M DAI saved across 8,529 trades as of 2026-12-16 04:30 UTC).",
+      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-16 04:30 UTC 기준 8,529건 체결·177.3만 DAI 이상 절감).",
+      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-16 04:30 UTC तक 8,529 ट्रेड में ~$1.77M DAI की बचत।"
     },
     {
       "id": "lp-carpool-442",

@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-awakehelix-invite-and-debox-entry-fee-scam",
+      "severity": "high",
+      "zh": [
+        "假冒 AWAKE HELIX / Origin 注册链接、密码开户与「DeBox 进群收费/志愿者代审核」钓鱼诈骗",
+        "骗子针对想了解如何加入 AWAKE HELIX / Origin LGNS 或进入 DeBox「Ailgns OTC2群」领奖的新用户，发送高仿假邀请链接诱签无限授权，或谎称「需要密码开户」「交费解锁 志愿者+名字 进群资格 / 收费代填好友名单」。",
+        "防骗核验：① origindefi.io 与 awakehelix.io 均为纯钱包连接免密码；社区提供的 AWAKE HELIX 公开注册邀请链接为 https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322 （全程只在自己钱包交互，绝不索要助记词）；② DeBox 官方二群「Ailgns OTC2群」（https://m.debox.pro/group?id=pnydd9dc&code=xh7jo4gp）入群完全免费，进群前改名「志愿者+名字」即可，任何收费入群或私聊代领均属诈骗；③ 一切交易与授权核查只认 https://ailgns.dev/#/scan 。"
+      ],
+      "en": [
+        "Fake AWAKE HELIX / Origin Invite Links, Password Registration & Paid DeBox Entry Scams",
+        "Scammers target newcomers asking how to join AWAKE HELIX / Origin LGNS or enter the DeBox 'Ailgns OTC2' group for reward claims by sending lookalike referral links that trigger drainer approvals, or claiming users must pay for 'password account activation', 'paid Volunteer+Name group admission', or 'paid friend-list verification'.",
+        "Defense Rules: (1) origindefi.io and awakehelix.io are strictly wallet-connected with zero email or password logins; the community-provided AWAKE HELIX invite URL is https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322 (interact solely in your own wallet, never share seed phrases); (2) Joining the official DeBox 'Ailgns OTC2' group (https://m.debox.pro/group?id=pnydd9dc&code=xh7jo4gp) is 100% free—never pay admission or proxy-claim fees; (3) Verify all contracts and approvals read-only at https://ailgns.dev/#/scan ."
+      ],
+      "ko": [
+        "가짜 AWAKE HELIX / Origin 초대 링크, 비밀번호 가입 및 'DeBox 유료 입장·대리 심사' 피싱 사기",
+        "사기범이 AWAKE HELIX / Origin LGNS 가입 방법이나 보상 수령용 DeBox 'Ailgns OTC2' 방 입장을 묻는 신규 사용자에게 악성 승인 유도 가짜 초대 링크를 보내거나 '비밀번호 계좌 개설', '유료 입장/친구 목록 대리 작성'을 요구합니다.",
+        "방어 수칙: ① origindefi.io 및 awakehelix.io 는 지갑 연결 전용이며 비밀번호 가입이 없습니다. 커뮤니티 제공 AWAKE HELIX 초대 링크는 https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322 입니다(니모닉 절대 입력 금지); ② 공식 DeBox 2방(https://m.debox.pro/group?id=pnydd9dc&code=xh7jo4gp) 입장은 100% 무료이며 유료 입장이나 대리 심사는 사기입니다; ③ 승인 점검은 https://ailgns.dev/#/scan 에서만 확인하세요."
+      ],
+      "hi": [
+        "नकली AWAKE HELIX / Origin इनवाइट लिंक, पासवर्ड पंजीकरण और पेड DeBox प्रवेश घोटाला",
+        "ठग नए उपयोगकर्ताओं को निशाना बनाते हैं जो AWAKE HELIX / Origin LGNS से जुड़ने या पुरस्कार हेतु DeBox 'Ailgns OTC2' ग्रुप में प्रवेश पूछते हैं—वे ड्रेनर अप्रूवल वाले नकली रेफरल लिंक भेजते हैं या 'पासवर्ड अकाउंट खोलने' और 'पेड ग्रुप एंट्री / प्रॉक्सी वेरिफिकेशन' के पैसे मांगते हैं।",
+        "बचाव नियम: (1) origindefi.io और awakehelix.io पूरी तरह वॉलेट-कनेक्टेड हैं और इनमें कोई पासवर्ड लॉगिन नहीं होता; कम्युनिटी द्वारा प्रदान AWAKE HELIX आमंत्रण लिंक https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322 है (सीड फ्रेज़ कभी साझा न करें); (2) आधिकारिक DeBox ग्रुप (https://m.debox.pro/group?id=pnydd9dc&code=xh7jo4gp) में जुड़ना 100% निःशुल्क है; (3) सभी अनुबंध और अप्रूवल केवल https://ailgns.dev/#/scan पर जांचें।"
+      ]
+    },
+    {
       "id": "fake-game-cashout-room-card-and-plugin-scam",
       "severity": "high",
       "zh": [
