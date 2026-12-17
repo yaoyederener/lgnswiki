@@ -600,6 +600,22 @@
       "en": "Weekly Monday 00:00 UTC+8 merchant tiers based on prior-week OTC volume (#1 Store Whale, #2-3 Ace, #4-8 Diamond, #9-20 Gold, #21+ >= 1,000 DAI Verified), alongside the separate Certified Market Maker badge (>= 10,000 DAI daily avg orderbook depth; rebates canceled 2026-11-10, #/lp paused for maintenance).",
       "ko": "매주 월요일 00:00(UTC+8) 직전 주 OTC 거래량으로 순환되는 7단계 상인 배지(1위 고래 상인~21위 이하 1,000 DAI 인증 상인) 및 공식 인증 마켓메이커 배지(일평균 1만 DAI 이상 유동성·리베이트 2026-11-10 폐지·#/lp 점검 중)입니다.",
       "hi": "हर सोमवार 00:00 (UTC+8) पिछले सप्ताह के OTC वॉल्यूम से तय 7 साप्ताहिक मर्चेंट बैज (#1 स्टोर व्हेल से #21+ >= 1,000 DAI वेरिफाइड मर्चेंट तक) तथा अलग प्रमाणित मार्केट मेकर बैज (>= 10,000 DAI दैनिक औसत ऑर्डरबुक गहराई; रिबेट 2026-11-10 से बंद)।"
+    },
+    {
+      "id": "anubis-compliant-cnh-settlement",
+      "term": "Anubis Compliant CNH Settlement (合规出金人民币)",
+      "zh": "独立社区工具站 https://ailgns.dev 提供的持牌合规结汇通道：一期专收 Anubis 链 DAI（单笔 ≥ ¥1,500 起无上限、综合费率 ≤ 2.00% 封顶、银行直付 0 CNH 手续费）；工作日北京时间 09:30–18:30 实时出金，其余时段及官方节假日（2026-12-24/12-31 16:00 截单，12-25 与 2027-01-01 暂停出款）照常锁价排队并在下个工作日 09:30 顺延出款，支持本机保存最多 5 张常用收款卡。",
+      "en": "Licensed compliant CNH bank-settlement channel on https://ailgns.dev accepting Anubis Chain DAI (>= 1,500 CNH minimum, no upper limit, total fee capped at <= 2.00%, 0 CNH bank fee). Processes live on business days 09:30-18:30 BJT and queues nights/weekends/holidays (16:00 BJT early cutoff on Dec 24 & Dec 31, paused Dec 25 & Jan 1, resuming next business day 09:30 BJT), with local-only browser storage for up to 5 saved payout cards.",
+      "ko": "https://ailgns.dev 에서 Anubis 체인 DAI를 수취해 인허가 외환 정산 채널로 중국 본토 은행 카드에 지급하는 출금 서비스입니다(건당 최소 1,500 CNH 이상·상한 없음, 총 수수료 2.00% 상한, 은행 수수료 0 CNH). 평일 09:30~18:30 BJT 실시간 처리 및 야간·주말·공휴일(12/24·12/31 16:00 BJT 조기 마감, 12/25·1/1 휴무) 대기 접수를 지원하며 자주 쓰는 카드 최대 5장을 로컬 브라우저에만 저장합니다.",
+      "hi": "https://ailgns.dev पर लाइसेंस प्राप्त अनुपालित CNH बैंक सेटलमेंट चैनल जो Anubis चेन DAI स्वीकार करता है (न्यूनतम 1,500 CNH, कोई ऊपरी सीमा नहीं, कुल शुल्क <= 2.00% कैप, 0 CNH बैंक शुल्क)। कार्यदिवसों में 09:30-18:30 BJT लाइव पेआउट और सप्ताहांत/छुट्टियों (24 व 31 दिसंबर 16:00 BJT अर्ली कटऑफ, 25 दिसंबर व 1 जनवरी अवकाश) पर कतारबद्ध प्रोसेसिंग तथा अधिकतम 5 कार्ड का लोकल-ओनली ब्राउज़र स्टोरेज देता है।"
+    },
+    {
+      "id": "otc-one-order-per-row-merge",
+      "term": "Ledger 'One Order Per Row' OTC Merge (账本 OTC 一单一行合并)",
+      "zh": "2026-12-16 起 https://ailgns.dev/#/scan 账本升级的 OTC 成交展示机制：同一张 OTC 挂单被多名买家或「一键扫单」跨页分批吃掉时，自动合并为单条主单展示（标明总成交量、累计收付 DAI 与均价），分笔明细默认收起按需展开，仅跳过高频自动化机器人与奖池。",
+      "en": "Upgraded on 2026-12-16 in the https://ailgns.dev/#/scan read-only ledger: automatically merges multi-buyer partial fills and cross-page one-click sweep child fills belonging to the same OTC maker order into one clean summary row (total filled quantity, cumulative DAI, average fill price), collapsing individual sub-fills unless expanded (skipping only high-frequency automated bots and prize pools).",
+      "ko": "2026-12-16 https://ailgns.dev/#/scan 읽기 전용 장부에 적용된 OTC 체결 표시 업그레이드입니다. 동일 OTC 주문이 다수 매수자 또는 일괄 스윕으로 분할 체결되어도 총 체결량·누적 DAI·평균 가격을 담은 한 줄 요약으로 통합 표시하고(세부 분할 내역은 기본 접힘) 고빈도 봇과 상금 풀만 제외합니다.",
+      "hi": "2026-12-16 को https://ailgns.dev/#/scan रीड-ओनली लेज़र में अपग्रेड किया गया OTC मर्ज व्यू: एक ही OTC मेकर ऑर्डर के मल्टी-बायर आंशिक फिल और क्रॉस-पेज स्वीप ट्रेड अब कुल मात्रा, संचयी DAI और औसत मूल्य के साथ एक स्पष्ट पंक्ति में मर्ज होकर दिखते हैं (केवल हाई-फ़्रीक्वेंसी बॉट और प्राइज़ पूल छोड़े जाते हैं)।"
     }
   ]
 }

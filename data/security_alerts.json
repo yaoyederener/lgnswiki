@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-cnh-cashout-unfreeze-and-holiday-bypass-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「Anubis 合规出金人民币加急 / 节假日内部放款 / 银行卡解冻费」私聊诈骗",
+        "骗子紧盯 2026 年底圣诞与元旦截单期间急需法币出金的用户，在群聊或私信中自称“结汇通道风控专员/内部加急客服”，谎称“圣诞/元旦可走内部白名单秒放款”或“银行卡触发风控需先转 DAI 缴解冻保证金/卡费”，诱导用户向私人地址转币或把本机保存的银行卡与钱包助记词截图发给对方。",
+        "防骗核验：① Anubis 合规出金人民币仅在 https://ailgns.dev 页面内发起，一期专收 Anubis 链 DAI（单笔 ≥ ¥1,500 起），综合费率严格 ≤ 2.00% 封顶且银行直付 0 CNH 卡费，绝不存在任何“私下补交解冻费/加急费”；② 官方节假日规则公开透明：12月24日与12月31日北京时间 16:00 提前截单，12月25日圣诞节与1月1日元旦全天暂停换汇打款（照常锁价排队、下个工作日 09:30 顺延出款），任何宣称“私下加钱绕过假期”的均属诈骗；③ 常用收款卡信息仅保存在您本人设备本地浏览器（最多 5 张），平台与客服永不索要银行卡密码、验证码或钱包私钥助记词。"
+      ],
+      "en": [
+        "Fake 'CNH Cashout Holiday Bypass / Bank Card Unfreeze Fee' DM Scam",
+        "Scammers target users seeking year-end fiat settlement by impersonating 'compliance FX specialists' in DMs—claiming they can bypass the Christmas/New Year payout pause via an internal whitelist or demanding extra DAI 'unfreeze deposits' and screenshots of saved payout cards or seed phrases.",
+        "Defense Rules: (1) Compliant CNH settlement is initiated strictly on https://ailgns.dev using Anubis Chain DAI (>= 1,500 CNH, total fee capped at <= 2.00%, 0 CNH bank transfer fee)—there are never DM unfreeze or expedite fees; (2) Holiday schedules are strictly automated (16:00 BJT early cutoff on Dec 24 & Dec 31; full-day pause on Dec 25 & Jan 1 with queued orders processed next business day from 09:30 BJT); (3) Saved card details live strictly in your own local browser storage (up to 5 cards), and support never asks for card PINs, OTPs, or wallet seed phrases."
+      ],
+      "ko": [
+        "가짜 '위안화 출금 휴일 우회·은행 카드 동결 해제 수수료' DM 사기",
+        "사기범들이 연말 크리스마스·신정 정산 마감 기간에 법정화폐 출금이 급한 이용자를 노려 DM에서 '외환 결제 심사관'을 사칭하며 '크리스마스·신정 내부 패스트트랙' 또는 '은행 카드 동결 해제 보증금 DAI 선입금'을 요구하고 카드 정보·니모닉 캡처를 탈취합니다.",
+        "방어 수칙: ① 위안화 합법 정산은 https://ailgns.dev 페이지 내에서만 Anubis DAI(건당 1,500 CNH 이상, 총 수수료 2.00% 상한·은행 수수료 0 CNH)로 진행되며 DM 추가 비용은 절대 없습니다; ② 12/24·12/31은 16:00 BJT 조기 마감, 12/25·1/1은 전일 휴무 후 다음 영업일 09:30 BJT 순차 지급됩니다; ③ 저장된 카드 정보는 본인 브라우저 로컬에만 보관되며 운영진은 비밀번호·인증코드·시드 구문을 절대 요구하지 않습니다."
+      ],
+      "hi": [
+        "नकली 'CNH कैशआउट हॉलिडे बायपास / बैंक कार्ड अनफ्रीज़ शुल्क' DM घोटाला",
+        "ठग क्रिसमस और नए साल के कटऑफ समय में फिएट निकासी चाहने वाले यूज़र्स को DM में 'अधिकृत FX विशेषज्ञ' बनकर 'छुट्टी में तुरंत पेआउट' या 'कार्ड अनफ्रीज़ डिपॉजिट' के नाम पर अतिरिक्त DAI और कार्ड विवरण या सीड फ्रेज़ मांगते हैं।",
+        "बचाव नियम: (1) अनुपालित CNH सेटलमेंट केवल https://ailgns.dev पर Anubis DAI (>= 1,500 CNH, <= 2.00% कुल शुल्क कैप, 0 CNH बैंक शुल्क) से होता है—DM में कोई अनफ्रीज़ शुल्क नहीं होता; (2) 24 व 31 दिसंबर 16:00 BJT अर्ली कटऑफ तथा 25 दिसंबर व 1 जनवरी पूर्ण अवकाश नियम सभी के लिए समान हैं; (3) सेव किए गए कार्ड केवल आपके लोकल ब्राउज़र में रहते हैं, और सपोर्ट कभी OTP, पिन या वॉलेट सीड नहीं मांगता।"
+      ]
+    },
+    {
       "id": "fake-merchant-badge-and-mm-rebate-scam",
       "severity": "high",
       "zh": [

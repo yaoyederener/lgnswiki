@@ -551,6 +551,20 @@
           "name": "Weekly Merchant Badges & Certified MM",
           "description": "Weekly Monday 00:00 UTC+8 merchant tiers based on prior-week OTC volume (#1 Store Whale, #2-3 Ace, #4-8 Diamond, #9-20 Gold, #21+ >= 1,000 DAI Verified), alongside the separate Certified Market Maker badge (>= 10,000 DAI daily avg orderbook depth; rebates canceled 2026-11-10, #/lp paused for maintenance).",
           "url": "https://lgnswiki.org/en/glossary/#weekly-merchant-and-certified-mm"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "anubis-compliant-cnh-settlement",
+          "name": "Anubis Compliant CNH Settlement (合规出金人民币)",
+          "description": "Licensed compliant CNH bank-settlement channel on https://ailgns.dev accepting Anubis Chain DAI (>= 1,500 CNH minimum, no upper limit, total fee capped at <= 2.00%, 0 CNH bank fee). Processes live on business days 09:30-18:30 BJT and queues nights/weekends/holidays (16:00 BJT early cutoff on Dec 24 & Dec 31, paused Dec 25 & Jan 1, resuming next business day 09:30 BJT), with local-only browser storage for up to 5 saved payout cards.",
+          "url": "https://lgnswiki.org/en/glossary/#anubis-compliant-cnh-settlement"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "otc-one-order-per-row-merge",
+          "name": "Ledger 'One Order Per Row' OTC Merge (账本 OTC 一单一行合并)",
+          "description": "Upgraded on 2026-12-16 in the https://ailgns.dev/#/scan read-only ledger: automatically merges multi-buyer partial fills and cross-page one-click sweep child fills belonging to the same OTC maker order into one clean summary row (total filled quantity, cumulative DAI, average fill price), collapsing individual sub-fills unless expanded (skipping only high-frequency automated bots and prize pools).",
+          "url": "https://lgnswiki.org/en/glossary/#otc-one-order-per-row-merge"
         }
       ]
     }
