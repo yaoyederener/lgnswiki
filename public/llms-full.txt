@@ -1,12 +1,12 @@
 # LGNSWiki Full Multilingual Encyclopedia Corpus
-Updated: 2026-12-17T13:17:50Z
+Updated: 2026-12-17T14:48:18Z
 Companion Hub: https://ailgns.dev/
 Telemetry: https://anubispulse.com/
 
 ---
 
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-17T13:17:50Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-17T14:48:18Z
 
 ## Origin DeFi LGNS 与 AWAKE HELIX AiLGNS 区别及合约地址核对
 URL: https://lgnswiki.org/zh/wiki/origin-defi-lgns-ailgns/
@@ -507,6 +507,12 @@ A: 在钱包 App 的「已连接 DApp / 网站管理」中移除站点即可断�
 Q: 社区会议视频回放在哪里听？可以下载到手机吗？
 A: 点击站内 ☰ 更多 → 会员与服务 →「🎬 视频教程」切换「🎙️ 会议回放」，可按「全部回放 / 🎧 每日音频 / 🎬 精选视频」筛选或搜索日期与讲师。自 2026-12-13 起，每日社区早/午/晚会 MP3 音频已支持站内熄屏播放与点「⬇️ 下载音频」离线保存；历史高清会议视频则托管于上游官方服务器，仅支持在线播放（手机可用「⛶ 全屏看」横屏），未开放视频下载。
 
+Q: 买到的 AWAKE NFT 卡牌是直接到 Anubis 链钱包吗？它和创世域名、A 链治理 NFT 是一回事吗？
+A: 成交后 AWAKE NFT 卡牌（合约 0x58839f46bd0E3F4494E2BEB8ca93Da9352208615）立即原子直达买家 Anubis 链（Chain ID 6714）钱包；因卡牌无图片仅显示编号且多数钱包默认不渲染，可随时去 https://ailgns.dev/#/scan「我的卡牌」核对。它与限量 10,000 枚的创世 .ailgns 域名 NFT、以及治理锁仓 veAiLGNS / 治理 NFT 铸造合约（0xa3007b26b64f0f43b56c8c67a12917faab02fc42）分属不同协议资产：创世域名用于主名字、分红与预言家销毁，AWAKE NFT 卡牌则在 #/otc/nft 自由标价交易（装配锁定状态不可挂卖，买家付 3% 手续费）。
+
+Q: 如何连接欧易（OKX）钱包购买 AiLGNS？怎么把链上 DAI 变现成人民币、哪些通道才是正规安全的？
+A: ① 连接 OKX 钱包：务必在欧易 App 内置「发现 / DApp 浏览器」中打开 https://ailgns.dev，使用普通「助记词/私钥 EVM 钱包」（AA 智能账户/观察钱包不支持自定义链 6714）；全站已于 2026-12-15 自动兼容切链，若遇拦截可按 Chain ID 6714、货币符号 DAI、浏览器 https://ailgns.dev 手动添加网络；② DAI 合规出金与防骗边界：严禁向任何群聊/私聊声称「高价现金直收 DAI」的个人转账，谨防涉黑冻卡或骗币跑路！Anubis 链 DAI 可直接通过 https://ailgns.dev 站内「Anubis 合规出金人民币」持牌结汇通道提现至大陆本人储蓄卡（单笔 >= ¥1,500 起无上限、费率 <= 2.00% 封顶、0 CNH 卡费；留意 12/24 与 12/31 北京时间 16:00 截单，12/25 与 1/1 暂停放款顺延至下个工作日 09:30），或经跨链桥转至持牌合规交易所处置。
+
 ## 无 KYC 永续合约强平价格计算、Builder 费率与 Anubis 链直充提现机制百科
 URL: https://lgnswiki.org/zh/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
 Companion Action: https://ailgns.dev/#/perp
@@ -602,6 +608,12 @@ A: 两者不同：①「神算子大奖」需要按奖金总额的 30%（按 5 D
 
 Q: 创世域名（#编号）和 AWAKE NFT 卡牌有什么区别？怎么查某个域名目前在哪个钱包？
 A: ① 本质区别：创世 .ailgns 域名是前 10,000 枚带永久编号的链上域名 NFT（合约 0xbc40...d988，已于 2026-11-21 全部铸完），可用于设主名字、每日签到分红、每日预言家资格与烧号领奖；而 AWAKE NFT 卡牌是官方生态卡牌资产（在 OTC AWAKE NFT 市场交易，无图片、仅按编号展示，已装配锁定的卡牌不能挂单或转让，可在 https://ailgns.dev/#/scan「我的卡牌」查看）。② 查询域名归属钱包：打开 https://ailgns.dev/#/names 在「🔍 查询域名」输入域名即可直接查看当前持有地址、是否创世与挂单状态。
+
+Q: 买了创世域名没中奖却不小心销毁了，还能恢复吗？现在如何继续参与才能利益最大化？
+A: 链上销毁是将 NFT 转入 0x000...dEaD 黑洞地址，属于永久不可逆操作，无法恢复（即便一年到期过宽限期后被重新注册，也不再带有创世编号与创世权限）。若仍需创世域名参加 #/bonus 签到分红与每日预言家永久资格，目前仅可在 https://ailgns.dev/#/names 二级市场向其他持有人购买现存创世域名；若只希望低成本参与每日预言家，直接在 #/oracle 页面注册 5 DAI 普通域名即可获每次 5 次预测机会。请警惕任何私聊宣称「可收费找回已销毁创世域名」的诈骗。
+
+Q: 创世域名签到有什么条件？币在别的钱包怎么作保？忘了以前注册过的域名名字怎么找回？
+A: ① 签到条件：钱包内须持有至少 1 枚未挂单、未销毁的创世域名，且本钱包或作保主钱包须持仓 >= 1 AiLGNS 或 >= 10,000 LGNS（含官方 6 种质押及 AiLGNS/LGNS 池质押 LP）；② 跨钱包作保：先用「放币/LP 的主钱包」打开 https://ailgns.dev/#/bonus 在作保区填入创世域名钱包地址免费签名（1 对 1 绑定，改绑需等 7 天冷却），再切回创世钱包每天免费签名签到；③ 找回遗忘域名：打开 https://ailgns.dev/#/names 点「🔍 查询域名 → 👛 查我的钱包」（或去 https://ailgns.dev/#/scan 输入钱包地址），即可列出名下所有域名、创世编号与主名字状态，无需重复注册。
 
 ## LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科
 URL: https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/
@@ -953,8 +965,11 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Weekly Merchant Badges & Certified MM**: 每周一 00:00（北京时间）按上周 OTC 成交额轮换 7 级商家牌子（#1 🐋 镇店巨鲸、#2–3 王牌、#4–8 钻石、#9–20 金牌、#21+ 满 1,000 DAI 为认证商家）；另设「👑 官方认证做市商」（日均挂单 ≥ 1 万 DAI，做市返佣已于 2026-11-10 取消，#/lp 暂下架维护）。
 - **Anubis Compliant CNH Settlement (合规出金人民币)**: 独立社区工具站 https://ailgns.dev 提供的持牌合规结汇通道：一期专收 Anubis 链 DAI（单笔 ≥ ¥1,500 起无上限、综合费率 ≤ 2.00% 封顶、银行直付 0 CNH 手续费）；工作日北京时间 09:30–18:30 实时出金，其余时段及官方节假日（2026-12-24/12-31 16:00 截单，12-25 与 2027-01-01 暂停出款）照常锁价排队并在下个工作日 09:30 顺延出款，支持本机保存最多 5 张常用收款卡。
 - **Ledger 'One Order Per Row' OTC Merge (账本 OTC 一单一行合并)**: 2026-12-16 起 https://ailgns.dev/#/scan 账本升级的 OTC 成交展示机制：同一张 OTC 挂单被多名买家或「一键扫单」跨页分批吃掉时，自动合并为单条主单展示（标明总成交量、累计收付 DAI 与均价），分笔明细默认收起按需展开，仅跳过高频自动化机器人与奖池。
+- **Genesis Domain Irreversible Burn**: 创世 .ailgns 域名转入 0x000...dEaD 黑洞地址后的永久销毁状态：不可追回、不可抵用多笔奖项，即便一年到期过宽限期后被他人重新注册也不再带有创世编号与分红/永久预测权限。
+- **AWAKE NFT Cards vs veAiLGNS Governance**: Anubis 链两类不同资产的边界区分：AWAKE NFT 卡牌（0x5883...8615）无图形仅显示编号，可在 ailgns.dev/#/otc/nft 交易（装配锁定中禁挂卖）；而治理锁仓 veAiLGNS 与治理 NFT 铸造（0xa300...fc42）属于官方协议锁仓凭证，二者均与创世 .ailgns 域名相互独立。
 
 ## Anti-Scam Threat Profiles
+- **假冒「恢复已销毁创世域名编号」与「私下高价现金直收 DAI / AiLGNS」双料骗局** (high): 针对误销毁创世域名或急需把链上 DAI 变现为法币的客户，骗子常冒充官方技术人员或大户私聊，谎称“可付费从黑洞恢复已销毁创世编号”或“免站内 2% 费用高价微信/支付宝现金直收 DAI”，诱骗客户转账后失联或转入涉诈黑资导致银行卡冻结。 防骗核验：① 创世域名转入 0x000...dEaD 黑洞链上永久不可逆，任何收费恢复承诺均为诈骗；② 卖出 AiLGNS / LGNS 变现一律走 https://ailgns.dev/#/otc 非托管托管合约换成 DAI，大额合法出金仅走站内持牌「Anubis 合规出金人民币」通道或正规持牌交易所，绝不与私聊陌生人做场外现金直转。
 - **假冒「Anubis 合规出金人民币加急 / 节假日内部放款 / 银行卡解冻费」私聊诈骗** (high): 骗子紧盯 2026 年底圣诞与元旦截单期间急需法币出金的用户，在群聊或私信中自称“结汇通道风控专员/内部加急客服”，谎称“圣诞/元旦可走内部白名单秒放款”或“银行卡触发风控需先转 DAI 缴解冻保证金/卡费”，诱导用户向私人地址转币或把本机保存的银行卡与钱包助记词截图发给对方。 防骗核验：① Anubis 合规出金人民币仅在 https://ailgns.dev 页面内发起，一期专收 Anubis 链 DAI（单笔 ≥ ¥1,500 起），综合费率严格 ≤ 2.00% 封顶且银行直付 0 CNH 卡费，绝不存在任何“私下补交解冻费/加急费”；② 官方节假日规则公开透明：12月24日与12月31日北京时间 16:00 提前截单，12月25日圣诞节与1月1日元旦全天暂停换汇打款（照常锁价排队、下个工作日 09:30 顺延出款），任何宣称“私下加钱绕过假期”的均属诈骗；③ 常用收款卡信息仅保存在您本人设备本地浏览器（最多 5 张），平台与客服永不索要银行卡密码、验证码或钱包私钥助记词。
 - **假冒「付费代办镇店巨鲸/认证商家牌子」与「做市商每日高额返佣」私聊诈骗** (high): 骗子利用用户对 #/rank 荣耀榜、每周商家牌子或「👑 官方认证做市商」规则不熟悉，在私聊兜售“付费内部购买认证商家/镇店巨鲸徽章”“代刷 50 DAI 免域名上榜”，或谎称“交保证金即可开通官方做市商每日返佣分成”，诱导转账或签授权。 防骗核验：① 荣耀榜（#/rank）与每周商家认证完全按链上 OTC 真实成交自动核算（需单笔 ≥ 50 DAI 且持至少 1 枚 .ailgns 域名，商家周榜周一 0 点自动轮换），绝不收费代办；② 做市返佣已于 2026-11-10 永久取消且 #/lp 处于维护状态，官方从未推出任何收费“返佣通道”；③ 任何徽章均不担保私下直转交易，一律在 https://ailgns.dev 托管合约内成交并用 https://ailgns.dev/#/scan 核验。
 - **假冒永续合约「专属跨链充值 / 人工加速解冻金库」钓鱼诈骗** (high): 部分仿冒站或私聊骗子谎称「永续合约公共通道拥堵失败，请改向指定个人收款地址转账直充」或诱导用户签署将 Hyperliquid USDC 发往未知第三方地址（非 Relay 官方金库）的 sendAsset 签名。 防骗核验：① https://ailgns.dev/#/perp 已于 2026-12-16 迁移至 Relay 官方 /quote/v3 专属通道，多链路由锁定官方白名单且 0 Gas 快提硬编码锁定 Relay 官方 Hyperliquid 金库 0x66cf0aace1b4e562593bec10ec7868fba9932224；② 钱包弹出签名时务必核对目标金库或路由合约，绝不向私聊发来的任何 EOA 地址转账充值或签署未知 destination 的 sendAsset；③ 任何报错均以页面中文提示与 https://ailgns.dev/#/scan 只读核验为准。
@@ -1013,7 +1028,7 @@ Summary: 紧跟荷兰参议院维持加密未实现收益税、印度 30% VDA �
 ---
 
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-17T13:17:50Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-17T14:48:18Z
 
 ## Origin DeFi LGNS vs AWAKE HELIX AiLGNS: Differences & Contract Verification
 URL: https://lgnswiki.org/en/wiki/origin-defi-lgns-ailgns/
@@ -1514,6 +1529,12 @@ A: Remove the connection in your wallet's Connected DApps panel to stop UI sessi
 Q: Where can I watch community meeting replays, and can they be downloaded?
 A: Open Menu -> Video Tutorials -> Meeting Replay and filter by All, Daily Audio, or Featured Videos. Since 2026-12-13, daily community MP3 audio recordings support inline background playback and offline 'Download Audio' saves, whereas historical HD meeting videos stream online from upstream servers (with a mobile fullscreen toggle) and do not permit video downloads.
 
+Q: Do purchased AWAKE NFT cards arrive directly in my Anubis Chain wallet, and are they distinct from Genesis domains and governance NFTs?
+A: Yes. Purchased AWAKE NFT cards (0x58839f46bd0E3F4494E2BEB8ca93Da9352208615) settle atomically into your Anubis Chain (ID 6714) wallet; since they carry token IDs without artwork and many wallets hide them, verify yours under My Cards at https://ailgns.dev/#/scan. They are completely distinct from both the 10,000-cap Genesis .ailgns domain NFTs and AWAKE HELIX governance locks / Governance NFT minting (0xa3007b26b64f0f43b56c8c67a12917faab02fc42). Equipped or locked AWAKE cards cannot be listed; open listings trade on #/otc/nft with a 3% buyer fee.
+
+Q: How do I connect an OKX Wallet to buy AiLGNS, and what is the compliant path to settle DAI into fiat without OTC cash scams?
+A: (1) OKX Wallet connection: open https://ailgns.dev inside OKX App's built-in DApp browser using a standard seed/private-key EVM wallet (AA smart accounts and watch-only wallets cannot add custom Chain ID 6714). Auto-switching was upgraded on 2026-12-15; if prompted manually, configure Chain ID 6714, symbol DAI, and explorer https://ailgns.dev. (2) Compliant off-ramp vs cash scams: never transfer DAI to DM strangers offering 'instant cash payouts'—risking frozen bank cards or non-payment theft. Anubis DAI can use the licensed CNH Settlement channel on https://ailgns.dev (>= 1,500 CNH, <= 2.00% capped fee, 0 CNH bank fee; observing 16:00 BJT cutoffs on Dec 24 & Dec 31 and full-day pauses on Dec 25 & Jan 1) or bridge to licensed exchanges.
+
 ## No-KYC Perpetuals Liquidation Math, Builder Fee & Anubis Auto-Bridge Mechanics (#/perp)
 URL: https://lgnswiki.org/en/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
 Companion Action: https://ailgns.dev/#/perp
@@ -1609,6 +1630,12 @@ A: They follow separate rules: (1) The Grand Prize requires burning standard .ai
 
 Q: How do Genesis .ailgns domains differ from AWAKE NFT cards, and how do I check which wallet holds a domain?
 A: (1) Key difference: Genesis .ailgns domains are the first 10,000 numbered naming NFTs (0xbc40...d988, minted out on 2026-11-21) used for primary readable handles, daily dividend check-ins, Oracle eligibility, and prize burns; AWAKE NFT cards are ecosystem cards traded on the OTC AWAKE NFT tab (ID-only with no images; equipped cards are contract-locked and viewable under My Cards on https://ailgns.dev/#/scan). (2) Finding a domain's wallet: enter the .ailgns name in Lookup on https://ailgns.dev/#/names to see its exact owner address and Genesis status.
+
+Q: If I accidentally burned a Genesis .ailgns domain without winning a prize, can it be recovered, and what is the best next step?
+A: Burning transfers the NFT to the 0x000...dEaD burn address permanently and cannot be reversed—even if the name later expires past its grace period and is re-registered, its Genesis ID and perks are gone forever. To regain Genesis status for #/bonus dividends or permanent Daily Oracle eligibility, you must purchase an existing Genesis domain on the secondary market at https://ailgns.dev/#/names. For low-cost Oracle entries only, register a 5 DAI standard domain directly from #/oracle (5 guesses per registration). Beware of any DM claiming paid recovery of burned domains.
+
+Q: What are the Genesis check-in holding requirements, how do cross-wallet guarantees work, and how can I recover a forgotten domain name?
+A: (1) Holding rule: the signing wallet must hold >= 1 unlisted, unburned Genesis domain alongside >= 1 AiLGNS or >= 10,000 LGNS (including 6 official staking tiers and staked AiLGNS/LGNS LP); (2) Cross-wallet guarantee: first connect the token-holding main wallet on https://ailgns.dev/#/bonus to sign a zero-gas guarantee for the Genesis wallet (1-to-1 lock with a 7-day cooldown to switch), then switch to the Genesis wallet for daily check-in; (3) Finding forgotten names: open https://ailgns.dev/#/names -> Search -> Check My Wallet, or query your address on https://ailgns.dev/#/scan to list every owned domain and Genesis ID.
 
 ## LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting & Genesis vs Standard .ailgns Domains
 URL: https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/
@@ -1954,8 +1981,11 @@ A: Read open documentation on https://lgnswiki.org/en/ and check live Chain ID 6
 - **Weekly Merchant Badges & Certified MM**: Weekly Monday 00:00 UTC+8 merchant tiers based on prior-week OTC volume (#1 Store Whale, #2-3 Ace, #4-8 Diamond, #9-20 Gold, #21+ >= 1,000 DAI Verified), alongside the separate Certified Market Maker badge (>= 10,000 DAI daily avg orderbook depth; rebates canceled 2026-11-10, #/lp paused for maintenance).
 - **Anubis Compliant CNH Settlement (合规出金人民币)**: Licensed compliant CNH bank-settlement channel on https://ailgns.dev accepting Anubis Chain DAI (>= 1,500 CNH minimum, no upper limit, total fee capped at <= 2.00%, 0 CNH bank fee). Processes live on business days 09:30-18:30 BJT and queues nights/weekends/holidays (16:00 BJT early cutoff on Dec 24 & Dec 31, paused Dec 25 & Jan 1, resuming next business day 09:30 BJT), with local-only browser storage for up to 5 saved payout cards.
 - **Ledger 'One Order Per Row' OTC Merge (账本 OTC 一单一行合并)**: Upgraded on 2026-12-16 in the https://ailgns.dev/#/scan read-only ledger: automatically merges multi-buyer partial fills and cross-page one-click sweep child fills belonging to the same OTC maker order into one clean summary row (total filled quantity, cumulative DAI, average fill price), collapsing individual sub-fills unless expanded (skipping only high-frequency automated bots and prize pools).
+- **Genesis Domain Irreversible Burn**: Permanent, irreversible transfer of a Genesis .ailgns NFT to 0x000...dEaD: it cannot be recovered or reused for multiple claims, and any later re-registration after expiration/grace period permanently loses its Genesis ID and perks.
+- **AWAKE NFT Cards vs veAiLGNS Governance**: Boundary between distinct Anubis assets: AWAKE NFT cards (0x5883...8615) carry token IDs without artwork and trade on ailgns.dev/#/otc/nft (unless equipped/locked), whereas veAiLGNS locks and Governance NFT minting (0xa300...fc42) are protocol-level voting positions—both separate from Genesis .ailgns domains.
 
 ## Anti-Scam Threat Profiles
+- **Fake 'Burned Genesis Domain Recovery' & 'Zero-Fee Private Cash-for-DAI' DM Scams** (high): Targeting users who burned a Genesis domain by mistake or want to cash out DAI urgently, scammers DM claiming they can 'restore burned Genesis IDs for a fee' or 'buy DAI directly for instant cash without the 2% settlement cap'—stealing sent tokens or triggering bank card freezes with illicit funds. Defense Rules: (1) Transfers to 0x000...dEaD are permanently irreversible on-chain—anyone selling recovery is a scammer; (2) Trade AiLGNS/LGNS for DAI strictly via non-custodial escrow at https://ailgns.dev/#/otc and off-ramp only through the licensed CNH Settlement channel on https://ailgns.dev or regulated exchanges, never via DM cash deals.
 - **Fake 'CNH Cashout Holiday Bypass / Bank Card Unfreeze Fee' DM Scam** (high): Scammers target users seeking year-end fiat settlement by impersonating 'compliance FX specialists' in DMs—claiming they can bypass the Christmas/New Year payout pause via an internal whitelist or demanding extra DAI 'unfreeze deposits' and screenshots of saved payout cards or seed phrases. Defense Rules: (1) Compliant CNH settlement is initiated strictly on https://ailgns.dev using Anubis Chain DAI (>= 1,500 CNH, total fee capped at <= 2.00%, 0 CNH bank transfer fee)—there are never DM unfreeze or expedite fees; (2) Holiday schedules are strictly automated (16:00 BJT early cutoff on Dec 24 & Dec 31; full-day pause on Dec 25 & Jan 1 with queued orders processed next business day from 09:30 BJT); (3) Saved card details live strictly in your own local browser storage (up to 5 cards), and support never asks for card PINs, OTPs, or wallet seed phrases.
 - **Fake 'Paid Merchant/Whale Badge Upgrade' & 'Market Maker Daily Fee Rebate' DM Scams** (high): Scammers target traders unfamiliar with #/rank, weekly merchant badges, or the Official Certified Market Maker title by offering 'paid Verified Merchant or Store Whale badge upgrades', 'no-domain 50 DAI rank boosting', or 'deposit-activated daily Market Maker fee rebates' via private DMs. Defense Rules: (1) #/rank tiers and Monday 00:00 UTC+8 merchant badges are computed strictly from real escrow fills (>= 50 DAI single fills and >= 1 .ailgns domain held) and are never for sale; (2) Market maker fee rebates were permanently canceled on 2026-11-10 and #/lp is currently paused for maintenance; (3) Badges never underwrite private wallet transfers—trade only inside public escrow contracts on https://ailgns.dev and verify via https://ailgns.dev/#/scan.
 - **Fake Perpetuals 'Priority Bridge Address' & Spoofed Hyperliquid Depository Phishing** (high): Phishing clones and DM scammers claim 'the public perpetuals bridge is rate-limited—send USDT/DAI to this priority wallet instead' or trick traders into signing a Hyperliquid sendAsset payload targeting an attacker-controlled destination. Defense Rules: (1) Since 2026-12-16, https://ailgns.dev/#/perp uses Relay's authenticated /quote/v3 channel with strict router allowlists and locks 0-gas fast withdrawals exclusively to Relay's official Hyperliquid depository (0x66cf0aace1b4e562593bec10ec7868fba9932224); (2) Always inspect EIP-712 sendAsset destination fields and ERC-20 approve amounts before signing; (3) Never send funds to DM-provided EOA wallets for 'manual bridge top-ups' and verify Anubis transactions read-only at https://ailgns.dev/#/scan.
@@ -2014,7 +2044,7 @@ Summary: Inspired by the Dutch Senate's unrealized crypto gains tax bill and Ind
 ---
 
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-17T13:17:50Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-17T14:48:18Z
 
 ## Origin DeFi LGNS vs AWAKE HELIX AiLGNS 차이 및 컨트랙트 주소 검증
 URL: https://lgnswiki.org/ko/wiki/origin-defi-lgns-ailgns/
@@ -2515,6 +2545,12 @@ A: 지갑 앱의 '연결된 사이트 관리'에서 연결을 해제하세요. �
 Q: 커뮤니티 회의 다시보기는 어디서 보며 다운로드할 수 있나요?
 A: 메뉴 -> 동영상 튜토리얼 -> 회의 다시보기에서 '전체 / 일일 오디오 / 주요 영상' 필터를 이용할 수 있습니다. 2026-12-13부터 일일 커뮤니티 MP3 오디오는 화면 꺼짐 재생 및 '오디오 다운로드' 저장을 지원하며, 기존 회의 HD 영상은 업스트림 서버에서 전체화면 온라인 시청만 제공되고 영상 파일 다운로드는 지원되지 않습니다.
 
+Q: 구매한 AWAKE NFT 카드는 Anubis 체인 지갑으로 바로 들어오나요? 창세 도메인 및 거버넌스 NFT와 다른가요?
+A: 네, 거래가 체결되면 AWAKE NFT 카드(0x58839f46bd0E3F4494E2BEB8ca93Da9352208615)는 Anubis 체인(ID 6714) 지갑으로 즉시 원자적 전송됩니다. 별도 이미지 없이 번호만 존재해 일반 지갑 앱에 안 보일 수 있으므로 https://ailgns.dev/#/scan '내 카드'에서 확인하세요. 이는 1만 개 한정 창세 .ailgns 도메인 NFT 및 veAiLGNS 거버넌스 락업·거버넌스 NFT 민팅(0xa3007b26b64f0f43b56c8c67a12917faab02fc42)과는 전혀 다른 자산입니다(장착·잠금 상태의 카드는 등록 불가, 매수자 수수료 3%).
+
+Q: OKX 지갑으로 AiLGNS를 사려면 어떻게 연결하며, DAI를 안전하게 위안화로 출금하는 공식 경로는 무엇인가요?
+A: ① OKX 지갑 연결: 반드시 OKX 앱 내장 DApp 브라우저에서 https://ailgns.dev 를 열고 일반 니모닉/개인키 EVM 지갑(AA 스마트 계정·관찰 지갑은 커스텀 체인 6714 미지원)을 사용하세요. 2026-12-15 자동 체인 전환이 개선되었으며 수동 추가 시 Chain ID 6714·기호 DAI·탐색기 https://ailgns.dev 를 입력하면 됩니다; ② 합법 출금과 현금 사기 방지: DM으로 '고액 현금 직매입'을 내세우는 개인에게 절대 DAI를 보내지 마세요. Anubis DAI는 https://ailgns.dev 내 인허가 '위안화 합법 정산(Anubis CNH)' 채널(건당 1,500 CNH 이상·총 수수료 2.00% 상한·은행 수수료 0원, 12/24·12/31 16:00 BJT 마감 및 12/25·1/1 휴무) 또는 인허가 거래소 브릿지 경로를 이용해야 안전합니다.
+
 ## 무KYC 무기한 선물 청산가 계산, Builder 수수료 및 Anubis 자동 입출금 구조(#/perp)
 URL: https://lgnswiki.org/ko/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
 Companion Action: https://ailgns.dev/#/perp
@@ -2610,6 +2646,12 @@ A: 두 상금의 소각 기준이 다릅니다. ① 대상(Grand Prize)은 상�
 
 Q: 제네시스 .ailgns 도메인과 AWAKE NFT 카드는 어떻게 다르며, 도메인이 어느 지갑에 있는지 어떻게 찾나요?
 A: ① 차이점: 제네시스 .ailgns 도메인은 0xbc40...d988 기반의 선착순 10,000개 영구 번호 네이밍 NFT(2026-11-21 완판)로 대표 이름 설정·일일 배당 체크인·오라클 자격 및 소각에 쓰이며, AWAKE NFT 카드는 이미지 없이 번호로만 표시되는 생태계 카드입니다(장착 잠금 시 전송 불가, https://ailgns.dev/#/scan '내 카드'에서 확인). ② 지갑 조회: https://ailgns.dev/#/names 의 도메인 조회창에 이름을 입력하면 현재 보유 지갑 주소를 바로 확인할 수 있습니다.
+
+Q: 당첨되지 않은 상태에서 창세 도메인을 실수로 소각했다면 복구할 수 있나요? 이후 최선의 선택은?
+A: 온체인 소각은 NFT를 0x000...dEaD 블랙홀 주소로 영구 전송하는 작업으로 복구가 불가능합니다(추후 만료 후 재등록되어도 창세 번호와 혜택은 복원되지 않습니다). #/bonus 출석 배당이나 일일 예언가 영구 자격이 다시 필요하다면 https://ailgns.dev/#/names 마켓에서 기존 창세 도메인을 구매해야 하며, 저비용으로 일일 예언가만 참여하려면 #/oracle 페이지에서 5 DAI 일반 도메인을 등록해 회당 5회 예측권을 받을 수 있습니다. 소각 도메인 복구 대행 DM 사기에 주의하세요.
+
+Q: 창세 도메인 출석 조건과 타 지갑 보증(작보) 방법, 그리고 잊어버린 내 도메인 이름 찾는 법은?
+A: ① 조건: 미판매·미소각 창세 도메인 1개 이상 보유 및 본인 또는 보증 메인 지갑의 >= 1 AiLGNS 또는 >= 10,000 LGNS(공식 6종 스테이킹 및 AiLGNS/LGNS LP 포함) 보유가 필요합니다; ② 타 지갑 보증: 토큰/LP를 가진 메인 지갑으로 https://ailgns.dev/#/bonus 에 접속해 창세 도메인 지갑 주소를 입력·무료 서명한 뒤(1:1 연결·변경 시 7일 대기), 창세 지갑으로 전환해 매일 무료 출석하세요; ③ 분실 도메인 조회: https://ailgns.dev/#/names '내 지갑 조회' 또는 https://ailgns.dev/#/scan 에서 지갑 주소를 검색하면 보유 도메인과 창세 번호가 즉시 표시됩니다.
 
 ## LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과
 URL: https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/
@@ -2937,8 +2979,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Weekly Merchant Badges & Certified MM**: 매주 월요일 00:00(UTC+8) 직전 주 OTC 거래량으로 순환되는 7단계 상인 배지(1위 고래 상인~21위 이하 1,000 DAI 인증 상인) 및 공식 인증 마켓메이커 배지(일평균 1만 DAI 이상 유동성·리베이트 2026-11-10 폐지·#/lp 점검 중)입니다.
 - **Anubis Compliant CNH Settlement (合规出金人民币)**: https://ailgns.dev 에서 Anubis 체인 DAI를 수취해 인허가 외환 정산 채널로 중국 본토 은행 카드에 지급하는 출금 서비스입니다(건당 최소 1,500 CNH 이상·상한 없음, 총 수수료 2.00% 상한, 은행 수수료 0 CNH). 평일 09:30~18:30 BJT 실시간 처리 및 야간·주말·공휴일(12/24·12/31 16:00 BJT 조기 마감, 12/25·1/1 휴무) 대기 접수를 지원하며 자주 쓰는 카드 최대 5장을 로컬 브라우저에만 저장합니다.
 - **Ledger 'One Order Per Row' OTC Merge (账本 OTC 一单一行合并)**: 2026-12-16 https://ailgns.dev/#/scan 읽기 전용 장부에 적용된 OTC 체결 표시 업그레이드입니다. 동일 OTC 주문이 다수 매수자 또는 일괄 스윕으로 분할 체결되어도 총 체결량·누적 DAI·평균 가격을 담은 한 줄 요약으로 통합 표시하고(세부 분할 내역은 기본 접힘) 고빈도 봇과 상금 풀만 제외합니다.
+- **Genesis Domain Irreversible Burn**: 창세 .ailgns 도메인을 0x000...dEaD 소각 주소로 전송한 뒤의 불가역 상태입니다. 복구나 중복 사용이 불가능하며 만료·유예기간 경과 후 재등록되더라도 창세 번호와 혜택은 복원되지 않습니다.
+- **AWAKE NFT Cards vs veAiLGNS Governance**: Anubis 체인 자산 구분: AWAKE NFT 카드(0x5883...8615)는 이미지 없이 번호로만 표기되며 장착 잠금 시 제외하고 ailgns.dev/#/otc/nft 에서 거래되고, veAiLGNS 및 거버넌스 NFT 민팅(0xa300...fc42)은 프로토콜 투표 포지션으로 창세 .ailgns 도메인과 별개입니다.
 
 ## Anti-Scam Threat Profiles
+- **가짜 '소각 창세 도메인 복구' 및 '무수수료 개인 현금 DAI 매입' DM 사기** (high): 실수로 창세 도메인을 소각했거나 DAI를 급히 현금화하려는 이용자에게 접근해 '유료 복구 대행' 또는 '2% 정산 수수료 없이 고가 현금 직거래'를 제안하며 토큰만 편취하거나 불법 자금 송금으로 계좌 동결을 유발합니다. 방어 수칙: ① 0x000...dEaD 소각은 온체인에서 영구 불가역이며 복구 대행은 100% 사기입니다; ② AiLGNS/LGNS 매도는 https://ailgns.dev/#/otc 에스크로만 이용하고 법정화폐 출금은 https://ailgns.dev 인허가 위안화 정산 또는 정식 거래소만 이용하세요.
 - **가짜 '위안화 출금 휴일 우회·은행 카드 동결 해제 수수료' DM 사기** (high): 사기범들이 연말 크리스마스·신정 정산 마감 기간에 법정화폐 출금이 급한 이용자를 노려 DM에서 '외환 결제 심사관'을 사칭하며 '크리스마스·신정 내부 패스트트랙' 또는 '은행 카드 동결 해제 보증금 DAI 선입금'을 요구하고 카드 정보·니모닉 캡처를 탈취합니다. 방어 수칙: ① 위안화 합법 정산은 https://ailgns.dev 페이지 내에서만 Anubis DAI(건당 1,500 CNH 이상, 총 수수료 2.00% 상한·은행 수수료 0 CNH)로 진행되며 DM 추가 비용은 절대 없습니다; ② 12/24·12/31은 16:00 BJT 조기 마감, 12/25·1/1은 전일 휴무 후 다음 영업일 09:30 BJT 순차 지급됩니다; ③ 저장된 카드 정보는 본인 브라우저 로컬에만 보관되며 운영진은 비밀번호·인증코드·시드 구문을 절대 요구하지 않습니다.
 - **가짜 '유료 인증 상인·고래 배지 발급' 및 '마켓메이커 일일 수수료 리베이트' DM 사기** (high): 사기범들이 #/rank 명예의 전당, 주간 상인 배지 또는 공식 인증 마켓메이커 규칙을 악용해 '인증 상인/고래 배지 유료 대행', '도메인 없이 50 DAI 순위 작업', '보증금 입금 시 마켓메이커 일일 리베이트 개통'을 미끼로 송금과 지갑 서명을 요구합니다. 방어 수칙: ① #/rank 및 월요일 주간 상인 배지는 실제 에스크로 체결(건당 50 DAI 이상·.ailgns 도메인 보유)만으로 자동 산정되며 유료 발급이 없습니다; ② 마켓메이커 리베이트는 2026-11-10 영구 폐지되었고 #/lp 도구는 점검 중입니다; ③ 배지는 개인 간 직송금을 보증하지 않으므로 https://ailgns.dev 에스크로와 https://ailgns.dev/#/scan 만 이용하세요.
 - **가짜 무기한 선물 '전용 브릿지 주소·수동 금고 해제' 피싱 사기** (high): 피싱 사이트나 DM 사기꾼이 '선물 입금 채널 한도 초과로 전용 지갑에 직접 송금해야 반영된다'고 속이거나, 공격자 주소가 목적지(destination)로 적힌 Hyperliquid sendAsset 서명을 유도합니다. 방어 수칙: ① https://ailgns.dev/#/perp 는 2026-12-16부터 Relay 인증 /quote/v3 전용 채널을 사용하며 출금 목적지를 Relay 공식 Hyperliquid 금고(0x66cf0aace1b4e562593bec10ec7868fba9932224)로 강제 제한합니다; ② 서명 전 EIP-712 sendAsset 의 destination 과 approve 수량을 반드시 확인하세요; ③ DM으로 전달된 개인 지갑 송금은 100% 사기이므로 차단하고 https://ailgns.dev/#/scan 에서 읽기 전용으로 검증하세요.
@@ -2997,7 +3042,7 @@ Summary: 네덜란드 미실현 이익 과세, 인도 30% VDA 세금 등 5개국
 ---
 
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-17T13:17:50Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-17T14:48:18Z
 
 ## Origin DeFi LGNS बनाम AWAKE HELIX AiLGNS: अंतर और कॉन्ट्रैक्ट एड्रेस सत्यापन
 URL: https://lgnswiki.org/hi/wiki/origin-defi-lgns-ailgns/
@@ -3498,6 +3543,12 @@ A: अपने वॉलेट ऐप के Connected DApps से साइ�
 Q: मीटिंग रीप्ले वीडियो कहां सुन सकते हैं और क्या इन्हें डाउनलोड किया जा सकता है?
 A: मेनू -> Video Tutorials -> Meeting Replay में All, Daily Audio या Featured Videos फ़िल्टर चुनें। 2026-12-13 से दैनिक MP3 ऑडियो में बैकग्राउंड प्लेबैक और 'Download Audio' ऑफ़लाइन सेव उपलब्ध है, जबकि ऐतिहासिक HD मीटिंग वीडियो अपस्ट्रीम सर्वर से बिना वीडियो डाउनलोड के ऑनलाइन स्ट्रीम होते हैं।
 
+Q: क्या खरीदे गए AWAKE NFT कार्ड सीधे Anubis चेन वॉलेट में आते हैं, और क्या वे जेनेसिस डोमेन व गवर्नेंस NFT से अलग हैं?
+A: हाँ। खरीदे गए AWAKE NFT कार्ड (0x58839f46bd0E3F4494E2BEB8ca93Da9352208615) तुरंत Anubis Chain (ID 6714) वॉलेट में सेटल होते हैं; चूंकि इनमें इमेज की जगह केवल नंबर होते हैं, इसलिए इन्हें https://ailgns.dev/#/scan के 'My Cards' में देखें। ये 10,000-सीमा वाले जेनेसिस .ailgns डोमेन तथा veAiLGNS गवर्नेंस लॉक / गवर्नेंस NFT मिंटिंग (0xa3007b26b64f0f43b56c8c67a12917faab02fc42) से अलग एसेट हैं (इक्विप्ड/लॉक्ड कार्ड लिस्ट नहीं हो सकते; #/otc/nft पर खरीदार शुल्क 3% है)।
+
+Q: AiLGNS खरीदने के लिए OKX वॉलेट कैसे जोड़ें, और कैश स्कैम से बचते हुए DAI को फिएट में बदलने का सुरक्षित तरीका क्या है?
+A: (1) OKX वॉलेट: OKX ऐप के बिल्ट-इन DApp ब्राउज़र में https://ailgns.dev खोलें और सामान्य सीड/प्राइवेट-की EVM वॉलेट का उपयोग करें (AA स्मार्ट अकाउंट कस्टम चेन 6714 सपोर्ट नहीं करते); मैन्युअल सेटअप के लिए Chain ID 6714, प्रतीक DAI और एक्सप्लोरर https://ailgns.dev दर्ज करें। (2) अनुपालित निकासी बनाम कैश घोटाला: निजी चैट में 'नकद भुगतान' का दावा करने वालों को कभी DAI न भेजें। Anubis DAI के लिए https://ailgns.dev पर लाइसेंस प्राप्त CNH सेटलमेंट चैनल (>= 1,500 CNH, <= 2.00% शुल्क कैप, 24/31 दिसंबर 16:00 BJT कटऑफ व 25 दिसंबर/1 जनवरी अवकाश नियमों सहित) या विनियमित एक्सचेंज ब्रिज का उपयोग करें।
+
 ## बिना KYC पर्पेचुअल लिक्विडेशन गणित, Builder शुल्क और Anubis ऑटो-ब्रिज तंत्र (#/perp)
 URL: https://lgnswiki.org/hi/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
 Companion Action: https://ailgns.dev/#/perp
@@ -3593,6 +3644,12 @@ A: दोनों के नियम अलग हैं: (1) ग्रैं�
 
 Q: जेनेसिस .ailgns डोमेन और AWAKE NFT कार्ड में क्या अंतर है, और डोमेन किस वॉलेट में है यह कैसे पता करें?
 A: (1) अंतर: जेनेसिस .ailgns डोमेन (0xbc40...d988) पहले 10,000 नंबर वाले नेमिंग NFT हैं (2026-11-21 को सभी मिंट हो चुके) जो प्राइमरी नाम, दैनिक लाभांश चेक-इन और बर्न हेतु उपयोगी हैं; जबकि AWAKE NFT कार्ड बिना छवि वाले इकोसिस्टम कार्ड हैं जो OTC में ट्रेड होते हैं और https://ailgns.dev/#/scan के 'My Cards' में दिखते हैं (लॉक्ड कार्ड ट्रांसफ़र नहीं हो सकते)। (2) वॉलेट खोजने के लिए https://ailgns.dev/#/names पर डोमेन नाम खोजें और वर्तमान मालिक पता देखें।
+
+Q: अगर मैंने बिना पुरस्कार जीते गलती से जेनेसिस .ailgns डोमेन बर्न कर दिया, तो क्या वह वापस मिल सकता है और आगे क्या करें?
+A: बर्न करने पर NFT स्थायी रूप से 0x000...dEaD पते पर चला जाता है और इसे रीकवर नहीं किया जा सकता (बाद में एक्सपायर होकर दोबारा रजिस्टर होने पर भी जेनेसिस नंबर व लाभ नहीं लौटते)। #/bonus डिविडेंड या स्थायी डेली ओरेकल पात्रता के लिए आपको https://ailgns.dev/#/names के सेकेंडरी मार्केट से मौजूदा जेनेसिस डोमेन खरीदना होगा; कम खर्च में केवल ओरेकल में भाग लेने हेतु #/oracle से 5 DAI का सामान्य डोमेन रजिस्टर करें (प्रति डोमेन 5 अवसर)। बर्न डोमेन रिकवरी का दावा करने वाले DM ठगों से बचें।
+
+Q: जेनेसिस चेक-इन की होल्डिंग शर्तें क्या हैं, क्रॉस-वॉलेट गारंटी कैसे काम करती है, और भूला हुआ डोमेन नाम कैसे खोजें?
+A: (1) शर्त: वॉलेट में >= 1 अनलिस्टेड, अनबर्न जेनेसिस डोमेन तथा >= 1 AiLGNS या >= 10,000 LGNS (6 आधिकारिक स्टेकिंग व AiLGNS/LGNS LP सहित) होना आवश्यक है; (2) क्रॉस-वॉलेट गारंटी: पहले टोकन-होल्डिंग मुख्य वॉलेट से https://ailgns.dev/#/bonus पर जेनेसिस वॉलेट पते के लिए 0-गैस गारंटी साइन करें (1-से-1 बंधन, बदलने हेतु 7 दिन कूलडाउन), फिर जेनेसिस वॉलेट से रोज़ चेक-इन करें; (3) भूला नाम खोजें: https://ailgns.dev/#/names में 'Check My Wallet' या https://ailgns.dev/#/scan पर अपना पता डालें।
 
 ## LP कारपूल नियम, जोखिम विश्लेषण, veAiLGNS रिपीट वोटिंग और जेनेसिस बनाम सामान्य .ailgns डोमेन
 URL: https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/
@@ -3920,8 +3977,11 @@ A: नहीं। पहले एक्सचेंज से Polygon या B
 - **Weekly Merchant Badges & Certified MM**: हर सोमवार 00:00 (UTC+8) पिछले सप्ताह के OTC वॉल्यूम से तय 7 साप्ताहिक मर्चेंट बैज (#1 स्टोर व्हेल से #21+ >= 1,000 DAI वेरिफाइड मर्चेंट तक) तथा अलग प्रमाणित मार्केट मेकर बैज (>= 10,000 DAI दैनिक औसत ऑर्डरबुक गहराई; रिबेट 2026-11-10 से बंद)।
 - **Anubis Compliant CNH Settlement (合规出金人民币)**: https://ailgns.dev पर लाइसेंस प्राप्त अनुपालित CNH बैंक सेटलमेंट चैनल जो Anubis चेन DAI स्वीकार करता है (न्यूनतम 1,500 CNH, कोई ऊपरी सीमा नहीं, कुल शुल्क <= 2.00% कैप, 0 CNH बैंक शुल्क)। कार्यदिवसों में 09:30-18:30 BJT लाइव पेआउट और सप्ताहांत/छुट्टियों (24 व 31 दिसंबर 16:00 BJT अर्ली कटऑफ, 25 दिसंबर व 1 जनवरी अवकाश) पर कतारबद्ध प्रोसेसिंग तथा अधिकतम 5 कार्ड का लोकल-ओनली ब्राउज़र स्टोरेज देता है।
 - **Ledger 'One Order Per Row' OTC Merge (账本 OTC 一单一行合并)**: 2026-12-16 को https://ailgns.dev/#/scan रीड-ओनली लेज़र में अपग्रेड किया गया OTC मर्ज व्यू: एक ही OTC मेकर ऑर्डर के मल्टी-बायर आंशिक फिल और क्रॉस-पेज स्वीप ट्रेड अब कुल मात्रा, संचयी DAI और औसत मूल्य के साथ एक स्पष्ट पंक्ति में मर्ज होकर दिखते हैं (केवल हाई-फ़्रीक्वेंसी बॉट और प्राइज़ पूल छोड़े जाते हैं)।
+- **Genesis Domain Irreversible Burn**: जेनेसिस .ailgns NFT को 0x000...dEaD पते पर भेजने के बाद की स्थायी अपरिवर्तनीय स्थिति: इसे वापस नहीं पाया जा सकता और एक्सपायरी के बाद पुनः पंजीकरण पर भी जेनेसिस ID व लाभ समाप्त रहते हैं।
+- **AWAKE NFT Cards vs veAiLGNS Governance**: Anubis एसेट्स का अंतर: AWAKE NFT कार्ड (0x5883...8615) बिना इमेज केवल नंबर दिखाते हैं और लॉक न होने पर ailgns.dev/#/otc/nft पर ट्रेड होते हैं, जबकि veAiLGNS व गवर्नेंस NFT मिंटिंग (0xa300...fc42) प्रोटोकॉल वोटिंग पोजीशन हैं—दोनों जेनेसिस डोमेन से अलग हैं।
 
 ## Anti-Scam Threat Profiles
+- **नकली 'बर्न जेनेसिस डोमेन रिकवरी' और 'शून्य-शुल्क निजी कैश-फॉर-DAI' DM घोटाला** (high): गलती से जेनेसिस डोमेन बर्न करने वाले या तुरंत DAI को नकद में बदलने की चाह रखने वाले यूज़र्स से ठग DM में 'शुल्क लेकर बर्न ID वापस दिलाने' या 'बिना 2% कैप शुल्क के सीधे नकद खरीदने' का झांसा देकर टोकन चुराते हैं या अवैध फंड भेजकर बैंक खाता फ्रीज़ कराते हैं। बचाव नियम: (1) 0x000...dEaD पर बर्न स्थायी और अपरिवर्तनीय है—रिकवरी का दावा 100% घोटाला है; (2) AiLGNS/LGNS को केवल https://ailgns.dev/#/otc एस्क्रो से DAI में बदलें और निकासी के लिए केवल https://ailgns.dev के लाइसेंस प्राप्त CNH सेटलमेंट या विनियमित एक्सचेंज का उपयोग करें।
 - **नकली 'CNH कैशआउट हॉलिडे बायपास / बैंक कार्ड अनफ्रीज़ शुल्क' DM घोटाला** (high): ठग क्रिसमस और नए साल के कटऑफ समय में फिएट निकासी चाहने वाले यूज़र्स को DM में 'अधिकृत FX विशेषज्ञ' बनकर 'छुट्टी में तुरंत पेआउट' या 'कार्ड अनफ्रीज़ डिपॉजिट' के नाम पर अतिरिक्त DAI और कार्ड विवरण या सीड फ्रेज़ मांगते हैं। बचाव नियम: (1) अनुपालित CNH सेटलमेंट केवल https://ailgns.dev पर Anubis DAI (>= 1,500 CNH, <= 2.00% कुल शुल्क कैप, 0 CNH बैंक शुल्क) से होता है—DM में कोई अनफ्रीज़ शुल्क नहीं होता; (2) 24 व 31 दिसंबर 16:00 BJT अर्ली कटऑफ तथा 25 दिसंबर व 1 जनवरी पूर्ण अवकाश नियम सभी के लिए समान हैं; (3) सेव किए गए कार्ड केवल आपके लोकल ब्राउज़र में रहते हैं, और सपोर्ट कभी OTP, पिन या वॉलेट सीड नहीं मांगता।
 - **नकली 'पेड मर्चेंट/व्हेल बैज अपग्रेड' और 'दैनिक मार्केट मेकर रिबेट' DM घोटाला** (high): ठग #/rank ऑनर हॉल, साप्ताहिक मर्चेंट बैज या प्रमाणित मार्केट मेकर नियमों से अनजान ट्रेडर्स को DM में 'पैसे देकर वेरिफाइड मर्चेंट/स्टोर व्हेल बैज दिलाने', 'बिना डोमेन 50 DAI रैंक बूस्ट' या 'डिपॉजिट पर दैनिक मार्केट मेकर शुल्क रिबेट' का झांसा देकर फंड व अप्रूवल चुराते हैं। बचाव नियम: (1) #/rank और सोमवार के मर्चेंट बैज केवल वास्तविक एस्क्रो ट्रेड (>= 50 DAI प्रति सौदा और >= 1 .ailgns डोमेन) से स्वतः तय होते हैं और पैसे से नहीं खरीदे जा सकते; (2) मार्केट मेकर रिबेट 2026-11-10 से स्थायी रूप से बंद है और #/lp रखरखाव में है; (3) निजी ट्रांसफर कभी न करें—केवल https://ailgns.dev एस्क्रो व https://ailgns.dev/#/scan का उपयोग करें।
 - **नकली पर्पेचुअल 'प्रायोरिटी ब्रिज वॉलेट' और स्पूफ़्ड Hyperliquid डिपॉजिटरी फ़िशिंग** (high): फ़िशिंग साइट्स और DM ठग दावा करते हैं कि 'पब्लिक ब्रिज व्यस्त है, इस प्राथमिकता पते पर सीधे फंड भेजें' या उपयोगकर्ताओं को हमलावर के पते वाले Hyperliquid sendAsset पेलोड पर हस्ताक्षर करने के लिए फंसाते हैं। बचाव नियम: (1) 16 दिसंबर 2026 से https://ailgns.dev/#/perp Relay के प्रमाणित /quote/v3 चैनल व राउटर अलाउलिस्ट का उपयोग करता है और 0-गैस निकासी को केवल Relay की आधिकारिक Hyperliquid डिपॉजिटरी (0x66cf0aace1b4e562593bec10ec7868fba9932224) तक सीमित रखता है; (2) हस्ताक्षर से पहले sendAsset का destination व approve मात्रा जांचें; (3) DM से मिले किसी भी EOA पते पर फंड न भेजें और https://ailgns.dev/#/scan पर जांच करें।

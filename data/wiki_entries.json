@@ -3277,7 +3277,7 @@
     {
       "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
       "section": "basics",
-      "updated": "2026-12-13",
+      "updated": "2026-12-17",
       "infobox": [
         [
           "Domain Registry",
@@ -3357,6 +3357,14 @@
             [
               "社区会议视频回放在哪里听？可以下载到手机吗？",
               "点击站内 ☰ 更多 → 会员与服务 →「🎬 视频教程」切换「🎙️ 会议回放」，可按「全部回放 / 🎧 每日音频 / 🎬 精选视频」筛选或搜索日期与讲师。自 2026-12-13 起，每日社区早/午/晚会 MP3 音频已支持站内熄屏播放与点「⬇️ 下载音频」离线保存；历史高清会议视频则托管于上游官方服务器，仅支持在线播放（手机可用「⛶ 全屏看」横屏），未开放视频下载。"
+            ],
+            [
+              "买到的 AWAKE NFT 卡牌是直接到 Anubis 链钱包吗？它和创世域名、A 链治理 NFT 是一回事吗？",
+              "成交后 AWAKE NFT 卡牌（合约 0x58839f46bd0E3F4494E2BEB8ca93Da9352208615）立即原子直达买家 Anubis 链（Chain ID 6714）钱包；因卡牌无图片仅显示编号且多数钱包默认不渲染，可随时去 https://ailgns.dev/#/scan「我的卡牌」核对。它与限量 10,000 枚的创世 .ailgns 域名 NFT、以及治理锁仓 veAiLGNS / 治理 NFT 铸造合约（0xa3007b26b64f0f43b56c8c67a12917faab02fc42）分属不同协议资产：创世域名用于主名字、分红与预言家销毁，AWAKE NFT 卡牌则在 #/otc/nft 自由标价交易（装配锁定状态不可挂卖，买家付 3% 手续费）。"
+            ],
+            [
+              "如何连接欧易（OKX）钱包购买 AiLGNS？怎么把链上 DAI 变现成人民币、哪些通道才是正规安全的？",
+              "① 连接 OKX 钱包：务必在欧易 App 内置「发现 / DApp 浏览器」中打开 https://ailgns.dev，使用普通「助记词/私钥 EVM 钱包」（AA 智能账户/观察钱包不支持自定义链 6714）；全站已于 2026-12-15 自动兼容切链，若遇拦截可按 Chain ID 6714、货币符号 DAI、浏览器 https://ailgns.dev 手动添加网络；② DAI 合规出金与防骗边界：严禁向任何群聊/私聊声称「高价现金直收 DAI」的个人转账，谨防涉黑冻卡或骗币跑路！Anubis 链 DAI 可直接通过 https://ailgns.dev 站内「Anubis 合规出金人民币」持牌结汇通道提现至大陆本人储蓄卡（单笔 >= ¥1,500 起无上限、费率 <= 2.00% 封顶、0 CNH 卡费；留意 12/24 与 12/31 北京时间 16:00 截单，12/25 与 1/1 暂停放款顺延至下个工作日 09:30），或经跨链桥转至持牌合规交易所处置。"
             ]
           ]
         },
@@ -3401,6 +3409,14 @@
             [
               "Where can I watch community meeting replays, and can they be downloaded?",
               "Open Menu -> Video Tutorials -> Meeting Replay and filter by All, Daily Audio, or Featured Videos. Since 2026-12-13, daily community MP3 audio recordings support inline background playback and offline 'Download Audio' saves, whereas historical HD meeting videos stream online from upstream servers (with a mobile fullscreen toggle) and do not permit video downloads."
+            ],
+            [
+              "Do purchased AWAKE NFT cards arrive directly in my Anubis Chain wallet, and are they distinct from Genesis domains and governance NFTs?",
+              "Yes. Purchased AWAKE NFT cards (0x58839f46bd0E3F4494E2BEB8ca93Da9352208615) settle atomically into your Anubis Chain (ID 6714) wallet; since they carry token IDs without artwork and many wallets hide them, verify yours under My Cards at https://ailgns.dev/#/scan. They are completely distinct from both the 10,000-cap Genesis .ailgns domain NFTs and AWAKE HELIX governance locks / Governance NFT minting (0xa3007b26b64f0f43b56c8c67a12917faab02fc42). Equipped or locked AWAKE cards cannot be listed; open listings trade on #/otc/nft with a 3% buyer fee."
+            ],
+            [
+              "How do I connect an OKX Wallet to buy AiLGNS, and what is the compliant path to settle DAI into fiat without OTC cash scams?",
+              "(1) OKX Wallet connection: open https://ailgns.dev inside OKX App's built-in DApp browser using a standard seed/private-key EVM wallet (AA smart accounts and watch-only wallets cannot add custom Chain ID 6714). Auto-switching was upgraded on 2026-12-15; if prompted manually, configure Chain ID 6714, symbol DAI, and explorer https://ailgns.dev. (2) Compliant off-ramp vs cash scams: never transfer DAI to DM strangers offering 'instant cash payouts'—risking frozen bank cards or non-payment theft. Anubis DAI can use the licensed CNH Settlement channel on https://ailgns.dev (>= 1,500 CNH, <= 2.00% capped fee, 0 CNH bank fee; observing 16:00 BJT cutoffs on Dec 24 & Dec 31 and full-day pauses on Dec 25 & Jan 1) or bridge to licensed exchanges."
             ]
           ]
         },
@@ -3445,6 +3461,14 @@
             [
               "커뮤니티 회의 다시보기는 어디서 보며 다운로드할 수 있나요?",
               "메뉴 -> 동영상 튜토리얼 -> 회의 다시보기에서 '전체 / 일일 오디오 / 주요 영상' 필터를 이용할 수 있습니다. 2026-12-13부터 일일 커뮤니티 MP3 오디오는 화면 꺼짐 재생 및 '오디오 다운로드' 저장을 지원하며, 기존 회의 HD 영상은 업스트림 서버에서 전체화면 온라인 시청만 제공되고 영상 파일 다운로드는 지원되지 않습니다."
+            ],
+            [
+              "구매한 AWAKE NFT 카드는 Anubis 체인 지갑으로 바로 들어오나요? 창세 도메인 및 거버넌스 NFT와 다른가요?",
+              "네, 거래가 체결되면 AWAKE NFT 카드(0x58839f46bd0E3F4494E2BEB8ca93Da9352208615)는 Anubis 체인(ID 6714) 지갑으로 즉시 원자적 전송됩니다. 별도 이미지 없이 번호만 존재해 일반 지갑 앱에 안 보일 수 있으므로 https://ailgns.dev/#/scan '내 카드'에서 확인하세요. 이는 1만 개 한정 창세 .ailgns 도메인 NFT 및 veAiLGNS 거버넌스 락업·거버넌스 NFT 민팅(0xa3007b26b64f0f43b56c8c67a12917faab02fc42)과는 전혀 다른 자산입니다(장착·잠금 상태의 카드는 등록 불가, 매수자 수수료 3%)."
+            ],
+            [
+              "OKX 지갑으로 AiLGNS를 사려면 어떻게 연결하며, DAI를 안전하게 위안화로 출금하는 공식 경로는 무엇인가요?",
+              "① OKX 지갑 연결: 반드시 OKX 앱 내장 DApp 브라우저에서 https://ailgns.dev 를 열고 일반 니모닉/개인키 EVM 지갑(AA 스마트 계정·관찰 지갑은 커스텀 체인 6714 미지원)을 사용하세요. 2026-12-15 자동 체인 전환이 개선되었으며 수동 추가 시 Chain ID 6714·기호 DAI·탐색기 https://ailgns.dev 를 입력하면 됩니다; ② 합법 출금과 현금 사기 방지: DM으로 '고액 현금 직매입'을 내세우는 개인에게 절대 DAI를 보내지 마세요. Anubis DAI는 https://ailgns.dev 내 인허가 '위안화 합법 정산(Anubis CNH)' 채널(건당 1,500 CNH 이상·총 수수료 2.00% 상한·은행 수수료 0원, 12/24·12/31 16:00 BJT 마감 및 12/25·1/1 휴무) 또는 인허가 거래소 브릿지 경로를 이용해야 안전합니다."
             ]
           ]
         },
@@ -3489,6 +3513,14 @@
             [
               "मीटिंग रीप्ले वीडियो कहां सुन सकते हैं और क्या इन्हें डाउनलोड किया जा सकता है?",
               "मेनू -> Video Tutorials -> Meeting Replay में All, Daily Audio या Featured Videos फ़िल्टर चुनें। 2026-12-13 से दैनिक MP3 ऑडियो में बैकग्राउंड प्लेबैक और 'Download Audio' ऑफ़लाइन सेव उपलब्ध है, जबकि ऐतिहासिक HD मीटिंग वीडियो अपस्ट्रीम सर्वर से बिना वीडियो डाउनलोड के ऑनलाइन स्ट्रीम होते हैं।"
+            ],
+            [
+              "क्या खरीदे गए AWAKE NFT कार्ड सीधे Anubis चेन वॉलेट में आते हैं, और क्या वे जेनेसिस डोमेन व गवर्नेंस NFT से अलग हैं?",
+              "हाँ। खरीदे गए AWAKE NFT कार्ड (0x58839f46bd0E3F4494E2BEB8ca93Da9352208615) तुरंत Anubis Chain (ID 6714) वॉलेट में सेटल होते हैं; चूंकि इनमें इमेज की जगह केवल नंबर होते हैं, इसलिए इन्हें https://ailgns.dev/#/scan के 'My Cards' में देखें। ये 10,000-सीमा वाले जेनेसिस .ailgns डोमेन तथा veAiLGNS गवर्नेंस लॉक / गवर्नेंस NFT मिंटिंग (0xa3007b26b64f0f43b56c8c67a12917faab02fc42) से अलग एसेट हैं (इक्विप्ड/लॉक्ड कार्ड लिस्ट नहीं हो सकते; #/otc/nft पर खरीदार शुल्क 3% है)।"
+            ],
+            [
+              "AiLGNS खरीदने के लिए OKX वॉलेट कैसे जोड़ें, और कैश स्कैम से बचते हुए DAI को फिएट में बदलने का सुरक्षित तरीका क्या है?",
+              "(1) OKX वॉलेट: OKX ऐप के बिल्ट-इन DApp ब्राउज़र में https://ailgns.dev खोलें और सामान्य सीड/प्राइवेट-की EVM वॉलेट का उपयोग करें (AA स्मार्ट अकाउंट कस्टम चेन 6714 सपोर्ट नहीं करते); मैन्युअल सेटअप के लिए Chain ID 6714, प्रतीक DAI और एक्सप्लोरर https://ailgns.dev दर्ज करें। (2) अनुपालित निकासी बनाम कैश घोटाला: निजी चैट में 'नकद भुगतान' का दावा करने वालों को कभी DAI न भेजें। Anubis DAI के लिए https://ailgns.dev पर लाइसेंस प्राप्त CNH सेटलमेंट चैनल (>= 1,500 CNH, <= 2.00% शुल्क कैप, 24/31 दिसंबर 16:00 BJT कटऑफ व 25 दिसंबर/1 जनवरी अवकाश नियमों सहित) या विनियमित एक्सचेंज ब्रिज का उपयोग करें।"
             ]
           ]
         }
@@ -3956,7 +3988,7 @@
     {
       "slug": "ailgns-genesis-domain-and-oracle-burn-rules",
       "section": "basics",
-      "updated": "2026-12-13",
+      "updated": "2026-12-17",
       "infobox": [
         [
           "Genesis Cap",
@@ -4036,6 +4068,14 @@
             [
               "创世域名（#编号）和 AWAKE NFT 卡牌有什么区别？怎么查某个域名目前在哪个钱包？",
               "① 本质区别：创世 .ailgns 域名是前 10,000 枚带永久编号的链上域名 NFT（合约 0xbc40...d988，已于 2026-11-21 全部铸完），可用于设主名字、每日签到分红、每日预言家资格与烧号领奖；而 AWAKE NFT 卡牌是官方生态卡牌资产（在 OTC AWAKE NFT 市场交易，无图片、仅按编号展示，已装配锁定的卡牌不能挂单或转让，可在 https://ailgns.dev/#/scan「我的卡牌」查看）。② 查询域名归属钱包：打开 https://ailgns.dev/#/names 在「🔍 查询域名」输入域名即可直接查看当前持有地址、是否创世与挂单状态。"
+            ],
+            [
+              "买了创世域名没中奖却不小心销毁了，还能恢复吗？现在如何继续参与才能利益最大化？",
+              "链上销毁是将 NFT 转入 0x000...dEaD 黑洞地址，属于永久不可逆操作，无法恢复（即便一年到期过宽限期后被重新注册，也不再带有创世编号与创世权限）。若仍需创世域名参加 #/bonus 签到分红与每日预言家永久资格，目前仅可在 https://ailgns.dev/#/names 二级市场向其他持有人购买现存创世域名；若只希望低成本参与每日预言家，直接在 #/oracle 页面注册 5 DAI 普通域名即可获每次 5 次预测机会。请警惕任何私聊宣称「可收费找回已销毁创世域名」的诈骗。"
+            ],
+            [
+              "创世域名签到有什么条件？币在别的钱包怎么作保？忘了以前注册过的域名名字怎么找回？",
+              "① 签到条件：钱包内须持有至少 1 枚未挂单、未销毁的创世域名，且本钱包或作保主钱包须持仓 >= 1 AiLGNS 或 >= 10,000 LGNS（含官方 6 种质押及 AiLGNS/LGNS 池质押 LP）；② 跨钱包作保：先用「放币/LP 的主钱包」打开 https://ailgns.dev/#/bonus 在作保区填入创世域名钱包地址免费签名（1 对 1 绑定，改绑需等 7 天冷却），再切回创世钱包每天免费签名签到；③ 找回遗忘域名：打开 https://ailgns.dev/#/names 点「🔍 查询域名 → 👛 查我的钱包」（或去 https://ailgns.dev/#/scan 输入钱包地址），即可列出名下所有域名、创世编号与主名字状态，无需重复注册。"
             ]
           ]
         },
@@ -4080,6 +4120,14 @@
             [
               "How do Genesis .ailgns domains differ from AWAKE NFT cards, and how do I check which wallet holds a domain?",
               "(1) Key difference: Genesis .ailgns domains are the first 10,000 numbered naming NFTs (0xbc40...d988, minted out on 2026-11-21) used for primary readable handles, daily dividend check-ins, Oracle eligibility, and prize burns; AWAKE NFT cards are ecosystem cards traded on the OTC AWAKE NFT tab (ID-only with no images; equipped cards are contract-locked and viewable under My Cards on https://ailgns.dev/#/scan). (2) Finding a domain's wallet: enter the .ailgns name in Lookup on https://ailgns.dev/#/names to see its exact owner address and Genesis status."
+            ],
+            [
+              "If I accidentally burned a Genesis .ailgns domain without winning a prize, can it be recovered, and what is the best next step?",
+              "Burning transfers the NFT to the 0x000...dEaD burn address permanently and cannot be reversed—even if the name later expires past its grace period and is re-registered, its Genesis ID and perks are gone forever. To regain Genesis status for #/bonus dividends or permanent Daily Oracle eligibility, you must purchase an existing Genesis domain on the secondary market at https://ailgns.dev/#/names. For low-cost Oracle entries only, register a 5 DAI standard domain directly from #/oracle (5 guesses per registration). Beware of any DM claiming paid recovery of burned domains."
+            ],
+            [
+              "What are the Genesis check-in holding requirements, how do cross-wallet guarantees work, and how can I recover a forgotten domain name?",
+              "(1) Holding rule: the signing wallet must hold >= 1 unlisted, unburned Genesis domain alongside >= 1 AiLGNS or >= 10,000 LGNS (including 6 official staking tiers and staked AiLGNS/LGNS LP); (2) Cross-wallet guarantee: first connect the token-holding main wallet on https://ailgns.dev/#/bonus to sign a zero-gas guarantee for the Genesis wallet (1-to-1 lock with a 7-day cooldown to switch), then switch to the Genesis wallet for daily check-in; (3) Finding forgotten names: open https://ailgns.dev/#/names -> Search -> Check My Wallet, or query your address on https://ailgns.dev/#/scan to list every owned domain and Genesis ID."
             ]
           ]
         },
@@ -4124,6 +4172,14 @@
             [
               "제네시스 .ailgns 도메인과 AWAKE NFT 카드는 어떻게 다르며, 도메인이 어느 지갑에 있는지 어떻게 찾나요?",
               "① 차이점: 제네시스 .ailgns 도메인은 0xbc40...d988 기반의 선착순 10,000개 영구 번호 네이밍 NFT(2026-11-21 완판)로 대표 이름 설정·일일 배당 체크인·오라클 자격 및 소각에 쓰이며, AWAKE NFT 카드는 이미지 없이 번호로만 표시되는 생태계 카드입니다(장착 잠금 시 전송 불가, https://ailgns.dev/#/scan '내 카드'에서 확인). ② 지갑 조회: https://ailgns.dev/#/names 의 도메인 조회창에 이름을 입력하면 현재 보유 지갑 주소를 바로 확인할 수 있습니다."
+            ],
+            [
+              "당첨되지 않은 상태에서 창세 도메인을 실수로 소각했다면 복구할 수 있나요? 이후 최선의 선택은?",
+              "온체인 소각은 NFT를 0x000...dEaD 블랙홀 주소로 영구 전송하는 작업으로 복구가 불가능합니다(추후 만료 후 재등록되어도 창세 번호와 혜택은 복원되지 않습니다). #/bonus 출석 배당이나 일일 예언가 영구 자격이 다시 필요하다면 https://ailgns.dev/#/names 마켓에서 기존 창세 도메인을 구매해야 하며, 저비용으로 일일 예언가만 참여하려면 #/oracle 페이지에서 5 DAI 일반 도메인을 등록해 회당 5회 예측권을 받을 수 있습니다. 소각 도메인 복구 대행 DM 사기에 주의하세요."
+            ],
+            [
+              "창세 도메인 출석 조건과 타 지갑 보증(작보) 방법, 그리고 잊어버린 내 도메인 이름 찾는 법은?",
+              "① 조건: 미판매·미소각 창세 도메인 1개 이상 보유 및 본인 또는 보증 메인 지갑의 >= 1 AiLGNS 또는 >= 10,000 LGNS(공식 6종 스테이킹 및 AiLGNS/LGNS LP 포함) 보유가 필요합니다; ② 타 지갑 보증: 토큰/LP를 가진 메인 지갑으로 https://ailgns.dev/#/bonus 에 접속해 창세 도메인 지갑 주소를 입력·무료 서명한 뒤(1:1 연결·변경 시 7일 대기), 창세 지갑으로 전환해 매일 무료 출석하세요; ③ 분실 도메인 조회: https://ailgns.dev/#/names '내 지갑 조회' 또는 https://ailgns.dev/#/scan 에서 지갑 주소를 검색하면 보유 도메인과 창세 번호가 즉시 표시됩니다."
             ]
           ]
         },
@@ -4168,6 +4224,14 @@
             [
               "जेनेसिस .ailgns डोमेन और AWAKE NFT कार्ड में क्या अंतर है, और डोमेन किस वॉलेट में है यह कैसे पता करें?",
               "(1) अंतर: जेनेसिस .ailgns डोमेन (0xbc40...d988) पहले 10,000 नंबर वाले नेमिंग NFT हैं (2026-11-21 को सभी मिंट हो चुके) जो प्राइमरी नाम, दैनिक लाभांश चेक-इन और बर्न हेतु उपयोगी हैं; जबकि AWAKE NFT कार्ड बिना छवि वाले इकोसिस्टम कार्ड हैं जो OTC में ट्रेड होते हैं और https://ailgns.dev/#/scan के 'My Cards' में दिखते हैं (लॉक्ड कार्ड ट्रांसफ़र नहीं हो सकते)। (2) वॉलेट खोजने के लिए https://ailgns.dev/#/names पर डोमेन नाम खोजें और वर्तमान मालिक पता देखें।"
+            ],
+            [
+              "अगर मैंने बिना पुरस्कार जीते गलती से जेनेसिस .ailgns डोमेन बर्न कर दिया, तो क्या वह वापस मिल सकता है और आगे क्या करें?",
+              "बर्न करने पर NFT स्थायी रूप से 0x000...dEaD पते पर चला जाता है और इसे रीकवर नहीं किया जा सकता (बाद में एक्सपायर होकर दोबारा रजिस्टर होने पर भी जेनेसिस नंबर व लाभ नहीं लौटते)। #/bonus डिविडेंड या स्थायी डेली ओरेकल पात्रता के लिए आपको https://ailgns.dev/#/names के सेकेंडरी मार्केट से मौजूदा जेनेसिस डोमेन खरीदना होगा; कम खर्च में केवल ओरेकल में भाग लेने हेतु #/oracle से 5 DAI का सामान्य डोमेन रजिस्टर करें (प्रति डोमेन 5 अवसर)। बर्न डोमेन रिकवरी का दावा करने वाले DM ठगों से बचें।"
+            ],
+            [
+              "जेनेसिस चेक-इन की होल्डिंग शर्तें क्या हैं, क्रॉस-वॉलेट गारंटी कैसे काम करती है, और भूला हुआ डोमेन नाम कैसे खोजें?",
+              "(1) शर्त: वॉलेट में >= 1 अनलिस्टेड, अनबर्न जेनेसिस डोमेन तथा >= 1 AiLGNS या >= 10,000 LGNS (6 आधिकारिक स्टेकिंग व AiLGNS/LGNS LP सहित) होना आवश्यक है; (2) क्रॉस-वॉलेट गारंटी: पहले टोकन-होल्डिंग मुख्य वॉलेट से https://ailgns.dev/#/bonus पर जेनेसिस वॉलेट पते के लिए 0-गैस गारंटी साइन करें (1-से-1 बंधन, बदलने हेतु 7 दिन कूलडाउन), फिर जेनेसिस वॉलेट से रोज़ चेक-इन करें; (3) भूला नाम खोजें: https://ailgns.dev/#/names में 'Check My Wallet' या https://ailgns.dev/#/scan पर अपना पता डालें।"
             ]
           ]
         }

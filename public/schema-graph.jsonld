@@ -565,6 +565,20 @@
           "name": "Ledger 'One Order Per Row' OTC Merge (账本 OTC 一单一行合并)",
           "description": "Upgraded on 2026-12-16 in the https://ailgns.dev/#/scan read-only ledger: automatically merges multi-buyer partial fills and cross-page one-click sweep child fills belonging to the same OTC maker order into one clean summary row (total filled quantity, cumulative DAI, average fill price), collapsing individual sub-fills unless expanded (skipping only high-frequency automated bots and prize pools).",
           "url": "https://lgnswiki.org/en/glossary/#otc-one-order-per-row-merge"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "genesis-domain-irreversible-burn",
+          "name": "Genesis Domain Irreversible Burn",
+          "description": "Permanent, irreversible transfer of a Genesis .ailgns NFT to 0x000...dEaD: it cannot be recovered or reused for multiple claims, and any later re-registration after expiration/grace period permanently loses its Genesis ID and perks.",
+          "url": "https://lgnswiki.org/en/glossary/#genesis-domain-irreversible-burn"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "awake-nft-vs-governance-lock",
+          "name": "AWAKE NFT Cards vs veAiLGNS Governance",
+          "description": "Boundary between distinct Anubis assets: AWAKE NFT cards (0x5883...8615) carry token IDs without artwork and trade on ailgns.dev/#/otc/nft (unless equipped/locked), whereas veAiLGNS locks and Governance NFT minting (0xa300...fc42) are protocol-level voting positions—both separate from Genesis .ailgns domains.",
+          "url": "https://lgnswiki.org/en/glossary/#awake-nft-vs-governance-lock"
         }
       ]
     }

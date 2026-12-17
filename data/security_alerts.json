@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-genesis-burn-recovery-and-p2p-cash-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「恢复已销毁创世域名编号」与「私下高价现金直收 DAI / AiLGNS」双料骗局",
+        "针对误销毁创世域名或急需把链上 DAI 变现为法币的客户，骗子常冒充官方技术人员或大户私聊，谎称“可付费从黑洞恢复已销毁创世编号”或“免站内 2% 费用高价微信/支付宝现金直收 DAI”，诱骗客户转账后失联或转入涉诈黑资导致银行卡冻结。",
+        "防骗核验：① 创世域名转入 0x000...dEaD 黑洞链上永久不可逆，任何收费恢复承诺均为诈骗；② 卖出 AiLGNS / LGNS 变现一律走 https://ailgns.dev/#/otc 非托管托管合约换成 DAI，大额合法出金仅走站内持牌「Anubis 合规出金人民币」通道或正规持牌交易所，绝不与私聊陌生人做场外现金直转。"
+      ],
+      "en": [
+        "Fake 'Burned Genesis Domain Recovery' & 'Zero-Fee Private Cash-for-DAI' DM Scams",
+        "Targeting users who burned a Genesis domain by mistake or want to cash out DAI urgently, scammers DM claiming they can 'restore burned Genesis IDs for a fee' or 'buy DAI directly for instant cash without the 2% settlement cap'—stealing sent tokens or triggering bank card freezes with illicit funds.",
+        "Defense Rules: (1) Transfers to 0x000...dEaD are permanently irreversible on-chain—anyone selling recovery is a scammer; (2) Trade AiLGNS/LGNS for DAI strictly via non-custodial escrow at https://ailgns.dev/#/otc and off-ramp only through the licensed CNH Settlement channel on https://ailgns.dev or regulated exchanges, never via DM cash deals."
+      ],
+      "ko": [
+        "가짜 '소각 창세 도메인 복구' 및 '무수수료 개인 현금 DAI 매입' DM 사기",
+        "실수로 창세 도메인을 소각했거나 DAI를 급히 현금화하려는 이용자에게 접근해 '유료 복구 대행' 또는 '2% 정산 수수료 없이 고가 현금 직거래'를 제안하며 토큰만 편취하거나 불법 자금 송금으로 계좌 동결을 유발합니다.",
+        "방어 수칙: ① 0x000...dEaD 소각은 온체인에서 영구 불가역이며 복구 대행은 100% 사기입니다; ② AiLGNS/LGNS 매도는 https://ailgns.dev/#/otc 에스크로만 이용하고 법정화폐 출금은 https://ailgns.dev 인허가 위안화 정산 또는 정식 거래소만 이용하세요."
+      ],
+      "hi": [
+        "नकली 'बर्न जेनेसिस डोमेन रिकवरी' और 'शून्य-शुल्क निजी कैश-फॉर-DAI' DM घोटाला",
+        "गलती से जेनेसिस डोमेन बर्न करने वाले या तुरंत DAI को नकद में बदलने की चाह रखने वाले यूज़र्स से ठग DM में 'शुल्क लेकर बर्न ID वापस दिलाने' या 'बिना 2% कैप शुल्क के सीधे नकद खरीदने' का झांसा देकर टोकन चुराते हैं या अवैध फंड भेजकर बैंक खाता फ्रीज़ कराते हैं।",
+        "बचाव नियम: (1) 0x000...dEaD पर बर्न स्थायी और अपरिवर्तनीय है—रिकवरी का दावा 100% घोटाला है; (2) AiLGNS/LGNS को केवल https://ailgns.dev/#/otc एस्क्रो से DAI में बदलें और निकासी के लिए केवल https://ailgns.dev के लाइसेंस प्राप्त CNH सेटलमेंट या विनियमित एक्सचेंज का उपयोग करें।"
+      ]
+    },
+    {
       "id": "fake-cnh-cashout-unfreeze-and-holiday-bypass-scam",
       "severity": "high",
       "zh": [

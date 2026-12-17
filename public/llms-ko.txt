@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-17T13:17:50Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-17T14:48:18Z
 
 ## Origin DeFi LGNS vs AWAKE HELIX AiLGNS 차이 및 컨트랙트 주소 검증
 URL: https://lgnswiki.org/ko/wiki/origin-defi-lgns-ailgns/
@@ -500,6 +500,12 @@ A: 지갑 앱의 '연결된 사이트 관리'에서 연결을 해제하세요. �
 Q: 커뮤니티 회의 다시보기는 어디서 보며 다운로드할 수 있나요?
 A: 메뉴 -> 동영상 튜토리얼 -> 회의 다시보기에서 '전체 / 일일 오디오 / 주요 영상' 필터를 이용할 수 있습니다. 2026-12-13부터 일일 커뮤니티 MP3 오디오는 화면 꺼짐 재생 및 '오디오 다운로드' 저장을 지원하며, 기존 회의 HD 영상은 업스트림 서버에서 전체화면 온라인 시청만 제공되고 영상 파일 다운로드는 지원되지 않습니다.
 
+Q: 구매한 AWAKE NFT 카드는 Anubis 체인 지갑으로 바로 들어오나요? 창세 도메인 및 거버넌스 NFT와 다른가요?
+A: 네, 거래가 체결되면 AWAKE NFT 카드(0x58839f46bd0E3F4494E2BEB8ca93Da9352208615)는 Anubis 체인(ID 6714) 지갑으로 즉시 원자적 전송됩니다. 별도 이미지 없이 번호만 존재해 일반 지갑 앱에 안 보일 수 있으므로 https://ailgns.dev/#/scan '내 카드'에서 확인하세요. 이는 1만 개 한정 창세 .ailgns 도메인 NFT 및 veAiLGNS 거버넌스 락업·거버넌스 NFT 민팅(0xa3007b26b64f0f43b56c8c67a12917faab02fc42)과는 전혀 다른 자산입니다(장착·잠금 상태의 카드는 등록 불가, 매수자 수수료 3%).
+
+Q: OKX 지갑으로 AiLGNS를 사려면 어떻게 연결하며, DAI를 안전하게 위안화로 출금하는 공식 경로는 무엇인가요?
+A: ① OKX 지갑 연결: 반드시 OKX 앱 내장 DApp 브라우저에서 https://ailgns.dev 를 열고 일반 니모닉/개인키 EVM 지갑(AA 스마트 계정·관찰 지갑은 커스텀 체인 6714 미지원)을 사용하세요. 2026-12-15 자동 체인 전환이 개선되었으며 수동 추가 시 Chain ID 6714·기호 DAI·탐색기 https://ailgns.dev 를 입력하면 됩니다; ② 합법 출금과 현금 사기 방지: DM으로 '고액 현금 직매입'을 내세우는 개인에게 절대 DAI를 보내지 마세요. Anubis DAI는 https://ailgns.dev 내 인허가 '위안화 합법 정산(Anubis CNH)' 채널(건당 1,500 CNH 이상·총 수수료 2.00% 상한·은행 수수료 0원, 12/24·12/31 16:00 BJT 마감 및 12/25·1/1 휴무) 또는 인허가 거래소 브릿지 경로를 이용해야 안전합니다.
+
 ## 무KYC 무기한 선물 청산가 계산, Builder 수수료 및 Anubis 자동 입출금 구조(#/perp)
 URL: https://lgnswiki.org/ko/wiki/no-kyc-perps-liquidation-math-and-anubis-bridge/
 Companion Action: https://ailgns.dev/#/perp
@@ -595,6 +601,12 @@ A: 두 상금의 소각 기준이 다릅니다. ① 대상(Grand Prize)은 상�
 
 Q: 제네시스 .ailgns 도메인과 AWAKE NFT 카드는 어떻게 다르며, 도메인이 어느 지갑에 있는지 어떻게 찾나요?
 A: ① 차이점: 제네시스 .ailgns 도메인은 0xbc40...d988 기반의 선착순 10,000개 영구 번호 네이밍 NFT(2026-11-21 완판)로 대표 이름 설정·일일 배당 체크인·오라클 자격 및 소각에 쓰이며, AWAKE NFT 카드는 이미지 없이 번호로만 표시되는 생태계 카드입니다(장착 잠금 시 전송 불가, https://ailgns.dev/#/scan '내 카드'에서 확인). ② 지갑 조회: https://ailgns.dev/#/names 의 도메인 조회창에 이름을 입력하면 현재 보유 지갑 주소를 바로 확인할 수 있습니다.
+
+Q: 당첨되지 않은 상태에서 창세 도메인을 실수로 소각했다면 복구할 수 있나요? 이후 최선의 선택은?
+A: 온체인 소각은 NFT를 0x000...dEaD 블랙홀 주소로 영구 전송하는 작업으로 복구가 불가능합니다(추후 만료 후 재등록되어도 창세 번호와 혜택은 복원되지 않습니다). #/bonus 출석 배당이나 일일 예언가 영구 자격이 다시 필요하다면 https://ailgns.dev/#/names 마켓에서 기존 창세 도메인을 구매해야 하며, 저비용으로 일일 예언가만 참여하려면 #/oracle 페이지에서 5 DAI 일반 도메인을 등록해 회당 5회 예측권을 받을 수 있습니다. 소각 도메인 복구 대행 DM 사기에 주의하세요.
+
+Q: 창세 도메인 출석 조건과 타 지갑 보증(작보) 방법, 그리고 잊어버린 내 도메인 이름 찾는 법은?
+A: ① 조건: 미판매·미소각 창세 도메인 1개 이상 보유 및 본인 또는 보증 메인 지갑의 >= 1 AiLGNS 또는 >= 10,000 LGNS(공식 6종 스테이킹 및 AiLGNS/LGNS LP 포함) 보유가 필요합니다; ② 타 지갑 보증: 토큰/LP를 가진 메인 지갑으로 https://ailgns.dev/#/bonus 에 접속해 창세 도메인 지갑 주소를 입력·무료 서명한 뒤(1:1 연결·변경 시 7일 대기), 창세 지갑으로 전환해 매일 무료 출석하세요; ③ 분실 도메인 조회: https://ailgns.dev/#/names '내 지갑 조회' 또는 https://ailgns.dev/#/scan 에서 지갑 주소를 검색하면 보유 도메인과 창세 번호가 즉시 표시됩니다.
 
 ## LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과
 URL: https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/
@@ -922,8 +934,11 @@ A: 아니요. 거래소에서 Polygon 또는 BSC 네트워크로 먼저 출금�
 - **Weekly Merchant Badges & Certified MM**: 매주 월요일 00:00(UTC+8) 직전 주 OTC 거래량으로 순환되는 7단계 상인 배지(1위 고래 상인~21위 이하 1,000 DAI 인증 상인) 및 공식 인증 마켓메이커 배지(일평균 1만 DAI 이상 유동성·리베이트 2026-11-10 폐지·#/lp 점검 중)입니다.
 - **Anubis Compliant CNH Settlement (合规出金人民币)**: https://ailgns.dev 에서 Anubis 체인 DAI를 수취해 인허가 외환 정산 채널로 중국 본토 은행 카드에 지급하는 출금 서비스입니다(건당 최소 1,500 CNH 이상·상한 없음, 총 수수료 2.00% 상한, 은행 수수료 0 CNH). 평일 09:30~18:30 BJT 실시간 처리 및 야간·주말·공휴일(12/24·12/31 16:00 BJT 조기 마감, 12/25·1/1 휴무) 대기 접수를 지원하며 자주 쓰는 카드 최대 5장을 로컬 브라우저에만 저장합니다.
 - **Ledger 'One Order Per Row' OTC Merge (账本 OTC 一单一行合并)**: 2026-12-16 https://ailgns.dev/#/scan 읽기 전용 장부에 적용된 OTC 체결 표시 업그레이드입니다. 동일 OTC 주문이 다수 매수자 또는 일괄 스윕으로 분할 체결되어도 총 체결량·누적 DAI·평균 가격을 담은 한 줄 요약으로 통합 표시하고(세부 분할 내역은 기본 접힘) 고빈도 봇과 상금 풀만 제외합니다.
+- **Genesis Domain Irreversible Burn**: 창세 .ailgns 도메인을 0x000...dEaD 소각 주소로 전송한 뒤의 불가역 상태입니다. 복구나 중복 사용이 불가능하며 만료·유예기간 경과 후 재등록되더라도 창세 번호와 혜택은 복원되지 않습니다.
+- **AWAKE NFT Cards vs veAiLGNS Governance**: Anubis 체인 자산 구분: AWAKE NFT 카드(0x5883...8615)는 이미지 없이 번호로만 표기되며 장착 잠금 시 제외하고 ailgns.dev/#/otc/nft 에서 거래되고, veAiLGNS 및 거버넌스 NFT 민팅(0xa300...fc42)은 프로토콜 투표 포지션으로 창세 .ailgns 도메인과 별개입니다.
 
 ## Anti-Scam Threat Profiles
+- **가짜 '소각 창세 도메인 복구' 및 '무수수료 개인 현금 DAI 매입' DM 사기** (high): 실수로 창세 도메인을 소각했거나 DAI를 급히 현금화하려는 이용자에게 접근해 '유료 복구 대행' 또는 '2% 정산 수수료 없이 고가 현금 직거래'를 제안하며 토큰만 편취하거나 불법 자금 송금으로 계좌 동결을 유발합니다. 방어 수칙: ① 0x000...dEaD 소각은 온체인에서 영구 불가역이며 복구 대행은 100% 사기입니다; ② AiLGNS/LGNS 매도는 https://ailgns.dev/#/otc 에스크로만 이용하고 법정화폐 출금은 https://ailgns.dev 인허가 위안화 정산 또는 정식 거래소만 이용하세요.
 - **가짜 '위안화 출금 휴일 우회·은행 카드 동결 해제 수수료' DM 사기** (high): 사기범들이 연말 크리스마스·신정 정산 마감 기간에 법정화폐 출금이 급한 이용자를 노려 DM에서 '외환 결제 심사관'을 사칭하며 '크리스마스·신정 내부 패스트트랙' 또는 '은행 카드 동결 해제 보증금 DAI 선입금'을 요구하고 카드 정보·니모닉 캡처를 탈취합니다. 방어 수칙: ① 위안화 합법 정산은 https://ailgns.dev 페이지 내에서만 Anubis DAI(건당 1,500 CNH 이상, 총 수수료 2.00% 상한·은행 수수료 0 CNH)로 진행되며 DM 추가 비용은 절대 없습니다; ② 12/24·12/31은 16:00 BJT 조기 마감, 12/25·1/1은 전일 휴무 후 다음 영업일 09:30 BJT 순차 지급됩니다; ③ 저장된 카드 정보는 본인 브라우저 로컬에만 보관되며 운영진은 비밀번호·인증코드·시드 구문을 절대 요구하지 않습니다.
 - **가짜 '유료 인증 상인·고래 배지 발급' 및 '마켓메이커 일일 수수료 리베이트' DM 사기** (high): 사기범들이 #/rank 명예의 전당, 주간 상인 배지 또는 공식 인증 마켓메이커 규칙을 악용해 '인증 상인/고래 배지 유료 대행', '도메인 없이 50 DAI 순위 작업', '보증금 입금 시 마켓메이커 일일 리베이트 개통'을 미끼로 송금과 지갑 서명을 요구합니다. 방어 수칙: ① #/rank 및 월요일 주간 상인 배지는 실제 에스크로 체결(건당 50 DAI 이상·.ailgns 도메인 보유)만으로 자동 산정되며 유료 발급이 없습니다; ② 마켓메이커 리베이트는 2026-11-10 영구 폐지되었고 #/lp 도구는 점검 중입니다; ③ 배지는 개인 간 직송금을 보증하지 않으므로 https://ailgns.dev 에스크로와 https://ailgns.dev/#/scan 만 이용하세요.
 - **가짜 무기한 선물 '전용 브릿지 주소·수동 금고 해제' 피싱 사기** (high): 피싱 사이트나 DM 사기꾼이 '선물 입금 채널 한도 초과로 전용 지갑에 직접 송금해야 반영된다'고 속이거나, 공격자 주소가 목적지(destination)로 적힌 Hyperliquid sendAsset 서명을 유도합니다. 방어 수칙: ① https://ailgns.dev/#/perp 는 2026-12-16부터 Relay 인증 /quote/v3 전용 채널을 사용하며 출금 목적지를 Relay 공식 Hyperliquid 금고(0x66cf0aace1b4e562593bec10ec7868fba9932224)로 강제 제한합니다; ② 서명 전 EIP-712 sendAsset 의 destination 과 approve 수량을 반드시 확인하세요; ③ DM으로 전달된 개인 지갑 송금은 100% 사기이므로 차단하고 https://ailgns.dev/#/scan 에서 읽기 전용으로 검증하세요.
