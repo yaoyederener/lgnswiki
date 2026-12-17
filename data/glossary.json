@@ -584,6 +584,22 @@
       "en": "The 2026-12-16 Relay /quote/v3 upgrade on ailgns.dev/#/perp enforcing official router allowlists (RELAY_ROUTERS), exact ERC-20 approval amounts, Anubis transfer calldata verification, Relay's Hyperliquid depository allowlist (0x66cf0aace1b4e562593bec10ec7868fba9932224) on 0-gas withdrawals, and a >=90% stablecoin slippage floor.",
       "ko": "2026-12-16 ailgns.dev/#/perp 에 적용된 Relay /quote/v3 전용 채널 및 화이트리스트 검증으로, 공식 라우터·정밀 승인 수량·Anubis 전송 바이트·Relay Hyperliquid 금고(0x66cf0aace1b4e562593bec10ec7868fba9932224)와 스테이블코인 >=90% 슬리피지 하한을 강제합니다.",
       "hi": "16 दिसंबर 2026 को ailgns.dev/#/perp पर लागू Relay /quote/v3 अपग्रेड, जो आधिकारिक राउटर अलाउलिस्ट, सटीक ERC-20 अप्रूवल, Anubis ट्रांसफर कॉलडाटा, Relay Hyperliquid डिपॉजिटरी (0x66cf0aace1b4e562593bec10ec7868fba9932224) और >=90% स्टेबलकॉइन स्लिपेज फ्लोर लागू करता है।"
+    },
+    {
+      "id": "honor-hall-and-million-club",
+      "term": "Honor Hall (#/rank) & Million Club",
+      "zh": "AiLGNS OTC 累计成交排行体系（ailgns.dev/#/rank）：仅单笔满 50 DAI 的买卖计入，须持有至少 1 枚 .ailgns 域名；总榜前 50 名展示 5 级段位徽章，月榜前三入名人堂，累计满 100 万 DAI 赠至尊 VIP 并永久留名「百万俱乐部」。",
+      "en": "OTC volume ranking at ailgns.dev/#/rank counting single fills >= 50 DAI for wallets holding >= 1 .ailgns domain: top-50 total ranks display site-wide tier badges, monthly top-3 enter the Hall of Fame, and 1,000,000 DAI cumulative volume unlocks Supreme VIP and the Million Club.",
+      "ko": "ailgns.dev/#/rank 의 OTC 거래량 랭킹으로 건당 50 DAI 이상 체결 및 .ailgns 도메인 보유 지갑만 반영되며, 누적 1~50위 티어 배지·월간 Top 3 명예의 전당·100만 DAI 달성 시 지존 VIP 및 백만 클럽에 등재됩니다.",
+      "hi": "ailgns.dev/#/rank पर OTC वॉल्यूम रैंकिंग जो प्रति ट्रेड >= 50 DAI और >= 1 .ailgns डोमेन वाले वॉलेट्स को गिनती है; शीर्ष 50 को टियर बैज, मासिक शीर्ष 3 को हॉल ऑफ फेम और 1,000,000 DAI पर सुप्रीम VIP व मिलियन क्लब मिलता है।"
+    },
+    {
+      "id": "weekly-merchant-and-certified-mm",
+      "term": "Weekly Merchant Badges & Certified MM",
+      "zh": "每周一 00:00（北京时间）按上周 OTC 成交额轮换 7 级商家牌子（#1 🐋 镇店巨鲸、#2–3 王牌、#4–8 钻石、#9–20 金牌、#21+ 满 1,000 DAI 为认证商家）；另设「👑 官方认证做市商」（日均挂单 ≥ 1 万 DAI，做市返佣已于 2026-11-10 取消，#/lp 暂下架维护）。",
+      "en": "Weekly Monday 00:00 UTC+8 merchant tiers based on prior-week OTC volume (#1 Store Whale, #2-3 Ace, #4-8 Diamond, #9-20 Gold, #21+ >= 1,000 DAI Verified), alongside the separate Certified Market Maker badge (>= 10,000 DAI daily avg orderbook depth; rebates canceled 2026-11-10, #/lp paused for maintenance).",
+      "ko": "매주 월요일 00:00(UTC+8) 직전 주 OTC 거래량으로 순환되는 7단계 상인 배지(1위 고래 상인~21위 이하 1,000 DAI 인증 상인) 및 공식 인증 마켓메이커 배지(일평균 1만 DAI 이상 유동성·리베이트 2026-11-10 폐지·#/lp 점검 중)입니다.",
+      "hi": "हर सोमवार 00:00 (UTC+8) पिछले सप्ताह के OTC वॉल्यूम से तय 7 साप्ताहिक मर्चेंट बैज (#1 स्टोर व्हेल से #21+ >= 1,000 DAI वेरिफाइड मर्चेंट तक) तथा अलग प्रमाणित मार्केट मेकर बैज (>= 10,000 DAI दैनिक औसत ऑर्डरबुक गहराई; रिबेट 2026-11-10 से बंद)।"
     }
   ]
 }

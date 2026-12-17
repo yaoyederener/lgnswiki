@@ -2,6 +2,225 @@
   "version": 1,
   "entries": [
     {
+      "slug": "ailgns-honor-hall-merchant-badges-and-market-maker-rules",
+      "section": "trading",
+      "updated": "2026-12-17",
+      "infobox": [
+        [
+          "Honor Hall (#/rank)",
+          "Total & Monthly Boards · Single Fill >= 50 DAI"
+        ],
+        [
+          "Domain Prerequisite",
+          "Must Hold >= 1 .ailgns Domain (Auto-Sync <= 1h)"
+        ],
+        [
+          "Top-50 & Million Club",
+          "King #1 · Honor #2-3 · >= 1,000,000 DAI Supreme VIP"
+        ],
+        [
+          "Weekly Merchant Badges",
+          "Mon 00:00 BJT (#1 Whale · #2-3 Ace · >=1,000 DAI Verified)"
+        ],
+        [
+          "Certified Market Maker",
+          "Daily Avg >= 10,000 DAI Depth · Zero Rebate (Spread Only)"
+        ],
+        [
+          "Explorer & Telemetry",
+          "https://ailgns.dev/#/scan · https://anubispulse.com/"
+        ]
+      ],
+      "keywords": [
+        "AiLGNS 荣耀榜 #/rank 段位规则 名人堂 百万俱乐部 至尊VIP",
+        "每周商家认证 镇店巨鲸 王牌商家 钻石商家 金牌商家 认证商家",
+        "官方认证做市商 日均挂单 1万DAI 取消做市返佣 #/lp 维护",
+        "AiLGNS Honor Hall rank Million Club Supreme VIP 50 DAI threshold",
+        "Anubis weekly merchant badge Whale Ace Diamond Gold Verified MM",
+        "AiLGNS 명예의 전당 주간 상인 인증 공식 인증 마켓메이커 리베이트 폐지",
+        "AiLGNS ऑनर हॉल साप्ताहिक मर्चेंट बैज प्रमाणित मार्केट मेकर नियम"
+      ],
+      "action_url": "https://ailgns.dev/#/rank",
+      "locales": {
+        "zh": {
+          "title": "AiLGNS 荣耀榜（#/rank）段位、名人堂、每周商家等级与官方认证做市商规则百科",
+          "summary": "在独立社区执行工具站 https://ailgns.dev 中，OTC 交易信誉与排行体系由「荣耀榜（#/rank）」「每周商家认证」与「👑 官方认证做市商」三部分组成：荣耀榜统计单笔满 50 DAI 的买卖累计成交额（覆盖 AiLGNS、LGNS、gLGNS、AWAKE NFT 卡牌与 .ailgns 域名市场），地址必须持有至少 1 枚 .ailgns 域名方可上榜；每周一 00:00（北京时间）按上周 OTC 成交额轮换 7 级商家牌子（第 1 名「🐋 镇店巨鲸」，第 21 名起满 1,000 DAI 为「✔ 认证商家」）；做市返佣已于 2026-11-10 永久取消，仅靠盘口买卖价差盈利。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+          "sections": [
+            [
+              "一、荣耀榜（#/rank）总榜、月榜、段位与百万俱乐部门槛",
+              "截至 2026-12-16 16:30 UTC Epoch 12（公开统计全站 OTC 已累计成交 8,653 笔、成交额 6,512,730 DAI、节省滑点与税损超 179.5 万 DAI），https://ailgns.dev/#/rank 分为「🏛 总榜」与「🔥 本月榜」（按北京时间自然月每月 1 日 00:00 清零），口径与会员卡「OTC 累计成交」完全一致：① 仅单笔成交满 50 DAI 的订单计入榜单（含买入与卖出，覆盖 AiLGNS / LGNS / gLGNS / NFT 卡牌 / 域名市场，防止小额刷单）；② 强制域名门槛：钱包内必须持有至少 1 枚 .ailgns 域名才能上榜（不强制设为当前主名字），未持域名地址的成交额照常累计，注册域名后 1 小时内自动入榜；③ 总榜前 50 名全站名字后展示段位徽章：第 1 名 👑 最强王者、第 2–3 名 🏆 荣耀王者、第 4–10 名 💎 王者、第 11–20 名 ⭐ 星耀、第 21–50 名 🔷 钻石；④ 名人堂与百万俱乐部：月榜月底前三名永久刻入名人堂；总累计成交满 1,000,000 DAI 赠送 👑 至尊 VIP 并永久留名「百万俱乐部」。站内路由、扫单、奖池等自有合约及非参赛平台钱包不参与排名。"
+            ],
+            [
+              "二、每周商家认证（周一 00:00 BJT 轮换 · 镇店巨鲸到认证商家）",
+              "用户在 https://ailgns.dev/#/scan 账本或盘口中看到的商家徽章，依据「上周」在站内 OTC 的成交额名次自动评定（挂单被吃与主动吃单均计入，同额按成交笔数排序），每周一 00:00（北京时间）轮换一次并挂满整周：① 第 1 名：🐋 镇店巨鲸（全站仅 1 席）；② 第 2–3 名：👑 王牌商家；③ 第 4–8 名：💎 钻石商家；④ 第 9–20 名：🥇 金牌商家；⑤ 第 21 名起且上周成交满 1,000 DAI：✔ 认证商家；⑥ 上周有成交但不满 1,000 DAI：常客；⑦ 上周无成交：新客。若当周参与交易人数不足 20 人，名额按从高到低顺序依次向下填充（镇店巨鲸席位始终保留）；平台自有合约与非参赛钱包同样排除在外。"
+            ],
+            [
+              "三、「👑 官方认证做市商」规则、取消返佣事实与 #/lp 维护边界",
+              "「👑 官方认证做市商」与每周商家牌子属于独立维度，但可并排或优先展示：① 2026-11-10 起平台已永久取消做市手续费返佣（试运行期间亦未发放过任何返佣），改为纯粹称号激励，做市商仅赚取盘口买卖价差，吃单方照常支付 1% OTC 手续费；② 称号门槛为在 AiLGNS / DAI 或 LGNS / DAI 盘口（买单 + 卖单按 DAI 折算，每 5 分钟采样一次）日均挂单资金 ≥ 10,000 DAI（当天或前一天达标即生效，掉出阈值次日自动摘牌）；③ 客观状态说明：目前一键批量做市辅助页（#/lp）处于「暂时下架维护」状态（此前已挂出的限价单照常在合约内生效与成交），普通用户可直接在 #/otc 或 #/trade 手动挂单（挂单、撤单、到期退回均 0 平台费）；当前全站带「👑 官方认证做市商」徽章的重点为登记在册的官方做市钱包（如 0x98dc516992437ad3c750bc7fd9916624599c324c 与 0x3b528845f03a46016bed5f1b9178707b7ac277bb）。"
+            ],
+            [
+              "四、账本徽章显示优先级与相关诈骗防线",
+              "在只读中文账本 https://ailgns.dev/#/scan 中，地址名字右侧按「👑 官方认证做市商 > 商家周榜牌子」优先级展示信誉标识，但必须明确：任何徽章均仅代表历史链上成交量或挂单深度统计，不代表平台为第三方个人钱包的私下交易提供担保。请警惕围绕榜单与徽章的三大常见骗局：① 声称「交钱代办认证商家/镇店巨鲸牌子」或「私下买卖高段位白名单」；② 谎称「转一笔押金即可开通官方做市商每日高额返佣」（官方返佣已永久取消）；③ 在私聊以“帮您刷满 50 DAI 流水免域名上榜”为由索要钱包签名或无限授权。所有 OTC 挂单均托管于公开无管理员合约，严禁向任何个人地址私下转币。"
+            ]
+          ],
+          "faq": [
+            [
+              "为什么我在 OTC 累计成交超过 50 DAI 却在 #/rank 荣耀榜找不到自己？",
+              "荣耀榜有两项硬条件：单笔成交必须满 50 DAI（多笔小于 50 DAI 的零碎单不叠加计入），且钱包里必须持有至少 1 枚 .ailgns 域名（不需要设为主名字）。若刚注册域名，成交额会在 1 小时内自动同步上榜。"
+            ],
+            [
+              "每周商家认证「🐋 镇店巨鲸」「✔ 认证商家」怎么评定？挂单被别人吃算吗？",
+              "每周一 00:00（北京时间）按上周 OTC 成交额轮换一次，挂单被吃和主动吃单都算数：第 1 名镇店巨鲸、2–3 王牌、4–8 钻石、9–20 金牌，第 21 名起上周满 1,000 DAI 为认证商家，不满 1,000 DAI 为常客。"
+            ],
+            [
+              "现在当「👑 官方认证做市商」还有平台手续费返佣吗？",
+              "没有。做市返佣已于 2026-11-10 永久取消（此前试运行期也从未发放过）。做市仅靠盘口买卖价差盈利（单边大涨大跌可能亏损，不保本），日均挂单资金 ≥ 10,000 DAI 仅授予称号徽章，且当前 #/lp 一键做市页处于下架维护中。"
+            ],
+            [
+              "荣耀榜总榜的「👑 最强王者」和每周的「🐋 镇店巨鲸」是同一个榜吗？",
+              "不是。荣耀榜总榜（最强王者/荣耀王者/王者/星耀/钻石）统计开站至今单笔 ≥ 50 DAI 的累计成交额（满 100 万 DAI 进百万俱乐部并赠至尊 VIP）；而镇店巨鲸等商家牌子每周一清零重评，只看上周成交额。"
+            ],
+            [
+              "看到带「✔ 认证商家」或「👑 官方认证做市商」的地址私聊叫我直接转账交易，安全吗？",
+              "绝对不要私下转账。链上徽章只反映公开 OTC 托管合约内的历史成交或挂单规模，任何人（或冒充大户的骗子）要求脱离 OTC 托管合约私下转币或签署不明授权，均存在极高被骗风险。请一律在 https://ailgns.dev 合约内成交并用 #/scan 核验。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AiLGNS Honor Hall (#/rank) Tiers, Million Club, Weekly Merchant Badges & Certified Market Maker Rules",
+          "summary": "On the independent community execution hub https://ailgns.dev, OTC reputation and leaderboards span three distinct mechanisms: the Honor Hall (#/rank, counting single trades >= 50 DAI across AiLGNS, LGNS, gLGNS, AWAKE NFT cards, and .ailgns domains for wallets holding >= 1 .ailgns name), the Monday 00:00 BJT Weekly Merchant Badges (#1 Store Whale down to >= 1,000 DAI Verified Merchant), and the Official Certified Market Maker badge (daily avg >= 10,000 DAI depth; all fee rebates permanently discontinued on 2026-11-10). lgnswiki.org is an independent encyclopedia; anubispulse.com provides independent on-chain telemetry.",
+          "sections": [
+            [
+              "1. Honor Hall (#/rank): Total & Monthly Boards, Top-50 Tiers, and the Million Club",
+              "As of 2026-12-16 16:30 UTC Epoch 12 (8,653 cumulative OTC trades totaling 6,512,730 DAI and over 1,795,278.25 DAI saved), https://ailgns.dev/#/rank tracks both an all-time Total Board and a Monthly Board (resetting on the 1st of each month at 00:00 UTC+8) using the exact same metric as the VIP cumulative counter: (1) Only individual fills of at least 50 DAI count toward volume (both buys and sells across AiLGNS, LGNS, gLGNS, NFT cards, and .ailgns domain markets); (2) Domain prerequisite: the wallet must hold at least one .ailgns domain to appear on the leaderboard (setting it as primary is optional; volume still accumulates beforehand and appears within 1 hour of registering a domain); (3) Top-50 total badges displayed site-wide: #1 Supreme King, #2-3 Honor King, #4-10 King, #11-20 Star, #21-50 Diamond; (4) Hall of Fame & Million Club: monthly top-3 earners are permanently etched in the Hall of Fame, and reaching 1,000,000 DAI cumulative OTC volume grants Supreme VIP plus permanent Million Club induction. System routers, sweepers, and internal non-participating wallets are excluded."
+            ],
+            [
+              "2. Weekly Merchant Badges (Monday 00:00 BJT Rotation: Store Whale to Verified)",
+              "Merchant labels shown next to addresses in https://ailgns.dev/#/scan rotate every Monday at 00:00 UTC+8 based strictly on the previous week's OTC volume (counting both maker fills and taker fills; ties broken by trade count): #1 Store Whale (1 slot site-wide), #2-3 Ace Merchant, #4-8 Diamond Merchant, #9-20 Gold Merchant, #21+ with >= 1,000 DAI prior-week volume = Verified Merchant, < 1,000 DAI = Regular, and 0 volume = Newcomer. If fewer than 20 traders qualify in a week, top slots fill sequentially downward so #1 Store Whale is always awarded. Platform contracts and internal treasury/fee wallets are excluded."
+            ],
+            [
+              "3. Certified Market Maker Title, Zero-Rebate Rule & #/lp Maintenance Status",
+              "The Official Certified Market Maker badge is separate from weekly merchant tiers: (1) Fee rebates were permanently canceled on 2026-11-10 (no rebates were ever paid during beta); market makers earn strictly from bid-ask spreads with zero principal guarantees, while takers always pay the standard 1% OTC fee; (2) Qualification threshold: maintaining a daily average >= 10,000 DAI in active bid + ask limit orders on AiLGNS/DAI or LGNS/DAI books (sampled every 5 minutes; granted for the current and following day, automatically removed if depth drops); (3) Operational status: the #/lp one-click batch market-maker page is currently paused for maintenance (existing open limit orders remain active in the escrow contracts). Traders place limit orders directly via #/otc or #/trade (0% maker fee), while registered official market-making wallets such as 0x98dc516992437ad3c750bc7fd9916624599c324c and 0x3b528845f03a46016bed5f1b9178707b7ac277bb continue displaying the certified badge."
+            ],
+            [
+              "4. Display Priority in #/scan & Anti-Scam Boundaries",
+              "In the read-only explorer https://ailgns.dev/#/scan, badges render with Certified Market Maker prioritized ahead of weekly merchant ranks. Crucially, badges measure historical on-chain escrow volume or order depth only—they never imply platform custody or underwriting for off-platform private transfers. Watch out for three active scams: (1) Selling 'paid Verified Merchant or Whale badges' via DM; (2) Pitching 'deposit-activated daily Market Maker fee rebates' (rebates no longer exist); (3) Offering 'wash-trading bots to hit 50 DAI without a domain' in exchange for wallet approvals. Always transact strictly through public adminless escrow contracts on https://ailgns.dev."
+            ]
+          ],
+          "faq": [
+            [
+              "Why am I missing from #/rank even after trading more than 50 DAI on OTC?",
+              "Two strict rules apply: each qualifying trade must be >= 50 DAI in a single fill (smaller fills do not aggregate), and your wallet must hold at least one .ailgns domain (primary status not required). After registering a domain, rankings sync within 1 hour."
+            ],
+            [
+              "How are Weekly Merchant badges (#1 Store Whale, Verified Merchant) calculated, and do maker fills count?",
+              "They rotate every Monday at 00:00 UTC+8 based on prior-week OTC volume across both maker and taker fills: #1 Store Whale, #2-3 Ace, #4-8 Diamond, #9-20 Gold, and #21+ with >= 1,000 DAI = Verified Merchant."
+            ],
+            [
+              "Do Official Certified Market Makers still receive 50%-70% OTC fee rebates?",
+              "No. Market maker fee rebates were permanently canceled on 2026-11-10 without ever being distributed. Market makers earn only from orderbook spreads (with directional inventory risk), and the #/lp batch tool is currently paused for maintenance."
+            ],
+            [
+              "What is the difference between Supreme King on #/rank and Store Whale?",
+              "Supreme King (#1 on the Total Honor Hall) tracks all-time cumulative OTC fills >= 50 DAI (with 1,000,000 DAI unlocking Supreme VIP & Million Club), whereas Store Whale tracks only the previous week's OTC volume and resets every Monday."
+            ],
+            [
+              "Is it safe to transfer tokens directly to a wallet showing a Verified Merchant or Certified MM badge?",
+              "No. Badges never validate off-contract private deals. Always execute through the public non-custodial escrow contracts on https://ailgns.dev and audit counterparties via https://ailgns.dev/#/scan."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AiLGNS 명예의 전당(#/rank) 티어, 백만 클럽, 주간 상인 배지 및 공식 인증 마켓메이커 규칙 백과",
+          "summary": "독립 커뮤니티 실행 허브 https://ailgns.dev 의 OTC 평판·랭킹 시스템은 ① 명예의 전당(#/rank: 건당 50 DAI 이상 체결 및 .ailgns 도메인 보유 필수), ② 매주 월요일 00:00(UTC+8) 순환되는 7단계 주간 상인 배지(1위 고래 상인 ~ 1,000 DAI 이상 인증 상인), ③ 공식 인증 마켓메이커(일평균 호가 10,000 DAI 이상·2026-11-10부로 리베이트 영구 폐지, 스프레드 수익 전용)로 구성됩니다. lgnswiki.org는 독립 백과사전이며 anubispulse.com은 독립 온체인 데이터 허브입니다.",
+          "sections": [
+            [
+              "1. 명예의 전당(#/rank): 누적·월간 랭킹, 상위 50위 티어 및 백만 클럽",
+              "2026-12-16 16:30 UTC Epoch 12 기준(누적 OTC 체결 8,653건·거래대금 6,512,730 DAI·슬리피지 및 세금 절감 1,795,278.25 DAI 이상), https://ailgns.dev/#/rank 는 누적 랭킹과 월간 랭킹(매월 1일 00:00 UTC+8 초기화)을 운영합니다: ① 건당 최소 50 DAI 이상 체결만 합산됩니다(AiLGNS·LGNS·gLGNS·NFT 카드·.ailgns 도메인 마켓 매수/매도 포함); ② 지갑에 최소 1개의 .ailgns 도메인을 보유해야 순위에 노출됩니다(메인 도메인 설정은 선택 사항이며 도메인 등록 후 1시간 이내 자동 반영); ③ 누적 1~50위는 사이트 전역에 티어 배지(1위 최강 킹, 2~3위 명예 킹, 4~10위 킹, 11~20위 스타, 21~50위 다이아)가 표시됩니다; ④ 월간 1~3위는 명예의 전당에 영구 등재되며 누적 1,000,000 DAI 달성 시 지존 VIP 및 '백만 클럽'에 영구 등재됩니다."
+            ],
+            [
+              "2. 주간 상인 인증 배지 (매주 월요일 00:00 UTC+8 갱신)",
+              "https://ailgns.dev/#/scan 등에서 표시되는 주간 상인 배지는 직전 주(월~일) OTC 거래대금(메이커·테이커 모두 합산, 동액 시 건수 순)으로 매주 월요일 00:00(UTC+8) 자동 산정됩니다: 1위 고래 상인(전체 1명), 2~3위 에이스 상인, 4~8위 다이아 상인, 9~20위 골드 상인, 21위 이하 중 전주 1,000 DAI 이상은 인증 상인, 1,000 DAI 미만은 단골, 거래 없음은 신규로 분류됩니다. 참여자가 20명 미만이면 상위 등급부터 순차 배정되며 플랫폼 컨트랙트와 내부 지갑은 제외됩니다."
+            ],
+            [
+              "3. 공식 인증 마켓메이커 규칙, 리베이트 폐지 및 #/lp 점검 안내",
+              "공식 인증 마켓메이커 배지는 주간 상인 배지와 별개 기준을 따릅니다: ① 2026-11-10부로 마켓메이커 수수료 리베이트는 영구 폐지되었으며(베타 기간 지급 이력 없음) 호가 스프레드 차익으로만 수익을 냅니다(원금 보장 없음, 테이커 수수료 1% 동일); ② 기준은 AiLGNS/DAI 또는 LGNS/DAI 호가창에 일평균 10,000 DAI 이상 지정가 유동성을 유지하는 것입니다(5분마다 샘플링, 미달 시 다음 날 자동 해제); ③ 현재 #/lp 일괄 마켓메이킹 도구는 일시 점검 중(기존 미체결 주문은 정상 유지)이므로 일반 사용자는 #/otc 또는 #/trade 에서 지정가 주문을 직접 등록하며, 등록된 공식 마켓메이킹 지갑(0x98dc516992437ad3c750bc7fd9916624599c324c, 0x3b528845f03a46016bed5f1b9178707b7ac277bb 등)이 배지를 유지하고 있습니다."
+            ],
+            [
+              "4. #/scan 배지 표시 우선순위 및 사칭 사기 방어",
+              "읽기 전용 탐색기 https://ailgns.dev/#/scan 에서는 '공식 인증 마켓메이커 > 주간 상인 등급' 순으로 배지가 우선 표시됩니다. 모든 배지는 과거 온체인 거래량·호가 깊이 지표일 뿐 개인 간 장외 직거래를 보증하지 않습니다. DM으로 '인증 상인 유료 발급', '보증금 예치 시 일일 마켓메이커 리베이트 지급'(영구 폐지됨), '도메인 없이 50 DAI 대리 작업'을 제안하면 100% 사기이므로 차단하세요."
+            ]
+          ],
+          "faq": [
+            [
+              "OTC에서 50 DAI 이상 거래했는데 왜 #/rank 명예의 전당에 보이지 않나요?",
+              "단일 체결 기준 50 DAI 이상만 인정되며(소액 분할 합산 불가), 지갑에 .ailgns 도메인이 최소 1개 있어야 합니다. 도메인 등록 후 1시간 이내에 자동 등재됩니다."
+            ],
+            [
+              "주간 상인 배지(고래 상인·인증 상인)에 메이커 주문 체결도 포함되나요?",
+              "네. 매주 월요일 00:00(UTC+8) 직전 주 OTC 메이커·테이커 합산 거래대금 기준으로 1위 고래 상인부터 21위 이하 1,000 DAI 이상 인증 상인까지 자동 부여됩니다."
+            ],
+            [
+              "공식 인증 마켓메이커가 되면 플랫폼에서 수수료 리베이트를 주나요?",
+              "아니요. 리베이트 제도는 2026-11-10 영구 폐지되었으며, 호가 스프레드 차익으로만 운영됩니다. 현재 #/lp 일괄 도구는 점검 중입니다."
+            ],
+            [
+              "명예의 전당 1위와 주간 고래 상인은 같은 순위인가요?",
+              "아닙니다. 명예의 전당은 개장 이후 누적 거래대금(100만 DAI 시 지존 VIP·백만 클럽) 기준이며, 고래 상인은 직전 1주일 거래대금 기준입니다."
+            ],
+            [
+              "인증 상인이나 마켓메이커 배지가 있는 지갑으로 개인 직송금해도 안전한가요?",
+              "절대 안전하지 않습니다. 배지는 장외 개인 송금을 보증하지 않으므로 모든 거래는 https://ailgns.dev 공개 무수탁 에스크로 컨트랙트를 통해서만 진행하세요."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AiLGNS ऑनर हॉल (#/rank) टियर, मिलियन क्लब, साप्ताहिक मर्चेंट बैज और प्रमाणित मार्केट मेकर नियम",
+          "summary": "स्वतंत्र समुदाय निष्पादन केंद्र https://ailgns.dev पर OTC प्रतिष्ठा और रैंकिंग तीन मुख्य प्रणालियों से चलती है: ऑनर हॉल (#/rank, प्रति ट्रेड >= 50 DAI वॉल्यूम और कम से कम 1 .ailgns डोमेन आवश्यक), सोमवार 00:00 (UTC+8) पर घूमने वाले साप्ताहिक मर्चेंट बैज (#1 स्टोर व्हेल से >= 1,000 DAI वेरिफाइड मर्चेंट तक), तथा आधिकारिक प्रमाणित मार्केट मेकर बैज (दैनिक औसत >= 10,000 DAI ऑर्डरबुक गहराई; 2026-11-10 से शुल्क रिबेट स्थायी रूप से बंद, केवल स्प्रेड कमाई)। lgnswiki.org स्वतंत्र विश्वकोश है और anubispulse.com स्वतंत्र ऑन-चेन डेटा केंद्र है।",
+          "sections": [
+            [
+              "1. ऑनर हॉल (#/rank): कुल व मासिक बोर्ड, शीर्ष-50 टियर और मिलियन क्लब",
+              "16 दिसंबर 2026 16:30 UTC Epoch 12 तक (8,653 कुल OTC ट्रेड, 6,512,730 DAI वॉल्यूम और 1,795,278.25 DAI से अधिक की बचत), https://ailgns.dev/#/rank पर ऑल-टाइम कुल बोर्ड और मासिक बोर्ड (हर महीने की 1 तारीख 00:00 UTC+8 को रीसेट) चलते हैं: (1) केवल एकल ट्रेड >= 50 DAI वाले खरीद/बिक्री सौदे गिने जाते हैं (AiLGNS, LGNS, gLGNS, NFT कार्ड और .ailgns डोमेन मार्केट सहित); (2) डोमेन शर्त: रैंक में आने के लिए वॉलेट में कम से कम 1 .ailgns डोमेन होना जरूरी है (प्राइमरी सेट करना वैकल्पिक है; डोमेन लेने के 1 घंटे के भीतर रैंक दिखने लगती है); (3) कुल बोर्ड शीर्ष 50 को पूरे साइट पर टियर बैज मिलते हैं (#1 सुप्रीम किंग, #2-3 ऑनर किंग, #4-10 किंग, #11-20 स्टार, #21-50 डायमंड); (4) मासिक शीर्ष 3 हॉल ऑफ फेम में दर्ज होते हैं और 1,000,000 DAI कुल वॉल्यूम पर सुप्रीम VIP व मिलियन क्लब सदस्यता मिलती है।"
+            ],
+            [
+              "2. साप्ताहिक मर्चेंट बैज (सोमवार 00:00 UTC+8 रोटेशन)",
+              "https://ailgns.dev/#/scan में दिखने वाले साप्ताहिक मर्चेंट बैज पिछले सप्ताह के OTC वॉल्यूम (मेकर और टेकर दोनों ट्रेड) के आधार पर हर सोमवार 00:00 (UTC+8) अपडेट होते हैं: #1 स्टोर व्हेल (केवल 1 स्थान), #2-3 ऐस मर्चेंट, #4-8 डायमंड मर्चेंट, #9-20 गोल्ड मर्चेंट, #21+ व पिछले सप्ताह >= 1,000 DAI पर वेरिफाइड मर्चेंट, < 1,000 DAI पर रेगुलर और 0 पर न्यूकमर। कम प्रतिभागियों की स्थिति में शीर्ष स्लॉट क्रमशः भरे जाते हैं और प्लेटफॉर्म कॉन्ट्रैक्ट बाहर रखे जाते हैं।"
+            ],
+            [
+              "3. आधिकारिक प्रमाणित मार्केट मेकर नियम, शून्य-रिबेट नीति व #/lp स्थिति",
+              "आधिकारिक प्रमाणित मार्केट मेकर बैज साप्ताहिक मर्चेंट रैंक से अलग है: (1) 2026-11-10 से मार्केट मेकर शुल्क रिबेट स्थायी रूप से समाप्त कर दिया गया है (बीटा में भी कोई रिबेट नहीं दिया गया); मार्केट मेकर केवल बिड-आस्क स्प्रेड से कमाते हैं और टेकर शुल्क 1% ही रहता है; (2) योग्यता: AiLGNS/DAI या LGNS/DAI ऑर्डरबुक में दैनिक औसत >= 10,000 DAI के लिमिट ऑर्डर (हर 5 मिनट में सैंपलिंग); (3) वर्तमान स्थिति: #/lp बैच मार्केट-मेकर पेज फिलहाल रखरखाव के लिए रुका है (मौजूदा खुले ऑर्डर सामान्य रूप से चलते रहते हैं), और ट्रेडर्स सीधे #/otc या #/trade पर 0% मेकर शुल्क से लिमिट ऑर्डर लगा सकते हैं, जबकि पंजीकृत आधिकारिक मार्केट-मेकिंग वॉलेट्स (0x98dc516992437ad3c750bc7fd9916624599c324c, 0x3b528845f03a46016bed5f1b9178707b7ac277bb) पर यह बैज सक्रिय है।"
+            ],
+            [
+              "4. #/scan बैज प्राथमिकता और धोखाधड़ी से बचाव",
+              "रीड-ओनली एक्सप्लोरर https://ailgns.dev/#/scan में 'प्रमाणित मार्केट मेकर > साप्ताहिक मर्चेंट बैज' क्रम से दिखाया जाता है। ये बैज केवल पिछले ऑन-चेन वॉल्यूम या ऑर्डर गहराई दर्शाते हैं और निजी वॉलेट ट्रांसफर की गारंटी नहीं देते। DM में 'पैसे देकर वेरिफाइड मर्चेंट/व्हेल बैज बनवाने', 'डिपॉजिट पर दैनिक मार्केट मेकर रिबेट' या 'बिना डोमेन 50 DAI वॉल्यूम बूस्ट' का झांसा देने वाले 100% ठग हैं।"
+            ]
+          ],
+          "faq": [
+            [
+              "OTC पर 50 DAI से अधिक ट्रेड करने के बाद भी मेरा नाम #/rank में क्यों नहीं दिख रहा?",
+              "दो नियम अनिवार्य हैं: प्रत्येक एकल ट्रेड कम से कम 50 DAI का होना चाहिए और वॉलेट में कम से कम 1 .ailgns डोमेन होना चाहिए। डोमेन लेने के 1 घंटे के भीतर रैंक अपने आप जुड़ जाती है।"
+            ],
+            [
+              "साप्ताहिक मर्चेंट बैज (स्टोर व्हेल / वेरिफाइड मर्चेंट) में क्या मेकर ऑर्डर भी गिने जाते हैं?",
+              "हाँ। हर सोमवार 00:00 (UTC+8) पिछले सप्ताह के मेकर व टेकर दोनों OTC वॉल्यूम के आधार पर #1 स्टोर व्हेल से लेकर #21+ (>= 1,000 DAI) वेरिफाइड मर्चेंट तक बैज तय होते हैं।"
+            ],
+            [
+              "क्या प्रमाणित मार्केट मेकर बनने पर प्लेटफॉर्म अलग से शुल्क रिबेट देता है?",
+              "नहीं। मार्केट मेकर रिबेट 2026-11-10 को स्थायी रूप से रद्द हो चुका है; कमाई केवल ऑर्डरबुक स्प्रेड से होती है और #/lp बैच टूल अभी रखरखाव में है।"
+            ],
+            [
+              "क्या #/rank का सुप्रीम किंग और साप्ताहिक स्टोर व्हेल एक ही रैंकिंग हैं?",
+              "नहीं। #/rank टोटल बोर्ड लॉन्च से अब तक का कुल OTC वॉल्यूम गिनता है (1,000,000 DAI पर सुप्रीम VIP और मिलियन क्लब), जबकि स्टोर व्हेल केवल पिछले 1 सप्ताह का वॉल्यूम देखता है।"
+            ],
+            [
+              "क्या किसी वेरिफाइड मर्चेंट या मार्केट मेकर बैज वाले वॉलेट को सीधे निजी ट्रांसफर करना सुरक्षित है?",
+              "नहीं। बैज निजी ऑफ-कॉन्ट्रैक्ट लेनदेन की सुरक्षा नहीं देते; हमेशा https://ailgns.dev के सार्वजनिक नॉन-कस्टोडियल एस्क्रो कॉन्ट्रैक्ट से ही ट्रेड करें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "onchain-ddz-escrow-mahjong-guandan-room-cards-and-pixel-burn",
       "section": "basics",
       "updated": "2026-12-16",

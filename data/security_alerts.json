@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-merchant-badge-and-mm-rebate-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「付费代办镇店巨鲸/认证商家牌子」与「做市商每日高额返佣」私聊诈骗",
+        "骗子利用用户对 #/rank 荣耀榜、每周商家牌子或「👑 官方认证做市商」规则不熟悉，在私聊兜售“付费内部购买认证商家/镇店巨鲸徽章”“代刷 50 DAI 免域名上榜”，或谎称“交保证金即可开通官方做市商每日返佣分成”，诱导转账或签授权。",
+        "防骗核验：① 荣耀榜（#/rank）与每周商家认证完全按链上 OTC 真实成交自动核算（需单笔 ≥ 50 DAI 且持至少 1 枚 .ailgns 域名，商家周榜周一 0 点自动轮换），绝不收费代办；② 做市返佣已于 2026-11-10 永久取消且 #/lp 处于维护状态，官方从未推出任何收费“返佣通道”；③ 任何徽章均不担保私下直转交易，一律在 https://ailgns.dev 托管合约内成交并用 https://ailgns.dev/#/scan 核验。"
+      ],
+      "en": [
+        "Fake 'Paid Merchant/Whale Badge Upgrade' & 'Market Maker Daily Fee Rebate' DM Scams",
+        "Scammers target traders unfamiliar with #/rank, weekly merchant badges, or the Official Certified Market Maker title by offering 'paid Verified Merchant or Store Whale badge upgrades', 'no-domain 50 DAI rank boosting', or 'deposit-activated daily Market Maker fee rebates' via private DMs.",
+        "Defense Rules: (1) #/rank tiers and Monday 00:00 UTC+8 merchant badges are computed strictly from real escrow fills (>= 50 DAI single fills and >= 1 .ailgns domain held) and are never for sale; (2) Market maker fee rebates were permanently canceled on 2026-11-10 and #/lp is currently paused for maintenance; (3) Badges never underwrite private wallet transfers—trade only inside public escrow contracts on https://ailgns.dev and verify via https://ailgns.dev/#/scan."
+      ],
+      "ko": [
+        "가짜 '유료 인증 상인·고래 배지 발급' 및 '마켓메이커 일일 수수료 리베이트' DM 사기",
+        "사기범들이 #/rank 명예의 전당, 주간 상인 배지 또는 공식 인증 마켓메이커 규칙을 악용해 '인증 상인/고래 배지 유료 대행', '도메인 없이 50 DAI 순위 작업', '보증금 입금 시 마켓메이커 일일 리베이트 개통'을 미끼로 송금과 지갑 서명을 요구합니다.",
+        "방어 수칙: ① #/rank 및 월요일 주간 상인 배지는 실제 에스크로 체결(건당 50 DAI 이상·.ailgns 도메인 보유)만으로 자동 산정되며 유료 발급이 없습니다; ② 마켓메이커 리베이트는 2026-11-10 영구 폐지되었고 #/lp 도구는 점검 중입니다; ③ 배지는 개인 간 직송금을 보증하지 않으므로 https://ailgns.dev 에스크로와 https://ailgns.dev/#/scan 만 이용하세요."
+      ],
+      "hi": [
+        "नकली 'पेड मर्चेंट/व्हेल बैज अपग्रेड' और 'दैनिक मार्केट मेकर रिबेट' DM घोटाला",
+        "ठग #/rank ऑनर हॉल, साप्ताहिक मर्चेंट बैज या प्रमाणित मार्केट मेकर नियमों से अनजान ट्रेडर्स को DM में 'पैसे देकर वेरिफाइड मर्चेंट/स्टोर व्हेल बैज दिलाने', 'बिना डोमेन 50 DAI रैंक बूस्ट' या 'डिपॉजिट पर दैनिक मार्केट मेकर शुल्क रिबेट' का झांसा देकर फंड व अप्रूवल चुराते हैं।",
+        "बचाव नियम: (1) #/rank और सोमवार के मर्चेंट बैज केवल वास्तविक एस्क्रो ट्रेड (>= 50 DAI प्रति सौदा और >= 1 .ailgns डोमेन) से स्वतः तय होते हैं और पैसे से नहीं खरीदे जा सकते; (2) मार्केट मेकर रिबेट 2026-11-10 से स्थायी रूप से बंद है और #/lp रखरखाव में है; (3) निजी ट्रांसफर कभी न करें—केवल https://ailgns.dev एस्क्रो व https://ailgns.dev/#/scan का उपयोग करें।"
+      ]
+    },
+    {
       "id": "fake-perp-relay-route-and-depository-phishing",
       "severity": "high",
       "zh": [

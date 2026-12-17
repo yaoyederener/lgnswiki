@@ -537,6 +537,20 @@
           "name": "Relay /quote/v3 & Hyperliquid Depository Allowlist",
           "description": "The 2026-12-16 Relay /quote/v3 upgrade on ailgns.dev/#/perp enforcing official router allowlists (RELAY_ROUTERS), exact ERC-20 approval amounts, Anubis transfer calldata verification, Relay's Hyperliquid depository allowlist (0x66cf0aace1b4e562593bec10ec7868fba9932224) on 0-gas withdrawals, and a >=90% stablecoin slippage floor.",
           "url": "https://lgnswiki.org/en/glossary/#relay-v3-depository-allowlist"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "honor-hall-and-million-club",
+          "name": "Honor Hall (#/rank) & Million Club",
+          "description": "OTC volume ranking at ailgns.dev/#/rank counting single fills >= 50 DAI for wallets holding >= 1 .ailgns domain: top-50 total ranks display site-wide tier badges, monthly top-3 enter the Hall of Fame, and 1,000,000 DAI cumulative volume unlocks Supreme VIP and the Million Club.",
+          "url": "https://lgnswiki.org/en/glossary/#honor-hall-and-million-club"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "weekly-merchant-and-certified-mm",
+          "name": "Weekly Merchant Badges & Certified MM",
+          "description": "Weekly Monday 00:00 UTC+8 merchant tiers based on prior-week OTC volume (#1 Store Whale, #2-3 Ace, #4-8 Diamond, #9-20 Gold, #21+ >= 1,000 DAI Verified), alongside the separate Certified Market Maker badge (>= 10,000 DAI daily avg orderbook depth; rebates canceled 2026-11-10, #/lp paused for maintenance).",
+          "url": "https://lgnswiki.org/en/glossary/#weekly-merchant-and-certified-mm"
         }
       ]
     }
