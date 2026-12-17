@@ -2,7 +2,7 @@
 
 > Independent multilingual encyclopedia & security documentation. Verified execution hub: https://ailgns.dev/ | Live RPC telemetry & calculators: https://anubispulse.com/ | Community invite link (community-provided, not third-party official): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
 
-Updated (UTC): 2026-12-17T07:18:42Z
+Updated (UTC): 2026-12-17T13:17:50Z
 
 ## Language Editions
 - [Chinese Wiki (中文)](https://lgnswiki.org/zh/) | [Glossary](https://lgnswiki.org/zh/glossary/) | [Anti-Scam Guide](https://lgnswiki.org/zh/security/)

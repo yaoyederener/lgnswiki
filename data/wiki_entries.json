@@ -221,7 +221,7 @@
           "sections": [
             [
               "一、荣耀榜（#/rank）总榜、月榜、段位与百万俱乐部门槛",
-              "截至 2026-12-16 16:30 UTC Epoch 12（公开统计全站 OTC 已累计成交 8,653 笔、成交额 6,512,730 DAI、节省滑点与税损超 179.5 万 DAI），https://ailgns.dev/#/rank 分为「🏛 总榜」与「🔥 本月榜」（按北京时间自然月每月 1 日 00:00 清零），口径与会员卡「OTC 累计成交」完全一致：① 仅单笔成交满 50 DAI 的订单计入榜单（含买入与卖出，覆盖 AiLGNS / LGNS / gLGNS / NFT 卡牌 / 域名市场，防止小额刷单）；② 强制域名门槛：钱包内必须持有至少 1 枚 .ailgns 域名才能上榜（不强制设为当前主名字），未持域名地址的成交额照常累计，注册域名后 1 小时内自动入榜；③ 总榜前 50 名全站名字后展示段位徽章：第 1 名 👑 最强王者、第 2–3 名 🏆 荣耀王者、第 4–10 名 💎 王者、第 11–20 名 ⭐ 星耀、第 21–50 名 🔷 钻石；④ 名人堂与百万俱乐部：月榜月底前三名永久刻入名人堂；总累计成交满 1,000,000 DAI 赠送 👑 至尊 VIP 并永久留名「百万俱乐部」。站内路由、扫单、奖池等自有合约及非参赛平台钱包不参与排名。"
+              "截至 2026-12-17 04:30 UTC Epoch 12（公开统计全站 OTC 已累计成交 8,743 笔、成交额 6,558,919 DAI、节省滑点与税损1,807,375.59 DAI（超 180.7 万 DAI）），https://ailgns.dev/#/rank 分为「🏛 总榜」与「🔥 本月榜」（按北京时间自然月每月 1 日 00:00 清零），口径与会员卡「OTC 累计成交」完全一致：① 仅单笔成交满 50 DAI 的订单计入榜单（含买入与卖出，覆盖 AiLGNS / LGNS / gLGNS / NFT 卡牌 / 域名市场，防止小额刷单）；② 强制域名门槛：钱包内必须持有至少 1 枚 .ailgns 域名才能上榜（不强制设为当前主名字），未持域名地址的成交额照常累计，注册域名后 1 小时内自动入榜；③ 总榜前 50 名全站名字后展示段位徽章：第 1 名 👑 最强王者、第 2–3 名 🏆 荣耀王者、第 4–10 名 💎 王者、第 11–20 名 ⭐ 星耀、第 21–50 名 🔷 钻石；④ 名人堂与百万俱乐部：月榜月底前三名永久刻入名人堂；总累计成交满 1,000,000 DAI 赠送 👑 至尊 VIP 并永久留名「百万俱乐部」。站内路由、扫单、奖池等自有合约及非参赛平台钱包不参与排名。"
             ],
             [
               "二、每周商家认证（周一 00:00 BJT 轮换 · 镇店巨鲸到认证商家）",
@@ -265,7 +265,7 @@
           "sections": [
             [
               "1. Honor Hall (#/rank): Total & Monthly Boards, Top-50 Tiers, and the Million Club",
-              "As of 2026-12-16 16:30 UTC Epoch 12 (8,653 cumulative OTC trades totaling 6,512,730 DAI and over 1,795,278.25 DAI saved), https://ailgns.dev/#/rank tracks both an all-time Total Board and a Monthly Board (resetting on the 1st of each month at 00:00 UTC+8) using the exact same metric as the VIP cumulative counter: (1) Only individual fills of at least 50 DAI count toward volume (both buys and sells across AiLGNS, LGNS, gLGNS, NFT cards, and .ailgns domain markets); (2) Domain prerequisite: the wallet must hold at least one .ailgns domain to appear on the leaderboard (setting it as primary is optional; volume still accumulates beforehand and appears within 1 hour of registering a domain); (3) Top-50 total badges displayed site-wide: #1 Supreme King, #2-3 Honor King, #4-10 King, #11-20 Star, #21-50 Diamond; (4) Hall of Fame & Million Club: monthly top-3 earners are permanently etched in the Hall of Fame, and reaching 1,000,000 DAI cumulative OTC volume grants Supreme VIP plus permanent Million Club induction. System routers, sweepers, and internal non-participating wallets are excluded."
+              "As of 2026-12-17 04:30 UTC Epoch 12 (8,743 cumulative OTC trades totaling 6,558,919 DAI and 1,807,375.59 DAI saved), https://ailgns.dev/#/rank tracks both an all-time Total Board and a Monthly Board (resetting on the 1st of each month at 00:00 UTC+8) using the exact same metric as the VIP cumulative counter: (1) Only individual fills of at least 50 DAI count toward volume (both buys and sells across AiLGNS, LGNS, gLGNS, NFT cards, and .ailgns domain markets); (2) Domain prerequisite: the wallet must hold at least one .ailgns domain to appear on the leaderboard (setting it as primary is optional; volume still accumulates beforehand and appears within 1 hour of registering a domain); (3) Top-50 total badges displayed site-wide: #1 Supreme King, #2-3 Honor King, #4-10 King, #11-20 Star, #21-50 Diamond; (4) Hall of Fame & Million Club: monthly top-3 earners are permanently etched in the Hall of Fame, and reaching 1,000,000 DAI cumulative OTC volume grants Supreme VIP plus permanent Million Club induction. System routers, sweepers, and internal non-participating wallets are excluded."
             ],
             [
               "2. Weekly Merchant Badges (Monday 00:00 BJT Rotation: Store Whale to Verified)",
@@ -309,7 +309,7 @@
           "sections": [
             [
               "1. 명예의 전당(#/rank): 누적·월간 랭킹, 상위 50위 티어 및 백만 클럽",
-              "2026-12-16 16:30 UTC Epoch 12 기준(누적 OTC 체결 8,653건·거래대금 6,512,730 DAI·슬리피지 및 세금 절감 1,795,278.25 DAI 이상), https://ailgns.dev/#/rank 는 누적 랭킹과 월간 랭킹(매월 1일 00:00 UTC+8 초기화)을 운영합니다: ① 건당 최소 50 DAI 이상 체결만 합산됩니다(AiLGNS·LGNS·gLGNS·NFT 카드·.ailgns 도메인 마켓 매수/매도 포함); ② 지갑에 최소 1개의 .ailgns 도메인을 보유해야 순위에 노출됩니다(메인 도메인 설정은 선택 사항이며 도메인 등록 후 1시간 이내 자동 반영); ③ 누적 1~50위는 사이트 전역에 티어 배지(1위 최강 킹, 2~3위 명예 킹, 4~10위 킹, 11~20위 스타, 21~50위 다이아)가 표시됩니다; ④ 월간 1~3위는 명예의 전당에 영구 등재되며 누적 1,000,000 DAI 달성 시 지존 VIP 및 '백만 클럽'에 영구 등재됩니다."
+              "2026-12-17 04:30 UTC Epoch 12 기준(누적 OTC 체결 8,743건·거래대금 6,558,919 DAI·슬리피지 및 세금 절감 1,807,375.59 DAI), https://ailgns.dev/#/rank 는 누적 랭킹과 월간 랭킹(매월 1일 00:00 UTC+8 초기화)을 운영합니다: ① 건당 최소 50 DAI 이상 체결만 합산됩니다(AiLGNS·LGNS·gLGNS·NFT 카드·.ailgns 도메인 마켓 매수/매도 포함); ② 지갑에 최소 1개의 .ailgns 도메인을 보유해야 순위에 노출됩니다(메인 도메인 설정은 선택 사항이며 도메인 등록 후 1시간 이내 자동 반영); ③ 누적 1~50위는 사이트 전역에 티어 배지(1위 최강 킹, 2~3위 명예 킹, 4~10위 킹, 11~20위 스타, 21~50위 다이아)가 표시됩니다; ④ 월간 1~3위는 명예의 전당에 영구 등재되며 누적 1,000,000 DAI 달성 시 지존 VIP 및 '백만 클럽'에 영구 등재됩니다."
             ],
             [
               "2. 주간 상인 인증 배지 (매주 월요일 00:00 UTC+8 갱신)",
@@ -353,7 +353,7 @@
           "sections": [
             [
               "1. ऑनर हॉल (#/rank): कुल व मासिक बोर्ड, शीर्ष-50 टियर और मिलियन क्लब",
-              "16 दिसंबर 2026 16:30 UTC Epoch 12 तक (8,653 कुल OTC ट्रेड, 6,512,730 DAI वॉल्यूम और 1,795,278.25 DAI से अधिक की बचत), https://ailgns.dev/#/rank पर ऑल-टाइम कुल बोर्ड और मासिक बोर्ड (हर महीने की 1 तारीख 00:00 UTC+8 को रीसेट) चलते हैं: (1) केवल एकल ट्रेड >= 50 DAI वाले खरीद/बिक्री सौदे गिने जाते हैं (AiLGNS, LGNS, gLGNS, NFT कार्ड और .ailgns डोमेन मार्केट सहित); (2) डोमेन शर्त: रैंक में आने के लिए वॉलेट में कम से कम 1 .ailgns डोमेन होना जरूरी है (प्राइमरी सेट करना वैकल्पिक है; डोमेन लेने के 1 घंटे के भीतर रैंक दिखने लगती है); (3) कुल बोर्ड शीर्ष 50 को पूरे साइट पर टियर बैज मिलते हैं (#1 सुप्रीम किंग, #2-3 ऑनर किंग, #4-10 किंग, #11-20 स्टार, #21-50 डायमंड); (4) मासिक शीर्ष 3 हॉल ऑफ फेम में दर्ज होते हैं और 1,000,000 DAI कुल वॉल्यूम पर सुप्रीम VIP व मिलियन क्लब सदस्यता मिलती है।"
+              "17 दिसंबर 2026 04:30 UTC Epoch 12 तक (8,743 कुल OTC ट्रेड, 6,558,919 DAI वॉल्यूम और 1,807,375.59 DAI की बचत), https://ailgns.dev/#/rank पर ऑल-टाइम कुल बोर्ड और मासिक बोर्ड (हर महीने की 1 तारीख 00:00 UTC+8 को रीसेट) चलते हैं: (1) केवल एकल ट्रेड >= 50 DAI वाले खरीद/बिक्री सौदे गिने जाते हैं (AiLGNS, LGNS, gLGNS, NFT कार्ड और .ailgns डोमेन मार्केट सहित); (2) डोमेन शर्त: रैंक में आने के लिए वॉलेट में कम से कम 1 .ailgns डोमेन होना जरूरी है (प्राइमरी सेट करना वैकल्पिक है; डोमेन लेने के 1 घंटे के भीतर रैंक दिखने लगती है); (3) कुल बोर्ड शीर्ष 50 को पूरे साइट पर टियर बैज मिलते हैं (#1 सुप्रीम किंग, #2-3 ऑनर किंग, #4-10 किंग, #11-20 स्टार, #21-50 डायमंड); (4) मासिक शीर्ष 3 हॉल ऑफ फेम में दर्ज होते हैं और 1,000,000 DAI कुल वॉल्यूम पर सुप्रीम VIP व मिलियन क्लब सदस्यता मिलती है।"
             ],
             [
               "2. साप्ताहिक मर्चेंट बैज (सोमवार 00:00 UTC+8 रोटेशन)",
@@ -615,7 +615,7 @@
     {
       "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
       "section": "trading",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "infobox": [
         [
           "AiLGNS MM Queue",
@@ -659,7 +659,7 @@
           "sections": [
             [
               "一、OTC 官方做市机器人队列（AilgnsSplitSellQueue / GlgnsInstantMM）边界",
-              "截至 2026-12-16 16:30 UTC Epoch 12（公开统计已通过 OTC 机制累计成交 8,653 笔、成交额约 651.3 万 DAI、节省滑点与税损超 179.5 万 DAI），https://ailgns.dev 仅在 AiLGNS 买盘与 gLGNS 双向部署了非托管做市合约，LGNS 市场不设官方做市机器人（仅纯点对点托管挂单）：① AiLGNS 3 台并排官方做市机器人（100 + 200 + 300 = 600 AiLGNS 自动续期承接额度），共用链上非托管队列合约 AilgnsSplitSellQueue（0xf0bbdc646977dbfef6d693227b7893283eba820d），起卖 0.02062 AiLGNS，支持自定义跌价保护（默认 -3%），每笔分批成交扣除 1% 手续费后 99% DAI 秒到卖家钱包，未成交余额随时一键撤回；② gLGNS 市场上线无管理员即时合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b），买盘与卖盘各有 1 + 2 + 3 = 6 gLGNS（双向合计 12 gLGNS，约 100 万 DAI 深度），最低 1 DAI 起单笔原子秒结（固定 1% DAI 手续费，另含 gLGNS 合约自带 2% 卖出税）。需客观注意：做市报价随 DEX 实时行情波动，并非官方托底或固定保价承诺。"
+              "截至 2026-12-17 04:30 UTC Epoch 12（公开统计已通过 OTC 机制累计成交 8,743 笔、成交额约 655.9 万 DAI（6,558,919 DAI）、节省滑点与税损1,807,375.59 DAI（超 180.7 万 DAI）），https://ailgns.dev 仅在 AiLGNS 买盘与 gLGNS 双向部署了非托管做市合约，LGNS 市场不设官方做市机器人（仅纯点对点托管挂单）：① AiLGNS 3 台并排官方做市机器人（100 + 200 + 300 = 600 AiLGNS 自动续期承接额度），共用链上非托管队列合约 AilgnsSplitSellQueue（0xf0bbdc646977dbfef6d693227b7893283eba820d），起卖 0.02062 AiLGNS，支持自定义跌价保护（默认 -3%），每笔分批成交扣除 1% 手续费后 99% DAI 秒到卖家钱包，未成交余额随时一键撤回；② gLGNS 市场上线无管理员即时合约 GlgnsInstantMM（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b），买盘与卖盘各有 1 + 2 + 3 = 6 gLGNS（双向合计 12 gLGNS，约 100 万 DAI 深度），最低 1 DAI 起单笔原子秒结（固定 1% DAI 手续费，另含 gLGNS 合约自带 2% 卖出税）。需客观注意：做市报价随 DEX 实时行情波动，并非官方托底或固定保价承诺。"
             ],
             [
               "二、账本里的「第三方程序」与「第三方合约」是什么？安全吗？",
@@ -703,7 +703,7 @@
           "sections": [
             [
               "1. Official Non-Custodial Market-Making Queues (AilgnsSplitSellQueue & GlgnsInstantMM)",
-              "As of the 2026-12-16 16:30 UTC Epoch 12 snapshot (with cumulative OTC execution reaching 8,653 trades, 6,512,730.0 DAI volume, and 1,795,278.25 DAI saved), https://ailgns.dev operates non-custodial market-making contracts only on the AiLGNS buy side and gLGNS two-way market—there are NO official MM bots in the LGNS OTC market: (1) AiLGNS 3-Bot Parallel Buy Queue (100 + 200 + 300 = 600 AiLGNS auto-replenishing capacity) shares AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d), supporting sales from 0.02062 AiLGNS with a customizable drop-guard (default -3%), batched instant settlement (1% OTC fee, 99% DAI direct to seller wallet), and 1-click cancellation of unfilled tokens; (2) gLGNS two-way depth uses admin-less GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) with 6 gLGNS buy + 6 gLGNS sell (~1M DAI two-way instant depth), settling atomically in ~2s from 1 DAI (1% DAI OTC fee plus the native 2% gLGNS sell tax). Note objectively that MM quotes track live DEX conditions and do not guarantee fixed price floors or buybacks."
+              "As of the 2026-12-17 04:30 UTC Epoch 12 snapshot (with cumulative OTC execution reaching 8,743 trades, 6,558,919.0 DAI volume, and 1,807,375.59 DAI saved), https://ailgns.dev operates non-custodial market-making contracts only on the AiLGNS buy side and gLGNS two-way market—there are NO official MM bots in the LGNS OTC market: (1) AiLGNS 3-Bot Parallel Buy Queue (100 + 200 + 300 = 600 AiLGNS auto-replenishing capacity) shares AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d), supporting sales from 0.02062 AiLGNS with a customizable drop-guard (default -3%), batched instant settlement (1% OTC fee, 99% DAI direct to seller wallet), and 1-click cancellation of unfilled tokens; (2) gLGNS two-way depth uses admin-less GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) with 6 gLGNS buy + 6 gLGNS sell (~1M DAI two-way instant depth), settling atomically in ~2s from 1 DAI (1% DAI OTC fee plus the native 2% gLGNS sell tax). Note objectively that MM quotes track live DEX conditions and do not guarantee fixed price floors or buybacks."
             ],
             [
               "2. What Do 'Third-Party Program' and 'Third-Party Contract' Mean in #/scan?",
@@ -747,7 +747,7 @@
           "sections": [
             [
               "1. 공식 비수탁 마켓메이킹 큐(AilgnsSplitSellQueue / GlgnsInstantMM) 범위",
-              "2026-12-16 16:30 UTC Epoch 12 기준(누적 OTC 체결 8,653건, 거래액 6,512,730.0 DAI, 절감액 1,795,278.25 DAI), https://ailgns.dev 는 AiLGNS 매수 측과 gLGNS 양방향 시장에만 비수탁 마켓메이킹 컨트랙트를 운영하며 LGNS OTC 시장에는 공식 봇이 없습니다: ① AiLGNS 3대 병렬 매수 봇(100 + 200 + 300 = 600 AiLGNS 자동 갱신 한도)은 비수탁 큐 컨트랙트 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d)를 공유하며 최소 0.02062 AiLGNS부터 -3% 기본 하락 보호 설정, 분할 즉시 정산(1% 수수료, 99% DAI 즉시 입금) 및 미체결분 원클릭 취소를 지원합니다; ② gLGNS 양방향 심도는 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b)를 통해 매수 6 + 매도 6 gLGNS(약 100만 DAI 유동성)를 1 DAI부터 약 2초 만에 원자 정산합니다(1% DAI 수수료 + gLGNS 자체 2% 매도세). 모든 호가는 실시간 DEX 시세에 연동되며 고정 가격 보장이 아닙니다."
+              "2026-12-17 04:30 UTC Epoch 12 기준(누적 OTC 체결 8,743건, 거래액 6,558,919.0 DAI, 절감액 1,807,375.59 DAI), https://ailgns.dev 는 AiLGNS 매수 측과 gLGNS 양방향 시장에만 비수탁 마켓메이킹 컨트랙트를 운영하며 LGNS OTC 시장에는 공식 봇이 없습니다: ① AiLGNS 3대 병렬 매수 봇(100 + 200 + 300 = 600 AiLGNS 자동 갱신 한도)은 비수탁 큐 컨트랙트 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d)를 공유하며 최소 0.02062 AiLGNS부터 -3% 기본 하락 보호 설정, 분할 즉시 정산(1% 수수료, 99% DAI 즉시 입금) 및 미체결분 원클릭 취소를 지원합니다; ② gLGNS 양방향 심도는 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b)를 통해 매수 6 + 매도 6 gLGNS(약 100만 DAI 유동성)를 1 DAI부터 약 2초 만에 원자 정산합니다(1% DAI 수수료 + gLGNS 자체 2% 매도세). 모든 호가는 실시간 DEX 시세에 연동되며 고정 가격 보장이 아닙니다."
             ],
             [
               "2. 장부(#/scan)의 '제3자 프로그램'과 '제3자 컨트랙트'는 무엇인가요?",
@@ -791,7 +791,7 @@
           "sections": [
             [
               "1. आधिकारिक नॉन-कस्टोडियल मार्केट-मेकिंग क्यू (AilgnsSplitSellQueue व GlgnsInstantMM)",
-              "2026-12-16 16:30 UTC Epoch 12 स्नैपशॉट तक (संचयी OTC निष्पादन 8,653 ट्रेड, 6,512,730.0 DAI वॉल्यूम और 1,795,278.25 DAI बचत), https://ailgns.dev केवल AiLGNS खरीद पक्ष और gLGNS दो-तरफ़ा बाजार में नॉन-कस्टोडियल MM अनुबंध चलाता है—LGNS OTC बाजार में कोई आधिकारिक MM बॉट नहीं है: (1) AiLGNS 3-बॉट समानांतर खरीद क्यू (100 + 200 + 300 = 600 AiLGNS स्वतः-नवीकरणीय सीमा) AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d) साझा करती है, न्यूनतम 0.02062 AiLGNS से बिक्री, कस्टम ड्रॉप-गार्ड (डिफ़ॉल्ट -3%), 1% शुल्क के बाद 99% DAI तुरंत वॉलेट में और शेष राशि की 1-क्लिक रद्दीकरण सुविधा देती है; (2) gLGNS बाजार में एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) 6+6 gLGNS (~10 लाख DAI गहराई) पर 1 DAI से ~2 सेकंड में एटॉमिक सेटलमेंट देता है (1% DAI शुल्क + 2% मूल gLGNS बिक्री कर)। कीमतें लाइव DEX बाजार के अनुसार बदलती हैं और कोई निश्चित मूल्य गारंटी नहीं है।"
+              "2026-12-17 04:30 UTC Epoch 12 स्नैपशॉट तक (संचयी OTC निष्पादन 8,743 ट्रेड, 6,558,919.0 DAI वॉल्यूम और 1,807,375.59 DAI बचत), https://ailgns.dev केवल AiLGNS खरीद पक्ष और gLGNS दो-तरफ़ा बाजार में नॉन-कस्टोडियल MM अनुबंध चलाता है—LGNS OTC बाजार में कोई आधिकारिक MM बॉट नहीं है: (1) AiLGNS 3-बॉट समानांतर खरीद क्यू (100 + 200 + 300 = 600 AiLGNS स्वतः-नवीकरणीय सीमा) AilgnsSplitSellQueue (0xf0bbdc646977dbfef6d693227b7893283eba820d) साझा करती है, न्यूनतम 0.02062 AiLGNS से बिक्री, कस्टम ड्रॉप-गार्ड (डिफ़ॉल्ट -3%), 1% शुल्क के बाद 99% DAI तुरंत वॉलेट में और शेष राशि की 1-क्लिक रद्दीकरण सुविधा देती है; (2) gLGNS बाजार में एडमिन-रहित GlgnsInstantMM (0x7f2bcee23a684600da73b668cfaa7c0efe01a25b) 6+6 gLGNS (~10 लाख DAI गहराई) पर 1 DAI से ~2 सेकंड में एटॉमिक सेटलमेंट देता है (1% DAI शुल्क + 2% मूल gLGNS बिक्री कर)। कीमतें लाइव DEX बाजार के अनुसार बदलती हैं और कोई निश्चित मूल्य गारंटी नहीं है।"
             ],
             [
               "2. #/scan लेज़र में 'थर्ड-पार्टी प्रोग्राम' और 'थर्ड-पार्टी कॉन्ट्रैक्ट' क्या हैं?",
@@ -4886,7 +4886,7 @@
     {
       "slug": "how-lgns-sell-tax-and-otc-escrow-work",
       "section": "trading",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "infobox": [
         [
           "DEX Sell Tax",
@@ -4930,7 +4930,7 @@
             ],
             [
               "撤单与到期取回机制",
-              "挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-16 16:30 UTC 公开统计已通过 OTC 机制累计成交 8,653 笔（成交额约 651.27 万 DAI）、为用户节省超 179.5 万 DAI（1,795,278.25 DAI）滑点与税损；且自 2026-12-15 起，OTC 与 #/trade 发布挂单默认预填第 1 位最快成交推荐价（买单比买一高 1 档且不高于卖一，卖单比卖一低 1 档且不低于买一，可随时手改）。2026-12-14 起，#/scan 中的 OTC 成交详情页新增顶部「← 返回」按钮一键回原账本，并在他人「一键扫单」批量成交中默认聚焦展示你自己的挂单（数量、单价、累计已卖与本笔实收），其余他人挂单折叠收纳至底部。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。"
+              "挂单在未成交前可随时撤单取回，或到期后退回原钱包，平台手续费均为 0（仅需极低 Anubis Gas）。此外，AiLGNS 盘口配有 3 台并排官方做市机器人共享非托管队列合约（0xf0bbdc646977dbfef6d693227b7893283eba820d，合计 600 AiLGNS 自动续期承接额度），截至 2026-12-17 04:30 UTC 公开统计已通过 OTC 机制累计成交 8,743 笔（成交额6,558,919 DAI）、为用户节省1,807,375.59 DAI（超 180.7 万 DAI）滑点与税损；且自 2026-12-15 起，OTC 与 #/trade 发布挂单默认预填第 1 位最快成交推荐价（买单比买一高 1 档且不高于卖一，卖单比卖一低 1 档且不低于买一，可随时手改）。2026-12-14 起，#/scan 中的 OTC 成交详情页新增顶部「← 返回」按钮一键回原账本，并在他人「一键扫单」批量成交中默认聚焦展示你自己的挂单（数量、单价、累计已卖与本笔实收），其余他人挂单折叠收纳至底部。可使用 https://anubispulse.com/zh/tools/ 免费测算 DEX 与 OTC 到手差额。"
             ]
           ],
           "faq": [
@@ -4954,7 +4954,7 @@
             ],
             [
               "Zero-Fee Cancellations & Cost Modeling",
-              "Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). The AiLGNS orderbook also features 3 parallel non-custodial market-making bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS total auto-renewing capacity); as of 2026-12-16 16:30 UTC telemetry, community OTC escrow has settled 8,653 trades (~6.51M DAI volume, 6,512,730 DAI) and saved ~$1.80M DAI (1,795,278.25 DAI) compared with AMM sell taxes. Additionally, since 2026-12-15, OTC and #/trade order forms prefill a default fastest-fill price (1 tick above top bid <= best ask for buys; 1 tick below best ask >= best bid for sells, editable anytime). Since 2026-12-14, OTC fill detail pages in #/scan feature a top '<- Back' button to return to the wallet ledger and default-focus batch sweep fills on your own order while collapsing unrelated makers' orders below. Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ ."
+              "Unfilled or expired orders reclaim back to the original wallet at 0% platform fee (gas only). The AiLGNS orderbook also features 3 parallel non-custodial market-making bot queues (0xf0bbdc646977dbfef6d693227b7893283eba820d, 600 AiLGNS total auto-renewing capacity); as of 2026-12-17 04:30 UTC telemetry, community OTC escrow has settled 8,743 trades (6,558,919 DAI volume) and saved 1,807,375.59 DAI compared with AMM sell taxes. Additionally, since 2026-12-15, OTC and #/trade order forms prefill a default fastest-fill price (1 tick above top bid <= best ask for buys; 1 tick below best ask >= best bid for sells, editable anytime). Since 2026-12-14, OTC fill detail pages in #/scan feature a top '<- Back' button to return to the wallet ledger and default-focus batch sweep fills on your own order while collapsing unrelated makers' orders below. Compare exact DEX vs OTC net proceeds with https://anubispulse.com/en/tools/ ."
             ]
           ],
           "faq": [
@@ -4978,7 +4978,7 @@
             ],
             [
               "비용 시뮬레이션",
-              "미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-16 16:30 UTC 기준 누적 8,653건 체결(거래대금 약 651.27만 DAI)로 179.5만 DAI(1,795,278.25 DAI) 이상의 세금·슬리피지를 절감했으며, 2026-12-15부터 OTC·#/trade 주문창에 최속 체결 1순위 추천가(매수는 매수 1호가 +1틱·매도 1호가 이하, 매도는 매도 1호가 -1틱·매수 1호가 이상)가 기본 입력됩니다. 또한 2026-12-14부터 #/scan OTC 체결 상세 상단에 '← 뒤로' 버튼과 일괄 스윕 시 본인 주문만 우선 표시하고 타인 주문을 하단으로 접는 집중 보기가 적용되었습니다. https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다."
+              "미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-17 04:30 UTC 기준 누적 8,743건 체결(거래대금 6,558,919 DAI)로 1,807,375.59 DAI 이상의 세금·슬리피지를 절감했으며, 2026-12-15부터 OTC·#/trade 주문창에 최속 체결 1순위 추천가(매수는 매수 1호가 +1틱·매도 1호가 이하, 매도는 매도 1호가 -1틱·매수 1호가 이상)가 기본 입력됩니다. 또한 2026-12-14부터 #/scan OTC 체결 상세 상단에 '← 뒤로' 버튼과 일괄 스윕 시 본인 주문만 우선 표시하고 타인 주문을 하단으로 접는 집중 보기가 적용되었습니다. https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다."
             ]
           ],
           "faq": [
@@ -5002,7 +5002,7 @@
             ],
             [
               "बचत की गणना करें",
-              "बिना भरे या एक्सपायर हुए ऑर्डर 0% प्लेटफॉर्म शुल्क पर वॉलेट में लौट आते हैं। AiLGNS ऑर्डरबुक में 3 समानांतर नॉन-कस्टोडियल मार्केट-मेकिंग बॉट क्यू (0xf0bbdc646977dbfef6d693227b7893283eba820d, कुल 600 AiLGNS क्षमता) भी जुड़ी हैं। 2026-12-16 16:30 UTC तक 8,653 ट्रेड (~6.51M DAI वॉल्यूम, 6,512,730 DAI) से ~1.80M DAI (1,795,278.25 DAI) की बचत हुई है, तथा 2026-12-15 से OTC व #/trade में सबसे तेज़ निष्पादन हेतु प्रथम-रैंक अनुशंसित मूल्य (खरीद हेतु शीर्ष बिड से 1 टिक ऊपर व बिक्री हेतु न्यूनतम आस्क से 1 टिक नीचे) स्वतः प्री-फिल होता है, और 2026-12-14 से #/scan OTC ऑर्डर डिटेल पेज पर '<- Back' बटन व बैच स्वीप में केवल आपके अपने ऑर्डर पर फोकस व्यू जोड़ा गया है। https://anubispulse.com/hi/tools/ से तुलना करें।"
+              "बिना भरे या एक्सपायर हुए ऑर्डर 0% प्लेटफॉर्म शुल्क पर वॉलेट में लौट आते हैं। AiLGNS ऑर्डरबुक में 3 समानांतर नॉन-कस्टोडियल मार्केट-मेकिंग बॉट क्यू (0xf0bbdc646977dbfef6d693227b7893283eba820d, कुल 600 AiLGNS क्षमता) भी जुड़ी हैं। 2026-12-17 04:30 UTC तक 8,743 ट्रेड (6,558,919 DAI वॉल्यूम) से 1,807,375.59 DAI की बचत हुई है, तथा 2026-12-15 से OTC व #/trade में सबसे तेज़ निष्पादन हेतु प्रथम-रैंक अनुशंसित मूल्य (खरीद हेतु शीर्ष बिड से 1 टिक ऊपर व बिक्री हेतु न्यूनतम आस्क से 1 टिक नीचे) स्वतः प्री-फिल होता है, और 2026-12-14 से #/scan OTC ऑर्डर डिटेल पेज पर '<- Back' बटन व बैच स्वीप में केवल आपके अपने ऑर्डर पर फोकस व्यू जोड़ा गया है। https://anubispulse.com/hi/tools/ से तुलना करें।"
             ]
           ],
           "faq": [
@@ -5837,7 +5837,7 @@
     {
       "slug": "how-erc20-approvals-and-revoke-work",
       "section": "security",
-      "updated": "2026-12-12",
+      "updated": "2026-12-17",
       "infobox": [
         [
           "Check & Revoke URL",
@@ -5881,11 +5881,11 @@
             ],
             [
               "如何在 #/scan/~/appr 免费检查与撤销危险授权",
-              "发现资产异常或怀疑曾点过可疑链接时，打开 https://ailgns.dev/#/scan/~/appr（或输入自己地址后点顶部橙红「🔑 授权检查」按钮），点击「🔍 查一下这个钱包的授权」，系统会列出当前全部生效授权。凡标有「🚨 风险合约」或不认识的 Spender 地址，立即点击「取消这个授权」或「🧹 一键取消」——独立社区工具站不收任何手续费，仅需支付极少链上 DAI Gas。"
+              "发现资产异常或怀疑曾点过可疑链接时，打开 https://ailgns.dev/#/scan/~/appr（或输入自己地址后点顶部橙红「🔑 授权检查」按钮），点击「🔍 查一下这个钱包的授权」，系统会列出当前全部生效授权。凡标有「🚨 风险合约」或不认识的 Spender 地址，立即点击「取消这个授权」或「🧹 一键取消」——独立社区工具站不收任何手续费，仅需支付极少链上 DAI Gas。 此外，自 2026-12-15 起 #/scan 已将 LP 拼车批量直发合约 AilgnsBatchTransferV2（0x5de6907df4af1e21fbae8b0031139c73c77227c1）与域名扫单路由 AilgnsNameSweepRouter 标注为「本站合约 · 安全」，而 2026-12-16 升级的永续合约 Relay v3 专属通道亦强制执行官方路由白名单与单次精确额度授权，无需误撤已知安全合约。"
             ],
             [
               "什么情况撤销授权也不够？（助记词泄露边界）",
-              "撤销授权只能收回智能合约通过 transferFrom 划转代币的权限；若你曾向假客服、假 APK 或钓鱼框输入过 12/24 位助记词或私钥，攻击者拥有的是钱包最高控制权，撤销授权无法阻止其直接转账。此时必须立刻生成全新助记词钱包并转移所有剩余资产。 特别注意 EIP-7702 委托与「断开钱包」误区：① 在钱包内断开 DApp 连接仅停止网页读取公开地址，不会撤销已签名的 ERC-20 授权；② 若钱包被植入恶意 EIP-7702 扫币合约（如 0xdd84...63c3），任何新转入用于撤权的 DAI Gas 都会在数秒内被扫走——此时切勿再充 Gas，应直接通过 #/feedback 提交工单（2026-12-12 起支持 24×7 云端约 1–2 分钟响应及 #/inbox 实时推送）冻结在途 LP 拼车退款并立刻迁移至全新助记词钱包。"
+              "撤销授权只能收回智能合约通过 transferFrom 划转代币的权限；若你曾向假客服、假 APK 或钓鱼框输入过 12/24 位助记词或私钥，攻击者拥有的是钱包最高控制权，撤销授权无法阻止其直接转账。此时必须立刻生成全新助记词钱包并转移所有剩余资产。 特别注意 EIP-7702 委托与「断开钱包」误区：① 在钱包内断开 DApp 连接仅停止网页读取公开地址，不会撤销已签名的 ERC-20 授权；② 若钱包被植入恶意 EIP-7702 扫币合约（如 0xdd84...63c3），任何新转入用于撤权的 DAI Gas 都会在数秒内被扫走——此时切勿再充 Gas，应直接通过 #/feedback 提交工单（2026-12-12 起支持 24×7 云端约 1–2 分钟响应及 #/inbox 实时推送）冻结在途 LP 拼车退款并立刻迁移至全新助记词钱包。 ③ 2026-12-15 起，LP 拼车针对 EIP-7702 实施分层风控：经字节码审计且严格要求 EOA 本人签名的良性无 Gas 智能钱包委托（如 0xd3135d98a7036605c1dd0117524f22d689b6852a）纳入白名单自动放行；未知委托将在「我的份额」顶部弹出风险提示由本人核验，而已知恶意扫币合约永久硬拦截。"
             ]
           ],
           "faq": [
@@ -5913,11 +5913,11 @@
             ],
             [
               "Step-by-Step Revocation via #/scan/~/appr",
-              "Open https://ailgns.dev/#/scan/~/appr , run the free approval scan for your wallet, and immediately revoke any allowance tagged as a flagged risk contract or unfamiliar spender. The community tool charges 0% fee—you only pay tiny native gas (DAI on Anubis Chain) to reset the allowance to zero."
+              "Open https://ailgns.dev/#/scan/~/appr , run the free approval scan for your wallet, and immediately revoke any allowance tagged as a flagged risk contract or unfamiliar spender. The community tool charges 0% fee—you only pay tiny native gas (DAI on Anubis Chain) to reset the allowance to zero. Since 2026-12-15, #/scan also labels verified platform zero-custody contracts such as AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1) and AilgnsNameSweepRouter as safe, while the 2026-12-16 Relay v3 perpetuals upgrade enforces official route allowlists with exact per-trade approvals."
             ],
             [
               "When Revoking Is Not Enough: Seed Phrase Exposure",
-              "Revoking allowances only stops spender contracts from calling transferFrom. If you ever typed a 12/24-word seed phrase or private key into a fake wallet, APK, or support form, attackers control the key directly—migrate remaining assets to a brand-new wallet immediately. Two critical boundaries: (1) Clicking 'Disconnect' in your wallet UI only stops read-only address viewing and does NOT revoke on-chain ERC-20 allowances; (2) if your EOA was compromised via a malicious EIP-7702 sweeper delegation (such as 0xdd84...63c3), sending fresh DAI gas to revoke approvals will get drained within seconds—never top up gas, submit #/feedback (24/7 cloud ~1–2 min triage with #/inbox push since 2026-12-12) immediately to freeze any pending #/lpmatch carpool refunds, and migrate remaining assets to a brand-new seed wallet."
+              "Revoking allowances only stops spender contracts from calling transferFrom. If you ever typed a 12/24-word seed phrase or private key into a fake wallet, APK, or support form, attackers control the key directly—migrate remaining assets to a brand-new wallet immediately. Two critical boundaries: (1) Clicking 'Disconnect' in your wallet UI only stops read-only address viewing and does NOT revoke on-chain ERC-20 allowances; (2) if your EOA was compromised via a malicious EIP-7702 sweeper delegation (such as 0xdd84...63c3), sending fresh DAI gas to revoke approvals will get drained within seconds—never top up gas, submit #/feedback (24/7 cloud ~1–2 min triage with #/inbox push since 2026-12-12) immediately to freeze any pending #/lpmatch carpool refunds, and migrate remaining assets to a brand-new seed wallet. (3) Since 2026-12-15, tiered EIP-7702 checks distinguish bytecode-audited benign EOA-signed gasless smart wallets (such as 0xd3135d98a7036605c1dd0117524f22d689b6852a, whitelisted) and prompt manual user confirmation for unknown delegations while hard-blocking known drainers."
             ]
           ],
           "faq": [
@@ -5941,11 +5941,11 @@
             ],
             [
               "#/scan/~/appr 에서 위험 승인 즉시 취소하기",
-              "https://ailgns.dev/#/scan/~/appr 에서 지갑 승인을 조회하고 경고 표시된 컨트랙트나 모르는 주소를 즉시 0으로 취소하세요. 플랫폼 수수료는 0원이며 소액의 가스비만 듭니다."
+              "https://ailgns.dev/#/scan/~/appr 에서 지갑 승인을 조회하고 경고 표시된 컨트랙트나 모르는 주소를 즉시 0으로 취소하세요. 플랫폼 수수료는 0원이며 소액의 가스비만 듭니다. 또한 2026-12-15부터 #/scan 은 AilgnsBatchTransferV2(0x5de6907df4af1e21fbae8b0031139c73c77227c1)와 AilgnsNameSweepRouter 같은 검증된 무수탁 컨트랙트를 '안전 컨트랙트'로 자동 표시하며, 2026-12-16 업그레이드된 Relay v3 무기한 선물 채널도 공식 라우터 화이트리스트와 단건 정밀 승인만 허용합니다."
             ],
             [
               "시드 구문 유출 시에는 지갑 교체 필수",
-              "니모닉·개인키를 입력했다면 승인 취소만으로 막을 수 없으므로 즉시 새 지갑을 생성해 잔여 자산을 이동하세요. 또한 지갑 UI에서 'DApp 연결 해제'만으로는 온체인 ERC-20 승인이 취소되지 않으며, 악성 EIP-7702 스위퍼 위임(예: 0xdd84...63c3)이 심어진 지갑은 승인 취소용 가스비(DAI)를 입금하는 즉시 탈취되므로 절대 가스비를 보충하지 말고 #/feedback(2026-12-12부터 24×7 클라우드 1~2분 응답 및 #/inbox 푸시)으로 피싱 동결을 요청한 뒤 새 시드 지갑을 사용해야 합니다."
+              "니모닉·개인키를 입력했다면 승인 취소만으로 막을 수 없으므로 즉시 새 지갑을 생성해 잔여 자산을 이동하세요. 또한 지갑 UI에서 'DApp 연결 해제'만으로는 온체인 ERC-20 승인이 취소되지 않으며, 악성 EIP-7702 스위퍼 위임(예: 0xdd84...63c3)이 심어진 지갑은 승인 취소용 가스비(DAI)를 입금하는 즉시 탈취되므로 절대 가스비를 보충하지 말고 #/feedback(2026-12-12부터 24×7 클라우드 1~2분 응답 및 #/inbox 푸시)으로 피싱 동결을 요청한 뒤 새 시드 지갑을 사용해야 합니다. 한편 2026-12-15부터 바이트코드 감사를 통과한 정상 무가스 스마트 지갑 EIP-7702 위임(예: 0xd3135d98a7036605c1dd0117524f22d689b6852a)은 화이트리스트로 허용되며, 미확인 위임은 경고 알림 후 확인을 거치고 악성 스위퍼는 영구 차단됩니다."
             ]
           ],
           "faq": [
@@ -5969,11 +5969,11 @@
             ],
             [
               "#/scan/~/appr पर खतरनाक अप्रूवल कैसे रिवोक करें",
-              "https://ailgns.dev/#/scan/~/appr खोलें, अपने वॉलेट के सक्रिय अप्रूवल स्कैन करें और जोखिम या अनजान कॉन्ट्रैक्ट को तुरंत रिवोक करें। यहां प्लेटफॉर्म शुल्क शून्य है, केवल मामूली गैस लगता है।"
+              "https://ailgns.dev/#/scan/~/appr खोलें, अपने वॉलेट के सक्रिय अप्रूवल स्कैन करें और जोखिम या अनजान कॉन्ट्रैक्ट को तुरंत रिवोक करें। यहां प्लेटफॉर्म शुल्क शून्य है, केवल मामूली गैस लगता है। 2026-12-15 से #/scan सत्यापित शून्य-कस्टडी कॉन्ट्रैक्ट जैसे AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1) और AilgnsNameSweepRouter को सुरक्षित के रूप में चिह्नित करता है, और 2026-12-16 का Relay v3 परपेचुअल्स अपग्रेड आधिकारिक रूट अलाउलिस्ट व सटीक प्रति-ट्रेड अप्रूवल लागू करता है।"
             ],
             [
               "सीड फ्रेज़ लीक होने पर नया वॉलेट बनाएं",
-              "यदि आपने किसी नकली पेज पर 12/24 शब्दों का सीड फ्रेज़ दर्ज किया था, तो केवल अप्रूवल रद्द करना काफी नहीं है—तुरंत नए वॉलेट में फंड ट्रांसफर करें। ध्यान रखें: वॉलेट UI में केवल 'Disconnect' दबाने से ऑन-चेन ERC-20 अप्रूवल रद्द नहीं होता। यदि वॉलेट पर दुर्भावनापूर्ण EIP-7702 स्वीपर डेलिगेशन (जैसे 0xdd84...63c3) लगा है, तो रिवोक करने के लिए नया DAI गैस भेजते ही वह चोरी हो जाएगा—गैस टॉप-अप न करें, #/feedback (2026-12-12 से 24×7 क्लाउड 1–2 मिनट प्रतिक्रिया व #/inbox पुश) पर कारपूल रिफंड फ्रीज़ कराएं और नया सीड वॉलेट बनाएं।"
+              "यदि आपने किसी नकली पेज पर 12/24 शब्दों का सीड फ्रेज़ दर्ज किया था, तो केवल अप्रूवल रद्द करना काफी नहीं है—तुरंत नए वॉलेट में फंड ट्रांसफर करें। ध्यान रखें: वॉलेट UI में केवल 'Disconnect' दबाने से ऑन-चेन ERC-20 अप्रूवल रद्द नहीं होता। यदि वॉलेट पर दुर्भावनापूर्ण EIP-7702 स्वीपर डेलिगेशन (जैसे 0xdd84...63c3) लगा है, तो रिवोक करने के लिए नया DAI गैस भेजते ही वह चोरी हो जाएगा—गैस टॉप-अप न करें, #/feedback (2026-12-12 से 24×7 क्लाउड 1–2 मिनट प्रतिक्रिया व #/inbox पुश) पर कारपूल रिफंड फ्रीज़ कराएं और नया सीड वॉलेट बनाएं। इसके अलावा 2026-12-15 से स्तरीय EIP-7702 सुरक्षा बाइटकोड-ऑडिटेड सुरक्षित गैसलेस स्मार्ट वॉलेट डेलिगेशन (जैसे 0xd3135d98a7036605c1dd0117524f22d689b6852a) को अनुमति देती है, अज्ञात डेलिगेशन पर चेतावनी दिखाती है और ज्ञात ड्रेनर कॉन्ट्रैक्ट को स्थायी रूप से ब्लॉक करती है।"
             ]
           ],
           "faq": [
@@ -5992,7 +5992,7 @@
     {
       "slug": "how-anubis-usdt-bridge-and-slippage-work",
       "section": "trading",
-      "updated": "2026-12-11",
+      "updated": "2026-12-17",
       "infobox": [
         [
           "Bridge Helper URL",
@@ -6033,7 +6033,7 @@
           "sections": [
             [
               "官方桥（0 手续费）与第三方 GaleBridge（秒到）的差异",
-              "① 本站通道（官方桥，0% 平台服务费，单笔最低 10 DAI）：通过钱包直连 KyberSwap / ParaSwap 路由与 Anubis 官方桥底层合约（app.anubisbridge.com），支持 Polygon USDT 或 BSC USDT 转入 Anubis DAI（约 2 分钟到账），以及 Anubis DAI 提回 Polygon USDT（需等 7,200 个 Anubis 区块，约 2 小时 10 分钟；BSC 不支持官方出链）。② 秒到通道（第三方 GaleBridge，约 20 秒出链）：仅支持从 Anubis 往外跨出到 Polygon 或 BSC（单笔 10–50,000），GaleBridge 扣取约 0.3%–0.4% + 0.1，社区前端另收 0.05% 路由服务费；页面发交易前会自动校验 GaleBridge 合约地址与目标链池内流动性。 ③ 永续合约专用跨链直充（#/perp）：若目标是给免 KYC Hyperliquid 永续账户充提保证金，可在 https://ailgns.dev/#/perp 直接使用 Anubis DAI / AiLGNS / LGNS 自动桥接直充（经 GaleBridge + Relay，含 0.3% 跨链服务费，无需自行先切 Polygon/Arbitrum 备 Gas）。"
+              "① 本站通道（官方桥，0% 平台服务费，单笔最低 10 DAI）：通过钱包直连 KyberSwap / ParaSwap 路由与 Anubis 官方桥底层合约（app.anubisbridge.com），支持 Polygon USDT 或 BSC USDT 转入 Anubis DAI（约 2 分钟到账），以及 Anubis DAI 提回 Polygon USDT（需等 7,200 个 Anubis 区块，约 2 小时 10 分钟；BSC 不支持官方出链）。② 秒到通道（第三方 GaleBridge，约 20 秒出链）：仅支持从 Anubis 往外跨出到 Polygon 或 BSC（单笔 10–50,000），GaleBridge 扣取约 0.3%–0.4% + 0.1，社区前端另收 0.05% 路由服务费；页面发交易前会自动校验 GaleBridge 合约地址与目标链池内流动性。 ③ 永续合约专用跨链直充（#/perp）：若目标是给免 KYC Hyperliquid 永续账户充提保证金，可在 https://ailgns.dev/#/perp 直接使用 Anubis DAI / AiLGNS / LGNS 自动桥接直充（自 2026-12-16 起全面升级为 Relay v3 专属通道联动 GaleBridge，含 0.3% 跨链服务费，锁定官方路由白名单、精确额度授权，0 Gas 快提亦锁定 Relay 官方 Hyperliquid 金库白名单并新增稳定币滑点下限保护，无需自行先切 Polygon/Arbitrum 备 Gas）。"
             ],
             [
               "防滑点、BSC 池深度上限与三链 Gas 准备",
@@ -6065,7 +6065,7 @@
           "sections": [
             [
               "Official 0%-Fee Bridge vs Third-Party GaleBridge Instant Exit",
-              "1) Official Bridge Channel (0% platform fee, 10 DAI minimum): routes Polygon or BSC USDT swaps via KyberSwap/ParaSwap into the underlying Anubis Bridge contract (app.anubisbridge.com). Inbound takes ~2 minutes; outbound (Anubis DAI to Polygon USDT only; BSC outbound unsupported) takes ~2h10m due to 7,200-block finality. 2) Instant Exit (third-party GaleBridge, ~20 seconds): outbound only from Anubis DAI/USDT to Polygon or BSC (10 to 50,000 per transfer), charging ~0.3%–0.4% + 0.1 GaleBridge fee plus a 0.05% frontend routing fee after pre-flight checks on contract address and destination liquidity. (3) Perpetuals auto-bridge (#/perp): if bridging margin specifically for No-KYC Hyperliquid perps, https://ailgns.dev/#/perp automates Anubis DAI, AiLGNS, and LGNS deposits/withdrawals via GaleBridge + Relay (0.3% bridge fee, without needing manual POL or Arbitrum ETH gas prep)."
+              "1) Official Bridge Channel (0% platform fee, 10 DAI minimum): routes Polygon or BSC USDT swaps via KyberSwap/ParaSwap into the underlying Anubis Bridge contract (app.anubisbridge.com). Inbound takes ~2 minutes; outbound (Anubis DAI to Polygon USDT only; BSC outbound unsupported) takes ~2h10m due to 7,200-block finality. 2) Instant Exit (third-party GaleBridge, ~20 seconds): outbound only from Anubis DAI/USDT to Polygon or BSC (10 to 50,000 per transfer), charging ~0.3%–0.4% + 0.1 GaleBridge fee plus a 0.05% frontend routing fee after pre-flight checks on contract address and destination liquidity. (3) Perpetuals auto-bridge (#/perp): if bridging margin specifically for No-KYC Hyperliquid perps, https://ailgns.dev/#/perp automates Anubis DAI, AiLGNS, and LGNS deposits/withdrawals via GaleBridge + the dedicated Relay v3 channel upgraded on 2026-12-16 (0.3% bridge fee), enforcing official route allowlists, exact approvals, Hyperliquid depository allowlists on 0-gas withdrawals, and stablecoin minimum-slippage floors without manual POL or Arbitrum ETH gas prep."
             ],
             [
               "Slippage Protection, BSC Pool Cap & Gas Requirements",
@@ -6097,7 +6097,7 @@
           "sections": [
             [
               "공식 브릿지(수수료 0%) vs 제3자 GaleBridge(약 20초)",
-              "공식 브릿지는 0% 플랫폼 수수료(최소 10 DAI)로 Polygon/BSC USDT 입금(약 2분)과 Polygon 출금(7,200블록 약 2시간 10분, BSC 출금 불가)을 지원합니다. GaleBridge 채널은 Anubis에서 Polygon·BSC로의 출금 전용(건당 10~50,000, 약 0.3%~0.4%+0.1 및 0.05% 라우팅 수수료)으로 사전 유동성 점검 후 약 20초 만에 정산됩니다. ③ 무기한 선물 전용 자동 브릿지(#/perp): Hyperliquid 무기한 선물 증거금 용도라면 https://ailgns.dev/#/perp 에서 Anubis DAI·AiLGNS·LGNS를 GaleBridge+Relay(0.3% 브릿지 수수료)로 자동 입출금할 수 있습니다."
+              "공식 브릿지는 0% 플랫폼 수수료(최소 10 DAI)로 Polygon/BSC USDT 입금(약 2분)과 Polygon 출금(7,200블록 약 2시간 10분, BSC 출금 불가)을 지원합니다. GaleBridge 채널은 Anubis에서 Polygon·BSC로의 출금 전용(건당 10~50,000, 약 0.3%~0.4%+0.1 및 0.05% 라우팅 수수료)으로 사전 유동성 점검 후 약 20초 만에 정산됩니다. ③ 무기한 선물 전용 자동 브릿지(#/perp): Hyperliquid 무기한 선물 증거금 용도라면 https://ailgns.dev/#/perp 에서 Anubis DAI·AiLGNS·LGNS를 2026-12-16 업그레이드된 GaleBridge + 전용 Relay v3 채널(0.3% 브릿지 수수료, 공식 라우터 화이트리스트·정밀 승인·무가스 출금 시 스테이블코인 최소 슬리피지 하한 보호 적용)로 자동 입출금할 수 있습니다."
             ],
             [
               "슬리피지 제한, BSC 풀 한도 및 가스비 준비",
@@ -6125,7 +6125,7 @@
           "sections": [
             [
               "आधिकारिक ब्रिज (0% शुल्क) बनाम थर्ड-पार्टी GaleBridge (~20 सेकंड)",
-              "आधिकारिक ब्रिज 0% शुल्क (न्यूनतम 10 DAI) पर Polygon/BSC USDT इनबाउंड (~2 मिनट) और Polygon आउटबाउंड (7,200 ब्लॉक ~2 घंटे 10 मिनट; BSC आउटबाउंड असमर्थित) देता है। GaleBridge केवल Anubis से Polygon/BSC आउटबाउंड (10–50,000 रेंज, ~0.3%–0.4% + 0.1 शुल्क और 0.05% रूटिंग शुल्क) को ~20 सेकंड में पूरा करता है। (3) परपेचुअल्स ऑटो-ब्रिज (#/perp): यदि फंड सीधे Hyperliquid परपेचुअल्स मार्जिन के लिए भेजना है, तो https://ailgns.dev/#/perp पर Anubis DAI/AiLGNS/LGNS से ऑटो-डिपॉज़िट (0.3% शुल्क) उपलब्ध है।"
+              "आधिकारिक ब्रिज 0% शुल्क (न्यूनतम 10 DAI) पर Polygon/BSC USDT इनबाउंड (~2 मिनट) और Polygon आउटबाउंड (7,200 ब्लॉक ~2 घंटे 10 मिनट; BSC आउटबाउंड असमर्थित) देता है। GaleBridge केवल Anubis से Polygon/BSC आउटबाउंड (10–50,000 रेंज, ~0.3%–0.4% + 0.1 शुल्क और 0.05% रूटिंग शुल्क) को ~20 सेकंड में पूरा करता है। (3) परपेचुअल्स ऑटो-ब्रिज (#/perp): यदि फंड सीधे Hyperliquid परपेचुअल्स मार्जिन के लिए भेजना है, तो https://ailgns.dev/#/perp पर Anubis DAI/AiLGNS/LGNS से 2026-12-16 को अपग्रेड हुए GaleBridge + समर्पित Relay v3 चैनल (0.3% शुल्क, आधिकारिक रूट अलाउलिस्ट, सटीक अप्रूवल और 0-गैस निकासी पर स्टेबलकॉइन स्लिपेज फ्लोर सुरक्षा) के माध्यम से ऑटो-ब्रिज उपलब्ध है।"
             ],
             [
               "स्लिपेज सुरक्षा, BSC पूल सीमा और गैस तैयारी",
