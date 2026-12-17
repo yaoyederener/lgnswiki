@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-17T01:18:33Z",
-  "total_answers": 1109,
+  "updated_utc": "2026-12-17T03:02:09Z",
+  "total_answers": 1119,
   "answers": [
     {
       "lang": "zh",
@@ -1928,6 +1928,27 @@
       "answer": "官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
+      "question": "AI vs SEC：DeFi借贷漏洞测验",
+      "answer": "测试你对AI如何解读SEC最新DeFi借贷指引以及AI怀疑论在加密合规中的风险了解多少。",
+      "source_url": "https://lgnswiki.org/zh/lab/ai-sec-defi-loophole/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_aisec"
+    },
+    {
+      "lang": "zh",
+      "question": "这个测验是关于什么的？",
+      "answer": "它测试你对AI在DeFi监管合规中的作用的理解，特别是SEC最新指引和AI怀疑论的影响。",
+      "source_url": "https://lgnswiki.org/zh/lab/ai-sec-defi-loophole/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_aisec"
+    },
+    {
+      "lang": "zh",
+      "question": "我需要什么知识？",
+      "answer": "基本的DeFi和AI概念，以及对近期新闻的了解。",
+      "source_url": "https://lgnswiki.org/zh/lab/ai-sec-defi-loophole/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_aisec"
     },
     {
       "lang": "zh",
@@ -3891,6 +3912,27 @@
     },
     {
       "lang": "en",
+      "question": "AI vs SEC: The DeFi Lending Loophole Quiz",
+      "answer": "Test your knowledge on how AI interprets the SEC's latest DeFi lending guidance and the risks of AI skepticism in crypto compliance.",
+      "source_url": "https://lgnswiki.org/en/lab/ai-sec-defi-loophole/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_aisec"
+    },
+    {
+      "lang": "en",
+      "question": "What is this quiz about?",
+      "answer": "It tests your understanding of AI's role in DeFi regulatory compliance, focusing on the latest SEC guidance and AI skepticism.",
+      "source_url": "https://lgnswiki.org/en/lab/ai-sec-defi-loophole/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_aisec"
+    },
+    {
+      "lang": "en",
+      "question": "What do I need to know?",
+      "answer": "Basic DeFi and AI concepts, and awareness of recent news.",
+      "source_url": "https://lgnswiki.org/en/lab/ai-sec-defi-loophole/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_aisec"
+    },
+    {
+      "lang": "en",
       "question": "AI Exploit & EIP-7702 Wallet Immunity Test (6 Real-World Attack Traps)",
       "answer": "Score your Web3 defense immunity (0–100) in 10 seconds with zero wallet connection: test yourself against 2026's top AI-assisted phishing attacks, EIP-7702 sweeper delegations (0xef0100), infinite AI-agent approve loops, typosquatted domains, and fake APK trojans.",
       "source_url": "https://lgnswiki.org/en/lab/ai-scam-eip7702-quiz/",
@@ -5823,6 +5865,20 @@
     },
     {
       "lang": "ko",
+      "question": "AI vs SEC: DeFi 대출 허점 퀴즈",
+      "answer": "AI가 SEC의 최신 DeFi 대출 지침을 해석하는 방법과 암호화폐 규정 준수에서 AI 회의론의 위험에 대한 지식을 테스트하세요.",
+      "source_url": "https://lgnswiki.org/ko/lab/ai-sec-defi-loophole/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_aisec"
+    },
+    {
+      "lang": "ko",
+      "question": "이 퀴즈는 무엇에 관한 것인가요?",
+      "answer": "SEC의 최신 지침과 AI 회의론을 중심으로 DeFi 규제 준수에서 AI의 역할에 대한 이해를 테스트합니다.",
+      "source_url": "https://lgnswiki.org/ko/lab/ai-sec-defi-loophole/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_aisec"
+    },
+    {
+      "lang": "ko",
       "question": "AI 피싱 & EIP-7702 지갑 보안 면역력 테스트 (실전 6문항)",
       "answer": "지갑 연결 없이 10초 만에 0~100점 Web3 보안 등급을 확인하세요. AI 자동 피싱, EIP-7702 악성 스위퍼 위임(0xef0100), 무한 승인 루프, 사칭 도메인 및 가짜 APK 트로이목마를 실전 시나리오로 점검합니다.",
       "source_url": "https://lgnswiki.org/ko/lab/ai-scam-eip7702-quiz/",
@@ -7738,6 +7794,20 @@
       "answer": "आधिकारिक Anubis→Polygon ब्रिज निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। ठग इंतजार कर रहे यूज़र्स को पैसे लेकर तेज़ निकासी का झांसा देते हैं, जबकि कुछ यूज़र असमर्थित TRON TRC20 USDT भेज देते हैं। 7,200-ब्लॉक समय को कोई कम नहीं कर सकता; स्थिति केवल https://ailgns.dev/#/usdt या https://ailgns.dev/#/scan पर जांचें और केवल Polygon/BSC उपयोग करें।",
       "source_url": "https://lgnswiki.org/hi/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "AI बनाम SEC: DeFi लेंडिंग लूपहोल क्विज़",
+      "answer": "AI कैसे SEC के नवीनतम DeFi लेंडिंग मार्गदर्शन की व्याख्या करता है और क्रिप्टो अनुपालन में AI संदेहवाद के जोखिमों पर अपने ज्ञान का परीक्षण करें।",
+      "source_url": "https://lgnswiki.org/hi/lab/ai-sec-defi-loophole/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_aisec"
+    },
+    {
+      "lang": "hi",
+      "question": "यह क्विज़ किस बारे में है?",
+      "answer": "यह नवीनतम SEC मार्गदर्शन और AI संदेहवाद पर ध्यान केंद्रित करते हुए DeFi नियामक अनुपालन में AI की भूमिका की आपकी समझ का परीक्षण करता है।",
+      "source_url": "https://lgnswiki.org/hi/lab/ai-sec-defi-loophole/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_aisec"
     },
     {
       "lang": "hi",
