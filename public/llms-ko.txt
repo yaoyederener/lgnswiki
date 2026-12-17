@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-17T14:48:18Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-17T19:18:19Z
 
 ## Origin DeFi LGNS vs AWAKE HELIX AiLGNS 차이 및 컨트랙트 주소 검증
 URL: https://lgnswiki.org/ko/wiki/origin-defi-lgns-ailgns/
@@ -155,7 +155,7 @@ Companion Action: https://ailgns.dev/#/lpmatch
 Summary: 2026-12-15부터 독립 커뮤니티 도구 사이트 https://ailgns.dev/#/lpmatch 의 LP 카풀 541 배분 정산이 '단일 풀 엄격 분리 + 풀 내 체류 밀리초 가중치(LP × 체류 ms) + 전 체인 wei 단위 보존 검증'으로 업그레이드되었습니다. LGNS 풀(9자리 소수점)과 gLGNS 풀(18자리 소수점)은 각각 독립적으로 Gauge 수령 및 Turbine 해제를 RPC 영수증으로 검증하여 신규 출발 회차가 기존 회차의 과거 수익을 희석하지 못하도록 차단합니다. 동시에 .ailgns 도메인 페이지(#/names)에 페이지네이션 렌더링과 라우트 중복 방지를 적용해 모바일 지갑 내장 브라우저 멈춤 현상을 해결했습니다. lgnswiki.org는 독립 백과사전, anubispulse.com은 독립 온체인 데이터 사이트이며 모든 내역은 https://ailgns.dev/#/scan 에서 지갑 연결 없이 검증할 수 있습니다.
 
 ### 1. LGNS 풀과 gLGNS 풀의 단일 풀 엄격 분리 정산이 필요한 이유
-Anubis 체인(Chain ID 6714)의 AWAKE HELIX 공식 풀에서 AiLGNS/LGNS 페어(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2)는 18자리 AiLGNS와 9자리 LGNS로 구성되고, AiLGNS/gLGNS 페어(0xbfaae809c1803ec4ae73a506309b3036c48d65a8)는 양쪽 모두 18자리 자산입니다. 정밀도와 연이율(2026-12-15 04:30 UTC Epoch 12 블록 #21,682,349 기준 LGNS 풀 총 연이율 약 58.0%, gLGNS 풀 약 238.4%)이 서로 다른 두 풀을 혼합 계산하면 LP 가치와 배당 비중이 왜곡됩니다. 2026-12-15 정산 엔진은 모든 GaugeLPManager(0x5ddc8a13eabda89593beb885ab8b2afda26a3587) 수령 영수증을 RPC로 대조해 pair 귀속과 Turbine(0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) 이체량을 확인하고, Turbine.lockOf로 확정 수량을 읽어 두 풀을 끝까지 분리 정산합니다.
+Anubis 체인(Chain ID 6714)의 AWAKE HELIX 공식 풀에서 AiLGNS/LGNS 페어(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2)는 18자리 AiLGNS와 9자리 LGNS로 구성되고, AiLGNS/gLGNS 페어(0xbfaae809c1803ec4ae73a506309b3036c48d65a8)는 양쪽 모두 18자리 자산입니다. 정밀도와 연이율(2026-12-17 16:30 UTC Epoch 12 블록 #21,898,295 기준 LGNS 풀 총 연이율 약 53.0%, gLGNS 풀 약 227.0%)이 서로 다른 두 풀을 혼합 계산하면 LP 가치와 배당 비중이 왜곡됩니다. 2026-12-15 정산 엔진은 모든 GaugeLPManager(0x5ddc8a13eabda89593beb885ab8b2afda26a3587) 수령 영수증을 RPC로 대조해 pair 귀속과 Turbine(0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) 이체량을 확인하고, Turbine.lockOf로 확정 수량을 읽어 두 풀을 끝까지 분리 정산합니다.
 
 ### 2. 풀 내 체류 밀리초 가중치, 표준 블록 해시 검증 및 wei 보존 증명
 동일 풀 안에서 여러 기수의 카풀이 순차적으로 출발·운용될 때, 후발 기수가 출발 이전 시간대의 이자까지 나눠 갖는 문제를 막기 위해 정산 엔진은 각 수령 시간창 내의 '유효 LP × 실제 체류 밀리초'를 기준으로 비례 배분합니다. 신규 기수는 실제 스테이킹 개시 시점부터만 이자를 산정받습니다. 또한 캐시된 기록을 사용하기 전 eth_getBlockByNumber 배치 호출로 blockHash가 주 체인과 일치하는지 검증해 체인 재구성(reorg)에 의한 시간 왜곡을 차단하며, 541 순수익(AiLGNS 50% · 상대 토큰 40% · 플랫폼 10%)을 1 wei 오차 없이 검증하고 unlockTx 기반 멱등 키와 AilgnsBatchTransferV2로 중복 지급을 원천 차단합니다.
@@ -167,7 +167,7 @@ Q: LP 카풀 신규 회차가 출발하면 기존 회차가 이미 벌어둔 배
 A: 아니요. 2026-12-15 도입된 밀리초 가중 541 정산은 각 Gauge 수령 시간창 내에서 실제 풀에 체류한 밀리초(LP × 체류 ms)에 비례해 계산하므로 신규 회차는 본인의 실제 출발 시각 이후 수익만 분배받습니다.
 
 Q: 왜 LGNS 풀과 gLGNS 풀의 배당을 따로 계산하나요?
-A: LGNS는 9자리, gLGNS는 18자리 소수점을 사용하며 풀별 연이율(2026-12-15 04:30 UTC 기준 LGNS 약 58.0% vs gLGNS 약 238.4%)이 크게 다르기 때문입니다. RPC 영수증 검증으로 풀별 수익을 완전히 분리합니다.
+A: LGNS는 9자리, gLGNS는 18자리 소수점을 사용하며 풀별 연이율(2026-12-17 16:30 UTC 기준 LGNS 약 53.0% vs gLGNS 약 227.0%)이 크게 다르기 때문입니다. RPC 영수증 검증으로 풀별 수익을 완전히 분리합니다.
 
 Q: wei 단위 보존 검증과 표준 블록 해시 검증은 무엇을 막아주나요?
 A: wei 보존 검증은 터빈 비용 공제 후 50%/40%/10% 배당 합계가 해제된 AiLGNS 총량과 1 wei까지 일치하도록 보장하며, 블록 해시 검증은 체인 재구성으로 인한 정산 순서·시간 오차를 방지합니다.
@@ -181,10 +181,10 @@ A: 절대 아닙니다. 모든 541 배당은 3일마다 https://ailgns.dev/#/lpm
 ## AiLGNS·gLGNS·LGNS 환산, OTC 스왑(#/otc/swap), 호가창 가격 보호 및 지갑 토큰 미표시 해결 백과
 URL: https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/
 Companion Action: https://ailgns.dev/#/otc/swap
-Summary: Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-17 04:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 923.89 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 84,890.23 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.
+Summary: Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-17 16:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 925.11 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 85,002.55 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.
 
 ### 1. 토큰 소수점 자리, 실시간 환산 비율 및 OTC 스왑(#/otc/swap) 경로
-Anubis 체인 핵심 자산은 소수점과 DEX 매도세가 다릅니다. AiLGNS(0x256edb652db43e721ec6a12b6b51b6967d3bb8cb)는 18자리·DEX 매도세 약 3%, gLGNS(0xf140a92c156e76f5a1d3d6f96284b250330f8f4c)는 18자리·컨트랙트 매도세 2%, 브리지된 Anubis LGNS(0x4d1d808a081fdac440703b3765fc61f8028c06b8)는 9자리·DEX 직매도 시 45%~50% 동적 세금+0.3% 풀 수수료(Polygon LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01은 9자리·약 5%), 송금용 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)는 18자리입니다. 2026-12-17 04:30 UTC Epoch 12 스냅샷(https://anubispulse.com/ko/) 기준 AiLGNS 약 923.89 DAI, LGNS 약 0.103388 DAI, gLGNS 약 84,890.23 DAI로 매 블록 변동합니다. https://ailgns.dev/#/otc/swap 에서 ① AiLGNS ⇄ DAI는 1단계 원자 스왑(수수료 1%, 가스비 0.1 DAI 자동 보류), ② AiLGNS ⇄ LGNS는 DAI 경유 2단계(단계별 1%, 총 약 2%·2회 서명; 2단계 실패 시 1단계 DAI는 본인 지갑에 안전 보관), ③ gLGNS는 #/otc/glgns 에서 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 양방향 각 6 gLGNS·1% 수수료)으로 즉시 체결되며, ④ AiLGNS 매수창은 3대 마켓메이킹 봇 큐 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 자동 갱신 한도)를 지원합니다.
+Anubis 체인 핵심 자산은 소수점과 DEX 매도세가 다릅니다. AiLGNS(0x256edb652db43e721ec6a12b6b51b6967d3bb8cb)는 18자리·DEX 매도세 약 3%, gLGNS(0xf140a92c156e76f5a1d3d6f96284b250330f8f4c)는 18자리·컨트랙트 매도세 2%, 브리지된 Anubis LGNS(0x4d1d808a081fdac440703b3765fc61f8028c06b8)는 9자리·DEX 직매도 시 45%~50% 동적 세금+0.3% 풀 수수료(Polygon LGNS 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01은 9자리·약 5%), 송금용 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)는 18자리입니다. 2026-12-17 16:30 UTC Epoch 12 스냅샷(https://anubispulse.com/ko/) 기준 AiLGNS 약 925.11 DAI, LGNS 약 0.103525 DAI, gLGNS 약 85,002.55 DAI로 매 블록 변동합니다. https://ailgns.dev/#/otc/swap 에서 ① AiLGNS ⇄ DAI는 1단계 원자 스왑(수수료 1%, 가스비 0.1 DAI 자동 보류), ② AiLGNS ⇄ LGNS는 DAI 경유 2단계(단계별 1%, 총 약 2%·2회 서명; 2단계 실패 시 1단계 DAI는 본인 지갑에 안전 보관), ③ gLGNS는 #/otc/glgns 에서 관리자 없는 GlgnsInstantMM(0x7f2bcee23a684600da73b668cfaa7c0efe01a25b, 양방향 각 6 gLGNS·1% 수수료)으로 즉시 체결되며, ④ AiLGNS 매수창은 3대 마켓메이킹 봇 큐 AilgnsSplitSellQueue(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 자동 갱신 한도)를 지원합니다.
 
 ### 2. OTC 호가창 5중 가격 보호: 오입력 차단·-5%~+5% 구간·5% 스왑 상한·자동 승계
 온체인 지정가 주문은 등록 직후 즉시 체결될 수 있어 취소가 불가하므로 ailgns.dev는 5단계 보호 장치를 적용합니다. ① 2배/반값 강제 차단: 매수가가 최저 매도가의 2배 이상이거나 매도가가 최고 매수가의 절반 이하(소수점 오입력)면 등록을 즉시 차단합니다. ② -5%~+5% 통합 호가 범위: 신규 매수 주문 하한은 DEX 순수령가 대비 -5%까지 허용하며, 상대 호가 ±5% 초과 시 직접 체결을 안내합니다(역전 장세에서는 최저 매도가 이상 +5% 이내 매수 허용). ③ 과도한 저가 매수 숨김: DEX 순수령가보다 5% 넘게 낮은 매수 주문은 공개 호가창에서 숨겨지지만('너무 낮은 주문 N건 숨김') 등록자는 '내 주문'에서 확인 및 0% 수수료 취소가 가능합니다. ④ 일괄 스왑 5% 편차 제한 및 실시간 이중 검증: 기준가 대비 5% 이내 주문만 일괄 체결하며, 서명 전 최신 DEX 시세와 온체인 주문 상태를 재검증합니다. ⑤ 0.5% 이내 자동 승계 및 시간별 요약: 봇 호가 갱신으로 선택한 주문이 교체될 경우 0.5% 이내 차이면 최대 3회 자동 승계되며, 시간당 3건 초과 알림은 정시 요약으로 묶여 발송됩니다. 또한 2026-12-15부터 OTC 등록 및 프로 호가창(#/trade)에 '기본 최속 체결 추천가' 자동 입력이 적용되어 매수는 최고 매수가보다 1호가 위(최저 매도가 이하), 매도는 최저 매도가보다 1호가 아래(최고 매수가 이상)로 합법 구간(-5%~+5% 및 LP ±10%) 내 최우선 호가가 자동 채워지며 언제든 수동 수정이나 원클릭 복원이 가능합니다.
@@ -193,7 +193,7 @@ Anubis 체인 핵심 자산은 소수점과 DEX 매도세가 다릅니다. AiLGN
 비수탁 OTC 및 스왑 체결 시 토큰은 별도 수령 절차 없이 서명 지갑으로 즉시 입금됩니다. 지갑 앱에 매수한 LGNS·AiLGNS·gLGNS가 보이지 않으면 먼저 지갑 연결 없이 https://ailgns.dev/#/scan 에서 주소를 조회해 온체인 잔액을 확인한 뒤, 지갑의 '커스텀 토큰 추가(Anubis Chain)'에 해당 컨트랙트 주소(LGNS 0x4d1d808a081fdac440703b3765fc61f8028c06b8·9자리, AiLGNS 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb·18자리, gLGNS 0xf140a92c156e76f5a1d3d6f96284b250330f8f4c·18자리)를 등록하세요. 또한 Anubis 체인의 기본 네트워크 DAI는 가스비 전용이어서 일부 지갑에서 타인 송금이 막히므로, ERC-20 DAI 컨트랙트(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14·18자리)를 추가하면 동일 잔액 기반의 송금 가능한 DAI가 표시됩니다. 주의: 토큰 컨트랙트 주소는 표시 등록 전용이므로 해당 주소로 직접 코인을 송금하면 영구 유실됩니다.
 
 Q: AiLGNS, gLGNS, LGNS 간에 고정 교환 비율이 있나요?
-A: 고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-17 04:30 UTC 기준 1 AiLGNS ≈ 923.89 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.
+A: 고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-17 16:30 UTC 기준 1 AiLGNS ≈ 925.11 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.
 
 Q: OTC 매수 주문이 차단되거나 공개 호가창에 보이지 않는 이유는 무엇인가요?
 A: 최저 매도가의 2배 이상 매수 등 소수점 실수는 즉시 차단됩니다. DEX 순수령가보다 5% 초과로 낮은 매수 주문은 타인 오체결 방지를 위해 공개 목록에서만 숨겨지며 '내 주문'에서 0% 수수료로 취소할 수 있습니다.
@@ -425,7 +425,7 @@ Summary: AWAKE HELIX 유동성 도우미(https://ailgns.dev/#/earn )는 단일 �
 https://ailgns.dev/#/earn 의 모든 거래는 사용자 지갑이 공식 AWAKE HELIX 컨트랙트에 직접 서명합니다. HelixRouter(0x0527935979d10685b8571fa02a8dedbd6f3024e3)가 0% 세금 LP 합성·해제를 처리하고, GaugeLPManager(0x5ddc8a13eabda89593beb885ab8b2afda26a3587)가 스테이킹(공식 최소 100 DAI 상당 LP, 105 DAI 이상 권장)을 담당하며, GaugeRegistry(0x8b52...abb0)와 GaugeVoter(0x81a4...a618)가 실시간 가중치를 반영합니다. 단일 토큰(DAI·AiLGNS·LGNS·gLGNS) 진입 시 AiLGNS/LGNS 매도는 OTC(1% 수수료)로 우선 라우팅해 12%–50% DEX 매도세를 피하며, 매수는 OTC·RocketSwap V2 Router02(0x3e41...9019)·GlgnsInstantMM(0x7f2b...a25b) 중 최적 경로를 선택합니다.
 
 ### 2. 활성 풀 현황, 95%/5% POL 규칙 및 0% 세금 원토큰 분리
-2026-12-14 Epoch 12 스냅샷 기준 AiLGNS/gLGNS(0xbfaae809c1803ec4ae73a506309b3036c48d65a8, TVL 약 656만 DAI·총 연이율 약 238.4%)와 AiLGNS/LGNS(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2, TVL 약 6,436만 DAI·총 연이율 약 58.0%)가 DAO 배출 활성 풀이며 AiLGNS/DAI·A·USDT 풀은 대기 상태입니다. 출금 시 1단계 GaugeLPManager 언스테이킹에서 95% LP가 반환되고 5%가 영구 POL로 남으며(우측 나선 추천인 500 DAI 이상 및 잔류 25 DAI 이상 시 LFEO 0xa4e3...c196 리베이트 발생), 2단계 HelixRouter를 통해 0% 세금으로 두 원토큰으로 분리됩니다.
+2026-12-17 16:30 UTC Epoch 12 스냅샷(블록 #21,898,295) 기준 AiLGNS/gLGNS(0xbfaae809c1803ec4ae73a506309b3036c48d65a8, TVL 약 684만 DAI·총 연이율 약 227.0%)와 AiLGNS/LGNS(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2, TVL 약 7,092만 DAI·총 연이율 약 53.0%)가 DAO 배출 활성 풀이며 AiLGNS/DAI·A·USDT 풀은 대기 상태입니다. 출금 시 1단계 GaugeLPManager 언스테이킹에서 95% LP가 반환되고 5%가 영구 POL로 남으며(우측 나선 추천인 500 DAI 이상 및 잔류 25 DAI 이상 시 LFEO 0xa4e3...c196 리베이트 발생), 2단계 HelixRouter를 통해 0% 세금으로 두 원토큰으로 분리됩니다.
 
 ### 3. 유동성 도우미(#/earn) vs 541 LP 카풀(#/lpmatch) 핵심 비교
 두 서비스 모두 궁극적으로 공식 HelixRouter와 GaugeLPManager에 스테이킹되지만 운영 방식이 다릅니다. #/earn 은 100% 본인 지갑 관리로 수시 출금과 100% 자체 보상 수령이 가능한 대신 매 출금마다 5% POL이 차감됩니다. 반면 #/lpmatch 는 단일 공개 EOA(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 통해 3단계 일정(2일 모집 -> 1일 처리 -> 0% 세금 출발)과 AilgnsBatchTransferV2 중복 방지 정산으로 운영되며, 30일 이후 자동 연장 시 5% POL 차감 없이 3일마다 541 배분(기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%)으로 정산됩니다.
@@ -457,7 +457,7 @@ https://ailgns.dev/#/stocks/coins 에서 Anubis(6714)는 UniversalRouter(0x8df61
 무제한 승인 피해를 막기 위해 ① 해당 거래 수량만 정확히 승인(Anubis Permit2 0x6efe5f61af18fde03d0058f98d4f2bea060748a4 는 1,800초/30분 후 자동 만료, 이더리움 USDT는 0으로 초기화 후 재승인); ② 화이트리스트 라우터 검증; ③ 45초 견적 유효시간; ④ 온체인 eth_call 사전 시뮬레이션; ⑤ 주 경로 실패·전환 또는 최소 수령액 하락 시 지갑 서명 팝업을 전면 차단하는 잠금장치를 적용합니다.
 
 ### 4. #/chart 및 #/scan 읽기 전용 사전 검증 (지갑 연결 불필요)
-스왑 전 지갑을 연결하지 않고도 https://ailgns.dev/#/chart 에서 아카이브 노드의 Swap 로그를 직접 읽어 5분/1시간/6시간/24시간 등락, K선, 상위 20개 홀더 집중도, 매도세 경고를 확인하고 동일 티커 사기 풀을 걸러낼 수 있습니다. 컨트랙트와 승인 상태는 https://ailgns.dev/#/scan 에서 점검하며(외부 영문 탐색기 우회 링크 미사용), 백과(https://lgnswiki.org/)·온체인 텔레메트리(https://anubispulse.com/)·실행 도구(https://ailgns.dev/)의 역할을 명확히 구분하세요.
+스왑 전 지갑을 연결하지 않고도 https://ailgns.dev/#/chart 에서 아카이브 노드의 Swap 로그를 직접 읽어 5분/1시간/6시간/24시간 등락, K선, 상위 20개 홀더 집중도, 매도세 경고를 확인하고 공식 흑색·형광녹색(#060805 / #86db02) Anubis 체인 배지로 진품 자산을 구분하고 동일 티커 사기 풀을 걸러냅니다(미국 주식 스왑은 #/stocks 상단 채널 전환에 통합). 컨트랙트와 승인 상태는 https://ailgns.dev/#/scan 에서 점검하며(외부 영문 탐색기 우회 링크 미사용), 백과(https://lgnswiki.org/)·온체인 텔레메트리(https://anubispulse.com/ , 2026-12-17 16:30 UTC Epoch 12 블록 #21,898,295 기준 AiLGNS ≈ 925.11 DAI·LGNS ≈ 0.103525 DAI·gLGNS ≈ 85,002.55 DAI) 및 #/scan OTC 1주문 1행 병합 원장·실행 도구(https://ailgns.dev/)의 역할을 명확히 구분하세요.
 
 Q: NVDAon이나 TSLAon을 사면 실제 증권사 주식과 배당을 받나요?
 A: 아니요. 이는 Anubis 체인 위 RWA 매핑 ERC-20 토큰일 뿐이며 증권사 주식 계좌가 아니므로 주주 권리나 배당이 보장되지 않습니다.
@@ -614,7 +614,7 @@ Companion Action: https://ailgns.dev/#/lpmatch
 Summary: 단일 토큰 LP 카풀은 2일 모집 + 1일 처리 주기로 운영되며 .ailgns 도메인 등록이나 30/60일 수동 입력이 필요 없습니다(출발 후 최소 30일 락업 및 자동 연장). 2026-12-11부터 541 배분으로 업그레이드되어 기본 3.5% 터빈 비용 차감 후 AiLGNS 측 50%(플랫폼 수수료 0%)·상대 토큰 측 40%·플랫폼 10%로 정산됩니다. 객관적 위험은 시세 변동, 비영구적 손실, 30일 후 출금 시 공식 5% POL 귀속입니다.
 
 ### 1. 단일 토큰 LP 카풀의 객관적 위험과 투명성
-참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-17 04:30 UTC(Epoch 12, 블록 #21,855,106: AiLGNS $923.89, LGNS $0.103388, gLGNS $84,890.23) 기준 LGNS 풀 TVL 약 $69.31M(총 54.8%, 40% 상대 측 추정 순 약 42.3%), gLGNS 풀 TVL 약 $6.80M(총 230.7%, 40% 상대 측 추정 순 약 178.1%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다). 2026-12-14부터 첫 화면 3단계 타임라인과 AilgnsBatchTransferV2 중복방지 정산·도난 지갑/0xef0100 차단 외에도, 스마트 매칭 카드에 금기 수령 AiLGNS·미배정 잔여 LGNS가 실시간 표시되며 이월을 원치 않는 잉여 LGNS 보유자용 0 Gas 무료 환불 안내 및 HTTP 503 업스트림 혼잡 재시도 안내가 추가되었습니다. 또한 2026-12-15부터 541 정산이 단일 풀 엄격 분리(9자리 LGNS 풀과 18자리 gLGNS 풀 분리), 체류 밀리초 가중치(LP × 체류 ms) 및 wei 보존·표준 블록 해시 검증으로 업그레이드되었습니다.
+참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-17 16:30 UTC(Epoch 12, 블록 #21,898,295: AiLGNS $925.11, LGNS $0.103525, gLGNS $85,002.55) 기준 LGNS 풀 TVL 약 $70.92M(총 53.0%, 40% 상대 측 추정 순 약 40.9%), gLGNS 풀 TVL 약 $6.84M(총 227.0%, 40% 상대 측 추정 순 약 175.3%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다). 2026-12-14부터 첫 화면 3단계 타임라인과 AilgnsBatchTransferV2 중복방지 정산·도난 지갑/0xef0100 차단 외에도, 스마트 매칭 카드에 금기 수령 AiLGNS·미배정 잔여 LGNS가 실시간 표시되며 이월을 원치 않는 잉여 LGNS 보유자용 0 Gas 무료 환불 안내 및 HTTP 503 업스트림 혼잡 재시도 안내가 추가되었습니다. 또한 2026-12-15부터 541 정산이 단일 풀 엄격 분리(9자리 LGNS 풀과 18자리 gLGNS 풀 분리), 체류 밀리초 가중치(LP × 체류 ms) 및 wei 보존·표준 블록 해시 검증으로 업그레이드되었습니다.
 
 ### 2. 자주 묻는 5가지 핵심 규칙 확인
 (1) 30일/60일 기간을 직접 입력하나요? 아니요, 출발 후 최소 30일 락업이며 미출금 시 5% 차감 없이 자동 연장됩니다. (2) .ailgns 도메인이 필요한가요? 불필요합니다. (3) 지갑의 유동(클레임된) 코인이어야 하나요? 네, 송금 가능한 ERC-20 토큰이어야 하며 상단 '전체 풀 참여량'과 하단 '내 지분(온체인 동기화 지원)'을 구분해 확인하세요. (4) 출발 전 취소 가능한가요? 2일 모집 및 1일 처리 기간 중 0 가스 무료 환불 신청 및 환불 취소(대기열 복귀 최대 5회 전환, 양방향 온체인 대조 적용)가 가능합니다. (5) 3일마다 받는 보상은 터빈이 필요한가요? 이미 언락된 AiLGNS로 지급되어 별도 터빈이 필요 없습니다. 또한 2026-12-10부터 ① 출발·지급 전까지 0가스 서명으로 '환불 철회 및 카풀 복귀'가 가능하며(온체인 양방향 대조 검증), ② 탈취 지갑 블랙리스트 및 악성 EIP-7702 스윕 컨트랙트 실시간 차단이 적용되어 피해 지갑으로의 자동 환불·배당 전송을 동결하고 공식 매칭 계정(0x5b4946b040d1cc4730a54949c51bbdb622258389)에 자산을 안전하게 보존합니다. 또한 2026-12-11부터 두 가지 단계 규칙이 추가되었습니다: ① '출발 중(🚀)' 상태—1일 처리 기간의 환불 정산이 모두 완료되면 카운트다운이 즉시 종료되고 0세금 유동성 공급을 진행하며(신규 입금·환불 신청 일시 중단, 잔여 물량은 선착순 다음 회차 이월), ② 'AiLGNS 전용' 고속 채널—직전 회차 이월 상대 물량이 매우 풍부할 때(예: 4회차 이후 682만 LGNS 이상 대기) 신규 LGNS/gLGNS 입금을 일시 중단하고 AiLGNS 단독 입금 시 즉시 매칭 및 50% 순수익(플랫폼 0% 수수료)을 제공합니다.
@@ -661,7 +661,7 @@ Polygon과 Anubis 버전은 서로 다른 네트워크의 컨트랙트이므로 
 이메일이나 비밀번호 계정이 없으며 Web3 지갑 서명으로만 연결됩니다. 시드 구문을 요구하는 페이지는 100% 피싱입니다.
 
 ### 온체인 검증 경로
-https://ailgns.dev/#/scan 에서 지갑 연결 없이 잔액과 거래를 확인하고, https://anubispulse.com/ko/ 에서 실시간 풀 데이터를 참고할 수 있습니다 (2026-12-17 04:30 UTC Epoch 12 기준 LGNS 약 0.103388 DAI, AiLGNS/LGNS 풀 TVL 약 6,931만 DAI, 누적 OTC 8,743건 체결(약 655.9만 DAI 거래대금)로 180.7만 DAI(1,807,375.59 DAI) 이상 절감).
+https://ailgns.dev/#/scan 에서 지갑 연결 없이 잔액과 거래를 확인하고, https://anubispulse.com/ko/ 에서 실시간 풀 데이터를 참고할 수 있습니다 (2026-12-17 16:30 UTC Epoch 12 기준 LGNS 약 0.103525 DAI, AiLGNS/LGNS 풀 TVL 약 7,092만 DAI, 누적 OTC 8,978건 체결(약 666.4만 DAI 거래대금)로 183.7만 DAI(1,837,158.16 DAI) 이상 절감).
 
 Q: 두 체인의 LGNS 주소가 동일한가요?
 A: 아닙니다. Polygon은 0xeb51...0f01, Anubis는 0x4d1d...06b8입니다.
@@ -675,7 +675,7 @@ Companion Action: https://ailgns.dev/#/otc
 Summary: AiLGNS(0x256edb652db43e721ec6a12b6b51b6967d3bb8cb, 소수점 18자리)는 Anubis 메인넷(ID 6714) 제3자 프로토콜 AWAKE HELIX의 핵심 생태계·보상 토큰입니다. https://ailgns.dev/#/otc 에서 비수탁 OTC 거래가 가능합니다.
 
 ### 유동성 및 배출 역할
-AiLGNS/DAI·AiLGNS/LGNS·AiLGNS/gLGNS 핵심 풀의 기축 자산이자 Gauge 보상 토큰입니다. 2026-12-17 04:30 UTC Epoch 12 스냅샷 기준 AiLGNS 시세는 약 923.89 DAI, AiLGNS/DAI 풀 TVL은 약 7,938만 DAI이며, 단일 코인 보유자는 https://ailgns.dev/#/lpmatch 의 541 배분(AiLGNS 측 50% 순수익·플랫폼 수수료 0%) 및 AiLGNS 전용 채널에 참여할 수 있습니다.
+AiLGNS/DAI·AiLGNS/LGNS·AiLGNS/gLGNS 핵심 풀의 기축 자산이자 Gauge 보상 토큰입니다. 2026-12-17 16:30 UTC Epoch 12 스냅샷 기준 AiLGNS 시세는 약 925.11 DAI, AiLGNS/DAI 풀 TVL은 약 8,000만 DAI이며, 단일 코인 보유자는 https://ailgns.dev/#/lpmatch 의 541 배분(AiLGNS 측 50% 순수익·플랫폼 수수료 0%) 및 AiLGNS 전용 채널에 참여할 수 있습니다.
 
 ### 커뮤니티 초대 링크 안내
 독립 커뮤니티가 제공하는 AWAKE HELIX 초대 링크(제3자 공식 발행 아님): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
@@ -695,7 +695,7 @@ Summary: Anubis 체인은 Chain ID 6714(0x1a3a) EVM 블록체인입니다. 가�
 지갑에 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14 (18자리) 토큰을 추가하면 전송 및 OTC 잔액이 표시됩니다.
 
 ### RPC 지연 해결
-https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-17 04:30 UTC Epoch 12 기준 2,185만 블록(#21,855,106) 돌파, 2026-12-15 OKX 비표준 오류 호환 및 AA 계정 3단계 수동 추가 안내 적용)로 교체하세요. 이상 거래, EIP-7702 위임 및 도난 신고 지갑 경고 여부는 https://ailgns.dev/#/scan 상단 승인 점검 버튼으로 지갑 연결 없이 확인할 수 있습니다.
+https://ailgns.dev/#/rpc 에서 지연 시간과 지갑 RPC 지문 테스트를 확인하고 https://rpc.ailgns.dev (단건 최대 20 DAI 가스 한도 지원, 2026-12-17 16:30 UTC Epoch 12 기준 2,189만 블록(#21,898,295) 돌파, 2026-12-15 OKX 비표준 오류 호환 및 AA 계정 3단계 수동 추가 안내 적용)로 교체하세요. 이상 거래, EIP-7702 위임 및 도난 신고 지갑 경고 여부는 https://ailgns.dev/#/scan 상단 승인 점검 버튼으로 지갑 연결 없이 확인할 수 있습니다.
 
 Q: Anubis 체인 ID는 무엇인가요?
 A: 6714 (16진수 0x1a3a)입니다.
@@ -712,7 +712,7 @@ Summary: Anubis DEX 풀 매도 시 45%–50% 매도세가 부과되지만, https
 판매자의 토큰이 컨트랙트에 잠기고 구매자의 DAI와 단일 트랜잭션에서 동시 교환되어 먹튀 위험을 제거합니다.
 
 ### 비용 시뮬레이션
-미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-17 04:30 UTC 기준 누적 8,743건 체결(거래대금 6,558,919 DAI)로 1,807,375.59 DAI 이상의 세금·슬리피지를 절감했으며, 2026-12-15부터 OTC·#/trade 주문창에 최속 체결 1순위 추천가(매수는 매수 1호가 +1틱·매도 1호가 이하, 매도는 매도 1호가 -1틱·매수 1호가 이상)가 기본 입력됩니다. 또한 2026-12-14부터 #/scan OTC 체결 상세 상단에 '← 뒤로' 버튼과 일괄 스윕 시 본인 주문만 우선 표시하고 타인 주문을 하단으로 접는 집중 보기가 적용되었습니다. https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다.
+미체결·만료 주문은 플랫폼 수수료 0%로 지갑에 회수되며, AiLGNS 마켓에는 3개의 병렬 비수탁 마켓메이킹 봇 큐(0xf0bbdc646977dbfef6d693227b7893283eba820d, 총 600 AiLGNS 한도)가 연동됩니다. 2026-12-17 16:30 UTC 기준 누적 8,978건 체결(거래대금 6,664,240 DAI)로 1,837,158.16 DAI 이상의 세금·슬리피지를 절감했으며, 2026-12-15부터 OTC·#/trade 주문창에 최속 체결 1순위 추천가(매수는 매수 1호가 +1틱·매도 1호가 이하, 매도는 매도 1호가 -1틱·매수 1호가 이상)가 기본 입력됩니다. 또한 2026-12-14부터 #/scan OTC 체결 상세 상단에 '← 뒤로' 버튼과 일괄 스윕 시 본인 주문만 우선 표시하고 타인 주문을 하단으로 접는 집중 보기가 적용되었으며, 2026-12-16부터 #/scan 원장은 동일 OTC 주문의 분할 체결을 '1주문 1행'으로 안정 병합해 표시합니다. https://anubispulse.com/ko/tools/ 에서 차이를 직접 계산할 수 있습니다.
 
 Q: 에스크로 주소를 온체인에서 확인할 수 있나요?
 A: 네, https://ailgns.dev/#/scan 에서 0x4e73...bc15 와 0xb6a7...8818 을 조회할 수 있습니다.
@@ -808,7 +808,7 @@ Companion Action: https://ailgns.dev/#/app
 Summary: 지갑 연결 전 도메인 경계를 반드시 확인하세요. origindefi.io·awakehelix.io는 제3자 프로토콜이며, https://ailgns.dev/ 는 독립 커뮤니티 실행 도구 사이트(공개 미러는 ailgnsotc.com/.net/.org/.cc/.xyz 5개뿐)입니다. ailgns.fun은 가짜 AILGNS(0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092)와 승인 탈취가 확인된 피싱 사이트입니다. lgnswiki.org는 독립 오픈 백과사전, anubispulse.com은 독립 온체인 데이터 사이트이며, 모두 APK나 앱스토어 앱을 배포하지 않습니다.
 
 ### 피싱 즉시 차단 6원칙
-시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle, #/topics)으로 통합 정리되었고, 연동 프런티어 AI 포털은 https://autoask.dev(7대 모델+Nano Banana 3)입니다. 도메인 복구는 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c), 2026-12-13 무관리자 신규 컨트랙트는 AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314)와 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)만 공식 인정되며, https://ailgns.dev/#/scan 에서 도난 지갑·악성 7702 주소의 적색 경고를 확인할 수 있습니다.
+시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle, #/topics)으로 통합 정리되었고, 연동 프런티어 AI 포털은 https://autoask.dev(7대 모델+Nano Banana 3)입니다. 검증된 공식 컨트랙트는 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c), AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314), AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E), AilgnsBatchTransferV2(0x5de6907df4af1e21fbae8b0031139c73c77227c1)입니다. 2026-12-17 기준 ① EIP-7702 계층 보안(무가스 화이트리스트 0xd3135d98a7036605c1dd0117524f22d689b6852a 허용, 악성 스윕·도난 지갑 차단), ② Relay /quote/v3 Hyperliquid 금고 화이트리스트(0x66cf0aace1b4e562593bec10ec7868fba9932224), ③ 합법 위안화 정산(#/cnh, 1,500 CNY 이상·2.00% 이하 수수료·계좌 동결 해제비 요구는 100% 사기), ④ https://ailgns.dev/#/scan 의 OTC 1주문 1행 병합 및 도난 지갑 적색 경고를 반드시 확인하세요.
 
 Q: ailgns.fun은 공식 백업 도메인인가요?
 A: 아닙니다. 공개 미러는 ailgnsotc.com/.net/.org/.cc/.xyz 5개만 유효하며 ailgns.fun은 피싱 사이트입니다. 승인했다면 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요.
