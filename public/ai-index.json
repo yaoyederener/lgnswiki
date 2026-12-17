@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-17T03:02:09Z",
+  "updated_utc": "2026-12-17T06:31:49Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,31 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 128,
+  "total_articles": 132,
   "total_glossary_terms": 75,
   "total_security_threats": 41,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "origin-defi-lgns-ailgns",
+      "section": "security",
+      "updated": "2026-12-17",
+      "title": "Origin DeFi LGNS 与 AiLGNS 区别及合约地址核对",
+      "summary": "Origin DeFi 的 LGNS 与 AiLGNS 是 Anubis Chain 上的两个不同代币，具体区别与合约地址需通过官方浏览器 https://ailgns.dev/#/scan 链上核实，切勿轻信第三方信息。",
+      "url": "https://lgnswiki.org/zh/wiki/origin-defi-lgns-ailgns/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "Origin DeFi",
+        "LGNS",
+        "AiLGNS",
+        "合约地址核对",
+        "contract verification",
+        "오리진 디파이",
+        "계약 주소 확인",
+        "ओरिजिन डेफी",
+        "अनुबंध पता सत्यापन"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "ailgns-honor-hall-merchant-badges-and-market-maker-rules",
@@ -655,6 +676,27 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "origin-defi-lgns-ailgns",
+      "section": "security",
+      "updated": "2026-12-17",
+      "title": "Origin DeFi LGNS vs AiLGNS: Difference and Contract Address Verification",
+      "summary": "Origin DeFi's LGNS and AiLGNS are two distinct tokens on Anubis Chain. Verify their exact differences and contract addresses on-chain via the official explorer https://ailgns.dev/#/scan to avoid scams.",
+      "url": "https://lgnswiki.org/en/wiki/origin-defi-lgns-ailgns/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "Origin DeFi",
+        "LGNS",
+        "AiLGNS",
+        "合约地址核对",
+        "contract verification",
+        "오리진 디파이",
+        "계약 주소 확인",
+        "ओरिजिन डेफी",
+        "अनुबंध पता सत्यापन"
       ]
     },
     {
@@ -1298,6 +1340,27 @@
     },
     {
       "lang": "ko",
+      "slug": "origin-defi-lgns-ailgns",
+      "section": "security",
+      "updated": "2026-12-17",
+      "title": "Origin DeFi LGNS vs AiLGNS: 차이점 및 계약 주소 확인",
+      "summary": "Origin DeFi의 LGNS와 AiLGNS는 Anubis Chain의 서로 다른 두 토큰입니다. 정확한 차이와 계약 주소는 공식 탐색기 https://ailgns.dev/#/scan에서 온체인으로 검증해야 사기를 피할 수 있습니다.",
+      "url": "https://lgnswiki.org/ko/wiki/origin-defi-lgns-ailgns/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "Origin DeFi",
+        "LGNS",
+        "AiLGNS",
+        "合约地址核对",
+        "contract verification",
+        "오리진 디파이",
+        "계약 주소 확인",
+        "ओरिजिन डेफी",
+        "अनुबंध पता सत्यापन"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "ailgns-honor-hall-merchant-badges-and-market-maker-rules",
       "section": "trading",
       "updated": "2026-12-17",
@@ -1933,6 +1996,27 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "origin-defi-lgns-ailgns",
+      "section": "security",
+      "updated": "2026-12-17",
+      "title": "Origin DeFi LGNS बनाम AiLGNS: अंतर और अनुबंध पता सत्यापन",
+      "summary": "Origin DeFi के LGNS और AiLGNS Anubis Chain पर दो अलग टोकन हैं। उनके सटीक अंतर और अनुबंध पते को आधिकारिक एक्सप्लोरर https://ailgns.dev/#/scan पर ऑन-चेन सत्यापित करें ताकि धोखाधड़ी से बचा जा सके।",
+      "url": "https://lgnswiki.org/hi/wiki/origin-defi-lgns-ailgns/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "Origin DeFi",
+        "LGNS",
+        "AiLGNS",
+        "合约地址核对",
+        "contract verification",
+        "오리진 디파이",
+        "계약 주소 확인",
+        "ओरिजिन डेफी",
+        "अनुबंध पता सत्यापन"
       ]
     },
     {
