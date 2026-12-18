@@ -579,6 +579,20 @@
           "name": "AWAKE NFT Cards vs veAiLGNS Governance",
           "description": "Boundary between distinct Anubis assets: AWAKE NFT cards (0x5883...8615) carry token IDs without artwork and trade on ailgns.dev/#/otc/nft (unless equipped/locked), whereas veAiLGNS locks and Governance NFT minting (0xa300...fc42) are protocol-level voting positions—both separate from Genesis .ailgns domains.",
           "url": "https://lgnswiki.org/en/glossary/#awake-nft-vs-governance-lock"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "self-registered-domain-name-binding",
+          "name": "Self-Registered .ailgns & Single-Name Binding (自注册域名唯一姓名绑定)",
+          "description": "Dual security rule on ailgns.dev/#/cnh (effective 2026-12-17): the paying wallet must hold >= 1 active first-hand self-registered .ailgns domain (secondary/gifted/expired excluded), and each self-registered domain permanently binds to only 1 recipient Chinese name.",
+          "url": "https://lgnswiki.org/en/glossary/#self-registered-domain-name-binding"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "genesis-black-gold-badge",
+          "name": "Genesis Domain Black-Gold Badge (创世域名黑金黑卡标识)",
+          "description": "Site-wide visual badge launched on 2026-12-17: unburned top-10,000 Genesis .ailgns domains set as Primary Name render with a Black-Gold VIP card, gilded text, crown/rank badge, and permanent #Genesis ID across OTC, swap depth, CNH cashout, Honor Hall, and the ledger; burned Genesis names revert to standard display.",
+          "url": "https://lgnswiki.org/en/glossary/#genesis-black-gold-badge"
         }
       ]
     }

@@ -2,6 +2,212 @@
   "version": 1,
   "entries": [
     {
+      "slug": "anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge",
+      "section": "trading",
+      "updated": "2026-12-18",
+      "infobox": [
+        [
+          "Settlement Asset (Phase 1)",
+          "Anubis Chain ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)"
+        ],
+        [
+          "Fee Cap & Minimum",
+          "<= 2.00% All-In (0 CNH Card Fee) · Min >= 1,500 CNY"
+        ],
+        [
+          "Domain Prerequisite",
+          ">= 1 Self-Registered Active .ailgns (0xbc408e9d7350967e7247c917a086cb4ece0ed988)"
+        ],
+        [
+          "Name Binding Rule",
+          "1 Self-Registered Domain <-> 1 Recipient Chinese Name (Permanent)"
+        ],
+        [
+          "Holiday Cutoff (UTC+8)",
+          "12/24 & 12/31 16:00 Cutoff · 12/25 & 01/01 Suspended (Auto-Queue)"
+        ],
+        [
+          "Genesis Black-Gold",
+          "First 10,000 Unburned Genesis .ailgns · Burned Reverts to Standard"
+        ],
+        [
+          "Explorer & Telemetry",
+          "https://ailgns.dev/#/scan · https://anubispulse.com/"
+        ]
+      ],
+      "keywords": [
+        "Anubis 合规出金 人民币 #/cnh 自注册 .ailgns 唯一姓名绑定",
+        "创世域名 黑金黑卡 标识 节假日截单 收款卡本机保存",
+        "Anubis compliant CNH settlement self-registered ailgns domain single name binding",
+        "Genesis .ailgns black-gold badge holiday cutoff ailgns.dev",
+        "Anubis 합법 CNH 출금 자가 등록 도메인 단일 실명 바인딩 제네시스 블랙골드",
+        "Anubis अनुपालन CNH निकासी स्व-पंजीकृत डोमेन एकल नाम बाइंडिंग जेनेसिस ब्लैक-गोल्ड"
+      ],
+      "action_url": "https://ailgns.dev/#/cnh",
+      "locales": {
+        "zh": {
+          "title": "Anubis 合规出金人民币（#/cnh）自注册域名防线、唯一姓名绑定、节假日截单与创世黑金黑卡标识百科",
+          "summary": "在独立社区执行工具站 https://ailgns.dev/#/cnh 中，「Anubis 合规出金人民币」一期专收 Anubis 链 ERC-20 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14），经持牌合规结汇通道直付中国大陆个人储蓄卡（单笔实到 ≥ ¥1,500 起无上限、综合费率 ≤ 2.00% 封顶、0 CNH 打款卡费）。自 2026-12-17 起启用双重安全防线：付款钱包须亲手新注册并持续持有至少 1 枚 .ailgns 域名（二级市场购买、他人转赠或已过期均不算），且严格实行「1 个自注册域名永久只能绑定 1 个收款人中文姓名」。同期全站与 OTC 全场景为未销毁的前 10,000 枚创世 .ailgns 域名上线「黑金黑卡 · 土豪金」专属标识。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+          "sections": [
+            [
+              "一、通道定位、一期收币与费率边界",
+              "「Anubis 合规出金人民币（#/cnh）」定位为面向中国大陆个人储蓄卡的合规结汇直付通道，依托持牌合规结汇通道完成换汇与银行直付，从源头隔离传统场外 C2C 散户混杂资金导致的冻卡风险。一期仅支持接收 Anubis 公链（Chain ID 6714）标准 ERC-20 DAI（合约 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14），不直接接收外部公链 USDT 以避免跨链黑 U 污染；若用户手中持有的是 AiLGNS（0x256edb652db43e721ec6a12b6b51b6967d3bb8cb）或 LGNS（Anubis 桥接合约 0x4d1d808a081fdac440703b3765fc61f8028c06b8），应先在 https://ailgns.dev/#/otc 非托管担保市场（0% 挂单费、1% 吃单费）换成 DAI，以避开 Anubis DEX 约 45%–50% 的动态卖出税。费率与额度方面，综合服务费率严格封顶 ≤ 2.00%，大陆个人储蓄卡入账 0 CNH 额外卡费，单笔最低实到 ¥1,500 人民币起，无大额封顶限制。"
+            ],
+            [
+              "二、双重安全防线：自注册 .ailgns 域名 + 单域名唯一姓名绑定",
+              "为防止恶意脚本批量套用账户、跨号冒名洗钱或异地卡欺诈，2026-12-17 起合规人民币出金启用「自注册域名 + 单域名唯一姓名绑定」双重强校验：① 必须本人亲手自注册且持续持有：发起出金的付款钱包须在 .ailgns 注册合约（0xbc408e9d7350967e7247c917a086cb4ece0ed988，5 DAI/年起，仅支持 DAI 或 AiLGNS 付款）亲手新注册并当前仍有效持有至少 1 枚 .ailgns 域名。从二级市场购买的二手域名、别人转赠的域名、已转出或已过期的域名，均不计入出金资格；② 单域名永久唯一姓名绑定：1 枚自注册域名在系统账本中永久只能绑定 1 个收款人中文姓名，同钱包后续为同一收款人再次出金可无限次复用该域名；若需给另一位不同中文姓名的收款人出金，必须用当前付款钱包再亲手新注册 1 枚 .ailgns 域名。订单排队与自动打款前系统均会实时复核链上持仓，若在打款前将绑定域名转出或过期，订单将被风控自动拦截。"
+            ],
+            [
+              "三、常规出款时间、官方节假日截单排班与本机收款卡管理",
+              "常规工作日（周一至周五）北京时间（UTC+8）09:30–18:30 为实时自动结汇打款窗口；夜间（18:30 后）及周末全天页面自动显示「排队中」，照常 24 小时接单锁价并在下个工作日 09:30 起按顺序批量打款。遇法定与国际银行结算节假日，官方同步执行明确排班公告：2026年12月24日（周四 · 平安夜）与 2026年12月31日（周四 · 年终结算日）于北京时间 16:00 提前截单；2026年12月25日（周五 · 圣诞节）与 2027年1月1日（周五 · 元旦）全天暂停换汇与打款，期间照常接单锁价排队并顺延至下个工作日 09:30 起按序批付。在收款信息填写体验上，页面支持最多本机保存 5 张常用大陆储蓄卡实名 5 项（仅存于用户本人设备浏览器本地存储，不上传第三方共享库），前台以脱敏胶囊展示并支持一键填入、两步防误删及浏览器/密码管理器标准自动填充（共用设备可取消勾选「记住收款卡到本机」）。"
+            ],
+            [
+              "四、创世域名全站「黑金黑卡 · 土豪金」标识与三站独立边界",
+              "与合规出金资格同步升级的还有 2026-12-17 上线的创世域名全站视觉识别体系：当钱包设置的主域名为全站前 10,000 枚付费铸造且尚未销毁的创世 .ailgns 域名时，在 OTC 担保挂单簿、闪兑实时吃单深度、吃单确认弹窗、合规人民币出金、荣耀榜（#/rank）、手续费周榜、预言家、创世分红榜及中文账本（#/scan）等全场景自动升级为「黑金黑卡 + 烫金亮字 + 皇冠/段位徽章 + 永久 #创世编号」，普通 .ailgns 域名保持经典蓝色，一眼区分身份；一旦某枚创世域名被转入黑洞地址（0x000...dEaD）永久销毁，即刻停止展示黑金标识且链上不可逆恢复。用户应牢记三站独立协同边界：在 lgnswiki.org 核查百科机制与防骗红线，在 anubispulse.com 核验链上实时价格与池深，最终仅在 https://ailgns.dev 钱包签名执行，切勿相信任何私聊「内部通道绕过假期」或「付费恢复创世编号」的诈骗话术。"
+            ]
+          ],
+          "faq": [
+            [
+              "从二级市场买了一枚 .ailgns 域名，能用来发起 Anubis 合规人民币出金吗？",
+              "不能。合规人民币出金强制校验付款钱包必须「亲手新注册并当前持续持有」至少 1 枚 .ailgns 域名；从市场买来的二手域名、他人转赠的域名、已转出或已过期的域名均不符合自注册门槛，需在「域名」页以当前付款钱包新注册（5 DAI/年起）后再提交出金。"
+            ],
+            [
+              "同一个付款钱包想给两位不同中文姓名的收款人出金，怎么操作？",
+              "系统实行「1 枚自注册 .ailgns 域名永久只能绑定 1 个收款人中文姓名」。同一付款钱包为第 1 位收款人绑过姓名后，若需为第 2 位不同姓名的收款人出金，只需用同一个付款钱包再亲手新注册 1 枚 .ailgns 域名即可自动匹配新姓名。"
+            ],
+            [
+              "2026年12月24日、25日、31日和2027年1月1日下单出金会受什么影响？",
+              "按北京时间（UTC+8）执行：12月24日与12月31日 16:00 提前截单，12月25日（圣诞节）与1月1日（元旦）全天暂停换汇与打款；截单后及节假日期间仍 24 小时照常接单锁价并进入排队队列，顺延至下个工作日 09:30 起按序批量打款，不存在任何付费加急或私下内部放款通道。"
+            ],
+            [
+              "为什么有的创世域名在 OTC 和合规出金页显示「黑金黑卡」，有的却不显示？",
+              "只有全站前 10,000 枚付费铸造且「当前尚未转入黑洞销毁」的创世 .ailgns 域名设为主名字时，才会在 OTC 盘口、闪兑深度、合规出金、荣耀榜与中文账本等全站场景显示「黑金黑卡 · 土豪金」标识及永久 #创世编号；普通域名保持蓝色，已销毁的创世域名不再展示黑金标识。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anubis Compliant CNH Settlement (#/cnh): Self-Registered Domain Defense, Single-Name Binding, Holiday Cutoffs & Genesis Black-Gold Badge",
+          "summary": "On the independent community tools hub at https://ailgns.dev/#/cnh, Anubis Compliant CNH Settlement accepts Phase-1 Anubis Chain ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) and pays out to mainland Chinese personal debit cards via a licensed compliant FX settlement channel (min >= 1,500 CNY with no upper cap, <= 2.00% all-in fee cap, 0 CNY card fee). Effective 2026-12-17, withdrawals enforce two security rules: the paying wallet must hold >= 1 active self-registered .ailgns domain (secondary purchases, transfers, or expired names do not qualify), and each self-registered domain permanently binds to only 1 recipient Chinese legal name. Simultaneously, unburned top-10,000 Genesis .ailgns domains now display a site-wide Black-Gold VIP badge across OTC orderbooks, swap depth, CNH cashout, Honor Hall, and the ledger. lgnswiki.org is an independent open encyclopedia, and anubispulse.com provides independent telemetry.",
+          "sections": [
+            [
+              "1. Channel Scope, Phase-1 Asset & Fee Cap",
+              "Anubis Compliant CNH Settlement (#/cnh) is built for compliant RMB payouts to mainland Chinese personal debit cards through a licensed compliant FX settlement channel, isolating users from frozen-card risks caused by tainted peer-to-peer C2C counterparty funds. Phase 1 strictly accepts standard ERC-20 DAI on Anubis Chain (Chain ID 6714, contract 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) and rejects external-chain USDT to block tainted off-chain stablecoins. Users holding AiLGNS (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb) or bridged LGNS (0x4d1d808a081fdac440703b3765fc61f8028c06b8) should first swap to DAI via the non-custodial OTC escrow at https://ailgns.dev/#/otc (0% maker fee, 1% taker fee) instead of paying the ~45%–50% DEX sell tax. Total fees are capped at <= 2.00%, with 0 CNY domestic card-receiving fee and a minimum net payout of >= 1,500 CNY per order with no large-ticket cap."
+            ],
+            [
+              "2. Dual Security Defense: Self-Registered .ailgns Domain & Single-Name Binding",
+              "To prevent automated multi-account abuse and third-party mule payouts, two strict on-chain and binding checks took effect on 2026-12-17: (1) Active Self-Registration Requirement: the paying wallet must have personally minted and still hold at least 1 valid .ailgns domain from the official registry (0xbc408e9d7350967e7247c917a086cb4ece0ed988, from 5 DAI/year in DAI or AiLGNS). Domains bought on secondary markets, gifted by another wallet, transferred out, or expired are rejected; (2) Permanent 1-to-1 Name Binding: each self-registered domain permanently binds to exactly 1 recipient Chinese name. Repeat payouts from the same wallet to that same recipient reuse the domain indefinitely, whereas paying a different recipient name requires registering an additional .ailgns domain with the same paying wallet. Ownership and name consistency are re-verified before queuing and payout, so transferring or expiring a bound domain mid-order blocks disbursement."
+            ],
+            [
+              "3. Payout Windows, Holiday Cutoff Schedule & Local Card Storage",
+              "During regular weekdays (Monday–Friday), real-time FX settlement and bank disbursement run from 09:30 to 18:30 Beijing Time (UTC+8); overnight and weekend orders display as Queued, locking the rate 24/7 and settling sequentially from 09:30 BJT on the next business day. Official year-end holiday cutoffs (UTC+8) are enforced automatically: on 2026-12-24 (Thu, Christmas Eve) and 2026-12-31 (Thu, Year-End Settlement), live payouts cut off early at 16:00 BJT; on 2026-12-25 (Fri, Christmas Day) and 2027-01-01 (Fri, New Year's Day), FX settlement and bank payouts are suspended all day while 24/7 rate-locked queuing remains open and resumes at 09:30 BJT the next business day. For convenience, the form can store up to 5 masked debit card profiles strictly in the user's own browser localStorage (with two-step delete protection and standard Chrome/Safari/password-manager autofill; users on shared devices can uncheck local saving)."
+            ],
+            [
+              "4. Genesis .ailgns Black-Gold Badge & Independent Site Boundaries",
+              "Alongside the CNH safeguards, all unburned Genesis .ailgns domains (the first 10,000 paid mints, sold out on 2026-11-21) set as a wallet's Primary Name now render with a site-wide Black-Gold VIP card style (obsidian surface, gilded typography, crown/rank badge, and permanent #Genesis ID) across OTC orderbooks, swap fill depth, fill confirmation modals, CNH settlement, Honor Hall (#/rank), Weekly Merchant boards, Oracle, Genesis Dividend boards, and the read-only ledger (#/scan). Standard .ailgns domains remain classic blue, and any Genesis domain permanently burned to 0x000...dEaD loses its Black-Gold display irreversibly. Keep the three independent platforms distinct: verify protocol mechanics and anti-scam rules on lgnswiki.org, check real-time pool telemetry on anubispulse.com, and execute only inside https://ailgns.dev—never pay scammers claiming paid holiday bypasses or Genesis burn recovery."
+            ]
+          ],
+          "faq": [
+            [
+              "Can a .ailgns domain bought from the secondary market qualify for Anubis CNH cashout?",
+              "No. CNH settlement strictly requires the paying wallet to hold at least 1 active .ailgns domain that it personally minted first-hand. Secondary-market purchases, gifted domains, transferred-out domains, or expired domains do not satisfy the self-registration rule."
+            ],
+            [
+              "How can the same wallet cash out to two different Chinese legal recipient names?",
+              "Each self-registered .ailgns domain is permanently bound to 1 recipient Chinese name. To pay a second recipient with a different legal name from the same paying wallet, register 1 additional new .ailgns domain from that wallet first."
+            ],
+            [
+              "How do the 2026-12-24, 12-25, 12-31, and 2027-01-01 holidays affect CNH payouts?",
+              "All schedules follow Beijing Time (UTC+8): live settlement closes early at 16:00 BJT on Dec 24 and Dec 31, and is suspended all day on Dec 25 and Jan 1. Orders can still be placed 24/7 at locked quotes and will be paid out sequentially starting 09:30 BJT on the next business day."
+            ],
+            [
+              "Why do some Genesis .ailgns domains display the Black-Gold badge while others do not?",
+              "Only unburned Genesis .ailgns domains from the original 10,000 paid mints display the Black-Gold VIP card and #Genesis number when set as a wallet's Primary Name. Standard domains display in blue, and Genesis domains sent to the 0x000...dEaD burn address lose the Black-Gold badge permanently."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anubis 합법 위안화(CNH) 출금(#/cnh) 자가 등록 도메인 방어선·단일 실명 바인딩·공휴일 마감 및 제네시스 블랙골드 배지 백과",
+          "summary": "독립 커뮤니티 실행 허브 https://ailgns.dev/#/cnh 의 'Anubis 합법 위안화(CNH) 출금'은 1차 단계에서 Anubis 체인 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)만 수령해 인가된 합법 환전 결제 채널로 중국 본토 개인 직불카드에 직접 송금합니다(건당 최소 ¥1,500 이상 상한 없음, 총 수수료 ≤ 2.00% 상한, 카드 입금 수수료 0 CNH). 2026-12-17부터 결제 지갑은 본인이 직접 신규 등록해 보유 중인 유효한 .ailgns 도메인 1개 이상을 보유해야 하며(2차 시장 구매·타인 양도·만료 도메인 불가), 1개의 자가 등록 도메인은 영구적으로 1명의 수취인 중문 실명만 바인딩할 수 있습니다. 동시에 소각되지 않은 상위 10,000개 제네시스 .ailgns 도메인은 OTC·스왑·출금·명예의 전당·원장 전반에 '블랙골드 VIP 배지'로 표시됩니다.",
+          "sections": [
+            [
+              "1. 채널 구조, 1차 수령 자산 및 수수료 상한",
+              "Anubis 합법 위안화 출금(#/cnh)은 인가된 합법 환전 결제 채널을 통해 중국 본토 개인 은행 직불카드로 직접 정산하여, 불투명한 P2P C2C 자금 혼입으로 인한 계좌 동결 위험을 차단합니다. 1차 단계에서는 외부 체인 검은 USDT 유입을 막기 위해 Anubis 체인(Chain ID 6714) 표준 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)만 수령합니다. AiLGNS(0x256edb652db43e721ec6a12b6b51b6967d3bb8cb) 또는 브리지 LGNS(0x4d1d808a081fdac440703b3765fc61f8028c06b8) 보유자는 DEX의 약 45%–50% 매도세를 피하기 위해 먼저 https://ailgns.dev/#/otc 비수탁 OTC(메이커 0%, 테이커 1%)에서 DAI로 교환해야 합니다. 총 수수료 상한은 ≤ 2.00%이며 카드 수취 수수료는 0 CNH, 건당 최소 순수령액은 ¥1,500부터 대액 상한 없이 지원됩니다."
+            ],
+            [
+              "2. 이중 보안 방어선: 자가 등록 .ailgns 도메인 및 단일 실명 바인딩",
+              "2026-12-17부터 다중 계정 어뷰징과 대리 출금 악용을 막기 위해 두 가지 검증이 적용됩니다. 첫째, 본인 직접 등록 보유 요건: 출금 지갑은 .ailgns 공식 레지스트리(0xbc408e9d7350967e7247c917a086cb4ece0ed988, 연 5 DAI부터, DAI/AiLGNS 결제)에서 본인이 직접 민팅하고 현재 유효하게 보유 중인 .ailgns 도메인이 최소 1개 있어야 합니다. 2차 마켓 매수·증여 수령·이체 완료·만료 도메인은 인정되지 않습니다. 둘째, 도메인-실명 영구 1:1 바인딩: 자가 등록 도메인 1개는 영구적으로 1명의 수취인 중문 실명에만 바인딩되며, 동일 지갑이 같은 실명으로 재출금할 때는 반복 재사용할 수 있습니다. 다른 수취인 실명으로 출금하려면 동일 지갑으로 새 .ailgns 도메인을 1개 더 등록해야 하며, 송금 전 도메인을 타 지갑으로 옮기거나 만료시키면 지급이 자동 차단됩니다."
+            ],
+            [
+              "3. 출금 시간, 연말연시 마감 일정 및 로컬 카드 저장",
+              "평일(월~금) 베이징 시간(UTC+8) 09:30–18:30은 실시간 자동 환전·송금이 진행되며, 야간 및 주말에는 '대기 중' 상태로 24시간 시세 고정 접수를 받아 다음 영업일 09:30부터 순차 일괄 송금됩니다. 연말연시 공식 일정(UTC+8)은 2026-12-24(목) 및 2026-12-31(목) 16:00 조기 마감, 2026-12-25(금·크리스마스) 및 2027-01-01(금·신정) 종일 환전·송금 중단(24시간 시세 고정 대기 후 다음 영업일 09:30 순차 지급)으로 운영됩니다. 입력 편의를 위해 본인 기기 브라우저에만 최대 5개의 마스킹된 카드 정보를 로컬 저장(2단계 삭제 보호 및 브라우저 자동완성 지원, 공용 기기에서는 저장 체크 해제 가능)할 수 있습니다."
+            ],
+            [
+              "4. 제네시스 도메인 전 사이트 '블랙골드' 배지 및 3개 사이트 독립 경계",
+              "2026-12-17 함께 도입된 제네시스 시각 식별 업그레이드에 따라, 아직 소각되지 않은 상위 10,000개 제네시스 .ailgns 도메인을 대표 이름으로 설정하면 OTC 호가창·스왑 체결 깊이·체결 확인창·합법 CNH 출금·명예의 전당(#/rank)·주간 상인 랭킹·오라클·제네시스 배당판·원장(#/scan) 전반에서 '블랙골드 카드 + 왕관/등급 배지 + 영구 #제네시스 번호'가 표시됩니다. 일반 도메인은 기존 파란색을 유지하며, 0x000...dEaD 블랙홀로 소각된 제네시스 도메인은 블랙골드 표시가 영구 해제됩니다. lgnswiki.org(독립 백과·보안 위키)에서 규칙을 확인하고, anubispulse.com에서 실시간 온체인 지표를 검증한 뒤, 반드시 https://ailgns.dev 에서만 지갑 서명 실행하세요."
+            ]
+          ],
+          "faq": [
+            [
+              "2차 마켓에서 구매한 .ailgns 도메인으로 합법 CNH 출금을 신청할 수 있나요?",
+              "아니요. 출금 결제 지갑이 직접 최초 등록해 현재 유효 보유 중인 .ailgns 도메인만 인정됩니다. 2차 마켓 구매분, 타인에게 받은 도메인, 이미 이체했거나 만료된 도메인은 자가 등록 요건을 충족하지 못합니다."
+            ],
+            [
+              "동일한 지갑에서 서로 다른 두 명의 수취인 실명으로 출금하려면 어떻게 해야 하나요?",
+              "자가 등록 .ailgns 도메인 1개는 영구적으로 1명의 수취인 중문 실명에만 바인딩됩니다. 다른 실명으로 출금하려면 같은 결제 지갑으로 새 .ailgns 도메인 1개를 추가로 직접 등록해야 합니다."
+            ],
+            [
+              "2026-12-24, 12-25, 12-31 및 2027-01-01 연휴 기간 출금 주문은 어떻게 처리되나요?",
+              "모두 베이징 시간(UTC+8) 기준이며 12월 24일과 31일은 16:00 조기 마감, 12월 25일과 1월 1일은 종일 송금 중단됩니다. 휴무 시간에도 24시간 시세 고정 접수는 정상 진행되며 다음 영업일 09:30부터 순차 출금됩니다."
+            ],
+            [
+              "일부 제네시스 도메인만 OTC와 출금 페이지에서 '블랙골드' 배지로 보이는 이유는 무엇인가요?",
+              "최초 유료 민팅된 10,000개 중 아직 소각되지 않은 제네시스 .ailgns 도메인을 대표 이름으로 설정한 경우에만 블랙골드 배지와 #제네시스 번호가 표시됩니다. 일반 도메인은 파란색이며 소각된 제네시스는 표시되지 않습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anubis अनुपालन CNH निकासी (#/cnh): स्व-पंजीकृत डोमेन सुरक्षा, एकल-नाम बाइंडिंग, अवकाश कटऑफ और जेनेसिस ब्लैक-गोल्ड बैज गाइड",
+          "summary": "स्वतंत्र कम्युनिटी हब https://ailgns.dev/#/cnh पर Anubis अनुपालन CNH निकासी चरण-1 में केवल Anubis Chain ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) स्वीकार करती है और लाइसेंस प्राप्त अनुपालन FX सेटलमेंट चैनल द्वारा मुख्यभूमि चीन के व्यक्तिगत डेबिट कार्ड पर भुगतान करती है (न्यूनतम >= 1,500 CNY बिना ऊपरी सीमा, कुल शुल्क <= 2.00% कैप, 0 CNY कार्ड शुल्क)। 2026-12-17 से दोहरी सुरक्षा लागू है: भुगतान वॉलेट के पास कम से कम 1 स्वयं-पंजीकृत सक्रिय .ailgns डोमेन होना चाहिए (सेकंडरी खरीद, गिफ्ट या एक्सपायर्ड डोमेन मान्य नहीं), और 1 डोमेन स्थायी रूप से केवल 1 प्राप्तकर्ता चीनी नाम से जुड़ता है। साथ ही, अनबर्न टॉप-10,000 जेनेसिस .ailgns डोमेन अब पूरे प्लेटफॉर्म पर ब्लैक-गोल्ड VIP बैज में दिखते हैं।",
+          "sections": [
+            [
+              "1. चैनल संरचना, चरण-1 परिसंपत्ति और शुल्क सीमा",
+              "Anubis अनुपालन CNH निकासी (#/cnh) लाइसेंस प्राप्त अनुपालन FX सेटलमेंट चैनल के माध्यम से मुख्यभूमि चीन के व्यक्तिगत डेबिट कार्ड पर सीधी बैंक डिलीवरी देती है, जिससे अनियंत्रित P2P C2C स्रोतों से बैंक कार्ड फ्रीज होने का जोखिम कम होता है। चरण 1 में बाहरी चेन के संदिग्ध स्टेबलकॉइन से बचने के लिए केवल Anubis Chain (Chain ID 6714) का मानक ERC-20 DAI (कॉन्ट्रैक्ट 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) स्वीकार किया जाता है। यदि आपके पास AiLGNS (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb) या ब्रिज्ड LGNS (0x4d1d808a081fdac440703b3765fc61f8028c06b8) है, तो DEX के ~45%–50% सेल टैक्स से बचने के लिए पहले https://ailgns.dev/#/otc गैर-कस्टोडियल एस्क्रो (0% मेकर, 1% टेकर) पर DAI में स्वैप करें। कुल शुल्क <= 2.00% पर कैप है, कार्ड शुल्क 0 CNY है, और न्यूनतम भुगतान >= 1,500 CNY है।"
+            ],
+            [
+              "2. दोहरी सुरक्षा: स्व-पंजीकृत .ailgns डोमेन और स्थायी एकल-नाम बाइंडिंग",
+              "स्वचालित मल्टी-अकाउंट दुरुपयोग और प्रॉक्सी निकासी रोकने के लिए 2026-12-17 से दो नियम लागू हैं: (1) सक्रिय स्व-पंजीकरण आवश्यकता: भुगतान करने वाले वॉलेट को आधिकारिक रजिस्ट्री (0xbc408e9d7350967e7247c917a086cb4ece0ed988, 5 DAI/वर्ष से) पर स्वयं मिंट किया हुआ और वर्तमान में सक्रिय कम से कम 1 .ailgns डोमेन रखना अनिवार्य है; सेकंडरी मार्केट से खरीदे, किसी से ट्रांसफर हुए या एक्सपायर्ड डोमेन अमान्य हैं; (2) स्थायी 1-से-1 नाम बाइंडिंग: 1 स्व-पंजीकृत डोमेन स्थायी रूप से केवल 1 प्राप्तकर्ता चीनी नाम से बंधा रहता है। उसी प्राप्तकर्ता के लिए बार-बार निकासी में वही डोमेन उपयोग होता है, जबकि किसी दूसरे नाम के लिए उसी वॉलेट से 1 नया .ailgns डोमेन पंजीकृत करना होगा। कतार और भुगतान से पहले ऑन-चेन होल्डिंग पुनः जांची जाती है।"
+            ],
+            [
+              "3. निकासी समय, आधिकारिक अवकाश कटऑफ और स्थानीय कार्ड सहेजना",
+              "सामान्य कार्यदिवसों (सोम–शुक्र) में बीजिंग समय (UTC+8) 09:30–18:30 तक रीयल-टाइम सेटलमेंट चलता है; रात और सप्ताहांत में ऑर्डर कतार में लॉक-रेट के साथ स्वीकार होते हैं और अगले कार्यदिवस 09:30 BJT से क्रमशः भुगतान होते हैं। वर्षांत अवकाश तालिका (UTC+8) के अनुसार 2026-12-24 (गुरु) और 2026-12-31 (गुरु) को 16:00 BJT पर अर्ली कटऑफ है, तथा 2026-12-25 (क्रिसमस) और 2027-01-01 (नववर्ष) को पूरे दिन सेटलमेंट स्थगित रहता है (24/7 लॉक-रेट कतार खुली रहती है और अगले कार्यदिवस 09:30 BJT से बैच पेआउट शुरू होता है)। फॉर्म उपयोगकर्ता के अपने ब्राउज़र में अधिकतम 5 मास्क्ड कार्ड स्थानीय रूप से सहेज सकता है।"
+            ],
+            [
+              "4. जेनेसिस .ailgns ब्लैक-गोल्ड बैज और स्वतंत्र साइट सीमाएं",
+              "2026-12-17 के अपडेट के अनुसार, मूल 10,000 पेड मिंट्स में से अनबर्न जेनेसिस .ailgns डोमेन को प्राइमरी नेम सेट करने पर OTC ऑर्डरबुक, स्वैप डेप्थ, CNH निकासी, ऑनर हॉल (#/rank), वीकली मर्चेंट बोर्ड, ऑरेकल, जेनेसिस डिविडेंड और एक्सप्लोरर (#/scan) में 'ब्लैक-गोल्ड VIP कार्ड + क्राउन/रैंक बैज + स्थायी #जेनेसिस नंबर' दिखाई देता है। सामान्य डोमेन नीले रहते हैं और 0x000...dEaD पर बर्न किए गए जेनेसिस डोमेन से यह बैज स्थायी रूप से हट जाता है। नियम जांचने के लिए lgnswiki.org, लाइव डेटा के लिए anubispulse.com, और वॉलेट निष्पादन के लिए केवल https://ailgns.dev का उपयोग करें।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या सेकंडरी मार्केट से खरीदा गया .ailgns डोमेन Anubis CNH निकासी के लिए मान्य है?",
+              "नहीं। अनुपालन CNH निकासी के लिए भुगतान वॉलेट के पास कम से कम 1 ऐसा सक्रिय .ailgns डोमेन होना जरूरी है जिसे उसी वॉलेट ने स्वयं पहली बार मिंट किया हो; सेकंडरी खरीद, गिफ्ट या एक्सपायर्ड डोमेन मान्य नहीं हैं।"
+            ],
+            [
+              "एक ही वॉलेट से दो अलग-अलग प्राप्तकर्ता चीनी नामों पर निकासी कैसे करें?",
+              "प्रत्येक स्व-पंजीकृत .ailgns डोमेन स्थायी रूप से केवल 1 प्राप्तकर्ता नाम से जुड़ता है। दूसरे नाम के लिए निकासी हेतु उसी भुगतान वॉलेट से 1 नया .ailgns डोमेन पंजीकृत करना होगा।"
+            ],
+            [
+              "2026-12-24, 12-25, 12-31 और 2027-01-01 की छुट्टियों का CNH निकासी पर क्या असर होगा?",
+              "सभी समय बीजिंग समय (UTC+8) के अनुसार हैं: 24 और 31 दिसंबर को 16:00 BJT पर अर्ली कटऑफ है, तथा 25 दिसंबर और 1 जनवरी को पूरे दिन पेआउट बंद रहता है। कतार में 24/7 ऑर्डर लॉक-रेट के साथ लिए जाते हैं और अगले कार्यदिवस 09:30 BJT से भुगतान होते हैं।"
+            ],
+            [
+              "कुछ जेनेसिस .ailgns डोमेन ब्लैक-गोल्ड बैज में क्यों दिखते हैं और अन्य क्यों नहीं?",
+              "केवल मूल 10,000 मिंट्स के अनबर्न जेनेसिस .ailgns डोमेन को प्राइमरी नेम सेट करने पर ब्लैक-गोल्ड बैज और #जेनेसिस नंबर दिखता है; सामान्य डोमेन नीले रहते हैं और बर्न किए गए जेनेसिस डोमेन से यह बैज स्थायी रूप से हट जाता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai",
       "section": "basics",
       "updated": "2026-12-18",

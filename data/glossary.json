@@ -632,6 +632,22 @@
       "en": "Boundary between distinct Anubis assets: AWAKE NFT cards (0x5883...8615) carry token IDs without artwork and trade on ailgns.dev/#/otc/nft (unless equipped/locked), whereas veAiLGNS locks and Governance NFT minting (0xa300...fc42) are protocol-level voting positions—both separate from Genesis .ailgns domains.",
       "ko": "Anubis 체인 자산 구분: AWAKE NFT 카드(0x5883...8615)는 이미지 없이 번호로만 표기되며 장착 잠금 시 제외하고 ailgns.dev/#/otc/nft 에서 거래되고, veAiLGNS 및 거버넌스 NFT 민팅(0xa300...fc42)은 프로토콜 투표 포지션으로 창세 .ailgns 도메인과 별개입니다.",
       "hi": "Anubis एसेट्स का अंतर: AWAKE NFT कार्ड (0x5883...8615) बिना इमेज केवल नंबर दिखाते हैं और लॉक न होने पर ailgns.dev/#/otc/nft पर ट्रेड होते हैं, जबकि veAiLGNS व गवर्नेंस NFT मिंटिंग (0xa300...fc42) प्रोटोकॉल वोटिंग पोजीशन हैं—दोनों जेनेसिस डोमेन से अलग हैं।"
+    },
+    {
+      "id": "self-registered-domain-name-binding",
+      "term": "Self-Registered .ailgns & Single-Name Binding (自注册域名唯一姓名绑定)",
+      "zh": "Anubis 合规出金人民币（#/cnh）2026-12-17 启用的双重风控：付款钱包须亲手新注册并持续持有至少 1 枚 .ailgns 域名（二级市场购买、转赠或过期均不算），且 1 枚自注册域名永久只能绑定 1 个收款人中文姓名。",
+      "en": "Dual security rule on ailgns.dev/#/cnh (effective 2026-12-17): the paying wallet must hold >= 1 active first-hand self-registered .ailgns domain (secondary/gifted/expired excluded), and each self-registered domain permanently binds to only 1 recipient Chinese name.",
+      "ko": "2026-12-17 ailgns.dev/#/cnh에 적용된 이중 보안 규칙: 출금 지갑은 본인이 직접 신규 등록해 보유 중인 유효 .ailgns 도메인 1개 이상을 보유해야 하며(2차 구매·증여·만료 제외), 1개 도메인은 영구적으로 1명의 수취인 중문 실명에만 바인딩됩니다.",
+      "hi": "ailgns.dev/#/cnh पर 2026-12-17 से लागू दोहरी सुरक्षा: भुगतान वॉलेट के पास कम से कम 1 स्वयं-पंजीकृत सक्रिय .ailgns डोमेन होना चाहिए (सेकंडरी/गिफ्ट/एक्सपायर्ड अमान्य), और 1 डोमेन स्थायी रूप से केवल 1 प्राप्तकर्ता चीनी नाम से जुड़ता है।"
+    },
+    {
+      "id": "genesis-black-gold-badge",
+      "term": "Genesis Domain Black-Gold Badge (创世域名黑金黑卡标识)",
+      "zh": "2026-12-17 上线的身份识别升级：全站前 10,000 枚尚未销毁的创世 .ailgns 域名设为主名字后，在 OTC 盘口、闪兑深度、合规出金、荣耀榜、预言家及账本自动展示黑金黑卡、烫金亮字、皇冠/段位徽章与永久 #创世编号；已转黑洞销毁的不展示。",
+      "en": "Site-wide visual badge launched on 2026-12-17: unburned top-10,000 Genesis .ailgns domains set as Primary Name render with a Black-Gold VIP card, gilded text, crown/rank badge, and permanent #Genesis ID across OTC, swap depth, CNH cashout, Honor Hall, and the ledger; burned Genesis names revert to standard display.",
+      "ko": "2026-12-17 도입된 전 사이트 신분 배지: 미소각 상위 10,000개 제네시스 .ailgns 도메인을 대표 이름으로 설정하면 OTC·스왑 깊이·CNH 출금·명예의 전당·원장에서 블랙골드 카드와 영구 #제네시스 번호가 표시되며, 소각 시 해제됩니다.",
+      "hi": "2026-12-17 को लॉन्च किया गया पहचान बैज: अनबर्न शीर्ष 10,000 जेनेसिस .ailgns डोमेन प्राइमरी नेम बनने पर OTC, स्वैप डेप्थ, CNH निकासी, ऑनर हॉल और एक्सप्लोरर में ब्लैक-गोल्ड कार्ड और स्थायी #जेनेसिस नंबर दिखाते हैं।"
     }
   ]
 }

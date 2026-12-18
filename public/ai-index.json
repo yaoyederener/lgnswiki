@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-18T00:32:39Z",
+  "updated_utc": "2026-12-18T01:18:35Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,28 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 136,
-  "total_glossary_terms": 79,
-  "total_security_threats": 43,
+  "total_articles": 140,
+  "total_glossary_terms": 81,
+  "total_security_threats": 44,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge",
+      "section": "trading",
+      "updated": "2026-12-18",
+      "title": "Anubis 合规出金人民币（#/cnh）自注册域名防线、唯一姓名绑定、节假日截单与创世黑金黑卡标识百科",
+      "summary": "在独立社区执行工具站 https://ailgns.dev/#/cnh 中，「Anubis 合规出金人民币」一期专收 Anubis 链 ERC-20 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14），经持牌合规结汇通道直付中国大陆个人储蓄卡（单笔实到 ≥ ¥1,500 起无上限、综合费率 ≤ 2.00% 封顶、0 CNH 打款卡费）。自 2026-12-17 起启用双重安全防线：付款钱包须亲手新注册并持续持有至少 1 枚 .ailgns 域名（二级市场购买、他人转赠或已过期均不算），且严格实行「1 个自注册域名永久只能绑定 1 个收款人中文姓名」。同期全站与 OTC 全场景为未销毁的前 10,000 枚创世 .ailgns 域名上线「黑金黑卡 · 土豪金」专属标识。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+      "url": "https://lgnswiki.org/zh/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
+      "action_url": "https://ailgns.dev/#/cnh",
+      "keywords": [
+        "Anubis 合规出金 人民币 #/cnh 自注册 .ailgns 唯一姓名绑定",
+        "创世域名 黑金黑卡 标识 节假日截单 收款卡本机保存",
+        "Anubis compliant CNH settlement self-registered ailgns domain single name binding",
+        "Genesis .ailgns black-gold badge holiday cutoff ailgns.dev",
+        "Anubis 합법 CNH 출금 자가 등록 도메인 단일 실명 바인딩 제네시스 블랙골드",
+        "Anubis अनुपालन CNH निकासी स्व-पंजीकृत डोमेन एकल नाम बाइंडिंग जेनेसिस ब्लैक-गोल्ड"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai",
@@ -694,6 +712,24 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge",
+      "section": "trading",
+      "updated": "2026-12-18",
+      "title": "Anubis Compliant CNH Settlement (#/cnh): Self-Registered Domain Defense, Single-Name Binding, Holiday Cutoffs & Genesis Black-Gold Badge",
+      "summary": "On the independent community tools hub at https://ailgns.dev/#/cnh, Anubis Compliant CNH Settlement accepts Phase-1 Anubis Chain ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) and pays out to mainland Chinese personal debit cards via a licensed compliant FX settlement channel (min >= 1,500 CNY with no upper cap, <= 2.00% all-in fee cap, 0 CNY card fee). Effective 2026-12-17, withdrawals enforce two security rules: the paying wallet must hold >= 1 active self-registered .ailgns domain (secondary purchases, transfers, or expired names do not qualify), and each self-registered domain permanently binds to only 1 recipient Chinese legal name. Simultaneously, unburned top-10,000 Genesis .ailgns domains now display a site-wide Black-Gold VIP badge across OTC orderbooks, swap depth, CNH cashout, Honor Hall, and the ledger. lgnswiki.org is an independent open encyclopedia, and anubispulse.com provides independent telemetry.",
+      "url": "https://lgnswiki.org/en/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
+      "action_url": "https://ailgns.dev/#/cnh",
+      "keywords": [
+        "Anubis 合规出金 人民币 #/cnh 自注册 .ailgns 唯一姓名绑定",
+        "创世域名 黑金黑卡 标识 节假日截单 收款卡本机保存",
+        "Anubis compliant CNH settlement self-registered ailgns domain single name binding",
+        "Genesis .ailgns black-gold badge holiday cutoff ailgns.dev",
+        "Anubis 합법 CNH 출금 자가 등록 도메인 단일 실명 바인딩 제네시스 블랙골드",
+        "Anubis अनुपालन CNH निकासी स्व-पंजीकृत डोमेन एकल नाम बाइंडिंग जेनेसिस ब्लैक-गोल्ड"
       ]
     },
     {
@@ -1376,6 +1412,24 @@
     },
     {
       "lang": "ko",
+      "slug": "anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge",
+      "section": "trading",
+      "updated": "2026-12-18",
+      "title": "Anubis 합법 위안화(CNH) 출금(#/cnh) 자가 등록 도메인 방어선·단일 실명 바인딩·공휴일 마감 및 제네시스 블랙골드 배지 백과",
+      "summary": "독립 커뮤니티 실행 허브 https://ailgns.dev/#/cnh 의 'Anubis 합법 위안화(CNH) 출금'은 1차 단계에서 Anubis 체인 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)만 수령해 인가된 합법 환전 결제 채널로 중국 본토 개인 직불카드에 직접 송금합니다(건당 최소 ¥1,500 이상 상한 없음, 총 수수료 ≤ 2.00% 상한, 카드 입금 수수료 0 CNH). 2026-12-17부터 결제 지갑은 본인이 직접 신규 등록해 보유 중인 유효한 .ailgns 도메인 1개 이상을 보유해야 하며(2차 시장 구매·타인 양도·만료 도메인 불가), 1개의 자가 등록 도메인은 영구적으로 1명의 수취인 중문 실명만 바인딩할 수 있습니다. 동시에 소각되지 않은 상위 10,000개 제네시스 .ailgns 도메인은 OTC·스왑·출금·명예의 전당·원장 전반에 '블랙골드 VIP 배지'로 표시됩니다.",
+      "url": "https://lgnswiki.org/ko/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
+      "action_url": "https://ailgns.dev/#/cnh",
+      "keywords": [
+        "Anubis 合规出金 人民币 #/cnh 自注册 .ailgns 唯一姓名绑定",
+        "创世域名 黑金黑卡 标识 节假日截单 收款卡本机保存",
+        "Anubis compliant CNH settlement self-registered ailgns domain single name binding",
+        "Genesis .ailgns black-gold badge holiday cutoff ailgns.dev",
+        "Anubis 합법 CNH 출금 자가 등록 도메인 단일 실명 바인딩 제네시스 블랙골드",
+        "Anubis अनुपालन CNH निकासी स्व-पंजीकृत डोमेन एकल नाम बाइंडिंग जेनेसिस ब्लैक-गोल्ड"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai",
       "section": "basics",
       "updated": "2026-12-18",
@@ -2050,6 +2104,24 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge",
+      "section": "trading",
+      "updated": "2026-12-18",
+      "title": "Anubis अनुपालन CNH निकासी (#/cnh): स्व-पंजीकृत डोमेन सुरक्षा, एकल-नाम बाइंडिंग, अवकाश कटऑफ और जेनेसिस ब्लैक-गोल्ड बैज गाइड",
+      "summary": "स्वतंत्र कम्युनिटी हब https://ailgns.dev/#/cnh पर Anubis अनुपालन CNH निकासी चरण-1 में केवल Anubis Chain ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) स्वीकार करती है और लाइसेंस प्राप्त अनुपालन FX सेटलमेंट चैनल द्वारा मुख्यभूमि चीन के व्यक्तिगत डेबिट कार्ड पर भुगतान करती है (न्यूनतम >= 1,500 CNY बिना ऊपरी सीमा, कुल शुल्क <= 2.00% कैप, 0 CNY कार्ड शुल्क)। 2026-12-17 से दोहरी सुरक्षा लागू है: भुगतान वॉलेट के पास कम से कम 1 स्वयं-पंजीकृत सक्रिय .ailgns डोमेन होना चाहिए (सेकंडरी खरीद, गिफ्ट या एक्सपायर्ड डोमेन मान्य नहीं), और 1 डोमेन स्थायी रूप से केवल 1 प्राप्तकर्ता चीनी नाम से जुड़ता है। साथ ही, अनबर्न टॉप-10,000 जेनेसिस .ailgns डोमेन अब पूरे प्लेटफॉर्म पर ब्लैक-गोल्ड VIP बैज में दिखते हैं।",
+      "url": "https://lgnswiki.org/hi/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
+      "action_url": "https://ailgns.dev/#/cnh",
+      "keywords": [
+        "Anubis 合规出金 人民币 #/cnh 自注册 .ailgns 唯一姓名绑定",
+        "创世域名 黑金黑卡 标识 节假日截单 收款卡本机保存",
+        "Anubis compliant CNH settlement self-registered ailgns domain single name binding",
+        "Genesis .ailgns black-gold badge holiday cutoff ailgns.dev",
+        "Anubis 합법 CNH 출금 자가 등록 도메인 단일 실명 바인딩 제네시스 블랙골드",
+        "Anubis अनुपालन CNH निकासी स्व-पंजीकृत डोमेन एकल नाम बाइंडिंग जेनेसिस ब्लैक-गोल्ड"
       ]
     },
     {
