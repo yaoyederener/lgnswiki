@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-18T14:49:23Z",
+  "updated_utc": "2026-12-18T21:36:52Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -15,8 +15,8 @@
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
   "total_articles": 140,
-  "total_glossary_terms": 85,
-  "total_security_threats": 46,
+  "total_glossary_terms": 86,
+  "total_security_threats": 47,
   "articles": [
     {
       "lang": "zh",
@@ -177,7 +177,7 @@
       "section": "trading",
       "updated": "2026-12-18",
       "title": "AiLGNS ⇄ gLGNS ⇄ LGNS 换算与 OTC 闪兑（#/otc/swap）、盘口价格保护及钱包隐身代币排查百科",
-      "summary": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-18 04:30 UTC Epoch 12 快照：1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 85,072.38 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
+      "summary": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-18 16:30 UTC Epoch 12 快照：1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 85,091.91 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
       "url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "action_url": "https://ailgns.dev/#/otc/swap",
       "keywords": [
@@ -371,7 +371,7 @@
       "lang": "zh",
       "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
       "section": "basics",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "title": ".ailgns 二级市场域名价值、AWAKE NFT 卡牌交易、算力与销毁名额区别及安全断开钱包百科",
       "summary": "在 Anubis 生态中，普通 .ailgns 域名 5 DAI/年起即可注册（仅限 DAI 或 AiLGNS 付款），但前 1 万枚带永久编号的「创世域名」已于 2026-11-21 全部售罄，只能在二级域名市场购入，且具备创世签到分红与每日预言家永久预测/领奖销毁资格。AWAKE NFT 卡牌在 OTC 第 3 个市场自由标价挂卖（买家付标价 + 3% 手续费），未成交卡可在中文账本（#/scan）查看编号。每日 00:00/12:00 抢算力为 DAI 通道，11:59 为 400 个固定 500 LGNS 销毁名额；网页端断开钱包仅关闭只读显示，真正的代币花币权限需在 #/scan「授权检查」取消。",
       "url": "https://lgnswiki.org/zh/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
@@ -622,7 +622,7 @@
       "lang": "zh",
       "slug": "what-is-ailgns-domain-and-primary-name",
       "section": "chain",
-      "updated": "2026-12-13",
+      "updated": "2026-12-18",
       "title": ".ailgns 链上域名与主名字解析（Primary Name）百科教程",
       "summary": ".ailgns 是部署在 Anubis 主网（注册合约 0xbc408e9d7350967e7247c917a086cb4ece0ed988）上的 Web3 链上身份域名，类似于以太坊 ENS。用户在 https://ailgns.dev/#/names 注册并完成「设为主名字」后，42 位 0x 钱包地址会在中文账本（#/scan）、OTC 订单与社区应用中自动解析为可读名字，显著降低转账抄错地址的风险。",
       "url": "https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/",
@@ -634,7 +634,9 @@
         ".ailgns 域名百科",
         "怎么设为主名字",
         "ailgns 도메인",
-        "ailgns domain guide"
+        "ailgns domain guide",
+        "AilgnsNameBatchBurner 批量销毁",
+        "ailgns domain batch burn 50 names"
       ]
     },
     {
@@ -873,7 +875,7 @@
       "section": "trading",
       "updated": "2026-12-18",
       "title": "AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide",
-      "summary": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-18 04:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,072.38 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
+      "summary": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-18 16:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,091.91 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
       "url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "action_url": "https://ailgns.dev/#/otc/swap",
       "keywords": [
@@ -1067,7 +1069,7 @@
       "lang": "en",
       "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
       "section": "basics",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "title": ".ailgns Secondary Domain Value, AWAKE NFT Trading, Hashrate vs Burn Slots & Wallet Disconnect Guide",
       "summary": "Standard .ailgns names register from 5 DAI/year (DAI or AiLGNS only), whereas the 10,000 capped Genesis domains sold out on 2026-11-21 and trade exclusively on the secondary market—carrying permanent Daily Oracle eligibility, Genesis check-in dividends, and reward burn utility. AWAKE NFT cards trade in the OTC third market (3% buyer fee) with on-chain IDs viewable at #/scan. PowerLedger DAI hashrate (00:00/12:00) differs from 11:59 fixed 500-LGNS burn slots (400/day), and disconnecting a DApp UI does not revoke ERC-20 approvals—audit approvals via #/scan.",
       "url": "https://lgnswiki.org/en/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
@@ -1318,7 +1320,7 @@
       "lang": "en",
       "slug": "what-is-ailgns-domain-and-primary-name",
       "section": "chain",
-      "updated": "2026-12-13",
+      "updated": "2026-12-18",
       "title": "What Is a .ailgns On-Chain Domain & Primary Name Resolution?",
       "summary": "A .ailgns domain is an on-chain Web3 identity registered on Anubis Chain (registry contract 0xbc408e9d7350967e7247c917a086cb4ece0ed988), functioning like ENS. Registering and setting a Primary Name at https://ailgns.dev/#/names maps your 42-character 0x address to a human-readable handle across https://ailgns.dev/#/scan and OTC tools.",
       "url": "https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/",
@@ -1330,7 +1332,9 @@
         ".ailgns 域名百科",
         "怎么设为主名字",
         "ailgns 도메인",
-        "ailgns domain guide"
+        "ailgns domain guide",
+        "AilgnsNameBatchBurner 批量销毁",
+        "ailgns domain batch burn 50 names"
       ]
     },
     {
@@ -1569,7 +1573,7 @@
       "section": "trading",
       "updated": "2026-12-18",
       "title": "AiLGNS·gLGNS·LGNS 환산, OTC 스왑(#/otc/swap), 호가창 가격 보호 및 지갑 토큰 미표시 해결 백과",
-      "summary": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-18 04:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 85,072.38 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
+      "summary": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-18 16:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 85,091.91 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
       "url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "action_url": "https://ailgns.dev/#/otc/swap",
       "keywords": [
@@ -1763,7 +1767,7 @@
       "lang": "ko",
       "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
       "section": "basics",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "title": ".ailgns 2차 시장 도메인 가치, AWAKE NFT 카드 거래, 해시레이트·소각 구분 및 지갑 연결 해제 백과",
       "summary": "일반 .ailgns 도메인은 연 5 DAI부터 등록 가능(DAI/AiLGNS 결제)하지만, 1만 개 한정 제네시스 도메인은 2026-11-21 완판되어 2차 시장에서만 거래되며 제네시스 배당 및 예언가 영구 참여·수령 소각 자격을 가집니다. AWAKE NFT 카드는 OTC 3번째 마켓에서 거래되며(매수자 3% 수수료) 보유 ID는 #/scan 에서 조회합니다. 00:00/12:00 DAI 해시레이트와 11:59 500 LGNS 소각 400슬롯은 별개이며, DApp 연결 해제는 온체인 Approve 철회와 다릅니다.",
       "url": "https://lgnswiki.org/ko/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
@@ -2014,7 +2018,7 @@
       "lang": "ko",
       "slug": "what-is-ailgns-domain-and-primary-name",
       "section": "chain",
-      "updated": "2026-12-13",
+      "updated": "2026-12-18",
       "title": ".ailgns 온체인 도메인 및 대표 이름(Primary Name) 백과",
       "summary": ".ailgns는 Anubis 체인(0xbc408e9d7350967e7247c917a086cb4ece0ed988)의 Web3 도메인입니다. https://ailgns.dev/#/names 에서 등록 후 대표 이름으로 설정하면 탐색기와 OTC에서 지갑 주소 대신 읽기 쉬운 이름으로 표시됩니다.",
       "url": "https://lgnswiki.org/ko/wiki/what-is-ailgns-domain-and-primary-name/",
@@ -2026,7 +2030,9 @@
         ".ailgns 域名百科",
         "怎么设为主名字",
         "ailgns 도메인",
-        "ailgns domain guide"
+        "ailgns domain guide",
+        "AilgnsNameBatchBurner 批量销毁",
+        "ailgns domain batch burn 50 names"
       ]
     },
     {
@@ -2265,7 +2271,7 @@
       "section": "trading",
       "updated": "2026-12-18",
       "title": "AiLGNS, gLGNS और LGNS रूपांतरण, OTC स्वैप (#/otc/swap), ऑर्डरबुक प्राइस गार्ड व वॉलेट टोकन गाइड",
-      "summary": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-18 04:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,072.38 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
+      "summary": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-18 16:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,091.91 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
       "url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "action_url": "https://ailgns.dev/#/otc/swap",
       "keywords": [
@@ -2459,7 +2465,7 @@
       "lang": "hi",
       "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
       "section": "basics",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "title": ".ailgns सेकेंडरी डोमेन मूल्य, AWAKE NFT कार्ड बिक्री, हैशरेट बनाम बर्न स्लॉट और वॉलेट डिस्कनेक्ट गाइड",
       "summary": "सामान्य .ailgns डोमेन 5 DAI/वर्ष से पंजीकृत होते हैं (केवल DAI या AiLGNS द्वारा), लेकिन 10,000 सीमित जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं और अब केवल सेकेंडरी मार्केट में मिलते हैं—जिनमें जेनेसिस लाभांश, स्थायी डेली ओरेकल और रिवॉर्ड बर्न उपयोगिता है। AWAKE NFT कार्ड OTC तीसरे मार्केट में बिकते हैं (3% खरीदार शुल्क) और #/scan पर ID दिखती है। 00:00/12:00 DAI हैशरेट व 11:59 500-LGNS बर्न स्लॉट अलग हैं; UI डिस्कनेक्ट से ERC-20 अप्रूवल रद्द नहीं होता।",
       "url": "https://lgnswiki.org/hi/wiki/ailgns-domain-secondary-market-nft-cards-and-wallet-safety/",
@@ -2710,7 +2716,7 @@
       "lang": "hi",
       "slug": "what-is-ailgns-domain-and-primary-name",
       "section": "chain",
-      "updated": "2026-12-13",
+      "updated": "2026-12-18",
       "title": ".ailgns ऑन-चेन डोमेन और प्राइमरी नेम क्या है?",
       "summary": ".ailgns Anubis Chain (रजिस्ट्री 0xbc408e9d7350967e7247c917a086cb4ece0ed988) पर एक Web3 आइडेंटिटी डोमेन है। https://ailgns.dev/#/names पर रजिस्टर करके प्राइमरी नेम सेट करने से 0x एड्रेस पढ़ने योग्य नाम में दिखता है।",
       "url": "https://lgnswiki.org/hi/wiki/what-is-ailgns-domain-and-primary-name/",
@@ -2722,7 +2728,9 @@
         ".ailgns 域名百科",
         "怎么设为主名字",
         "ailgns 도메인",
-        "ailgns domain guide"
+        "ailgns domain guide",
+        "AilgnsNameBatchBurner 批量销毁",
+        "ailgns domain batch burn 50 names"
       ]
     },
     {

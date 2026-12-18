@@ -680,6 +680,14 @@
       "en": "Effective 2026-12-18, AiLGNS official MM bot batch sells (by cumulative whole-order DAI volume) and gLGNS instant MM fills count fully toward OTC volume, free Junior VIP (>=50 DAI) / Senior VIP (>=10,000 DAI), Honor Hall, Weekly Fee Board, and trade lookup (historical fills backfilled).",
       "ko": "2026-12-18부터 AiLGNS 공식 마켓메이킹 봇(전체 주문 누적액 기준)과 gLGNS 즉시 체결 주문이 OTC 거래량, 무료 초급 VIP(50 DAI 이상)·고급 VIP(10,000 DAI 이상), 명예의 전당, 주간 랭킹에 전면 합산(과거 내역 소급)됩니다.",
       "hi": "2026-12-18 से AiLGNS आधिकारिक MM बॉट (पूर्ण ऑर्डर कुल DAI के अनुसार) और gLGNS इंस्टेंट MM ट्रेड अब OTC वॉल्यूम, मुफ्त जूनियर VIP (>=50 DAI) / सीनियर VIP (>=10,000 DAI), ऑनर हॉल व साप्ताहिक बोर्ड में पूरी तरह गिने जाते हैं।"
+    },
+    {
+      "id": "ailgns-name-batch-burner",
+      "term": "AilgnsNameBatchBurner (0x9122...0a03) & 6 Scarcity Milestones",
+      "zh": "2026-12-18 部署（区块 #21987918）的 .ailgns 域名零托管、无管理员、不可升级批量销毁合约（0x91221a0d32457e0e4b86966f9e35994b0a520a03）：烧 1 枚直转黑洞 0x000…dEaD 免授权，烧 2–50 枚可单笔交易原子销毁并配备 PRIMARY_PROTECTED 链上主名字硬保护与随时撤授权；配套「域名 → 销毁」页展示机械翻牌创世现存倒计时与 6 档稀缺里程碑（10,000 → 8,000 稀有 → 5,000 珍稀 → 3,000 史诗 → 1,000 传说 → 500 绝世）。",
+      "en": "Zero-custody, adminless, immutable .ailgns batch-burn contract (0x91221a0d32457e0e4b86966f9e35994b0a520a03, deployed 2026-12-18 at block #21987918): burning 1 name sends straight to 0x000...dEaD with zero approval, while 2–50 names burn atomically in 1 tx with on-chain PRIMARY_PROTECTED lock preventing accidental burn of your active Primary Name (approval revocable anytime); paired on #/names/burn with a mechanical Genesis Surviving Countdown and 6 scarcity milestones (10,000 down to 500 Mythic).",
+      "ko": "2026-12-18(블록 #21987918) 배포된 무수탁·무관리자·업그레이드 불가 .ailgns 일괄 소각 컨트랙트(0x91221a0d32457e0e4b86966f9e35994b0a520a03)입니다. 1개 소각은 승인 없이 0x000...dEaD 로 직행하고 2~50개는 단일 트랜잭션 원자 소각을 지원하며 온체인 PRIMARY_PROTECTED 잠금으로 대표 이름 오소각을 차단합니다(#/names/burn 에서 6단계 희소성 마일스톤과 제네시스 잔여 카운트다운 제공).",
+      "hi": "2026-12-18 (ब्लॉक #21987918) को डिप्लॉय किया गया शून्य-कस्टडी, एडमिन-रहित व अपरिवर्तनीय .ailgns बैच-बर्न कॉन्ट्रैक्ट (0x91221a0d32457e0e4b86966f9e35994b0a520a03): 1 नाम बिना अप्रूवल सीधे 0x000...dEaD पर बर्न होता है और 2–50 नाम एक ही एटॉमिक लेनदेन में बर्न होते हैं, जिसमें ऑन-चेन PRIMARY_PROTECTED लॉक सक्रिय प्राइमरी नेम को बचाता है (अप्रूवल कभी भी रद्द किया जा सकता है; #/names/burn पर 6 दुर्लभता मील के पत्थर 10,000 से 500 तक दिखते हैं)।"
     }
   ]
 }

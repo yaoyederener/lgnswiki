@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-18T14:49:23Z",
-  "total_answers": 1275,
+  "updated_utc": "2026-12-18T21:36:52Z",
+  "total_answers": 1287,
   "answers": [
     {
       "lang": "zh",
@@ -273,7 +273,7 @@
     {
       "lang": "zh",
       "question": "为什么 LGNS 池和 gLGNS 池不能合并成一个大池统一算分红？",
-      "answer": "LGNS 为 9 位精度而 gLGNS 为 18 位精度，且两池官方排放年化差异显著（截至 2026-12-18 04:30 UTC：LGNS 池粗算约 53.0%，gLGNS 池粗算约 229.6%）。单池严格隔离核算通过 RPC 回执将每笔领息精确归属对应 pair 合约，确保账目公平且可逐 wei 对账。",
+      "answer": "LGNS 为 9 位精度而 gLGNS 为 18 位精度，且两池官方排放年化差异显著（截至 2026-12-18 16:30 UTC：LGNS 池粗算约 53.0%，gLGNS 池粗算约 229.8%）。单池严格隔离核算通过 RPC 回执将每笔领息精确归属对应 pair 合约，确保账目公平且可逐 wei 对账。",
       "source_url": "https://lgnswiki.org/zh/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -315,7 +315,7 @@
     {
       "lang": "zh",
       "question": "AiLGNS、gLGNS 和 LGNS 之间有固定兑换比例吗？怎么互相转换最省费？",
-      "answer": "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-18 04:30 UTC 参考：1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。",
+      "answer": "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-18 16:30 UTC 参考：1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -357,7 +357,7 @@
     {
       "lang": "zh",
       "question": "AiLGNS ⇄ gLGNS ⇄ LGNS 换算与 OTC 闪兑（#/otc/swap）、盘口价格保护及钱包隐身代币排查百科",
-      "answer": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-18 04:30 UTC Epoch 12 快照：1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 85,072.38 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
+      "answer": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-18 16:30 UTC Epoch 12 快照：1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 85,091.91 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -897,6 +897,13 @@
       "lang": "zh",
       "question": "DeBox 官方二群里每天播报点名没领奖的人，到底是在领什么奖励？进群有什么条件和用处？",
       "answer": "DeBox 官方「Ailgns OTC2群」每日北京时间 08:00、12:00、16:00、20:00 的例行播报，是提醒每日预言家（#/oracle）与 OTC 手续费周榜（#/weekly）的中奖者在 3 天截止期限前及时去 https://ailgns.dev 网页领奖（逾期未领视为放弃、奖金留回奖池）。加入「Ailgns OTC2群」的条件是在申请入群前先把 DeBox 个人资料名字改为「志愿者+名字」，入群后可实时接收开奖与系统更新通知并满足每日预言家、周榜、创世分红及免费空投等领奖活动的社群核验要求。切记所有领奖均在官网自助提交，群播报点名后绝不会有官方人员私聊「指导领奖」或索要转账。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "zh",
+      "question": "现在可以在哪一键批量销毁多余的 .ailgns 域名或看创世域名现存数量？销毁时主名字会被误烧吗？",
+      "answer": "2026-12-18 起，打开 https://ailgns.dev/#/names 切到第 5 栏目「销毁」（#/names/burn）即可查看实时「创世域名现存倒计时」、6 档稀缺里程碑（10,000 → 8,000 稀有 → 5,000 珍稀 → 3,000 史诗 → 1,000 传说 → 500 绝世）与销毁英雄榜。烧 1 枚直接转入黑洞 0x000…dEaD（无需授权）；烧 2–50 枚可按「全部/仅创世/买来的/普通」筛选后走无管理员合约 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03）单笔原子销毁（支持随时收回授权）。前端与合约层通过 PRIMARY_PROTECTED 双重锁定当前主名字防误烧，且销毁永久不可逆。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/bonus"
     },
@@ -1882,6 +1889,20 @@
     },
     {
       "lang": "zh",
+      "question": "What is AilgnsNameBatchBurner (0x9122...0a03) & 6 Scarcity Milestones?",
+      "answer": "2026-12-18 部署（区块 #21987918）的 .ailgns 域名零托管、无管理员、不可升级批量销毁合约（0x91221a0d32457e0e4b86966f9e35994b0a520a03）：烧 1 枚直转黑洞 0x000…dEaD 免授权，烧 2–50 枚可单笔交易原子销毁并配备 PRIMARY_PROTECTED 链上主名字硬保护与随时撤授权；配套「域名 → 销毁」页展示机械翻牌创世现存倒计时与 6 档稀缺里程碑（10,000 → 8,000 稀有 → 5,000 珍稀 → 3,000 史诗 → 1,000 传说 → 500 绝世）。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#ailgns-name-batch-burner",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「创世域名批量销毁返现 / 付费解除主名字防误烧锁」钓鱼授权诈骗",
+      "answer": "随着 2026-12-18 「域名 → 销毁」（#/names/burn）与 AilgnsNameBatchBurner 上线，骗子在私聊或假网站谎称“代刷创世销毁英雄榜领高额空投返现”、“可帮你强行烧掉被锁主名字”或“假冒批量销毁工具”，诱导用户向恶意合约签署 .ailgns ERC-721 全额授权（setApprovalForAll）或把创世域名转给私人地址。 防骗核验：① 官方唯一批量销毁合约为 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03），仅支持在 https://ailgns.dev/#/names/burn 自助操作、硬锁定当前主名字且无任何“销毁返现/刷榜返利”项目；② 烧 1 枚直接转黑洞 0x000…dEaD 无需任何授权，烧多枚完成后应及时在页面或 #/scan「🔑 授权检查」收回授权；③ 转入黑洞永久不可逆、绝无付费恢复通道。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-domain-batch-burn-and-primary-unlock-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「DeBox 群点名发奖私信代领」与「付费帮创世域名改名 / 改绑 DeBox 昵称」诈骗",
       "answer": "针对每天 08:00/12:00/16:00/20:00 DeBox 官方二群点名提醒未领奖（每日预言家、OTC 周榜）以及新用户想把买来的创世域名改成自定义名字的需求，骗子常冒充客服或群管私信谎称“点我链接登记领奖免排队”或“付费帮你把创世域名原名改成喜欢的名字/代改 DeBox 昵称”，诱导转币或签署恶意授权。 防骗核验：① 每日预言家（#/oracle）与周榜（#/weekly）全部实行 https://ailgns.dev 网页自助提交，点名只是防过期提醒，官方永不私信「指导领奖」或收取领奖手续费；② .ailgns ERC-721 链上名称铸造后不可改名，想换展示名只需 5 DAI/年起另注册普通域名设为主名字（DeBox 群昵称仅在 DeBox App 个人资料自行修改），任何宣称收费替创世域名改名的均属诈骗。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-debox-reward-rollcall-and-domain-rename-scam",
@@ -2541,7 +2562,7 @@
     {
       "lang": "en",
       "question": "Why are the LGNS and gLGNS carpool rewards calculated separately?",
-      "answer": "LGNS uses 9 decimals while gLGNS uses 18 decimals, and their Gauge APRs differ significantly (~53.0% gross vs ~229.6% gross as of 2026-12-18 04:30 UTC). RPC receipt verification binds every claim and Turbine unlock to its exact pair contract.",
+      "answer": "LGNS uses 9 decimals while gLGNS uses 18 decimals, and their Gauge APRs differ significantly (~53.0% gross vs ~229.8% gross as of 2026-12-18 16:30 UTC). RPC receipt verification binds every claim and Turbine unlock to its exact pair contract.",
       "source_url": "https://lgnswiki.org/en/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -2583,7 +2604,7 @@
     {
       "lang": "en",
       "question": "Is there a fixed exchange rate between AiLGNS, gLGNS, and LGNS?",
-      "answer": "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-18 04:30 UTC snapshot: 1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax.",
+      "answer": "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-18 16:30 UTC snapshot: 1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -2625,7 +2646,7 @@
     {
       "lang": "en",
       "question": "AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide",
-      "answer": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-18 04:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,072.38 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
+      "answer": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-18 16:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,091.91 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -3165,6 +3186,13 @@
       "lang": "en",
       "question": "What rewards are referenced in daily DeBox group rollcall reminders, and what are the rules and benefits of joining the official DeBox OTC2 group?",
       "answer": "Daily broadcasts at 08:00, 12:00, 16:00, and 20:00 Beijing Time inside the official DeBox OTC2 group remind Daily Oracle (#/oracle) and Weekly OTC Fee Leaderboard (#/weekly) winners to submit their self-service claims on https://ailgns.dev before the 3-day deadline expires (unclaimed rewards stay in the pool). To join, first rename your DeBox profile to the Volunteer+Name format before applying; membership delivers live ecosystem notices and satisfies community verification for Oracle, Weekly, Genesis Dividend, and Airdrop claims—with zero DM support or transfer requests.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "en",
+      "question": "Where can I view surviving Genesis supply and batch-burn spare .ailgns names, and is my Primary Name protected?",
+      "answer": "Since 2026-12-18, open Names → Burn (https://ailgns.dev/#/names/burn) for the live Genesis Surviving Countdown, 6 scarcity milestones (10,000 down to 500 Mythic), and Top 10 Burners leaderboard. Burning 1 name sends straight to 0x000...dEaD with zero approval; burning 2–50 names uses the adminless AilgnsNameBatchBurner contract (0x91221a0d32457e0e4b86966f9e35994b0a520a03) in one atomic transaction (approval revocable anytime). Dual UI and on-chain PRIMARY_PROTECTED locks prevent accidentally burning your active Primary Name, and all burns are irreversible.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/bonus"
     },
@@ -4136,6 +4164,20 @@
     },
     {
       "lang": "en",
+      "question": "What is AilgnsNameBatchBurner (0x9122...0a03) & 6 Scarcity Milestones?",
+      "answer": "Zero-custody, adminless, immutable .ailgns batch-burn contract (0x91221a0d32457e0e4b86966f9e35994b0a520a03, deployed 2026-12-18 at block #21987918): burning 1 name sends straight to 0x000...dEaD with zero approval, while 2–50 names burn atomically in 1 tx with on-chain PRIMARY_PROTECTED lock preventing accidental burn of your active Primary Name (approval revocable anytime); paired on #/names/burn with a mechanical Genesis Surviving Countdown and 6 scarcity milestones (10,000 down to 500 Mythic).",
+      "source_url": "https://lgnswiki.org/en/glossary/#ailgns-name-batch-burner",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Genesis Batch-Burn Cashback / Primary-Name Lock Override' Phishing Approval Scam",
+      "answer": "Following the 2026-12-18 launch of Names → Burn (#/names/burn) and AilgnsNameBatchBurner, scammers DM victims or host lookalike tools promising 'cashback rebates for hitting the Top 10 Genesis Burner leaderboard' or 'custom scripts to override the Primary Name burn lock,' tricking users into granting setApprovalForAll on .ailgns ERC-721 NFTs to malicious drainer contracts. Defense: (1) The sole official batch-burn contract is AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03), usable only self-service inside https://ailgns.dev/#/names/burn—there is no burn-rebate airdrop and the on-chain PRIMARY_PROTECTED lock cannot be bypassed; (2) Burning 1 name goes directly to 0x000...dEaD with zero approval, and batch-burn approvals can be revoked anytime via the Burn UI or #/scan Approval Audit.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-domain-batch-burn-and-primary-unlock-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'DeBox Reward Rollcall DM Claim' & 'Paid Genesis Domain Rename / DeBox Nickname Proxy' Scams",
       "answer": "Targeting winners named in daily DeBox group unclaimed-reward rollcalls (Oracle #/oracle & Weekly Board #/weekly) and buyers wishing to rename purchased Genesis domains, scammers DM victims offering 'fast DM claim links' or 'paid Genesis string renames / DeBox profile fixes' to steal transfers or malicious approvals. Defense: (1) All Oracle and Weekly Board claims are strictly self-service inside https://ailgns.dev—group rollcall broadcasts are expiry reminders only and officials never DM claim links or charge claim fees; (2) ERC-721 .ailgns names are immutable on-chain and cannot be renamed (simply mint a 5 DAI/yr name as Primary Name, and edit DeBox nicknames yourself in the DeBox app).",
       "source_url": "https://lgnswiki.org/en/security/#fake-debox-reward-rollcall-and-domain-rename-scam",
@@ -4788,7 +4830,7 @@
     {
       "lang": "ko",
       "question": "왜 LGNS 풀과 gLGNS 풀의 배당을 따로 계산하나요?",
-      "answer": "LGNS는 9자리, gLGNS는 18자리 소수점을 사용하며 풀별 연이율(2026-12-18 04:30 UTC 기준 LGNS 약 53.0% vs gLGNS 약 229.6%)이 크게 다르기 때문입니다. RPC 영수증 검증으로 풀별 수익을 완전히 분리합니다.",
+      "answer": "LGNS는 9자리, gLGNS는 18자리 소수점을 사용하며 풀별 연이율(2026-12-18 16:30 UTC 기준 LGNS 약 53.0% vs gLGNS 약 229.8%)이 크게 다르기 때문입니다. RPC 영수증 검증으로 풀별 수익을 완전히 분리합니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -4830,7 +4872,7 @@
     {
       "lang": "ko",
       "question": "AiLGNS, gLGNS, LGNS 간에 고정 교환 비율이 있나요?",
-      "answer": "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-18 04:30 UTC 기준 1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.",
+      "answer": "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-18 16:30 UTC 기준 1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -4872,7 +4914,7 @@
     {
       "lang": "ko",
       "question": "AiLGNS·gLGNS·LGNS 환산, OTC 스왑(#/otc/swap), 호가창 가격 보호 및 지갑 토큰 미표시 해결 백과",
-      "answer": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-18 04:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 85,072.38 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
+      "answer": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-18 16:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 85,091.91 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -5412,6 +5454,13 @@
       "lang": "ko",
       "question": "DeBox 단체방에서 매일 미수령자를 호명하는 안내는 어떤 보상이며, 공식 2군 가입 조건과 혜택은 무엇인가요?",
       "answer": "공식 DeBox OTC 2번 단체방에서 매일 베이징 시간 08:00·12:00·16:00·20:00에 발송되는 호명 알림은 데일리 오라클(#/oracle) 및 주간 OTC 수수료 랭킹(#/weekly) 당첨자가 3일 마감 기한 내에 https://ailgns.dev 웹페이지에서 직접 수령 신청을 완료하도록 안내하는 공지입니다(기한 초과 시 포기 처리). 가입 전 DeBox 프로필 이름을 지정된 봉사자+이름 형식으로 변경해야 승인되며, 가입 시 실시간 공지 수신과 오라클·주간 랭킹·제네시스 배당·에어드롭 수령 요건을 충족할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "ko",
+      "question": "남아 있는 제네시스 도메인 수량 조회와 여유 도메인 일괄 소각은 어디서 하며, 대표 이름은 보호되나요?",
+      "answer": "2026-12-18부터 https://ailgns.dev/#/names/burn ('도메인 → 소각' 5번째 탭)에서 실시간 제네시스 잔여 카운트다운, 6단계 희소성 마일스톤(10,000 → 500 절세), Top 10 리더보드를 확인할 수 있습니다. 1개 소각은 승인 없이 0x000...dEaD 로 직행하고, 2~50개 일괄 소각은 무관리자 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03)로 1회 승인 후 단일 트랜잭션 처리됩니다(언제든 권한 회수 가능). 프런트 및 온체인 PRIMARY_PROTECTED 잠금으로 대표 이름 오소각을 원천 차단하며, 소각은 영구 되돌릴 수 없습니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/bonus"
     },
@@ -6362,6 +6411,20 @@
     },
     {
       "lang": "ko",
+      "question": "What is AilgnsNameBatchBurner (0x9122...0a03) & 6 Scarcity Milestones?",
+      "answer": "2026-12-18(블록 #21987918) 배포된 무수탁·무관리자·업그레이드 불가 .ailgns 일괄 소각 컨트랙트(0x91221a0d32457e0e4b86966f9e35994b0a520a03)입니다. 1개 소각은 승인 없이 0x000...dEaD 로 직행하고 2~50개는 단일 트랜잭션 원자 소각을 지원하며 온체인 PRIMARY_PROTECTED 잠금으로 대표 이름 오소각을 차단합니다(#/names/burn 에서 6단계 희소성 마일스톤과 제네시스 잔여 카운트다운 제공).",
+      "source_url": "https://lgnswiki.org/ko/glossary/#ailgns-name-batch-burner",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "사칭 '도메인 일괄 소각 캐시백·대표 이름 잠금 해제' 피싱 승인 사기",
+      "answer": "2026-12-18 '도메인 → 소각'(#/names/burn) 및 AilgnsNameBatchBurner 출시를 악용해 사기꾼들이 DM이나 사칭 사이트로 '소각 랭킹 달성 시 리워드 캐시백 지급' 또는 '잠긴 대표 이름 우회 소각 지원'을 내세워 악성 컨트랙트에 .ailgns ERC-721 전체 권한(setApprovalForAll) 서명을 유도합니다. 방어 수칙: ① 공식 일괄 소각 컨트랙트는 https://ailgns.dev/#/names/burn 내부의 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03) 하나뿐이며 소각 리베이트 프로그램은 존재하지 않고 온체인 PRIMARY_PROTECTED 잠금은 우회할 수 없습니다; ② 1개 소각은 승인 없이 0x000...dEaD 로 전송되며, 일괄 소각 후에는 언제든 소각 화면이나 #/scan '승인 검사'에서 권한을 회수하세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-domain-batch-burn-and-primary-unlock-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "사칭 'DeBox 당첨자 호명 DM 대리 수령' 및 '유료 제네시스 도메인 개명·닉네임 대행' 사기",
       "answer": "매일 08:00/12:00/16:00/20:00 DeBox 공식방 미수령 호명 공지(오라클 #/oracle, 주간 랭킹 #/weekly)와 구매한 제네시스 도메인 이름을 바꾸고 싶어 하는 수요를 노려, 사기꾼이 운영자를 사칭해 DM으로 '빠른 수령 링크'나 '제네시스 도메인 유료 개명'을 제안하며 송금과 서명을 유도합니다. 방어 수칙: ① 오라클과 주간 보상은 모두 https://ailgns.dev 웹페이지에서 직접 신청하며 호명 방송은 만료 안내일 뿐 운영진은 절대 DM 수령 링크나 수수료를 요구하지 않습니다; ② .ailgns 온체인 도메인은 민팅 후 개명이 불가능하며(원하는 일반 도메인을 연 5 DAI부터 추가 등록해 대표 이름으로 설정), DeBox 닉네임은 앱 프로필에서 본인이 직접 수정하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-debox-reward-rollcall-and-domain-rename-scam",
@@ -6993,7 +7056,7 @@
     {
       "lang": "hi",
       "question": "LGNS और gLGNS पूल का हिसाब अलग-अलग क्यों रखा जाता है?",
-      "answer": "LGNS 9 डेसीमल और gLGNS 18 डेसीमल का है तथा दोनों के Gauge APR बहुत अलग हैं (18 दिसंबर 2026 04:30 UTC पर ~53.0% बनाम ~229.6% ग्रॉस)। RPC रसीद जांच हर पेयर की आय को पूरी तरह अलग रखती है।",
+      "answer": "LGNS 9 डेसीमल और gLGNS 18 डेसीमल का है तथा दोनों के Gauge APR बहुत अलग हैं (18 दिसंबर 2026 16:30 UTC पर ~53.0% बनाम ~229.8% ग्रॉस)। RPC रसीद जांच हर पेयर की आय को पूरी तरह अलग रखती है।",
       "source_url": "https://lgnswiki.org/hi/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -7035,7 +7098,7 @@
     {
       "lang": "hi",
       "question": "क्या AiLGNS, gLGNS और LGNS के बीच कोई निश्चित विनिमय दर है?",
-      "answer": "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-18 04:30 UTC संदर्भ: 1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।",
+      "answer": "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-18 16:30 UTC संदर्भ: 1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -7077,7 +7140,7 @@
     {
       "lang": "hi",
       "question": "AiLGNS, gLGNS और LGNS रूपांतरण, OTC स्वैप (#/otc/swap), ऑर्डरबुक प्राइस गार्ड व वॉलेट टोकन गाइड",
-      "answer": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-18 04:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 925.87 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,072.38 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
+      "answer": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-18 16:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 926.08 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,091.91 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -7617,6 +7680,13 @@
       "lang": "hi",
       "question": "DeBox ग्रुप में रोजाना अनक्लेम्ड विजेताओं के नाम की घोषणा किस इनाम के लिए होती है, और ग्रुप से जुड़ने की शर्तें व लाभ क्या हैं?",
       "answer": "आधिकारिक DeBox OTC2 ग्रुप में प्रतिदिन बीजिंग समय 08:00, 12:00, 16:00 और 20:00 बजे प्रसारित रिमाइंडर Daily Oracle (#/oracle) और Weekly OTC Fee Leaderboard (#/weekly) विजेताओं को 3-दिन की समयसीमा के भीतर https://ailgns.dev पर स्वयं क्लेम करने की याद दिलाते हैं। शामिल होने से पहले DeBox प्रोफ़ाइल का नाम निर्धारित 'Volunteer+Name' प्रारूप में बदलना अनिवार्य है; ग्रुप में लाइव अपडेट और इनाम क्लेम सत्यापन की सुविधा मिलती है, और क्लेम कभी भी DM या ट्रांसफर के माध्यम से नहीं होता।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "hi",
+      "question": "जीवित जेनेसिस सप्लाई और अतिरिक्त .ailgns डोमेन बैच-बर्न कहां से देखें, और क्या प्राइमरी नेम सुरक्षित रहता है?",
+      "answer": "2026-12-18 से https://ailgns.dev/#/names/burn ('डोमेन → बर्न' 5वां टैब) पर लाइव जेनेसिस शेष काउंटडाउन, 6 दुर्लभता मील के पत्थर (10,000 से 500 तक) और टॉप 10 बर्नर सूची दिखती है। 1 नाम बिना अप्रूवल सीधे 0x000...dEaD पर बर्न होता है, जबकि 2–50 नाम एडमिन-रहित AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) के जरिए 1 एटॉमिक लेनदेन में बर्न होते हैं (अप्रूवल कभी भी रद्द करें)। UI व ऑन-चेन PRIMARY_PROTECTED लॉक आपके सक्रिय प्राइमरी नेम को गलती से बर्न होने से रोकता है, और बर्न स्थायी रूप से अपरिवर्तनीय है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/bonus"
     },
@@ -8564,6 +8634,20 @@
       "answer": "2026-12-18 से AiLGNS आधिकारिक MM बॉट (पूर्ण ऑर्डर कुल DAI के अनुसार) और gLGNS इंस्टेंट MM ट्रेड अब OTC वॉल्यूम, मुफ्त जूनियर VIP (>=50 DAI) / सीनियर VIP (>=10,000 DAI), ऑनर हॉल व साप्ताहिक बोर्ड में पूरी तरह गिने जाते हैं।",
       "source_url": "https://lgnswiki.org/hi/glossary/#official-mm-vip-counting",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is AilgnsNameBatchBurner (0x9122...0a03) & 6 Scarcity Milestones?",
+      "answer": "2026-12-18 (ब्लॉक #21987918) को डिप्लॉय किया गया शून्य-कस्टडी, एडमिन-रहित व अपरिवर्तनीय .ailgns बैच-बर्न कॉन्ट्रैक्ट (0x91221a0d32457e0e4b86966f9e35994b0a520a03): 1 नाम बिना अप्रूवल सीधे 0x000...dEaD पर बर्न होता है और 2–50 नाम एक ही एटॉमिक लेनदेन में बर्न होते हैं, जिसमें ऑन-चेन PRIMARY_PROTECTED लॉक सक्रिय प्राइमरी नेम को बचाता है (अप्रूवल कभी भी रद्द किया जा सकता है; #/names/burn पर 6 दुर्लभता मील के पत्थर 10,000 से 500 तक दिखते हैं)।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#ailgns-name-batch-burner",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'जेनेसिस बैच-बर्न कैशबैक / प्राइमरी नेम लॉक ओवरराइड' फ़िशिंग अप्रूवल घोटाला",
+      "answer": "2026-12-18 को 'डोमेन → बर्न' (#/names/burn) और AilgnsNameBatchBurner लॉन्च होने के बाद ठग DM या नकली साइटों पर 'बर्न लीडरबोर्ड कैशबैक' या 'लॉक्ड प्राइमरी नेम को बर्न करने का विशेष टूल' बताकर यूज़र्स से दुर्भावनापूर्ण कॉन्ट्रैक्ट को .ailgns NFT का setApprovalForAll अप्रूवल लेने की कोशिश करते हैं। बचाव: (1) एकमात्र आधिकारिक बैच-बर्न कॉन्ट्रैक्ट AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) है, जो केवल https://ailgns.dev/#/names/burn पर उपलब्ध है—कोई बर्न कैशबैक योजना नहीं है और ऑन-चेन PRIMARY_PROTECTED लॉक को बायपास नहीं किया जा सकता; (2) 1 डोमेन बिना अप्रूवल सीधे 0x000...dEaD पर बर्न होता है, और बैच बर्न के बाद #/scan 'अप्रूवल ऑडिट' से अनुमति तुरंत रद्द की जा सकती है।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-domain-batch-burn-and-primary-unlock-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

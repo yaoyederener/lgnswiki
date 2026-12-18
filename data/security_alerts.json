@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-domain-batch-burn-and-primary-unlock-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「创世域名批量销毁返现 / 付费解除主名字防误烧锁」钓鱼授权诈骗",
+        "随着 2026-12-18 「域名 → 销毁」（#/names/burn）与 AilgnsNameBatchBurner 上线，骗子在私聊或假网站谎称“代刷创世销毁英雄榜领高额空投返现”、“可帮你强行烧掉被锁主名字”或“假冒批量销毁工具”，诱导用户向恶意合约签署 .ailgns ERC-721 全额授权（setApprovalForAll）或把创世域名转给私人地址。",
+        "防骗核验：① 官方唯一批量销毁合约为 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03），仅支持在 https://ailgns.dev/#/names/burn 自助操作、硬锁定当前主名字且无任何“销毁返现/刷榜返利”项目；② 烧 1 枚直接转黑洞 0x000…dEaD 无需任何授权，烧多枚完成后应及时在页面或 #/scan「🔑 授权检查」收回授权；③ 转入黑洞永久不可逆、绝无付费恢复通道。"
+      ],
+      "en": [
+        "Fake 'Genesis Batch-Burn Cashback / Primary-Name Lock Override' Phishing Approval Scam",
+        "Following the 2026-12-18 launch of Names → Burn (#/names/burn) and AilgnsNameBatchBurner, scammers DM victims or host lookalike tools promising 'cashback rebates for hitting the Top 10 Genesis Burner leaderboard' or 'custom scripts to override the Primary Name burn lock,' tricking users into granting setApprovalForAll on .ailgns ERC-721 NFTs to malicious drainer contracts.",
+        "Defense: (1) The sole official batch-burn contract is AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03), usable only self-service inside https://ailgns.dev/#/names/burn—there is no burn-rebate airdrop and the on-chain PRIMARY_PROTECTED lock cannot be bypassed; (2) Burning 1 name goes directly to 0x000...dEaD with zero approval, and batch-burn approvals can be revoked anytime via the Burn UI or #/scan Approval Audit."
+      ],
+      "ko": [
+        "사칭 '도메인 일괄 소각 캐시백·대표 이름 잠금 해제' 피싱 승인 사기",
+        "2026-12-18 '도메인 → 소각'(#/names/burn) 및 AilgnsNameBatchBurner 출시를 악용해 사기꾼들이 DM이나 사칭 사이트로 '소각 랭킹 달성 시 리워드 캐시백 지급' 또는 '잠긴 대표 이름 우회 소각 지원'을 내세워 악성 컨트랙트에 .ailgns ERC-721 전체 권한(setApprovalForAll) 서명을 유도합니다.",
+        "방어 수칙: ① 공식 일괄 소각 컨트랙트는 https://ailgns.dev/#/names/burn 내부의 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03) 하나뿐이며 소각 리베이트 프로그램은 존재하지 않고 온체인 PRIMARY_PROTECTED 잠금은 우회할 수 없습니다; ② 1개 소각은 승인 없이 0x000...dEaD 로 전송되며, 일괄 소각 후에는 언제든 소각 화면이나 #/scan '승인 검사'에서 권한을 회수하세요."
+      ],
+      "hi": [
+        "नकली 'जेनेसिस बैच-बर्न कैशबैक / प्राइमरी नेम लॉक ओवरराइड' फ़िशिंग अप्रूवल घोटाला",
+        "2026-12-18 को 'डोमेन → बर्न' (#/names/burn) और AilgnsNameBatchBurner लॉन्च होने के बाद ठग DM या नकली साइटों पर 'बर्न लीडरबोर्ड कैशबैक' या 'लॉक्ड प्राइमरी नेम को बर्न करने का विशेष टूल' बताकर यूज़र्स से दुर्भावनापूर्ण कॉन्ट्रैक्ट को .ailgns NFT का setApprovalForAll अप्रूवल लेने की कोशिश करते हैं।",
+        "बचाव: (1) एकमात्र आधिकारिक बैच-बर्न कॉन्ट्रैक्ट AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) है, जो केवल https://ailgns.dev/#/names/burn पर उपलब्ध है—कोई बर्न कैशबैक योजना नहीं है और ऑन-चेन PRIMARY_PROTECTED लॉक को बायपास नहीं किया जा सकता; (2) 1 डोमेन बिना अप्रूवल सीधे 0x000...dEaD पर बर्न होता है, और बैच बर्न के बाद #/scan 'अप्रूवल ऑडिट' से अनुमति तुरंत रद्द की जा सकती है।"
+      ]
+    },
+    {
       "id": "fake-debox-reward-rollcall-and-domain-rename-scam",
       "severity": "high",
       "zh": [
