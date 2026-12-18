@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-17T19:18:19Z",
+  "updated_utc": "2026-12-18T00:32:39Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,28 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 132,
+  "total_articles": 136,
   "total_glossary_terms": 79,
   "total_security_threats": 43,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai",
+      "section": "basics",
+      "updated": "2026-12-18",
+      "title": "Anubis Chain 6714 印度新手入门：INR 兑换 LGNS 与 DAI 完全指南",
+      "summary": "Anubis Chain 主网 Chain ID 为 6714，原生 Gas 代币为 DAI。印度用户可通过合规法币通道将 INR 兑换为 DAI，再经官方 OTC 托管以 0% 挂单费、1% 吃单费兑换 LGNS，避免约 45-50% 的 DEX 卖出税。",
+      "url": "https://lgnswiki.org/zh/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/",
+      "action_url": "https://ailgns.dev/#/rpc",
+      "keywords": [
+        "Anubis Chain 6714 印度 新手 指南",
+        "INR 兑换 LGNS DAI 教程",
+        "Anubis Chain 6714 India beginner guide",
+        "INR to LGNS DAI Anubis Chain",
+        "Anubis Chain 6714 인도 초보자 가이드",
+        "Anubis Chain 6714 भारत शुरुआती गाइड"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "origin-defi-lgns-ailgns",
@@ -676,6 +694,24 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai",
+      "section": "basics",
+      "updated": "2026-12-18",
+      "title": "Anubis Chain 6714 India Beginner Guide: INR to LGNS and DAI",
+      "summary": "Anubis Chain Mainnet has Chain ID 6714 and uses DAI as its native gas token. Indian beginners can convert INR to DAI via regulated channels, then use the official non-custodial OTC escrow on ailgns.dev (0% maker fee, 1% taker fee) to acquire LGNS while avoiding the ~45-50% DEX sell tax.",
+      "url": "https://lgnswiki.org/en/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/",
+      "action_url": "https://ailgns.dev/#/rpc",
+      "keywords": [
+        "Anubis Chain 6714 印度 新手 指南",
+        "INR 兑换 LGNS DAI 教程",
+        "Anubis Chain 6714 India beginner guide",
+        "INR to LGNS DAI Anubis Chain",
+        "Anubis Chain 6714 인도 초보자 가이드",
+        "Anubis Chain 6714 भारत शुरुआती गाइड"
       ]
     },
     {
@@ -1340,6 +1376,24 @@
     },
     {
       "lang": "ko",
+      "slug": "anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai",
+      "section": "basics",
+      "updated": "2026-12-18",
+      "title": "Anubis Chain 6714 인도 초보자 가이드: INR에서 LGNS와 DAI로",
+      "summary": "Anubis Chain 메인넷은 Chain ID 6714이며 DAI를 네이티브 가스 토큰으로 사용합니다. 인도 초보자는 규제된 경로로 INR을 DAI로 전환한 후 ailgns.dev의 공식 비수탁 OTC 에스크로(메이커 수수료 0%, 테이커 수수료 1%)를 통해 LGNS를 획득하여 약 45-50%의 DEX 판매세를 피할 수 있습니다.",
+      "url": "https://lgnswiki.org/ko/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/",
+      "action_url": "https://ailgns.dev/#/rpc",
+      "keywords": [
+        "Anubis Chain 6714 印度 新手 指南",
+        "INR 兑换 LGNS DAI 教程",
+        "Anubis Chain 6714 India beginner guide",
+        "INR to LGNS DAI Anubis Chain",
+        "Anubis Chain 6714 인도 초보자 가이드",
+        "Anubis Chain 6714 भारत शुरुआती गाइड"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "origin-defi-lgns-ailgns",
       "section": "security",
       "updated": "2026-12-17",
@@ -1996,6 +2050,24 @@
         "跨链桥 2小时未到账",
         "아누비스 브릿지",
         "anubis dai bridge time"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai",
+      "section": "basics",
+      "updated": "2026-12-18",
+      "title": "Anubis Chain 6714 भारत शुरुआती गाइड: INR से LGNS और DAI",
+      "summary": "Anubis Chain Mainnet का Chain ID 6714 है और DAI इसका native gas token है। भारतीय शुरुआती लोग regulated channel से INR को DAI में बदलकर ailgns.dev के official non-custodial OTC escrow (0% maker fee, 1% taker fee) से LGNS प्राप्त कर सकते हैं और ~45-50% DEX sell tax से बच सकते हैं।",
+      "url": "https://lgnswiki.org/hi/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/",
+      "action_url": "https://ailgns.dev/#/rpc",
+      "keywords": [
+        "Anubis Chain 6714 印度 新手 指南",
+        "INR 兑换 LGNS DAI 教程",
+        "Anubis Chain 6714 India beginner guide",
+        "INR to LGNS DAI Anubis Chain",
+        "Anubis Chain 6714 인도 초보자 가이드",
+        "Anubis Chain 6714 भारत शुरुआती गाइड"
       ]
     },
     {
