@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-debox-reward-rollcall-and-domain-rename-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「DeBox 群点名发奖私信代领」与「付费帮创世域名改名 / 改绑 DeBox 昵称」诈骗",
+        "针对每天 08:00/12:00/16:00/20:00 DeBox 官方二群点名提醒未领奖（每日预言家、OTC 周榜）以及新用户想把买来的创世域名改成自定义名字的需求，骗子常冒充客服或群管私信谎称“点我链接登记领奖免排队”或“付费帮你把创世域名原名改成喜欢的名字/代改 DeBox 昵称”，诱导转币或签署恶意授权。",
+        "防骗核验：① 每日预言家（#/oracle）与周榜（#/weekly）全部实行 https://ailgns.dev 网页自助提交，点名只是防过期提醒，官方永不私信「指导领奖」或收取领奖手续费；② .ailgns ERC-721 链上名称铸造后不可改名，想换展示名只需 5 DAI/年起另注册普通域名设为主名字（DeBox 群昵称仅在 DeBox App 个人资料自行修改），任何宣称收费替创世域名改名的均属诈骗。"
+      ],
+      "en": [
+        "Fake 'DeBox Reward Rollcall DM Claim' & 'Paid Genesis Domain Rename / DeBox Nickname Proxy' Scams",
+        "Targeting winners named in daily DeBox group unclaimed-reward rollcalls (Oracle #/oracle & Weekly Board #/weekly) and buyers wishing to rename purchased Genesis domains, scammers DM victims offering 'fast DM claim links' or 'paid Genesis string renames / DeBox profile fixes' to steal transfers or malicious approvals.",
+        "Defense: (1) All Oracle and Weekly Board claims are strictly self-service inside https://ailgns.dev—group rollcall broadcasts are expiry reminders only and officials never DM claim links or charge claim fees; (2) ERC-721 .ailgns names are immutable on-chain and cannot be renamed (simply mint a 5 DAI/yr name as Primary Name, and edit DeBox nicknames yourself in the DeBox app)."
+      ],
+      "ko": [
+        "사칭 'DeBox 당첨자 호명 DM 대리 수령' 및 '유료 제네시스 도메인 개명·닉네임 대행' 사기",
+        "매일 08:00/12:00/16:00/20:00 DeBox 공식방 미수령 호명 공지(오라클 #/oracle, 주간 랭킹 #/weekly)와 구매한 제네시스 도메인 이름을 바꾸고 싶어 하는 수요를 노려, 사기꾼이 운영자를 사칭해 DM으로 '빠른 수령 링크'나 '제네시스 도메인 유료 개명'을 제안하며 송금과 서명을 유도합니다.",
+        "방어 수칙: ① 오라클과 주간 보상은 모두 https://ailgns.dev 웹페이지에서 직접 신청하며 호명 방송은 만료 안내일 뿐 운영진은 절대 DM 수령 링크나 수수료를 요구하지 않습니다; ② .ailgns 온체인 도메인은 민팅 후 개명이 불가능하며(원하는 일반 도메인을 연 5 DAI부터 추가 등록해 대표 이름으로 설정), DeBox 닉네임은 앱 프로필에서 본인이 직접 수정하세요."
+      ],
+      "hi": [
+        "नकली 'DeBox इनाम रोलकॉल DM क्लेम' और 'पेड जेनेसिस डोमेन रीनेम / DeBox निकनेम प्रॉक्सी' घोटाला",
+        "DeBox ग्रुप में रोजाना अनक्लेम्ड विजेताओं के नाम की घोषणा (Oracle #/oracle व Weekly #/weekly) और खरीदे गए जेनेसिस डोमेन का नाम बदलने की चाह रखने वाले यूज़र्स को ठग DM में 'तुरंत क्लेम लिंक' या 'फीस लेकर जेनेसिस नाम बदलने' का झांसा देकर फंड व अप्रूवल चुराते हैं।",
+        "बचाव: (1) सभी ऑरेकल और साप्ताहिक इनाम केवल https://ailgns.dev वेबपेज पर स्वयं-सेवा से क्लेम होते हैं—रोलकॉल केवल रिमाइंडर है और सपोर्ट कभी DM लिंक या शुल्क नहीं मांगता; (2) ERC-721 .ailgns डोमेन मिंट होने के बाद ऑन-चेन रीनेम नहीं हो सकते (5 DAI/वर्ष से नया नाम लेकर प्राइमरी सेट करें, और DeBox निकनेम ऐप में स्वयं बदलें)।"
+      ]
+    },
+    {
       "id": "fake-carpool-high-yield-quota-and-gap-fill-scam",
       "severity": "high",
       "zh": [

@@ -664,6 +664,22 @@
       "en": "Single-sided AiLGNS yield estimation model launched on https://ailgns.dev/#/lpmatch on 2026-12-18: smart pool cards display live status ('Filled' or '~X AiLGNS needed') for both the gLGNS and LGNS pools, and the calculator computes proportional gap-weighted APR across both pools (or LGNS net APR when gLGNS is filled) so pre-deposit projections match actual post-launch placement.",
       "ko": "2026-12-18 https://ailgns.dev/#/lpmatch 에 도입된 단일 AiLGNS 수익 추정 모델입니다. gLGNS 풀과 LGNS 풀 카드에 '배정 완료' 또는 '약 X AiLGNS 필요'를 실시간 표시하고, 계산기가 두 풀의 실시간 잔여 갭 비율에 따라 가중 연이율(또는 gLGNS 만석 시 LGNS 순연이율)을 산출하여 투입 전 예상과 발차 후 '내 지분'을 일치시킵니다.",
       "hi": "2026-12-18 को https://ailgns.dev/#/lpmatch पर लॉन्च सिंगल-साइडेड AiLGNS यील्ड अनुमान मॉडल: स्मार्ट पूल कार्ड gLGNS और LGNS पूल की लाइव स्थिति ('भरा हुआ' या 'लगभग X AiLGNS आवश्यक') दिखाते हैं, और कैलकुलेटर दोनों पूलों के लाइव गैप के अनुपात में वेटेड APR (या gLGNS भरने पर LGNS नेट APR) दिखाता है।"
+    },
+    {
+      "id": "turbine-precision-zeroing",
+      "term": "Turbine Precision Clear-Out (0.15% / 1 DAI Stop)",
+      "zh": "2026-12-18 #/turbine 涡轮助手精度升级：全额激活留够 0.15% 保护余量即一次 100% 清零不留零头；部分 DAI 采用两步收敛吃满 99.7% 可用额度并设 1 DAI 粉尘止停门槛，锁仓扫描扩至 120 笔（LFEO 60 个）并支持自动分批领取。",
+      "en": "2026-12-18 #/turbine precision upgrade: full activation clears 100% in one tx with a 0.15% safety buffer; partial DAI converges in 2 steps up to 99.7% spendable balance with a 1 DAI dust stop threshold, scanning up to 120 locks and 60 LFEO slots with auto-batched claiming.",
+      "ko": "2026-12-18 #/turbine 정밀 정산 업그레이드: 0.15% 여유분 확보 시 1회 100% 완전 소진, 부분 DAI는 99.7% 2단계 수렴 및 1 DAI 미만 정지 임계값을 적용하며 잠금 120건·LFEO 60개 자동 분할 수령을 지원합니다.",
+      "hi": "2026-12-18 #/turbine प्रिसिजन अपग्रेड: 0.15% बफर के साथ एक बार में 100% क्लियर-आउट, आंशिक DAI के लिए 99.7% 2-स्टेप कन्वर्जेंस व 1 DAI डस्ट स्टॉप सीमा, और 120 लॉक्स व 60 LFEO तक ऑटो-बैच क्लेम।"
+    },
+    {
+      "id": "official-mm-vip-counting",
+      "term": "Official MM Bot OTC & VIP Counting",
+      "zh": "2026-12-18 起 AiLGNS 官方做市机器人（按整单累计成交额）与 gLGNS 双向即时做市成交全面计入 OTC 累计成交量、免费初级 VIP（整单满 50 DAI）/ 高级 VIP（满 1 万 DAI）、荣耀榜、手续费周榜与成交查询，历史订单已补录。",
+      "en": "Effective 2026-12-18, AiLGNS official MM bot batch sells (by cumulative whole-order DAI volume) and gLGNS instant MM fills count fully toward OTC volume, free Junior VIP (>=50 DAI) / Senior VIP (>=10,000 DAI), Honor Hall, Weekly Fee Board, and trade lookup (historical fills backfilled).",
+      "ko": "2026-12-18부터 AiLGNS 공식 마켓메이킹 봇(전체 주문 누적액 기준)과 gLGNS 즉시 체결 주문이 OTC 거래량, 무료 초급 VIP(50 DAI 이상)·고급 VIP(10,000 DAI 이상), 명예의 전당, 주간 랭킹에 전면 합산(과거 내역 소급)됩니다.",
+      "hi": "2026-12-18 से AiLGNS आधिकारिक MM बॉट (पूर्ण ऑर्डर कुल DAI के अनुसार) और gLGNS इंस्टेंट MM ट्रेड अब OTC वॉल्यूम, मुफ्त जूनियर VIP (>=50 DAI) / सीनियर VIP (>=10,000 DAI), ऑनर हॉल व साप्ताहिक बोर्ड में पूरी तरह गिने जाते हैं।"
     }
   ]
 }

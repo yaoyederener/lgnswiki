@@ -607,6 +607,20 @@
           "name": "LP Carpool Dual-Pool Gap Weighting (LP 拼车双池缺口实时加权测算)",
           "description": "Single-sided AiLGNS yield estimation model launched on https://ailgns.dev/#/lpmatch on 2026-12-18: smart pool cards display live status ('Filled' or '~X AiLGNS needed') for both the gLGNS and LGNS pools, and the calculator computes proportional gap-weighted APR across both pools (or LGNS net APR when gLGNS is filled) so pre-deposit projections match actual post-launch placement.",
           "url": "https://lgnswiki.org/en/glossary/#lp-carpool-dual-pool-gap-weighting"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "turbine-precision-zeroing",
+          "name": "Turbine Precision Clear-Out (0.15% / 1 DAI Stop)",
+          "description": "2026-12-18 #/turbine precision upgrade: full activation clears 100% in one tx with a 0.15% safety buffer; partial DAI converges in 2 steps up to 99.7% spendable balance with a 1 DAI dust stop threshold, scanning up to 120 locks and 60 LFEO slots with auto-batched claiming.",
+          "url": "https://lgnswiki.org/en/glossary/#turbine-precision-zeroing"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "official-mm-vip-counting",
+          "name": "Official MM Bot OTC & VIP Counting",
+          "description": "Effective 2026-12-18, AiLGNS official MM bot batch sells (by cumulative whole-order DAI volume) and gLGNS instant MM fills count fully toward OTC volume, free Junior VIP (>=50 DAI) / Senior VIP (>=10,000 DAI), Honor Hall, Weekly Fee Board, and trade lookup (historical fills backfilled).",
+          "url": "https://lgnswiki.org/en/glossary/#official-mm-vip-counting"
         }
       ]
     }
