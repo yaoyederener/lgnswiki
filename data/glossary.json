@@ -656,6 +656,14 @@
       "en": "Admin-less, zero-retention, order-idempotent whitelist settlement contract (0x0188cb88025571652853c847f6db7bddf4abba54) deployed on 2026-12-17 for Anubis Compliant CNH Settlement (#/cnh). Verified as a safe platform contract inside #/scan and #/scan/~/appr to streamline compliant FX liquidity rebalancing.",
       "ko": "2026-12-17 Anubis 합법 위안화(CNH) 출금(#/cnh)을 위해 배포된 무관리자·무보관·주문 중복 방지 화이트리스트 정산 컨트랙트(0x0188cb88025571652853c847f6db7bddf4abba54)입니다. #/scan 및 #/scan/~/appr 에서 안전 공식 컨트랙트로 인증되었습니다.",
       "hi": "Anubis अनुपालन CNH निकासी (#/cnh) के लिए 2026-12-17 को डिप्लॉय किया गया एडमिन-रहित, शून्य-अवधारण और ऑर्डर-आइडेम्पोटेंट व्हाइटलिस्ट सेटलमेंट कॉन्ट्रैक्ट (0x0188cb88025571652853c847f6db7bddf4abba54), जिसे #/scan और #/scan/~/appr में सुरक्षित प्लेटफॉर्म कॉन्ट्रैक्ट के रूप में प्रमाणित किया गया है।"
+    },
+    {
+      "id": "lp-carpool-dual-pool-gap-weighting",
+      "term": "LP Carpool Dual-Pool Gap Weighting (LP 拼车双池缺口实时加权测算)",
+      "zh": "2026-12-18 在 https://ailgns.dev/#/lpmatch 上线的单币 AiLGNS 收益试算机制：智能自动配池双卡片实时显示 gLGNS 池与 LGNS 池「当前已配满」或「约缺 X AiLGNS」，试算器不再只按高息 gLGNS 池上限估算，而是按两池实时剩余缺口比例加权或直接按 LGNS 池净年化测算，使投入前预估与发车后「我的份额」归属高度一致。",
+      "en": "Single-sided AiLGNS yield estimation model launched on https://ailgns.dev/#/lpmatch on 2026-12-18: smart pool cards display live status ('Filled' or '~X AiLGNS needed') for both the gLGNS and LGNS pools, and the calculator computes proportional gap-weighted APR across both pools (or LGNS net APR when gLGNS is filled) so pre-deposit projections match actual post-launch placement.",
+      "ko": "2026-12-18 https://ailgns.dev/#/lpmatch 에 도입된 단일 AiLGNS 수익 추정 모델입니다. gLGNS 풀과 LGNS 풀 카드에 '배정 완료' 또는 '약 X AiLGNS 필요'를 실시간 표시하고, 계산기가 두 풀의 실시간 잔여 갭 비율에 따라 가중 연이율(또는 gLGNS 만석 시 LGNS 순연이율)을 산출하여 투입 전 예상과 발차 후 '내 지분'을 일치시킵니다.",
+      "hi": "2026-12-18 को https://ailgns.dev/#/lpmatch पर लॉन्च सिंगल-साइडेड AiLGNS यील्ड अनुमान मॉडल: स्मार्ट पूल कार्ड gLGNS और LGNS पूल की लाइव स्थिति ('भरा हुआ' या 'लगभग X AiLGNS आवश्यक') दिखाते हैं, और कैलकुलेटर दोनों पूलों के लाइव गैप के अनुपात में वेटेड APR (या gLGNS भरने पर LGNS नेट APR) दिखाता है।"
     }
   ]
 }

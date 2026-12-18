@@ -1467,6 +1467,10 @@
             [
               "三、手机钱包（OKX / TP）访问 .ailgns 域名页防卡死与优化原理",
               "2026-12-15 同步修复了部分手机钱包内置 WebView 浏览器快速连点或进入「.ailgns 域名」页（#/names）时偶发卡顿或内存重启的问题。根本原因在于此前页面一次性把数百条隐藏域名挂单渲染进 DOM，并伴随重复事件日志请求与超大日志同步写入 localStorage，在低内存手机 WebView 中易阻塞主线程。优化后：① 域名市场列表改为按需分页渲染，显著减少初始 DOM 节点数；② 合并重复的链上日志拉取请求，取消超大日志的同步本地存储写入；③ 为快速连点切页新增路由防重、钱包连接防并发轰炸及全局地址/样式渲染节流。若用户仍遇到特定钱包缓存卡顿，建议先刷新 DApp 页面，或直接通过只读账本 https://ailgns.dev/#/scan 核对域名与挂单状态。"
+            ],
+            [
+              "四、2026-12-18 单币 AiLGNS 双池剩余缺口实时加权测算机制",
+              "针对单币投入 AiLGNS 时可能同时涉及高息 gLGNS 池与热门 LGNS 池的配池需求，https://ailgns.dev/#/lpmatch 于 2026-12-18 上线了「双池剩余缺口实时加权测算」：① 智能自动配池双卡片直接标明每池实时状态（「当前已配满」或「约缺 X AiLGNS」），所有用户均可直观查看待配缺口；② 输入 AiLGNS 投入数量时，收益试算器不再仅按 gLGNS 高息池单一上限测算，而是结合两池实时剩余缺口动态预判预计归属池与分红——高息 gLGNS 池已配满时直接按 LGNS 池净年化测算；跨两池拆分时按预计入池比例加权测算；两池均无待配缺口时则明确提示保守区间，让投入前预估与发车后「我的份额」高度一致。"
             ]
           ],
           "faq": [
@@ -1489,6 +1493,10 @@
             [
               "需要手动点击领取「单池校准补差」或去外部网站同步分红吗？",
               "不需要。所有 541 分红仍统一每 3 天解锁并在 https://ailgns.dev/#/lpmatch 「我的份额」免 Gas 领取（经 AilgnsBatchTransferV2 批量直发），不存在任何第三方校准领奖链接。"
+            ],
+            [
+              "2026-12-18 起单币投入 AiLGNS 时的收益试算器为什么会根据输入数量动态改变预计年化？",
+              "因为页面已接入双池剩余缺口实时加权测算：当高息 gLGNS 池仍有缺口时优先按 gLGNS 池测算，超出其缺口或 gLGNS 池已显示「当前已配满」时会自动按 LGNS 池比例加权或直接按 LGNS 池净年化测算，从而与发车后实际归属保持一致。"
             ]
           ]
         },
@@ -1507,6 +1515,10 @@
             [
               "3. Fixing Mobile Wallet WebView Freezes on the .ailgns Domain Page (#/names)",
               "On 2026-12-15, ailgns.dev also resolved mobile wallet crashes and restarts triggered by rapid taps or opening the .ailgns domain marketplace (#/names) inside OKX Wallet or TokenPocket WebViews. Previously, rendering hundreds of hidden listings at once, issuing duplicate log fetches, and writing oversized logs synchronously to localStorage could exhaust mobile WebView memory. The fix introduces paginated on-demand listing rendering, coalesced event-log queries, removal of large synchronous storage writes, route deduplication, concurrent wallet-connect guards, and render throttling. Users can also verify domain ownership or orders read-only anytime at https://ailgns.dev/#/scan."
+            ],
+            [
+              "4. Real-Time Dual-Pool Gap-Weighted Estimator for Single-Sided AiLGNS (2026-12-18)",
+              "Because single-sided AiLGNS deposits can route across both the higher-APR gLGNS pool and the high-capacity LGNS pool, https://ailgns.dev/#/lpmatch introduced real-time dual-pool gap weighting on 2026-12-18: (1) smart auto-allocation cards display live per-pool status ('Filled' or '~X AiLGNS needed'); (2) instead of projecting purely from the gLGNS pool ceiling, the yield calculator reads live gaps in both pools—using the LGNS pool net APR when the gLGNS pool is full, applying a proportional weighted APR when an order splits across both pools, and showing a conservative range when neither pool has an open gap so pre-deposit estimates align closely with post-launch 'My Shares'."
             ]
           ],
           "faq": [
@@ -1529,6 +1541,10 @@
             [
               "Do users need to click an external link to claim '541 calibration' adjustments?",
               "No. All 541 dividends continue to unlock every 3 days and are claimed gas-free directly inside https://ailgns.dev/#/lpmatch ('My Shares') via AilgnsBatchTransferV2; any external calibration claim link is a phishing scam."
+            ],
+            [
+              "Why does the AiLGNS yield estimator adjust projected APR based on deposit size as of 2026-12-18?",
+              "The estimator now uses live dual-pool gap weighting: it allocates up to the remaining gap in the higher-APR gLGNS pool first and blends any overflow into the LGNS pool (or uses the LGNS net APR directly if gLGNS is marked Filled), matching actual post-launch pool placement."
             ]
           ]
         },
@@ -1547,6 +1563,10 @@
             [
               "3. OKX·TP 등 모바일 지갑 내 .ailgns 도메인 페이지(#/names) 멈춤 해결 원리",
               "2026-12-15 업데이트에서는 모바일 지갑 앱 내장 WebView에서 .ailgns 도메인 페이지를 빠르게 연타하거나 열 때 발생하던 멈춤 및 재시작 문제를 수정했습니다. 기존에는 숨겨진 수백 개의 도메인 매물을 한 번에 렌더링하고 중복 로그 조회 및 대용량 localStorage 동기 쓰기를 수행해 저메모리 모바일 브라우저에 부하를 주었습니다. 개선 후 주문 목록은 필요한 페이지 단위만 렌더링되며 로그 요청 병합, 라우트 중복 클릭 방지, 지갑 연결 동시 호출 차단 및 렌더링 스로틀링이 적용되었습니다. 도메인 소유권과 매물 상태는 https://ailgns.dev/#/scan 에서도 지갑 연결 없이 확인할 수 있습니다."
+            ],
+            [
+              "4. 단일 AiLGNS 투입 듀얼 풀 잔여 갭 실시간 가중 추정 (2026-12-18)",
+              "단일 AiLGNS 투입 시 고이율 gLGNS 풀과 LGNS 풀에 걸쳐 자동 배정될 수 있으므로 https://ailgns.dev/#/lpmatch 는 2026-12-18 실시간 듀얼 풀 잔여 갭 가중 계산을 도입했습니다. ① 자동 배분 카드에 각 풀의 상태('현재 배정 완료' 또는 '약 X AiLGNS 필요')가 실시간 표시됩니다. ② 수익 계산기는 gLGNS 풀 상한만 단순 적용하지 않고 두 풀의 실시간 잔여 갭을 반영해 gLGNS 풀이 꽉 찼을 때는 LGNS 풀 순연이율을, 두 풀에 분할될 때는 비율 가중 연이율을, 두 풀 모두 여력이 없을 때는 보수적 구간을 표시하여 투입 전 예상치와 발차 후 '내 지분'의 일치도를 높입니다."
             ]
           ],
           "faq": [
@@ -1569,6 +1589,10 @@
             [
               "541 정산 보정금을 받으려면 외부 링크나 DM 안내를 따라야 하나요?",
               "절대 아닙니다. 모든 541 배당은 3일마다 https://ailgns.dev/#/lpmatch '내 지분'에서 가스비 없는 서명으로 수령(AilgnsBatchTransferV2 일괄 전송)하며, 외부 보정 청구 링크는 모두 피싱 사기입니다."
+            ],
+            [
+              "2026-12-18부터 AiLGNS 단일 투입 수량에 따라 수익 계산기의 예상 연이율이 동적으로 달라지는 이유는?",
+              "실시간 듀얼 풀 잔여 갭 가중 계산이 적용되었기 때문입니다. 고이율 gLGNS 풀에 잔여 갭이 있으면 우선 반영하고, 초과분이나 gLGNS 풀이 '현재 배정 완료'일 때는 LGNS 풀 순연이율을 비례 가중 또는 단독 적용해 실제 발차 배정과 맞춥니다."
             ]
           ]
         },
@@ -1587,6 +1611,10 @@
             [
               "3. मोबाइल वॉलेट वेबव्यू (OKX / TP) में .ailgns डोमेन पेज फ्रीज़ होने का समाधान",
               "2026-12-15 को #/names डोमेन मार्केटप्लेस में तेजी से टैप करने या पेज खोलने पर मोबाइल वॉलेट ब्राउज़र क्रैश होने की समस्या को हल किया गया। पहले सैकड़ों छिपे हुए ऑर्डर एक साथ DOM में रेंडर होने, डुप्लिकेट लॉग क्वेरी और बड़े सिंक्रोनस localStorage लेखन से मोबाइल मेमोरी भर जाती थी। अब पेजिनेटेड ऑन-डिमांड रेंडरिंग, लॉग क्वेरी मर्जिंग, रूट डिबाउंसिंग, समवर्ती वॉलेट-कनेक्ट सुरक्षा और रेंडर थ्रॉटलिंग लागू की गई है। उपयोगकर्ता बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर भी डोमेन और ऑर्डर जांच सकते हैं।"
+            ],
+            [
+              "4. सिंगल-साइडेड AiLGNS के लिए रियल-टाइम डुअल-पूल गैप-वेटेड अनुमानक (2026-12-18)",
+              "चूंकि सिंगल-साइडेड AiLGNS जमा उच्च-APR gLGNS पूल और बड़े LGNS पूल दोनों में रूट हो सकता है, इसलिए https://ailgns.dev/#/lpmatch ने 2026-12-18 को रियल-टाइम डुअल-पूल गैप वेटिंग शुरू की: (1) स्मार्ट ऑटो-पूल कार्ड लाइव स्थिति ('पूल भरा हुआ' या 'लगभग X AiLGNS आवश्यक') दिखाते हैं; (2) यील्ड कैलकुलेटर केवल gLGNS पूल की ऊपरी सीमा मानने के बजाय दोनों पूलों के लाइव गैप को पढ़ता है—gLGNS पूल भरने पर LGNS नेट APR उपयोग करता है, विभाजन होने पर आनुपातिक वेटेड APR जोड़ता है, और दोनों पूल भरे होने पर रूढ़िवादी रेंज दिखाता है ताकि जमा-पूर्व अनुमान 'मेरे शेयर' के अनुरूप रहे।"
             ]
           ],
           "faq": [
@@ -1609,6 +1637,10 @@
             [
               "क्या 541 कैलिब्रेशन समायोजन के लिए किसी बाहरी लिंक पर क्लेम करना होता है?",
               "बिल्कुल नहीं। सभी 541 लाभांश हर 3 दिन में सीधे https://ailgns.dev/#/lpmatch ('My Shares') से 0-Gas हस्ताक्षर द्वारा AilgnsBatchTransferV2 से आते हैं; कोई भी बाहरी कैलिब्रेशन लिंक फ़िशिंग धोखाधड़ी है।"
+            ],
+            [
+              "2026-12-18 से AiLGNS जमा राशि के अनुसार यील्ड कैलकुलेटर का अनुमानित APR क्यों बदलता है?",
+              "क्योंकि अब यह लाइव डुअल-पूल गैप वेटिंग का उपयोग करता है: पहले उच्च-APR gLGNS पूल के शेष गैप को भरता है और अतिरिक्त राशि या gLGNS पूल भरने की स्थिति में LGNS पूल नेट APR को आनुपातिक या सीधे लागू करता है।"
             ]
           ]
         }
@@ -2039,7 +2071,7 @@
     {
       "slug": "ailgns-batch-transfer-v2-order-idempotency-and-theft-intercept",
       "section": "security",
-      "updated": "2026-12-14",
+      "updated": "2026-12-18",
       "infobox": [
         [
           "Contract Architecture",
@@ -2064,6 +2096,10 @@
         [
           "Verification Portal",
           "https://ailgns.dev/#/scan (Read-Only · No Wallet Needed)"
+        ],
+        [
+          "CNH Zero-Custody Sweeper",
+          "AilgnsCnhGaleSweeper (0x0188...ba54 · Admin-Less)"
         ]
       ],
       "keywords": [
@@ -2091,11 +2127,11 @@
             ],
             [
               "三、被盗钱包防盗黑名单与实时 EIP-7702（0xef0100）拦截规则",
-              "除了防重复打款，针对已核实助记词/私钥泄露或被植入恶意 EIP-7702 扫币委托的受害钱包，#/lpmatch 与 #/scan 实行严格的双重安全保护：① fail-closed 防盗黑名单：当后端风控读取防盗黑名单失败时一律拒绝放行（绝不降级放通），已列入黑名单的被盗或黑客地址会被前端与后端双重硬拦截，立即冻结自助申请退款、撤销退款、领取分红、复投及申请撤出，严禁将资产原路退回已被黑客控权的原地址；② 链上 0xef0100 实时探测：系统在退款与打款核验时直接读取收款地址链上字节码，一旦识别出 0xef0100 开头的 EIP-7702 委托前缀且指向已知恶意扫币合约（或异常智能委托），立即拦截或高危告警，保护真实失主的本金与收益暂时安全留在官方专户内；③ 真实失主安全领回路径：真实失主须先通过 https://ailgns.dev/#/feedback 提交工单并完成人工链上持仓与身份核验，经技术人员审核确认后登记一个全新助记词的干净备用地址进行定向安全退回。"
+              "除了防重复打款，针对已核实助记词/私钥泄露或被植入恶意 EIP-7702 扫币委托的受害钱包，#/lpmatch 与 #/scan 实行严格的双重安全保护：① fail-closed 防盗黑名单：当后端风控读取防盗黑名单失败时一律拒绝放行（绝不降级放通），已列入黑名单的被盗或黑客地址会被前端与后端双重硬拦截，立即冻结自助申请退款、撤销退款、领取分红、复投及申请撤出，严禁将资产原路退回已被黑客控权的原地址；② 链上 0xef0100 实时探测：系统在退款与打款核验时直接读取收款地址链上字节码，一旦识别出 0xef0100 开头的 EIP-7702 委托前缀且指向已知恶意扫币合约（或异常智能委托），立即拦截或高危告警，保护真实失主的本金与收益暂时安全留在官方专户内；③ 真实失主安全领回路径：真实失主须先通过 https://ailgns.dev/#/feedback 提交工单并完成人工链上持仓与身份核验，经技术人员审核确认后登记一个全新助记词的干净备用地址进行定向安全退回。 自 2026-12-15 起，风控引擎同步升级 EIP-7702 良性白名单分层识别：经字节码审计确认无后门的良性智能钱包委托（如 0xd313...852a，须 EOA 本人签名）自动放行不误拦，未知 7702 委托则在「我的份额」顶部醒目提示并允许本人 0 Gas 提交自担风险声明或触发防盗冻结。"
             ],
             [
               "四、只读审计与防骗边界：绝无私聊「V2 解冻 / 补签重领」",
-              "所有通过 AilgnsBatchTransferV2 发出的退款、541 分红与到期本金都会在 Anubis 链（Chain ID 6714）留下标准的 ERC-20 Transfer 与 OrderTransferred 审计日志。任何用户均可不连接钱包，直接打开 https://ailgns.dev/#/scan 输入钱包地址或交易哈希核对真实到账状态。请注意防骗边界：官方绝不会通过 DeBox 或 Telegram 私聊发送所谓「V2 防重解冻链接」「黑名单解除费」「重新签名领双倍退款」；遇账户被盗冻结，唯一合规途径是前往 https://ailgns.dev/#/feedback 实名提交工单。"
+              "所有通过 AilgnsBatchTransferV2 发出的退款、541 分红与到期本金都会在 Anubis 链（Chain ID 6714）留下标准的 ERC-20 Transfer 与 OrderTransferred 审计日志。任何用户均可不连接钱包，直接打开 https://ailgns.dev/#/scan 输入钱包地址或交易哈希核对真实到账状态。请注意防骗边界：官方绝不会通过 DeBox 或 Telegram 私聊发送所谓「V2 防重解冻链接」「黑名单解除费」「重新签名领双倍退款」；遇账户被盗冻结，唯一合规途径是前往 https://ailgns.dev/#/feedback 实名提交工单。 同理，2026-12-17 合规出金人民币（#/cnh）亦上线了无管理员、零留存、链上订单防重白名单清算合约 AilgnsCnhGaleSweeper（0x0188cb88025571652853c847f6db7bddf4abba54），在 #/scan 中文账本与 #/scan/~/appr 授权检查中均标明官方安全认证。"
             ]
           ],
           "faq": [
@@ -2131,11 +2167,11 @@
             ],
             [
               "3. Fail-Closed Stolen-Wallet Blacklist & Real-Time EIP-7702 (0xef0100) Interception",
-              "Alongside idempotent settlement, #/lpmatch and #/scan enforce two protective layers for compromised accounts: (1) Fail-closed blacklist: if blacklist storage cannot be read strictly, payouts halt rather than failing open; verified stolen or hacker addresses are blocked across both UI and API, freezing self-service refunds, refund cancellations, reward claims, auto-compounding, and exits so funds never return to an attacker-controlled address; (2) Real-time 0xef0100 probe: prior to refunds or payouts, the system inspects on-chain recipient bytecode for the EIP-7702 delegation prefix 0xef0100 and hard-blocks known malicious sweeper delegates; (3) Verified recovery path: legitimate owners of compromised wallets must file a ticket at https://ailgns.dev/#/feedback for manual verification and redirection to a clean, newly generated backup address."
+              "Alongside idempotent settlement, #/lpmatch and #/scan enforce two protective layers for compromised accounts: (1) Fail-closed blacklist: if blacklist storage cannot be read strictly, payouts halt rather than failing open; verified stolen or hacker addresses are blocked across both UI and API, freezing self-service refunds, refund cancellations, reward claims, auto-compounding, and exits so funds never return to an attacker-controlled address; (2) Real-time 0xef0100 probe: prior to refunds or payouts, the system inspects on-chain recipient bytecode for the EIP-7702 delegation prefix 0xef0100 and hard-blocks known malicious sweeper delegates; (3) Verified recovery path: legitimate owners of compromised wallets must file a ticket at https://ailgns.dev/#/feedback for manual verification and redirection to a clean, newly generated backup address. Since 2026-12-15, layered EIP-7702 risk control whitelists bytecode-audited benign EOA-signed smart delegations (e.g., 0xd313...852a) to prevent false positives, while unknown delegations trigger a prominent top banner in 'My Shares' with options for a 0-Gas risk waiver or instant theft freeze."
             ],
             [
               "4. Read-Only Auditing & Anti-Scam Boundaries",
-              "Every refund, 541 yield payout, and maturity return dispatched via AilgnsBatchTransferV2 emits standard ERC-20 Transfer and OrderTransferred logs on Anubis Chain (ID 6714), inspectable read-only without connecting a wallet at https://ailgns.dev/#/scan. Beware of scams: officials never send DM links for 'V2 refund unfreeze', 'blacklist removal fees', or 'double-refund re-signing'. All legitimate stolen-wallet reviews happen strictly through https://ailgns.dev/#/feedback."
+              "Every refund, 541 yield payout, and maturity return dispatched via AilgnsBatchTransferV2 emits standard ERC-20 Transfer and OrderTransferred logs on Anubis Chain (ID 6714), inspectable read-only without connecting a wallet at https://ailgns.dev/#/scan. Beware of scams: officials never send DM links for 'V2 refund unfreeze', 'blacklist removal fees', or 'double-refund re-signing'. All legitimate stolen-wallet reviews happen strictly through https://ailgns.dev/#/feedback. Similarly, on 2026-12-17, Anubis Compliant CNH Settlement (#/cnh) deployed the admin-less, zero-retention, order-idempotent AilgnsCnhGaleSweeper contract (0x0188cb88025571652853c847f6db7bddf4abba54), verified as a safe official contract in #/scan and #/scan/~/appr."
             ]
           ],
           "faq": [
@@ -2171,11 +2207,11 @@
             ],
             [
               "3. Fail-Closed 도난 지갑 블랙리스트 및 실시간 EIP-7702(0xef0100) 차단",
-              "#/lpmatch 와 #/scan 은 이중 도난 방어막을 운영합니다. ① 블랙리스트 저장소 조회 실패 시에도 자동 차단(fail-closed)하며, 도난·해커로 확인된 주소는 셀프 환불·환불 취소·배당 청구·재투자·출금 신청이 즉시 동결되어 해커 지갑으로의 원위치 반환을 막습니다. ② 환불·지급 전 수신 주소 바이트코드를 실시간 조회해 0xef0100 EIP-7702 악성 스윕 위임 컨트랙트를 차단합니다. ③ 실제 피해자는 https://ailgns.dev/#/feedback 에 티켓을 접수해 수동 검증 후 새 니모닉의 안전 백업 지갑으로 자산을 돌려받을 수 있습니다."
+              "#/lpmatch 와 #/scan 은 이중 도난 방어막을 운영합니다. ① 블랙리스트 저장소 조회 실패 시에도 자동 차단(fail-closed)하며, 도난·해커로 확인된 주소는 셀프 환불·환불 취소·배당 청구·재투자·출금 신청이 즉시 동결되어 해커 지갑으로의 원위치 반환을 막습니다. ② 환불·지급 전 수신 주소 바이트코드를 실시간 조회해 0xef0100 EIP-7702 악성 스윕 위임 컨트랙트를 차단합니다. ③ 실제 피해자는 https://ailgns.dev/#/feedback 에 티켓을 접수해 수동 검증 후 새 니모닉의 안전 백업 지갑으로 자산을 돌려받을 수 있습니다. 2026-12-15부터 계층형 EIP-7702 리스크 엔진이 바이트코드 감사로 검증된 정상 스마트 지갑 위임(예: 0xd313...852a, EOA 본인 서명 필수)은 자동 허용해 오탐을 방지하고, 미확인 위임에는 '내 지분' 상단 경고와 0 Gas 위험 감수 확인 또는 도난 동결 옵션을 제공합니다."
             ],
             [
               "4. 읽기 전용 검증과 사기 경계",
-              "AilgnsBatchTransferV2로 처리된 모든 환불·배당은 Anubis 체인(6714)에 표준 ERC-20 Transfer 및 OrderTransferred 로그로 남으며 https://ailgns.dev/#/scan 에서 지갑 연결 없이 확인할 수 있습니다. 공식 팀은 개인 DM으로 'V2 동결 해제 비용', '블랙리스트 해제 링크'를 요구하지 않으며, 모든 복구 접수는 https://ailgns.dev/#/feedback 에서만 진행됩니다."
+              "AilgnsBatchTransferV2로 처리된 모든 환불·배당은 Anubis 체인(6714)에 표준 ERC-20 Transfer 및 OrderTransferred 로그로 남으며 https://ailgns.dev/#/scan 에서 지갑 연결 없이 확인할 수 있습니다. 공식 팀은 개인 DM으로 'V2 동결 해제 비용', '블랙리스트 해제 링크'를 요구하지 않으며, 모든 복구 접수는 https://ailgns.dev/#/feedback 에서만 진행됩니다. 마찬가지로 2026-12-17 합법 위안화 출금(#/cnh) 역시 무관리자·무보관·주문 중복 방지 컨트랙트 AilgnsCnhGaleSweeper(0x0188cb88025571652853c847f6db7bddf4abba54)를 배포하여 #/scan 및 #/scan/~/appr 에서 공식 안전 인증을 받았습니다."
             ]
           ],
           "faq": [
@@ -2211,11 +2247,11 @@
             ],
             [
               "3. Fail-Closed चोरी-रोधी ब्लैकलिस्ट और रियल-टाइम EIP-7702 (0xef0100) सुरक्षा",
-              "#/lpmatch और #/scan हैक हुए खातों के लिए दो सुरक्षा परतें चलाते हैं: (1) Fail-closed ब्लैकलिस्ट—यदि ब्लैकलिस्ट डेटा उपलब्ध न हो तो पेआउट रुक जाता है; सत्यापित चोरी या हैकर पतों के लिए सेल्फ-रिफंड, रद्दीकरण, रिवॉर्ड क्लेम, री-इन्वेस्टमेंट और निकासी फ्रीज कर दी जाती है; (2) रियल-टाइम 0xef0100 जांच—रिफंड या भुगतान से पहले प्राप्तकर्ता पते के बाइटकोड में दुर्भावनापूर्ण EIP-7702 स्वीपर डेलिगेशन की जांच की जाती है; (3) सुरक्षित रिकवरी—असली मालिक https://ailgns.dev/#/feedback पर टिकट दर्ज कर सत्यापन के बाद एक नए सुरक्षित बैकअप पते पर फंड प्राप्त कर सकते हैं।"
+              "#/lpmatch और #/scan हैक हुए खातों के लिए दो सुरक्षा परतें चलाते हैं: (1) Fail-closed ब्लैकलिस्ट—यदि ब्लैकलिस्ट डेटा उपलब्ध न हो तो पेआउट रुक जाता है; सत्यापित चोरी या हैकर पतों के लिए सेल्फ-रिफंड, रद्दीकरण, रिवॉर्ड क्लेम, री-इन्वेस्टमेंट और निकासी फ्रीज कर दी जाती है; (2) रियल-टाइम 0xef0100 जांच—रिफंड या भुगतान से पहले प्राप्तकर्ता पते के बाइटकोड में दुर्भावनापूर्ण EIP-7702 स्वीपर डेलिगेशन की जांच की जाती है; (3) सुरक्षित रिकवरी—असली मालिक https://ailgns.dev/#/feedback पर टिकट दर्ज कर सत्यापन के बाद एक नए सुरक्षित बैकअप पते पर फंड प्राप्त कर सकते हैं। 2026-12-15 से लेयर्ड EIP-7702 जोखिम नियंत्रण ने बाइटकोड-ऑडिटेड सुरक्षित EOA-हस्ताक्षरित स्मार्ट डेलिगेशन (जैसे 0xd313...852a) को व्हाइटलिस्ट किया है, जबकि अज्ञात डेलिगेशन पर 'मेरे शेयर' के शीर्ष पर 0-Gas जोखिम घोषणा या तुरंत फ्रीज़ का विकल्प दिखता है।"
             ],
             [
               "4. रीड-ओनली ऑडिट और धोखाधड़ी से बचाव",
-              "AilgnsBatchTransferV2 द्वारा भेजे गए सभी रिफंड और 541 यील्ड Anubis Chain (ID 6714) पर मानक ERC-20 Transfer और OrderTransferred लॉग बनाते हैं, जिन्हें बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर देखा जा सकता है। आधिकारिक टीम कभी भी DM पर 'V2 अनफ्रीज शुल्क' या 'ब्लैकलिस्ट हटाने का लिंक' नहीं भेजती—सभी वैध समीक्षाएं केवल https://ailgns.dev/#/feedback के माध्यम से होती हैं।"
+              "AilgnsBatchTransferV2 द्वारा भेजे गए सभी रिफंड और 541 यील्ड Anubis Chain (ID 6714) पर मानक ERC-20 Transfer और OrderTransferred लॉग बनाते हैं, जिन्हें बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर देखा जा सकता है। आधिकारिक टीम कभी भी DM पर 'V2 अनफ्रीज शुल्क' या 'ब्लैकलिस्ट हटाने का लिंक' नहीं भेजती—सभी वैध समीक्षाएं केवल https://ailgns.dev/#/feedback के माध्यम से होती हैं। इसी प्रकार, 2026-12-17 को अनुपालन CNH निकासी (#/cnh) ने एडमिन-रहित, शून्य-अवधारण और ऑर्डर-आइडेम्पोटेंट AilgnsCnhGaleSweeper कॉन्ट्रैक्ट (0x0188cb88025571652853c847f6db7bddf4abba54) डिप्लॉय किया, जिसे #/scan और #/scan/~/appr में सुरक्षित आधिकारिक कॉन्ट्रैक्ट के रूप में प्रमाणित किया गया है।"
             ]
           ],
           "faq": [
@@ -4142,7 +4178,7 @@
     {
       "slug": "anubis-rpc-troubleshooting-eip7702-and-powerledger",
       "section": "chain",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "infobox": [
         [
           "Chain ID",
@@ -4201,7 +4237,7 @@
             ],
             [
               "四、防失联链上公告牌（AilgnsDomainBeacon）与只读核验",
-              "为防止极端网络波动或域名解析异常导致用户误入搜索引擎高仿钓鱼站，社区桌面应用壳页（https://ailgns.dev/#/app）内置四层寻址机制，其中第二层直接通过公链节点只读查询无资金链上公告牌合约 AilgnsDomainBeacon（0x88258ef74f372a65b64b0552046d2331623b105c）。无论从哪一条渠道获取交易哈希或合约状态，均建议先在独立社区账本 https://ailgns.dev/#/scan 进行零连接只读查验，同时在独立数据站 https://anubispulse.com/ 核对当前网络区块高度与池子实时指标。"
+              "为防止极端网络波动或域名解析异常导致用户误入搜索引擎高仿钓鱼站，社区桌面应用壳页（https://ailgns.dev/#/app）内置四层寻址机制，其中第二层直接通过公链节点只读查询无资金链上公告牌合约 AilgnsDomainBeacon（0x88258ef74f372a65b64b0552046d2331623b105c）。无论从哪一条渠道获取交易哈希或合约状态，均建议先在独立社区账本 https://ailgns.dev/#/scan 进行零连接只读查验，同时在独立数据站 https://anubispulse.com/ 核对当前网络区块高度与池子实时指标。 （截至 2026-12-18 04:30 UTC Epoch 12，Anubis 主链参考区块高度已达 #21,941,478，可随时对比区块同步高度以确认本地钱包 RPC 是否处于最新主链。）"
             ]
           ],
           "faq": [
@@ -4245,7 +4281,7 @@
             ],
             [
               "4. Anti-Censorship On-Chain Beacon & Read-Only Verification",
-              "To prevent spoofed search-engine domains during DNS disruptions, the offline PWA shell (https://ailgns.dev/#/app) queries the zero-fund, read-only AilgnsDomainBeacon contract (0x88258ef74f372a65b64b0552046d2331623b105c) directly through chain RPCs to recover verified URLs. Users should always inspect transaction hashes and contract states read-only at https://ailgns.dev/#/scan while cross-checking live network block height and pool metrics on https://anubispulse.com/."
+              "To prevent spoofed search-engine domains during DNS disruptions, the offline PWA shell (https://ailgns.dev/#/app) queries the zero-fund, read-only AilgnsDomainBeacon contract (0x88258ef74f372a65b64b0552046d2331623b105c) directly through chain RPCs to recover verified URLs. Users should always inspect transaction hashes and contract states read-only at https://ailgns.dev/#/scan while cross-checking live network block height and pool metrics on https://anubispulse.com/. (As of the 2026-12-18 04:30 UTC Epoch 12 snapshot, Anubis Chain block height reached #21,941,478—compare your wallet block height against https://anubispulse.com/ to confirm your RPC is fully synced.)"
             ]
           ],
           "faq": [
@@ -4289,7 +4325,7 @@
             ],
             [
               "4. 온체인 도메인 비콘(AilgnsDomainBeacon) 및 읽기 전용 검증",
-              "도메인 장애나 검색광고 사칭 사이트 피해를 막기 위해 오프라인 앱 셸(https://ailgns.dev/#/app)은 자금 보관 기능이 없는 읽기 전용 컨트랙트 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c)에서 공식 도메인 목록을 복구합니다. 모든 트랜잭션 해시와 주소 상태는 지갑 연결 없이 https://ailgns.dev/#/scan 에서 확인하고, 실시간 블록·풀 지표는 https://anubispulse.com/ 에서 교차 검증하세요."
+              "도메인 장애나 검색광고 사칭 사이트 피해를 막기 위해 오프라인 앱 셸(https://ailgns.dev/#/app)은 자금 보관 기능이 없는 읽기 전용 컨트랙트 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c)에서 공식 도메인 목록을 복구합니다. 모든 트랜잭션 해시와 주소 상태는 지갑 연결 없이 https://ailgns.dev/#/scan 에서 확인하고, 실시간 블록·풀 지표는 https://anubispulse.com/ 에서 교차 검증하세요. (2026-12-18 04:30 UTC Epoch 12 기준 Anubis 메인넷 참조 블록 높이는 #21,941,478이며, https://anubispulse.com/ 에서 지갑 RPC의 최신 동기화 여부를 즉시 대조할 수 있습니다.)"
             ]
           ],
           "faq": [
@@ -4333,7 +4369,7 @@
             ],
             [
               "4. ऑन-चेन डोमेन बीकन और बिना वॉलेट जोड़े रीड-ओनली जांच",
-              "फ़िशिंग विज्ञापनों या DNS बाधाओं से बचने के लिए ऑफलाइन PWA शेल (https://ailgns.dev/#/app) बिना फंड वाले रीड-ओनली कॉन्ट्रैक्ट AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c) से सत्यापित डोमेन प्राप्त करता है। किसी भी ट्रांजैक्शन या पते की जांच बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर करें और नेटवर्क डेटा https://anubispulse.com/ पर देखें।"
+              "फ़िशिंग विज्ञापनों या DNS बाधाओं से बचने के लिए ऑफलाइन PWA शेल (https://ailgns.dev/#/app) बिना फंड वाले रीड-ओनली कॉन्ट्रैक्ट AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c) से सत्यापित डोमेन प्राप्त करता है। किसी भी ट्रांजैक्शन या पते की जांच बिना वॉलेट जोड़े https://ailgns.dev/#/scan पर करें और नेटवर्क डेटा https://anubispulse.com/ पर देखें। (2026-12-18 04:30 UTC Epoch 12 स्नैपशॉट के अनुसार Anubis चेन ब्लॉक ऊंचाई #21,941,478 तक पहुंच गई है—अपने वॉलेट RPC सिंक की पुष्टि के लिए https://anubispulse.com/ से मिलान करें।)"
             ]
           ],
           "faq": [
@@ -4678,7 +4714,7 @@
             ],
             [
               "二、客户最高频 5 个规则疑问逐条核实",
-              "① 要不要手填 30 天或 60 天？不用，系统统一为发车后最少锁定 30 天，到期不撤自动续期继续生息（不触发 5% 留存）；② 需不需要提前注册 .ailgns 域名？不需要，任意 Anubis 链钱包直接可参与；③ 必须用领出来的活期币吗？是的，需要钱包内可自由转账的 LGNS、gLGNS 或 AiLGNS 现货代币（已锁仓状态无法转出），注意顶部选币卡与进度区标注的「全池已拼」代表全站汇总规模，个人记录请下滑到「我的份额」查看（支持「链上同步我的转账」一键核验补录）；④ 拼车中和发车后撤回区别？发车前（含 2 天倒计时与 1 天处理期）随时可 0 Gas 申请免费退回原钱包，打款核验前还能一键「撤销退款，恢复拼车」（最多支持 5 次切换，并配双向链上对账防重退）；发车上池后须满 30 天方可排队撤出；⑤ 分红何时领、用不用自己涡轮？发车后每 3 天统一收割结算已解锁的 AiLGNS，直接 0 Gas 签名领取到钱包，无需个人再跑涡轮。 此外，自 2026-12-10 起新增两项资金安全保护：① 发车前（含 2 天拼车期与 1 天处理期）申请退款后，在专户打款前可随时点击「撤销退款，恢复拼车」（0 Gas 签名），系统执行链上双向流水与防重账本对账后再恢复队列；② 上线「被盗钱包防盗黑名单 + EIP-7702 恶意扫币合约实时拦截」，经工单核实助记词泄露或被植入恶意 7702 扫币合约的钱包，系统立即禁止自动原路退款、领分红或自助撤出，确保失主资金安全留在官方专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）待人工核验处置。 2026-12-11 新增两项发车状态与单边通道机制：① 「🚀 发车中」状态：每期 1 天处理期内的退款核验并退清后，倒计时立即结束并切换为「🚀 发车中」，专户同步推进 0 税上池起息（发车中暂停接收新单与新退回申请，未配满余量按先到先得自动顺延下期）；② 「专收 AiLGNS」极速通道：当上期顺延的对手池（如第 4 期发车后顺延超 682 万 LGNS）排队极其充裕时，新一期 3 天倒计时可开启单币「专收 AiLGNS」通道——存入 AiLGNS 即可立即配平、独享 50% 净收益（0 平台抽成），并暂停新增 LGNS / gLGNS 转入直至队列恢复平衡。"
+              "① 要不要手填 30 天或 60 天？不用，系统统一为发车后最少锁定 30 天，到期不撤自动续期继续生息（不触发 5% 留存）；② 需不需要提前注册 .ailgns 域名？不需要，任意 Anubis 链钱包直接可参与；③ 必须用领出来的活期币吗？是的，需要钱包内可自由转账的 LGNS、gLGNS 或 AiLGNS 现货代币（已锁仓状态无法转出），注意顶部选币卡与进度区标注的「全池已拼」代表全站汇总规模，个人记录请下滑到「我的份额」查看（支持「链上同步我的转账」一键核验补录）；④ 拼车中和发车后撤回区别？发车前（含 2 天倒计时与 1 天处理期）随时可 0 Gas 申请免费退回原钱包，打款核验前还能一键「撤销退款，恢复拼车」（最多支持 5 次切换，并配双向链上对账防重退）；发车上池后须满 30 天方可排队撤出；⑤ 分红何时领、用不用自己涡轮？发车后每 3 天统一收割结算已解锁的 AiLGNS，直接 0 Gas 签名领取到钱包，无需个人再跑涡轮。 此外，自 2026-12-10 起新增两项资金安全保护：① 发车前（含 2 天拼车期与 1 天处理期）申请退款后，在专户打款前可随时点击「撤销退款，恢复拼车」（0 Gas 签名），系统执行链上双向流水与防重账本对账后再恢复队列；② 上线「被盗钱包防盗黑名单 + EIP-7702 恶意扫币合约实时拦截」，经工单核实助记词泄露或被植入恶意 7702 扫币合约的钱包，系统立即禁止自动原路退款、领分红或自助撤出，确保失主资金安全留在官方专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）待人工核验处置。 2026-12-11 新增两项发车状态与单边通道机制：① 「🚀 发车中」状态：每期 1 天处理期内的退款核验并退清后，倒计时立即结束并切换为「🚀 发车中」，专户同步推进 0 税上池起息（发车中暂停接收新单与新退回申请，未配满余量按先到先得自动顺延下期）；② 「专收 AiLGNS」极速通道：当上期顺延的对手池（如第 4 期发车后顺延超 682 万 LGNS）排队极其充裕时，新一期 3 天倒计时可开启单币「专收 AiLGNS」通道——存入 AiLGNS 即可立即配平、独享 50% 净收益（0 平台抽成），并暂停新增 LGNS / gLGNS 转入直至队列恢复平衡。 2026-12-18 起，单币 AiLGNS 投入页进一步升级「双池剩余缺口实时加权测算」：智能配池双卡片直接显示「当前已配满」或「约缺 X AiLGNS」，试算器自动根据 gLGNS 池与 LGNS 池的实时待配缺口按比例加权或切换测算区间，避免按单一高息池上限估算造成的预期偏差。"
             ],
             [
               "三、veAiLGNS 投票机制：一次质押后可以重复投票吗？",
@@ -4721,6 +4757,10 @@
             [
               "LP 拼车满 30 天退出时扣的 5%，为什么不能直接从每月分红里扣除？满足条件退还还扣吗？",
               "因为这 5% 并非平台按分红收取的服务费，而是官方 AWAKE HELIX 质押合约 GaugeLPManager（0x5ddc...3587）的底层协议规则：凡从官方 Gauge 执行 LP 撤押（Unstake），合约都会自动向协议自有流动性金库（POL）永久留存 5% 的 LP 份额、仅退回 95% LP。因此只要触发满 30 天退出撤押操作就会按官方协议扣除 5% POL；若满 30 天后选择不撤出而是默认自动续期，因未发生撤押交互，则不扣这 5%。"
+            ],
+            [
+              "投入 AiLGNS 时智能配池卡片显示的「当前已配满」与「约缺 X AiLGNS」有什么用？",
+              "2026-12-18 上线的双池剩余缺口实时加权测算会读取这两项实时状态：当 gLGNS 高息池已配满时自动按 LGNS 池净年化测算，跨两池拆分时按预计入池比例加权计算，两池均无缺口时显示区间提示，让投入前预估更贴近发车后的「我的份额」。"
             ]
           ]
         },
@@ -4734,7 +4774,7 @@
             ],
             [
               "2. Five Most Frequent Rule Questions Verified",
-              "(1) Do you manually pick 30 or 60 days? No—minimum lock after deployment is 30 days and auto-renews without triggering the 5% exit retention if left active. (2) Is a .ailgns domain required? No. (3) Must deposited LGNS be liquid in wallet? Yes, transferable ERC-20 tokens are required; note that top progress bars show Total Pool Joined rather than personal balance, while personal deposits appear under My Shares (with one-click on-chain transfer sync). (4) Can you withdraw before deployment? Yes—during both the 2-day countdown and 1-day processing period, users can sign a free 0-gas refund request or cancel the refund to rejoin the queue (up to 5 toggles prior to payout audit, guarded by bi-directional on-chain reconciliation). (5) Do 3-day AiLGNS payouts require manual Turbine activation? No, payouts arrive unlocked. Additionally, two safeguards launched on 2026-12-10: (1) before dispatch and prior to payout execution, users who requested a refund can click 'Revoke Refund & Rejoin Carpool' (0-gas signature) after on-chain dual reconciliation confirms no prior payout; (2) a Stolen-Wallet Anti-Theft Blacklist and real-time malicious EIP-7702 sweeper check block automated refunds, dividends, or withdrawals to verified compromised addresses so funds remain safely in 0x5b4946b040d1cc4730a54949c51bbdb622258389 pending manual ticket verification. Two 2026-12-11 lifecycle updates apply: (1) 'Launching' (🚀) Phase—as soon as the 1-day processing window audits and clears all pending refunds, the countdown ends immediately and switches to Launching while the vault executes 0%-tax LP staking (new deposits and new refund requests pause during Launching, and unmatched excess queues FIFO into the next round); (2) 'AiLGNS-Only' Fast-Track Mode—when carried-over counterpart supply is abundant (e.g., over 6.82M LGNS queued after Round 4 launched), a new 3-day countdown can restrict new deposits exclusively to AiLGNS for instant matching at 50% net yield (0% platform cut) while temporarily pausing new LGNS / gLGNS deposits."
+              "(1) Do you manually pick 30 or 60 days? No—minimum lock after deployment is 30 days and auto-renews without triggering the 5% exit retention if left active. (2) Is a .ailgns domain required? No. (3) Must deposited LGNS be liquid in wallet? Yes, transferable ERC-20 tokens are required; note that top progress bars show Total Pool Joined rather than personal balance, while personal deposits appear under My Shares (with one-click on-chain transfer sync). (4) Can you withdraw before deployment? Yes—during both the 2-day countdown and 1-day processing period, users can sign a free 0-gas refund request or cancel the refund to rejoin the queue (up to 5 toggles prior to payout audit, guarded by bi-directional on-chain reconciliation). (5) Do 3-day AiLGNS payouts require manual Turbine activation? No, payouts arrive unlocked. Additionally, two safeguards launched on 2026-12-10: (1) before dispatch and prior to payout execution, users who requested a refund can click 'Revoke Refund & Rejoin Carpool' (0-gas signature) after on-chain dual reconciliation confirms no prior payout; (2) a Stolen-Wallet Anti-Theft Blacklist and real-time malicious EIP-7702 sweeper check block automated refunds, dividends, or withdrawals to verified compromised addresses so funds remain safely in 0x5b4946b040d1cc4730a54949c51bbdb622258389 pending manual ticket verification. Two 2026-12-11 lifecycle updates apply: (1) 'Launching' (🚀) Phase—as soon as the 1-day processing window audits and clears all pending refunds, the countdown ends immediately and switches to Launching while the vault executes 0%-tax LP staking (new deposits and new refund requests pause during Launching, and unmatched excess queues FIFO into the next round); (2) 'AiLGNS-Only' Fast-Track Mode—when carried-over counterpart supply is abundant (e.g., over 6.82M LGNS queued after Round 4 launched), a new 3-day countdown can restrict new deposits exclusively to AiLGNS for instant matching at 50% net yield (0% platform cut) while temporarily pausing new LGNS / gLGNS deposits. On 2026-12-18, the single-sided AiLGNS deposit view added real-time dual-pool gap-weighted APR estimation: pool cards clearly mark 'Filled' or '~X AiLGNS needed', and the estimator dynamically weights projected yield across the gLGNS and LGNS pools based on live open gaps."
             ],
             [
               "3. veAiLGNS Governance Voting Across Epochs",
@@ -4777,6 +4817,10 @@
             [
               "Why cannot the 5% exit deduction be taken from monthly dividends, and does withdrawing after 30 days still incur it?",
               "The 5% is not a platform fee on yield—it is an immutable AWAKE HELIX GaugeLPManager (0x5ddc...3587) protocol rule that retains 5% of staked LP tokens into Protocol-Owned Liquidity (POL) and returns 95% whenever an LP position is unstaked. Any withdrawal that unstakes after 30 days incurs this 5% POL retention, whereas letting the position auto-renew after 30 days avoids unstaking and pays 0% POL."
+            ],
+            [
+              "What do the 'Filled' and '~X AiLGNS needed' tags on the smart pool cards mean?",
+              "Added on 2026-12-18, these live indicators drive the dual-pool gap-weighted estimator: if the gLGNS pool is Filled, projected yield uses the LGNS net APR; if an order splits across both pools, it computes a proportional weighted APR so estimates match post-launch shares."
             ]
           ]
         },
@@ -4790,7 +4834,7 @@
             ],
             [
               "2. 자주 묻는 5가지 핵심 규칙 확인",
-              "(1) 30일/60일 기간을 직접 입력하나요? 아니요, 출발 후 최소 30일 락업이며 미출금 시 5% 차감 없이 자동 연장됩니다. (2) .ailgns 도메인이 필요한가요? 불필요합니다. (3) 지갑의 유동(클레임된) 코인이어야 하나요? 네, 송금 가능한 ERC-20 토큰이어야 하며 상단 '전체 풀 참여량'과 하단 '내 지분(온체인 동기화 지원)'을 구분해 확인하세요. (4) 출발 전 취소 가능한가요? 2일 모집 및 1일 처리 기간 중 0 가스 무료 환불 신청 및 환불 취소(대기열 복귀 최대 5회 전환, 양방향 온체인 대조 적용)가 가능합니다. (5) 3일마다 받는 보상은 터빈이 필요한가요? 이미 언락된 AiLGNS로 지급되어 별도 터빈이 필요 없습니다. 또한 2026-12-10부터 ① 출발·지급 전까지 0가스 서명으로 '환불 철회 및 카풀 복귀'가 가능하며(온체인 양방향 대조 검증), ② 탈취 지갑 블랙리스트 및 악성 EIP-7702 스윕 컨트랙트 실시간 차단이 적용되어 피해 지갑으로의 자동 환불·배당 전송을 동결하고 공식 매칭 계정(0x5b4946b040d1cc4730a54949c51bbdb622258389)에 자산을 안전하게 보존합니다. 또한 2026-12-11부터 두 가지 단계 규칙이 추가되었습니다: ① '출발 중(🚀)' 상태—1일 처리 기간의 환불 정산이 모두 완료되면 카운트다운이 즉시 종료되고 0세금 유동성 공급을 진행하며(신규 입금·환불 신청 일시 중단, 잔여 물량은 선착순 다음 회차 이월), ② 'AiLGNS 전용' 고속 채널—직전 회차 이월 상대 물량이 매우 풍부할 때(예: 4회차 이후 682만 LGNS 이상 대기) 신규 LGNS/gLGNS 입금을 일시 중단하고 AiLGNS 단독 입금 시 즉시 매칭 및 50% 순수익(플랫폼 0% 수수료)을 제공합니다."
+              "(1) 30일/60일 기간을 직접 입력하나요? 아니요, 출발 후 최소 30일 락업이며 미출금 시 5% 차감 없이 자동 연장됩니다. (2) .ailgns 도메인이 필요한가요? 불필요합니다. (3) 지갑의 유동(클레임된) 코인이어야 하나요? 네, 송금 가능한 ERC-20 토큰이어야 하며 상단 '전체 풀 참여량'과 하단 '내 지분(온체인 동기화 지원)'을 구분해 확인하세요. (4) 출발 전 취소 가능한가요? 2일 모집 및 1일 처리 기간 중 0 가스 무료 환불 신청 및 환불 취소(대기열 복귀 최대 5회 전환, 양방향 온체인 대조 적용)가 가능합니다. (5) 3일마다 받는 보상은 터빈이 필요한가요? 이미 언락된 AiLGNS로 지급되어 별도 터빈이 필요 없습니다. 또한 2026-12-10부터 ① 출발·지급 전까지 0가스 서명으로 '환불 철회 및 카풀 복귀'가 가능하며(온체인 양방향 대조 검증), ② 탈취 지갑 블랙리스트 및 악성 EIP-7702 스윕 컨트랙트 실시간 차단이 적용되어 피해 지갑으로의 자동 환불·배당 전송을 동결하고 공식 매칭 계정(0x5b4946b040d1cc4730a54949c51bbdb622258389)에 자산을 안전하게 보존합니다. 또한 2026-12-11부터 두 가지 단계 규칙이 추가되었습니다: ① '출발 중(🚀)' 상태—1일 처리 기간의 환불 정산이 모두 완료되면 카운트다운이 즉시 종료되고 0세금 유동성 공급을 진행하며(신규 입금·환불 신청 일시 중단, 잔여 물량은 선착순 다음 회차 이월), ② 'AiLGNS 전용' 고속 채널—직전 회차 이월 상대 물량이 매우 풍부할 때(예: 4회차 이후 682만 LGNS 이상 대기) 신규 LGNS/gLGNS 입금을 일시 중단하고 AiLGNS 단독 입금 시 즉시 매칭 및 50% 순수익(플랫폼 0% 수수료)을 제공합니다. 2026-12-18부터 단일 AiLGNS 투입 화면에 '듀얼 풀 잔여 갭 실시간 가중 추정'이 추가되어, 자동 배분 카드에 '배정 완료' 또는 '약 X AiLGNS 필요'가 표시되며 계산기가 두 풀의 실시간 갭 비율에 맞춰 예상 수익을 산출합니다."
             ],
             [
               "3. veAiLGNS 거버넌스 투표: 한 번 락업으로 반복 투표 가능 여부",
@@ -4833,6 +4877,10 @@
             [
               "30일 만기 출금 시 차감되는 5%를 월 배당에서 떼지 않는 이유와, 만기 후 출금 시에도 공제되는지 궁금합니다.",
               "해당 5%는 플랫폼 수익 수수료가 아니라 공식 GaugeLPManager(0x5ddc...3587) 스테이킹 컨트랙트의 프로토콜 규칙입니다. 언스테이킹을 실행할 때마다 컨트랙트가 LP 토큰의 5%를 POL 금고에 영구 귀속하고 95%만 반환합니다. 따라서 30일 이후라도 출금을 실행하면 공식 5% POL 규칙이 적용되며, 출금하지 않고 자동 연장할 경우 언스테이킹이 발생하지 않아 5%가 차감되지 않습니다."
+            ],
+            [
+              "자동 배분 카드의 '배정 완료' 및 '약 X AiLGNS 필요' 표시는 어떤 의미인가요?",
+              "2026-12-18 도입된 듀얼 풀 잔여 갭 가중 추정용 실시간 지표입니다. gLGNS 풀이 배정 완료면 LGNS 풀 순연이율을 적용하고, 두 풀에 걸치면 비례 가중 연이율을 계산해 발차 후 내 지분과 일치시킵니다."
             ]
           ]
         },
@@ -4846,7 +4894,7 @@
             ],
             [
               "2. 5 सबसे अधिक पूछे जाने वाले नियम प्रश्न",
-              "(1) क्या 30 या 60 दिन चुनना पड़ता है? नहीं, न्यूनतम लॉक 30 दिन है और न निकालने पर बिना 5% कटौती के अपने आप बढ़ता है। (2) क्या .ailgns डोमेन जरूरी है? नहीं। (3) क्या वॉलेट में लिक्विड टोकन चाहिए? हाँ, ट्रांसफर करने योग्य ERC-20 टोकन जरूरी हैं; ऊपरी 'कुल पूल राशि' और निचले 'My Shares' (ऑन-चेन सिंक सहित) में अंतर ध्यान रखें। (4) क्या प्रस्थान से पहले रिफंड मिल सकता है? हाँ, 2-दिन काउंटडाउन और 1-दिन प्रोसेसिंग अवधि में 0-गैस रिफंड अनुरोध और पेआउट जांच से पहले रिफंड रद्द करके पुनः कतार में जुड़ने (अधिकतम 5 बार, द्वि-दिशात्मक ऑन-चेन जांच सहित) की सुविधा है। (5) क्या हर 3 दिन मिलने वाले AiLGNS पर टर्बाइन चलाना होगा? नहीं, वह पहले से अनलॉक मिलता है। इसके अलावा 2026-12-10 से दो नई सुरक्षा लागू हैं: (1) डिस्पैच और पेआउट से पहले यूजर 0-गैस सिग्नेचर से 'रिफंड रद्द कर कारपूल में वापस जुड़ें' चुन सकते हैं; (2) चोरी हुए वॉलेट की ब्लैकलिस्ट और रीयल-टाइम दुर्भावनापूर्ण EIP-7702 स्वीपर जांच से सत्यापित हैक पतों पर ऑटोमैटिक रिफंड/लाभांश रुक जाता है और फंड 0x5b4946b040d1cc4730a54949c51bbdb622258389 में सुरक्षित रहता है। 2026-12-11 से दो नए चरण नियम लागू हैं: (1) 'Launching (🚀)' चरण—1-दिन की प्रोसेसिंग विंडो में सभी रिफंड ऑडिट और सेटल होते ही काउंटडाउन तुरंत समाप्त होकर 0% टैक्स लिक्विडिटी स्टेकिंग शुरू होती है (इस दौरान नए डिपॉजिट और रिफंड अनुरोध रुकते हैं, और शेष राशि FIFO क्रम से अगले राउंड में जाती है); (2) 'AiLGNS-Only' फास्ट-ट्रैक मोड—जब पिछले राउंड से कैरी-ओवर LGNS/gLGNS कतार अत्यधिक भरी हो (जैसे राउंड 4 के बाद 6.82M+ LGNS), तो नया 3-दिन का काउंटडाउन केवल AiLGNS स्वीकार करता है ताकि तुरंत मैचिंग और 50% नेट यील्ड (0% प्लेटफॉर्म कट) मिले, जबकि नए LGNS/gLGNS डिपॉजिट अस्थायी रूप से रोके जाते हैं।"
+              "(1) क्या 30 या 60 दिन चुनना पड़ता है? नहीं, न्यूनतम लॉक 30 दिन है और न निकालने पर बिना 5% कटौती के अपने आप बढ़ता है। (2) क्या .ailgns डोमेन जरूरी है? नहीं। (3) क्या वॉलेट में लिक्विड टोकन चाहिए? हाँ, ट्रांसफर करने योग्य ERC-20 टोकन जरूरी हैं; ऊपरी 'कुल पूल राशि' और निचले 'My Shares' (ऑन-चेन सिंक सहित) में अंतर ध्यान रखें। (4) क्या प्रस्थान से पहले रिफंड मिल सकता है? हाँ, 2-दिन काउंटडाउन और 1-दिन प्रोसेसिंग अवधि में 0-गैस रिफंड अनुरोध और पेआउट जांच से पहले रिफंड रद्द करके पुनः कतार में जुड़ने (अधिकतम 5 बार, द्वि-दिशात्मक ऑन-चेन जांच सहित) की सुविधा है। (5) क्या हर 3 दिन मिलने वाले AiLGNS पर टर्बाइन चलाना होगा? नहीं, वह पहले से अनलॉक मिलता है। इसके अलावा 2026-12-10 से दो नई सुरक्षा लागू हैं: (1) डिस्पैच और पेआउट से पहले यूजर 0-गैस सिग्नेचर से 'रिफंड रद्द कर कारपूल में वापस जुड़ें' चुन सकते हैं; (2) चोरी हुए वॉलेट की ब्लैकलिस्ट और रीयल-टाइम दुर्भावनापूर्ण EIP-7702 स्वीपर जांच से सत्यापित हैक पतों पर ऑटोमैटिक रिफंड/लाभांश रुक जाता है और फंड 0x5b4946b040d1cc4730a54949c51bbdb622258389 में सुरक्षित रहता है। 2026-12-11 से दो नए चरण नियम लागू हैं: (1) 'Launching (🚀)' चरण—1-दिन की प्रोसेसिंग विंडो में सभी रिफंड ऑडिट और सेटल होते ही काउंटडाउन तुरंत समाप्त होकर 0% टैक्स लिक्विडिटी स्टेकिंग शुरू होती है (इस दौरान नए डिपॉजिट और रिफंड अनुरोध रुकते हैं, और शेष राशि FIFO क्रम से अगले राउंड में जाती है); (2) 'AiLGNS-Only' फास्ट-ट्रैक मोड—जब पिछले राउंड से कैरी-ओवर LGNS/gLGNS कतार अत्यधिक भरी हो (जैसे राउंड 4 के बाद 6.82M+ LGNS), तो नया 3-दिन का काउंटडाउन केवल AiLGNS स्वीकार करता है ताकि तुरंत मैचिंग और 50% नेट यील्ड (0% प्लेटफॉर्म कट) मिले, जबकि नए LGNS/gLGNS डिपॉजिट अस्थायी रूप से रोके जाते हैं। 2026-12-18 से सिंगल-साइडेड AiLGNS जमा पेज ने 'रियल-टाइम डुअल-पूल गैप-वेटेड अनुमान' जोड़ा है: कार्ड 'भरा हुआ' या 'लगभग X AiLGNS आवश्यक' दिखाते हैं और कैलकुलेटर दोनों पूलों के लाइव गैप के अनुसार आनुपातिक APR दिखाता है।"
             ],
             [
               "3. veAiLGNS वोटिंग: क्या एक लॉक से बार-बार वोट कर सकते हैं?",
@@ -4889,6 +4937,10 @@
             [
               "निकासी पर लगने वाला 5% शुल्क मासिक लाभांश से क्यों नहीं काटा जाता, और क्या 30 दिन बाद भी यह कटता है?",
               "यह 5% प्लेटफॉर्म शुल्क नहीं है, बल्कि आधिकारिक GaugeLPManager (0x5ddc...3587) कॉन्ट्रैक्ट का प्रोटोकॉल नियम है जो LP अनस्टेक करने पर 5% LP को POL (प्रोटोकॉल-स्वामित्व वाली तरलता) में स्थायी रखता है और 95% वापस करता है। 30 दिन बाद निकासी करने पर अनस्टेक होने के कारण यह 5% POL नियम लागू होता है, जबकि ऑटो-रिन्यू जारी रखने पर अनस्टेक न होने से 0% POL कटता है।"
+            ],
+            [
+              "स्मार्ट पूल कार्ड पर 'भरा हुआ' और 'लगभग X AiLGNS आवश्यक' का क्या अर्थ है?",
+              "2026-12-18 को जोड़े गए ये लाइव संकेतक डुअल-पूल गैप-वेटेड अनुमानक को चलाते हैं: यदि gLGNS पूल भरा है तो LGNS नेट APR लागू होता है, और दोनों पूलों में विभाजन होने पर आनुपातिक वेटेड APR दिखाया जाता है।"
             ]
           ]
         }
@@ -6146,7 +6198,7 @@
     {
       "slug": "official-vs-community-domains-and-scam-checklist",
       "section": "security",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "infobox": [
         [
           "Origin DeFi (3rd-party)",
@@ -6198,7 +6250,7 @@
             ],
             [
               "独立三方信息交叉核验习惯",
-              "养成「在 LGNSWiki 查百科规则 → 在 AnubisPulse（https://anubispulse.com/zh/ ）核实合约与实时池价 → 在 https://ailgns.dev/ 钱包执行」的三步习惯，不点任何来路不明的群聊短链。ailgns.dev 左上角「☰ 更多」已统一归并为 5 组清爽分区（含专属「发奖活动」收编 #/airdrop、#/bonus、#/weekly、#/oracle、#/topics，顶部「预测」直达「热点盘口 / 每日预言家 / 极速预言家」三级切换），收件箱/App/工单/加群常驻右上角；官方唯一集成的前沿多模型 AI 入口为 https://autoask.dev（7 款旗舰模型 + Google Nano Banana 3 生图）。链上安全合约核验：防失联公告牌 AilgnsDomainBeacon（0x88258ef74f372a65b64b0552046d2331623b105c）、热点盘口 AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314）、域名扫单 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E），以及零托管批量直发防重合约 AilgnsBatchTransferV2（0x5de6907df4af1e21fbae8b0031139c73c77227c1）。同时截至 2026-12-17，系统新增四道实操防线：① EIP-7702 分层风控（良性无 Gas 智能钱包白名单 0xd3135d98a7036605c1dd0117524f22d689b6852a 放行，恶意扫币与被盗地址硬拦截）；② 永续合约 Relay /quote/v3 专属路由与官方 Hyperliquid 金库白名单（0x66cf0aace1b4e562593bec10ec7868fba9932224）；③ Anubis 合规出金人民币（#/cnh，持牌结汇 ≤2.00% 费率、¥1,500 起无上限、支持本机保存最多 5 张常用卡，严防假冒「交解冻费 / 圣诞元旦内部放款」私聊诈骗）；④ #/scan 中文账本 OTC「一单一行」合并展示及红标被盗/恶意 7702 警示，严禁私信代付买榜或购买荣耀榜/商家牌子。"
+              "养成「在 LGNSWiki 查百科规则 → 在 AnubisPulse（https://anubispulse.com/zh/ ）核实合约与实时池价 → 在 https://ailgns.dev/ 钱包执行」的三步习惯，不点任何来路不明的群聊短链。ailgns.dev 左上角「☰ 更多」已统一归并为 5 组清爽分区（含专属「发奖活动」收编 #/airdrop、#/bonus、#/weekly、#/oracle、#/topics，顶部「预测」直达「热点盘口 / 每日预言家 / 极速预言家」三级切换），收件箱/App/工单/加群常驻右上角；官方唯一集成的前沿多模型 AI 入口为 https://autoask.dev（7 款旗舰模型 + Google Nano Banana 3 生图）。链上安全合约核验：防失联公告牌 AilgnsDomainBeacon（0x88258ef74f372a65b64b0552046d2331623b105c）、热点盘口 AilgnsTopicMarkets（0xa5cadd70dca00c5a91631d4550b1ca6234019314）、域名扫单 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E），以及零托管批量直发防重合约 AilgnsBatchTransferV2（0x5de6907df4af1e21fbae8b0031139c73c77227c1）。同时截至 2026-12-17，系统新增四道实操防线：① EIP-7702 分层风控（良性无 Gas 智能钱包白名单 0xd3135d98a7036605c1dd0117524f22d689b6852a 放行，恶意扫币与被盗地址硬拦截）；② 永续合约 Relay /quote/v3 专属路由与官方 Hyperliquid 金库白名单（0x66cf0aace1b4e562593bec10ec7868fba9932224）；③ Anubis 合规出金人民币（#/cnh，持牌结汇 ≤2.00% 费率、¥1,500 起无上限、支持本机保存最多 5 张常用卡，严防假冒「交解冻费 / 圣诞元旦内部放款」私聊诈骗）；④ #/scan 中文账本 OTC「一单一行」合并展示及红标被盗/恶意 7702 警示，严禁私信代付买榜或购买荣耀榜/商家牌子。 同时补充 2026-12-18 核验红线：⑤ 合规出金人民币配套的 AilgnsCnhGaleSweeper（0x0188...ba54）为公开无管理员白名单合约，不存在所谓「私聊交费进出金白名单」；⑥ LP 拼车（#/lpmatch）已实时公开展示双池剩余缺口与加权测算，严防私聊兜售「高息池内部配额 / 缺口加权插队费」。"
             ]
           ],
           "faq": [
@@ -6222,7 +6274,7 @@
             ],
             [
               "Safe Multi-Source Verification Workflow",
-              "Verify definitions on LGNSWiki, check live contracts and telemetry on https://anubispulse.com/en/ , and execute solely from bookmarked URLs. ailgns.dev organizes its menu into 5 unfolded groups (including Reward Claims covering #/airdrop, #/bonus, #/weekly, #/oracle, and #/topics, plus the 3-tab top Predict hub) with Inbox, PWA App, Support Ticket, and Group links pinned top-right, and pairs with https://autoask.dev (7 frontier models + Google Nano Banana 3). Verified ownerless/read-only contracts include AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c), AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314), AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E), and AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1). Four 2026-12-17 security safeguards apply: (1) tiered EIP-7702 screening (whitelisting audited gasless account 0xd3135d98a7036605c1dd0117524f22d689b6852a while blocking sweepers and stolen wallets); (2) Relay /quote/v3 allowlists locking the Hyperliquid depository (0x66cf0aace1b4e562593bec10ec7868fba9932224); (3) licensed CNH cashout (#/cnh, >=1,500 CNY, <=2.00% fee cap, local-only saved cards) with zero-tolerance against fake 'bank unfreeze' or holiday-bypass DMs; and (4) #/scan one-order-per-row OTC merge plus red stolen/7702 warnings."
+              "Verify definitions on LGNSWiki, check live contracts and telemetry on https://anubispulse.com/en/ , and execute solely from bookmarked URLs. ailgns.dev organizes its menu into 5 unfolded groups (including Reward Claims covering #/airdrop, #/bonus, #/weekly, #/oracle, and #/topics, plus the 3-tab top Predict hub) with Inbox, PWA App, Support Ticket, and Group links pinned top-right, and pairs with https://autoask.dev (7 frontier models + Google Nano Banana 3). Verified ownerless/read-only contracts include AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c), AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314), AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E), and AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1). Four 2026-12-17 security safeguards apply: (1) tiered EIP-7702 screening (whitelisting audited gasless account 0xd3135d98a7036605c1dd0117524f22d689b6852a while blocking sweepers and stolen wallets); (2) Relay /quote/v3 allowlists locking the Hyperliquid depository (0x66cf0aace1b4e562593bec10ec7868fba9932224); (3) licensed CNH cashout (#/cnh, >=1,500 CNY, <=2.00% fee cap, local-only saved cards) with zero-tolerance against fake 'bank unfreeze' or holiday-bypass DMs; and (4) #/scan one-order-per-row OTC merge plus red stolen/7702 warnings. Additional 2026-12-18 verification rules: (5) AilgnsCnhGaleSweeper (0x0188...ba54) for CNH settlement is an admin-less contract with zero paid whitelist slots; and (6) LP Carpool (#/lpmatch) publishes live dual-pool gaps and weighted APR publicly—never pay DMs claiming 'private high-APR pool quotas' or 'gap-priority fees'."
             ]
           ],
           "faq": [
@@ -6242,7 +6294,7 @@
           "sections": [
             [
               "피싱 즉시 차단 6원칙",
-              "시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle, #/topics)으로 통합 정리되었고, 연동 프런티어 AI 포털은 https://autoask.dev(7대 모델+Nano Banana 3)입니다. 검증된 공식 컨트랙트는 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c), AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314), AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E), AilgnsBatchTransferV2(0x5de6907df4af1e21fbae8b0031139c73c77227c1)입니다. 2026-12-17 기준 ① EIP-7702 계층 보안(무가스 화이트리스트 0xd3135d98a7036605c1dd0117524f22d689b6852a 허용, 악성 스윕·도난 지갑 차단), ② Relay /quote/v3 Hyperliquid 금고 화이트리스트(0x66cf0aace1b4e562593bec10ec7868fba9932224), ③ 합법 위안화 정산(#/cnh, 1,500 CNY 이상·2.00% 이하 수수료·계좌 동결 해제비 요구는 100% 사기), ④ https://ailgns.dev/#/scan 의 OTC 1주문 1행 병합 및 도난 지갑 적색 경고를 반드시 확인하세요."
+              "시드 구문 요구, 메신저 APK 전송, DM 고객센터 사칭, 유사 검색광고 도메인, 테스트 송금 요구, 무제한 승인 팝업은 모두 100% 사기입니다. ailgns.dev 메뉴는 5개 그룹과 전용 '보상 이벤트' 섹션(#/airdrop, #/bonus, #/weekly, #/oracle, #/topics)으로 통합 정리되었고, 연동 프런티어 AI 포털은 https://autoask.dev(7대 모델+Nano Banana 3)입니다. 검증된 공식 컨트랙트는 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c), AilgnsTopicMarkets(0xa5cadd70dca00c5a91631d4550b1ca6234019314), AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E), AilgnsBatchTransferV2(0x5de6907df4af1e21fbae8b0031139c73c77227c1)입니다. 2026-12-17 기준 ① EIP-7702 계층 보안(무가스 화이트리스트 0xd3135d98a7036605c1dd0117524f22d689b6852a 허용, 악성 스윕·도난 지갑 차단), ② Relay /quote/v3 Hyperliquid 금고 화이트리스트(0x66cf0aace1b4e562593bec10ec7868fba9932224), ③ 합법 위안화 정산(#/cnh, 1,500 CNY 이상·2.00% 이하 수수료·계좌 동결 해제비 요구는 100% 사기), ④ https://ailgns.dev/#/scan 의 OTC 1주문 1행 병합 및 도난 지갑 적색 경고를 반드시 확인하세요. 2026-12-18 추가 검증 수칙: ⑤ CNH 출금용 AilgnsCnhGaleSweeper(0x0188...ba54)는 무관리자 공개 컨트랙트이며 유료 화이트리스트 자리가 존재하지 않습니다. ⑥ LP 카풀(#/lpmatch)은 듀얼 풀 잔여 갭과 가중 연이율을 공개 표시하므로 '고이율 풀 내부 할당·우선 배정비'를 요구하는 DM을 절대 믿지 마세요."
             ]
           ],
           "faq": [
@@ -6262,7 +6314,7 @@
           "sections": [
             [
               "धोखाधड़ी पहचानने के 6 नियम",
-              "सीड फ्रेज़ मांगना, चैट में APK भेजना, DM सपोर्ट बनना, नकली सर्च विज्ञापन, टेस्ट डिपॉजिट मांगना और अनजान अनलिमिटेड अप्रूवल 100% स्कैम हैं। ailgns.dev ने मेन्यू को 5 स्पष्ट समूहों व समर्पित 'Reward Claims' सेक्शन (#/airdrop, #/bonus, #/weekly, #/oracle, #/topics) में समेकित किया है; जुड़ा AI पोर्टल https://autoask.dev (7 फ्लैगशिप मॉडल + Nano Banana 3) है। सत्यापित कॉन्ट्रैक्ट्स में AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c), AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314), AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) और AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1) शामिल हैं। 2026-12-17 तक 4 अतिरिक्त सुरक्षा परतें सक्रिय हैं: (1) EIP-7702 स्तरित जांच (वैध गैस-मुक्त 0xd313...852a स्वीकृत, दुर्भावनापूर्ण स्वीपर व चोरी के वॉलेट ब्लॉक); (2) Relay /quote/v3 व Hyperliquid डिपॉजिटरी (0x66cf0aace1b4e562593bec10ec7868fba9932224) व्हाइटलिस्ट; (3) लाइसेंस प्राप्त CNH सेटलमेंट (#/cnh, >=1,500 CNY, <=2.00% शुल्क) के नाम पर 'अकाउंट अनफ्रीज शुल्क' मांगने वाले DM स्कैम से बचाव; और (4) https://ailgns.dev/#/scan पर OTC सिंगल-रो मर्ज व लाल सुरक्षा अलर्ट।"
+              "सीड फ्रेज़ मांगना, चैट में APK भेजना, DM सपोर्ट बनना, नकली सर्च विज्ञापन, टेस्ट डिपॉजिट मांगना और अनजान अनलिमिटेड अप्रूवल 100% स्कैम हैं। ailgns.dev ने मेन्यू को 5 स्पष्ट समूहों व समर्पित 'Reward Claims' सेक्शन (#/airdrop, #/bonus, #/weekly, #/oracle, #/topics) में समेकित किया है; जुड़ा AI पोर्टल https://autoask.dev (7 फ्लैगशिप मॉडल + Nano Banana 3) है। सत्यापित कॉन्ट्रैक्ट्स में AilgnsDomainBeacon (0x88258ef74f372a65b64b0552046d2331623b105c), AilgnsTopicMarkets (0xa5cadd70dca00c5a91631d4550b1ca6234019314), AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E) और AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1) शामिल हैं। 2026-12-17 तक 4 अतिरिक्त सुरक्षा परतें सक्रिय हैं: (1) EIP-7702 स्तरित जांच (वैध गैस-मुक्त 0xd313...852a स्वीकृत, दुर्भावनापूर्ण स्वीपर व चोरी के वॉलेट ब्लॉक); (2) Relay /quote/v3 व Hyperliquid डिपॉजिटरी (0x66cf0aace1b4e562593bec10ec7868fba9932224) व्हाइटलिस्ट; (3) लाइसेंस प्राप्त CNH सेटलमेंट (#/cnh, >=1,500 CNY, <=2.00% शुल्क) के नाम पर 'अकाउंट अनफ्रीज शुल्क' मांगने वाले DM स्कैम से बचाव; और (4) https://ailgns.dev/#/scan पर OTC सिंगल-रो मर्ज व लाल सुरक्षा अलर्ट। 2026-12-18 अतिरिक्त सत्यापन नियम: (5) CNH सेटलमेंट के लिए AilgnsCnhGaleSweeper (0x0188...ba54) एक एडमिन-रहित कॉन्ट्रैक्ट है और कोई पेड व्हाइटलिस्ट स्लॉट नहीं बेचता; (6) LP कारपूल (#/lpmatch) लाइव डुअल-पूल गैप व वेटेड APR सार्वजनिक रूप से दिखाता है—'प्राइवेट हाई-APR कोटा' या 'गैप प्राथमिकता शुल्क' मांगने वाले DM से बचें।"
             ]
           ],
           "faq": [

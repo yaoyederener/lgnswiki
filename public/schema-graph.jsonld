@@ -600,6 +600,13 @@
           "name": "AilgnsCnhGaleSweeper (0x0188...ba54)",
           "description": "Admin-less, zero-retention, order-idempotent whitelist settlement contract (0x0188cb88025571652853c847f6db7bddf4abba54) deployed on 2026-12-17 for Anubis Compliant CNH Settlement (#/cnh). Verified as a safe platform contract inside #/scan and #/scan/~/appr to streamline compliant FX liquidity rebalancing.",
           "url": "https://lgnswiki.org/en/glossary/#ailgns-cnh-gale-sweeper"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "lp-carpool-dual-pool-gap-weighting",
+          "name": "LP Carpool Dual-Pool Gap Weighting (LP 拼车双池缺口实时加权测算)",
+          "description": "Single-sided AiLGNS yield estimation model launched on https://ailgns.dev/#/lpmatch on 2026-12-18: smart pool cards display live status ('Filled' or '~X AiLGNS needed') for both the gLGNS and LGNS pools, and the calculator computes proportional gap-weighted APR across both pools (or LGNS net APR when gLGNS is filled) so pre-deposit projections match actual post-launch placement.",
+          "url": "https://lgnswiki.org/en/glossary/#lp-carpool-dual-pool-gap-weighting"
         }
       ]
     }
