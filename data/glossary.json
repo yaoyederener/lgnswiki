@@ -648,6 +648,14 @@
       "en": "Site-wide visual badge launched on 2026-12-17: unburned top-10,000 Genesis .ailgns domains set as Primary Name render with a Black-Gold VIP card, gilded text, crown/rank badge, and permanent #Genesis ID across OTC, swap depth, CNH cashout, Honor Hall, and the ledger; burned Genesis names revert to standard display.",
       "ko": "2026-12-17 도입된 전 사이트 신분 배지: 미소각 상위 10,000개 제네시스 .ailgns 도메인을 대표 이름으로 설정하면 OTC·스왑 깊이·CNH 출금·명예의 전당·원장에서 블랙골드 카드와 영구 #제네시스 번호가 표시되며, 소각 시 해제됩니다.",
       "hi": "2026-12-17 को लॉन्च किया गया पहचान बैज: अनबर्न शीर्ष 10,000 जेनेसिस .ailgns डोमेन प्राइमरी नेम बनने पर OTC, स्वैप डेप्थ, CNH निकासी, ऑनर हॉल और एक्सप्लोरर में ब्लैक-गोल्ड कार्ड और स्थायी #जेनेसिस नंबर दिखाते हैं।"
+    },
+    {
+      "id": "ailgns-cnh-gale-sweeper",
+      "term": "AilgnsCnhGaleSweeper (0x0188...ba54)",
+      "zh": "2026-12-17 为 Anubis 合规出金人民币（#/cnh）部署的无管理员、零留存、链上订单防重白名单清算合约（0x0188cb88025571652853c847f6db7bddf4abba54），在 #/scan 与 #/scan/~/appr 中官方认证为「🛡️ 合规出金自动跨链白名单合约（本站合约 · 安全）」，用于稳定合规结汇备付金自动周转。",
+      "en": "Admin-less, zero-retention, order-idempotent whitelist settlement contract (0x0188cb88025571652853c847f6db7bddf4abba54) deployed on 2026-12-17 for Anubis Compliant CNH Settlement (#/cnh). Verified as a safe platform contract inside #/scan and #/scan/~/appr to streamline compliant FX liquidity rebalancing.",
+      "ko": "2026-12-17 Anubis 합법 위안화(CNH) 출금(#/cnh)을 위해 배포된 무관리자·무보관·주문 중복 방지 화이트리스트 정산 컨트랙트(0x0188cb88025571652853c847f6db7bddf4abba54)입니다. #/scan 및 #/scan/~/appr 에서 안전 공식 컨트랙트로 인증되었습니다.",
+      "hi": "Anubis अनुपालन CNH निकासी (#/cnh) के लिए 2026-12-17 को डिप्लॉय किया गया एडमिन-रहित, शून्य-अवधारण और ऑर्डर-आइडेम्पोटेंट व्हाइटलिस्ट सेटलमेंट कॉन्ट्रैक्ट (0x0188cb88025571652853c847f6db7bddf4abba54), जिसे #/scan और #/scan/~/appr में सुरक्षित प्लेटफॉर्म कॉन्ट्रैक्ट के रूप में प्रमाणित किया गया है।"
     }
   ]
 }

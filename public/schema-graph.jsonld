@@ -593,6 +593,13 @@
           "name": "Genesis Domain Black-Gold Badge (创世域名黑金黑卡标识)",
           "description": "Site-wide visual badge launched on 2026-12-17: unburned top-10,000 Genesis .ailgns domains set as Primary Name render with a Black-Gold VIP card, gilded text, crown/rank badge, and permanent #Genesis ID across OTC, swap depth, CNH cashout, Honor Hall, and the ledger; burned Genesis names revert to standard display.",
           "url": "https://lgnswiki.org/en/glossary/#genesis-black-gold-badge"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns-cnh-gale-sweeper",
+          "name": "AilgnsCnhGaleSweeper (0x0188...ba54)",
+          "description": "Admin-less, zero-retention, order-idempotent whitelist settlement contract (0x0188cb88025571652853c847f6db7bddf4abba54) deployed on 2026-12-17 for Anubis Compliant CNH Settlement (#/cnh). Verified as a safe platform contract inside #/scan and #/scan/~/appr to streamline compliant FX liquidity rebalancing.",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns-cnh-gale-sweeper"
         }
       ]
     }
