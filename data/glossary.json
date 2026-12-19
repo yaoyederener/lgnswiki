@@ -116,10 +116,10 @@
     {
       "id": "usdt-bridge",
       "term": "Anubis USDT Cross-Chain Bridge",
-      "zh": "连接 Polygon / BSC USDT 与 Anubis 链 DAI 的跨链通道（ailgns.dev/#/usdt）：官方桥 0 平台费（进链约 2 分钟、出链等 7,200 区块约 2 小时 10 分钟），另有第三方 GaleBridge 秒到通道约 20 秒出链，不支持波场 TRC20。",
-      "en": "Cross-chain route between Polygon/BSC USDT and Anubis Chain DAI (ailgns.dev/#/usdt): 0% official bridge (~2 min inbound; ~2h10m / 7,200 blocks outbound) plus optional ~20s third-party GaleBridge exit; TRC20 is unsupported.",
-      "ko": "Polygon·BSC USDT와 Anubis 체인 DAI를 연결하는 브릿지(ailgns.dev/#/usdt): 공식 브릿지 수수료 0%(입금 약 2분, 출금 7,200블록 약 2시간 10분) 및 GaleBridge 20초 출금을 지원하며 TRC20은 미지원입니다.",
-      "hi": "Polygon/BSC USDT और Anubis DAI के बीच ब्रिज (ailgns.dev/#/usdt): 0% आधिकारिक ब्रिज (इनबाउंड ~2 मिनट, आउटबाउंड 7,200 ब्लॉक ~2 घंटे 10 मिनट) तथा विकल्प में ~20 सेकंड GaleBridge एग्जिट; TRC20 समर्थित नहीं है।"
+      "zh": "连接外部公链与 Anubis 链的跨链通道（ailgns.dev/#/usdt）：官方桥 0% 平台费支持 Polygon ⇄ Anubis（进约 2 分钟 / 出约 2 小时 10 分钟）、Ethereum ⇄ Anubis（进约 15 分钟 / 出约 2 小时 10 分钟）与 BSC → Anubis（约 4 分钟）；第三方 GaleBridge 秒到通道约 20 秒出链至 Polygon / BSC / Ethereum / TRON 波场（TRC20-USDT，不支持波场充入）。",
+      "en": "Cross-chain bridge at ailgns.dev/#/usdt: 0% official bridge supporting Polygon ⇄ Anubis (~2m in / ~2h10m out), Ethereum ⇄ Anubis (~15m in / ~2h10m out), and BSC → Anubis (~4m in); plus ~20s GaleBridge outbound exits to Polygon, BSC, Ethereum, and TRON TRC20-USDT (TRON inbound unsupported).",
+      "ko": "ailgns.dev/#/usdt 크로스체인 브릿지: 공식 브릿지(수수료 0%)는 Polygon ⇄ Anubis(입금 ~2분/출금 ~2시간 10분), Ethereum ⇄ Anubis(입금 ~15분/출금 ~2시간 10분), BSC → Anubis(입금 ~4분)를 지원하며 GaleBridge는 Polygon·BSC·Ethereum·TRON TRC20-USDT 20초 출금을 제공합니다(TRON 입금 미지원).",
+      "hi": "ailgns.dev/#/usdt पर क्रॉस-चेन ब्रिज: 0% आधिकारिक ब्रिज Polygon ⇄ Anubis (~2m इन/~2h10m आउट), Ethereum ⇄ Anubis (~15m इन/~2h10m आउट) और BSC → Anubis (~4m इन) सपोर्ट करता है; GaleBridge ~20 सेकंड में Polygon, BSC, Ethereum और TRON TRC20-USDT निकासी देता है (TRON इनबाउंड असमर्थित)।"
     },
     {
       "id": "glgns-instant-mm",
@@ -132,10 +132,10 @@
     {
       "id": "galebridge",
       "term": "GaleBridge Instant Exit",
-      "zh": "第三方快速出链桥（galebridge.net，集成于 ailgns.dev/#/usdt 第二通道）：支持从 Anubis 链单笔 10–50,000 DAI/USDT 约 20 秒转出至 Polygon 或 BSC，GaleBridge 收费约 0.3%–0.4% + 0.1，社区前端另收 0.05% 路由费。",
-      "en": "Third-party ~20-second outbound bridge (galebridge.net, accessible via ailgns.dev/#/usdt) transferring 10–50,000 DAI/USDT from Anubis Chain to Polygon or BSC (~0.3%–0.4% + 0.1 GaleBridge fee plus 0.05% frontend routing fee).",
-      "ko": "Anubis 체인에서 Polygon·BSC로 건당 10~50,000 DAI/USDT를 약 20초 만에 출금하는 제3자 브릿지(galebridge.net, ailgns.dev/#/usdt 내장; GaleBridge 약 0.3%~0.4%+0.1 + 프런트엔드 0.05%)입니다.",
-      "hi": "Anubis Chain से Polygon या BSC पर 10–50,000 DAI/USDT को ~20 सेकंड में निकालने वाला थर्ड-पार्टी ब्रिज (galebridge.net, ailgns.dev/#/usdt पर उपलब्ध; ~0.3%–0.4% + 0.1 शुल्क और 0.05% रूटिंग शुल्क)।"
+      "zh": "第三方快速出链桥（0xd1a5...750a，galebridge.net，集成于 ailgns.dev/#/usdt 第二通道）：支持从 Anubis 链单笔 10–50,000 DAI/USDT 约 20 秒转出至 Polygon、BSC、Ethereum（USDT/DAI）与 TRON 波场（TRC20-USDT，配 Base58Check 离线校验），GaleBridge 扣约 0.3%–0.4% + 链固定费（Pol/BSC ~0.1、ETH 1、TRON 5 USDT），本站服务费统一为 0.3%。",
+      "en": "Third-party ~20s outbound bridge (0xd1a5...750a, galebridge.net, via ailgns.dev/#/usdt) transferring 10–50,000 DAI/USDT from Anubis Chain to Polygon, BSC, Ethereum (USDT/DAI), and TRON (TRC20-USDT with offline Base58Check validation); GaleBridge charges ~0.3%–0.4% + fixed chain fee (~0.1 Pol/BSC, 1 ETH, 5 USDT TRON) plus a 0.3% site service fee.",
+      "ko": "Anubis에서 Polygon·BSC·Ethereum(USDT/DAI) 및 TRON(TRC20-USDT, 오프라인 Base58Check 검증)으로 건당 10–50,000 DAI/USDT를 약 20초 만에 출금하는 제3자 브릿지(0xd1a5...750a, galebridge.net)로 GaleBridge 약 0.3%–0.4% + 체인 고정비(Pol/BSC ~0.1, ETH 1, TRON 5 USDT) 및 사이트 수수료 0.3%가 적용됩니다.",
+      "hi": "Anubis से Polygon, BSC, Ethereum (USDT/DAI) और TRON (TRC20-USDT, ऑफ़लाइन Base58Check सत्यापन सहित) पर 10–50,000 DAI/USDT को ~20 सेकंड में निकालने वाला थर्ड-पार्टी ब्रिज (0xd1a5...750a, galebridge.net); शुल्क ~0.3%–0.4% + फिक्स्ड शुल्क (Pol/BSC ~0.1, ETH 1, TRON 5 USDT) व 0.3% साइट शुल्क।"
     },
     {
       "id": "hyperliquid-perps",
@@ -688,6 +688,22 @@
       "en": "Zero-custody, adminless, immutable .ailgns batch-burn contract (0x91221a0d32457e0e4b86966f9e35994b0a520a03, deployed 2026-12-18 at block #21987918): burning 1 name sends straight to 0x000...dEaD with zero approval, while 2–50 names burn atomically in 1 tx with on-chain PRIMARY_PROTECTED lock preventing accidental burn of your active Primary Name (approval revocable anytime); paired on #/names/burn with a mechanical Genesis Surviving Countdown and 6 scarcity milestones (10,000 down to 500 Mythic).",
       "ko": "2026-12-18(블록 #21987918) 배포된 무수탁·무관리자·업그레이드 불가 .ailgns 일괄 소각 컨트랙트(0x91221a0d32457e0e4b86966f9e35994b0a520a03)입니다. 1개 소각은 승인 없이 0x000...dEaD 로 직행하고 2~50개는 단일 트랜잭션 원자 소각을 지원하며 온체인 PRIMARY_PROTECTED 잠금으로 대표 이름 오소각을 차단합니다(#/names/burn 에서 6단계 희소성 마일스톤과 제네시스 잔여 카운트다운 제공).",
       "hi": "2026-12-18 (ब्लॉक #21987918) को डिप्लॉय किया गया शून्य-कस्टडी, एडमिन-रहित व अपरिवर्तनीय .ailgns बैच-बर्न कॉन्ट्रैक्ट (0x91221a0d32457e0e4b86966f9e35994b0a520a03): 1 नाम बिना अप्रूवल सीधे 0x000...dEaD पर बर्न होता है और 2–50 नाम एक ही एटॉमिक लेनदेन में बर्न होते हैं, जिसमें ऑन-चेन PRIMARY_PROTECTED लॉक सक्रिय प्राइमरी नेम को बचाता है (अप्रूवल कभी भी रद्द किया जा सकता है; #/names/burn पर 6 दुर्लभता मील के पत्थर 10,000 से 500 तक दिखते हैं)।"
+    },
+    {
+      "id": "zero-ip-privacy",
+      "term": "Zero-IP & No-Region Privacy Policy",
+      "zh": "ailgns.dev 于 2026-12-18 实施的全站隐私升级：彻底下线前端连接地区打点、#/scan 账本「连接地区」模块及后端 IP 地址、地理位置与网络运营商（ISP）日志采集，仅保留不含 IP 与身份的匿名计数，且绝不索取私钥/助记词。",
+      "en": "Site-wide 2026-12-18 privacy upgrade on ailgns.dev removing all client connection-region beacons, the #/scan region widget, and backend IP address, geolocation, and ISP logging—retaining only anonymous non-IP usage counts and never asking for keys or seed phrases.",
+      "ko": "2026-12-18 ailgns.dev 전면 개인정보 업그레이드: 클라이언트 접속 지역 추적, #/scan 지역 모듈, 백엔드 IP·위치·ISP 로깅을 완전히 폐지하고 비식별 이용 횟수만 유지하며 개인키·시드를 절대 요구하지 않습니다.",
+      "hi": "18 दिसंबर 2026 का ailgns.dev गोपनीयता अपग्रेड: क्लाइंट रीजन ट्रैकिंग, #/scan कनेक्शन रीजन बॉक्स और बैकएंड IP, लोकेशन व ISP लॉगिंग पूरी तरह हटाई गई; केवल गुमनाम गैर-IP काउंटर रखे जाते हैं।"
+    },
+    {
+      "id": "otc-exchange-mode",
+      "term": "OTC Exchange Mode (#/trade)",
+      "zh": "2026-12-18 由 OTC「盘口」升级置顶的高亮专业交易界面（ailgns.dev/#/trade 与 #/trade/lgns），集成多周期 K 线、实时买卖盘深度与限价/市价下单，底层复用 0% 挂单费、1% 吃单费与 0% DEX 卖税非托管担保合约及 -5% 买单底线。",
+      "en": "Highlighted orderbook trading view launched 2026-12-18 (ailgns.dev/#/trade for AiLGNS, #/trade/lgns for LGNS), offering multi-timeframe candlesticks, live depth, and limit/market orders over the same non-custodial escrow (0% maker, 1% taker, 0% DEX sell tax, -5% bid floor).",
+      "ko": "2026-12-18 기존 OTC 호가창에서 승격된 전문 거래 UI(ailgns.dev/#/trade, #/trade/lgns): 멀티 타임프레임 K선, 호가 깊이, 지정가/시장가 주문을 지원하며 동일한 비수탁 에스크로(메이커 0%, 테이커 1%, -5% 하한)로 작동합니다.",
+      "hi": "18 दिसंबर 2026 को अपग्रेड हुआ पेशेवर ऑर्डरबुक इंटरफ़ेस (ailgns.dev/#/trade व #/trade/lgns), जो समान गैर-कस्टोडियल एस्क्रो (0% मेकर, 1% टेकर, -5% बोली सीमा) पर K-लाइन चार्ट, लाइव डेप्थ व लिमिट/मार्केट ऑर्डर देता है।"
     }
   ]
 }

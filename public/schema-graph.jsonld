@@ -129,7 +129,7 @@
           "@type": "DefinedTerm",
           "termCode": "usdt-bridge",
           "name": "Anubis USDT Cross-Chain Bridge",
-          "description": "Cross-chain route between Polygon/BSC USDT and Anubis Chain DAI (ailgns.dev/#/usdt): 0% official bridge (~2 min inbound; ~2h10m / 7,200 blocks outbound) plus optional ~20s third-party GaleBridge exit; TRC20 is unsupported.",
+          "description": "Cross-chain bridge at ailgns.dev/#/usdt: 0% official bridge supporting Polygon ⇄ Anubis (~2m in / ~2h10m out), Ethereum ⇄ Anubis (~15m in / ~2h10m out), and BSC → Anubis (~4m in); plus ~20s GaleBridge outbound exits to Polygon, BSC, Ethereum, and TRON TRC20-USDT (TRON inbound unsupported).",
           "url": "https://lgnswiki.org/en/glossary/#usdt-bridge"
         },
         {
@@ -143,7 +143,7 @@
           "@type": "DefinedTerm",
           "termCode": "galebridge",
           "name": "GaleBridge Instant Exit",
-          "description": "Third-party ~20-second outbound bridge (galebridge.net, accessible via ailgns.dev/#/usdt) transferring 10–50,000 DAI/USDT from Anubis Chain to Polygon or BSC (~0.3%–0.4% + 0.1 GaleBridge fee plus 0.05% frontend routing fee).",
+          "description": "Third-party ~20s outbound bridge (0xd1a5...750a, galebridge.net, via ailgns.dev/#/usdt) transferring 10–50,000 DAI/USDT from Anubis Chain to Polygon, BSC, Ethereum (USDT/DAI), and TRON (TRC20-USDT with offline Base58Check validation); GaleBridge charges ~0.3%–0.4% + fixed chain fee (~0.1 Pol/BSC, 1 ETH, 5 USDT TRON) plus a 0.3% site service fee.",
           "url": "https://lgnswiki.org/en/glossary/#galebridge"
         },
         {
@@ -628,6 +628,20 @@
           "name": "AilgnsNameBatchBurner (0x9122...0a03) & 6 Scarcity Milestones",
           "description": "Zero-custody, adminless, immutable .ailgns batch-burn contract (0x91221a0d32457e0e4b86966f9e35994b0a520a03, deployed 2026-12-18 at block #21987918): burning 1 name sends straight to 0x000...dEaD with zero approval, while 2–50 names burn atomically in 1 tx with on-chain PRIMARY_PROTECTED lock preventing accidental burn of your active Primary Name (approval revocable anytime); paired on #/names/burn with a mechanical Genesis Surviving Countdown and 6 scarcity milestones (10,000 down to 500 Mythic).",
           "url": "https://lgnswiki.org/en/glossary/#ailgns-name-batch-burner"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "zero-ip-privacy",
+          "name": "Zero-IP & No-Region Privacy Policy",
+          "description": "Site-wide 2026-12-18 privacy upgrade on ailgns.dev removing all client connection-region beacons, the #/scan region widget, and backend IP address, geolocation, and ISP logging—retaining only anonymous non-IP usage counts and never asking for keys or seed phrases.",
+          "url": "https://lgnswiki.org/en/glossary/#zero-ip-privacy"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "otc-exchange-mode",
+          "name": "OTC Exchange Mode (#/trade)",
+          "description": "Highlighted orderbook trading view launched 2026-12-18 (ailgns.dev/#/trade for AiLGNS, #/trade/lgns for LGNS), offering multi-timeframe candlesticks, live depth, and limit/market orders over the same non-custodial escrow (0% maker, 1% taker, 0% DEX sell tax, -5% bid floor).",
+          "url": "https://lgnswiki.org/en/glossary/#otc-exchange-mode"
         }
       ]
     }

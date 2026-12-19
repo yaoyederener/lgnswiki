@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-tron-bridge-and-exchange-mode-phishing",
+      "severity": "high",
+      "zh": [
+        "假冒「波场 TRON 秒到通道 / 交易所模式 VIP 解锁 / IP 白名单保证金」钓鱼诈骗",
+        "随着 2026-12-18 跨链桥新增 TRON TRC20-USDT（GaleBridge）、OTC 升级「交易所模式」（#/trade）及全站彻底下线 IP/连接地区收集，诈骗分子搭建仿冒网页或发私信谎称“波场跨链被卡需先转能量解冻费”、“付费开通交易所模式 VIP 专席”或“不交 IP 白名单押金无法使用合规出金/跨链”。",
+        "防骗核验：① TRON 秒出仅通过 https://ailgns.dev/#/usdt「⚡ 秒到通道」校验 T 开头 34 位地址后自动扣费，绝无二次私聊“补转能量解冻费”；②「交易所模式」（#/trade）免费向全站用户开放；③ 全站已彻底下线 IP 与连接地区收集，任何索要“IP 白名单保证金”的均为 100% 诈骗。"
+      ],
+      "en": [
+        "Fake 'TRON Bridge Energy Unlock', 'Exchange Mode VIP', and 'IP Whitelist Deposit' Phishing Scams",
+        "Following the 2026-12-18 launch of TRON TRC20-USDT GaleBridge exits, OTC Exchange Mode (#/trade), and Zero-IP Privacy, scammers create lookalike pages or DM victims demanding 'TRON energy unlock fees,' 'paid Exchange Mode VIP access,' or 'IP whitelist deposits before withdrawing.'",
+        "Defense: (1) Official TRON exits run strictly inside https://ailgns.dev/#/usdt with Base58Check validation and never ask for follow-up DM energy payments; (2) Exchange Mode (#/trade) is 100% free for every wallet; (3) IP and region logging are completely disabled site-wide—anyone demanding an 'IP whitelist deposit' is a scammer."
+      ],
+      "ko": [
+        "사칭 'TRON 브릿지 에너지 해제비·거래소 모드 VIP·IP 화이트리스트 보증금' 피싱 사기",
+        "2026-12-18 TRON TRC20-USDT 출금, OTC 거래소 모드(#/trade), 무IP 보호 업그레이드를 악용해 사기꾼들이 'TRON 출금 지연 해제 에너지비 송금', '거래소 모드 VIP 유료 개통', '출금 전 IP 화이트리스트 보증금 납부'를 요구하는 피싱 사이트와 DM을 유포하고 있습니다.",
+        "방어 수칙: ① TRON 출금은 https://ailgns.dev/#/usdt 내부 Base58Check 검증으로만 처리되며 추가 DM 에너지비를 요구하지 않습니다; ② 거래소 모드(#/trade)는 무료입니다; ③ IP 수집 자체가 폐지되었으므로 IP 화이트리스트 입금 요구는 100% 사기입니다."
+      ],
+      "hi": [
+        "नकली 'TRON ब्रिज एनर्जी अनलॉक', 'एक्सचेंज मोड VIP' और 'IP व्हाइटलिस्ट जमा' फ़िशिंग घोटाला",
+        "18 दिसंबर 2026 को TRON TRC20-USDT निकासी, OTC एक्सचेंज मोड (#/trade) और जीरो-IP अपग्रेड के बाद ठग नकली साइट व DM भेजकर 'TRON एनर्जी अनलॉक शुल्क', 'एक्सचेंज मोड VIP शुल्क' या 'निकासी से पहले IP व्हाइटलिस्ट डिपॉज़िट' मांग रहे हैं।",
+        "बचाव: (1) आधिकारिक TRON निकासी केवल https://ailgns.dev/#/usdt में Base58Check जांच के साथ होती है और कभी DM में अतिरिक्त एनर्जी शुल्क नहीं मांगा जाता; (2) एक्सचेंज मोड (#/trade) पूरी तरह मुफ़्त है; (3) साइट पर IP संग्रह बंद है—कोई भी 'IP व्हाइटलिस्ट जमा' मांगना 100% स्कैम है।"
+      ]
+    },
+    {
       "id": "fake-domain-batch-burn-and-primary-unlock-scam",
       "severity": "high",
       "zh": [
@@ -1109,24 +1133,24 @@
       "id": "bridge-expedite-scam",
       "severity": "high",
       "zh": [
-        "跨链桥「付费加急解冻」私聊骗局与 TRC20 误充",
-        "官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。",
-        "7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。"
+        "跨链桥「付费加急解冻」私聊骗局与波场 TRC20 误充入陷阱",
+        "官方桥从 Anubis 提回 Polygon 或 Ethereum 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20-USDT 直接转给 EVM 0x 跨链合约，或误以为官方桥支持从波场直接充入。",
+        "防骗核验：① 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；② 波场 TRC20-USDT 目前仅支持通过同页「⚡ 秒到通道（GaleBridge）」从 Anubis 往外秒出，仍不支持从波场充入 Anubis（充入仅支持 Polygon / BSC / Ethereum）。"
       ],
       "en": [
-        "Fake 'Bridge Acceleration' DM Scams & TRC20 Misrouting",
-        "Because official Anubis-to-Polygon bridge exits wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release' or fake bridge portals, while others mistakenly send TRON TRC20 USDT.",
-        "Nobody can speed up the 7,200-block finality; verify progress read-only at https://ailgns.dev/#/usdt or https://ailgns.dev/#/scan and bridge only via Polygon or BSC (never TRC20)."
+        "Fake 'Bridge Acceleration' DM Scams & TRON TRC20 Inbound Misrouting",
+        "Because official Anubis outbound exits to Polygon or Ethereum wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release,' while others mistakenly send TRON TRC20-USDT directly to 0x bridge contracts thinking TRON inbound deposits are supported.",
+        "Defense: (1) Nobody can speed up the 7,200-block finality—track progress read-only at https://ailgns.dev/#/usdt or #/scan; (2) TRON TRC20-USDT is strictly outbound-only via the GaleBridge Instant Exit tab inside https://ailgns.dev/#/usdt; inbound deposits must originate from Polygon, BSC, or Ethereum."
       ],
       "ko": [
-        "크로스체인 브릿지 '유료 가속 해제' 사기 및 TRC20 오송금",
-        "공식 Anubis→Polygon 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속이나 시드 구문을 요구합니다. 또한 TRON TRC20 USDT는 지원되지 않습니다.",
-        "7,200블록 확정은 누구도 앞당길 수 없으며, 진행 상태는 https://ailgns.dev/#/usdt 또는 https://ailgns.dev/#/scan 에서만 조회하세요."
+        "크로스체인 브릿지 '유료 가속 해제' DM 사기 및 TRON TRC20 오입금 함정",
+        "공식 Anubis→Polygon·Ethereum 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속을 제안하며 시드나 수수료를 요구합니다. 또한 일부 이용자가 TRON TRC20-USDT를 EVM 0x 브릿지 주소로 직접 입금하려다 자산을 잃는 위험이 있습니다.",
+        "방어 수칙: ① 7,200블록 확정은 누구도 앞당길 수 없으며 https://ailgns.dev/#/usdt 또는 #/scan 에서만 조회하세요; ② TRON TRC20-USDT는 GaleBridge 즉시 출금 전용이며 Anubis 입금은 Polygon·BSC·Ethereum만 지원됩니다."
       ],
       "hi": [
-        "नकली 'ब्रिज एक्सीलरेशन' DM स्कैम और TRC20 गलत ट्रांसफर",
-        "आधिकारिक Anubis→Polygon ब्रिज निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। ठग इंतजार कर रहे यूज़र्स को पैसे लेकर तेज़ निकासी का झांसा देते हैं, जबकि कुछ यूज़र असमर्थित TRON TRC20 USDT भेज देते हैं।",
-        "7,200-ब्लॉक समय को कोई कम नहीं कर सकता; स्थिति केवल https://ailgns.dev/#/usdt या https://ailgns.dev/#/scan पर जांचें और केवल Polygon/BSC उपयोग करें।"
+        "नकली 'ब्रिज एक्सीलरेशन' DM स्कैम और TRON TRC20 गलत इनबाउंड ट्रांसफर",
+        "आधिकारिक Anubis से Polygon या Ethereum निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। ठग DM में पैसे लेकर तेज़ निकासी का झांसा देते हैं, जबकि कुछ यूज़र गलती से TRON TRC20-USDT को सीधे EVM 0x ब्रिज पते पर भेज देते हैं।",
+        "बचाव: (1) 7,200-ब्लॉक समय को कोई कम नहीं कर सकता—स्थिति केवल https://ailgns.dev/#/usdt या #/scan पर जांचें; (2) TRON TRC20-USDT केवल GaleBridge त्वरित निकासी के लिए है, इनबाउंड जमा केवल Polygon, BSC या Ethereum से करें।"
       ]
     }
   ]

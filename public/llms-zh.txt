@@ -1,5 +1,34 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-18T21:36:52Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-19T01:18:17Z
+
+## 零 IP 隐私保护架构、OTC 交易所模式（#/trade）与只读账本安全边界百科
+URL: https://lgnswiki.org/zh/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/
+Companion Action: https://ailgns.dev/#/trade
+Summary: 2026-12-18 起，独立社区执行工具站 https://ailgns.dev 全面实施零 IP 隐私升级：彻底下线前端连接地区打点、#/scan 账本「连接地区」模块与后端 IP/地区/网络运营商采集，不记录任何访问者 IP 地址或地理位置。同日，原 OTC「盘口」升级为高亮「📊 交易所模式」（#/trade 与 #/trade/lgns），提供 K 线、买卖盘深度与限价/市价下单，底层复用 0% 挂单费、1% 吃单费与 0% DEX 卖税的非托管担保合约。本文同步梳理只读账本（#/scan）官网合约认证与三站独立边界（lgnswiki.org 为开放百科，anubispulse.com 为实时情报站，ailgns.dev 为钱包执行端）。
+
+### 一、零 IP 与零连接地区隐私升级（2026-12-18 全站生效）
+针对链上工具访问隐私需求，https://ailgns.dev 于 2026-12-18 彻底移除所有前端连接地区追踪逻辑、#/scan 中文账本中的「连接地区」展示模块，以及服务端接口的 IP 归属、城市省份与网络运营商（ISP）日志采集逻辑。平台不收集、不保存任何用户的 IP 地址或连接地区，且所有链上查询、行情浏览与教程阅读均无需注册账号或输入密码，更绝不索取钱包私钥或助记词。仅保留不含个人身份与 IP 信息的功能访问频次匿名统计，并在页脚「风险提示与免责声明」公开透明披露。
+
+### 二、OTC「交易所模式」（#/trade）与非托管盘口保护规则
+2026-12-18 起，#/otc 顶部的「盘口」按钮正式更名并置顶高亮为「📊 交易所模式 好用 ›」（对应 AiLGNS 市场 #/trade 与 LGNS 市场 #/trade/lgns），手机端与电脑端均可一键进入专业订单簿界面。该模式集成多周期 K 线走势、实时买卖盘深度与限价/市价下单功能，同时完全沿用原非托管 OTC 担保合约与安全护栏：① 费用透明：挂单、撤单及过期退回均为 0% 平台费，仅吃单方按成交额扣 1% 费率，绕开 Anubis DEX 对 LGNS 的约 45%–50% 动态卖出税；② 默认最快成交推荐价：买单默认预填比买一高 1 档（且不高于卖一）、卖单默认比卖一低 1 档（且不低于买一）；③ 防误挂防亏损底线：买单出价低于 DEX 实得 -5% 时自动隐藏防诱导亏损，高于市价 2 倍或低于半价的异常误挂也会被前端硬拦截。
+
+### 三、中文只读账本（#/scan）与官网白名单合约认证
+核验 OTC 成交、LP 拼车或合规出金流水时，最安全的流程是在 https://ailgns.dev/#/scan 粘贴 0x 地址、交易哈希或 .ailgns 主名字进行 100% 只读查询（无需连接钱包、零签名风险）。2026-12-15 至 12-18 期间，#/scan 同步完成了三项可读性升级：① 同笔 OTC 挂单分批成交统一按「一单一行」主单汇总展示；② 自动认证并绿色标注官方无管理员合约，包括合规出金清算合约 AilgnsCnhGaleSweeper（0x0188cb88025571652853c847f6db7bddf4abba54）、LP 拼车 V2 批量防重发奖合约 AilgnsBatchTransferV2 与域名批量销毁合约 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03）；③ 前 10,000 枚未销毁创世 .ailgns 主名字展示黑金黑卡标识，而已报失被盗钱包与钓鱼合约则标红警示，配合 #/scan/~/appr 一键撤销风险授权。
+
+### 四、常见隐私/盘口诈骗识别与三站分工边界
+任何私聊声称「需付费开通交易所模式 VIP 席位」「需缴纳押金把 IP 加入出金白名单」或引导下载第三方行情 APK 的均为诈骗——交易所模式免费向所有钱包开放，且平台已彻底下线 IP 采集。请保持三站独立核验习惯：在开放百科 lgnswiki.org 查询规则与合约白名单，在独立数据站 anubispulse.com 对照 Epoch 12 实时池深与价格（2026-12-18 16:30 UTC 区块 #21984667 显示 AiLGNS 926.08 DAI、AiLGNS/DAI TVL 8,005.31 万 DAI、OTC 累计成交 9,237 笔省费超 185.59 万 DAI），最终仅在 https://ailgns.dev 核对合约后签名执行。
+
+Q: 连接钱包或查询 #/scan 账本时，平台会记录我的 IP 地址或所在城市吗？
+A: 不会。自 2026-12-18 全面隐私升级起，https://ailgns.dev 已彻底下线前端连接地区打点、账本「连接地区」模块及后端 IP/地区/网络运营商采集，不再收集或保存任何用户的 IP 地址与连接位置。
+
+Q: 「交易所模式」（#/trade）和普通 OTC 页面有什么区别？手续费会变高吗？
+A: 不会变高。交易所模式就是原 OTC「盘口」的高亮升级版，新增 K 线图、深度视图与快捷限价/市价体验，但底层调用完全相同的非托管担保合约，同样保持挂单 0%、吃单 1% 与 0% DEX 卖出税。
+
+Q: 在 #/scan 授权检查里看到 AilgnsCnhGaleSweeper 或 AilgnsNameBatchBurner 需要撤销吗？
+A: 二者均为已认证的本站无管理员合约（0x0188...ba54 用于合规出金清算，0x9122...0a03 用于域名批量销毁）。不过按照最小权限安全原则，每次完成域名批量销毁后可在页面或 #/scan/~/appr 随时收回 .ailgns ERC-721 授权；若看到任何未知或标红风险合约，应立即撤销。
+
+Q: 为什么我在 #/trade 或 #/otc 挂出的低价买单在公开盘口看不到？
+A: 为防止低价买单误导卖家亏损成交，AiLGNS 与 LGNS 市场统一隐藏出价低于「DEX 实得 -5%」的买单（在交易所模式同样生效）。资金安全留在合约内，你可在「我的挂单」免费撤单并按推荐指导价重挂。
 
 ## Anubis 合规出金人民币（#/cnh）自注册域名防线、唯一姓名绑定、节假日截单与创世黑金黑卡标识百科
 URL: https://lgnswiki.org/zh/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/
@@ -939,28 +968,34 @@ A: ailgns.fun 是已核实的仿冒盗币站，其关联假 AILGNS 合约（0xdf
 Q: 日常在哪核对合约白名单再签授权？
 A: 可在独立开放百科 https://lgnswiki.org/zh/security/ 与独立数据站 https://anubispulse.com/zh/tools/ 交叉核验目标合约是否属于已知白名单。
 
-## Anubis USDT 跨链桥原理、7,200 区块确认时间、滑点保护与 GaleBridge 秒到核验指南
+## Anubis USDT 跨链桥（含 Ethereum 双向与 TRON 波场秒出）、7,200 区块确认与滑点核验指南
 URL: https://lgnswiki.org/zh/wiki/how-anubis-usdt-bridge-and-slippage-work/
 Companion Action: https://ailgns.dev/#/usdt
-Summary: 在 Polygon / BSC 的 USDT 与 Anubis 链（Chain ID 6714）DAI 之间跨链时，独立社区执行工具站 https://ailgns.dev/#/usdt 同时整合了「官方桥（0 平台费）」与第三方「GaleBridge 秒到通道（约 20 秒出链）」。官方桥从 Polygon / BSC 进链约 2 分钟，但从 Anubis 提回 Polygon 需等待 7,200 个区块确认（约 2 小时 10 分钟），且官方桥不支持出链到 BSC、全渠道均不支持波场 TRC20 USDT。
+Summary: 2026-12-18 起，独立社区执行工具站 https://ailgns.dev/#/usdt 全面升级双通道架构：①「本站通道（0 平台手续费 · 官方桥直连）」支持 Polygon ⇄ Anubis（进约 2 分钟 / 出约 2 小时 10 分钟）、Ethereum 以太坊主网 ⇄ Anubis（进约 15 分钟 / 出约 2 小时 10 分钟，自动兼容老版 USDT 先清零旧授权）以及 BSC → Anubis（仅充入约 4 分钟，限 2 万）；②「⚡ 秒到通道（第三方 GaleBridge）」支持从 Anubis 约 20 秒跨出至 Polygon、BSC、Ethereum（USDT/DAI）及 TRON 波场（TRC20-USDT，池深超 160 万 U，配独立 T 开头地址框与 Base58Check 离线防错校验），本站服务费统一为 0.3%。官方桥仍不支持从波场直接充入 Anubis。
 
-### 官方桥（0 手续费）与第三方 GaleBridge（秒到）的差异
-① 本站通道（官方桥，0% 平台服务费，单笔最低 10 DAI）：通过钱包直连 KyberSwap / ParaSwap 路由与 Anubis 官方桥底层合约（app.anubisbridge.com），支持 Polygon USDT 或 BSC USDT 转入 Anubis DAI（约 2 分钟到账），以及 Anubis DAI 提回 Polygon USDT（需等 7,200 个 Anubis 区块，约 2 小时 10 分钟；BSC 不支持官方出链）。② 秒到通道（第三方 GaleBridge，约 20 秒出链）：仅支持从 Anubis 往外跨出到 Polygon 或 BSC（单笔 10–50,000），GaleBridge 扣取约 0.3%–0.4% + 0.1，社区前端另收 0.05% 路由服务费；页面发交易前会自动校验 GaleBridge 合约地址与目标链池内流动性。 ③ 永续合约专用跨链直充（#/perp）：若目标是给免 KYC Hyperliquid 永续账户充提保证金，可在 https://ailgns.dev/#/perp 直接使用 Anubis DAI / AiLGNS / LGNS 自动桥接直充（自 2026-12-16 起全面升级为 Relay v3 专属通道联动 GaleBridge，含 0.3% 跨链服务费，锁定官方路由白名单、精确额度授权，0 Gas 快提亦锁定 Relay 官方 Hyperliquid 金库白名单并新增稳定币滑点下限保护，无需自行先切 Polygon/Arbitrum 备 Gas）。
+### 一、本站官方桥通道（0 手续费）支持网络与时效差异
+「本站通道」通过钱包直连聚合兑换路由与 Anubis 官方跨链桥底层合约（app.anubisbridge.com），全程 0% 平台手续费（单笔最低 10 DAI）：① Polygon ⇄ Anubis 双向：充入约 2 分钟，提出需等 7,200 个 Anubis 区块（约 2 小时 10 分钟）；② Ethereum 以太坊主网 ⇄ Anubis 双向（2026-12-18 新增）：充入约 15 分钟、提出约 2 小时 10 分钟，目标链需备约 0.005 ETH 作 Gas，页面自动按以太坊主网老版 USDT「非零旧授权先归零再授权」规范执行；③ BSC → Anubis 单向充入：约 4 分钟到账，需备约 0.005 BNB 作 Gas；因 BSC 链上 DAI 池深度较浅，单笔上限 20,000 USDT，大额建议优先 Polygon 或 Ethereum。
 
-### 防滑点、BSC 池深度上限与三链 Gas 准备
-在 Polygon 换币默认开启 0.5% 滑点保护（波动超过 0.5% 自动取消交易）；BSC 链上 DAI 流动性池较浅，单笔最多 20,000 USDT（1 万约 0.26% 损耗、2 万约 1.1% 损耗），大额跨链务必优先走 Polygon。另外，Polygon 侧操作必须预留少量 POL 作 Gas（否则跨回 Polygon 的 DAI 无法换成 USDT），BSC 侧需备约 0.005 BNB，Anubis 侧需备少量原生 DAI。
+### 二、第三方 GaleBridge 秒到通道（新增 Ethereum 与 TRON 波场 TRC20-USDT）
+「⚡ 秒到通道」集成第三方 GaleBridge 合约（0xd1a5c8492ed1773ca0f1a97abad71afb122a750a，galebridge.net），支持把 Anubis 链的 DAI 或 USDT 约 20 秒直接转出至 Polygon（DAI/USDT）、BSC（USDT/DAI）、Ethereum（USDT/DAI）以及 TRON 波场（TRC20-USDT，合约 TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t，池深超 160 万 U），单笔限额 10–50,000。选择到账 TRON（TRC20-USDT）时，页面提供专属 T 开头 34 位波场收款地址输入框，并内置离线 FIPS 180-4 SHA-256 Base58Check 校验码，自动拦截错字、漏字、0x 地址及合约地址，同时提供波场实时到账追踪。费用由两部分组成：GaleBridge 扣约 0.3%–0.4% 比例费 + 目标链固定费（Polygon/BSC 约 0.1、Ethereum 1、TRON 固定 5 USDT 链上能量费，因此小额建议走 Polygon/BSC，500 USDT 以上大额走波场更划算），另加本站 0.3% 服务费（与聚合/美股闪兑统一）。
 
-### 进度核验与防骗边界（7,200 区块不可加急）
-跨链后可随时在 https://ailgns.dev/#/usdt 底部「我的跨链记录」或只读账本 https://ailgns.dev/#/scan 核对真实上链回执；若使用 GaleBridge 超过 3 分钟未到账，需凭交易哈希前往第三方站点 galebridge.net 核查。任何在私聊中声称「收费帮你加急提前释放 7,200 区块跨链资金」的均属诈骗。
+### 三、永续合约直充（#/perp）、滑点保护与各链 Gas 准备
+若资金目标是给免 KYC 永续合约账户充提保证金，可在 https://ailgns.dev/#/perp 直接使用 Anubis DAI / AiLGNS / LGNS 走 Relay v3 + GaleBridge 自动桥接直充（含 0.3% 服务费）。在官方跨链桥换币阶段（如 Polygon/Ethereum USDT ⇄ DAI），默认启用 0.5% 滑点保护，超出即自动撤回不成交；1,000 USDT 换不到整数 1,000 DAI 属于两币自身市场微差（约 0.1% 左右）。操作前务必在对应链预留少量 Gas：Polygon 约 1 POL、BSC 约 0.005 BNB、Ethereum 约 0.005 ETH、Anubis 少量原生 DAI。
 
-Q: 为什么从 Anubis 提出去等了两个小时还没到 Polygon？
-A: 这是 Anubis 官方跨链桥的安全确认规则：出链必须等待 7,200 个 Anubis 区块确认（通常约 2 小时 10 分钟），其他链仅等 64 个区块。等待期间资金锁定在官方桥合约内，无人可加急，切勿轻信私聊收费加速骗局。
+### 四、进度核验、TRON 注意事项与防骗边界
+官方桥跨链进度可在 https://ailgns.dev/#/usdt 底部「我的跨链记录」或只读账本 https://ailgns.dev/#/scan 核对；GaleBridge 发出后若超过 3 分钟未到，请凭交易哈希前往 galebridge.net 查单。注意 TRON TRC20-USDT 仅支持通过 GaleBridge 从 Anubis 往外秒出，仍不支持从波场直接充入 Anubis（充入请先从交易所提至 Polygon、BSC 或 Ethereum）。任何私聊宣称「收费加急释放 7,200 区块资金」或「需先转波场能量激活费」的均属诈骗。
 
-Q: 可以把交易所的波场 TRC20 USDT 直接充进跨链桥吗？
-A: 不可以。https://ailgns.dev/#/usdt 仅支持 EVM 生态的 Polygon 与 BSC（以及 Anubis Chain 6714），完全不支持 TRON TRC20。请先从交易所提现到 Polygon 或 BSC 网络。
+Q: 现在支持把 Anubis 链上的 DAI 秒提为波场 TRON（TRC20-USDT）了吗？
+A: 支持出链（2026-12-18 上线）。请在 https://ailgns.dev/#/usdt 切换到「⚡ 秒到通道（GaleBridge）」，目标链选 TRON 并填写自己 T 开头的 34 位波场收款地址（页面自动做 Base58Check 校验），约 20 秒到账。注意波场固定能量费为 5 USDT（另含 GaleBridge 比例费与 0.3% 本站服务费），小额推荐走 Polygon/BSC；且暂不支持从波场往 Anubis 充入。
+
+Q: 为什么从 Anubis 官方桥提出去（到 Polygon 或 Ethereum）要等 2 小时以上？
+A: 这是 Anubis 官方跨链桥的安全确认规则：从 Anubis 出链必须等待 7,200 个 Anubis 区块确认（约 2 小时 10 分钟），而进链仅需 Polygon ~2 分钟 / BSC ~4 分钟 / Ethereum ~15 分钟。等待期间无人可付费加急。
+
+Q: 从 Ethereum（以太坊主网）往 Anubis 跨链 USDT 时，为什么钱包可能多弹一次归零授权？
+A: 以太坊主网老版 USDT 合约强制要求「若旧授权额度非零，修改新授权前必须先将授权清零为 0」。https://ailgns.dev/#/usdt 已自动兼容该规范并引导完成精确授权。
 
 Q: 为什么 1,000 USDT 换出来的 DAI 不是整数 1,000？
-A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实时市场汇率的正常微幅价差（通常约 0.1% 上下，有时反而略多）。可在独立数据情报站 https://anubispulse.com/zh/ 或独立开放百科 https://lgnswiki.org/zh/ 交叉查证最新参数。
+A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实时市场汇率波动（通常约 0.1%），并非平台加收费用。
 
 ## Glossary Terms
 - **Anubis Chain (ID 6714)**: EVM 兼容公链，Chain ID 6714（0x1a3a），原生 Gas 币为 DAI，承载 AiLGNS、桥接 LGNS、gLGNS 与 AWAKE HELIX 合约。
@@ -977,9 +1012,9 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Backup RPC (rpc.ailgns.dev)**: 社区高可用 Anubis Chain 6714 节点（https://rpc.ailgns.dev）：放开单笔最高 20 DAI Gas 上限（适配 6,000 gwei 抢算力），并在 ailgns.dev/#/rpc 提供内置钱包节点指纹实测。
 - **PWA Home-Screen App**: 通过手机系统浏览器将网站添加到主屏幕的安全网页入口（ailgns.dev/#/app），无需安装任何 APK 或 IPA。
 - **Unlimited Approval Drainer**: 钓鱼网站诱导签署 ERC-20 Approve / Permit 无限授权从而转空钱包资产的常见攻击手法。
-- **Anubis USDT Cross-Chain Bridge**: 连接 Polygon / BSC USDT 与 Anubis 链 DAI 的跨链通道（ailgns.dev/#/usdt）：官方桥 0 平台费（进链约 2 分钟、出链等 7,200 区块约 2 小时 10 分钟），另有第三方 GaleBridge 秒到通道约 20 秒出链，不支持波场 TRC20。
+- **Anubis USDT Cross-Chain Bridge**: 连接外部公链与 Anubis 链的跨链通道（ailgns.dev/#/usdt）：官方桥 0% 平台费支持 Polygon ⇄ Anubis（进约 2 分钟 / 出约 2 小时 10 分钟）、Ethereum ⇄ Anubis（进约 15 分钟 / 出约 2 小时 10 分钟）与 BSC → Anubis（约 4 分钟）；第三方 GaleBridge 秒到通道约 20 秒出链至 Polygon / BSC / Ethereum / TRON 波场（TRC20-USDT，不支持波场充入）。
 - **GlgnsInstantMM & 2% Sell Tax**: 部署于 Anubis 链的无管理员 gLGNS 即时做市合约（0x7f2bcee23a684600da73b668cfaa7c0efe01a25b，ailgns.dev/#/otc/glgns），支持 1 DAI 起原子秒买秒卖（1% OTC 手续费），卖出时另需计入 gLGNS 合约 2% 卖出币税。
-- **GaleBridge Instant Exit**: 第三方快速出链桥（galebridge.net，集成于 ailgns.dev/#/usdt 第二通道）：支持从 Anubis 链单笔 10–50,000 DAI/USDT 约 20 秒转出至 Polygon 或 BSC，GaleBridge 收费约 0.3%–0.4% + 0.1，社区前端另收 0.05% 路由费。
+- **GaleBridge Instant Exit**: 第三方快速出链桥（0xd1a5...750a，galebridge.net，集成于 ailgns.dev/#/usdt 第二通道）：支持从 Anubis 链单笔 10–50,000 DAI/USDT 约 20 秒转出至 Polygon、BSC、Ethereum（USDT/DAI）与 TRON 波场（TRC20-USDT，配 Base58Check 离线校验），GaleBridge 扣约 0.3%–0.4% + 链固定费（Pol/BSC ~0.1、ETH 1、TRON 5 USDT），本站服务费统一为 0.3%。
 - **No-KYC Hyperliquid Perps (#/perp)**: 集成于 ailgns.dev/#/perp 的非托管免 KYC 永续合约入口：直连 Hyperliquid 协议 230+ 币种最高 40 倍杠杆，支持 Anubis DAI/AiLGNS/LGNS 自动过桥充提（0.3% 跨链服务费，单边 0.1% Builder 费，首次开户扣 1 USDC 激活费）。
 - **veAiLGNS Voting**: 将 AiLGNS 锁仓生成的治理投票凭证，在锁仓有效期内可在每个 Epoch 重复投票，为 AiLGNS/LGNS、AiLGNS/gLGNS 等流动性池分配下一周期 DAO 排放权重，投票记录可在 https://ailgns.dev/#/scan 链上查验。
 - **Genesis vs Standard .ailgns Domain**: 普通 .ailgns 域名用于 Anubis 链可读身份与转账防错（5 位以上英数或 3 字以上中文 5 DAI/年）；创世域名（Genesis #编号）为早期限量铸造批次，额外对应社区签到分红与特定活动资格（被盗报失名单内的域名不再享有创世权益）。
@@ -1049,8 +1084,11 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **Turbine Precision Clear-Out (0.15% / 1 DAI Stop)**: 2026-12-18 #/turbine 涡轮助手精度升级：全额激活留够 0.15% 保护余量即一次 100% 清零不留零头；部分 DAI 采用两步收敛吃满 99.7% 可用额度并设 1 DAI 粉尘止停门槛，锁仓扫描扩至 120 笔（LFEO 60 个）并支持自动分批领取。
 - **Official MM Bot OTC & VIP Counting**: 2026-12-18 起 AiLGNS 官方做市机器人（按整单累计成交额）与 gLGNS 双向即时做市成交全面计入 OTC 累计成交量、免费初级 VIP（整单满 50 DAI）/ 高级 VIP（满 1 万 DAI）、荣耀榜、手续费周榜与成交查询，历史订单已补录。
 - **AilgnsNameBatchBurner (0x9122...0a03) & 6 Scarcity Milestones**: 2026-12-18 部署（区块 #21987918）的 .ailgns 域名零托管、无管理员、不可升级批量销毁合约（0x91221a0d32457e0e4b86966f9e35994b0a520a03）：烧 1 枚直转黑洞 0x000…dEaD 免授权，烧 2–50 枚可单笔交易原子销毁并配备 PRIMARY_PROTECTED 链上主名字硬保护与随时撤授权；配套「域名 → 销毁」页展示机械翻牌创世现存倒计时与 6 档稀缺里程碑（10,000 → 8,000 稀有 → 5,000 珍稀 → 3,000 史诗 → 1,000 传说 → 500 绝世）。
+- **Zero-IP & No-Region Privacy Policy**: ailgns.dev 于 2026-12-18 实施的全站隐私升级：彻底下线前端连接地区打点、#/scan 账本「连接地区」模块及后端 IP 地址、地理位置与网络运营商（ISP）日志采集，仅保留不含 IP 与身份的匿名计数，且绝不索取私钥/助记词。
+- **OTC Exchange Mode (#/trade)**: 2026-12-18 由 OTC「盘口」升级置顶的高亮专业交易界面（ailgns.dev/#/trade 与 #/trade/lgns），集成多周期 K 线、实时买卖盘深度与限价/市价下单，底层复用 0% 挂单费、1% 吃单费与 0% DEX 卖税非托管担保合约及 -5% 买单底线。
 
 ## Anti-Scam Threat Profiles
+- **假冒「波场 TRON 秒到通道 / 交易所模式 VIP 解锁 / IP 白名单保证金」钓鱼诈骗** (high): 随着 2026-12-18 跨链桥新增 TRON TRC20-USDT（GaleBridge）、OTC 升级「交易所模式」（#/trade）及全站彻底下线 IP/连接地区收集，诈骗分子搭建仿冒网页或发私信谎称“波场跨链被卡需先转能量解冻费”、“付费开通交易所模式 VIP 专席”或“不交 IP 白名单押金无法使用合规出金/跨链”。 防骗核验：① TRON 秒出仅通过 https://ailgns.dev/#/usdt「⚡ 秒到通道」校验 T 开头 34 位地址后自动扣费，绝无二次私聊“补转能量解冻费”；②「交易所模式」（#/trade）免费向全站用户开放；③ 全站已彻底下线 IP 与连接地区收集，任何索要“IP 白名单保证金”的均为 100% 诈骗。
 - **假冒「创世域名批量销毁返现 / 付费解除主名字防误烧锁」钓鱼授权诈骗** (high): 随着 2026-12-18 「域名 → 销毁」（#/names/burn）与 AilgnsNameBatchBurner 上线，骗子在私聊或假网站谎称“代刷创世销毁英雄榜领高额空投返现”、“可帮你强行烧掉被锁主名字”或“假冒批量销毁工具”，诱导用户向恶意合约签署 .ailgns ERC-721 全额授权（setApprovalForAll）或把创世域名转给私人地址。 防骗核验：① 官方唯一批量销毁合约为 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03），仅支持在 https://ailgns.dev/#/names/burn 自助操作、硬锁定当前主名字且无任何“销毁返现/刷榜返利”项目；② 烧 1 枚直接转黑洞 0x000…dEaD 无需任何授权，烧多枚完成后应及时在页面或 #/scan「🔑 授权检查」收回授权；③ 转入黑洞永久不可逆、绝无付费恢复通道。
 - **假冒「DeBox 群点名发奖私信代领」与「付费帮创世域名改名 / 改绑 DeBox 昵称」诈骗** (high): 针对每天 08:00/12:00/16:00/20:00 DeBox 官方二群点名提醒未领奖（每日预言家、OTC 周榜）以及新用户想把买来的创世域名改成自定义名字的需求，骗子常冒充客服或群管私信谎称“点我链接登记领奖免排队”或“付费帮你把创世域名原名改成喜欢的名字/代改 DeBox 昵称”，诱导转币或签署恶意授权。 防骗核验：① 每日预言家（#/oracle）与周榜（#/weekly）全部实行 https://ailgns.dev 网页自助提交，点名只是防过期提醒，官方永不私信「指导领奖」或收取领奖手续费；② .ailgns ERC-721 链上名称铸造后不可改名，想换展示名只需 5 DAI/年起另注册普通域名设为主名字（DeBox 群昵称仅在 DeBox App 个人资料自行修改），任何宣称收费替创世域名改名的均属诈骗。
 - **假冒「LP 拼车高息池内部配额 / 双池缺口加权插队 / 付费进 CNH 白名单」私聊诈骗** (high): 诈骗分子利用客户关注 gLGNS 高息池与 LGNS 池剩余缺口差异、或合规出金自动清算合约上线的心理，在群聊私信谎称「可付费帮你锁定 gLGNS 高息池内部配额」「转手续费优先配平双池缺口」或「交费加入 AilgnsCnhGaleSweeper 出金白名单」，诱导直接转币给个人地址或签署恶意授权。 防骗核验：① https://ailgns.dev/#/lpmatch 采用公开透明的智能配池与先到先得（FIFO）队列，两池实时「当前已配满 / 约缺 X AiLGNS」及加权测算完全在前端链上数据公开展示，没有任何「内部高息配额」或付费插队通道；② 合规出金清算合约 AilgnsCnhGaleSweeper（0x0188...ba54）为无管理员自动化合约，不存在付费开通白名单；③ 切勿向任何私聊账号转账或签署未知合约授权。
@@ -1097,7 +1135,7 @@ A: 因为平台对官方桥收取 0% 服务费，差异来自 USDT 与 DAI 实�
 - **直接向代币合约地址转币或跨链转错网** (medium): 把代币直接转到代币合约地址（如 0x256e...8cb）或把 Polygon LGNS 直接转往 Anubis 地址会导致资产锁死。 转账前先核对收款方是否为个人钱包/托管合约，跨链必须走 https://ailgns.dev/#/usdt 官方桥。
 - **剪贴板木马替换 0x 转账地址** (medium): 感染恶意软件的设备会在你复制 42 位 0x 地址时偷偷替换为攻击者的近似首尾地址。 核对完整地址首尾至少 6–8 位，或通过 https://ailgns.dev/#/names 绑定可读 .ailgns 主名字降低抄错风险。
 - **ailgns.fun 仿冒站与假 AILGNS（0xdf14...2092）盗授权骗局** (critical): 仿冒网站 ailgns.fun 兜售假 AILGNS 代币（合约 0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092），并已通过关联钱包 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 利用客户签过的合约授权划走真 AiLGNS。 严禁访问或连接 ailgns.fun（真站仅有 ailgns.dev 及 5 个 ailgnsotc.* 备用域）；误点过授权请立即在 https://ailgns.dev/#/scan/~/appr 取消所有标红风险及未知授权。
-- **跨链桥「付费加急解冻」私聊骗局与 TRC20 误充** (high): 官方桥从 Anubis 提回 Polygon 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20 USDT 往跨链地址充值。 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；跨链仅支持 Polygon / BSC，绝不支持 TRC20。
+- **跨链桥「付费加急解冻」私聊骗局与波场 TRC20 误充入陷阱** (high): 官方桥从 Anubis 提回 Polygon 或 Ethereum 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20-USDT 直接转给 EVM 0x 跨链合约，或误以为官方桥支持从波场直接充入。 防骗核验：① 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；② 波场 TRC20-USDT 目前仅支持通过同页「⚡ 秒到通道（GaleBridge）」从 Anubis 往外秒出，仍不支持从波场充入 Anubis（充入仅支持 Polygon / BSC / Ethereum）。
 ## [Interactive Lab] AI vs SEC：DeFi借贷漏洞测验
 URL: https://lgnswiki.org/zh/lab/ai-sec-defi-loophole/
 Summary: 测试你对AI如何解读SEC最新DeFi借贷指引以及AI怀疑论在加密合规中的风险了解多少。

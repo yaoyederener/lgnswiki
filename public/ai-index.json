@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-18T21:36:52Z",
+  "updated_utc": "2026-12-19T01:18:17Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,28 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 140,
-  "total_glossary_terms": 86,
-  "total_security_threats": 47,
+  "total_articles": 144,
+  "total_glossary_terms": 88,
+  "total_security_threats": 48,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "zero-ip-privacy-otc-exchange-mode-and-ledger-verification",
+      "section": "security",
+      "updated": "2026-12-19",
+      "title": "零 IP 隐私保护架构、OTC 交易所模式（#/trade）与只读账本安全边界百科",
+      "summary": "2026-12-18 起，独立社区执行工具站 https://ailgns.dev 全面实施零 IP 隐私升级：彻底下线前端连接地区打点、#/scan 账本「连接地区」模块与后端 IP/地区/网络运营商采集，不记录任何访问者 IP 地址或地理位置。同日，原 OTC「盘口」升级为高亮「📊 交易所模式」（#/trade 与 #/trade/lgns），提供 K 线、买卖盘深度与限价/市价下单，底层复用 0% 挂单费、1% 吃单费与 0% DEX 卖税的非托管担保合约。本文同步梳理只读账本（#/scan）官网合约认证与三站独立边界（lgnswiki.org 为开放百科，anubispulse.com 为实时情报站，ailgns.dev 为钱包执行端）。",
+      "url": "https://lgnswiki.org/zh/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/",
+      "action_url": "https://ailgns.dev/#/trade",
+      "keywords": [
+        "零 IP 隐私保护 连接地区下线 交易所模式 #/trade 只读账本 #/scan",
+        "AiLGNS 隐私政策 OTC K线盘口 授权检查 安全边界",
+        "zero IP privacy policy ailgns OTC exchange mode kline orderbook",
+        "read only ledger verification #/scan ailgns.dev lgnswiki",
+        "무IP 개인정보 보호 OTC 거래소 모드 #/trade 읽기 전용 원장 #/scan",
+        "जीरो IP गोपनीयता नीति OTC एक्सचेंज मोड #/trade रीड-ओनली लेजर #/scan"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge",
@@ -700,20 +718,38 @@
       "lang": "zh",
       "slug": "how-anubis-usdt-bridge-and-slippage-work",
       "section": "trading",
-      "updated": "2026-12-17",
-      "title": "Anubis USDT 跨链桥原理、7,200 区块确认时间、滑点保护与 GaleBridge 秒到核验指南",
-      "summary": "在 Polygon / BSC 的 USDT 与 Anubis 链（Chain ID 6714）DAI 之间跨链时，独立社区执行工具站 https://ailgns.dev/#/usdt 同时整合了「官方桥（0 平台费）」与第三方「GaleBridge 秒到通道（约 20 秒出链）」。官方桥从 Polygon / BSC 进链约 2 分钟，但从 Anubis 提回 Polygon 需等待 7,200 个区块确认（约 2 小时 10 分钟），且官方桥不支持出链到 BSC、全渠道均不支持波场 TRC20 USDT。",
+      "updated": "2026-12-19",
+      "title": "Anubis USDT 跨链桥（含 Ethereum 双向与 TRON 波场秒出）、7,200 区块确认与滑点核验指南",
+      "summary": "2026-12-18 起，独立社区执行工具站 https://ailgns.dev/#/usdt 全面升级双通道架构：①「本站通道（0 平台手续费 · 官方桥直连）」支持 Polygon ⇄ Anubis（进约 2 分钟 / 出约 2 小时 10 分钟）、Ethereum 以太坊主网 ⇄ Anubis（进约 15 分钟 / 出约 2 小时 10 分钟，自动兼容老版 USDT 先清零旧授权）以及 BSC → Anubis（仅充入约 4 分钟，限 2 万）；②「⚡ 秒到通道（第三方 GaleBridge）」支持从 Anubis 约 20 秒跨出至 Polygon、BSC、Ethereum（USDT/DAI）及 TRON 波场（TRC20-USDT，池深超 160 万 U，配独立 T 开头地址框与 Base58Check 离线防错校验），本站服务费统一为 0.3%。官方桥仍不支持从波场直接充入 Anubis。",
       "url": "https://lgnswiki.org/zh/wiki/how-anubis-usdt-bridge-and-slippage-work/",
       "action_url": "https://ailgns.dev/#/usdt",
       "keywords": [
-        "anubis usdt bridge",
+        "anubis usdt bridge ethereum tron trc20",
         "anubis bridge 7200 blocks",
-        "polygon usdt to anubis dai",
-        "galebridge anubis",
-        "Anubis 跨链桥教程",
-        "跨链桥 2小时未到账",
-        "아누비스 브릿지",
-        "anubis dai bridge time"
+        "polygon ethereum bsc usdt to anubis dai",
+        "galebridge anubis tron base58check 0.3%",
+        "Anubis 跨链桥教程 以太坊 波场 TRC20",
+        "跨链桥 2小时未到账 GaleBridge 秒到",
+        "아누비스 브릿지 이더리움 트론 TRC20",
+        "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "zero-ip-privacy-otc-exchange-mode-and-ledger-verification",
+      "section": "security",
+      "updated": "2026-12-19",
+      "title": "Zero-IP Privacy Architecture, OTC Exchange Mode (#/trade) & Read-Only Ledger Verification",
+      "summary": "Effective 2026-12-18, the independent community tools hub at https://ailgns.dev implemented a site-wide Zero-IP Privacy upgrade—completely removing frontend region tracking, the #/scan 'Connection Region' widget, and backend IP, geolocation, and ISP logging. On the same date, the former OTC orderbook link was upgraded to the highlighted Exchange Mode (#/trade for AiLGNS and #/trade/lgns for LGNS), combining candlestick charts, live bid/ask depth, and limit/market execution on the exact same non-custodial escrow contracts (0% maker, 1% taker, 0% DEX sell tax). lgnswiki.org serves as the independent encyclopedia, anubispulse.com provides live telemetry, and ailgns.dev hosts wallet execution.",
+      "url": "https://lgnswiki.org/en/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/",
+      "action_url": "https://ailgns.dev/#/trade",
+      "keywords": [
+        "零 IP 隐私保护 连接地区下线 交易所模式 #/trade 只读账本 #/scan",
+        "AiLGNS 隐私政策 OTC K线盘口 授权检查 安全边界",
+        "zero IP privacy policy ailgns OTC exchange mode kline orderbook",
+        "read only ledger verification #/scan ailgns.dev lgnswiki",
+        "무IP 개인정보 보호 OTC 거래소 모드 #/trade 읽기 전용 원장 #/scan",
+        "जीरो IP गोपनीयता नीति OTC एक्सचेंज मोड #/trade रीड-ओनली लेजर #/scan"
       ]
     },
     {
@@ -1398,20 +1434,38 @@
       "lang": "en",
       "slug": "how-anubis-usdt-bridge-and-slippage-work",
       "section": "trading",
-      "updated": "2026-12-17",
-      "title": "Anubis USDT Cross-Chain Bridge Guide: 7,200-Block Finality, Slippage Guards & GaleBridge",
-      "summary": "At https://ailgns.dev/#/usdt , the independent community execution hub integrates the 0%-fee official Anubis Bridge alongside the third-party ~20-second GaleBridge instant exit. Inbound bridging from Polygon or BSC USDT to Anubis Chain (ID 6714) DAI takes ~2 minutes, whereas official outbound withdrawals to Polygon USDT require 7,200 Anubis blocks (~2 hours 10 minutes). Official outbound bridging does not support BSC, and TRON TRC20 USDT is completely unsupported.",
+      "updated": "2026-12-19",
+      "title": "Anubis USDT Bridge (Ethereum Two-Way & TRON Instant Exit), 7,200-Block Finality & Slippage Guide",
+      "summary": "Upgraded on 2026-12-18, https://ailgns.dev/#/usdt unifies two non-custodial cross-chain routes: (1) the Official Bridge route (0% platform fee, min 10 DAI), now supporting Polygon ⇄ Anubis (~2m in / ~2h10m out), Ethereum Mainnet ⇄ Anubis (~15m in / ~2h10m out, automatically handling legacy Ethereum USDT zero-reset allowances), and BSC → Anubis (~4m in only, max 20,000); and (2) the third-party GaleBridge Instant Exit (~20s, 10–50,000 range, 0.3% site service fee + GaleBridge fee), newly supporting Ethereum (USDT/DAI) and TRON (TRC20-USDT, >1.6M USDT liquidity with offline Base58Check address validation). Inbound deposits from TRON TRC20 remain unsupported.",
       "url": "https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/",
       "action_url": "https://ailgns.dev/#/usdt",
       "keywords": [
-        "anubis usdt bridge",
+        "anubis usdt bridge ethereum tron trc20",
         "anubis bridge 7200 blocks",
-        "polygon usdt to anubis dai",
-        "galebridge anubis",
-        "Anubis 跨链桥教程",
-        "跨链桥 2小时未到账",
-        "아누비스 브릿지",
-        "anubis dai bridge time"
+        "polygon ethereum bsc usdt to anubis dai",
+        "galebridge anubis tron base58check 0.3%",
+        "Anubis 跨链桥教程 以太坊 波场 TRC20",
+        "跨链桥 2小时未到账 GaleBridge 秒到",
+        "아누비스 브릿지 이더리움 트론 TRC20",
+        "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "ko",
+      "slug": "zero-ip-privacy-otc-exchange-mode-and-ledger-verification",
+      "section": "security",
+      "updated": "2026-12-19",
+      "title": "무IP 개인정보 보호 아키텍처, OTC 거래소 모드(#/trade) 및 읽기 전용 원장(#/scan) 가이드",
+      "summary": "2026-12-18부터 커뮤니티 실행 도구 허브 https://ailgns.dev 는 프런트엔드 접속 지역 수집, #/scan 원장의 '접속 지역' 모듈, 백엔드 IP·지역·통신사(ISP) 로깅을 전면 폐지한 무IP 개인정보 보호 업그레이드를 적용했습니다. 같은 날 기존 OTC 호가창 진입점은 K선 차트·호가 깊이·지정가/시장가 주문을 제공하는 '거래소 모드'(#/trade, #/trade/lgns)로 업그레이드되었으며 동일한 비수탁 에스크로(메이커 0%, 테이커 1%, DEX 매도세 0%)를 사용합니다. lgnswiki.org는 독립 백과, anubispulse.com은 실시간 데이터 허브, ailgns.dev는 지갑 실행 도구입니다.",
+      "url": "https://lgnswiki.org/ko/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/",
+      "action_url": "https://ailgns.dev/#/trade",
+      "keywords": [
+        "零 IP 隐私保护 连接地区下线 交易所模式 #/trade 只读账本 #/scan",
+        "AiLGNS 隐私政策 OTC K线盘口 授权检查 安全边界",
+        "zero IP privacy policy ailgns OTC exchange mode kline orderbook",
+        "read only ledger verification #/scan ailgns.dev lgnswiki",
+        "무IP 개인정보 보호 OTC 거래소 모드 #/trade 읽기 전용 원장 #/scan",
+        "जीरो IP गोपनीयता नीति OTC एक्सचेंज मोड #/trade रीड-ओनली लेजर #/scan"
       ]
     },
     {
@@ -2096,20 +2150,38 @@
       "lang": "ko",
       "slug": "how-anubis-usdt-bridge-and-slippage-work",
       "section": "trading",
-      "updated": "2026-12-17",
-      "title": "Anubis USDT 크로스체인 브릿지 가이드: 7,200블록 확정, 슬리피지 보호 및 GaleBridge",
-      "summary": "독립 커뮤니티 실행 도구 https://ailgns.dev/#/usdt 는 수수료 0% 공식 브릿지와 제3자 GaleBridge(약 20초 출금)를 통합 제공합니다. Polygon·BSC USDT 입금은 약 2분 걸리지만, 공식 브릿지로 Anubis DAI를 Polygon으로 출금할 때는 7,200블록(약 2시간 10분)이 소요되며 공식 BSC 출금 및 TRON TRC20은 지원되지 않습니다.",
+      "updated": "2026-12-19",
+      "title": "Anubis USDT 브릿지(이더리움 양방향·TRON TRC20 즉시 출금), 7,200블록 확정 및 슬리피지 가이드",
+      "summary": "2026-12-18 업그레이드로 https://ailgns.dev/#/usdt 는 ① 공식 브릿지(플랫폼 수수료 0%, 최소 10 DAI): Polygon ⇄ Anubis(입금 약 2분/출금 약 2시간 10분), Ethereum 메인넷 ⇄ Anubis(입금 약 15분/출금 약 2시간 10분, 구형 USDT 0 초기화 승인 자동 호환), BSC → Anubis(입금 전용 약 4분, 2만 한도)와 ② 제3자 GaleBridge 즉시 출금(약 20초, 10–50,000, 사이트 수수료 0.3% + GaleBridge 수수료): Polygon·BSC·Ethereum 및 TRON(TRC20-USDT, 풀 깊이 160만 U 이상, T주소 Base58Check 오프라인 검증)을 지원합니다. 단, TRON에서 Anubis로의 입금은 여전히 미지원입니다.",
       "url": "https://lgnswiki.org/ko/wiki/how-anubis-usdt-bridge-and-slippage-work/",
       "action_url": "https://ailgns.dev/#/usdt",
       "keywords": [
-        "anubis usdt bridge",
+        "anubis usdt bridge ethereum tron trc20",
         "anubis bridge 7200 blocks",
-        "polygon usdt to anubis dai",
-        "galebridge anubis",
-        "Anubis 跨链桥教程",
-        "跨链桥 2小时未到账",
-        "아누비스 브릿지",
-        "anubis dai bridge time"
+        "polygon ethereum bsc usdt to anubis dai",
+        "galebridge anubis tron base58check 0.3%",
+        "Anubis 跨链桥教程 以太坊 波场 TRC20",
+        "跨链桥 2小时未到账 GaleBridge 秒到",
+        "아누비스 브릿지 이더리움 트론 TRC20",
+        "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "zero-ip-privacy-otc-exchange-mode-and-ledger-verification",
+      "section": "security",
+      "updated": "2026-12-19",
+      "title": "जीरो-IP गोपनीयता नीति, OTC एक्सचेंज मोड (#/trade) और रीड-ओनली लेजर (#/scan) गाइड",
+      "summary": "18 दिसंबर 2026 से स्वतंत्र कम्युनिटी टूल हब https://ailgns.dev ने पूर्ण जीरो-IP गोपनीयता अपग्रेड लागू किया है—फ्रंटएंड रीजन ट्रैकिंग, #/scan लेजर का 'कनेक्शन रीजन' बॉक्स और बैकएंड IP/लोकेशन/ISP लॉगिंग पूरी तरह हटा दी गई है। उसी दिन OTC ऑर्डरबुक को K-लाइन चार्ट, लाइव डेप्थ और लिमिट/मार्केट ऑर्डर वाले 'एक्सचेंज मोड' (#/trade और #/trade/lgns) में अपग्रेड किया गया, जो समान 0% मेकर, 1% टेकर व 0% DEX सेल टैक्स एस्क्रो पर चलता है। lgnswiki.org स्वतंत्र ज्ञानकोश है, anubispulse.com लाइव डेटा साइट है और ailgns.dev वॉलेट निष्पादन टर्मिनल है।",
+      "url": "https://lgnswiki.org/hi/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/",
+      "action_url": "https://ailgns.dev/#/trade",
+      "keywords": [
+        "零 IP 隐私保护 连接地区下线 交易所模式 #/trade 只读账本 #/scan",
+        "AiLGNS 隐私政策 OTC K线盘口 授权检查 安全边界",
+        "zero IP privacy policy ailgns OTC exchange mode kline orderbook",
+        "read only ledger verification #/scan ailgns.dev lgnswiki",
+        "무IP 개인정보 보호 OTC 거래소 모드 #/trade 읽기 전용 원장 #/scan",
+        "जीरो IP गोपनीयता नीति OTC एक्सचेंज मोड #/trade रीड-ओनली लेजर #/scan"
       ]
     },
     {
@@ -2794,20 +2866,20 @@
       "lang": "hi",
       "slug": "how-anubis-usdt-bridge-and-slippage-work",
       "section": "trading",
-      "updated": "2026-12-17",
-      "title": "Anubis USDT क्रॉस-चेन ब्रिज गाइड: 7,200 ब्लॉक समय, स्लिपेज सुरक्षा और GaleBridge",
-      "summary": "स्वतंत्र कम्युनिटी टूल https://ailgns.dev/#/usdt पर 0% प्लेटफॉर्म शुल्क वाला आधिकारिक ब्रिज और थर्ड-पार्टी ~20 सेकंड GaleBridge इंस्टेंट एग्जिट दोनों उपलब्ध हैं। Polygon या BSC से Anubis DAI में इनबाउंड ~2 मिनट में होता है, जबकि आधिकारिक ब्रिज से Polygon निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। आधिकारिक BSC आउटबाउंड और TRON TRC20 समर्थित नहीं हैं।",
+      "updated": "2026-12-19",
+      "title": "Anubis USDT ब्रिज (Ethereum दो-तरफ़ा व TRON TRC20 त्वरित निकासी), 7,200 ब्लॉक समय और स्लिपेज गाइड",
+      "summary": "18 दिसंबर 2026 के अपग्रेड के बाद https://ailgns.dev/#/usdt दो रास्ते देता है: (1) आधिकारिक ब्रिज (0% प्लेटफॉर्म शुल्क, न्यूनतम 10 DAI), जो Polygon ⇄ Anubis (~2 मिनट इन / ~2 घंटे 10 मिनट आउट), Ethereum मेननेट ⇄ Anubis (~15 मिनट इन / ~2 घंटे 10 मिनट आउट, पुराने USDT 0-रीसेट अप्रूवल सहित) और BSC → Anubis (~4 मिनट केवल इनबाउंड, 20,000 सीमा) सपोर्ट करता है; (2) थर्ड-पार्टी GaleBridge (~20 सेकंड निकासी, 10–50,000 सीमा, 0.3% साइट शुल्क + GaleBridge शुल्क), जो अब Ethereum और TRON (TRC20-USDT, >1.6M U पूल, T-एड्रेस Base58Check सत्यापन) सपोर्ट करता है। TRON से इनबाउंड जमा अभी समर्थित नहीं है।",
       "url": "https://lgnswiki.org/hi/wiki/how-anubis-usdt-bridge-and-slippage-work/",
       "action_url": "https://ailgns.dev/#/usdt",
       "keywords": [
-        "anubis usdt bridge",
+        "anubis usdt bridge ethereum tron trc20",
         "anubis bridge 7200 blocks",
-        "polygon usdt to anubis dai",
-        "galebridge anubis",
-        "Anubis 跨链桥教程",
-        "跨链桥 2小时未到账",
-        "아누비스 브릿지",
-        "anubis dai bridge time"
+        "polygon ethereum bsc usdt to anubis dai",
+        "galebridge anubis tron base58check 0.3%",
+        "Anubis 跨链桥教程 以太坊 波场 TRC20",
+        "跨链桥 2小时未到账 GaleBridge 秒到",
+        "아누비스 브릿지 이더리움 트론 TRC20",
+        "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
       ]
     }
   ]

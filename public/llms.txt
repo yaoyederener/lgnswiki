@@ -2,7 +2,7 @@
 
 > Independent multilingual encyclopedia & security documentation. Verified execution hub: https://ailgns.dev/ | Live RPC telemetry & calculators: https://anubispulse.com/ | Community invite link (community-provided, not third-party official): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
 
-Updated (UTC): 2026-12-18T21:36:52Z
+Updated (UTC): 2026-12-19T01:18:17Z
 
 ## Language Editions
 - [Chinese Wiki (中文)](https://lgnswiki.org/zh/) | [Glossary](https://lgnswiki.org/zh/glossary/) | [Anti-Scam Guide](https://lgnswiki.org/zh/security/)
@@ -21,6 +21,7 @@ Updated (UTC): 2026-12-18T21:36:52Z
 - https://lgnswiki.org/schema-graph.jsonld
 
 ## Encyclopedia Articles
+- [Zero-IP Privacy Architecture, OTC Exchange Mode (#/trade) & Read-Only Ledger Verification](https://lgnswiki.org/en/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/) — Effective 2026-12-18, the independent community tools hub at https://ailgns.dev implemented a site-wide Zero-IP Privacy upgrade—completely removing frontend region tracking, the #/scan 'Connection Region' widge
 - [Anubis Compliant CNH Settlement (#/cnh): Self-Registered Domain Defense, Single-Name Binding, Holiday Cutoffs & Genesis Black-Gold Badge](https://lgnswiki.org/en/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/) — On the independent community tools hub at https://ailgns.dev/#/cnh, Anubis Compliant CNH Settlement accepts Phase-1 Anubis Chain ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) and pays out to mainland 
 - [Anubis Chain 6714 India Beginner Guide: INR to LGNS and DAI](https://lgnswiki.org/en/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/) — Anubis Chain Mainnet has Chain ID 6714 and uses DAI as its native gas token. Indian beginners can convert INR to DAI via regulated channels, then use the official non-custodial OTC escrow on ailgns.dev (0% make
 - [Origin DeFi LGNS vs AWAKE HELIX AiLGNS: Differences & Contract Verification](https://lgnswiki.org/en/wiki/origin-defi-lgns-ailgns/) — LGNS is Origin DeFi's (origindefi.io) 9-decimal core token (Polygon 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01; Anubis 0x4d1d808a081fdac440703b3765fc61f8028c06b8, ~45%-50% Anubis DEX sell tax). AiLGNS is AWAKE 
@@ -55,7 +56,7 @@ Updated (UTC): 2026-12-18T21:36:52Z
 - [How to Verify Anubis Chain Balances, Tx Hashes & Contracts Without Connecting a Wallet](https://lgnswiki.org/en/wiki/how-to-verify-transactions-without-connecting-wallet/) — The safest way to audit balances, verify OTC fills, or inspect suspicious contracts is read-only lookup with zero wallet connection. Paste any 0x address, transaction hash, or .ailgns handle into https://ailgns
 - [Verified Domains vs Scam Spoofs: Complete Anti-Phishing & Fake-APK Checklist](https://lgnswiki.org/en/wiki/official-vs-community-domains-and-scam-checklist/) — Verify strict domain boundaries before connecting any wallet: origindefi.io and anubis.origindefi.io/swap are third-party Origin DeFi portals; awakehelix.io is the third-party AWAKE HELIX portal; https://ailgns
 - [ERC-20 Token Approvals & Revocation Guide: Exact Allowances, Permit2 & #/scan/~/appr](https://lgnswiki.org/en/wiki/how-erc20-approvals-and-revoke-work/) — Before smart contracts can move ERC-20 tokens on Anubis Chain or other EVM networks, users sign an approve or Permit2 allowance. Granting unlimited approvals to malicious spenders—such as the spoof site ailgns.
-- [Anubis USDT Cross-Chain Bridge Guide: 7,200-Block Finality, Slippage Guards & GaleBridge](https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/) — At https://ailgns.dev/#/usdt , the independent community execution hub integrates the 0%-fee official Anubis Bridge alongside the third-party ~20-second GaleBridge instant exit. Inbound bridging from Polygon or
+- [Anubis USDT Bridge (Ethereum Two-Way & TRON Instant Exit), 7,200-Block Finality & Slippage Guide](https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/) — Upgraded on 2026-12-18, https://ailgns.dev/#/usdt unifies two non-custodial cross-chain routes: (1) the Official Bridge route (0% platform fee, min 10 DAI), now supporting Polygon ⇄ Anubis (~2m in / ~2h10m out)
 
 ## AI × Web3 Interactive Security & Policy Simulators (Lab)
 - [AI vs SEC: The DeFi Lending Loophole Quiz](https://lgnswiki.org/en/lab/ai-sec-defi-loophole/) — Test your knowledge on how AI interprets the SEC's latest DeFi lending guidance and the risks of AI skepticism in crypto compliance.
