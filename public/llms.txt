@@ -2,7 +2,7 @@
 
 > Independent multilingual encyclopedia & security documentation. Verified execution hub: https://ailgns.dev/ | Live RPC telemetry & calculators: https://anubispulse.com/ | Community invite link (community-provided, not third-party official): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
 
-Updated (UTC): 2026-12-19T03:02:32Z
+Updated (UTC): 2026-12-19T07:17:56Z
 
 ## Language Editions
 - [Chinese Wiki (中文)](https://lgnswiki.org/zh/) | [Glossary](https://lgnswiki.org/zh/glossary/) | [Anti-Scam Guide](https://lgnswiki.org/zh/security/)
@@ -21,6 +21,7 @@ Updated (UTC): 2026-12-19T03:02:32Z
 - https://lgnswiki.org/schema-graph.jsonld
 
 ## Encyclopedia Articles
+- [LP Carpool AiLGNS Thanks Board (#/lpmatch), BigInt Wei Auditing & 541 Matching Guide](https://lgnswiki.org/en/wiki/lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit/) — Launched on 2026-12-19 at https://ailgns.dev/#/lpmatch, the AiLGNS Thanks Board upgrades LP Carpool into a three-tab workspace (Join Carpool | My Shares | Thanks Board). The leaderboard aggregates verified sing
 - [Zero-IP Privacy Architecture, OTC Exchange Mode (#/trade) & Read-Only Ledger Verification](https://lgnswiki.org/en/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/) — Effective 2026-12-18, the independent community tools hub at https://ailgns.dev implemented a site-wide Zero-IP Privacy upgrade—completely removing frontend region tracking, the #/scan 'Connection Region' widge
 - [Anubis Compliant CNH Settlement (#/cnh): Self-Registered Domain Defense, Single-Name Binding, Holiday Cutoffs & Genesis Black-Gold Badge](https://lgnswiki.org/en/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/) — On the independent community tools hub at https://ailgns.dev/#/cnh, Anubis Compliant CNH Settlement accepts Phase-1 Anubis Chain ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) and pays out to mainland 
 - [Anubis Chain 6714 India Beginner Guide: INR to LGNS and DAI](https://lgnswiki.org/en/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/) — Anubis Chain Mainnet has Chain ID 6714 and uses DAI as its native gas token. Indian beginners can convert INR to DAI via regulated channels, then use the official non-custodial OTC escrow on ailgns.dev (0% make

@@ -2,6 +2,216 @@
   "version": 1,
   "entries": [
     {
+      "slug": "lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit",
+      "section": "trading",
+      "updated": "2026-12-19",
+      "infobox": [
+        [
+          "Launch Date",
+          "2026-12-19 (LP Carpool Three-Tab Upgrade)"
+        ],
+        [
+          "Route & Tab",
+          "https://ailgns.dev/#/lpmatch -> Thanks Board"
+        ],
+        [
+          "Eligible Statuses",
+          "active · exit_requested · exited · queued"
+        ],
+        [
+          "Excluded Records",
+          "Refunded · Cancelled · DisputeHold · Duplicate Rollovers"
+        ],
+        [
+          "Accounting Precision",
+          "18-Decimal BigInt Wei Sum · depositTx Deduplication"
+        ],
+        [
+          "541 AiLGNS Share",
+          "50% Net Yield · 0% Platform Cut (vs 40% Counterpart · 10% Platform)"
+        ],
+        [
+          "Official Deposit EOA",
+          "0x5b4946b040d1cc4730a54949c51bbdb622258389"
+        ],
+        [
+          "Epoch 12 Snapshot",
+          "2026-12-19 04:30 UTC · Block #22027853 · AiLGNS $927.42"
+        ]
+      ],
+      "keywords": [
+        "LP 拼车 AiLGNS 感谢排行榜 感谢榜 #/lpmatch 541 分账 0 平台抽成",
+        "BigInt 精确累计 depositTx 防重 创世域名黑金标识 只读账本 #/scan",
+        "LP Carpool AiLGNS Thanks Board 541 split 0% platform cut BigInt",
+        "ailgns.dev lpmatch contributor leaderboard lgnswiki anubispulse",
+        "LP 카풀 AiLGNS 감사 랭킹 #/lpmatch 541 배분 수수료 0% BigInt 정산",
+        "LP कारपूल AiLGNS थैंक्स लीडरबोर्ड #/lpmatch 541 स्प्लिट 0% प्लेटफॉर्म शुल्क"
+      ],
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "locales": {
+        "zh": {
+          "title": "LP 拼车「AiLGNS 感谢排行榜」（#/lpmatch）、BigInt 链上有效份额核验与 541 跨池配对机制百科",
+          "summary": "2026-12-19 起，独立社区工具站 https://ailgns.dev/#/lpmatch 正式上线「🏆 AiLGNS 感谢排行榜」，并将顶部升级为「🤝 我要拼车 ｜ 📋 我的份额 ｜ 🏆 感谢榜」三栏切换。该榜单按纯 BigInt 精确累计链上核验通过的有效 AiLGNS 单币贡献总量（自动剔除退款、撤销及争议冻结记录，并按 depositTx 哈希去重防重复计入顺延拆单），实时展示全站累计贡献、当前在池量、前三名领奖台、Top 20 清单及已连钱包的本人专属排名；同时重申 AiLGNS 单币在 541 分账下独享 50% 净收益（0 平台抽成）。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
+          "sections": [
+            [
+              "一、为什么推出「AiLGNS 感谢排行榜」及单币 AiLGNS 的配对枢纽作用",
+              "在 Anubis 公链（Chain ID 6714）AWAKE HELIX 流动性体系中，无论是 AiLGNS/LGNS（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2）还是 AiLGNS/gLGNS（0xbfaae809c1803ec4ae73a506309b3036c48d65a8）池，都需要等值的 AiLGNS 作为核心配对资产才能零滑点合成 LP 上池。许多持有大量 LGNS 或 gLGNS 的社区成员如果自行在 AMM 池卖出一半换取 AiLGNS，往往会遭遇较高冲击成本或卖出税；而由单币 AiLGNS 贡献者直接投入 LP 拼车专户（官方主域名「官方撮合地址.ailgns」，唯一 EOA 地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），即可帮助对手方零滑点成团上池。自 2026-12-11 升级 541 分账后，扣默认 3.5% 涡轮成本的净收益按 AiLGNS 端 50%（0 平台抽成）· 对手单币端 40% · 平台 10% 分配，2026-12-19 上线的「🏆 感谢榜」进一步将这种链上正外部性公开致谢并可追溯。"
+            ],
+            [
+              "二、BigInt wei 级精确统计口径、状态过滤与 depositTx 防重逻辑",
+              "为确保榜单数据客观准确、杜绝刷单注水，「AiLGNS 感谢排行榜」在服务端统计引擎中执行四重严格过滤与计算：① 币种与状态白名单：仅统计 side 为 AiLGNS 且状态属于 active（在池生息）、exit_requested（已申请撤出待结算）、exited（已期满退出）或 queued（已入账排队待配对）的份额；② 退款与争议剔除：凡在退款防重账本中已有记录的发车前退单、已撤销订单或处于 disputeHold 争议冻结状态的记录一律自动剔除；③ 18 位精度 BigInt 累加：直接对每条有效记录的 amtWei 执行原生整数累加（避免浮点数精度漂移），并区分累计贡献总量（totalAil）与当前仍在池/排队量（activeAil）；④ depositTx 哈希去重：按每笔链上入金交易哈希 depositTx 去重统计有效贡献笔数，同一笔转入因跨池拆分或未配满顺延产生的子记录不会虚增贡献笔数。"
+            ],
+            [
+              "三、界面展示规范、创世黑金身份与只读账本（#/scan）逐笔核验",
+              "在 https://ailgns.dev/#/lpmatch 中，「我要拼车」首屏底部同步新增 Top 3 致谢预览卡，点击即可切至完整的「🏆 感谢榜」视图：顶部呈现全站累计贡献 AiLGNS、当前在池/拼车量与累计致谢人数三大指标，并配备「💎 我也要出 AiLGNS」一键切回单币投入通道；下方依次展示金/银/铜前三名领奖台与 Top 20 贡献清单（若已连接钱包本身有贡献记录，顶部会高亮显示「💚 感谢你的贡献！当前排名 #X」专属卡片）。排名同额时依次按当前在池量、有效笔数与首次参与时间排序。榜单优先解析钱包的 .ailgns 主域名（未销毁创世域名同步呈现黑金黑卡与 #创世编号），未设主域名则展示脱敏短地址；点击任意上榜地址均可直接跳转至只读中文账本 https://ailgns.dev/#/scan 核对原始链上转入记录。"
+            ],
+            [
+              "四、2026-12-19 Epoch 12 池深基准与防骗边界（零“付费刷榜/私聊返利”）",
+              "参照独立链上情报站 https://anubispulse.com/zh/ 于 2026-12-19 04:30 UTC（Epoch 12，区块 #22,027,853）采集的 Anubis 链真实快照：AiLGNS 市价 $927.42（AiLGNS/DAI 主池 TVL 约 $8,070.39 万）；LGNS 报价 $0.103784（LGNS 池 TVL 约 $7,411.66 万，Gauge 毛年化 51.3%，541 下对手端 40% 估算净年化约 39.6%）；gLGNS 报价 $85,214.66（gLGNS 池 TVL 约 $690.15 万，Gauge 毛年化 226.9%，541 下对手端 40% 估算净年化约 175.2%）；同期 OTC 累计成交 9,306 笔、省费超 186.46 万 DAI。安全提示：「🏆 感谢榜」纯属链上有效拼车贡献的公开致谢与透明展示，没有任何“付费代刷感谢榜”、“上榜额外私下返现”或“必须转入第三方中转钱包才计入榜单”的机制；所有拼车转入仅认页面核验通过后的唯一 EOA 专户 0x5b4946b040d1cc4730a54949c51bbdb622258389，分红与退款仅由零托管合约 AilgnsBatchTransferV2（0x5de6907df4af1e21fbae8b0031139c73c77227c1）直发。"
+            ]
+          ],
+          "faq": [
+            [
+              "我在「LP 拼车」提交过 AiLGNS 但发车前申请了退回，还会出现在感谢排行榜上吗？",
+              "不会。感谢榜服务端在统计时会自动剔除所有发车前退款（包括退款防重账本内记录）、撤销订单以及争议冻结记录，仅统计真实有效上池或排队中的 AiLGNS 份额。"
+            ],
+            [
+              "我的 AiLGNS 跨两个池子拆分或顺延过，会不会被重复计算贡献量？",
+              "不会重复计算笔数或虚增金额。引擎按 18 位精度 BigInt 累加每条有效份额的真实 amtWei，并使用 depositTx 链上交易哈希集合去重统计贡献笔数。"
+            ],
+            [
+              "登上「AiLGNS 感谢排行榜」有什么额外隐藏手续费或特殊返佣吗？",
+              "没有额外费用也没有私下返佣。单币 AiLGNS 参与 LP 拼车在 541 分账下统一享有 50% 净收益（0 平台抽成），感谢榜仅作为公开致谢与数据透明榜单，不收取上榜费。"
+            ],
+            [
+              "如何在不连接钱包的情况下核验感谢排行榜上的贡献记录？",
+              "在感谢榜页面点击任意上榜主域名或脱敏地址，即可跳转至完全只读的 https://ailgns.dev/#/scan 中文账本查看其向官方唯一专户 0x5b4946b040d1cc4730a54949c51bbdb622258389 转入的原始交易哈希与区块时间。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "LP Carpool AiLGNS Thanks Board (#/lpmatch), BigInt Wei Auditing & 541 Matching Guide",
+          "summary": "Launched on 2026-12-19 at https://ailgns.dev/#/lpmatch, the AiLGNS Thanks Board upgrades LP Carpool into a three-tab workspace (Join Carpool | My Shares | Thanks Board). The leaderboard aggregates verified single-sided AiLGNS contributions in native 18-decimal BigInt wei—automatically excluding refunded, cancelled, and dispute-held entries while deduplicating depositTx hashes so split or rolled-over batches are never double-counted. It displays cumulative AiLGNS supplied, live active/queued AiLGNS, a Top 3 podium, Top 20 contributors, and a personalized rank card while reinforcing that AiLGNS deposits receive 50% net yield (0% platform cut) under the 541 split. lgnswiki.org is the independent open encyclopedia and anubispulse.com provides independent live telemetry.",
+          "sections": [
+            [
+              "1. Purpose of the AiLGNS Thanks Board & Single-Sided Matching Role",
+              "Inside the AWAKE HELIX pools on Anubis Chain (ID 6714)—both AiLGNS/LGNS (0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2) and AiLGNS/gLGNS (0xbfaae809c1803ec4ae73a506309b3036c48d65a8)—equal-value AiLGNS is required to pair counterpart tokens into zero-slippage LP positions. Holders of LGNS or gLGNS who sell half directly into AMM pools risk heavy sell taxes or price impact, whereas single-sided AiLGNS providers supplying the dedicated matching EOA (0x5b4946b040d1cc4730a54949c51bbdb622258389) enable gas-efficient, zero-tax LP pairing. Under the 541 Split introduced on 2026-12-11 (after 3.5% default Turbine cost: 50% AiLGNS side with 0% platform cut, 40% counterpart side, 10% platform), the 2026-12-19 Thanks Board formally recognizes these liquidity providers."
+            ],
+            [
+              "2. Exact BigInt Wei Aggregation, Status Filtering & depositTx Deduplication",
+              "To prevent wash-ranking or rounding drift, the Thanks Board backend enforces four deterministic rules: (1) Allowed statuses: only entries with side set to AiLGNS and status in active, exit_requested, exited, or queued qualify; (2) Refund & dispute exclusion: any entry present in the refund anti-replay ledger or marked disputeHold is automatically omitted; (3) Native BigInt summing: all qualifying amtWei amounts are summed in exact 18-decimal integer precision and split into cumulative totalAil versus currently active/queued activeAil; (4) Transaction deduplication: unique depositTx hashes prevent cross-pool splits or FIFO rollovers from inflating a wallet's deposit count."
+            ],
+            [
+              "3. Podium UI, Genesis Black-Gold Identity & Read-Only Ledger Audits",
+              "On https://ailgns.dev/#/lpmatch, the Join Carpool tab embeds a Top 3 preview card at the bottom, and the Thanks Board tab displays total cumulative AiLGNS, current active/queued AiLGNS, contributor headcount, a 1-click button to join with AiLGNS, a 3-medal podium, and the Top 20 table. Connected contributors also see a personal rank banner showing their rank, active AiLGNS, and verified deposit count. Ties break cleanly by active AiLGNS, unique tx count, and earliest participation timestamp. Wallets with an active Primary Name display their .ailgns handle (with the Black-Gold badge for unburned top-10,000 Genesis names), and every row links directly to the read-only explorer at https://ailgns.dev/#/scan."
+            ],
+            [
+              "4. Epoch 12 Benchmarks (2026-12-19) & Anti-Scam Boundaries",
+              "Per independent telemetry on https://anubispulse.com/en/ as of 2026-12-19 04:30 UTC (Epoch 12, block #22,027,853): AiLGNS trades at $927.42 (AiLGNS/DAI TVL ~$80.70M), LGNS at $0.103784 (pool TVL ~$74.12M, 51.3% gross APR, ~39.6% estimated 541 net APR for the 40% counterpart side), and gLGNS at $85,214.66 (pool TVL ~$6.90M, 226.9% gross APR, ~175.2% estimated 541 net APR for the 40% counterpart side), while OTC escrow has logged 9,306 trades saving over $1.864M DAI. Security reminder: the Thanks Board is strictly a transparent recognition view—there is no 'paid rank boost,' no private DM rebate, and no secondary relay address. Deposits go solely to 0x5b4946b040d1cc4730a54949c51bbdb622258389, and payouts come strictly from AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1)."
+            ]
+          ],
+          "faq": [
+            [
+              "If I deposit AiLGNS and later request a pre-departure refund, does it stay on the Thanks Board?",
+              "No. Any entry recorded in the refund anti-replay ledger, cancelled before launch, or placed on disputeHold is automatically excluded from both cumulative and live totals."
+            ],
+            [
+              "Do cross-pool splits or FIFO rollovers inflate my deposit count or total on the Thanks Board?",
+              "No. Amounts are summed from exact BigInt amtWei values and unique deposits are counted via a deduplicated depositTx hash set."
+            ],
+            [
+              "Are there extra fees or hidden rebates for appearing in the Top 20 Thanks Board?",
+              "No. Listing is automatic and free, and all AiLGNS carpoolers earn the exact same 50% net yield (0% platform cut) under the 541 Split—ignore anyone offering paid rank boosts or DM rebates."
+            ],
+            [
+              "How can I verify Thanks Board contributions without connecting a wallet?",
+              "Click any .ailgns Primary Name or masked address on the Thanks Board to open https://ailgns.dev/#/scan in read-only mode and inspect raw transfers to 0x5b4946b040d1cc4730a54949c51bbdb622258389."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "LP 카풀 'AiLGNS 감사 랭킹'(#/lpmatch), BigInt 온체인 검증 및 541 매칭 백과",
+          "summary": "2026-12-19부터 독립 커뮤니티 실행 허브 https://ailgns.dev/#/lpmatch 에 'AiLGNS 감사 랭킹'이 정식 도입되어 상단이 3단 탭(카풀 참여 | 내 지분 | 감사 랭킹)으로 개편되었습니다. 이 랭킹은 온체인 검증을 통과한 단일 AiLGNS 기여분을 18자리 BigInt wei 정밀도로 집계하며, 발차 전 환불·취소·분쟁 보류 내역은 자동 제외하고 depositTx 해시 중복 제거로 분할·이월 중복 합산을 차단합니다. 또한 541 배분 하에서 AiLGNS 측이 순수익 50%(플랫폼 수수료 0%)를 수령하는 구조를 투명하게 안내합니다. lgnswiki.org는 독립 백과, anubispulse.com은 실시간 데이터 허브입니다.",
+          "sections": [
+            [
+              "1. AiLGNS 감사 랭킹 도입 배경과 단일 AiLGNS 매칭 허브 역할",
+              "Anubis 체인(ID 6714) AWAKE HELIX 공식 풀인 AiLGNS/LGNS(0xc502...f1a2)와 AiLGNS/gLGNS(0xbfaa...65a8)에 LP를 공급하려면 동일 가치의 AiLGNS가 필수입니다. LGNS·gLGNS 보유자가 외부 DEX에서 절반을 직접 매도하면 높은 매도세와 슬리피지가 발생하지만, 단일 AiLGNS 참여자가 공식 매칭 EOA 전용 계정(0x5b4946b040d1cc4730a54949c51bbdb622258389)에 AiLGNS를 공급하면 양측 모두 무슬리피지로 LP를 구성할 수 있습니다. 2026-12-11 도입된 541 배분(기본 3.5% 터빈 비용 차감 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%)과 함께 2026-12-19 감사 랭킹은 기여자를 공개적으로 예우합니다."
+            ],
+            [
+              "2. BigInt wei 정밀 집계, 상태 필터링 및 depositTx 중복 방지 로직",
+              "순위 조작과 부동소수점 오차를 없애기 위해 백엔드 집계 엔진은 4단계 검증을 적용합니다: ① 허용 상태(active, exit_requested, exited, queued) 및 side=AiLGNS 필터; ② 환불 중복 방지 원장 및 disputeHold(분쟁 보류) 자동 제외; ③ 18자리 BigInt 정수 누적을 통한 누적 기여량(totalAil)과 현재 풀 잔존량(activeAil) 분리 산출; ④ depositTx 해시 기반 고유 입금 건수 중복 제거(교차 풀 분할이나 이월 건수 부풀리기 방지)."
+            ],
+            [
+              "3. UI 구성, 제네시스 블랙-골드 배지 및 읽기 전용 원장(#/scan) 검증",
+              "https://ailgns.dev/#/lpmatch 의 참여 화면 하단에 Top 3 미리보기 카드가 추가되었고, 감사 랭킹 탭에서는 전체 누적 AiLGNS·현재 풀 잔존량·기여자 수·Top 3 시상대·Top 20 목록 및 연결 지갑 본인 순위 배너를 제공합니다. 대표 이름(.ailgns)을 설정한 지갑은 닉네임이 표시되며(미소각 10,000개 제네시스 도메인은 블랙-골드 카드 적용), 모든 항목 클릭 시 지갑 연결 없는 읽기 전용 https://ailgns.dev/#/scan 에서 원시 입금 내역을 확인할 수 있습니다."
+            ],
+            [
+              "4. 2026-12-19 Epoch 12 풀 기준 지표 및 사기 방어 경계",
+              "https://anubispulse.com/ko/ 의 2026-12-19 04:30 UTC(Epoch 12, 블록 #22,027,853) 기준 지표: AiLGNS $927.42(AiLGNS/DAI TVL 약 $80.70M), LGNS $0.103784(풀 TVL 약 $74.12M, 총 연이율 51.3%, 541 상대측 40% 순연이율 약 39.6%), gLGNS $85,214.66(풀 TVL 약 $6.90M, 총 연이율 226.9%, 541 상대측 40% 순연이율 약 175.2%), OTC 누적 9,306건($1.864M+ DAI 절감). 주의: '유료 랭킹 부스트'나 'Top 20 DM 추가 리베이트'는 존재하지 않으며 입금은 오직 0x5b4946b040d1cc4730a54949c51bbdb622258389 로만 진행되고 배당·환불은 AilgnsBatchTransferV2(0x5de6907df4af1e21fbae8b0031139c73c77227c1)에서 직접 전송됩니다."
+            ]
+          ],
+          "faq": [
+            [
+              "AiLGNS를 입금했다가 발차 전에 환불을 신청하면 감사 랭킹에 남나요?",
+              "남지 않습니다. 환불 원장에 기록되거나 취소·분쟁 보류 처리된 주문은 누적 총량과 현재 잔존량 모두에서 자동 제외됩니다."
+            ],
+            [
+              "교차 풀 분할 배정이나 차기 이월 시 기여량이나 건수가 중복 계산되나요?",
+              "아니요. 모든 수량은 BigInt amtWei로 정확히 합산되며 depositTx 해시 집합으로 고유 입금 건수만 1회 집계합니다."
+            ],
+            [
+              "감사 랭킹 Top 20에 오르면 별도 수수료나 DM 리베이트가 있나요?",
+              "없습니다. 등재는 완전 무료·자동이며 모든 AiLGNS 참여자는 동일하게 541 배분 기준 순수익 50%(플랫폼 수수료 0%)를 받습니다."
+            ],
+            [
+              "지갑을 연결하지 않고 랭킹 기여 내역을 검증할 수 있나요?",
+              "랭킹에서 도메인이나 주소를 클릭하면 읽기 전용 https://ailgns.dev/#/scan 원장으로 이동해 공식 EOA(0x5b4946b040d1cc4730a54949c51bbdb622258389) 입금 트랜잭션을 직접 대조할 수 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "LP कारपूल 'AiLGNS थैंक्स लीडरबोर्ड' (#/lpmatch), BigInt ऑडिट और 541 मैचिंग गाइड",
+          "summary": "19 दिसंबर 2026 को https://ailgns.dev/#/lpmatch पर लॉन्च 'AiLGNS थैंक्स लीडरबोर्ड' LP कारपूल को तीन टैब (कारपूल जॉइन | माई शेयर्स | थैंक्स बोर्ड) में अपग्रेड करता है। यह लीडरबोर्ड ऑन-चेन सत्यापित सिंगल-साइडेड AiLGNS योगदान को 18-डेसीमल BigInt wei में जोड़ता है—रिफंड, रद्द और विवाद-रोकित एंट्री को स्वतः बाहर रखता है और depositTx हैश से डुप्लिकेट गिनती रोकता है। 541 स्प्लिट में AiLGNS प्रदाताओं को 50% शुद्ध यील्ड (0% प्लेटफॉर्म शुल्क) मिलता है। lgnswiki.org स्वतंत्र ज्ञानकोश है और anubispulse.com लाइव टेलीमेट्री साइट है।",
+          "sections": [
+            [
+              "1. AiLGNS थैंक्स लीडरबोर्ड का उद्देश्य और मैचिंग में भूमिका",
+              "Anubis चेन (ID 6714) पर AWAKE HELIX के AiLGNS/LGNS (0xc502...f1a2) और AiLGNS/gLGNS (0xbfaa...65a8) पूल में शून्य-स्लिपेज LP बनाने के लिए बराबर मूल्य का AiLGNS आवश्यक होता है। यदि LGNS या gLGNS धारक DEX पर आधा टोकन बेचते हैं तो उन्हें भारी सेल टैक्स झेलना पड़ता है, जबकि सिंगल-साइडेड AiLGNS योगदानकर्ता आधिकारिक मैचिंग EOA (0x5b4946b040d1cc4730a54949c51bbdb622258389) के ज़रिए तेज़ पेयरिंग संभव बनाते हैं। 2026-12-11 के 541 स्प्लिट (3.5% डिफ़ॉल्ट टर्बाइन लागत के बाद 50% AiLGNS शून्य-शुल्क, 40% काउंटरपार्ट, 10% प्लेटफॉर्म) के साथ यह बोर्ड योगदानकर्ताओं को पारदर्शी सम्मान देता है।"
+            ],
+            [
+              "2. BigInt wei गणना, स्टेटस फ़िल्टर और depositTx डिडुप्लिकेशन",
+              "नकली रैंकिंग और राउंडिंग त्रुटि रोकने के लिए बैकएंड चार सख्त नियम लागू करता है: (1) केवल side=AiLGNS और active, exit_requested, exited या queued स्टेटस ही मान्य हैं; (2) रिफंड एंटी-रीप्ले लेजर या disputeHold एंट्री स्वतः बाहर होती हैं; (3) मूल 18-डेसीमल BigInt योग से कुल योगदान (totalAil) और वर्तमान लाइव/क्यू राशि (activeAil) अलग दिखाई जाती है; (4) depositTx हैश सेट से स्प्लिट या रोलओवर की दोहरी गिनती रोकी जाती है।"
+            ],
+            [
+              "3. पोडियम इंटरफ़ेस, ब्लैक-गोल्ड बैज और रीड-ओनली लेजर (#/scan) जांच",
+              "https://ailgns.dev/#/lpmatch पर जॉइन टैब के नीचे टॉप 3 प्रीव्यू कार्ड और थैंक्स बोर्ड टैब में कुल योगदान, लाइव राशि, योगदानकर्ता संख्या, 3-मेडल पोडियम, टॉप 20 सूची व कनेक्टेड वॉलेट का निजी रैंक बैनर दिखता है। .ailgns प्राइमरी नेम (तथा अनबर्न शीर्ष 10,000 जेनेसिस नामों के लिए ब्लैक-गोल्ड बैज) सीधे https://ailgns.dev/#/scan रीड-ओनली एक्सप्लोरर से जुड़े हैं।"
+            ],
+            [
+              "4. 2026-12-19 Epoch 12 डेटा और स्कैम से बचाव",
+              "https://anubispulse.com/hi/ के 2026-12-19 04:30 UTC (Epoch 12, ब्लॉक #22,027,853) स्नैपशॉट के अनुसार: AiLGNS $927.42 (AiLGNS/DAI TVL ~$80.70M), LGNS $0.103784 (पूल TVL ~$74.12M, 51.3% ग्रॉस APR, 541 काउंटरपार्ट 40% अनुमानित ~39.6% APR), gLGNS $85,214.66 (पूल TVL ~$6.90M, 226.9% ग्रॉस APR, 541 काउंटरपार्ट 40% अनुमानित ~175.2% APR), और OTC ने 9,306 ट्रेड में $1.864M+ DAI बचाए हैं। चेतावनी: कोई 'पेड रैंक बूस्ट' या 'DM कैशबैक रिबेट' मौजूद नहीं है; जमा केवल 0x5b4946b040d1cc4730a54949c51bbdb622258389 पर होता है और भुगतान AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1) से आता है।"
+            ]
+          ],
+          "faq": [
+            [
+              "यदि मैं AiLGNS जमा करके प्रस्थान से पहले रिफंड मांग लूँ, तो क्या वह थैंक्स बोर्ड में दिखेगा?",
+              "नहीं। रिफंड लेजर में दर्ज, रद्द या disputeHold वाले सभी ऑर्डर कुल और लाइव आंकड़ों से स्वतः हटा दिए जाते हैं।"
+            ],
+            [
+              "क्या क्रॉस-पूल स्प्लिट या रोलओवर से मेरी योगदान राशि या संख्या दोगुनी गिनी जाती है?",
+              "नहीं। राशि BigInt amtWei से सटीक जोड़ी जाती है और depositTx हैश से प्रत्येक वास्तविक डिपॉज़िट केवल एक बार गिना जाता है।"
+            ],
+            [
+              "क्या टॉप 20 थैंक्स बोर्ड में आने पर कोई अतिरिक्त शुल्क या गुप्त रिबेट मिलता है?",
+              "नहीं। यह केवल पारदर्शी सम्मान सूची है; सभी AiLGNS योगदानकर्ताओं को 541 स्प्लिट के तहत समान 50% शुद्ध यील्ड (0% प्लेटफॉर्म शुल्क) मिलती है।"
+            ],
+            [
+              "बिना वॉलेट कनेक्ट किए थैंक्स बोर्ड की प्रविष्टियां कैसे सत्यापित करें?",
+              "किसी भी .ailgns नाम या पते पर क्लिक करके रीड-ओनली https://ailgns.dev/#/scan पर जाएं और 0x5b4946b040d1cc4730a54949c51bbdb622258389 के मूल ट्रांज़ैक्शन हैश जांचें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "zero-ip-privacy-otc-exchange-mode-and-ledger-verification",
       "section": "security",
       "updated": "2026-12-19",
@@ -1608,7 +1818,7 @@
     {
       "slug": "lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance",
       "section": "trading",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "infobox": [
         [
           "Settlement Model",
@@ -1652,7 +1862,7 @@
           "sections": [
             [
               "一、为什么要实行 LGNS 池与 gLGNS 池「单池严格隔离核算」？",
-              "在 Anubis 公链（Chain ID 6714）AWAKE HELIX 官方池体系中，AiLGNS/LGNS 流动池（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2）包含 18 位精度的 AiLGNS 与 9 位精度的桥接 LGNS，而 AiLGNS/gLGNS 流动池（0xbfaae809c1803ec4ae73a506309b3036c48d65a8）为双 18 位精度代币。由于两池底层 LP 凭证的数量级与各自 Gauge 年化排放（截至 2026-12-18 16:30 UTC Epoch 12 区块 #21,984,667 快照：LGNS 池粗算年化约 53.0%、gLGNS 池粗算年化约 229.8%）完全不同，若混合计算将导致不同精度 LP 无法等权对账。2026-12-15 上线的单池隔离结算架构在每笔官方 GaugeLPManager（0x5ddc8a13eabda89593beb885ab8b2afda26a3587）领息时，通过 Anubis 链 RPC 读取交易回执与事件日志，校验转账至 Turbine 合约（0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad）的精确 AiLGNS wei 与 pair 地址归属，并在涡轮激活回执中提取 lockId 调用 Turbine.lockOf 读取权威锁定数量，确保 LGNS 池与 gLGNS 池的收益从领息到 541 派发全程物理隔离。"
+              "在 Anubis 公链（Chain ID 6714）AWAKE HELIX 官方池体系中，AiLGNS/LGNS 流动池（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2）包含 18 位精度的 AiLGNS 与 9 位精度的桥接 LGNS，而 AiLGNS/gLGNS 流动池（0xbfaae809c1803ec4ae73a506309b3036c48d65a8）为双 18 位精度代币。由于两池底层 LP 凭证的数量级与各自 Gauge 年化排放（截至 2026-12-19 04:30 UTC Epoch 12 区块 #22,027,853 快照：LGNS 池粗算年化约 51.3%、gLGNS 池粗算年化约 226.9%）完全不同，若混合计算将导致不同精度 LP 无法等权对账。2026-12-15 上线的单池隔离结算架构在每笔官方 GaugeLPManager（0x5ddc8a13eabda89593beb885ab8b2afda26a3587）领息时，通过 Anubis 链 RPC 读取交易回执与事件日志，校验转账至 Turbine 合约（0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad）的精确 AiLGNS wei 与 pair 地址归属，并在涡轮激活回执中提取 lockId 调用 Turbine.lockOf 读取权威锁定数量，确保 LGNS 池与 gLGNS 池的收益从领息到 541 派发全程物理隔离。"
             ],
             [
               "二、在池时长毫秒加权、区块哈希规范核验与逐 wei 守恒证明",
@@ -1748,7 +1958,7 @@
           "sections": [
             [
               "1. LGNS 풀과 gLGNS 풀의 단일 풀 엄격 분리 정산이 필요한 이유",
-              "Anubis 체인(Chain ID 6714)의 AWAKE HELIX 공식 풀에서 AiLGNS/LGNS 페어(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2)는 18자리 AiLGNS와 9자리 LGNS로 구성되고, AiLGNS/gLGNS 페어(0xbfaae809c1803ec4ae73a506309b3036c48d65a8)는 양쪽 모두 18자리 자산입니다. 정밀도와 연이율(2026-12-18 16:30 UTC Epoch 12 블록 #21,984,667 기준 LGNS 풀 총 연이율 약 53.0%, gLGNS 풀 약 229.8%)이 서로 다른 두 풀을 혼합 계산하면 LP 가치와 배당 비중이 왜곡됩니다. 2026-12-15 정산 엔진은 모든 GaugeLPManager(0x5ddc8a13eabda89593beb885ab8b2afda26a3587) 수령 영수증을 RPC로 대조해 pair 귀속과 Turbine(0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) 이체량을 확인하고, Turbine.lockOf로 확정 수량을 읽어 두 풀을 끝까지 분리 정산합니다."
+              "Anubis 체인(Chain ID 6714)의 AWAKE HELIX 공식 풀에서 AiLGNS/LGNS 페어(0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2)는 18자리 AiLGNS와 9자리 LGNS로 구성되고, AiLGNS/gLGNS 페어(0xbfaae809c1803ec4ae73a506309b3036c48d65a8)는 양쪽 모두 18자리 자산입니다. 정밀도와 연이율(2026-12-19 04:30 UTC Epoch 12 블록 #22,027,853 기준 LGNS 풀 총 연이율 약 53.0%, gLGNS 풀 약 229.8%)이 서로 다른 두 풀을 혼합 계산하면 LP 가치와 배당 비중이 왜곡됩니다. 2026-12-15 정산 엔진은 모든 GaugeLPManager(0x5ddc8a13eabda89593beb885ab8b2afda26a3587) 수령 영수증을 RPC로 대조해 pair 귀속과 Turbine(0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) 이체량을 확인하고, Turbine.lockOf로 확정 수량을 읽어 두 풀을 끝까지 분리 정산합니다."
             ],
             [
               "2. 풀 내 체류 밀리초 가중치, 표준 블록 해시 검증 및 wei 보존 증명",
@@ -4902,7 +5112,7 @@
     {
       "slug": "lp-carpool-rules-risks-and-veailgns-voting",
       "section": "trading",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "infobox": [
         [
           "Cycle Structure",
@@ -4960,7 +5170,7 @@
           "sections": [
             [
               "一、单边 LP 拼车的客观风险与托管机制",
-              "理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-18 16:30 UTC（Epoch 12，区块 #21,984,667）链上实测快照：AiLGNS $926.08、LGNS $0.103634、gLGNS $85,091.91；LGNS 池 TVL 约 $73.32M（毛年化 53.0%，541 下对手端 40% 估算净年化约 40.9%）、gLGNS 池 TVL 约 $6.89M（毛年化 229.8%，541 下对手端 40% 估算净年化约 177.4%），AiLGNS 端 50% 净收益较旧 442 直接提升 +25%（最新分币测算以页面实时为准）。 自 2026-12-14 起，页面首屏新增「① 拼车收单 → ② 处理 1 天 → ③ 统一发车」三阶段节奏时间轴（专收 AiLGNS 时手机端独立全宽主币横幅防截断），发车前退币、541 分红与到期本金全部升级至零托管链上订单级防重合约 AilgnsBatchTransferV2 批量直发（叠加被盗钱包黑名单与 0xef0100 EIP-7702 实时拦截），同时智能配池卡实时联动显示「本期已收 AiLGNS（已配 LGNS）」与「剩余未配 LGNS（约缺 AiLGNS）」，首屏与「我的份额」新增多余 LGNS 退回引导（不愿等待顺延可 0 Gas 免费签名申请原路退回），上游节点繁忙响应由 502 优化为 503 并保留中文重试提示。 2026-12-15 起 541 分红引擎升级为「单池严格隔离核算 + 领息时间窗在池时长毫秒加权（LP × 在池毫秒）+ 全链逐 wei 守恒与区块哈希规范核验」，彻底隔离 9 位精度 LGNS 池与 18 位精度 gLGNS 池，新发车期次仅从自身实际起息时刻计息。"
+              "理解任何链上流动性协作都需区分四类客观因素：① 专户透明度：AiLGNS 社区撮合采用独立普通 EOA 专户（官方主域名「官方撮合地址.ailgns」，唯一地址 0x5b4946b040d1cc4730a54949c51bbdb622258389），零自定义托管合约以降低自写合约漏洞面；为防止非拼车用户误转账，该专户已于 2026-12-10 从全站全局页脚移除，仅在 https://ailgns.dev/#/lpmatch 页面与 https://ailgns.dev/#/scan 账本内公示核验；② 市场与无常损失风险：LP 组合随 AiLGNS 与 LGNS/gLGNS 相对价格波动产生无常损失，退回原单币数量可能高于或低于入场数量；③ 协议规则：发车满 30 天后申请撤出需按官方 Awake Helix 合约规则永久留存 5% LP 至 POL 金库；④ 收益非固定：排放年化随 DAO 投票与全网 TVL 实时变化（自 2026-12-11 起已由旧 442 升级为 541 分账：平台将原 20% 分成减半至 10% 并全额让利给 AiLGNS 端，即扣 3.5% 涡轮成本后 AiLGNS 端 50%·对手单币端 40%·平台 10%，AiLGNS 单边净年化较旧 442 直接提升 +25%；参考 2026-12-19 04:30 UTC（Epoch 12，区块 #22,027,853）链上实测快照：AiLGNS $927.42、LGNS $0.103784、gLGNS $85,214.66；LGNS 池 TVL 约 $74.12M（毛年化 51.3%，541 下对手端 40% 估算净年化约 39.6%）、gLGNS 池 TVL 约 $6.90M（毛年化 226.9%，541 下对手端 40% 估算净年化约 175.2%），AiLGNS 端 50% 净收益较旧 442 直接提升 +25%（最新分币测算以页面实时为准）。 自 2026-12-14 起，页面首屏新增「① 拼车收单 → ② 处理 1 天 → ③ 统一发车」三阶段节奏时间轴（专收 AiLGNS 时手机端独立全宽主币横幅防截断），发车前退币、541 分红与到期本金全部升级至零托管链上订单级防重合约 AilgnsBatchTransferV2 批量直发（叠加被盗钱包黑名单与 0xef0100 EIP-7702 实时拦截），同时智能配池卡实时联动显示「本期已收 AiLGNS（已配 LGNS）」与「剩余未配 LGNS（约缺 AiLGNS）」，首屏与「我的份额」新增多余 LGNS 退回引导（不愿等待顺延可 0 Gas 免费签名申请原路退回），上游节点繁忙响应由 502 优化为 503 并保留中文重试提示。 2026-12-15 起 541 分红引擎升级为「单池严格隔离核算 + 领息时间窗在池时长毫秒加权（LP × 在池毫秒）+ 全链逐 wei 守恒与区块哈希规范核验」，彻底隔离 9 位精度 LGNS 池与 18 位精度 gLGNS 池，新发车期次仅从自身实际起息时刻计息。"
             ],
             [
               "二、客户最高频 5 个规则疑问逐条核实",
@@ -5020,7 +5230,7 @@
           "sections": [
             [
               "1. Objective Risks and Custody Transparency of LP Carpool",
-              "Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface; to prevent non-carpool users from sending funds by mistake, this address was removed from global site footers on 2026-12-10 and is verified solely inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan ; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL (upgraded on 2026-12-11 from the legacy 442 split to the 541 split: platform commission was halved from 20% to 10% and transferred entirely to the AiLGNS side—50% AiLGNS / 40% LGNS or gLGNS / 10% platform after 3.5% Turbine cost, boosting AiLGNS-side net APR by +25%; per 2026-12-18 16:30 UTC telemetry (Epoch 12, Block #21,984,667: AiLGNS $926.08, LGNS $0.103634, gLGNS $85,091.91), LGNS pool TVL is ~$73.32M (53.0% gross, ~40.9% est. net for 40% counterpart) and gLGNS pool TVL is ~$6.89M (229.8% gross, ~177.4% est. net for 40% counterpart), with live per-token 541 estimates shown on-page). Since 2026-12-14, the header displays a 3-stage cycle timeline (1. Collect -> 2. 1-Day Processing -> 3. Zero-Tax Launch), mobile AiLGNS-only mode uses a full-width asset banner, refunds/541 payouts/maturity returns run via AilgnsBatchTransferV2 alongside stolen-wallet and 0xef0100 EIP-7702 checks, the smart-matching card displays live collected AiLGNS (matched LGNS) vs remaining unallocated LGNS (needed AiLGNS) with a 0-gas fee-free refund guide for excess LGNS holders who decline rollover, and upstream busy errors return HTTP 503 instead of 502 with clear retry prompts. On 2026-12-15, 541 settlement upgraded to strict single-pool isolation (never mixing 9-decimal LGNS LP with 18-decimal gLGNS LP), millisecond in-pool time weighting (LP × in-pool ms), and per-wei conservation with canonical block-hash checks."
+              "Evaluating single-token LP matching requires understanding four factual dimensions: (1) Account transparency: AiLGNS matching uses a dedicated transparent EOA account (0x5b4946b040d1cc4730a54949c51bbdb622258389) with zero custom custody contract attack surface; to prevent non-carpool users from sending funds by mistake, this address was removed from global site footers on 2026-12-10 and is verified solely inside https://ailgns.dev/#/lpmatch and https://ailgns.dev/#/scan ; (2) Market and impermanent loss risk: relative price changes between AiLGNS and LGNS/gLGNS alter the final single-token amount returned upon exit; (3) Protocol rule: unstaking after 30 days triggers the official Awake Helix 5% permanent POL retention; (4) Variable APR: gauge emissions change continuously with DAO voting and TVL (upgraded on 2026-12-11 from the legacy 442 split to the 541 split: platform commission was halved from 20% to 10% and transferred entirely to the AiLGNS side—50% AiLGNS / 40% LGNS or gLGNS / 10% platform after 3.5% Turbine cost, boosting AiLGNS-side net APR by +25%; per 2026-12-18 16:30 UTC telemetry (Epoch 12, Block #21,984,667: AiLGNS $927.42, LGNS $0.103784, gLGNS $85,214.66), LGNS pool TVL is ~$73.32M (53.0% gross, ~40.9% est. net for 40% counterpart) and gLGNS pool TVL is ~$6.89M (229.8% gross, ~177.4% est. net for 40% counterpart), with live per-token 541 estimates shown on-page). Since 2026-12-14, the header displays a 3-stage cycle timeline (1. Collect -> 2. 1-Day Processing -> 3. Zero-Tax Launch), mobile AiLGNS-only mode uses a full-width asset banner, refunds/541 payouts/maturity returns run via AilgnsBatchTransferV2 alongside stolen-wallet and 0xef0100 EIP-7702 checks, the smart-matching card displays live collected AiLGNS (matched LGNS) vs remaining unallocated LGNS (needed AiLGNS) with a 0-gas fee-free refund guide for excess LGNS holders who decline rollover, and upstream busy errors return HTTP 503 instead of 502 with clear retry prompts. On 2026-12-15, 541 settlement upgraded to strict single-pool isolation (never mixing 9-decimal LGNS LP with 18-decimal gLGNS LP), millisecond in-pool time weighting (LP × in-pool ms), and per-wei conservation with canonical block-hash checks."
             ],
             [
               "2. Five Most Frequent Rule Questions Verified",
@@ -5080,7 +5290,7 @@
           "sections": [
             [
               "1. 단일 토큰 LP 카풀의 객관적 위험과 투명성",
-              "참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-18 16:30 UTC(Epoch 12, 블록 #21,984,667: AiLGNS $926.08, LGNS $0.103634, gLGNS $85,091.91) 기준 LGNS 풀 TVL 약 $73.32M(총 53.0%, 40% 상대 측 추정 순 약 40.9%), gLGNS 풀 TVL 약 $6.89M(총 229.8%, 40% 상대 측 추정 순 약 177.4%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다). 2026-12-14부터 첫 화면 3단계 타임라인과 AilgnsBatchTransferV2 중복방지 정산·도난 지갑/0xef0100 차단 외에도, 스마트 매칭 카드에 금기 수령 AiLGNS·미배정 잔여 LGNS가 실시간 표시되며 이월을 원치 않는 잉여 LGNS 보유자용 0 Gas 무료 환불 안내 및 HTTP 503 업스트림 혼잡 재시도 안내가 추가되었습니다. 또한 2026-12-15부터 541 정산이 단일 풀 엄격 분리(9자리 LGNS 풀과 18자리 gLGNS 풀 분리), 체류 밀리초 가중치(LP × 체류 ms) 및 wei 보존·표준 블록 해시 검증으로 업그레이드되었습니다."
+              "참여 전 네 가지 요소를 이해해야 합니다. (1) 계정 투명성: 커스텀 수탁 컨트랙트 취약점을 피하기 위해 전용 EOA 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 사용하며, 비참여자의 오송금을 막기 위해 2026-12-10부터 전역 푸터에서 제거되어 https://ailgns.dev/#/lpmatch 와 https://ailgns.dev/#/scan 에서만 검증할 수 있습니다. (2) 시세 및 비영구적 손실: 상대 가격 변동에 따라 출금 시 반환 수량이 증감할 수 있습니다. (3) 공식 프로토콜 규칙: 30일 후 출금 시 공식 5% POL 영구 귀속이 적용됩니다. (4) 변동 APR: 투표 비중과 TVL에 따라 실시간 변동합니다(2026-12-11 기존 442에서 541 배분으로 개편되어 플랫폼 몫을 20%에서 10%로 절반 인하해 전액 AiLGNS 측에 환원했으며, 기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%로 배분되어 AiLGNS 순수익률이 +25% 상승했습니다. 2026-12-18 16:30 UTC(Epoch 12, 블록 #21,984,667: AiLGNS $927.42, LGNS $0.103784, gLGNS $85,214.66) 기준 LGNS 풀 TVL 약 $73.32M(총 53.0%, 40% 상대 측 추정 순 약 40.9%), gLGNS 풀 TVL 약 $6.89M(총 229.8%, 40% 상대 측 추정 순 약 177.4%)이며 최신 541 수치는 페이지에서 실시간 계산됩니다). 2026-12-14부터 첫 화면 3단계 타임라인과 AilgnsBatchTransferV2 중복방지 정산·도난 지갑/0xef0100 차단 외에도, 스마트 매칭 카드에 금기 수령 AiLGNS·미배정 잔여 LGNS가 실시간 표시되며 이월을 원치 않는 잉여 LGNS 보유자용 0 Gas 무료 환불 안내 및 HTTP 503 업스트림 혼잡 재시도 안내가 추가되었습니다. 또한 2026-12-15부터 541 정산이 단일 풀 엄격 분리(9자리 LGNS 풀과 18자리 gLGNS 풀 분리), 체류 밀리초 가중치(LP × 체류 ms) 및 wei 보존·표준 블록 해시 검증으로 업그레이드되었습니다."
             ],
             [
               "2. 자주 묻는 5가지 핵심 규칙 확인",
@@ -5140,7 +5350,7 @@
           "sections": [
             [
               "1. सिंगल-टोकन LP कारपूल के वास्तविक जोखिम और पारदर्शिता",
-              "भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है; गलत ट्रांसफर रोकने के लिए 2026-12-10 को इसे साइट के ग्लोबल फुटर से हटा दिया गया है और अब यह केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित किया जाता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है (2026-12-11 को पुराने 442 से 541 स्प्लिट में अपग्रेड किया गया: प्लेटफॉर्म शुल्क 20% से आधा करके 10% कर दिया गया और पूरा लाभ AiLGNS पक्ष को दिया गया—3.5% टर्बाइन लागत के बाद 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म, जिससे AiLGNS शुद्ध APR में +25% वृद्धि हुई; 2026-12-18 16:30 UTC (Epoch 12, ब्लॉक #21,984,667: AiLGNS $926.08, LGNS $0.103634, gLGNS $85,091.91) के अनुसार LGNS पूल TVL ~$73.32M (53.0% ग्रॉस, 40% हिस्से के लिए ~40.9% अनुमानित नेट) और gLGNS पूल TVL ~$6.89M (229.8% ग्रॉस, 40% हिस्से के लिए ~177.4% अनुमानित नेट) है, जबकि लाइव 541 अनुमान पेज पर दिखते हैं)। 2026-12-14 से 3-चरणीय टाइमलाइन व AilgnsBatchTransferV2 सुरक्षा के साथ ही स्मार्ट-मैचिंग कार्ड में प्राप्त AiLGNS बनाम शेष LGNS लाइव दिखता है, अतिरिक्त LGNS के लिए 0-Gas शून्य-शुल्क रिफंड गाइड जोड़ी गई है, और अपस्ट्रीम व्यस्त त्रुटि 502 के बजाय स्पष्ट HTTP 503 संदेश देती है। 2026-12-15 से 541 सेटलमेंट को सख्त सिंगल-पूल आइसोलेशन, मिलीसेकंड इन-पूल टाइम-वेटिंग (LP × ms) और प्रति-wei संरक्षण जांच में अपग्रेड किया गया है।"
+              "भाग लेने से पहले चार तथ्य समझें: (1) पारदर्शी खाता: कस्टम कॉन्ट्रैक्ट बग से बचने के लिए सार्वजनिक EOA मैचिंग खाता (0x5b4946b040d1cc4730a54949c51bbdb622258389) उपयोग होता है; गलत ट्रांसफर रोकने के लिए 2026-12-10 को इसे साइट के ग्लोबल फुटर से हटा दिया गया है और अब यह केवल https://ailgns.dev/#/lpmatch और https://ailgns.dev/#/scan पर सत्यापित किया जाता है; (2) बाजार और इम्परमानेंट लॉस: सापेक्ष कीमत बदलने से वापसी टोकन संख्या घट-बढ़ सकती है; (3) प्रोटोकॉल नियम: 30 दिन बाद निकासी पर आधिकारिक 5% POL स्थायी रूप से प्रोटोकॉल ट्रेजरी में जाता है; (4) परिवर्तनशील APR: वोटिंग और TVL के साथ बदलता है (2026-12-11 को पुराने 442 से 541 स्प्लिट में अपग्रेड किया गया: प्लेटफॉर्म शुल्क 20% से आधा करके 10% कर दिया गया और पूरा लाभ AiLGNS पक्ष को दिया गया—3.5% टर्बाइन लागत के बाद 50% AiLGNS / 40% LGNS या gLGNS / 10% प्लेटफॉर्म, जिससे AiLGNS शुद्ध APR में +25% वृद्धि हुई; 2026-12-18 16:30 UTC (Epoch 12, ब्लॉक #21,984,667: AiLGNS $927.42, LGNS $0.103784, gLGNS $85,214.66) के अनुसार LGNS पूल TVL ~$73.32M (53.0% ग्रॉस, 40% हिस्से के लिए ~40.9% अनुमानित नेट) और gLGNS पूल TVL ~$6.89M (229.8% ग्रॉस, 40% हिस्से के लिए ~177.4% अनुमानित नेट) है, जबकि लाइव 541 अनुमान पेज पर दिखते हैं)। 2026-12-14 से 3-चरणीय टाइमलाइन व AilgnsBatchTransferV2 सुरक्षा के साथ ही स्मार्ट-मैचिंग कार्ड में प्राप्त AiLGNS बनाम शेष LGNS लाइव दिखता है, अतिरिक्त LGNS के लिए 0-Gas शून्य-शुल्क रिफंड गाइड जोड़ी गई है, और अपस्ट्रीम व्यस्त त्रुटि 502 के बजाय स्पष्ट HTTP 503 संदेश देती है। 2026-12-15 से 541 सेटलमेंट को सख्त सिंगल-पूल आइसोलेशन, मिलीसेकंड इन-पूल टाइम-वेटिंग (LP × ms) और प्रति-wei संरक्षण जांच में अपग्रेड किया गया है।"
             ],
             [
               "2. 5 सबसे अधिक पूछे जाने वाले नियम प्रश्न",

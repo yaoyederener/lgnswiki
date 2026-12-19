@@ -704,6 +704,14 @@
       "en": "Highlighted orderbook trading view launched 2026-12-18 (ailgns.dev/#/trade for AiLGNS, #/trade/lgns for LGNS), offering multi-timeframe candlesticks, live depth, and limit/market orders over the same non-custodial escrow (0% maker, 1% taker, 0% DEX sell tax, -5% bid floor).",
       "ko": "2026-12-18 기존 OTC 호가창에서 승격된 전문 거래 UI(ailgns.dev/#/trade, #/trade/lgns): 멀티 타임프레임 K선, 호가 깊이, 지정가/시장가 주문을 지원하며 동일한 비수탁 에스크로(메이커 0%, 테이커 1%, -5% 하한)로 작동합니다.",
       "hi": "18 दिसंबर 2026 को अपग्रेड हुआ पेशेवर ऑर्डरबुक इंटरफ़ेस (ailgns.dev/#/trade व #/trade/lgns), जो समान गैर-कस्टोडियल एस्क्रो (0% मेकर, 1% टेकर, -5% बोली सीमा) पर K-लाइन चार्ट, लाइव डेप्थ व लिमिट/मार्केट ऑर्डर देता है।"
+    },
+    {
+      "id": "lp-carpool-ailgns-thanks-board",
+      "term": "AiLGNS Thanks Board (#/lpmatch)",
+      "zh": "2026-12-19 在 https://ailgns.dev/#/lpmatch 上线的 LP 拼车「🏆 感谢榜」三栏功能：按 18 位 BigInt wei 精确累加经链上核验的有效单币 AiLGNS 贡献（仅计 active / exit_requested / exited / queued，自动剔除退款、撤销与争议冻结，并按 depositTx 去重），展示前三名领奖台、Top 20 清单及 .ailgns 黑金身份；单币 AiLGNS 在 541 分账下享 50% 净收益（0 平台抽成）。",
+      "en": "The LP Carpool contributor recognition tab launched 2026-12-19 at https://ailgns.dev/#/lpmatch: aggregates verified single-sided AiLGNS contributions in exact 18-decimal BigInt wei (active, exit_requested, exited, queued), excludes refunds/cancellations/disputes, deduplicates depositTx hashes, displays a Top 3 podium and Top 20 list with .ailgns Black-Gold badges, and links each row to read-only #/scan audits.",
+      "ko": "2026-12-19 https://ailgns.dev/#/lpmatch 에 출시된 LP 카풀 기여자 감사 랭킹입니다. 검증된 단일 AiLGNS 기여분(active·exit_requested·exited·queued)만 18자리 BigInt wei로 정확히 합산하고 환불·취소·분쟁 건을 제외하며 depositTx 중복을 제거해 Top 3·Top 20 및 .ailgns 블랙-골드 배지를 표시합니다.",
+      "hi": "19 दिसंबर 2026 को https://ailgns.dev/#/lpmatch पर लॉन्च LP कारपूल योगदानकर्ता सम्मान बोर्ड: सत्यापित सिंगल-साइडेड AiLGNS योगदान (active, exit_requested, exited, queued) को सटीक 18-डेसीमल BigInt wei में जोड़ता है, रिफंड/रद्द/विवाद को हटाकर depositTx डिडुप्लिकेट करता है और टॉप 3 पोडियम व टॉप 20 सूची दिखाता है।"
     }
   ]
 }

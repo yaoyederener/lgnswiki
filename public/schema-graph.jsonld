@@ -642,6 +642,13 @@
           "name": "OTC Exchange Mode (#/trade)",
           "description": "Highlighted orderbook trading view launched 2026-12-18 (ailgns.dev/#/trade for AiLGNS, #/trade/lgns for LGNS), offering multi-timeframe candlesticks, live depth, and limit/market orders over the same non-custodial escrow (0% maker, 1% taker, 0% DEX sell tax, -5% bid floor).",
           "url": "https://lgnswiki.org/en/glossary/#otc-exchange-mode"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "lp-carpool-ailgns-thanks-board",
+          "name": "AiLGNS Thanks Board (#/lpmatch)",
+          "description": "The LP Carpool contributor recognition tab launched 2026-12-19 at https://ailgns.dev/#/lpmatch: aggregates verified single-sided AiLGNS contributions in exact 18-decimal BigInt wei (active, exit_requested, exited, queued), excludes refunds/cancellations/disputes, deduplicates depositTx hashes, displays a Top 3 podium and Top 20 list with .ailgns Black-Gold badges, and links each row to read-only #/scan audits.",
+          "url": "https://lgnswiki.org/en/glossary/#lp-carpool-ailgns-thanks-board"
         }
       ]
     }

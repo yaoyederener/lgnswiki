@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-thanks-board-rank-boost-and-deposit-rebate-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「AiLGNS 感谢排行榜付费刷榜 / Top 20 私信领隐藏返现」钓鱼诈骗",
+        "随着 2026-12-19 LP 拼车「🏆 感谢榜」（#/lpmatch）上线，诈骗分子在群聊私信或搭建假页面谎称“通过团队内部通道转入 AiLGNS 可双倍计入感谢榜”、“花钱买榜进 Top 20 可私下领额外空投返现”，诱导用户把 AiLGNS 转给私人代投地址或签署恶意授权。",
+        "防骗核验：① 「🏆 感谢榜」按纯 BigInt 精确统计链上有效入账且按 depositTx 严格去重，绝不存在“付费加倍”或“Top 20 额外私聊返现”（AiLGNS 拼车统一在 541 分账下享 50% 净收益 · 0 平台抽成）；② 唯一官方收款 EOA 为 0x5b4946b040d1cc4730a54949c51bbdb622258389（官方撮合地址.ailgns），任何私聊代投或第三方地址均为诈骗。"
+      ],
+      "en": [
+        "Fake 'AiLGNS Thanks Board Rank-Boost / Top 20 DM Rebate' Phishing Scams",
+        "Following the 2026-12-19 launch of the LP Carpool Thanks Board (#/lpmatch), scammers DM users or deploy lookalike sites promising '2x leaderboard credit through an internal relay wallet' or 'hidden Top 20 cashback bonuses if you sign a claim link,' attempting to steal AiLGNS transfers or ERC-20 approvals.",
+        "Defense: (1) The Thanks Board computes exact BigInt wei totals with depositTx deduplication—there is zero paid rank boost and zero hidden Top 20 DM rebate (all AiLGNS carpoolers receive the 50% net yield / 0% platform cut under 541 split); (2) The sole official deposit EOA is 0x5b4946b040d1cc4730a54949c51bbdb622258389, verifiable inside https://ailgns.dev/#/lpmatch and #/scan."
+      ],
+      "ko": [
+        "사칭 'AiLGNS 감사 랭킹 유료 부스트·Top 20 DM 추가 리베이트' 피싱 사기",
+        "2026-12-19 LP 카풀 감사 랭킹(#/lpmatch) 출시 이후 사기꾼들이 DM이나 사칭 사이트로 '내부 경유 지갑 입금 시 랭킹 2배 인정' 또는 'Top 20 진입자 전용 추가 캐시백 수령 서명'을 내세워 AiLGNS 송금 및 악성 승인을 유도하고 있습니다.",
+        "방어 수칙: ① 감사 랭킹은 depositTx 중복 제거와 BigInt wei 검증으로만 자동 산출되며 유료 부스트나 DM 추가 리베이트는 존재하지 않습니다(모든 AiLGNS 참여자 동일하게 541 배분 50%·수수료 0% 적용); ② 유일한 공식 입금 EOA는 0x5b4946b040d1cc4730a54949c51bbdb622258389 입니다."
+      ],
+      "hi": [
+        "नकली 'AiLGNS थैंक्स बोर्ड रैंक-बूस्ट / टॉप 20 DM रिबेट' फ़िशिंग घोटाला",
+        "19 दिसंबर 2026 को LP कारपूल थैंक्स बोर्ड (#/lpmatch) लॉन्च होने के बाद ठग DM या नकली साइटों पर 'आंतरिक रिले वॉलेट से 2x रैंक क्रेडिट' या 'टॉप 20 अतिरिक्त कैशबैक क्लेम' का झांसा देकर AiLGNS ट्रांसफर और दुर्भावनापूर्ण अप्रूवल चुराने की कोशिश कर रहे हैं।",
+        "बचाव: (1) थैंक्स बोर्ड सटीक BigInt wei और depositTx डिडुप्लिकेशन से स्वतः गणना करता है—कोई पेड रैंक बूस्ट या DM रिबेट नहीं है (सभी AiLGNS कारपूलर 541 स्प्लिट के तहत 50% शुद्ध यील्ड / 0% शुल्क पाते हैं); (2) एकमात्र आधिकारिक जमा EOA 0x5b4946b040d1cc4730a54949c51bbdb622258389 है।"
+      ]
+    },
+    {
       "id": "fake-tron-bridge-and-exchange-mode-phishing",
       "severity": "high",
       "zh": [
