@@ -1,5 +1,5 @@
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-19T01:18:17Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-19T03:02:32Z
 
 ## Zero-IP Privacy Architecture, OTC Exchange Mode (#/trade) & Read-Only Ledger Verification
 URL: https://lgnswiki.org/en/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/
@@ -1124,6 +1124,10 @@ A: Legacy Ethereum Mainnet USDT requires resetting any non-zero prior allowance 
 - **Clipboard Malware Swapping 0x Addresses** (medium): Infected devices silently replace copied 42-character hex addresses with lookalike attacker wallets. Double-check at least 6–8 leading & trailing characters or resolve verified .ailgns names via https://ailgns.dev/#/scan .
 - **ailgns.fun Spoof Site & Fake AILGNS (0xdf14...2092) Approval Drainer** (critical): The phishing site ailgns.fun sells fake AILGNS (0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092) and uses flagged wallet 0x8da1aad78fdc8348b43d64dad1b612a1f957caff to drain real AiLGNS via previously signed approvals. Never visit or sign on ailgns.fun (valid hub is ailgns.dev plus 5 ailgnsotc.* mirrors). If you interacted with it, revoke all flagged and unfamiliar allowances at https://ailgns.dev/#/scan/~/appr immediately.
 - **Fake 'Bridge Acceleration' DM Scams & TRON TRC20 Inbound Misrouting** (high): Because official Anubis outbound exits to Polygon or Ethereum wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release,' while others mistakenly send TRON TRC20-USDT directly to 0x bridge contracts thinking TRON inbound deposits are supported. Defense: (1) Nobody can speed up the 7,200-block finality—track progress read-only at https://ailgns.dev/#/usdt or #/scan; (2) TRON TRC20-USDT is strictly outbound-only via the GaleBridge Instant Exit tab inside https://ailgns.dev/#/usdt; inbound deposits must originate from Polygon, BSC, or Ethereum.
+## [Interactive Lab] Quantum Kill Switch: AI x Web3 Security Governance Quiz
+URL: https://lgnswiki.org/en/lab/quantum-killswitch-ai-quiz/
+Summary: Quantum-resistant signature upgrades often ship with an emergency kill switch, which is both a safety valve and a centralization point. This 3-question quiz tests whether you can spot the governance essentials: multisig, timelock, published trigger conditions, and audit logs, plus the real risks behind real-time AI benchmarks and grid fees.
+
 ## [Interactive Lab] AI vs SEC: The DeFi Lending Loophole Quiz
 URL: https://lgnswiki.org/en/lab/ai-sec-defi-loophole/
 Summary: Test your knowledge on how AI interprets the SEC's latest DeFi lending guidance and the risks of AI skepticism in crypto compliance.

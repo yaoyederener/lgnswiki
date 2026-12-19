@@ -1,5 +1,5 @@
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-19T01:18:17Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-19T03:02:32Z
 
 ## जीरो-IP गोपनीयता नीति, OTC एक्सचेंज मोड (#/trade) और रीड-ओनली लेजर (#/scan) गाइड
 URL: https://lgnswiki.org/hi/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/
@@ -1109,6 +1109,10 @@ A: पुराने Ethereum USDT कॉन्ट्रैक्ट में 
 - **क्लिपबोर्ड मैलवेयर द्वारा 0x एड्रेस बदलना** (medium): संक्रमित डिवाइस कॉपी किए गए 0x पते को ठग के पते से बदल देते हैं। हमेशा आगे-पीछे के 6–8 अक्षर मिलाएं या .ailgns डोमेन उपयोग करें।
 - **ailgns.fun फ़िशिंग साइट और नकली AILGNS (0xdf14...2092) ड्रेनर** (critical): नकली साइट ailgns.fun फेक AILGNS (0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092) बेचती है और फ्लैग्ड वॉलेट 0x8da1aad78fdc8348b43d64dad1b612a1f957caff के जरिए पुराने अप्रूवल से असली AiLGNS चुराती है। ailgns.fun पर कभी कनेक्ट न करें (सही साइट केवल ailgns.dev और 5 ailgnsotc.* मिरर हैं)। गलती से अप्रूवल दे दिया हो तो तुरंत https://ailgns.dev/#/scan/~/appr पर रिवोक करें।
 - **नकली 'ब्रिज एक्सीलरेशन' DM स्कैम और TRON TRC20 गलत इनबाउंड ट्रांसफर** (high): आधिकारिक Anubis से Polygon या Ethereum निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। ठग DM में पैसे लेकर तेज़ निकासी का झांसा देते हैं, जबकि कुछ यूज़र गलती से TRON TRC20-USDT को सीधे EVM 0x ब्रिज पते पर भेज देते हैं। बचाव: (1) 7,200-ब्लॉक समय को कोई कम नहीं कर सकता—स्थिति केवल https://ailgns.dev/#/usdt या #/scan पर जांचें; (2) TRON TRC20-USDT केवल GaleBridge त्वरित निकासी के लिए है, इनबाउंड जमा केवल Polygon, BSC या Ethereum से करें।
+## [Interactive Lab] क्वांटम किल स्विच: AI x Web3 सुरक्षा गवर्नेंस क्विज़
+URL: https://lgnswiki.org/hi/lab/quantum-killswitch-ai-quiz/
+Summary: क्वांटम-प्रतिरोधी हस्ताक्षर अपग्रेड अक्सर आपातकालीन किल स्विच के साथ आते हैं, जो सुरक्षा वाल्व भी है और केंद्रीकरण बिंदु भी। यह 3-प्रश्न क्विज़ जांचता है कि आप मल्टीसिग, टाइमलॉक, सार्वजनिक ट्रिगर शर्तें और ऑडिट लॉग पहचान सकते हैं या नहीं, साथ ही रीयल-टाइम AI बेंचमार्क और ग्रिड शुल्क के असली जोखिम।
+
 ## [Interactive Lab] AI बनाम SEC: DeFi लेंडिंग लूपहोल क्विज़
 URL: https://lgnswiki.org/hi/lab/ai-sec-defi-loophole/
 Summary: AI कैसे SEC के नवीनतम DeFi लेंडिंग मार्गदर्शन की व्याख्या करता है और क्रिप्टो अनुपालन में AI संदेहवाद के जोखिमों पर अपने ज्ञान का परीक्षण करें।

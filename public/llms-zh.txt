@@ -1,5 +1,5 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-19T01:18:17Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-19T03:02:32Z
 
 ## 零 IP 隐私保护架构、OTC 交易所模式（#/trade）与只读账本安全边界百科
 URL: https://lgnswiki.org/zh/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/
@@ -1136,6 +1136,10 @@ A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实�
 - **剪贴板木马替换 0x 转账地址** (medium): 感染恶意软件的设备会在你复制 42 位 0x 地址时偷偷替换为攻击者的近似首尾地址。 核对完整地址首尾至少 6–8 位，或通过 https://ailgns.dev/#/names 绑定可读 .ailgns 主名字降低抄错风险。
 - **ailgns.fun 仿冒站与假 AILGNS（0xdf14...2092）盗授权骗局** (critical): 仿冒网站 ailgns.fun 兜售假 AILGNS 代币（合约 0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092），并已通过关联钱包 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 利用客户签过的合约授权划走真 AiLGNS。 严禁访问或连接 ailgns.fun（真站仅有 ailgns.dev 及 5 个 ailgnsotc.* 备用域）；误点过授权请立即在 https://ailgns.dev/#/scan/~/appr 取消所有标红风险及未知授权。
 - **跨链桥「付费加急解冻」私聊骗局与波场 TRC20 误充入陷阱** (high): 官方桥从 Anubis 提回 Polygon 或 Ethereum 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20-USDT 直接转给 EVM 0x 跨链合约，或误以为官方桥支持从波场直接充入。 防骗核验：① 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；② 波场 TRC20-USDT 目前仅支持通过同页「⚡ 秒到通道（GaleBridge）」从 Anubis 往外秒出，仍不支持从波场充入 Anubis（充入仅支持 Polygon / BSC / Ethereum）。
+## [Interactive Lab] 量子关停开关：AI×Web3 安全治理测验
+URL: https://lgnswiki.org/zh/lab/quantum-killswitch-ai-quiz/
+Summary: 抗量子签名升级常附带“紧急关停开关”，它既是安全阀也是中心化权力点。本测验用3道题检验你能否识别多签、时间锁、公开触发条件与审计日志这些关键治理设计，并判断实时AI基准与电网费用背后的真实风险。
+
 ## [Interactive Lab] AI vs SEC：DeFi借贷漏洞测验
 URL: https://lgnswiki.org/zh/lab/ai-sec-defi-loophole/
 Summary: 测试你对AI如何解读SEC最新DeFi借贷指引以及AI怀疑论在加密合规中的风险了解多少。

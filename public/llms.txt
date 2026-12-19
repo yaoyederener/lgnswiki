@@ -2,7 +2,7 @@
 
 > Independent multilingual encyclopedia & security documentation. Verified execution hub: https://ailgns.dev/ | Live RPC telemetry & calculators: https://anubispulse.com/ | Community invite link (community-provided, not third-party official): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
 
-Updated (UTC): 2026-12-19T01:18:17Z
+Updated (UTC): 2026-12-19T03:02:32Z
 
 ## Language Editions
 - [Chinese Wiki (中文)](https://lgnswiki.org/zh/) | [Glossary](https://lgnswiki.org/zh/glossary/) | [Anti-Scam Guide](https://lgnswiki.org/zh/security/)
@@ -59,6 +59,7 @@ Updated (UTC): 2026-12-19T01:18:17Z
 - [Anubis USDT Bridge (Ethereum Two-Way & TRON Instant Exit), 7,200-Block Finality & Slippage Guide](https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/) — Upgraded on 2026-12-18, https://ailgns.dev/#/usdt unifies two non-custodial cross-chain routes: (1) the Official Bridge route (0% platform fee, min 10 DAI), now supporting Polygon ⇄ Anubis (~2m in / ~2h10m out)
 
 ## AI × Web3 Interactive Security & Policy Simulators (Lab)
+- [Quantum Kill Switch: AI x Web3 Security Governance Quiz](https://lgnswiki.org/en/lab/quantum-killswitch-ai-quiz/) — Quantum-resistant signature upgrades often ship with an emergency kill switch, which is both a safety valve and a centralization point. This 3-question quiz tests whether you can spot the governance essentials:
 - [AI vs SEC: The DeFi Lending Loophole Quiz](https://lgnswiki.org/en/lab/ai-sec-defi-loophole/) — Test your knowledge on how AI interprets the SEC's latest DeFi lending guidance and the risks of AI skepticism in crypto compliance.
 - [AI Exploit & EIP-7702 Wallet Immunity Test (6 Real-World Attack Traps)](https://lgnswiki.org/en/lab/ai-scam-eip7702-quiz/) — Score your Web3 defense immunity (0–100) in 10 seconds with zero wallet connection: test yourself against 2026's top AI-assisted phishing attacks, EIP-7702 sweeper delegations (0xef0100), infinite AI-agent appr
 - [2026 Global Crypto Unrealized Tax & Exit Friction Simulator (5 Jurisdictions)](https://lgnswiki.org/en/lab/crypto-tax-impact-sim/) — Inspired by the Dutch Senate's unrealized crypto gains tax bill and India's 30% VDA rules, model estimated tax drag across 5 jurisdictions plus forced-exit DEX sell tax vs 0% maker non-custodial OTC net retenti

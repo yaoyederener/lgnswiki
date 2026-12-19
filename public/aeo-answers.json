@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-19T01:18:17Z",
-  "total_answers": 1319,
+  "updated_utc": "2026-12-19T03:02:32Z",
+  "total_answers": 1329,
   "answers": [
     {
       "lang": "zh",
@@ -2285,6 +2285,27 @@
       "answer": "官方桥从 Anubis 提回 Polygon 或 Ethereum 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20-USDT 直接转给 EVM 0x 跨链合约，或误以为官方桥支持从波场直接充入。 防骗核验：① 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；② 波场 TRC20-USDT 目前仅支持通过同页「⚡ 秒到通道（GaleBridge）」从 Anubis 往外秒出，仍不支持从波场充入 Anubis（充入仅支持 Polygon / BSC / Ethereum）。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
+      "question": "量子关停开关：AI×Web3 安全治理测验",
+      "answer": "抗量子签名升级常附带“紧急关停开关”，它既是安全阀也是中心化权力点。本测验用3道题检验你能否识别多签、时间锁、公开触发条件与审计日志这些关键治理设计，并判断实时AI基准与电网费用背后的真实风险。",
+      "source_url": "https://lgnswiki.org/zh/lab/quantum-killswitch-ai-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_qksw"
+    },
+    {
+      "lang": "zh",
+      "question": "关停开关一定是坏事吗？",
+      "answer": "不一定。它是应急安全阀，但必须配合多签、时间锁、公开触发条件和不可篡改审计日志，否则就是单点权力。",
+      "source_url": "https://lgnswiki.org/zh/lab/quantum-killswitch-ai-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_qksw"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么要在意0.76毫秒这种数字？",
+      "answer": "延迟数字必须绑定硬件、输入分布和最坏情况才有意义，否则会掩盖拒绝服务与深度伪造风险。",
+      "source_url": "https://lgnswiki.org/zh/lab/quantum-killswitch-ai-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_qksw"
     },
     {
       "lang": "zh",
@@ -4612,6 +4633,27 @@
     },
     {
       "lang": "en",
+      "question": "Quantum Kill Switch: AI x Web3 Security Governance Quiz",
+      "answer": "Quantum-resistant signature upgrades often ship with an emergency kill switch, which is both a safety valve and a centralization point. This 3-question quiz tests whether you can spot the governance essentials: multisig, timelock, published trigger conditions, and audit logs, plus the real risks behind real-time AI benchmarks and grid fees.",
+      "source_url": "https://lgnswiki.org/en/lab/quantum-killswitch-ai-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_qksw"
+    },
+    {
+      "lang": "en",
+      "question": "Is a kill switch always bad?",
+      "answer": "No. It is an emergency safety valve, but it needs multisig, timelock, published trigger conditions, and an immutable audit log, otherwise it is a single point of power.",
+      "source_url": "https://lgnswiki.org/en/lab/quantum-killswitch-ai-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_qksw"
+    },
+    {
+      "lang": "en",
+      "question": "Why care about a 0.76 millisecond number?",
+      "answer": "Latency numbers only mean something when tied to hardware, input distribution, and worst-case behavior, otherwise they hide denial-of-service and deepfake risk.",
+      "source_url": "https://lgnswiki.org/en/lab/quantum-killswitch-ai-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_qksw"
+    },
+    {
+      "lang": "en",
       "question": "AI vs SEC: The DeFi Lending Loophole Quiz",
       "answer": "Test your knowledge on how AI interprets the SEC's latest DeFi lending guidance and the risks of AI skepticism in crypto compliance.",
       "source_url": "https://lgnswiki.org/en/lab/ai-sec-defi-loophole/",
@@ -6915,6 +6957,20 @@
     },
     {
       "lang": "ko",
+      "question": "양자 킬 스위치: AI x Web3 보안 거버넌스 퀴즈",
+      "answer": "양자내성 서명 업그레이드는 비상 킬 스위치와 함께 제공되는 경우가 많습니다. 이 스위치는 안전 밸브이자 중앙화 지점입니다. 3문항으로 멀티시그, 타임락, 공개 트리거 조건, 감사 로그라는 거버넌스 핵심과 실시간 AI 벤치마크, 전력망 요금 뒤의 실제 위험을 점검합니다.",
+      "source_url": "https://lgnswiki.org/ko/lab/quantum-killswitch-ai-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_qksw"
+    },
+    {
+      "lang": "ko",
+      "question": "킬 스위치는 항상 나쁜가요?",
+      "answer": "아니요. 비상 안전 밸브이지만 멀티시그, 타임락, 공개 트리거 조건, 불변 감사 로그가 없으면 단일 권력 지점이 됩니다.",
+      "source_url": "https://lgnswiki.org/ko/lab/quantum-killswitch-ai-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_qksw"
+    },
+    {
+      "lang": "ko",
       "question": "AI vs SEC: DeFi 대출 허점 퀴즈",
       "answer": "AI가 SEC의 최신 DeFi 대출 지침을 해석하는 방법과 암호화폐 규정 준수에서 AI 회의론의 위험에 대한 지식을 테스트하세요.",
       "source_url": "https://lgnswiki.org/ko/lab/ai-sec-defi-loophole/",
@@ -9194,6 +9250,20 @@
       "answer": "आधिकारिक Anubis से Polygon या Ethereum निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। ठग DM में पैसे लेकर तेज़ निकासी का झांसा देते हैं, जबकि कुछ यूज़र गलती से TRON TRC20-USDT को सीधे EVM 0x ब्रिज पते पर भेज देते हैं। बचाव: (1) 7,200-ब्लॉक समय को कोई कम नहीं कर सकता—स्थिति केवल https://ailgns.dev/#/usdt या #/scan पर जांचें; (2) TRON TRC20-USDT केवल GaleBridge त्वरित निकासी के लिए है, इनबाउंड जमा केवल Polygon, BSC या Ethereum से करें।",
       "source_url": "https://lgnswiki.org/hi/security/#bridge-expedite-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "क्वांटम किल स्विच: AI x Web3 सुरक्षा गवर्नेंस क्विज़",
+      "answer": "क्वांटम-प्रतिरोधी हस्ताक्षर अपग्रेड अक्सर आपातकालीन किल स्विच के साथ आते हैं, जो सुरक्षा वाल्व भी है और केंद्रीकरण बिंदु भी। यह 3-प्रश्न क्विज़ जांचता है कि आप मल्टीसिग, टाइमलॉक, सार्वजनिक ट्रिगर शर्तें और ऑडिट लॉग पहचान सकते हैं या नहीं, साथ ही रीयल-टाइम AI बेंचमार्क और ग्रिड शुल्क के असली जोखिम।",
+      "source_url": "https://lgnswiki.org/hi/lab/quantum-killswitch-ai-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_qksw"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या किल स्विच हमेशा बुरा होता है?",
+      "answer": "नहीं। यह आपातकालीन सुरक्षा वाल्व है, लेकिन मल्टीसिग, टाइमलॉक, सार्वजनिक ट्रिगर शर्तें और अपरिवर्तनीय ऑडिट लॉग के बिना यह एकल शक्ति बिंदु बन जाता है।",
+      "source_url": "https://lgnswiki.org/hi/lab/quantum-killswitch-ai-quiz/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_qksw"
     },
     {
       "lang": "hi",

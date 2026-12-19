@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-19T01:18:17Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-19T03:02:32Z
 
 ## 무IP 개인정보 보호 아키텍처, OTC 거래소 모드(#/trade) 및 읽기 전용 원장(#/scan) 가이드
 URL: https://lgnswiki.org/ko/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/
@@ -1109,6 +1109,10 @@ A: 이더리움 메인넷 구형 USDT 컨트랙트는 기존 승인 잔여치가
 - **클립보드 악성코드 주소 변조** (medium): 복사한 0x 주소를 유사한 공격자 주소로 몰래 바꿔치기하는 수법입니다. 앞뒤 6~8자리를 반드시 대조하고 .ailgns 도메인을 활용하세요.
 - **ailgns.fun 피싱 사이트 및 가짜 AILGNS(0xdf14...2092) 승인 탈취** (critical): 피싱 사이트 ailgns.fun은 가짜 AILGNS(0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092)를 판매하며 경고 지갑 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 로 기존 승인을 악용해 실제 AiLGNS를 탈취합니다. ailgns.fun 접속 및 서명을 절대 금지하며(공식 도메인: ailgns.dev 및 5개 ailgnsotc.* 미러), 이미 승인했다면 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요.
 - **크로스체인 브릿지 '유료 가속 해제' DM 사기 및 TRON TRC20 오입금 함정** (high): 공식 Anubis→Polygon·Ethereum 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속을 제안하며 시드나 수수료를 요구합니다. 또한 일부 이용자가 TRON TRC20-USDT를 EVM 0x 브릿지 주소로 직접 입금하려다 자산을 잃는 위험이 있습니다. 방어 수칙: ① 7,200블록 확정은 누구도 앞당길 수 없으며 https://ailgns.dev/#/usdt 또는 #/scan 에서만 조회하세요; ② TRON TRC20-USDT는 GaleBridge 즉시 출금 전용이며 Anubis 입금은 Polygon·BSC·Ethereum만 지원됩니다.
+## [Interactive Lab] 양자 킬 스위치: AI x Web3 보안 거버넌스 퀴즈
+URL: https://lgnswiki.org/ko/lab/quantum-killswitch-ai-quiz/
+Summary: 양자내성 서명 업그레이드는 비상 킬 스위치와 함께 제공되는 경우가 많습니다. 이 스위치는 안전 밸브이자 중앙화 지점입니다. 3문항으로 멀티시그, 타임락, 공개 트리거 조건, 감사 로그라는 거버넌스 핵심과 실시간 AI 벤치마크, 전력망 요금 뒤의 실제 위험을 점검합니다.
+
 ## [Interactive Lab] AI vs SEC: DeFi 대출 허점 퀴즈
 URL: https://lgnswiki.org/ko/lab/ai-sec-defi-loophole/
 Summary: AI가 SEC의 최신 DeFi 대출 지침을 해석하는 방법과 암호화폐 규정 준수에서 AI 회의론의 위험에 대한 지식을 테스트하세요.
