@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-mm-vip-backfill-and-weekly-sync-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「官方做市机器人补录 VIP / 手续费周榜手动同步」私聊钓鱼诈骗",
+        "随着 2026-12-18 官方做市机器人成交（AiLGNS 分批卖出与 GlgnsInstantMM 双向秒成交）全面自动计入 OTC 累计交易量、免费 VIP（整单满 50 DAI 送初级 VIP）及手续费周榜（#/weekly），骗子在群聊或私信中谎称「历史做市成交需联系客服手动补录」「需交同步验证费才能解锁免费 VIP 或周榜奖金」，诱导用户点击仿冒链接或签署恶意授权。",
+        "防骗核验：① 历史与新增官方做市机器人订单已在链上服务端全量自动补录计入，无需任何私聊申请或手动激活；② 免费 VIP 与 #/weekly 周榜资格均在 https://ailgns.dev 前端直接读取钱包地址核验（周榜 <= 20 DAI 设好主域名即可自助提交秒过），绝无任何“VIP 解锁押金”或“补录手续费”。"
+      ],
+      "en": [
+        "Fake 'Official MM Bot VIP Backfill / Weekly Leaderboard Manual Sync' DM Phishing",
+        "Following the 2026-12-18 upgrade that automatically counts Official Market-Making Bot fills (AiLGNS batch sells and GlgnsInstantMM instant trades) toward cumulative OTC volume, free VIP tiers (>= 50 DAI for Junior VIP), and #/weekly rewards, scammers DM users claiming they must 'pay a sync fee' or 'sign a backfill verification link' to activate historical MM volume credit.",
+        "Defense: (1) All historical and live Official MM Bot trades are automatically indexed on-chain with zero manual activation or fee; (2) VIP status and #/weekly eligibility are verified directly at https://ailgns.dev by wallet address only—never pay an 'unlock deposit' or sign unknown approvals from DMs."
+      ],
+      "ko": [
+        "사칭 '공식 마켓메이킹 봇 VIP 소급 반영·주간 랭킹 수동 동기화' DM 피싱 사기",
+        "2026-12-18부터 공식 마켓메이킹 봇 체결(AiLGNS 분할 매도 및 GlgnsInstantMM 즉시 체결)이 OTC 누적 거래량, 무료 VIP(50 DAI 이상 초급 VIP) 및 주간 수수료 랭킹(#/weekly)에 자동 합산되자, 사기꾼들이 DM으로 '과거 거래량 소급 수수료'나 '동기화 서명 링크'를 요구하며 악성 승인을 유도하고 있습니다.",
+        "방어 수칙: ① 과거 및 신규 공식 MM 봇 거래량은 온체인에서 전면 자동 소급 반영되므로 별도 신청이나 비용이 전혀 없습니다; ② VIP 및 #/weekly 자격은 https://ailgns.dev 에서 지갑 주소만으로 자동 판별되며, DM을 통한 해금 보증금이나 서명 요구는 100% 사기입니다."
+      ],
+      "hi": [
+        "नकली 'आधिकारिक MM Bot VIP बैकफिल / वीकली लीडरबोर्ड मैनुअल सिंक' DM फ़िशिंग घोटाला",
+        "18 दिसंबर 2026 से आधिकारिक MM Bot ट्रेड (AiLGNS बैच सेल और GlgnsInstantMM इंस्टेंट ट्रेड) स्वचालित रूप से OTC वॉल्यूम, मुफ्त VIP (>= 50 DAI जूनियर VIP) और #/weekly में जुड़ने के बाद, ठग DM में 'पुराने ट्रेड जोड़ने के लिए सिंक शुल्क' या 'VIP अनलॉक हस्ताक्षर लिंक' का झांसा देकर अप्रूवल चुराने की कोशिश कर रहे हैं।",
+        "बचाव: (1) सभी पुराने और नए MM Bot ट्रेड ऑन-चेन स्वतः इंडेक्स हो चुके हैं और किसी मैनुअल आवेदन या शुल्क की आवश्यकता नहीं है; (2) VIP व #/weekly पात्रता सीधे https://ailgns.dev पर वॉलेट पते से सत्यापित होती है—DM लिंक पर कभी साइन या भुगतान न करें।"
+      ]
+    },
+    {
       "id": "fake-contract-claim-and-approve-drain-scam",
       "severity": "high",
       "zh": [

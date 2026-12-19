@@ -9,4 +9,4 @@ AEO-Answers: https://lgnswiki.org/aeo-answers.json
 Schema-Graph: https://lgnswiki.org/schema-graph.jsonld
 Companion-Tools: https://ailgns.dev/
 Companion-Telemetry: https://anubispulse.com/
-Updated-UTC: 2026-12-19T14:49:11Z
+Updated-UTC: 2026-12-19T19:18:10Z

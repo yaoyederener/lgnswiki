@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-19T14:49:11Z",
-  "total_answers": 1393,
+  "updated_utc": "2026-12-19T19:18:10Z",
+  "total_answers": 1401,
   "answers": [
     {
       "lang": "zh",
@@ -378,7 +378,7 @@
     {
       "lang": "zh",
       "question": "为什么 LGNS 池和 gLGNS 池不能合并成一个大池统一算分红？",
-      "answer": "LGNS 为 9 位精度而 gLGNS 为 18 位精度，且两池官方排放年化差异显著（截至 2026-12-19 04:30 UTC：LGNS 池粗算约 51.3%，gLGNS 池粗算约 226.9%）。单池严格隔离核算通过 RPC 回执将每笔领息精确归属对应 pair 合约，确保账目公平且可逐 wei 对账。",
+      "answer": "LGNS 为 9 位精度而 gLGNS 为 18 位精度，且两池官方排放年化差异显著（截至 2026-12-19 16:30 UTC：LGNS 池粗算约 49.9%，gLGNS 池粗算约 226.1%）。单池严格隔离核算通过 RPC 回执将每笔领息精确归属对应 pair 合约，确保账目公平且可逐 wei 对账。",
       "source_url": "https://lgnswiki.org/zh/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -420,7 +420,7 @@
     {
       "lang": "zh",
       "question": "AiLGNS、gLGNS 和 LGNS 之间有固定兑换比例吗？怎么互相转换最省费？",
-      "answer": "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-19 04:30 UTC 参考：1 AiLGNS ≈ 927.42 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。",
+      "answer": "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-19 16:30 UTC 参考：1 AiLGNS ≈ 928.08 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -462,7 +462,7 @@
     {
       "lang": "zh",
       "question": "AiLGNS ⇄ gLGNS ⇄ LGNS 换算与 OTC 闪兑（#/otc/swap）、盘口价格保护及钱包隐身代币排查百科",
-      "answer": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-19 04:30 UTC Epoch 12 快照：1 AiLGNS ≈ 927.42 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 85,214.66 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
+      "answer": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-19 16:30 UTC Epoch 12 快照：1 AiLGNS ≈ 928.08 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 85,275.70 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -2050,6 +2050,20 @@
     },
     {
       "lang": "zh",
+      "question": "What is TRON TRC20-USDT GaleBridge Outbound & Base58Check Guard?",
+      "answer": "2026-12-18 在 ailgns.dev/#/usdt「⚡ 秒到通道」上线的波场（TRC20-USDT，池深超 160 万 U）约 20 秒出金机制：仅支持从 Anubis 单向转出至 TRON（不支持从波场直接充入），前端强制校验 34 位 T 开头地址与离线 Base58Check 校验码防止转错，单笔含 0.3% 本站服务费并自动提示固定能量费 5 USDT（小额推荐改走 Polygon 或 BSC）。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#tron-trc20-base58check-bridge",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「官方做市机器人补录 VIP / 手续费周榜手动同步」私聊钓鱼诈骗",
+      "answer": "随着 2026-12-18 官方做市机器人成交（AiLGNS 分批卖出与 GlgnsInstantMM 双向秒成交）全面自动计入 OTC 累计交易量、免费 VIP（整单满 50 DAI 送初级 VIP）及手续费周榜（#/weekly），骗子在群聊或私信中谎称「历史做市成交需联系客服手动补录」「需交同步验证费才能解锁免费 VIP 或周榜奖金」，诱导用户点击仿冒链接或签署恶意授权。 防骗核验：① 历史与新增官方做市机器人订单已在链上服务端全量自动补录计入，无需任何私聊申请或手动激活；② 免费 VIP 与 #/weekly 周榜资格均在 https://ailgns.dev 前端直接读取钱包地址核验（周榜 <= 20 DAI 设好主域名即可自助提交秒过），绝无任何“VIP 解锁押金”或“补录手续费”。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-mm-vip-backfill-and-weekly-sync-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "外部仿冒站点恶意授权导致「自动领币换 DAI 转走」及跨链后被盗骗局",
       "answer": "近期部分用户反馈「曾授权过某网页后，数千枚代币被非本人操作从合约领出换成 DAI 转走」或「刚做完跨链资金就被划走」。实际上无管理员非托管工具仅请求单次精确额度，绝不会暗中代领或换币转出；此类资产流失几乎均源于此前在外部高仿钓鱼网页签过无限 approve / Permit2 授权或被植入恶意 EIP-7702 扫币委托。 防骗核验：① 立即停止向涉事钱包转入任何气体费或代币；② 打开 https://ailgns.dev/#/scan 使用顶部「🔑 授权检查」逐一撤销风险与未知合约授权并排查 7702 委托；③ 若助记词或私钥疑似泄露，务必迁移至全新助记词钱包。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-contract-claim-and-approve-drain-scam",
@@ -2856,7 +2870,7 @@
     {
       "lang": "en",
       "question": "Why are the LGNS and gLGNS carpool rewards calculated separately?",
-      "answer": "LGNS uses 9 decimals while gLGNS uses 18 decimals, and their Gauge APRs differ significantly (~51.3% gross vs ~226.9% gross as of 2026-12-19 04:30 UTC). RPC receipt verification binds every claim and Turbine unlock to its exact pair contract.",
+      "answer": "LGNS uses 9 decimals while gLGNS uses 18 decimals, and their Gauge APRs differ significantly (~49.9% gross vs ~226.1% gross as of 2026-12-19 16:30 UTC). RPC receipt verification binds every claim and Turbine unlock to its exact pair contract.",
       "source_url": "https://lgnswiki.org/en/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -2898,7 +2912,7 @@
     {
       "lang": "en",
       "question": "Is there a fixed exchange rate between AiLGNS, gLGNS, and LGNS?",
-      "answer": "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-19 04:30 UTC snapshot: 1 AiLGNS ≈ 927.42 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax.",
+      "answer": "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-19 16:30 UTC snapshot: 1 AiLGNS ≈ 928.08 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -2940,7 +2954,7 @@
     {
       "lang": "en",
       "question": "AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide",
-      "answer": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-19 04:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 927.42 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,214.66 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
+      "answer": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-19 16:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 928.08 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,275.70 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -4507,6 +4521,20 @@
     },
     {
       "lang": "en",
+      "question": "What is TRON TRC20-USDT GaleBridge Outbound & Base58Check Guard?",
+      "answer": "The TRON TRC20-USDT fast-exit route integrated into ailgns.dev/#/usdt on 2026-12-18 via GaleBridge (>1.6M USDT liquidity, ~20s settlement): outbound-only from Anubis to TRON (inbound TRON deposits are not supported), enforces a 34-character T-address input with offline Base58Check checksum verification to prevent misdirected transfers, charges a unified 0.3% site fee, and warns users of TRON's fixed 5 USDT energy fee (recommending Polygon/BSC for smaller exits).",
+      "source_url": "https://lgnswiki.org/en/glossary/#tron-trc20-base58check-bridge",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Official MM Bot VIP Backfill / Weekly Leaderboard Manual Sync' DM Phishing",
+      "answer": "Following the 2026-12-18 upgrade that automatically counts Official Market-Making Bot fills (AiLGNS batch sells and GlgnsInstantMM instant trades) toward cumulative OTC volume, free VIP tiers (>= 50 DAI for Junior VIP), and #/weekly rewards, scammers DM users claiming they must 'pay a sync fee' or 'sign a backfill verification link' to activate historical MM volume credit. Defense: (1) All historical and live Official MM Bot trades are automatically indexed on-chain with zero manual activation or fee; (2) VIP status and #/weekly eligibility are verified directly at https://ailgns.dev by wallet address only—never pay an 'unlock deposit' or sign unknown approvals from DMs.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-mm-vip-backfill-and-weekly-sync-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Malicious Phishing Approval Causing Unauthorized 'Claim, Swap to DAI & Drain' After Bridging",
       "answer": "Users occasionally report tokens being claimed from a contract, swapped into DAI, and forwarded out without consent right after trading or bridging. Non-custodial, adminless routers only request exact per-trade allowances and cannot silently drain wallets; these thefts trace back to prior unlimited ERC-20 approve, Permit2, or malicious EIP-7702 sweeper signatures granted on lookalike phishing sites. Defense: (1) Stop depositing any gas or tokens into the affected wallet; (2) Open https://ailgns.dev/#/scan and run Approval Check to revoke unknown or flagged spender contracts and check EIP-7702 delegations; (3) If seed phrases or private keys may be exposed, migrate remaining funds to a brand-new wallet immediately.",
       "source_url": "https://lgnswiki.org/en/security/#fake-contract-claim-and-approve-drain-scam",
@@ -5306,7 +5334,7 @@
     {
       "lang": "ko",
       "question": "왜 LGNS 풀과 gLGNS 풀의 배당을 따로 계산하나요?",
-      "answer": "LGNS는 9자리, gLGNS는 18자리 소수점을 사용하며 풀별 연이율(2026-12-19 04:30 UTC 기준 LGNS 약 51.3% vs gLGNS 약 226.9%)이 크게 다르기 때문입니다. RPC 영수증 검증으로 풀별 수익을 완전히 분리합니다.",
+      "answer": "LGNS는 9자리, gLGNS는 18자리 소수점을 사용하며 풀별 연이율(2026-12-19 16:30 UTC 기준 LGNS 약 49.9% vs gLGNS 약 226.1%)이 크게 다르기 때문입니다. RPC 영수증 검증으로 풀별 수익을 완전히 분리합니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -5348,7 +5376,7 @@
     {
       "lang": "ko",
       "question": "AiLGNS, gLGNS, LGNS 간에 고정 교환 비율이 있나요?",
-      "answer": "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-19 04:30 UTC 기준 1 AiLGNS ≈ 927.42 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.",
+      "answer": "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-19 16:30 UTC 기준 1 AiLGNS ≈ 928.08 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -5390,7 +5418,7 @@
     {
       "lang": "ko",
       "question": "AiLGNS·gLGNS·LGNS 환산, OTC 스왑(#/otc/swap), 호가창 가격 보호 및 지갑 토큰 미표시 해결 백과",
-      "answer": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-19 04:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 927.42 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 85,214.66 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
+      "answer": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-19 16:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 928.08 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 85,275.70 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -6943,6 +6971,20 @@
     },
     {
       "lang": "ko",
+      "question": "What is TRON TRC20-USDT GaleBridge Outbound & Base58Check Guard?",
+      "answer": "2026-12-18 ailgns.dev/#/usdt '⚡ 즉시 채널(GaleBridge)'에 추가된 트론(TRC20-USDT, 풀 깊이 160만 U 이상, 약 20초 정산) 출금 경로입니다. Anubis에서 TRON으로의 단방향 출금만 지원하며(TRON에서 직접 입금은 미지원), 오송금 방지를 위해 T로 시작하는 34자리 주소 및 오프라인 Base58Check 체크섬을 검증하고 0.3% 서비스 수수료와 고정 5 USDT 에너지 비용(소액은 Polygon/BSC 권장)을 안내합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#tron-trc20-base58check-bridge",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "사칭 '공식 마켓메이킹 봇 VIP 소급 반영·주간 랭킹 수동 동기화' DM 피싱 사기",
+      "answer": "2026-12-18부터 공식 마켓메이킹 봇 체결(AiLGNS 분할 매도 및 GlgnsInstantMM 즉시 체결)이 OTC 누적 거래량, 무료 VIP(50 DAI 이상 초급 VIP) 및 주간 수수료 랭킹(#/weekly)에 자동 합산되자, 사기꾼들이 DM으로 '과거 거래량 소급 수수료'나 '동기화 서명 링크'를 요구하며 악성 승인을 유도하고 있습니다. 방어 수칙: ① 과거 및 신규 공식 MM 봇 거래량은 온체인에서 전면 자동 소급 반영되므로 별도 신청이나 비용이 전혀 없습니다; ② VIP 및 #/weekly 자격은 https://ailgns.dev 에서 지갑 주소만으로 자동 판별되며, DM을 통한 해금 보증금이나 서명 요구는 100% 사기입니다.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-mm-vip-backfill-and-weekly-sync-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "외부 피싱 사이트 악성 승인으로 인한 '무단 보상 수령·DAI 환전 유출' 및 브리지 직후 탈취 사기",
       "answer": "일부 사용자가 거래나 브리지 직후 본인 조작 없이 수천 개 토큰이 컨트랙트에서 인출·DAI로 스왑되어 알 수 없는 주소로 전송되었다고 제보합니다. 관리자가 없는 비수탁 도구는 단건 정확 수량만 승인받아 임의 인출이 불가능하며, 실제 원인은 과거 사칭 피싱 사이트에서 서명한 무한 approve·Permit2 또는 악성 EIP-7702 위임입니다. 방어 수칙: ① 피해 지갑으로 가스비나 토큰 추가 입금을 즉시 중단하세요; ② https://ailgns.dev/#/scan 의 승인 점검에서 위험·미확인 컨트랙트 권한과 7702 위임을 즉시 취소하세요; ③ 니모닉·개인키 유출이 의심되면 새 니모닉 지갑으로 잔여 자산을 옮기세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-contract-claim-and-approve-drain-scam",
@@ -7714,7 +7756,7 @@
     {
       "lang": "hi",
       "question": "LGNS और gLGNS पूल का हिसाब अलग-अलग क्यों रखा जाता है?",
-      "answer": "LGNS 9 डेसीमल और gLGNS 18 डेसीमल का है तथा दोनों के Gauge APR बहुत अलग हैं (19 दिसंबर 2026 04:30 UTC पर ~51.3% बनाम ~226.9% ग्रॉस)। RPC रसीद जांच हर पेयर की आय को पूरी तरह अलग रखती है।",
+      "answer": "LGNS 9 डेसीमल और gLGNS 18 डेसीमल का है तथा दोनों के Gauge APR बहुत अलग हैं (19 दिसंबर 2026 16:30 UTC पर ~49.9% बनाम ~226.1% ग्रॉस)। RPC रसीद जांच हर पेयर की आय को पूरी तरह अलग रखती है।",
       "source_url": "https://lgnswiki.org/hi/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -7756,7 +7798,7 @@
     {
       "lang": "hi",
       "question": "क्या AiLGNS, gLGNS और LGNS के बीच कोई निश्चित विनिमय दर है?",
-      "answer": "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-19 04:30 UTC संदर्भ: 1 AiLGNS ≈ 927.42 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।",
+      "answer": "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-19 16:30 UTC संदर्भ: 1 AiLGNS ≈ 928.08 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -7798,7 +7840,7 @@
     {
       "lang": "hi",
       "question": "AiLGNS, gLGNS और LGNS रूपांतरण, OTC स्वैप (#/otc/swap), ऑर्डरबुक प्राइस गार्ड व वॉलेट टोकन गाइड",
-      "answer": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-19 04:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 927.42 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,214.66 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
+      "answer": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-19 16:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 928.08 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,275.70 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -9348,6 +9390,20 @@
       "answer": "आधिकारिक AWAKE HELIX गवर्नेंस पोर्टल पर प्रति Epoch तय होने वाले वोटिंग रिवॉर्ड, जिन्हें मूल वोटिंग वॉलेट से स्वयं क्लेम किया जाता है; कम्युनिटी एक्सप्लोरर केवल रीड-ओनली रिकॉर्ड दिखाता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#veailgns-epoch-reward-claim",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is TRON TRC20-USDT GaleBridge Outbound & Base58Check Guard?",
+      "answer": "18 दिसंबर 2026 को ailgns.dev/#/usdt के '⚡ इंस्टेंट चैनल (GaleBridge)' पर जोड़ा गया TRON TRC20-USDT आउटबाउंड रूट (>1.6M USDT पूल, ~20 सेकंड सेटलमेंट): यह केवल Anubis से TRON निकासी का समर्थन करता है (TRON से सीधी जमा समर्थित नहीं), गलत ट्रांसफर रोकने के लिए 34-अक्षर T-पते व ऑफ़लाइन Base58Check चेकसम की जांच करता है, 0.3% साइट शुल्क लेता है और फिक्स्ड 5 USDT एनर्जी शुल्क की चेतावनी देता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#tron-trc20-base58check-bridge",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'आधिकारिक MM Bot VIP बैकफिल / वीकली लीडरबोर्ड मैनुअल सिंक' DM फ़िशिंग घोटाला",
+      "answer": "18 दिसंबर 2026 से आधिकारिक MM Bot ट्रेड (AiLGNS बैच सेल और GlgnsInstantMM इंस्टेंट ट्रेड) स्वचालित रूप से OTC वॉल्यूम, मुफ्त VIP (>= 50 DAI जूनियर VIP) और #/weekly में जुड़ने के बाद, ठग DM में 'पुराने ट्रेड जोड़ने के लिए सिंक शुल्क' या 'VIP अनलॉक हस्ताक्षर लिंक' का झांसा देकर अप्रूवल चुराने की कोशिश कर रहे हैं। बचाव: (1) सभी पुराने और नए MM Bot ट्रेड ऑन-चेन स्वतः इंडेक्स हो चुके हैं और किसी मैनुअल आवेदन या शुल्क की आवश्यकता नहीं है; (2) VIP व #/weekly पात्रता सीधे https://ailgns.dev पर वॉलेट पते से सत्यापित होती है—DM लिंक पर कभी साइन या भुगतान न करें।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-mm-vip-backfill-and-weekly-sync-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

@@ -670,6 +670,13 @@
           "name": "veAiLGNS Epoch Voting Rewards",
           "description": "Weekly governance incentives settled per Epoch on the official AWAKE HELIX portal, claimed directly by the original voting wallet; community explorers display read-only lock records only.",
           "url": "https://lgnswiki.org/en/glossary/#veailgns-epoch-reward-claim"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "tron-trc20-base58check-bridge",
+          "name": "TRON TRC20-USDT GaleBridge Outbound & Base58Check Guard",
+          "description": "The TRON TRC20-USDT fast-exit route integrated into ailgns.dev/#/usdt on 2026-12-18 via GaleBridge (>1.6M USDT liquidity, ~20s settlement): outbound-only from Anubis to TRON (inbound TRON deposits are not supported), enforces a 34-character T-address input with offline Base58Check checksum verification to prevent misdirected transfers, charges a unified 0.3% site fee, and warns users of TRON's fixed 5 USDT energy fee (recommending Polygon/BSC for smaller exits).",
+          "url": "https://lgnswiki.org/en/glossary/#tron-trc20-base58check-bridge"
         }
       ]
     }
