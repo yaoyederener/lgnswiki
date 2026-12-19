@@ -2,6 +2,209 @@
   "version": 1,
   "entries": [
     {
+      "slug": "anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status",
+      "section": "basics",
+      "updated": "2026-12-19",
+      "infobox": [
+        [
+          "Core Topic",
+          "Yield Variance · veAiLGNS Epoch Claims · Referral Tree · Genesis Supply"
+        ],
+        [
+          "veAiLGNS Claim Venue",
+          "Official awakehelix.io Governance (Self-Custody per Epoch)"
+        ],
+        [
+          "Genesis Cap Status",
+          "10,000 Genesis .ailgns Names Fully Minted on 2026-11-21"
+        ],
+        [
+          "Current Minting",
+          "Standard .ailgns Names Only (from 5 DAI/yr via #/names)"
+        ],
+        [
+          "Hashrate Contract",
+          "PowerLedger participate(uint256) (Caller Wallet Only)"
+        ],
+        [
+          "Audit & Revoke",
+          "https://ailgns.dev/#/scan -> Approval Check (Read-Only)"
+        ]
+      ],
+      "keywords": [
+        "为什么今天分红比昨天少 LP 排放波动 稀释",
+        "veAiLGNS 每周投票奖励 在哪里领取 awakehelix",
+        "原网体买算力 上级能拿奖励吗 PowerLedger",
+        "创世域名怎么注册 前10000枚已售罄 二级市场",
+        "Anubis daily reward variance veAiLGNS voting claim genesis domain cap",
+        "Anubis 일일 배당 변동 veAiLGNS 투표 보상 수령 제네시스 도메인",
+        "अनूबिस दैनिक रिवॉर्ड अंतर veAiLGNS वोटिंग क्लेम जेनेसिस डोमेन"
+      ],
+      "action_url": "https://ailgns.dev/#/scan",
+      "locales": {
+        "zh": {
+          "title": "Anubis 生态每日分红波动原理、veAiLGNS 每周投票奖励领取、原网体买算力与创世域名注册现状百科",
+          "summary": "随着 Anubis 公链（Chain ID 6714）AWAKE HELIX 与 Origin DeFi 生态用户增长，社区最常困惑四类基础机制：① 为什么今天的 LP 排放或分红比昨天少；② veAiLGNS 每周投票奖励在哪里领取；③ 用原网体钱包买算力时，上级能否拿到对应协议奖励；④ 创世 .ailgns 域名现在还能不能直接注册。中立开放百科 lgnswiki.org 依据链上合约机制与历史里程碑逐一客观拆解，并附带授权异常转走的自查急救边界（链上实时盘口与收益测算请参考独立情报站 anubispulse.com）。",
+          "sections": [
+            [
+              "一、为什么今天的分红（LP 排放）有时比昨天少？三大链上动态变量",
+              "无论是官方 Gauge 池直接质押还是参与社区非托管工具的 LP 拼车，每日可领取的 AiLGNS 排放并非固定日息，而是受三项公开链上变量实时影响：① 池内总质押 TVL 稀释效应：当大量新资金在最近 24 小时进入同一流动性池（例如某高息池总锁仓上升），单位 LP 在该池中的份额占比同步下降，单笔仓位分到的绝对排放枚数随之摊薄；② Epoch 投票权重轮换：AWAKE HELIX 官方每周按 veAiLGNS 投票结果重新分配各池排放权重（Epoch 12 期间高息池与基础池权重各异），权重调整会直接反映在次日排放速度上；③ 分红结算窗口与在池毫秒加权：在 541 分账机制下，每次收割严格按本轮时间窗内各份额真实在池时长与有效 LP 精确分配，因此「昨天」与「今天」在区块间隔、收割触发间隔与市场币价波动上的差异，都会让每日可见分红出现正常起伏。"
+            ],
+            [
+              "二、veAiLGNS 每周投票奖励在哪里领取？与只读账本的职责分工",
+              "很多新手混淆了「LP 流动性排放」与「veAiLGNS 治理投票奖励」的领取入口：① veAiLGNS 治理投票奖励（包含对应 Epoch 的手续费分配或投票激励）统一在官方 AWAKE HELIX 协议治理与投票页面（awakehelix.io）按 Epoch 周期结算；② 用户必须连接当初执行锁仓并投出选票的原钱包，在当前 Epoch 结束后于官方投票/奖励页面自助点击领取，第三方站点不会代领也不会托管用户的 veAiLGNS 锁仓凭证；③ 只读中文账本 https://ailgns.dev/#/scan 则负责把链上发生过的「治理锁仓（veAiLGNS）锁入」与「从治理锁仓领回」交易记录翻译成清晰账单，方便用户随时在不连钱包的情况下核对锁仓周期与数量。"
+            ],
+            [
+              "三、用原网体买算力时上级能否拿奖励？以及创世域名注册现状",
+              "针对社区高频咨询的「原网体算力奖励」与「创世域名注册」两项规则，事实边界如下：① 原网体买算力与上级奖励：Origin DeFi / AWAKE HELIX 官方社区的推荐层级与网体激励，完全写入在官方协议合约与官方社区邀请绑定关系之中（通过官方注册流程绑定过上级推荐关系的原网体钱包，其购买算力与协议交互按官方合约既定参数执行，具体比例以官方页面为准）；而社区工具站 https://ailgns.dev/#/power「⚡ 抢算力」专页只是直连官方 PowerLedger 合约 participate(uint256) 的纯前端加速通道，谁的钱包签名算力就归属谁，全程 0 平台手续费、不干预也不修改原有网体关系；② 创世 .ailgns 域名现状：全站限量的前 10,000 枚创世 .ailgns 域名已于 2026-11-21 全部付费注册完毕，永久不再增发新创世名（还可以通过 #/names/burn 黑洞销毁持续通缩）。目前在 https://ailgns.dev/#/names 新注册的均为普通 .ailgns 域名（中文 3 字或英文数字 5 位及以上 5 DAI/年起），想要获得创世域名只能到域名二级市场购买他人挂单。"
+            ],
+            [
+              "四、发现授权后币被非本人操作从合约领出换 DAI 转走怎么办？",
+              "部分用户误以为「在网页连接过钱包」导致资产从合约被领出换成 DAI 转走。区块链底层上，仅连接网站（eth_requestAccounts）绝无权限动用任何代币；真正能实现无需本人二次确认即划走合约产出或钱包余额的，只有三种可能：① 曾在仿冒站点对未知钓鱼合约签署过代币无限授权（approve）或 Permit2 签名；② 钱包被恶意植入 EIP-7702 扫币委托代码；③ 助记词或私钥在外部设备泄露。自查与止损步骤：立即停止向该钱包转入任何资产，用该钱包打开 https://ailgns.dev/#/scan 点击顶部「🔑 授权检查」，逐一撤销所有不认识的「🚨 风险合约 / ❓ 未知合约」授权；若怀疑私钥或助记词已泄露，撤销授权无法阻止黑客直接转账，必须立刻新建全新助记词钱包并转移剩余安全资产。"
+            ]
+          ],
+          "faq": [
+            [
+              "为什么今天在池子里看到的排放或分红比昨天少？是不是哪里扣少了？",
+              "正常链上波动。每日分红受全池总质押 TVL 增长稀释、每周 veAiLGNS 投票权重变化、区块收割时间间隔以及 541 按在池毫秒精确加权等因素共同影响，并非固定日息。"
+            ],
+            [
+              "veAiLGNS 每周一次的投票奖励在哪里领取？",
+              "请用当初锁仓并投票的原钱包登录官方 AWAKE HELIX 协议页面（awakehelix.io）的治理/投票奖励栏按 Epoch 周期自助领取；https://ailgns.dev/#/scan 仅提供只读流水查询，不托管 veAiLGNS 奖励。"
+            ],
+            [
+              "用原来绑定过网体的钱包买算力，上级还能拿到官方奖励吗？",
+              "官方社区的推荐激励由 Origin / AWAKE HELIX 官方协议合约按既定绑定关系执行；使用 https://ailgns.dev/#/power 抢算力专页同样是本人钱包直接调用官方 PowerLedger 合约，不会破坏原网体关系，也不收任何额外费用。"
+            ],
+            [
+              "现在还能直接注册创世 .ailgns 域名吗？",
+              "不能新注册了。全站前 10,000 枚创世域名已于 2026-11-21 全部注册完，现在新注册均为普通域名（5 DAI/年起）；如需创世域名，只能前往 https://ailgns.dev/#/names 的「市场」页购买他人挂单转让的创世编号。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Anubis Daily Yield Variance, veAiLGNS Epoch Reward Claims, Referral Tree Hashrate & Genesis Domain Cap",
+          "summary": "As participation across AWAKE HELIX and Origin DeFi on Anubis Chain (ID 6714) expands, four foundational rules trigger recurring questions: (1) why daily LP emissions fluctuate day over day; (2) where weekly veAiLGNS voting rewards are claimed; (3) whether existing community referral trees apply when buying hashrate; and (4) whether Genesis .ailgns domains can still be minted directly. Neutral encyclopedia lgnswiki.org documents the exact contract mechanics and approval-drain recovery steps (for live pool telemetry, see independent data hub anubispulse.com).",
+          "sections": [
+            [
+              "1. Why Today's Dividend or LP Emission Is Lower Than Yesterday's",
+              "LP emissions distributed through official Gauge contracts or community carpool matchers are dynamic rather than fixed daily interest. Three on-chain variables shift daily payouts: (1) Total Staked TVL Dilution: when fresh liquidity enters the same Gauge pool, existing positions represent a slightly smaller percentage of total pool shares; (2) Epoch Gauge Weight Shifts: weekly veAiLGNS governance votes re-balance emission weights across pools (such as between LGNS and gLGNS pairs); (3) Harvest Window & Millisecond Weighting: under the 541 split, payouts reflect exact elapsed harvest intervals and millisecond-weighted in-pool duration rather than flat 24-hour blocks."
+            ],
+            [
+              "2. Where to Claim Weekly veAiLGNS Voting Rewards",
+              "Users often confuse LP emissions with veAiLGNS governance incentives: (1) Weekly veAiLGNS voting rewards (bribes and fee allocations per Epoch) are settled and claimed strictly on the official AWAKE HELIX governance portal (awakehelix.io) after each Epoch closes; (2) You must connect the original locking/voting wallet to claim directly from the official contract—third-party tool sites never custody veAiLGNS locks; (3) You can verify historical veAiLGNS lock and unlock entries read-only on https://ailgns.dev/#/scan without connecting a wallet."
+            ],
+            [
+              "3. Referral Tree Hashrate Purchases & Genesis Domain Mint Cap",
+              "Two rule boundaries clarify common onboarding confusion: (1) Existing Referral Tree Hashrate: community referral rewards on Origin DeFi / AWAKE HELIX follow the official protocol contracts' bound referral graph (consult official pages for live tier rules). Using the https://ailgns.dev/#/power accelerated UI invokes PowerLedger.participate(uint256) directly from your own wallet with 0% platform fee and does not alter any existing referral binding; (2) Genesis .ailgns Supply: the first 10,000 Genesis .ailgns names were 100% minted on 2026-11-21 and permanently capped (only shrinking via burns). New registrations on https://ailgns.dev/#/names issue standard .ailgns names (from 5 DAI/yr); acquiring a Genesis number requires purchasing from the secondary marketplace."
+            ],
+            [
+              "4. Emergency Steps If Tokens Were Claimed, Swapped to DAI & Drained Without Consent",
+              "Simply connecting a wallet to a DApp cannot transfer tokens or swap rewards. Unauthorized drains where rewards are claimed, swapped to DAI, and forwarded out stem from one of three causes: (1) signing an unlimited ERC-20 approve or Permit2 allowance on a phishing contract; (2) an active malicious EIP-7702 sweeper delegation; or (3) compromised private keys or seed phrases. Stop depositing funds immediately, inspect and revoke unfamiliar allowances via https://ailgns.dev/#/scan (Approval Check), and migrate any remaining assets to a brand-new seed phrase wallet if key compromise is suspected."
+            ]
+          ],
+          "faq": [
+            [
+              "Why is my LP dividend or emission smaller today than yesterday?",
+              "Emissions fluctuate dynamically based on total pool TVL dilution, weekly veAiLGNS Epoch voting weight shifts, exact harvest block intervals, and millisecond-weighted in-pool duration."
+            ],
+            [
+              "Where do I claim weekly veAiLGNS governance voting rewards?",
+              "Connect the original voting wallet to the official AWAKE HELIX governance/voting portal (awakehelix.io) after the Epoch closes. Read-only explorer https://ailgns.dev/#/scan logs historical locks without holding user rewards."
+            ],
+            [
+              "If a wallet from an existing community referral tree buys hashrate, do uplines still qualify under official rules?",
+              "Protocol referral incentives are governed strictly by Origin / AWAKE HELIX contracts based on on-chain binding. The https://ailgns.dev/#/power tool calls PowerLedger directly from your wallet at 0% fee without modifying your referral tree."
+            ],
+            [
+              "Can I still register a brand-new Genesis .ailgns domain directly?",
+              "No. All 10,000 Genesis .ailgns names finished minting on 2026-11-21. New registrations create standard .ailgns names (from 5 DAI/yr); Genesis names can only be purchased from holders on the #/names marketplace."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "Anubis 일일 배당 변동 원리, veAiLGNS 주간 투표 보상 수령, 기존 추천 계보 산력 구매 및 제네시스 도메인 현황 백과",
+          "summary": "Anubis 체인(ID 6714) AWAKE HELIX 및 Origin DeFi 생태계 참여가 늘면서 자주 묻는 네 가지 원리를 정리합니다: ① 오늘 배당이 어제보다 적은 이유, ② veAiLGNS 주간 투표 보상 수령 위치, ③ 기존 추천 계보 지갑으로 산력 구매 시 상위 보상 적용 여부, ④ 제네시스 .ailgns 도메인 신규 등록 가능 여부. 중립 백과사전 lgnswiki.org 가 컨트랙트 구조와 무단 승인 유출 대응 절차를 객관적으로 안내합니다(실시간 지표는 anubispulse.com 참고).",
+          "sections": [
+            [
+              "1. 오늘 배당(LP 배출)이 어제보다 적은 이유: 3대 온체인 변수",
+              "공식 Gauge 스테이킹이나 LP 카풀 배당은 고정 이자가 아니라 온체인 변수에 따라 매일 변동합니다: ① 풀 TVL 증가에 따른 희석: 신규 유동성이 유입되면 동일 LP의 지분 비중이 낮아집니다; ② 주간 veAiLGNS 투표 가중치 변경: Epoch 전환 시 풀별 배출 비중이 재조정됩니다; ③ 수확 주기 및 밀리초 가중 정산: 541 배분 구조에서는 실제 풀 체류 시간과 블록 간격 차이에 따라 정산 수량이 달라집니다."
+            ],
+            [
+              "2. veAiLGNS 주간 투표 보상 수령처와 읽기 전용 원장의 역할",
+              "LP 유동성 배출과 veAiLGNS 거버넌스 투표 보상은 수령 경로가 다릅니다: ① 주간 veAiLGNS 투표 보상은 공식 AWAKE HELIX 거버넌스 포털(awakehelix.io)에서 Epoch 종료 후 직접 수령합니다; ② 반드시 락업 및 투표를 수행한 원 지갑으로 연결해야 하며 제3자 도구는 보상을 대신 보관하지 않습니다; ③ https://ailgns.dev/#/scan 읽기 전용 원장에서는 지갑 연결 없이 과거 락업 및 해제 내역을 검증할 수 있습니다."
+            ],
+            [
+              "3. 기존 추천 계보 산력 구매 규칙과 제네시스 도메인 발행 한도",
+              "① 기존 추천 계보 산력 구매: Origin DeFi 및 AWAKE HELIX 추천 보상은 공식 프로토콜 컨트랙트에 기록된 기존 추천 바인딩을 따릅니다. https://ailgns.dev/#/power 가속 페이지는 본인 지갑이 공식 PowerLedger 컨트랙트(participate)를 직접 호출하도록 도울 뿐 기존 추천 관계를 변경하지 않습니다(수수료 0%); ② 제네시스 .ailgns 도메인: 최초 10,000개 제네시스 도메인은 2026-11-21 모두 발행 완료되었으며 추가 발행이 없습니다. 현재 https://ailgns.dev/#/names 에서는 일반 도메인(연 5 DAI부터)만 신규 등록되며 제네시스 도메인은 2차 마켓에서 구매해야 합니다."
+            ],
+            [
+              "4. 승인 후 본인 조작 없이 코인이 DAI로 환전 유출된 경우 긴급 조치",
+              "단순 지갑 연결만으로는 자산이 이동하지 않습니다. 본인 조작 없이 보상 수령 및 DAI 스왑 유출이 발생했다면 ① 피싱 컨트랙트 무한 approve/Permit2 서명, ② 악성 EIP-7702 위임 코드, ③ 니모닉·개인키 유출 중 하나입니다. 즉시 입금을 중단하고 https://ailgns.dev/#/scan 의 승인 점검 메뉴에서 미확인 권한을 취소하며, 키 유출이 의심되면 즉시 새 니모닉 지갑으로 잔여 자산을 옮기세요."
+            ]
+          ],
+          "faq": [
+            [
+              "오늘 LP 배당이 어제보다 줄어든 이유는 무엇인가요?",
+              "풀 총 TVL 유입에 따른 지분 희석, 주간 veAiLGNS 투표 가중치 변동, 수확 블록 간격 및 밀리초 단위 체류 기간 가중치 때문에 매일 자연스럽게 변동합니다."
+            ],
+            [
+              "veAiLGNS 주간 투표 보상은 어디서 수령하나요?",
+              "투표에 사용한 원 지갑으로 공식 AWAKE HELIX 거버넌스 페이지(awakehelix.io)에 접속해 Epoch 종료 후 직접 수령해야 하며, ailgns.dev 원장은 내역 조회 전용입니다."
+            ],
+            [
+              "기존 추천 계보가 있는 지갑으로 산력을 구매하면 상위 추천인 보상이 반영되나요?",
+              "네, 프로토콜 추천 보상은 공식 컨트랙트 바인딩 규칙을 따르며, https://ailgns.dev/#/power 는 본인 지갑이 공식 PowerLedger 컨트랙트를 직접 호출하도록 0% 수수료로 보조할 뿐 계보를 훼손하지 않습니다."
+            ],
+            [
+              "지금도 제네시스 .ailgns 도메인을 새로 등록할 수 있나요?",
+              "아니요. 선착순 10,000개 제네시스 도메인은 2026-11-21 마감되었으며, 현재는 일반 도메인만 신규 등록 가능하고 제네시스는 #/names 마켓에서 기존 보유자 매물을 구매해야 합니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "Anubis दैनिक यील्ड बदलाव, veAiLGNS साप्ताहिक वोटिंग क्लेम, रेफरल ट्री हैशरेट और जेनेसिस डोमेन स्थिति गाइड",
+          "summary": "Anubis Chain (ID 6714) पर AWAKE HELIX और Origin DeFi उपयोग बढ़ने के साथ चार बुनियादी प्रश्न बार-बार पूछे जाते हैं: (1) आज का डिविडेंड कल से कम क्यों है; (2) साप्ताहिक veAiLGNS वोटिंग रिवॉर्ड कहाँ क्लेम करें; (3) मूल रेफरल ट्री से हैशरेट खरीदने पर अपलाइन रिवॉर्ड; और (4) जेनेसिस .ailgns डोमेन की पंजीकरण स्थिति। तटस्थ विश्वकोश lgnswiki.org इन नियमों और अनधिकृत अप्रूवल निकासी से बचाव की व्याख्या करता है (लाइव टेलीमेट्री के लिए anubispulse.com देखें)।",
+          "sections": [
+            [
+              "1. आज का डिविडेंड (LP एमिशन) कल से कम क्यों दिखता है?",
+              "ऑफिशियल Gauge या LP कारपूल से मिलने वाला AiLGNS एमिशन स्थिर ब्याज नहीं है; यह तीन ऑन-चेन कारकों पर बदलता है: (1) पूल TVL डाइल्यूशन—नया फंड आने पर प्रति LP हिस्सेदारी थोड़ी घटती है; (2) साप्ताहिक veAiLGNS वोट वेटेज बदलाव—हर Epoch में पूलों का एमिशन अनुपात बदल सकता है; (3) हार्वेस्ट अंतराल और मिलीसेकंड वेटिंग—541 स्प्लिट वास्तविक इन-पूल समय के अनुसार गणना करता है।"
+            ],
+            [
+              "2. साप्ताहिक veAiLGNS वोटिंग रिवॉर्ड कहाँ से क्लेम करें?",
+              "LP एमिशन और veAiLGNS वोटिंग रिवॉर्ड अलग हैं: (1) साप्ताहिक veAiLGNS वोटिंग रिवॉर्ड प्रत्येक Epoch समाप्त होने पर आधिकारिक AWAKE HELIX गवर्नेंस पोर्टल (awakehelix.io) पर उसी मूल वॉलेट से स्वतः क्लेम किए जाते हैं जिसने लॉक और वोट किया था; (2) थर्ड-पार्टी टूल veAiLGNS रिवॉर्ड होल्ड नहीं करते; (3) https://ailgns.dev/#/scan केवल रीड-ओनली इतिहास दिखाता है।"
+            ],
+            [
+              "3. रेफरल ट्री से हैशरेट खरीद और जेनेसिस डोमेन की उपलब्धता",
+              "(1) मूल रेफरल ट्री हैशरेट: Origin DeFi / AWAKE HELIX के रेफरल रिवॉर्ड आधिकारिक प्रोटोकॉल कॉन्ट्रैक्ट के ऑन-चेन बाइंडिंग नियमों से चलते हैं। https://ailgns.dev/#/power केवल आपके अपने वॉलेट से PowerLedger.participate(uint256) को 0% शुल्क पर तेज़ी से कॉल करता है और आपकी रेफरल संरचना नहीं बदलता; (2) जेनेसिस डोमेन: पहले 10,000 जेनेसिस .ailgns डोमेन 2026-11-21 को पूरी तरह मिंट हो चुके हैं। अब https://ailgns.dev/#/names पर केवल सामान्य डोमेन (5 DAI/वर्ष से) बनते हैं; जेनेसिस नाम केवल सेकेंडरी मार्केट से खरीदे जा सकते हैं।"
+            ],
+            [
+              "4. बिना सहमति कॉन्ट्रैक्ट से क्लेम होकर DAI में स्वाप व ट्रांसफर होने पर क्या करें?",
+              "केवल वॉलेट कनेक्ट करने से टोकन खर्च नहीं हो सकते। अनधिकृत निकासी असीमित approve/Permit2 फ़िशिंग, दुर्भावनापूर्ण EIP-7702 डेलिगेशन या सीड फ़्रेज़ लीक से होती है। तुरंत जमा रोकें, https://ailgns.dev/#/scan के Approval Check से अज्ञात अनुमतियाँ रद्द करें, और की-लीक के संदेह में संपत्ति नए वॉलेट में भेजें।"
+            ]
+          ],
+          "faq": [
+            [
+              "आज का LP डिविडेंड कल की तुलना में कम क्यों है?",
+              "पूल TVL बढ़ने से हिस्सेदारी का बँटवारा, साप्ताहिक veAiLGNS वोटिंग वेटेज बदलाव और हार्वेस्ट समय अंतराल के कारण दैनिक एमिशन स्वाभाविक रूप से घटता-बढ़ता रहता है।"
+            ],
+            [
+              "साप्ताहिक veAiLGNS वोटिंग रिवॉर्ड कहाँ क्लेम करें?",
+              "Epoch पूरा होने के बाद मूल वोटिंग वॉलेट से आधिकारिक AWAKE HELIX गवर्नेंस पेज (awakehelix.io) पर जाकर स्वयं क्लेम करें; ailgns.dev/#/scan केवल रीड-ओनली ट्रैकिंग के लिए है।"
+            ],
+            [
+              "क्या पुराने रेफरल ट्री वाले वॉलेट से हैशरेट खरीदने पर अपलाइन को रिवॉर्ड मिलता है?",
+              "हाँ, प्रोटोकॉल रेफरल नियम आधिकारिक Origin / AWAKE HELIX कॉन्ट्रैक्ट द्वारा नियंत्रित होते हैं। https://ailgns.dev/#/power बिना किसी बदलाव या शुल्क के सीधे आपके वॉलेट से आधिकारिक PowerLedger कॉल करता है।"
+            ],
+            [
+              "क्या अब नया जेनेसिस .ailgns डोमेन सीधे रजिस्टर किया जा सकता है?",
+              "नहीं, सभी 10,000 जेनेसिस डोमेन 2026-11-21 को पूरे हो चुके हैं। अब केवल सामान्य .ailgns डोमेन (5 DAI/वर्ष से) रजिस्टर होते हैं; जेनेसिस नाम #/names मार्केटप्लेस से ही मिल सकते हैं।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit",
       "section": "trading",
       "updated": "2026-12-19",

@@ -1,5 +1,34 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-19T14:25:22Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-19T14:49:11Z
+
+## Anubis 生态每日分红波动原理、veAiLGNS 每周投票奖励领取、原网体买算力与创世域名注册现状百科
+URL: https://lgnswiki.org/zh/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/
+Companion Action: https://ailgns.dev/#/scan
+Summary: 随着 Anubis 公链（Chain ID 6714）AWAKE HELIX 与 Origin DeFi 生态用户增长，社区最常困惑四类基础机制：① 为什么今天的 LP 排放或分红比昨天少；② veAiLGNS 每周投票奖励在哪里领取；③ 用原网体钱包买算力时，上级能否拿到对应协议奖励；④ 创世 .ailgns 域名现在还能不能直接注册。中立开放百科 lgnswiki.org 依据链上合约机制与历史里程碑逐一客观拆解，并附带授权异常转走的自查急救边界（链上实时盘口与收益测算请参考独立情报站 anubispulse.com）。
+
+### 一、为什么今天的分红（LP 排放）有时比昨天少？三大链上动态变量
+无论是官方 Gauge 池直接质押还是参与社区非托管工具的 LP 拼车，每日可领取的 AiLGNS 排放并非固定日息，而是受三项公开链上变量实时影响：① 池内总质押 TVL 稀释效应：当大量新资金在最近 24 小时进入同一流动性池（例如某高息池总锁仓上升），单位 LP 在该池中的份额占比同步下降，单笔仓位分到的绝对排放枚数随之摊薄；② Epoch 投票权重轮换：AWAKE HELIX 官方每周按 veAiLGNS 投票结果重新分配各池排放权重（Epoch 12 期间高息池与基础池权重各异），权重调整会直接反映在次日排放速度上；③ 分红结算窗口与在池毫秒加权：在 541 分账机制下，每次收割严格按本轮时间窗内各份额真实在池时长与有效 LP 精确分配，因此「昨天」与「今天」在区块间隔、收割触发间隔与市场币价波动上的差异，都会让每日可见分红出现正常起伏。
+
+### 二、veAiLGNS 每周投票奖励在哪里领取？与只读账本的职责分工
+很多新手混淆了「LP 流动性排放」与「veAiLGNS 治理投票奖励」的领取入口：① veAiLGNS 治理投票奖励（包含对应 Epoch 的手续费分配或投票激励）统一在官方 AWAKE HELIX 协议治理与投票页面（awakehelix.io）按 Epoch 周期结算；② 用户必须连接当初执行锁仓并投出选票的原钱包，在当前 Epoch 结束后于官方投票/奖励页面自助点击领取，第三方站点不会代领也不会托管用户的 veAiLGNS 锁仓凭证；③ 只读中文账本 https://ailgns.dev/#/scan 则负责把链上发生过的「治理锁仓（veAiLGNS）锁入」与「从治理锁仓领回」交易记录翻译成清晰账单，方便用户随时在不连钱包的情况下核对锁仓周期与数量。
+
+### 三、用原网体买算力时上级能否拿奖励？以及创世域名注册现状
+针对社区高频咨询的「原网体算力奖励」与「创世域名注册」两项规则，事实边界如下：① 原网体买算力与上级奖励：Origin DeFi / AWAKE HELIX 官方社区的推荐层级与网体激励，完全写入在官方协议合约与官方社区邀请绑定关系之中（通过官方注册流程绑定过上级推荐关系的原网体钱包，其购买算力与协议交互按官方合约既定参数执行，具体比例以官方页面为准）；而社区工具站 https://ailgns.dev/#/power「⚡ 抢算力」专页只是直连官方 PowerLedger 合约 participate(uint256) 的纯前端加速通道，谁的钱包签名算力就归属谁，全程 0 平台手续费、不干预也不修改原有网体关系；② 创世 .ailgns 域名现状：全站限量的前 10,000 枚创世 .ailgns 域名已于 2026-11-21 全部付费注册完毕，永久不再增发新创世名（还可以通过 #/names/burn 黑洞销毁持续通缩）。目前在 https://ailgns.dev/#/names 新注册的均为普通 .ailgns 域名（中文 3 字或英文数字 5 位及以上 5 DAI/年起），想要获得创世域名只能到域名二级市场购买他人挂单。
+
+### 四、发现授权后币被非本人操作从合约领出换 DAI 转走怎么办？
+部分用户误以为「在网页连接过钱包」导致资产从合约被领出换成 DAI 转走。区块链底层上，仅连接网站（eth_requestAccounts）绝无权限动用任何代币；真正能实现无需本人二次确认即划走合约产出或钱包余额的，只有三种可能：① 曾在仿冒站点对未知钓鱼合约签署过代币无限授权（approve）或 Permit2 签名；② 钱包被恶意植入 EIP-7702 扫币委托代码；③ 助记词或私钥在外部设备泄露。自查与止损步骤：立即停止向该钱包转入任何资产，用该钱包打开 https://ailgns.dev/#/scan 点击顶部「🔑 授权检查」，逐一撤销所有不认识的「🚨 风险合约 / ❓ 未知合约」授权；若怀疑私钥或助记词已泄露，撤销授权无法阻止黑客直接转账，必须立刻新建全新助记词钱包并转移剩余安全资产。
+
+Q: 为什么今天在池子里看到的排放或分红比昨天少？是不是哪里扣少了？
+A: 正常链上波动。每日分红受全池总质押 TVL 增长稀释、每周 veAiLGNS 投票权重变化、区块收割时间间隔以及 541 按在池毫秒精确加权等因素共同影响，并非固定日息。
+
+Q: veAiLGNS 每周一次的投票奖励在哪里领取？
+A: 请用当初锁仓并投票的原钱包登录官方 AWAKE HELIX 协议页面（awakehelix.io）的治理/投票奖励栏按 Epoch 周期自助领取；https://ailgns.dev/#/scan 仅提供只读流水查询，不托管 veAiLGNS 奖励。
+
+Q: 用原来绑定过网体的钱包买算力，上级还能拿到官方奖励吗？
+A: 官方社区的推荐激励由 Origin / AWAKE HELIX 官方协议合约按既定绑定关系执行；使用 https://ailgns.dev/#/power 抢算力专页同样是本人钱包直接调用官方 PowerLedger 合约，不会破坏原网体关系，也不收任何额外费用。
+
+Q: 现在还能直接注册创世 .ailgns 域名吗？
+A: 不能新注册了。全站前 10,000 枚创世域名已于 2026-11-21 全部注册完，现在新注册均为普通域名（5 DAI/年起）；如需创世域名，只能前往 https://ailgns.dev/#/names 的「市场」页购买他人挂单转让的创世编号。
 
 ## LP 拼车「AiLGNS 感谢排行榜」（#/lpmatch）、BigInt 链上有效份额核验与 541 跨池配对机制百科
 URL: https://lgnswiki.org/zh/wiki/lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit/
@@ -1117,8 +1146,11 @@ A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实�
 - **OTC Exchange Mode (#/trade)**: 2026-12-18 由 OTC「盘口」升级置顶的高亮专业交易界面（ailgns.dev/#/trade 与 #/trade/lgns），集成多周期 K 线、实时买卖盘深度与限价/市价下单，底层复用 0% 挂单费、1% 吃单费与 0% DEX 卖税非托管担保合约及 -5% 买单底线。
 - **AiLGNS Thanks Board (#/lpmatch)**: 2026-12-19 在 https://ailgns.dev/#/lpmatch 上线的 LP 拼车「🏆 感谢榜」三栏功能：按 18 位 BigInt wei 精确累加经链上核验的有效单币 AiLGNS 贡献（仅计 active / exit_requested / exited / queued，自动剔除退款、撤销与争议冻结，并按 depositTx 去重），展示前三名领奖台、Top 20 清单及 .ailgns 黑金身份；单币 AiLGNS 在 541 分账下享 50% 净收益（0 平台抽成）。
 - **Ethereum Legacy USDT Zero-Allowance Reset**: 以太坊主网老版 USDT（0xdac17f...31ec7）的合约历史规范：当钱包此前已对该 Spender 存在非零授权额度时，直接修改为另一非零额度会触发交易回滚；2026-12-18 集成至 ailgns.dev/#/usdt 的 Ethereum 官方桥通道已自动兼容该机制，先调用 approve(spender, 0) 清零后再授权当次精确额度。
+- **Turbine 1+1 Activation (Market Buy + 24h Unlock)**: 激活 X 枚排放需按市价支付 X 枚 DAI 加约 2.5% 手续费：市价买入的 X 枚即刻入钱包，原排放 X 枚锁 24 小时后领取，合计 2X AiLGNS，所付 DAI 不退回。
+- **veAiLGNS Epoch Voting Rewards**: 由官方 AWAKE HELIX 治理合约按 Epoch 周期结算的投票奖励，需在官方页面用原投票钱包自助领取，社区账本仅作只读记录核验。
 
 ## Anti-Scam Threat Profiles
+- **外部仿冒站点恶意授权导致「自动领币换 DAI 转走」及跨链后被盗骗局** (high): 近期部分用户反馈「曾授权过某网页后，数千枚代币被非本人操作从合约领出换成 DAI 转走」或「刚做完跨链资金就被划走」。实际上无管理员非托管工具仅请求单次精确额度，绝不会暗中代领或换币转出；此类资产流失几乎均源于此前在外部高仿钓鱼网页签过无限 approve / Permit2 授权或被植入恶意 EIP-7702 扫币委托。 防骗核验：① 立即停止向涉事钱包转入任何气体费或代币；② 打开 https://ailgns.dev/#/scan 使用顶部「🔑 授权检查」逐一撤销风险与未知合约授权并排查 7702 委托；③ 若助记词或私钥疑似泄露，务必迁移至全新助记词钱包。
 - **假冒「AiLGNS 感谢排行榜付费刷榜 / Top 20 私信领隐藏返现」钓鱼诈骗** (high): 随着 2026-12-19 LP 拼车「🏆 感谢榜」（#/lpmatch）上线，诈骗分子在群聊私信或搭建假页面谎称“通过团队内部通道转入 AiLGNS 可双倍计入感谢榜”、“花钱买榜进 Top 20 可私下领额外空投返现”，诱导用户把 AiLGNS 转给私人代投地址或签署恶意授权。 防骗核验：① 「🏆 感谢榜」按纯 BigInt 精确统计链上有效入账且按 depositTx 严格去重，绝不存在“付费加倍”或“Top 20 额外私聊返现”（AiLGNS 拼车统一在 541 分账下享 50% 净收益 · 0 平台抽成）；② 唯一官方收款 EOA 为 0x5b4946b040d1cc4730a54949c51bbdb622258389（官方撮合地址.ailgns），任何私聊代投或第三方地址均为诈骗。
 - **假冒「波场 TRON 秒到通道 / 交易所模式 VIP 解锁 / IP 白名单保证金」钓鱼诈骗** (high): 随着 2026-12-18 跨链桥新增 TRON TRC20-USDT（GaleBridge）、OTC 升级「交易所模式」（#/trade）及全站彻底下线 IP/连接地区收集，诈骗分子搭建仿冒网页或发私信谎称“波场跨链被卡需先转能量解冻费”、“付费开通交易所模式 VIP 专席”或“不交 IP 白名单押金无法使用合规出金/跨链”。 防骗核验：① TRON 秒出仅通过 https://ailgns.dev/#/usdt「⚡ 秒到通道」校验 T 开头 34 位地址后自动扣费，绝无二次私聊“补转能量解冻费”；②「交易所模式」（#/trade）免费向全站用户开放；③ 全站已彻底下线 IP 与连接地区收集，任何索要“IP 白名单保证金”的均为 100% 诈骗。
 - **假冒「创世域名批量销毁返现 / 付费解除主名字防误烧锁」钓鱼授权诈骗** (high): 随着 2026-12-18 「域名 → 销毁」（#/names/burn）与 AilgnsNameBatchBurner 上线，骗子在私聊或假网站谎称“代刷创世销毁英雄榜领高额空投返现”、“可帮你强行烧掉被锁主名字”或“假冒批量销毁工具”，诱导用户向恶意合约签署 .ailgns ERC-721 全额授权（setApprovalForAll）或把创世域名转给私人地址。 防骗核验：① 官方唯一批量销毁合约为 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03），仅支持在 https://ailgns.dev/#/names/burn 自助操作、硬锁定当前主名字且无任何“销毁返现/刷榜返利”项目；② 烧 1 枚直接转黑洞 0x000…dEaD 无需任何授权，烧多枚完成后应及时在页面或 #/scan「🔑 授权检查」收回授权；③ 转入黑洞永久不可逆、绝无付费恢复通道。

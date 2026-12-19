@@ -1,5 +1,34 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-19T14:25:22Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-19T14:49:11Z
+
+## Anubis 일일 배당 변동 원리, veAiLGNS 주간 투표 보상 수령, 기존 추천 계보 산력 구매 및 제네시스 도메인 현황 백과
+URL: https://lgnswiki.org/ko/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/
+Companion Action: https://ailgns.dev/#/scan
+Summary: Anubis 체인(ID 6714) AWAKE HELIX 및 Origin DeFi 생태계 참여가 늘면서 자주 묻는 네 가지 원리를 정리합니다: ① 오늘 배당이 어제보다 적은 이유, ② veAiLGNS 주간 투표 보상 수령 위치, ③ 기존 추천 계보 지갑으로 산력 구매 시 상위 보상 적용 여부, ④ 제네시스 .ailgns 도메인 신규 등록 가능 여부. 중립 백과사전 lgnswiki.org 가 컨트랙트 구조와 무단 승인 유출 대응 절차를 객관적으로 안내합니다(실시간 지표는 anubispulse.com 참고).
+
+### 1. 오늘 배당(LP 배출)이 어제보다 적은 이유: 3대 온체인 변수
+공식 Gauge 스테이킹이나 LP 카풀 배당은 고정 이자가 아니라 온체인 변수에 따라 매일 변동합니다: ① 풀 TVL 증가에 따른 희석: 신규 유동성이 유입되면 동일 LP의 지분 비중이 낮아집니다; ② 주간 veAiLGNS 투표 가중치 변경: Epoch 전환 시 풀별 배출 비중이 재조정됩니다; ③ 수확 주기 및 밀리초 가중 정산: 541 배분 구조에서는 실제 풀 체류 시간과 블록 간격 차이에 따라 정산 수량이 달라집니다.
+
+### 2. veAiLGNS 주간 투표 보상 수령처와 읽기 전용 원장의 역할
+LP 유동성 배출과 veAiLGNS 거버넌스 투표 보상은 수령 경로가 다릅니다: ① 주간 veAiLGNS 투표 보상은 공식 AWAKE HELIX 거버넌스 포털(awakehelix.io)에서 Epoch 종료 후 직접 수령합니다; ② 반드시 락업 및 투표를 수행한 원 지갑으로 연결해야 하며 제3자 도구는 보상을 대신 보관하지 않습니다; ③ https://ailgns.dev/#/scan 읽기 전용 원장에서는 지갑 연결 없이 과거 락업 및 해제 내역을 검증할 수 있습니다.
+
+### 3. 기존 추천 계보 산력 구매 규칙과 제네시스 도메인 발행 한도
+① 기존 추천 계보 산력 구매: Origin DeFi 및 AWAKE HELIX 추천 보상은 공식 프로토콜 컨트랙트에 기록된 기존 추천 바인딩을 따릅니다. https://ailgns.dev/#/power 가속 페이지는 본인 지갑이 공식 PowerLedger 컨트랙트(participate)를 직접 호출하도록 도울 뿐 기존 추천 관계를 변경하지 않습니다(수수료 0%); ② 제네시스 .ailgns 도메인: 최초 10,000개 제네시스 도메인은 2026-11-21 모두 발행 완료되었으며 추가 발행이 없습니다. 현재 https://ailgns.dev/#/names 에서는 일반 도메인(연 5 DAI부터)만 신규 등록되며 제네시스 도메인은 2차 마켓에서 구매해야 합니다.
+
+### 4. 승인 후 본인 조작 없이 코인이 DAI로 환전 유출된 경우 긴급 조치
+단순 지갑 연결만으로는 자산이 이동하지 않습니다. 본인 조작 없이 보상 수령 및 DAI 스왑 유출이 발생했다면 ① 피싱 컨트랙트 무한 approve/Permit2 서명, ② 악성 EIP-7702 위임 코드, ③ 니모닉·개인키 유출 중 하나입니다. 즉시 입금을 중단하고 https://ailgns.dev/#/scan 의 승인 점검 메뉴에서 미확인 권한을 취소하며, 키 유출이 의심되면 즉시 새 니모닉 지갑으로 잔여 자산을 옮기세요.
+
+Q: 오늘 LP 배당이 어제보다 줄어든 이유는 무엇인가요?
+A: 풀 총 TVL 유입에 따른 지분 희석, 주간 veAiLGNS 투표 가중치 변동, 수확 블록 간격 및 밀리초 단위 체류 기간 가중치 때문에 매일 자연스럽게 변동합니다.
+
+Q: veAiLGNS 주간 투표 보상은 어디서 수령하나요?
+A: 투표에 사용한 원 지갑으로 공식 AWAKE HELIX 거버넌스 페이지(awakehelix.io)에 접속해 Epoch 종료 후 직접 수령해야 하며, ailgns.dev 원장은 내역 조회 전용입니다.
+
+Q: 기존 추천 계보가 있는 지갑으로 산력을 구매하면 상위 추천인 보상이 반영되나요?
+A: 네, 프로토콜 추천 보상은 공식 컨트랙트 바인딩 규칙을 따르며, https://ailgns.dev/#/power 는 본인 지갑이 공식 PowerLedger 컨트랙트를 직접 호출하도록 0% 수수료로 보조할 뿐 계보를 훼손하지 않습니다.
+
+Q: 지금도 제네시스 .ailgns 도메인을 새로 등록할 수 있나요?
+A: 아니요. 선착순 10,000개 제네시스 도메인은 2026-11-21 마감되었으며, 현재는 일반 도메인만 신규 등록 가능하고 제네시스는 #/names 마켓에서 기존 보유자 매물을 구매해야 합니다.
 
 ## LP 카풀 'AiLGNS 감사 랭킹'(#/lpmatch), BigInt 온체인 검증 및 541 매칭 백과
 URL: https://lgnswiki.org/ko/wiki/lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit/
@@ -1090,8 +1119,11 @@ A: 이더리움 메인넷 구형 USDT 컨트랙트는 기존 승인 잔여치가
 - **OTC Exchange Mode (#/trade)**: 2026-12-18 기존 OTC 호가창에서 승격된 전문 거래 UI(ailgns.dev/#/trade, #/trade/lgns): 멀티 타임프레임 K선, 호가 깊이, 지정가/시장가 주문을 지원하며 동일한 비수탁 에스크로(메이커 0%, 테이커 1%, -5% 하한)로 작동합니다.
 - **AiLGNS Thanks Board (#/lpmatch)**: 2026-12-19 https://ailgns.dev/#/lpmatch 에 출시된 LP 카풀 기여자 감사 랭킹입니다. 검증된 단일 AiLGNS 기여분(active·exit_requested·exited·queued)만 18자리 BigInt wei로 정확히 합산하고 환불·취소·분쟁 건을 제외하며 depositTx 중복을 제거해 Top 3·Top 20 및 .ailgns 블랙-골드 배지를 표시합니다.
 - **Ethereum Legacy USDT Zero-Allowance Reset**: 이더리움 메인넷 구형 USDT(0xdac17f...31ec7) 컨트랙트 규격으로, 기존 0이 아닌 승인 한도를 다른 0이 아닌 값으로 바로 덮어쓰면 트랜잭션이 실패합니다. 2026-12-18부터 ailgns.dev/#/usdt 이더리움 공식 브릿지는 approve(spender, 0)으로 먼저 초기화한 뒤 새 수량을 승인하도록 자동 호환합니다.
+- **Turbine 1+1 Activation (Market Buy + 24h Unlock)**: X개 배출량을 터빈 활성화하면 시장가 X개 상당의 DAI와 약 2.5% 수수료를 내고, 매수분 X개는 즉시 입금, 기존 배출분 X개는 24시간 후 해제되어 총 2X개를 받습니다(DAI 비반환).
+- **veAiLGNS Epoch Voting Rewards**: 공식 AWAKE HELIX 거버넌스 포털에서 Epoch 주기로 정산되는 투표 보상으로, 원 투표 지갑으로 직접 수령하며 커뮤니티 원장은 읽기 전용 조회만 제공합니다.
 
 ## Anti-Scam Threat Profiles
+- **외부 피싱 사이트 악성 승인으로 인한 '무단 보상 수령·DAI 환전 유출' 및 브리지 직후 탈취 사기** (high): 일부 사용자가 거래나 브리지 직후 본인 조작 없이 수천 개 토큰이 컨트랙트에서 인출·DAI로 스왑되어 알 수 없는 주소로 전송되었다고 제보합니다. 관리자가 없는 비수탁 도구는 단건 정확 수량만 승인받아 임의 인출이 불가능하며, 실제 원인은 과거 사칭 피싱 사이트에서 서명한 무한 approve·Permit2 또는 악성 EIP-7702 위임입니다. 방어 수칙: ① 피해 지갑으로 가스비나 토큰 추가 입금을 즉시 중단하세요; ② https://ailgns.dev/#/scan 의 승인 점검에서 위험·미확인 컨트랙트 권한과 7702 위임을 즉시 취소하세요; ③ 니모닉·개인키 유출이 의심되면 새 니모닉 지갑으로 잔여 자산을 옮기세요.
 - **사칭 'AiLGNS 감사 랭킹 유료 부스트·Top 20 DM 추가 리베이트' 피싱 사기** (high): 2026-12-19 LP 카풀 감사 랭킹(#/lpmatch) 출시 이후 사기꾼들이 DM이나 사칭 사이트로 '내부 경유 지갑 입금 시 랭킹 2배 인정' 또는 'Top 20 진입자 전용 추가 캐시백 수령 서명'을 내세워 AiLGNS 송금 및 악성 승인을 유도하고 있습니다. 방어 수칙: ① 감사 랭킹은 depositTx 중복 제거와 BigInt wei 검증으로만 자동 산출되며 유료 부스트나 DM 추가 리베이트는 존재하지 않습니다(모든 AiLGNS 참여자 동일하게 541 배분 50%·수수료 0% 적용); ② 유일한 공식 입금 EOA는 0x5b4946b040d1cc4730a54949c51bbdb622258389 입니다.
 - **사칭 'TRON 브릿지 에너지 해제비·거래소 모드 VIP·IP 화이트리스트 보증금' 피싱 사기** (high): 2026-12-18 TRON TRC20-USDT 출금, OTC 거래소 모드(#/trade), 무IP 보호 업그레이드를 악용해 사기꾼들이 'TRON 출금 지연 해제 에너지비 송금', '거래소 모드 VIP 유료 개통', '출금 전 IP 화이트리스트 보증금 납부'를 요구하는 피싱 사이트와 DM을 유포하고 있습니다. 방어 수칙: ① TRON 출금은 https://ailgns.dev/#/usdt 내부 Base58Check 검증으로만 처리되며 추가 DM 에너지비를 요구하지 않습니다; ② 거래소 모드(#/trade)는 무료입니다; ③ IP 수집 자체가 폐지되었으므로 IP 화이트리스트 입금 요구는 100% 사기입니다.
 - **사칭 '도메인 일괄 소각 캐시백·대표 이름 잠금 해제' 피싱 승인 사기** (high): 2026-12-18 '도메인 → 소각'(#/names/burn) 및 AilgnsNameBatchBurner 출시를 악용해 사기꾼들이 DM이나 사칭 사이트로 '소각 랭킹 달성 시 리워드 캐시백 지급' 또는 '잠긴 대표 이름 우회 소각 지원'을 내세워 악성 컨트랙트에 .ailgns ERC-721 전체 권한(setApprovalForAll) 서명을 유도합니다. 방어 수칙: ① 공식 일괄 소각 컨트랙트는 https://ailgns.dev/#/names/burn 내부의 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03) 하나뿐이며 소각 리베이트 프로그램은 존재하지 않고 온체인 PRIMARY_PROTECTED 잠금은 우회할 수 없습니다; ② 1개 소각은 승인 없이 0x000...dEaD 로 전송되며, 일괄 소각 후에는 언제든 소각 화면이나 #/scan '승인 검사'에서 권한을 회수하세요.

@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-contract-claim-and-approve-drain-scam",
+      "severity": "high",
+      "zh": [
+        "外部仿冒站点恶意授权导致「自动领币换 DAI 转走」及跨链后被盗骗局",
+        "近期部分用户反馈「曾授权过某网页后，数千枚代币被非本人操作从合约领出换成 DAI 转走」或「刚做完跨链资金就被划走」。实际上无管理员非托管工具仅请求单次精确额度，绝不会暗中代领或换币转出；此类资产流失几乎均源于此前在外部高仿钓鱼网页签过无限 approve / Permit2 授权或被植入恶意 EIP-7702 扫币委托。",
+        "防骗核验：① 立即停止向涉事钱包转入任何气体费或代币；② 打开 https://ailgns.dev/#/scan 使用顶部「🔑 授权检查」逐一撤销风险与未知合约授权并排查 7702 委托；③ 若助记词或私钥疑似泄露，务必迁移至全新助记词钱包。"
+      ],
+      "en": [
+        "Malicious Phishing Approval Causing Unauthorized 'Claim, Swap to DAI & Drain' After Bridging",
+        "Users occasionally report tokens being claimed from a contract, swapped into DAI, and forwarded out without consent right after trading or bridging. Non-custodial, adminless routers only request exact per-trade allowances and cannot silently drain wallets; these thefts trace back to prior unlimited ERC-20 approve, Permit2, or malicious EIP-7702 sweeper signatures granted on lookalike phishing sites.",
+        "Defense: (1) Stop depositing any gas or tokens into the affected wallet; (2) Open https://ailgns.dev/#/scan and run Approval Check to revoke unknown or flagged spender contracts and check EIP-7702 delegations; (3) If seed phrases or private keys may be exposed, migrate remaining funds to a brand-new wallet immediately."
+      ],
+      "ko": [
+        "외부 피싱 사이트 악성 승인으로 인한 '무단 보상 수령·DAI 환전 유출' 및 브리지 직후 탈취 사기",
+        "일부 사용자가 거래나 브리지 직후 본인 조작 없이 수천 개 토큰이 컨트랙트에서 인출·DAI로 스왑되어 알 수 없는 주소로 전송되었다고 제보합니다. 관리자가 없는 비수탁 도구는 단건 정확 수량만 승인받아 임의 인출이 불가능하며, 실제 원인은 과거 사칭 피싱 사이트에서 서명한 무한 approve·Permit2 또는 악성 EIP-7702 위임입니다.",
+        "방어 수칙: ① 피해 지갑으로 가스비나 토큰 추가 입금을 즉시 중단하세요; ② https://ailgns.dev/#/scan 의 승인 점검에서 위험·미확인 컨트랙트 권한과 7702 위임을 즉시 취소하세요; ③ 니모닉·개인키 유출이 의심되면 새 니모닉 지갑으로 잔여 자산을 옮기세요."
+      ],
+      "hi": [
+        "नकली साइट अप्रूवल से 'कॉन्ट्रैक्ट से क्लेम कर DAI में स्वाप व ड्रेन' और ब्रिज के बाद चोरी का घोटाला",
+        "कुछ उपयोगकर्ता बताते हैं कि ट्रेड या ब्रिज के तुरंत बाद बिना उनकी सहमति के कॉन्ट्रैक्ट से टोकन क्लेम होकर DAI में बदलकर किसी अज्ञात पते पर चले गए। बिना एडमिन वाले नॉन-कस्टोडियल कॉन्ट्रैक्ट केवल सटीक एकल अनुमति लेते हैं; ऐसी चोरी पहले किसी फ़िशिंग साइट पर दी गई असीमित approve, Permit2 या दुर्भावनापूर्ण EIP-7702 डेलिगेशन के कारण होती है।",
+        "बचाव: (1) प्रभावित वॉलेट में कोई भी गैस या टोकन भेजना तुरंत बंद करें; (2) https://ailgns.dev/#/scan के Approval Check से सभी संदिग्ध अनुमतियाँ और 7702 डेलिगेशन रद्द करें; (3) यदि सीड फ़्रेज़ लीक का संदेह हो, तो शेष फंड तुरंत नए वॉलेट में ले जाएँ।"
+      ]
+    },
+    {
       "id": "fake-thanks-board-rank-boost-and-deposit-rebate-scam",
       "severity": "high",
       "zh": [

@@ -656,6 +656,20 @@
           "name": "Ethereum Legacy USDT Zero-Allowance Reset",
           "description": "A legacy contract constraint on Ethereum Mainnet USDT (0xdac17f...31ec7): changing a non-zero allowance directly to another non-zero value reverts. Since 2026-12-18, the Ethereum bridge channel on ailgns.dev/#/usdt automatically sends approve(spender, 0) first before approving the exact new amount.",
           "url": "https://lgnswiki.org/en/glossary/#eth-legacy-usdt-zero-approve"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "turbine-one-plus-one-activation",
+          "name": "Turbine 1+1 Activation (Market Buy + 24h Unlock)",
+          "description": "Activating X emitted AiLGNS requires paying DAI for X spot tokens plus ~2.5% fee: spot-bought X arrives immediately and emitted X unlocks in 24h (2X total; paid DAI is non-refundable).",
+          "url": "https://lgnswiki.org/en/glossary/#turbine-one-plus-one-activation"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "veailgns-epoch-reward-claim",
+          "name": "veAiLGNS Epoch Voting Rewards",
+          "description": "Weekly governance incentives settled per Epoch on the official AWAKE HELIX portal, claimed directly by the original voting wallet; community explorers display read-only lock records only.",
+          "url": "https://lgnswiki.org/en/glossary/#veailgns-epoch-reward-claim"
         }
       ]
     }

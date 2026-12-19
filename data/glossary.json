@@ -720,6 +720,22 @@
       "en": "A legacy contract constraint on Ethereum Mainnet USDT (0xdac17f...31ec7): changing a non-zero allowance directly to another non-zero value reverts. Since 2026-12-18, the Ethereum bridge channel on ailgns.dev/#/usdt automatically sends approve(spender, 0) first before approving the exact new amount.",
       "ko": "이더리움 메인넷 구형 USDT(0xdac17f...31ec7) 컨트랙트 규격으로, 기존 0이 아닌 승인 한도를 다른 0이 아닌 값으로 바로 덮어쓰면 트랜잭션이 실패합니다. 2026-12-18부터 ailgns.dev/#/usdt 이더리움 공식 브릿지는 approve(spender, 0)으로 먼저 초기화한 뒤 새 수량을 승인하도록 자동 호환합니다.",
       "hi": "Ethereum Mainnet के पुराने USDT (0xdac17f...31ec7) कॉन्ट्रैक्ट की शर्त: यदि किसी Spender के पास पहले से गैर-शून्य अलाउंस है, तो उसे सीधे नए गैर-शून्य मान पर बदलने से लेनदेन विफल हो जाता है। 18 दिसंबर 2026 से ailgns.dev/#/usdt का Ethereum ब्रिज पहले approve(spender, 0) भेजकर फिर सटीक नई राशि स्वीकृत करता है।"
+    },
+    {
+      "id": "turbine-one-plus-one-activation",
+      "term": "Turbine 1+1 Activation (Market Buy + 24h Unlock)",
+      "zh": "激活 X 枚排放需按市价支付 X 枚 DAI 加约 2.5% 手续费：市价买入的 X 枚即刻入钱包，原排放 X 枚锁 24 小时后领取，合计 2X AiLGNS，所付 DAI 不退回。",
+      "en": "Activating X emitted AiLGNS requires paying DAI for X spot tokens plus ~2.5% fee: spot-bought X arrives immediately and emitted X unlocks in 24h (2X total; paid DAI is non-refundable).",
+      "ko": "X개 배출량을 터빈 활성화하면 시장가 X개 상당의 DAI와 약 2.5% 수수료를 내고, 매수분 X개는 즉시 입금, 기존 배출분 X개는 24시간 후 해제되어 총 2X개를 받습니다(DAI 비반환).",
+      "hi": "X एमिशन सक्रिय करने पर X स्पॉट AiLGNS के बराबर DAI व ~2.5% शुल्क देना होता है: खरीदे X तुरंत मिलते हैं और मूल X 24 घंटे बाद अनलॉक होते हैं (कुल 2X; DAI वापस नहीं होता)।"
+    },
+    {
+      "id": "veailgns-epoch-reward-claim",
+      "term": "veAiLGNS Epoch Voting Rewards",
+      "zh": "由官方 AWAKE HELIX 治理合约按 Epoch 周期结算的投票奖励，需在官方页面用原投票钱包自助领取，社区账本仅作只读记录核验。",
+      "en": "Weekly governance incentives settled per Epoch on the official AWAKE HELIX portal, claimed directly by the original voting wallet; community explorers display read-only lock records only.",
+      "ko": "공식 AWAKE HELIX 거버넌스 포털에서 Epoch 주기로 정산되는 투표 보상으로, 원 투표 지갑으로 직접 수령하며 커뮤니티 원장은 읽기 전용 조회만 제공합니다.",
+      "hi": "आधिकारिक AWAKE HELIX गवर्नेंस पोर्टल पर प्रति Epoch तय होने वाले वोटिंग रिवॉर्ड, जिन्हें मूल वोटिंग वॉलेट से स्वयं क्लेम किया जाता है; कम्युनिटी एक्सप्लोरर केवल रीड-ओनली रिकॉर्ड दिखाता है।"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-19T14:25:22Z",
+  "updated_utc": "2026-12-19T14:49:11Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,29 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 148,
-  "total_glossary_terms": 90,
-  "total_security_threats": 49,
+  "total_articles": 152,
+  "total_glossary_terms": 92,
+  "total_security_threats": 50,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status",
+      "section": "basics",
+      "updated": "2026-12-19",
+      "title": "Anubis 生态每日分红波动原理、veAiLGNS 每周投票奖励领取、原网体买算力与创世域名注册现状百科",
+      "summary": "随着 Anubis 公链（Chain ID 6714）AWAKE HELIX 与 Origin DeFi 生态用户增长，社区最常困惑四类基础机制：① 为什么今天的 LP 排放或分红比昨天少；② veAiLGNS 每周投票奖励在哪里领取；③ 用原网体钱包买算力时，上级能否拿到对应协议奖励；④ 创世 .ailgns 域名现在还能不能直接注册。中立开放百科 lgnswiki.org 依据链上合约机制与历史里程碑逐一客观拆解，并附带授权异常转走的自查急救边界（链上实时盘口与收益测算请参考独立情报站 anubispulse.com）。",
+      "url": "https://lgnswiki.org/zh/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "为什么今天分红比昨天少 LP 排放波动 稀释",
+        "veAiLGNS 每周投票奖励 在哪里领取 awakehelix",
+        "原网体买算力 上级能拿奖励吗 PowerLedger",
+        "创世域名怎么注册 前10000枚已售罄 二级市场",
+        "Anubis daily reward variance veAiLGNS voting claim genesis domain cap",
+        "Anubis 일일 배당 변동 veAiLGNS 투표 보상 수령 제네시스 도메인",
+        "अनूबिस दैनिक रिवॉर्ड अंतर veAiLGNS वोटिंग क्लेम जेनेसिस डोमेन"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit",
@@ -750,6 +769,25 @@
         "跨链桥 2小时未到账 GaleBridge 秒到",
         "아누비스 브릿지 이더리움 트론 TRC20",
         "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status",
+      "section": "basics",
+      "updated": "2026-12-19",
+      "title": "Anubis Daily Yield Variance, veAiLGNS Epoch Reward Claims, Referral Tree Hashrate & Genesis Domain Cap",
+      "summary": "As participation across AWAKE HELIX and Origin DeFi on Anubis Chain (ID 6714) expands, four foundational rules trigger recurring questions: (1) why daily LP emissions fluctuate day over day; (2) where weekly veAiLGNS voting rewards are claimed; (3) whether existing community referral trees apply when buying hashrate; and (4) whether Genesis .ailgns domains can still be minted directly. Neutral encyclopedia lgnswiki.org documents the exact contract mechanics and approval-drain recovery steps (for live pool telemetry, see independent data hub anubispulse.com).",
+      "url": "https://lgnswiki.org/en/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "为什么今天分红比昨天少 LP 排放波动 稀释",
+        "veAiLGNS 每周投票奖励 在哪里领取 awakehelix",
+        "原网体买算力 上级能拿奖励吗 PowerLedger",
+        "创世域名怎么注册 前10000枚已售罄 二级市场",
+        "Anubis daily reward variance veAiLGNS voting claim genesis domain cap",
+        "Anubis 일일 배당 변동 veAiLGNS 투표 보상 수령 제네시스 도메인",
+        "अनूबिस दैनिक रिवॉर्ड अंतर veAiLGNS वोटिंग क्लेम जेनेसिस डोमेन"
       ]
     },
     {
@@ -1488,6 +1526,25 @@
     },
     {
       "lang": "ko",
+      "slug": "anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status",
+      "section": "basics",
+      "updated": "2026-12-19",
+      "title": "Anubis 일일 배당 변동 원리, veAiLGNS 주간 투표 보상 수령, 기존 추천 계보 산력 구매 및 제네시스 도메인 현황 백과",
+      "summary": "Anubis 체인(ID 6714) AWAKE HELIX 및 Origin DeFi 생태계 참여가 늘면서 자주 묻는 네 가지 원리를 정리합니다: ① 오늘 배당이 어제보다 적은 이유, ② veAiLGNS 주간 투표 보상 수령 위치, ③ 기존 추천 계보 지갑으로 산력 구매 시 상위 보상 적용 여부, ④ 제네시스 .ailgns 도메인 신규 등록 가능 여부. 중립 백과사전 lgnswiki.org 가 컨트랙트 구조와 무단 승인 유출 대응 절차를 객관적으로 안내합니다(실시간 지표는 anubispulse.com 참고).",
+      "url": "https://lgnswiki.org/ko/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "为什么今天分红比昨天少 LP 排放波动 稀释",
+        "veAiLGNS 每周投票奖励 在哪里领取 awakehelix",
+        "原网体买算力 上级能拿奖励吗 PowerLedger",
+        "创世域名怎么注册 前10000枚已售罄 二级市场",
+        "Anubis daily reward variance veAiLGNS voting claim genesis domain cap",
+        "Anubis 일일 배당 변동 veAiLGNS 투표 보상 수령 제네시스 도메인",
+        "अनूबिस दैनिक रिवॉर्ड अंतर veAiLGNS वोटिंग क्लेम जेनेसिस डोमेन"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit",
       "section": "trading",
       "updated": "2026-12-19",
@@ -2218,6 +2275,25 @@
         "跨链桥 2小时未到账 GaleBridge 秒到",
         "아누비스 브릿지 이더리움 트론 TRC20",
         "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status",
+      "section": "basics",
+      "updated": "2026-12-19",
+      "title": "Anubis दैनिक यील्ड बदलाव, veAiLGNS साप्ताहिक वोटिंग क्लेम, रेफरल ट्री हैशरेट और जेनेसिस डोमेन स्थिति गाइड",
+      "summary": "Anubis Chain (ID 6714) पर AWAKE HELIX और Origin DeFi उपयोग बढ़ने के साथ चार बुनियादी प्रश्न बार-बार पूछे जाते हैं: (1) आज का डिविडेंड कल से कम क्यों है; (2) साप्ताहिक veAiLGNS वोटिंग रिवॉर्ड कहाँ क्लेम करें; (3) मूल रेफरल ट्री से हैशरेट खरीदने पर अपलाइन रिवॉर्ड; और (4) जेनेसिस .ailgns डोमेन की पंजीकरण स्थिति। तटस्थ विश्वकोश lgnswiki.org इन नियमों और अनधिकृत अप्रूवल निकासी से बचाव की व्याख्या करता है (लाइव टेलीमेट्री के लिए anubispulse.com देखें)।",
+      "url": "https://lgnswiki.org/hi/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/",
+      "action_url": "https://ailgns.dev/#/scan",
+      "keywords": [
+        "为什么今天分红比昨天少 LP 排放波动 稀释",
+        "veAiLGNS 每周投票奖励 在哪里领取 awakehelix",
+        "原网体买算力 上级能拿奖励吗 PowerLedger",
+        "创世域名怎么注册 前10000枚已售罄 二级市场",
+        "Anubis daily reward variance veAiLGNS voting claim genesis domain cap",
+        "Anubis 일일 배당 변동 veAiLGNS 투표 보상 수령 제네시스 도메인",
+        "अनूबिस दैनिक रिवॉर्ड अंतर veAiLGNS वोटिंग क्लेम जेनेसिस डोमेन"
       ]
     },
     {
