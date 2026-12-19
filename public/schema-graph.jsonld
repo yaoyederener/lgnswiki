@@ -649,6 +649,13 @@
           "name": "AiLGNS Thanks Board (#/lpmatch)",
           "description": "The LP Carpool contributor recognition tab launched 2026-12-19 at https://ailgns.dev/#/lpmatch: aggregates verified single-sided AiLGNS contributions in exact 18-decimal BigInt wei (active, exit_requested, exited, queued), excludes refunds/cancellations/disputes, deduplicates depositTx hashes, displays a Top 3 podium and Top 20 list with .ailgns Black-Gold badges, and links each row to read-only #/scan audits.",
           "url": "https://lgnswiki.org/en/glossary/#lp-carpool-ailgns-thanks-board"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "eth-legacy-usdt-zero-approve",
+          "name": "Ethereum Legacy USDT Zero-Allowance Reset",
+          "description": "A legacy contract constraint on Ethereum Mainnet USDT (0xdac17f...31ec7): changing a non-zero allowance directly to another non-zero value reverts. Since 2026-12-18, the Ethereum bridge channel on ailgns.dev/#/usdt automatically sends approve(spender, 0) first before approving the exact new amount.",
+          "url": "https://lgnswiki.org/en/glossary/#eth-legacy-usdt-zero-approve"
         }
       ]
     }

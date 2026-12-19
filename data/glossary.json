@@ -712,6 +712,14 @@
       "en": "The LP Carpool contributor recognition tab launched 2026-12-19 at https://ailgns.dev/#/lpmatch: aggregates verified single-sided AiLGNS contributions in exact 18-decimal BigInt wei (active, exit_requested, exited, queued), excludes refunds/cancellations/disputes, deduplicates depositTx hashes, displays a Top 3 podium and Top 20 list with .ailgns Black-Gold badges, and links each row to read-only #/scan audits.",
       "ko": "2026-12-19 https://ailgns.dev/#/lpmatch 에 출시된 LP 카풀 기여자 감사 랭킹입니다. 검증된 단일 AiLGNS 기여분(active·exit_requested·exited·queued)만 18자리 BigInt wei로 정확히 합산하고 환불·취소·분쟁 건을 제외하며 depositTx 중복을 제거해 Top 3·Top 20 및 .ailgns 블랙-골드 배지를 표시합니다.",
       "hi": "19 दिसंबर 2026 को https://ailgns.dev/#/lpmatch पर लॉन्च LP कारपूल योगदानकर्ता सम्मान बोर्ड: सत्यापित सिंगल-साइडेड AiLGNS योगदान (active, exit_requested, exited, queued) को सटीक 18-डेसीमल BigInt wei में जोड़ता है, रिफंड/रद्द/विवाद को हटाकर depositTx डिडुप्लिकेट करता है और टॉप 3 पोडियम व टॉप 20 सूची दिखाता है।"
+    },
+    {
+      "id": "eth-legacy-usdt-zero-approve",
+      "term": "Ethereum Legacy USDT Zero-Allowance Reset",
+      "zh": "以太坊主网老版 USDT（0xdac17f...31ec7）的合约历史规范：当钱包此前已对该 Spender 存在非零授权额度时，直接修改为另一非零额度会触发交易回滚；2026-12-18 集成至 ailgns.dev/#/usdt 的 Ethereum 官方桥通道已自动兼容该机制，先调用 approve(spender, 0) 清零后再授权当次精确额度。",
+      "en": "A legacy contract constraint on Ethereum Mainnet USDT (0xdac17f...31ec7): changing a non-zero allowance directly to another non-zero value reverts. Since 2026-12-18, the Ethereum bridge channel on ailgns.dev/#/usdt automatically sends approve(spender, 0) first before approving the exact new amount.",
+      "ko": "이더리움 메인넷 구형 USDT(0xdac17f...31ec7) 컨트랙트 규격으로, 기존 0이 아닌 승인 한도를 다른 0이 아닌 값으로 바로 덮어쓰면 트랜잭션이 실패합니다. 2026-12-18부터 ailgns.dev/#/usdt 이더리움 공식 브릿지는 approve(spender, 0)으로 먼저 초기화한 뒤 새 수량을 승인하도록 자동 호환합니다.",
+      "hi": "Ethereum Mainnet के पुराने USDT (0xdac17f...31ec7) कॉन्ट्रैक्ट की शर्त: यदि किसी Spender के पास पहले से गैर-शून्य अलाउंस है, तो उसे सीधे नए गैर-शून्य मान पर बदलने से लेनदेन विफल हो जाता है। 18 दिसंबर 2026 से ailgns.dev/#/usdt का Ethereum ब्रिज पहले approve(spender, 0) भेजकर फिर सटीक नई राशि स्वीकृत करता है।"
     }
   ]
 }
