@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-oracle-top3-consolation-and-otc-guard-unlock-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「每日预言家 20 DAI 安慰奖补领」与「解除 OTC 改价风控拦截」私聊钓鱼诈骗",
+        "随着 2026-12-20 每日预言家（#/oracle）正式取消每晚 20 DAI「每日前三」安慰奖（改由神算子平分 100% 大奖池）以及 OTC「⚡ 一键挂单」上线 5 重防挂错硬拦截，部分骗子在群聊或私信中冒充客服，谎称「可通过内部旧通道补领每日 20 DAI 安慰奖」或「OTC 报误挂拦截需点击第三方链接交保证金解除风控限制」，实则诱导用户签署恶意授权或转账。",
+        "防骗核验：① 2026-12-20 期起每日预言家已无每日 20 DAI 前三安慰奖，2026-12-19 及以前 3 天领奖期内的历史前三名仅在 https://ailgns.dev/#/oracle 网页自助提交；② OTC 防挂错拦截旨在保护用户不因输错小数或倒挂亏损，只能调整到合法价格区间挂单或直接在盘口成交，不存在任何“付费解锁风控”入口；③ 官方永不私聊指导领奖或索要私钥/转账。"
+      ],
+      "en": [
+        "Fake 'Daily Oracle 20 DAI Top-3 Backfill' & 'OTC Mispricing Guard Unlock' DM Phishing",
+        "Following the 2026-12-20 retirement of Daily Oracle's 20 DAI Top-3 consolation prize (now 100% exact-match jackpot splits) and the launch of 5-layer OTC '⚡ One-Click Listing' mispricing blocks on #/otc, scammers impersonate support via DMs claiming they can 'manually claim legacy 20 DAI consolation payouts' or 'lift OTC price-guard blocks if you sign an external unlock link or pay a deposit'.",
+        "Anti-Scam Verification: (1) Daily Oracle no longer issues daily 20 DAI Top-3 consolation prizes from 2026-12-20 onward, and valid <=2026-12-19 Top-3 winners within their 3-day window claim solely self-service at https://ailgns.dev/#/oracle; (2) OTC mispricing blocks exist to prevent costly typos and cannot be bypassed via external 'unlock' sites—simply enter a valid price inside the band or fill the book directly; (3) Official support never DMs users to guide claims or ask for deposits or seed phrases."
+      ],
+      "ko": [
+        "가짜 '매일 예언가 20 DAI 위로상 대리 수령' 및 'OTC 오입력 차단 해제' DM 피싱 사기",
+        "2026-12-20 매일 예언가(#/oracle)의 20 DAI 상위 3명 위로상 폐지(4자리 적중 신산자 100% 분배 전환) 및 OTC '⚡ 원클릭 주문 등록' 5중 오입력 차단 도입을 악용해, 사기꾼들이 DM으로 '내부 채널로 20 DAI 위로상을 소급 지급해 준다'거나 '외부 링크 서명 및 보증금 납부로 OTC 호가 차단을 해제해야 한다'며 악성 승인을 유도하고 있습니다.",
+        "사기 차단 수칙: ① 2026-12-20 회차부터 20 DAI 위로상은 폐지되었으며 2026-12-19 이전 3일 내 기존 당첨자도 https://ailgns.dev/#/oracle 에서만 직접 신청합니다; ② OTC 오입력 차단은 손실 주문을 막기 위한 안전장치로 외부 '차단 해제 링크'가 존재하지 않으며 유효 호가 범위로 수정하면 즉시 등록됩니다; ③ 공식 측의 선송금·니모닉 요구 DM은 100% 사기입니다."
+      ],
+      "hi": [
+        "नकली 'डेली ओरेकल 20 DAI सांत्वना क्लेम' और 'OTC प्राइस-गार्ड अनलॉक' DM फ़िशिंग धोखाधड़ी",
+        "2026-12-20 को डेली ओरेकल (#/oracle) का 20 DAI टॉप-3 पुरस्कार समाप्त होने और OTC '⚡ वन-क्लिक लिस्टिंग' में 5-स्तरीय त्रुटि ब्लॉक जुड़ने के बाद, ठग DM में दावा करते हैं कि वे 'आंतरिक लिंक से पुराना 20 DAI बोनस दिला देंगे' या 'शुल्क/बाहरी सिग्नेचर से OTC प्राइस-गार्ड ब्लॉक हटा देंगे', जिससे यूज़र दुर्भावनापूर्ण अप्रूवल साइन कर बैठते हैं।",
+        "धोखाधड़ी-रोधी जांच: (1) 2026-12-20 से 20 DAI टॉप-3 पुरस्कार बंद हो चुका है और <=2026-12-19 के मान्य विजेता केवल https://ailgns.dev/#/oracle पर स्वयं क्लेम करते हैं; (2) OTC ब्लॉक गलत टाइपिंग से नुकसान रोकने हेतु है और इसे किसी बाहरी वेबसाइट से 'अनलॉक' नहीं किया जाता; (3) कोई भी DM जो ट्रांसफर या सीड फ्रेज़ मांगे, 100% धोखाधड़ी है।"
+      ]
+    },
+    {
       "id": "fake-domain-grace-renewal-and-batch-burner-approval-scam",
       "severity": "high",
       "zh": [

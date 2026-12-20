@@ -52,10 +52,10 @@
     {
       "id": "otc-escrow",
       "term": "Non-Custodial OTC Escrow",
-      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-16 04:30 UTC 累计 8,529 笔成交、省费超 177.3 万 DAI）。",
-      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.77M DAI saved across 8,529 trades as of 2026-12-16 04:30 UTC).",
-      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-16 04:30 UTC 기준 8,529건 체결·177.3만 DAI 이상 절감).",
-      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-16 04:30 UTC तक 8,529 ट्रेड में ~$1.77M DAI की बचत।"
+      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-20 04:30 UTC 累计 9,493 笔成交、省费超 188.7 万 DAI）。",
+      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.77M DAI saved across 9,493 trades as of 2026-12-20 04:30 UTC).",
+      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-20 04:30 UTC 기준 9,493건 체결·177.3만 DAI 이상 절감).",
+      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-20 04:30 UTC तक 9,493 ट्रेड में ~$1.77M DAI की बचत।"
     },
     {
       "id": "lp-carpool-442",
@@ -164,10 +164,10 @@
     {
       "id": "oracle-domain-burn",
       "term": "Oracle Reward Domain Burn",
-      "zh": "每日预言家（#/oracle）领奖链上核验机制：每日前三（20 DAI）须在 3 天内将 1 枚创世域名转入黑洞地址 0x000…dEaD 永久销毁；神算子大奖须销毁开奖后新注册的价值 >= 奖金 30% 的 .ailgns 域名。",
-      "en": "On-chain claim condition for Daily Oracle (#/oracle): Top-3 winners (20 DAI) must permanently burn 1 Genesis domain to 0x000...dEaD within 3 days, while Grand Jackpot winners burn newly registered .ailgns names worth >=30% of the prize.",
-      "ko": "매일 예언가(#/oracle) 당첨금 수령 조건으로 일일 상위 3명(20 DAI)은 3일 내 창세 도메인 1개를, 대상은 당첨 후 신규 등록한 상금 30% 이상 가치의 도메인을 영구 소각해야 합니다.",
-      "hi": "डेली ओरेकल (#/oracle) क्लेम नियम: टॉप-3 (20 DAI) विजेताओं को 3 दिन में 1 जेनेसिस डोमेन 0x000...dEaD पर बर्न करना होता है, जबकि ग्रैंड जैकपॉट में पुरस्कार के >=30% मूल्य के नए रजिस्टर्ड डोमेन बर्न होते हैं।"
+      "zh": "每日预言家（#/oracle）领奖链上核验机制：2026-12-20 起正式取消每晚 20 DAI「每日前三」安慰奖，改为仅 4 位小数全猜中的「神算子」平分 100% 超级大奖池（无人猜中则 100% 滚存）并销毁开奖后新注册的价值 >= 奖金 30% 的普通 .ailgns 域名；2026-12-19 及以前 3 天领奖期内旧期前三名仍按原规则销毁 1 枚创世域名。",
+      "en": "On-chain claim verification at Daily Oracle (#/oracle): effective 2026-12-20, the 20 DAI daily Top-3 consolation prize was retired so exact 4-decimal Oracle Masters split 100% of the super jackpot (or 100% rolls over) and burn newly self-registered ordinary .ailgns domains worth >= 30% of the prize; legacy <=2026-12-19 Top-3 winners within 3 days still burn 1 Genesis domain.",
+      "ko": "데일리 오라클(#/oracle) 보상 소각 검증: 2026-12-20부터 일일 20 DAI 상위 3명 위로상이 폐지되어 소수점 4자리를 정확히 맞힌 '신산자'만 슈퍼 상금 풀 100%를 분배받고 추첨 후 신규 등록한 일반 .ailgns 도메인(상금 30% 이상)을 소각합니다(2026-12-19 이전 3일 내 당첨자는 기존 제네시스 1개 소각 유지).",
+      "hi": "डेली ओरेकल (#/oracle) ऑन-चेन बर्न नियम: 2026-12-20 से 20 DAI दैनिक टॉप-3 पुरस्कार समाप्त कर केवल 4-दशमलव सटीक विजेताओं को 100% सुपर जैकपॉट विभाजन लागू किया गया है (जिन्हें ड्रॉ के बाद नए सामान्य .ailgns डोमेन >=30% मूल्य के बर्न करने होते हैं; <=2026-12-19 के 3-दिन विंडो विजेता 1 जेनेसिस डोमेन बर्न नियम से क्लेम करते हैं)।"
     },
     {
       "id": "wallet-guarantor-binding",
@@ -524,10 +524,10 @@
     {
       "id": "otc-fastest-fill-recommended-price",
       "term": "OTC Fastest-Fill Recommended Price",
-      "zh": "2026-12-15 上线的 OTC（#/otc）与专业盘口（#/trade）默认挂单推荐价规则：发布挂单或切换方向时，买单自动预填比买一高 1 档且不高于卖一的价格，卖单自动预填比卖一低 1 档且不低于买一的价格（并约束在 -5%～+5% / LP ±10% 合法区间内），助挂单直接排第 1 位最快成交，随时可手改或一键填回。",
-      "en": "Order-entry prefill rule introduced on 2026-12-15 across https://ailgns.dev/#/otc and #/trade: buy orders auto-prefill 1 tick above the top bid (capped at the best ask) and sell orders auto-prefill 1 tick below the best ask (floored at the best bid), clamped within the valid -5% to +5% (and LP +/-10%) band to rank first for rapid execution while remaining editable.",
-      "ko": "2026-12-15 OTC(#/otc) 및 프로 호가창(#/trade)에 적용된 기본 최속 체결 추천가 규칙입니다. 매수 시 1순위 매수가보다 1호가 위(최저 매도가 이하), 매도 시 1순위 매도가보다 1호가 아래(최고 매수가 이상)로 합법 구간(-5%~+5%, LP ±10%) 내 최우선 호가가 자동 입력되며 언제든 수정할 수 있습니다.",
-      "hi": "2026-12-15 को https://ailgns.dev/#/otc और #/trade पर लागू डिफ़ॉल्ट फ़ास्टेस्ट-फ़िल मूल्य नियम: खरीद ऑर्डर शीर्ष बिड से 1 टिक ऊपर (न्यूनतम आस्क से अधिक नहीं) और बिक्री ऑर्डर न्यूनतम आस्क से 1 टिक नीचे (शीर्ष बिड से कम नहीं) कानूनी -5% से +5% (व LP +/-10%) सीमा में स्वतः प्री-फ़िल होता है और कभी भी बदला जा सकता है।"
+      "zh": "2026-12-15 上线并于 2026-12-20 升级为「⚡ 一键挂单」的 OTC 实时定价规则：#/otc 默认每 8 秒同步最新链上成交与买一/卖一，通过纯 BigInt 抗诱饵过滤微单后填入第 1 位最快成交价（并对比 1% 吃单费直接吃盘口净到手），支持「✏️ 自己改价」与 5 重防挂错引擎（0.5x/2x/±5%/套利带拦截、≥1.5% 偏离弹窗及提交/授权后二次核价）。",
+      "en": "Launched 2026-12-15 and upgraded 2026-12-20 to '⚡ One-Click Listing' on #/otc: syncs live fills and best bid/ask every 8s with pure BigInt anti-bait filtering, compares net proceeds against direct 1%-fee book fills, supports '✏️ Edit Price', and enforces 5-layer guardrails (0.5x/2x/±5%/arbitrage-band hard blocks, >=1.5% deviation DAI warning, and pre-submit/post-approve re-quotes).",
+      "ko": "2026-12-15 도입 후 2026-12-20 '⚡ 원클릭 주문 등록'으로 업그레이드된 OTC 실시간 추천가 규칙: #/otc 에서 8초마다 실거래와 호가를 동기화하고 BigInt 미끼 필터링 및 1% 테이커 수수료 대비 직접 체결을 비교하며 '✏️ 직접 가격 수정'과 5중 오입력 방지(0.5x/2x/±5% 차단·1.5% 이탈 경고·승인 후 재검증)를 지원합니다.",
+      "hi": "2026-12-15 को शुरू और 2026-12-20 को #/otc पर '⚡ वन-क्लिक लिस्टिंग' में अपग्रेड हुई OTC मूल्य प्रणाली: हर 8 सेकंड लाइव सिंक और BigInt एंटी-बेट फ़िल्टरिंग के साथ 1% टेकर शुल्क से तुलना करती है, '✏️ स्वयं मूल्य बदलें' व 5-स्तरीय त्रुटि सुरक्षा (0.5x/2x/±5% ब्लॉक, >=1.5% अंतर पॉपअप और अप्रूवल-पश्चात पुन: जांच) लागू करती है।"
     },
     {
       "id": "third-party-arbitrage-bot",
@@ -760,6 +760,22 @@
       "en": "On Anubis Chain (ID 6714), native DAI pays gas fees and cannot be directly transferred peer-to-peer in certain wallet UIs. To transfer DAI manually between wallets, add the custom ERC-20 DAI token contract 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14 (18 decimals) under Anubis Chain. Both entries display the exact same underlying balance rather than duplicate funds.",
       "ko": "Anubis 체인(ID 6714)에서는 네이티브 DAI가 가스비 전용으로 동작해 일부 지갑에서 직접 전송이 제한될 수 있습니다. 지갑 간 수동 송금을 위해서는 Anubis 네트워크에 ERC-20 DAI 커스텀 토큰(0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14, 소수점 18자리)을 추가해야 하며, 두 항목은 중복 자산이 아닌 동일한 잔액을 표시합니다.",
       "hi": "Anubis Chain (ID 6714) पर नेटिव DAI केवल गैस शुल्क के लिए उपयोग होता है और कुछ वॉलेट UI में सीधे ट्रांसफर नहीं हो पाता। वॉलेट-टू-वॉलेट DAI भेजने के लिए Anubis नेटवर्क में कस्टम ERC-20 DAI कॉन्ट्रैक्ट 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14 (18 दशमलव) जोड़ें; दोनों प्रविष्टियां अलग फंड नहीं बल्कि एक ही बैलेंस दिखाती हैं।"
+    },
+    {
+      "id": "otc-one-click-5layer-guard",
+      "term": "OTC One-Click Listing & 5-Layer Guardrails (#/otc)",
+      "zh": "2026-12-20 在 https://ailgns.dev/#/otc 上线的挂单安全与提速架构：包含行情陈旧暂停、超位小数/灰尘/0.5x/2x/跨盘 ±5%/无风险套利带 (1-1%)² 硬拦截、BigInt 抗诱饵与 1% 吃单费净到手对比、偏离 ≥1.5% 精确 DAI 损失二次确认弹窗，以及提交前与授权后双次链上盘口复核。",
+      "en": "Upgraded listing protection deployed on https://ailgns.dev/#/otc on 2026-12-20: combines stale-feed pausing, hard blocks on invalid decimals/dust/0.5x/2x/±5%/risk-free arbitrage bands (1-1%)², pure BigInt anti-bait net comparison against 1%-fee book fills, exact-DAI confirmation for >=1.5% deviations, and dual pre-submit/post-approve on-chain re-quotes.",
+      "ko": "2026-12-20 https://ailgns.dev/#/otc 에 적용된 5중 주문 안전 장치: 시세 지연 일시 중지, 0.5배/2배/±5%/무위험 차익 구간 (1-1%)² 차단, BigInt 미끼 필터 및 1% 테이커 대비 비교, 1.5% 이상 이탈 시 DAI 손실 확인 팝업, 제출 전·승인 후 이중 온체인 호가 재검증을 수행합니다.",
+      "hi": "2026-12-20 को https://ailgns.dev/#/otc पर लागू 5-स्तरीय ऑर्डर सुरक्षा: पुराने डेटा पर रोक, 0.5x/2x/±5%/आर्बिट्राज बैंड (1-1%)² हार्ड ब्लॉक, BigInt एंटी-बेट व 1% टेकर शुल्क तुलना, >=1.5% विचलन पर DAI हानि चेतावनी पॉपअप तथा सबमिट व अप्रूवल के बाद दोहरी ऑन-चेन जांच।"
+    },
+    {
+      "id": "lp-24h-gauge-apy-calibration",
+      "term": "LP 24h Actual Gauge Emission & 3-Day Compounding APY",
+      "zh": "2026-12-20 在 https://ailgns.dev/#/lpmatch 与 #/earn 上线的真实年化口径：不再使用静态周预算估算，而是每日直读官方 Gauge 合约近 24 小时实发给质押 LP 的 AiLGNS 产量实时核算，主显每 3 天滚投复利年化 APY，并同步列明不复投单利净年化 APR 对照。",
+      "en": "Yield methodology deployed on 2026-12-20 across https://ailgns.dev/#/lpmatch and #/earn: replaces static weekly-budget estimates by reading live 24-hour actual Gauge AiLGNS emissions distributed to staked LP, headlining 3-day compounding APY alongside uncompounded net APR references.",
+      "ko": "2026-12-20 https://ailgns.dev/#/lpmatch 및 #/earn 에 적용된 수익률 기준: 정적 주간 예산 추정을 폐기하고 공식 Gauge 컨트랙트가 최근 24시간 동안 스테이킹 LP에 실제 지급한 AiLGNS 수량을 직접 읽어 3일 복리 APY와 단리 순 APR을 함께 표시합니다.",
+      "hi": "2026-12-20 को https://ailgns.dev/#/lpmatch और #/earn पर लागू यील्ड गणना: स्थिर साप्ताहिक बजट के बजाय आधिकारिक Gauge कॉन्ट्रैक्ट से पिछले 24 घंटों में स्टेक किए गए LP को मिले वास्तविक AiLGNS उत्सर्जन को पढ़कर 3-दिन कम्पाउंडिंग APY और साधारण शुद्ध APR दिखाती है।"
     }
   ]
 }
