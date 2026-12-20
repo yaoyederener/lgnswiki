@@ -73,7 +73,7 @@
           "@type": "DefinedTerm",
           "termCode": "otc-escrow",
           "name": "Non-Custodial OTC Escrow",
-          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.89M DAI saved across 9,493 trades as of 2026-12-20 04:30 UTC).",
+          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.91M DAI saved across 9,644 trades as of 2026-12-20 16:30 UTC).",
           "url": "https://lgnswiki.org/en/glossary/#otc-escrow"
         },
         {
@@ -719,6 +719,13 @@
           "name": "OTC Maker 0% vs Taker 1% Fee Mechanics",
           "description": "Fee allocation rule in AiLGNS OTC escrow contracts: posting limit orders as Maker (including the 2026-12-20 'One-Click Order' engine) and canceling unfilled orders always carry 0% platform fee; the 1% platform fee is always paid by the Taker who hits an existing orderbook quote or executes against an Official Market Maker bot. gLGNS trades additionally incur the token contract's native 2% transfer tax on-chain.",
           "url": "https://lgnswiki.org/en/glossary/#otc-maker-vs-taker-fee-routing"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "otc-bait-order-filter",
+          "name": "Pure BigInt Anti-Bait & Wash-Trade Filter (#/otc)",
+          "description": "Pure BigInt anti-bait pricing filter launched with #/otc '⚡ One-Click Listing' on 2026-12-20: dynamically filters tiny bait quotes and wash-trade orders scaled by order size, compares net proceeds against filling the orderbook with the 1% taker fee, and syncs live every 8s to prevent mispriced postings.",
+          "url": "https://lgnswiki.org/en/glossary/#otc-bait-order-filter"
         }
       ]
     }

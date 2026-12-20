@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-20T14:49:36Z",
-  "total_answers": 1485,
+  "updated_utc": "2026-12-20T19:18:54Z",
+  "total_answers": 1493,
   "answers": [
     {
       "lang": "zh",
@@ -441,7 +441,7 @@
     {
       "lang": "zh",
       "question": "为什么 LGNS 池和 gLGNS 池不能合并成一个大池统一算分红？",
-      "answer": "LGNS 为 9 位精度而 gLGNS 为 18 位精度，且两池官方排放年化差异显著（截至 2026-12-20 04:30 UTC：LGNS 池粗算约 49.9%，gLGNS 池粗算约 226.6%）。单池严格隔离核算通过 RPC 回执将每笔领息精确归属对应 pair 合约，确保账目公平且可逐 wei 对账。",
+      "answer": "LGNS 为 9 位精度而 gLGNS 为 18 位精度，且两池官方排放年化差异显著（截至 2026-12-20 16:30 UTC：LGNS 池粗算约 50.0%，gLGNS 池粗算约 226.7%）。单池严格隔离核算通过 RPC 回执将每笔领息精确归属对应 pair 合约，确保账目公平且可逐 wei 对账。",
       "source_url": "https://lgnswiki.org/zh/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -483,7 +483,7 @@
     {
       "lang": "zh",
       "question": "AiLGNS、gLGNS 和 LGNS 之间有固定兑换比例吗？怎么互相转换最省费？",
-      "answer": "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-20 04:30 UTC 参考：1 AiLGNS ≈ 928.65 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。",
+      "answer": "三者没有固定锚定比，价格随 Anubis 链 AMM 池储量与市场挂单实时变化（2026-12-20 16:30 UTC 参考：1 AiLGNS ≈ 928.75 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 91.88 AiLGNS）。互换时优先对比 https://ailgns.dev/#/otc/swap（AiLGNS⇄DAI 1% 费、AiLGNS⇄LGNS 两步约 2%）与 #/otc/glgns（1% 即时做市），通常比直接在 DEX 卖出 LGNS（45%–50% 动态税）或 gLGNS（2% 税）更省损耗。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -525,7 +525,7 @@
     {
       "lang": "zh",
       "question": "AiLGNS ⇄ gLGNS ⇄ LGNS 换算与 OTC 闪兑（#/otc/swap）、盘口价格保护及钱包隐身代币排查百科",
-      "answer": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-20 04:30 UTC Epoch 12 快照：1 AiLGNS ≈ 928.65 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 85,327.62 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
+      "answer": "AiLGNS、gLGNS 与 LGNS 之间没有固定官方锚定比例，三者按 Anubis 公链（Chain ID 6714）各自 AMM 流动池实时供需与市场盘口动态换算（按 2026-12-20 16:30 UTC Epoch 13 快照：1 AiLGNS ≈ 928.75 DAI ≈ 8,936 LGNS，1 gLGNS ≈ 85,337.24 DAI ≈ 91.88 AiLGNS）。在 https://ailgns.dev/#/otc/swap 与 OTC 盘口执行兑换时，平台采用「2 倍/半价防误挂拦截、-5%～+5% 报价区间、5% 一键扫单封顶、0.5% 内自动顺延重选」五重防吃亏机制；若成交后钱包未显示代币或原生 DAI 转不出，可通过只读账本 #/scan 核对并手动添加对应合约显示。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站，ailgns.dev 为独立社区执行工具站。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -1533,7 +1533,7 @@
     {
       "lang": "zh",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-20 04:30 UTC 累计 9,493 笔成交、省费超 188.7 万 DAI）。",
+      "answer": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-20 16:30 UTC 累计 9,644 笔成交、省费超 190.9 万 DAI）。",
       "source_url": "https://lgnswiki.org/zh/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -2180,6 +2180,20 @@
       "answer": "AiLGNS OTC 担保合约的费用归属规则：无论买入或卖出，自己发布限价挂单（Maker，含 2026-12-20 升级的「⚡ 一键挂单」）及撤单均享 0% 平台手续费；1% 平台手续费固定由主动点击盘口吃单或使用官方做市机器人即时成交的一方（Taker）承担。交易 gLGNS 时需同时叠加合约底层 2% 代币转账税。",
       "source_url": "https://lgnswiki.org/zh/glossary/#otc-maker-vs-taker-fee-routing",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Pure BigInt Anti-Bait & Wash-Trade Filter (#/otc)?",
+      "answer": "2026-12-20 随 OTC「⚡ 一键挂单」上线的纯 BigInt 抗诱饵智能定价引擎：按用户实际订单金额动态过滤极小诱饵单与洗盘对敲单，并按 1% 吃单费精确对比直接吃盘口净到手（极端倒挂时主动高亮直接吃单并自动抬高/封顶保底），配合每 8 秒实时同步防止挂亏。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#otc-bait-order-filter",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「OTC 自动抢最快成交价插件 / 诱饵差价套利脚本」私聊授权诈骗",
+      "answer": "部分诈骗分子利用 OTC「⚡ 一键挂单（每 8 秒同步实时最快成交价）」热度，在群聊或私信兜售所谓的「自动抢单外挂」「破防诱饵单高息搬砖脚本」或伪造挂单面板，要求用户粘贴助记词、导入浏览器扩展或签署无限 ERC-20 授权。 防骗核验：① 正版 OTC 纯 BigInt 抗诱饵定价与 5 重防挂错引擎均已原生内置在 https://ailgns.dev/#/otc 页面，完全免费且 0 挂单费，无需安装任何外部插件或第三方脚本；② 任何要求导入私钥、输入助记词或开启外部网站无限授权的「自动套利工具」均为盗币钓鱼骗局；③ 若曾对不明合约点过授权，请立即在 https://ailgns.dev/#/scan 「🔑 授权检查」撤销风险授权。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-otc-bait-order-and-fake-fastest-fill-tool-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "zh",
@@ -3080,7 +3094,7 @@
     {
       "lang": "en",
       "question": "Why are the LGNS and gLGNS carpool rewards calculated separately?",
-      "answer": "LGNS uses 9 decimals while gLGNS uses 18 decimals, and their Gauge APRs differ significantly (~49.9% gross vs ~226.6% gross as of 2026-12-20 04:30 UTC). RPC receipt verification binds every claim and Turbine unlock to its exact pair contract.",
+      "answer": "LGNS uses 9 decimals while gLGNS uses 18 decimals, and their Gauge APRs differ significantly (~50.0% gross vs ~226.7% gross as of 2026-12-20 16:30 UTC). RPC receipt verification binds every claim and Turbine unlock to its exact pair contract.",
       "source_url": "https://lgnswiki.org/en/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -3122,7 +3136,7 @@
     {
       "lang": "en",
       "question": "Is there a fixed exchange rate between AiLGNS, gLGNS, and LGNS?",
-      "answer": "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-20 04:30 UTC snapshot: 1 AiLGNS ≈ 928.65 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax.",
+      "answer": "No. Conversion ratios float continuously with Anubis Chain AMM reserves and OTC orderbooks (2026-12-20 16:30 UTC snapshot: 1 AiLGNS ≈ 928.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS). Using #/otc/swap or #/otc/glgns (1% fee) typically avoids the 45%–50% Anubis DEX LGNS sell tax or 2% gLGNS sell tax.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -3164,7 +3178,7 @@
     {
       "lang": "en",
       "question": "AiLGNS, gLGNS & LGNS Conversion, OTC Swap (#/otc/swap), Orderbook Price Guards & Missing Token Guide",
-      "answer": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-20 04:30 UTC Epoch 12 reference: 1 AiLGNS ≈ 928.65 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,327.62 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
+      "answer": "AiLGNS, gLGNS, and LGNS do not share a fixed peg on Anubis Chain (ID 6714); conversion rates float continuously across AMM pools and OTC orderbooks (2026-12-20 16:30 UTC Epoch 13 reference: 1 AiLGNS ≈ 928.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,337.24 DAI ≈ 91.88 AiLGNS). On https://ailgns.dev/#/otc/swap and OTC markets, five on-chain and frontend safeguards—2x/0.5x fat-finger blocks, a unified -5% to +5% band, a 5% one-click sweep cap, low-bid hiding, and <=0.5% auto-rollover—prevent accidental slippage losses. Missing wallet tokens or non-transferable native Gas DAI are resolved by verifying read-only at #/scan and adding the custom ERC-20 display contracts. lgnswiki.org is an independent encyclopedia, anubispulse.com provides independent telemetry, and ailgns.dev is an independent community execution hub.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -4151,7 +4165,7 @@
     {
       "lang": "en",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.89M DAI saved across 9,493 trades as of 2026-12-20 04:30 UTC).",
+      "answer": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.91M DAI saved across 9,644 trades as of 2026-12-20 16:30 UTC).",
       "source_url": "https://lgnswiki.org/en/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -4798,6 +4812,20 @@
       "answer": "Fee allocation rule in AiLGNS OTC escrow contracts: posting limit orders as Maker (including the 2026-12-20 'One-Click Order' engine) and canceling unfilled orders always carry 0% platform fee; the 1% platform fee is always paid by the Taker who hits an existing orderbook quote or executes against an Official Market Maker bot. gLGNS trades additionally incur the token contract's native 2% transfer tax on-chain.",
       "source_url": "https://lgnswiki.org/en/glossary/#otc-maker-vs-taker-fee-routing",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Pure BigInt Anti-Bait & Wash-Trade Filter (#/otc)?",
+      "answer": "Pure BigInt anti-bait pricing filter launched with #/otc '⚡ One-Click Listing' on 2026-12-20: dynamically filters tiny bait quotes and wash-trade orders scaled by order size, compares net proceeds against filling the orderbook with the 1% taker fee, and syncs live every 8s to prevent mispriced postings.",
+      "source_url": "https://lgnswiki.org/en/glossary/#otc-bait-order-filter",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'OTC Fastest-Fill Plugin' & 'Bait-Order Arbitrage Script' Approval Phishing",
+      "answer": "Scammers exploit interest in ailgns.dev's 2026-12-20 '⚡ One-Click Listing' update by promoting fake browser extensions, automated 'fastest-fill sniper scripts,' or cloned OTC order panels in DMs that ask for seed phrases or unlimited ERC-20 approvals. Verification: (1) The real pure-BigInt anti-bait engine and 5-layer guardrails run natively at https://ailgns.dev/#/otc with 0 listing fee—no external plugin or script is needed or endorsed; (2) any tool requesting private keys, mnemonics, or third-party unlimited approvals is a drain scam; (3) revoke suspicious allowances immediately via the read-only checker at https://ailgns.dev/#/scan.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-otc-bait-order-and-fake-fastest-fill-tool-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "en",
@@ -5691,7 +5719,7 @@
     {
       "lang": "ko",
       "question": "왜 LGNS 풀과 gLGNS 풀의 배당을 따로 계산하나요?",
-      "answer": "LGNS는 9자리, gLGNS는 18자리 소수점을 사용하며 풀별 연이율(2026-12-20 04:30 UTC 기준 LGNS 약 49.9% vs gLGNS 약 226.6%)이 크게 다르기 때문입니다. RPC 영수증 검증으로 풀별 수익을 완전히 분리합니다.",
+      "answer": "LGNS는 9자리, gLGNS는 18자리 소수점을 사용하며 풀별 연이율(2026-12-20 16:30 UTC 기준 LGNS 약 50.0% vs gLGNS 약 226.7%)이 크게 다르기 때문입니다. RPC 영수증 검증으로 풀별 수익을 완전히 분리합니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -5733,7 +5761,7 @@
     {
       "lang": "ko",
       "question": "AiLGNS, gLGNS, LGNS 간에 고정 교환 비율이 있나요?",
-      "answer": "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-20 04:30 UTC 기준 1 AiLGNS ≈ 928.65 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.",
+      "answer": "고정 비율은 없으며 Anubis 체인 AMM 풀과 OTC 호가에 따라 매 블록 변동합니다(2026-12-20 16:30 UTC 기준 1 AiLGNS ≈ 928.75 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 91.88 AiLGNS). #/otc/swap 또는 #/otc/glgns(수수료 1%)를 이용하면 DEX의 높은 매도세를 피할 수 있습니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -5775,7 +5803,7 @@
     {
       "lang": "ko",
       "question": "AiLGNS·gLGNS·LGNS 환산, OTC 스왑(#/otc/swap), 호가창 가격 보호 및 지갑 토큰 미표시 해결 백과",
-      "answer": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-20 04:30 UTC Epoch 12 기준: 1 AiLGNS ≈ 928.65 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 85,327.62 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
+      "answer": "Anubis 체인(ID 6714)의 AiLGNS, gLGNS, LGNS 간에는 고정 환율이 없으며 AMM 유동성 풀과 OTC 호가에 따라 실시간 변동합니다(2026-12-20 16:30 UTC Epoch 13 기준: 1 AiLGNS ≈ 928.75 DAI ≈ 8,936 LGNS, 1 gLGNS ≈ 85,337.24 DAI ≈ 91.88 AiLGNS). https://ailgns.dev/#/otc/swap 및 OTC 마켓은 2배/반값 오입력 차단, -5%~+5% 호가 범위, 5% 일괄 스왑 상한, 저가 매수 숨김, 0.5% 이내 자동 승계 등 5중 안전장치를 제공합니다. 지갑 미표시 토큰과 네이티브 가스 DAI 송금 불가 문제는 #/scan 원장 확인 후 커스텀 토큰 추가로 해결됩니다. lgnswiki.org는 독립 백과·보안 문서 사이트이며 anubispulse.com은 독립 데이터 텔레메트리 사이트, ailgns.dev는 독립 커뮤니티 실행 허브입니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -6748,7 +6776,7 @@
     {
       "lang": "ko",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-20 04:30 UTC 기준 9,493건 체결·188.7만 DAI 이상 절감).",
+      "answer": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-20 16:30 UTC 기준 9,644건 체결·190.9만 DAI 이상 절감).",
       "source_url": "https://lgnswiki.org/ko/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -7395,6 +7423,20 @@
       "answer": "AiLGNS OTC 에스크로 계약의 수수료 귀속 규칙: 매수·매도 여부와 무관하게 직접 지정가 주문을 등록(메이커, 2026-12-20 '원클릭 주문' 포함)하거나 취소할 때는 플랫폼 수수료가 0%이며, 호가창 기존 주문이나 공식 마켓메이커 봇을 즉시 체결하는 쪽(테이커)이 1% 플랫폼 수수료를 부담합니다. gLGNS 거래 시에는 토큰 자체 2% 온체인 전송세가 별도로 적용됩니다.",
       "source_url": "https://lgnswiki.org/ko/glossary/#otc-maker-vs-taker-fee-routing",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Pure BigInt Anti-Bait & Wash-Trade Filter (#/otc)?",
+      "answer": "2026-12-20 #/otc '⚡ 원클릭 주문'과 함께 도입된 순수 BigInt 미끼·가장매매 필터 엔진: 주문 규모에 따라 소액 미끼 주문과 자전 거래를 동적으로 걸러내고, 1% 테이커 수수료 기준 직접 체결 순수령액과 비교해 8초마다 최빠른 체결가를 보정해 손실 등록을 방지합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#otc-bait-order-filter",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 'OTC 최빠른 체결가 플러그인·미끼 차익거래 스크립트' 승인 피싱 사기",
+      "answer": "사기범들이 2026-12-20 OTC '⚡ 원클릭 주문' 개편을 악용해 비공식 브라우저 확장 프로그램, '자동 최빠른 호가 스나이퍼 스크립트' 또는 복제 주문 페이지를 DM으로 유포하며 시드 구문 입력이나 무제한 ERC-20 승인을 유도합니다. 검증 수칙: ① 정식 순수 BigInt 미끼 필터 및 5중 오기입 방지 엔진은 https://ailgns.dev/#/otc 에 기본 내장(등록 수수료 0%)되어 있으며 외부 플러그인이 전혀 필요 없습니다. ② 개인키·시드 구문 또는 외부 사이트 무제한 승인을 요구하는 도구는 100% 탈취 사기입니다. ③ 의심 승인은 https://ailgns.dev/#/scan 의 읽기 전용 승인 검사기에서 즉시 취소하세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-otc-bait-order-and-fake-fastest-fill-tool-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "ko",
@@ -8260,7 +8302,7 @@
     {
       "lang": "hi",
       "question": "LGNS और gLGNS पूल का हिसाब अलग-अलग क्यों रखा जाता है?",
-      "answer": "LGNS 9 डेसीमल और gLGNS 18 डेसीमल का है तथा दोनों के Gauge APR बहुत अलग हैं (20 दिसंबर 2026 04:30 UTC पर ~49.9% बनाम ~226.6% ग्रॉस)। RPC रसीद जांच हर पेयर की आय को पूरी तरह अलग रखती है।",
+      "answer": "LGNS 9 डेसीमल और gLGNS 18 डेसीमल का है तथा दोनों के Gauge APR बहुत अलग हैं (20 दिसंबर 2026 04:30 UTC पर ~50.0% बनाम ~226.7% ग्रॉस)। RPC रसीद जांच हर पेयर की आय को पूरी तरह अलग रखती है।",
       "source_url": "https://lgnswiki.org/hi/wiki/lp-carpool-single-pool-541-settlement-and-mobile-wallet-performance/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -8302,7 +8344,7 @@
     {
       "lang": "hi",
       "question": "क्या AiLGNS, gLGNS और LGNS के बीच कोई निश्चित विनिमय दर है?",
-      "answer": "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-20 04:30 UTC संदर्भ: 1 AiLGNS ≈ 928.65 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।",
+      "answer": "नहीं, अनुपात AMM पूल और OTC ऑर्डरबुक के साथ हर ब्लॉक बदलता है (2026-12-20 16:30 UTC संदर्भ: 1 AiLGNS ≈ 928.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 91.88 AiLGNS)। #/otc/swap और #/otc/glgns (1% शुल्क) से DEX सेल टैक्स की बचत होती है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -8344,7 +8386,7 @@
     {
       "lang": "hi",
       "question": "AiLGNS, gLGNS और LGNS रूपांतरण, OTC स्वैप (#/otc/swap), ऑर्डरबुक प्राइस गार्ड व वॉलेट टोकन गाइड",
-      "answer": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-20 04:30 UTC Epoch 12 स्नैपशॉट: 1 AiLGNS ≈ 928.65 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,327.62 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
+      "answer": "Anubis Chain (ID 6714) पर AiLGNS, gLGNS और LGNS के बीच कोई निश्चित स्थिर दर नहीं है; इनकी विनिमय दर AMM पूल और OTC ऑर्डरबुक के अनुसार लगातार बदलती है (2026-12-20 16:30 UTC Epoch 13 स्नैपशॉट: 1 AiLGNS ≈ 928.75 DAI ≈ 8,936 LGNS; 1 gLGNS ≈ 85,337.24 DAI ≈ 91.88 AiLGNS)। https://ailgns.dev/#/otc/swap और OTC बाजार में पांच सुरक्षा गार्ड—2x/0.5x फैट-फिंगर ब्लॉक, -5% से +5% बैंड, 5% वन-क्लिक स्वीप कैप, लो-बिड हाइडिंग और <=0.5% ऑटो-रोलओवर—गलत कीमत पर नुकसान रोकते हैं। गायब टोकन या नॉन-ट्रांसफरेबल गैस DAI की समस्या #/scan जांच और कस्टम ERC-20 कॉन्ट्रैक्ट जोड़कर हल होती है। lgnswiki.org स्वतंत्र विश्वकोश है, anubispulse.com स्वतंत्र टेलीमेट्री साइट है और ailgns.dev स्वतंत्र सामुदायिक निष्पादन हब है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-glgns-lgns-conversion-otc-swap-and-orderbook-guards/",
       "execution_url": "https://ailgns.dev/#/otc/swap"
     },
@@ -9317,7 +9359,7 @@
     {
       "lang": "hi",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-20 04:30 UTC तक 9,493 ट्रेड में ~$1.89M DAI की बचत।",
+      "answer": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-20 16:30 UTC तक 9,644 ट्रेड में ~$1.91M DAI की बचत।",
       "source_url": "https://lgnswiki.org/hi/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -9964,6 +10006,20 @@
       "answer": "AiLGNS OTC एस्क्रो कॉन्ट्रैक्ट का शुल्क नियम: खरीद या बिक्री में लिमिट ऑर्डर पोस्ट करने (मेकर, जिसमें 2026-12-20 का 'वन-क्लिक ऑर्डर' शामिल है) और ऑर्डर रद्द करने पर 0% प्लेटफॉर्म शुल्क लगता है; 1% प्लेटफॉर्म शुल्क हमेशा मौजूदा ऑर्डर या आधिकारिक मार्केट मेकर बॉट पर तुरंत ट्रेड करने वाले पक्ष (टेकर) से लिया जाता है। gLGNS ट्रेड में कॉन्ट्रैक्ट का 2% ऑन-चेन ट्रांसफर टैक्स अलग से लागू होता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#otc-maker-vs-taker-fee-routing",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Pure BigInt Anti-Bait & Wash-Trade Filter (#/otc)?",
+      "answer": "2026-12-20 को #/otc '⚡ वन-क्लिक लिस्टिंग' के साथ शुरू किया गया शुद्ध BigInt एंटी-बेट और वॉश-ट्रेड फ़िल्टर: ऑर्डर के आकार के अनुसार छोटे प्रलोभन (bait) और वॉश-ट्रेड ऑर्डर हटाता है, 1% टेकर शुल्क के बाद सीधे ऑर्डरबुक से मिलने वाली शुद्ध राशि की तुलना करता है, और हर 8 सेकंड में लाइव सिंक करता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#otc-bait-order-filter",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'OTC फास्टेस्ट-फिल प्लगइन' और 'बेट-ऑर्डर आर्बिट्राज स्क्रिप्ट' फ़िशिंग घोटाला",
+      "answer": "ठग 2026-12-20 के OTC '⚡ वन-क्लिक लिस्टिंग' अपडेट का फायदा उठाकर DM या ग्रुप में नकली ब्राउज़र एक्सटेंशन, 'ऑटोमैटिक स्नाइपर स्क्रिप्ट' या क्लोन वेबसाइट लिंक भेजते हैं, जो सीड फ्रेज़ या अनलिमिटेड ERC-20 अप्रूवल मांगते हैं। सुरक्षा जांच: (1) असली शुद्ध BigInt एंटी-बेट इंजन और 5-स्तरीय सुरक्षा केवल https://ailgns.dev/#/otc पर 0% लिस्टिंग शुल्क के साथ मूल रूप से चलती है—किसी बाहरी प्लगइन की आवश्यकता नहीं है; (2) प्राइवेट की, मेमनिक या थर्ड-पार्टी अनलिमिटेड अप्रूवल मांगने वाला हर टूल चोरी का घोटाला है; (3) संदिग्ध अप्रूवल तुरंत https://ailgns.dev/#/scan पर रद्द करें।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-otc-bait-order-and-fake-fastest-fill-tool-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

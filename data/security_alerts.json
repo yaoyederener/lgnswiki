@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-otc-bait-order-and-fake-fastest-fill-tool-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「OTC 自动抢最快成交价插件 / 诱饵差价套利脚本」私聊授权诈骗",
+        "部分诈骗分子利用 OTC「⚡ 一键挂单（每 8 秒同步实时最快成交价）」热度，在群聊或私信兜售所谓的「自动抢单外挂」「破防诱饵单高息搬砖脚本」或伪造挂单面板，要求用户粘贴助记词、导入浏览器扩展或签署无限 ERC-20 授权。",
+        "防骗核验：① 正版 OTC 纯 BigInt 抗诱饵定价与 5 重防挂错引擎均已原生内置在 https://ailgns.dev/#/otc 页面，完全免费且 0 挂单费，无需安装任何外部插件或第三方脚本；② 任何要求导入私钥、输入助记词或开启外部网站无限授权的「自动套利工具」均为盗币钓鱼骗局；③ 若曾对不明合约点过授权，请立即在 https://ailgns.dev/#/scan 「🔑 授权检查」撤销风险授权。"
+      ],
+      "en": [
+        "Fake 'OTC Fastest-Fill Plugin' & 'Bait-Order Arbitrage Script' Approval Phishing",
+        "Scammers exploit interest in ailgns.dev's 2026-12-20 '⚡ One-Click Listing' update by promoting fake browser extensions, automated 'fastest-fill sniper scripts,' or cloned OTC order panels in DMs that ask for seed phrases or unlimited ERC-20 approvals.",
+        "Verification: (1) The real pure-BigInt anti-bait engine and 5-layer guardrails run natively at https://ailgns.dev/#/otc with 0 listing fee—no external plugin or script is needed or endorsed; (2) any tool requesting private keys, mnemonics, or third-party unlimited approvals is a drain scam; (3) revoke suspicious allowances immediately via the read-only checker at https://ailgns.dev/#/scan."
+      ],
+      "ko": [
+        "가짜 'OTC 최빠른 체결가 플러그인·미끼 차익거래 스크립트' 승인 피싱 사기",
+        "사기범들이 2026-12-20 OTC '⚡ 원클릭 주문' 개편을 악용해 비공식 브라우저 확장 프로그램, '자동 최빠른 호가 스나이퍼 스크립트' 또는 복제 주문 페이지를 DM으로 유포하며 시드 구문 입력이나 무제한 ERC-20 승인을 유도합니다.",
+        "검증 수칙: ① 정식 순수 BigInt 미끼 필터 및 5중 오기입 방지 엔진은 https://ailgns.dev/#/otc 에 기본 내장(등록 수수료 0%)되어 있으며 외부 플러그인이 전혀 필요 없습니다. ② 개인키·시드 구문 또는 외부 사이트 무제한 승인을 요구하는 도구는 100% 탈취 사기입니다. ③ 의심 승인은 https://ailgns.dev/#/scan 의 읽기 전용 승인 검사기에서 즉시 취소하세요."
+      ],
+      "hi": [
+        "नकली 'OTC फास्टेस्ट-फिल प्लगइन' और 'बेट-ऑर्डर आर्बिट्राज स्क्रिप्ट' फ़िशिंग घोटाला",
+        "ठग 2026-12-20 के OTC '⚡ वन-क्लिक लिस्टिंग' अपडेट का फायदा उठाकर DM या ग्रुप में नकली ब्राउज़र एक्सटेंशन, 'ऑटोमैटिक स्नाइपर स्क्रिप्ट' या क्लोन वेबसाइट लिंक भेजते हैं, जो सीड फ्रेज़ या अनलिमिटेड ERC-20 अप्रूवल मांगते हैं।",
+        "सुरक्षा जांच: (1) असली शुद्ध BigInt एंटी-बेट इंजन और 5-स्तरीय सुरक्षा केवल https://ailgns.dev/#/otc पर 0% लिस्टिंग शुल्क के साथ मूल रूप से चलती है—किसी बाहरी प्लगइन की आवश्यकता नहीं है; (2) प्राइवेट की, मेमनिक या थर्ड-पार्टी अनलिमिटेड अप्रूवल मांगने वाला हर टूल चोरी का घोटाला है; (3) संदिग्ध अप्रूवल तुरंत https://ailgns.dev/#/scan पर रद्द करें।"
+      ]
+    },
+    {
       "id": "fake-oracle-top3-consolation-and-otc-guard-unlock-scam",
       "severity": "high",
       "zh": [

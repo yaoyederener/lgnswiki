@@ -52,10 +52,10 @@
     {
       "id": "otc-escrow",
       "term": "Non-Custodial OTC Escrow",
-      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-20 04:30 UTC 累计 9,493 笔成交、省费超 188.7 万 DAI）。",
-      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.89M DAI saved across 9,493 trades as of 2026-12-20 04:30 UTC).",
-      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-20 04:30 UTC 기준 9,493건 체결·188.7만 DAI 이상 절감).",
-      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-20 04:30 UTC तक 9,493 ट्रेड में ~$1.89M DAI की बचत।"
+      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-20 16:30 UTC 累计 9,644 笔成交、省费超 190.9 万 DAI）。",
+      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.91M DAI saved across 9,644 trades as of 2026-12-20 16:30 UTC).",
+      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-20 16:30 UTC 기준 9,644건 체결·190.9만 DAI 이상 절감).",
+      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-20 16:30 UTC तक 9,644 ट्रेड में ~$1.91M DAI की बचत।"
     },
     {
       "id": "lp-carpool-442",
@@ -792,6 +792,14 @@
       "en": "Fee allocation rule in AiLGNS OTC escrow contracts: posting limit orders as Maker (including the 2026-12-20 'One-Click Order' engine) and canceling unfilled orders always carry 0% platform fee; the 1% platform fee is always paid by the Taker who hits an existing orderbook quote or executes against an Official Market Maker bot. gLGNS trades additionally incur the token contract's native 2% transfer tax on-chain.",
       "ko": "AiLGNS OTC 에스크로 계약의 수수료 귀속 규칙: 매수·매도 여부와 무관하게 직접 지정가 주문을 등록(메이커, 2026-12-20 '원클릭 주문' 포함)하거나 취소할 때는 플랫폼 수수료가 0%이며, 호가창 기존 주문이나 공식 마켓메이커 봇을 즉시 체결하는 쪽(테이커)이 1% 플랫폼 수수료를 부담합니다. gLGNS 거래 시에는 토큰 자체 2% 온체인 전송세가 별도로 적용됩니다.",
       "hi": "AiLGNS OTC एस्क्रो कॉन्ट्रैक्ट का शुल्क नियम: खरीद या बिक्री में लिमिट ऑर्डर पोस्ट करने (मेकर, जिसमें 2026-12-20 का 'वन-क्लिक ऑर्डर' शामिल है) और ऑर्डर रद्द करने पर 0% प्लेटफॉर्म शुल्क लगता है; 1% प्लेटफॉर्म शुल्क हमेशा मौजूदा ऑर्डर या आधिकारिक मार्केट मेकर बॉट पर तुरंत ट्रेड करने वाले पक्ष (टेकर) से लिया जाता है। gLGNS ट्रेड में कॉन्ट्रैक्ट का 2% ऑन-चेन ट्रांसफर टैक्स अलग से लागू होता है।"
+    },
+    {
+      "id": "otc-bait-order-filter",
+      "term": "Pure BigInt Anti-Bait & Wash-Trade Filter (#/otc)",
+      "zh": "2026-12-20 随 OTC「⚡ 一键挂单」上线的纯 BigInt 抗诱饵智能定价引擎：按用户实际订单金额动态过滤极小诱饵单与洗盘对敲单，并按 1% 吃单费精确对比直接吃盘口净到手（极端倒挂时主动高亮直接吃单并自动抬高/封顶保底），配合每 8 秒实时同步防止挂亏。",
+      "en": "Pure BigInt anti-bait pricing filter launched with #/otc '⚡ One-Click Listing' on 2026-12-20: dynamically filters tiny bait quotes and wash-trade orders scaled by order size, compares net proceeds against filling the orderbook with the 1% taker fee, and syncs live every 8s to prevent mispriced postings.",
+      "ko": "2026-12-20 #/otc '⚡ 원클릭 주문'과 함께 도입된 순수 BigInt 미끼·가장매매 필터 엔진: 주문 규모에 따라 소액 미끼 주문과 자전 거래를 동적으로 걸러내고, 1% 테이커 수수료 기준 직접 체결 순수령액과 비교해 8초마다 최빠른 체결가를 보정해 손실 등록을 방지합니다.",
+      "hi": "2026-12-20 को #/otc '⚡ वन-क्लिक लिस्टिंग' के साथ शुरू किया गया शुद्ध BigInt एंटी-बेट और वॉश-ट्रेड फ़िल्टर: ऑर्डर के आकार के अनुसार छोटे प्रलोभन (bait) और वॉश-ट्रेड ऑर्डर हटाता है, 1% टेकर शुल्क के बाद सीधे ऑर्डरबुक से मिलने वाली शुद्ध राशि की तुलना करता है, और हर 8 सेकंड में लाइव सिंक करता है।"
     }
   ]
 }
