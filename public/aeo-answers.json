@@ -1,7 +1,7 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-20T07:20:16Z",
+  "updated_utc": "2026-12-20T13:19:23Z",
   "total_answers": 1461,
   "answers": [
     {
@@ -2443,7 +2443,7 @@
     {
       "lang": "zh",
       "question": "冒充预言家领奖客服与假冒创世分红「作保解冻」骗局",
-      "answer": "部分骗子盯上每日预言家开奖榜或群内询问「创世域名分红作保弄错了」的用户，私聊声称可代为销毁域名、代领 20 DAI 或通过第三方网页「即时重置 7 天作保冷却期」，索要助记词或引导向个人地址转账。 核实事实：所有预言家与创世分红领奖均在 https://ailgns.dev 自助提交（<=20 DAI 填 DeBox 二群昵称后自动秒过）；跨钱包作保仅为 0 Gas 免费签名（换绑固定冷却 7 天，任何私聊无法跳过），绝不收费也绝不会让用户把币或域名转给陌生人。",
+      "answer": "部分骗子盯上每日预言家开奖榜或群内询问「创世域名分红作保弄错了」的用户，私聊声称可代为销毁域名、补领旧期 20 DAI 或通过第三方网页「即时重置 7 天作保冷却期」，索要助记词或引导向个人地址转账。 核实事实：每日预言家自 2026-12-20 起已取消每日 20 DAI 前三安慰奖（仅神算子平分 100% 大奖池；2026-12-19 及以前 3 日期历史中奖者与创世分红均仅在 https://ailgns.dev 自助提交，<=20 DAI 填 DeBox 二群昵称后秒过）；跨钱包作保仅为 0 Gas 免费签名（换绑固定冷却 7 天，任何私聊无法跳过），绝不收费也绝不会让用户把币或域名转给陌生人。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-oracle-claim-and-guarantor-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
@@ -4088,7 +4088,7 @@
     {
       "lang": "en",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.77M DAI saved across 9,493 trades as of 2026-12-20 04:30 UTC).",
+      "answer": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.89M DAI saved across 9,493 trades as of 2026-12-20 04:30 UTC).",
       "source_url": "https://lgnswiki.org/en/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -5019,7 +5019,7 @@
     {
       "lang": "en",
       "question": "Fake Oracle Claim Support & 'Instant Guarantor Unbind' Scams",
-      "answer": "Scammers monitor Daily Oracle winners and users asking about mistaken #/bonus guarantor bindings, DMing offers to burn domains on your behalf, expedite 20 DAI claims, or bypass the 7-day guarantor cooldown via phishing links. Verified defense: All Oracle and Genesis dividend claims are submitted directly at https://ailgns.dev (<=20 DAI claims auto-approve after DeBox group nickname verification). Guarantor binding is a free 0-gas signature with a fixed 7-day protocol cooldown—never transfer domains, DAI, or seed phrases to DM contacts.",
+      "answer": "Scammers monitor Daily Oracle results and users asking about mistaken #/bonus guarantor bindings, DMing offers to burn domains on your behalf, claim legacy 20 DAI rewards, or bypass the 7-day guarantor cooldown via phishing links. Verified defense: Daily Oracle retired its nightly 20 DAI Top-3 consolation prize on 2026-12-20 (now 100% exact-match jackpot splits); valid <=2026-12-19 legacy claims and all Genesis dividend claims are submitted strictly self-service at https://ailgns.dev. Guarantor binding is a free 0-gas signature with a fixed 7-day cooldown—never send domains, DAI, or seed phrases to DM contacts.",
       "source_url": "https://lgnswiki.org/en/security/#fake-oracle-claim-and-guarantor-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
@@ -6643,7 +6643,7 @@
     {
       "lang": "ko",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-20 04:30 UTC 기준 9,493건 체결·177.3만 DAI 이상 절감).",
+      "answer": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-20 04:30 UTC 기준 9,493건 체결·188.7만 DAI 이상 절감).",
       "source_url": "https://lgnswiki.org/ko/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -7574,7 +7574,7 @@
     {
       "lang": "ko",
       "question": "예언가 당첨 대리 수령 및 창세 배당 '7일 보증 즉시 해제' 사칭 사기",
-      "answer": "일일 예언가 당첨자나 #/bonus 보증 지갑 오류를 질문한 사용자에게 DM으로 접근해 대신 도메인 소각·20 DAI 수령 또는 7일 쿨타임 해제를 해준다고 속여 피싱 링크·송금·시드 구문을 요구합니다. 검증된 대응: 모든 당첨 신청은 https://ailgns.dev 에서 직접 진행하며(20 DAI 이하 즉시 승인), 지갑 보증은 자산 이동 없는 무료 서명으로 7일 대기를 우회할 수 없습니다. DM 요구를 즉시 차단하세요.",
+      "answer": "일일 예언가 결과나 #/bonus 보증 지갑 오류를 질문한 사용자에게 DM으로 접근해 대신 도메인 소각·과거 20 DAI 보상 수령 또는 7일 쿨타임 해제를 해준다고 속여 피싱 링크·송금·시드 구문을 요구합니다. 검증된 대응: 매일 예언가의 20 DAI 위로상은 2026-12-20부터 폐지되었으며(4자리 적중 신산자 100% 분배), 2026-12-19 이전 기존 당첨자 및 창세 배당 신청은 오직 https://ailgns.dev 에서만 직접 진행합니다. 지갑 보증은 자산 이동 없는 무료 서명으로 7일 대기를 우회할 수 없습니다.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-oracle-claim-and-guarantor-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
@@ -9170,7 +9170,7 @@
     {
       "lang": "hi",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-20 04:30 UTC तक 9,493 ट्रेड में ~$1.77M DAI की बचत।",
+      "answer": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-20 04:30 UTC तक 9,493 ट्रेड में ~$1.89M DAI की बचत।",
       "source_url": "https://lgnswiki.org/hi/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -10101,7 +10101,7 @@
     {
       "lang": "hi",
       "question": "फर्जी ओरेकल रिवॉर्ड सपोर्ट और 'इंस्टेंट गारंटर अनबाइंड' धोखाधड़ी",
-      "answer": "ठग डेली ओरेकल विजेताओं या #/bonus गारंटर वॉलेट गलती पूछने वाले यूजर्स को DM करके डोमेन बर्न करने, 20 DAI दिलाने या 7-दिन कूलडाउन तुरंत हटाने के नाम पर फिशिंग लिंक, ट्रांसफर या सीड फ्रेज मांगते हैं। सत्यापित बचाव: सभी क्लेम केवल https://ailgns.dev पर स्वयं सबमिट होते हैं (<=20 DAI तुरंत ऑटो-स्वीकृत)। गारंटर बाइंडिंग शून्य-गैस सिग्नेचर है और 7-दिन का कूलडाउन कोई एजेंट नहीं हटा सकता—DM में कभी कॉइन या की न दें।",
+      "answer": "ठग डेली ओरेकल परिणामों या #/bonus गारंटर वॉलेट गलती पूछने वाले यूजर्स को DM करके डोमेन बर्न करने, पुराना 20 DAI इनाम दिलाने या 7-दिन कूलडाउन तुरंत हटाने के नाम पर फिशिंग लिंक, ट्रांसफर या सीड फ्रेज मांगते हैं। सत्यापित बचाव: 2026-12-20 से डेली ओरेकल का 20 DAI टॉप-3 सांत्वना पुरस्कार बंद हो चुका है (अब केवल सटीक 4-दशमलव विजेता 100% जैकपॉट बांटते हैं); <=2026-12-19 के मान्य और सभी जेनेसिस लाभांश क्लेम केवल https://ailgns.dev पर स्वयं सबमिट होते हैं। गारंटर बाइंडिंग शून्य-गैस सिग्नेचर है और 7-दिन कूलडाउन कोई एजेंट नहीं हटा सकता।",
       "source_url": "https://lgnswiki.org/hi/security/#fake-oracle-claim-and-guarantor-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
