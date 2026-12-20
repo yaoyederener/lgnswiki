@@ -1272,6 +1272,30 @@
         "आधिकारिक Anubis से Polygon या Ethereum निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। ठग DM में पैसे लेकर तेज़ निकासी का झांसा देते हैं, जबकि कुछ यूज़र गलती से TRON TRC20-USDT को सीधे EVM 0x ब्रिज पते पर भेज देते हैं।",
         "बचाव: (1) 7,200-ब्लॉक समय को कोई कम नहीं कर सकता—स्थिति केवल https://ailgns.dev/#/usdt या #/scan पर जांचें; (2) TRON TRC20-USDT केवल GaleBridge त्वरित निकासी के लिए है, इनबाउंड जमा केवल Polygon, BSC या Ethereum से करें।"
       ]
+    },
+    {
+      "id": "fake-genesis-burn-and-otc-1pct-fee-bypass-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「代烧创世域名领奖」与「OTC 卖大 G 零税免 1% 手续费代售」私聊诈骗",
+        "部分用户看到每日预言家规则调整或卖出 gLGNS（2% 合约税 + 1% 吃单费）时，骗子借机私聊声称可用「内部低税通道」「专属回收合约」代卖 gLGNS 免除手续费，或诱骗将创世域名转给「担保代烧地址」协助领奖或恢复误烧创世名。",
+        "防骗核验：① 创世域名烧毁与领奖全程仅在 https://ailgns.dev/#/names/burn 或对应活动页由本人钱包操作，误烧入黑洞的域名无人可恢复；② 没有任何外部合约能绕过 gLGNS 原生 2% 合约税，要让买方承担 1% OTC 平台费只需自己在 https://ailgns.dev/#/otc/glgns 使用「⚡ 一键挂单」（0 挂单费），切勿把币或域名转给任何私聊地址。"
+      ],
+      "en": [
+        "Fake 'Proxy Genesis Burn' & 'Zero-Tax Zero-Fee gLGNS Private Sale' DM Scams",
+        "Scammers target users navigating the updated Genesis burn rules or gLGNS fees (2% contract tax + 1% taker fee) by offering 'internal zero-fee OTC channels,' 'burned Genesis recovery,' or asking victims to transfer Genesis domains to a 'guarantor burn address.'",
+        "Defense: (1) All domain burns and reward claims happen strictly on https://ailgns.dev/#/names/burn or official reward pages—nobody can restore a burned Genesis domain; (2) No external route bypasses gLGNS's native 2% contract tax, and to let the buyer pay the 1% OTC fee simply post your own limit sell order (0% maker fee) on https://ailgns.dev/#/otc/glgns."
+      ],
+      "ko": [
+        "가짜 '창세 도메인 대리 소각·복구' 및 'gLGNS 무세금·0% 수수료 장외 대리 매도' DM 사기",
+        "사기꾼들이 오라클 소각 규칙 변경이나 gLGNS 수수료(토큰 자체 2% 세금 + 1% 테이커 수수료)를 궁금해하는 이용자에게 접근해 '내부 무세금 채널', '오소각 창세 도메인 복구'를 내세우며 토큰이나 도메인을 사설 주소로 전송하도록 유도합니다.",
+        "방어 수칙: ① 도메인 소각 및 보상 신청은 오직 https://ailgns.dev/#/names/burn 과 공식 이벤트 페이지에서만 본인 지갑으로 진행하며 블랙홀 소각분은 복구 불가합니다; ② gLGNS 자체 2% 세금을 우회하는 외부 계약은 없으며, 1% OTC 수수료를 매수자가 내게 하려면 https://ailgns.dev/#/otc/glgns 에서 직접 지정가 매도(메이커 0%)를 등록하세요."
+      ],
+      "hi": [
+        "नकली 'प्रॉक्सी जेनेसिस बर्न/रिकवरी' और 'gLGNS ज़ीरो-टैक्स ज़ीरो-फी निजी बिक्री' DM घोटाला",
+        "ठग जेनेसिस बर्न नियमों या gLGNS शुल्क (2% कॉन्ट्रैक्ट टैक्स + 1% टेकर शुल्क) से जुड़े सवाल पूछने वाले यूज़र्स को DM कर 'आंतरिक ज़ीरो-शुल्क चैनल', 'गलती से बर्न हुए जेनेसिस की रिकवरी' का झांसा देकर टोकन या डोमेन निजी पते पर मँगवाते हैं।",
+        "बचाव: (1) डोमेन बर्न और पुरस्कार क्लेम केवल https://ailgns.dev/#/names/burn व आधिकारिक पेज पर खुद करें—बर्न हुआ जेनेसिस डोमेन कभी वापस नहीं आता; (2) कोई बाहरी कॉन्ट्रैक्ट gLGNS का 2% टैक्स माफ नहीं कर सकता, और खरीदार से 1% OTC शुल्क दिलवाने के लिए https://ailgns.dev/#/otc/glgns पर खुद लिमिट सेल ऑर्डर (0% मेकर शुल्क) लगाएं।"
+      ]
     }
   ]
 }

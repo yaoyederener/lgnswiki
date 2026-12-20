@@ -5487,6 +5487,14 @@
             [
               "现在可以在哪一键批量销毁多余的 .ailgns 域名或看创世域名现存数量？销毁时主名字会被误烧吗？",
               "2026-12-18 起，打开 https://ailgns.dev/#/names 切到第 5 栏目「销毁」（#/names/burn）即可查看实时「创世域名现存倒计时」、6 档稀缺里程碑（10,000 → 8,000 稀有 → 5,000 珍稀 → 3,000 史诗 → 1,000 传说 → 500 绝世）与销毁英雄榜。烧 1 枚直接转入黑洞 0x000…dEaD（无需授权）；烧 2–50 枚可按「全部/仅创世/买来的/普通」筛选后走无管理员合约 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03）单笔原子销毁（支持随时收回授权）。前端与合约层通过 PRIMARY_PROTECTED 双重锁定当前主名字防误烧，且销毁永久不可逆。"
+            ],
+            [
+              "2026-12-20 每日预言家取消每日前三安慰奖后，创世域名现在还有哪些通缩销毁途径？",
+              "取消每晚 20 DAI「每日前三」安慰奖仅停止了未来每日固定前三名所需的强制烧号，创世 .ailgns 域名依然具备明确的链上通缩路径：①「OTC 手续费周榜（#/weekly）」分到超过 50 DAI 的上榜领奖钱包，仍须在结算后 3 天内销毁 1 枚创世 .ailgns 域名方可领奖；② 2026-12-19 及以前已中「每日前三」且仍在 3 天领奖期内的历史奖励，照旧须销毁 1 枚创世域名；③ 自愿批量通缩销毁（#/names/burn）：2026-12-18 上线的无管理员合约 AilgnsNameBatchBurner 支持按「🌟 仅创世」筛选并单笔原子销毁最多 50 枚创世域名，持续冲击 8,000 → 5,000 → 3,000 → 1,000 → 500 六档稀缺里程碑并计入创世销毁英雄榜 Top 10；④ 一旦转入黑洞 0x000...dEaD 即永久丧失创世编号与属性（即便过期过宽限期也不再恢复为创世域名）。注：每日预言家「🔮 神算子」大奖按规则销毁新注册普通域名（≥奖金 30%），而非创世域名。"
+            ],
+            [
+              "创世域名怎么设为主名字？「每日签到分红」入口在哪里，为何有时显示有创世域名却签到失败？",
+              "① 设置主名字步骤：打开 https://ailgns.dev/#/names，进入「我的域名 / 🔍 查询域名」点开已持有的创世域名，点击黄色引导框中的「设为我的主名字（免费）」并在钱包确认少量 DAI Gas（注意：域名已指向本人钱包时，无需点击下方「改指向地址」）；② 每日签到入口：打开 https://ailgns.dev 后点击左上角「☰ 更多 → 发奖活动 → 📅 签到分红」（#/bonus），每日用持有创世域名的钱包免费签名即可累计当日开平方票数；③ 常见签到失败原因：本钱包或作保主钱包持仓不足门槛（须 ≥ 1 AiLGNS 或 ≥ 10,000 LGNS/官方 6 种质押/AiLGNS-LGNS 池质押 LP）、创世域名正在二级市场挂单出售（托管中不计入）、作保主钱包尚未先签名绑定，或错用「放币主钱包」去点签到而非「有创世域名的钱包」。"
             ]
           ]
         },
@@ -5551,6 +5559,14 @@
             [
               "Where can I view surviving Genesis supply and batch-burn spare .ailgns names, and is my Primary Name protected?",
               "Since 2026-12-18, open Names → Burn (https://ailgns.dev/#/names/burn) for the live Genesis Surviving Countdown, 6 scarcity milestones (10,000 down to 500 Mythic), and Top 10 Burners leaderboard. Burning 1 name sends straight to 0x000...dEaD with zero approval; burning 2–50 names uses the adminless AilgnsNameBatchBurner contract (0x91221a0d32457e0e4b86966f9e35994b0a520a03) in one atomic transaction (approval revocable anytime). Dual UI and on-chain PRIMARY_PROTECTED locks prevent accidentally burning your active Primary Name, and all burns are irreversible."
+            ],
+            [
+              "After the Daily Oracle retired its Top-3 consolation prize on 2026-12-20, what active deflation paths still burn Genesis .ailgns domains?",
+              "Retiring the nightly 20 DAI Top-3 consolation prize only stops future daily Top-3 mandatory burns; Genesis .ailgns domains still have active on-chain deflation mechanisms: (1) OTC Weekly Fee Leaderboard (#/weekly) winners earning > 50 DAI must still burn 1 Genesis .ailgns domain within 3 days to claim; (2) pre-2026-12-20 Top-3 winners still inside their 3-day claim window burn 1 Genesis domain as usual; (3) voluntary deflation via AilgnsNameBatchBurner (#/names/burn, launched 2026-12-18), where holders filter 'Genesis Only' and atomically burn up to 50 Genesis domains per transaction toward the 8,000 -> 5,000 -> 3,000 -> 1,000 -> 500 scarcity milestones and the Top 10 Genesis Burn Leaderboard; (4) burned Genesis domains are permanently voided and never regain their Genesis ID even after expiration. (Daily Oracle Jackpot winners burn newly registered standard .ailgns domains >= 30% of the prize, not Genesis domains.)"
+            ],
+            [
+              "How do I set a Genesis domain as my Primary Name, where is Daily Check-In, and why can check-in fail even when I hold one?",
+              "(1) Set Primary Name: open https://ailgns.dev/#/names -> 'My Domains / Lookup', select your Genesis domain, and tap 'Set as Primary Name (Free)' with tiny gas (do not tap 'Change Target Address' if it already points to your wallet); (2) Check-In Entry: open https://ailgns.dev -> Menu -> Rewards -> 'Check-In Dividend' (#/bonus) and sign free with the Genesis-holding wallet daily for sqrt(N) tickets; (3) Common check-in failures: combined balance + official staking/AiLGNS-LGNS LP is below 1 AiLGNS or 10,000 LGNS, the Genesis domain is currently listed for sale in the marketplace (escrowed domains do not count), the guarantor wallet has not signed yet, or you attempted to sign check-in using the coin-holding guarantor wallet instead of the Genesis-holding wallet."
             ]
           ]
         },
@@ -5615,6 +5631,14 @@
             [
               "남아 있는 제네시스 도메인 수량 조회와 여유 도메인 일괄 소각은 어디서 하며, 대표 이름은 보호되나요?",
               "2026-12-18부터 https://ailgns.dev/#/names/burn ('도메인 → 소각' 5번째 탭)에서 실시간 제네시스 잔여 카운트다운, 6단계 희소성 마일스톤(10,000 → 500 절세), Top 10 리더보드를 확인할 수 있습니다. 1개 소각은 승인 없이 0x000...dEaD 로 직행하고, 2~50개 일괄 소각은 무관리자 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03)로 1회 승인 후 단일 트랜잭션 처리됩니다(언제든 권한 회수 가능). 프런트 및 온체인 PRIMARY_PROTECTED 잠금으로 대표 이름 오소각을 원천 차단하며, 소각은 영구 되돌릴 수 없습니다."
+            ],
+            [
+              "2026-12-20 데일리 오라클 상위 3명 위로상 폐지 이후, 창세 도메인의 디플레이션 소각 경로는 아직 남아 있나요?",
+              "매일 밤 20 DAI 상위 3명 위로상 폐지는 향후 일일 위로상 수령용 의무 소각만 중단했을 뿐이며, 창세 .ailgns 도메인의 온체인 디플레이션 경로는 계속 작동합니다. ① OTC 수수료 주간 순위(#/weekly)에서 50 DAI 초과 보상 당첨자는 기존과 같이 3일 이내 창세 도메인 1개를 소각해야 수령할 수 있습니다. ② 2026-12-19 이전 당첨분 중 3일 수령 기한이 남은 기존 상위 3명 당첨자도 동일하게 1개를 소각합니다. ③ 2026-12-18 출시된 무관리자 컨트랙트 AilgnsNameBatchBurner(#/names/burn)에서 '창세 전용' 필터로 트랜잭션당 최대 50개를 일괄 소각하며 8,000->5,000->3,000->1,000->500 희소 마일스톤 및 소각 Top 10에 반영됩니다. ④ 블랙홀(0x000...dEaD)로 소각된 창세 도메인은 만료 후 재등록되더라도 창세 번호가 영구 소멸됩니다. (참고: 오라클 1등 잭팟 수령자는 상금 30% 이상의 신규 일반 도메인을 소각합니다.)"
+            ],
+            [
+              "창세 도메인을 기본 이름(Primary Name)으로 설정하는 방법과 일일 출석 배당 위치, 보유 중인데도 출석이 실패하는 이유는 무엇인가요?",
+              "① 기본 이름 설정: https://ailgns.dev/#/names 에서 '내 도메인 / 도메인 조회'로 들어가 보유한 창세 도메인을 선택한 뒤 '기본 이름으로 설정(무료)'을 누르고 소액 가스만 승인하세요(이미 본인 지갑을 가리키고 있다면 하단 '대상 주소 변경'을 누를 필요가 없습니다). ② 출석 배당 경로: https://ailgns.dev 좌측 상단 메뉴 -> 리워드 -> '출석 배당'(#/bonus)에서 매일 창세 도메인 보유 지갑으로 무료 서명하면 sqrt(N) 표가 누적됩니다. ③ 대표적 실패 원인: 본인 또는 보증 지갑 합산 잔고(공식 스테이킹·AiLGNS/LGNS 풀 LP 포함)가 1 AiLGNS 또는 10,000 LGNS 미만인 경우, 도메인이 마켓에 매물로 등록(에스크로)된 경우, 보증 지갑 서명이 완료되지 않은 경우, 또는 도메인 지갑 대신 코인 보관 지갑으로 출석 서명을 시도한 경우입니다."
             ]
           ]
         },
@@ -5679,6 +5703,14 @@
             [
               "जीवित जेनेसिस सप्लाई और अतिरिक्त .ailgns डोमेन बैच-बर्न कहां से देखें, और क्या प्राइमरी नेम सुरक्षित रहता है?",
               "2026-12-18 से https://ailgns.dev/#/names/burn ('डोमेन → बर्न' 5वां टैब) पर लाइव जेनेसिस शेष काउंटडाउन, 6 दुर्लभता मील के पत्थर (10,000 से 500 तक) और टॉप 10 बर्नर सूची दिखती है। 1 नाम बिना अप्रूवल सीधे 0x000...dEaD पर बर्न होता है, जबकि 2–50 नाम एडमिन-रहित AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) के जरिए 1 एटॉमिक लेनदेन में बर्न होते हैं (अप्रूवल कभी भी रद्द करें)। UI व ऑन-चेन PRIMARY_PROTECTED लॉक आपके सक्रिय प्राइमरी नेम को गलती से बर्न होने से रोकता है, और बर्न स्थायी रूप से अपरिवर्तनीय है।"
+            ],
+            [
+              "2026-12-20 को डेली ओरेकल का टॉप-3 सांत्वना पुरस्कार बंद होने के बाद, जेनेसिस .ailgns डोमेन के कौन-से डिफ्लेशन बर्न मार्ग अभी सक्रिय हैं?",
+              "20 DAI टॉप-3 सांत्वना पुरस्कार बंद होने से केवल भविष्य के दैनिक टॉप-3 बर्न रुके हैं; जेनेसिस .ailgns डोमेन के सक्रिय ऑन-चेन डिफ्लेशन मार्ग अभी जारी हैं: (1) OTC वीकली फी लीडरबोर्ड (#/weekly) में 50 DAI से अधिक जीतने वाले यूज़र को क्लेम के लिए अभी भी 3 दिनों में 1 जेनेसिस डोमेन बर्न करना अनिवार्य है; (2) 2026-12-19 और उससे पहले के टॉप-3 विजेता जिनकी 3-दिन की अवधि बाकी है, वे पहले की तरह 1 जेनेसिस डोमेन बर्न करते हैं; (3) AilgnsNameBatchBurner (#/names/burn, 2026-12-18 को लॉन्च) से धारक 'केवल जेनेसिस' फ़िल्टर कर एक ट्रांज़ैक्शन में अधिकतम 50 जेनेसिस डोमेन बर्न कर सकते हैं, जो 8,000->5,000->3,000->1,000->500 दुर्लभता मील के पत्थर और टॉप 10 बर्न बोर्ड में जुड़ते हैं; (4) बर्न किए गए जेनेसिस डोमेन स्थायी रूप से अपनी जेनेसिस संख्या खो देते हैं। (डेली ओरेकल जैकपॉट विजेता पुरस्कार के >=30% मूल्य के नए सामान्य डोमेन बर्न करते हैं।)"
+            ],
+            [
+              "जेनेसिस डोमेन को प्राइमरी नेम कैसे बनाएं, डेली चेक-इन डिविडेंड कहाँ है, और जेनेसिस डोमेन होने पर भी चेक-इन क्यों विफल हो सकता है?",
+              "(1) प्राइमरी नेम सेट करना: https://ailgns.dev/#/names -> 'My Domains / Lookup' में अपना जेनेसिस डोमेन खोलें, 'Set as Primary Name (Free)' पर क्लिक करें और मामूली गैस के साथ पुष्टि करें (यदि पता पहले से आपका है तो नीचे 'Change Target Address' न दबाएं); (2) डेली चेक-इन: https://ailgns.dev -> मेनू -> रिवॉर्ड्स -> 'Check-In Dividend' (#/bonus) खोलें और जेनेसिस डोमेन वाले वॉलेट से रोज़ मुफ्त साइन करें; (3) विफल होने के मुख्य कारण: वॉलेट + गारंटर होल्डिंग (आधिकारिक स्टेकिंग और AiLGNS/LGNS LP सहित) 1 AiLGNS या 10,000 LGNS से कम होना, डोमेन का मार्केटप्लेस में लिस्टेड (एस्क्रो में) होना, गारंटर वॉलेट का साइन अधूरा होना, या जेनेसिस वॉलेट के बजाय कॉइन वाले गारंटर वॉलेट से चेक-इन साइन करने की कोशिश करना।"
             ]
           ]
         }
@@ -5796,6 +5828,10 @@
             [
               "投入 AiLGNS 时智能配池卡片显示的「当前已配满」与「约缺 X AiLGNS」有什么用？",
               "2026-12-18 上线的双池剩余缺口实时加权测算会读取这两项实时状态：当 gLGNS 高息池已配满时自动按 LGNS 池净年化测算，跨两池拆分时按预计入池比例加权计算，两池均无缺口时显示区间提示，让投入前预估更贴近发车后的「我的份额」。"
+            ],
+            [
+              "LP 拼车「541 分账」是什么意思，利润从哪里来？与自己用「流动性助手」单钱包质押有何机制差异？",
+              "①「541 分账」含义：自 2026-12-11 起由原 442 让利升级（又称 451），即官方 Gauge 合约产出 AiLGNS 后，先扣除 3.5% 用于垫付涡轮与周转成本，剩余净收益按「AiLGNS 端 50%（0 平台管理费）· 对手单币端（LGNS/gLGNS）40% · 平台 10%」分配；② 利润来源：100% 来自官方 Awake Helix GaugeLPManager 合约按投票权重向质押 LP 实时发放的链上 AiLGNS 排放（按 24 小时实发产量、单池严格隔离与毫秒级在池时长加权核算），并非后金补前金；③ 与「流动性助手」（#/earn）的机制区别：流动性助手由用户单钱包自行通过 OTC/DEX 凑齐双币并直连 HelixRouter 与 GaugeLPManager 质押，LP 凭证自持、净收益独享但须自行操作拆合与涡轮激活；LP 拼车（#/lpmatch）则由同池单币用户免滑点配平进官方池，分红直接以已解锁 AiLGNS 每 3 天 0 Gas 结算领取或复投。"
             ]
           ]
         },
@@ -5856,6 +5892,10 @@
             [
               "What do the 'Filled' and '~X AiLGNS needed' tags on the smart pool cards mean?",
               "Added on 2026-12-18, these live indicators drive the dual-pool gap-weighted estimator: if the gLGNS pool is Filled, projected yield uses the LGNS net APR; if an order splits across both pools, it computes a proportional weighted APR so estimates match post-launch shares."
+            ],
+            [
+              "What does the '541 Split' in LP Carpool mean, where does the yield come from, and how does it differ from self-staking via Liquidity Helper?",
+              "(1) '541 Split': Upgraded from 442 on 2026-12-11, after deducting 3.5% for platform-advanced turbine & turnover costs from harvested Gauge AiLGNS emissions, net yield is split 50% to the AiLGNS side (0% platform cut), 40% to the counterparty single-coin side (LGNS/gLGNS), and 10% to the platform. (2) Yield Source: All returns originate strictly from live on-chain AiLGNS emissions distributed by the official Awake Helix GaugeLPManager contract (calibrated by 24h actual emissions with strict per-pool isolation and millisecond in-pool weighting), not from new deposits. (3) Difference vs Liquidity Helper (#/earn): Liquidity Helper lets one wallet self-swap, pair via HelixRouter, and hold its own Gauge LP (keeping full net emissions after self-run turbine fees), whereas LP Carpool (#/lpmatch) pairs single-coin depositors with zero swap slippage and distributes unlocked AiLGNS every 3 days via gasless claim or compound."
             ]
           ]
         },
@@ -5916,6 +5956,10 @@
             [
               "자동 배분 카드의 '배정 완료' 및 '약 X AiLGNS 필요' 표시는 어떤 의미인가요?",
               "2026-12-18 도입된 듀얼 풀 잔여 갭 가중 추정용 실시간 지표입니다. gLGNS 풀이 배정 완료면 LGNS 풀 순연이율을 적용하고, 두 풀에 걸치면 비례 가중 연이율을 계산해 발차 후 내 지분과 일치시킵니다."
+            ],
+            [
+              "LP 카풀의 '541 배분'은 무슨 뜻이며 수익 원천은 무엇인가요? '유동성 도우미'로 직접 스테이킹하는 것과 구조적 차이는?",
+              "① '541 배분': 2026-12-11 기존 442에서 상향된 분배 구조로, 공식 Gauge에서 수확된 AiLGNS 보상 중 3.5% 터빈·운용 선지급 비용을 먼저 공제한 순수익을 AiLGNS 측 50%(플랫폼 수수료 0%) · 상대 단일 코인 측(LGNS/gLGNS) 40% · 플랫폼 10%로 배분합니다. ② 수익 원천: 신규 예치금이 아니라 공식 Awake Helix GaugeLPManager 컨트랙트가 투표 가중치에 따라 지급하는 실제 온체인 AiLGNS 배출량(24시간 실지급률·풀별 분리 정산·밀리초 단위 예치 시간 가중)에서 발생합니다. ③ '유동성 도우미'(#/earn)와의 차이: 유동성 도우미는 단일 지갑이 직접 쌍을 맞춰 HelixRouter/GaugeLPManager에 예치하고 LP를 직접 보유하는 방식(터빈도 직접 실행)이며, LP 카풀(#/lpmatch)은 단일 코인 예치자끼리 슬리피지 없이 매칭해 매 3일 언락된 AiLGNS를 0 Gas로 수령·재투자할 수 있습니다."
             ]
           ]
         },
@@ -5976,6 +6020,10 @@
             [
               "स्मार्ट पूल कार्ड पर 'भरा हुआ' और 'लगभग X AiLGNS आवश्यक' का क्या अर्थ है?",
               "2026-12-18 को जोड़े गए ये लाइव संकेतक डुअल-पूल गैप-वेटेड अनुमानक को चलाते हैं: यदि gLGNS पूल भरा है तो LGNS नेट APR लागू होता है, और दोनों पूलों में विभाजन होने पर आनुपातिक वेटेड APR दिखाया जाता है।"
+            ],
+            [
+              "LP कारपूल में '541 विभाजन' का क्या अर्थ है, लाभ कहाँ से आता है, और यह 'लिक्विडिटी हेल्पर' से स्व-स्टेकिंग से कैसे भिन्न है?",
+              "(1) '541 विभाजन': 2026-12-11 को 442 से अपग्रेड होकर, Gauge से प्राप्त AiLGNS उत्सर्जन से 3.5% टर्बाइन व टर्नओवर लागत घटाने के बाद शुद्ध लाभ का 50% AiLGNS पक्ष (0% प्लेटफॉर्म कट), 40% प्रतिपक्ष सिंगल-कॉइन पक्ष (LGNS/gLGNS), और 10% प्लेटफॉर्म को मिलता है। (2) आय का स्रोत: सारा प्रतिफल केवल आधिकारिक Awake Helix GaugeLPManager कॉन्ट्रैक्ट के ऑन-चेन AiLGNS उत्सर्जन (24-घंटे वास्तविक दर, प्रति-पूल पृथक गणना व मिलीसेकंड वेटिंग) से आता है, नए डिपॉजिट से नहीं। (3) लिक्विडिटी हेल्पर (#/earn) से अंतर: हेल्पर में यूज़र खुद दो टोकन जोड़कर LP अपने वॉलेट में रखता है और खुद टर्बाइन चलाता है, जबकि LP कारपूल (#/lpmatch) में सिंगल-टोकन जमाकर्ता बिना स्वैप स्लिपेज के जुड़ते हैं और हर 3 दिन में अनलॉक्ड AiLGNS को 0-गैस क्लेम या रीइन्वेस्ट कर सकते हैं।"
             ]
           ]
         }

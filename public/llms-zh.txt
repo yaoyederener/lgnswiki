@@ -1,5 +1,5 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-20T13:19:23Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-20T14:49:36Z
 
 ## 如何识别 Origin DeFi / AWAKE HELIX / AiLGNS 钓鱼假网站
 URL: https://lgnswiki.org/zh/wiki/origin-defi-awake-helix-ailgns/
@@ -814,6 +814,12 @@ A: DeBox 官方「Ailgns OTC2群」每日北京时间 08:00、12:00、16:00、20
 Q: 现在可以在哪一键批量销毁多余的 .ailgns 域名或看创世域名现存数量？销毁时主名字会被误烧吗？
 A: 2026-12-18 起，打开 https://ailgns.dev/#/names 切到第 5 栏目「销毁」（#/names/burn）即可查看实时「创世域名现存倒计时」、6 档稀缺里程碑（10,000 → 8,000 稀有 → 5,000 珍稀 → 3,000 史诗 → 1,000 传说 → 500 绝世）与销毁英雄榜。烧 1 枚直接转入黑洞 0x000…dEaD（无需授权）；烧 2–50 枚可按「全部/仅创世/买来的/普通」筛选后走无管理员合约 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03）单笔原子销毁（支持随时收回授权）。前端与合约层通过 PRIMARY_PROTECTED 双重锁定当前主名字防误烧，且销毁永久不可逆。
 
+Q: 2026-12-20 每日预言家取消每日前三安慰奖后，创世域名现在还有哪些通缩销毁途径？
+A: 取消每晚 20 DAI「每日前三」安慰奖仅停止了未来每日固定前三名所需的强制烧号，创世 .ailgns 域名依然具备明确的链上通缩路径：①「OTC 手续费周榜（#/weekly）」分到超过 50 DAI 的上榜领奖钱包，仍须在结算后 3 天内销毁 1 枚创世 .ailgns 域名方可领奖；② 2026-12-19 及以前已中「每日前三」且仍在 3 天领奖期内的历史奖励，照旧须销毁 1 枚创世域名；③ 自愿批量通缩销毁（#/names/burn）：2026-12-18 上线的无管理员合约 AilgnsNameBatchBurner 支持按「🌟 仅创世」筛选并单笔原子销毁最多 50 枚创世域名，持续冲击 8,000 → 5,000 → 3,000 → 1,000 → 500 六档稀缺里程碑并计入创世销毁英雄榜 Top 10；④ 一旦转入黑洞 0x000...dEaD 即永久丧失创世编号与属性（即便过期过宽限期也不再恢复为创世域名）。注：每日预言家「🔮 神算子」大奖按规则销毁新注册普通域名（≥奖金 30%），而非创世域名。
+
+Q: 创世域名怎么设为主名字？「每日签到分红」入口在哪里，为何有时显示有创世域名却签到失败？
+A: ① 设置主名字步骤：打开 https://ailgns.dev/#/names，进入「我的域名 / 🔍 查询域名」点开已持有的创世域名，点击黄色引导框中的「设为我的主名字（免费）」并在钱包确认少量 DAI Gas（注意：域名已指向本人钱包时，无需点击下方「改指向地址」）；② 每日签到入口：打开 https://ailgns.dev 后点击左上角「☰ 更多 → 发奖活动 → 📅 签到分红」（#/bonus），每日用持有创世域名的钱包免费签名即可累计当日开平方票数；③ 常见签到失败原因：本钱包或作保主钱包持仓不足门槛（须 ≥ 1 AiLGNS 或 ≥ 10,000 LGNS/官方 6 种质押/AiLGNS-LGNS 池质押 LP）、创世域名正在二级市场挂单出售（托管中不计入）、作保主钱包尚未先签名绑定，或错用「放币主钱包」去点签到而非「有创世域名的钱包」。
+
 ## LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科
 URL: https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/
 Companion Action: https://ailgns.dev/#/lpmatch
@@ -857,6 +863,9 @@ A: 因为这 5% 并非平台按分红收取的服务费，而是官方 AWAKE HEL
 
 Q: 投入 AiLGNS 时智能配池卡片显示的「当前已配满」与「约缺 X AiLGNS」有什么用？
 A: 2026-12-18 上线的双池剩余缺口实时加权测算会读取这两项实时状态：当 gLGNS 高息池已配满时自动按 LGNS 池净年化测算，跨两池拆分时按预计入池比例加权计算，两池均无缺口时显示区间提示，让投入前预估更贴近发车后的「我的份额」。
+
+Q: LP 拼车「541 分账」是什么意思，利润从哪里来？与自己用「流动性助手」单钱包质押有何机制差异？
+A: ①「541 分账」含义：自 2026-12-11 起由原 442 让利升级（又称 451），即官方 Gauge 合约产出 AiLGNS 后，先扣除 3.5% 用于垫付涡轮与周转成本，剩余净收益按「AiLGNS 端 50%（0 平台管理费）· 对手单币端（LGNS/gLGNS）40% · 平台 10%」分配；② 利润来源：100% 来自官方 Awake Helix GaugeLPManager 合约按投票权重向质押 LP 实时发放的链上 AiLGNS 排放（按 24 小时实发产量、单池严格隔离与毫秒级在池时长加权核算），并非后金补前金；③ 与「流动性助手」（#/earn）的机制区别：流动性助手由用户单钱包自行通过 OTC/DEX 凑齐双币并直连 HelixRouter 与 GaugeLPManager 质押，LP 凭证自持、净收益独享但须自行操作拆合与涡轮激活；LP 拼车（#/lpmatch）则由同池单币用户免滑点配平进官方池，分红直接以已解锁 AiLGNS 每 3 天 0 Gas 结算领取或复投。
 
 ## LGNS 与 Origin DeFi 百科词条：双链合约、质押机制与交易路径说明
 URL: https://lgnswiki.org/zh/wiki/what-is-lgns-origin-defi/
@@ -1208,6 +1217,8 @@ A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实�
 - **Anubis Native Gas DAI vs ERC-20 DAI (0x83fd...de14)**: Anubis 公链（Chain ID 6714）以 DAI 作为原生 Gas 代币，但网络自带的原生 DAI 在部分钱包内仅用于支付 Gas 而无法直接点对点转账；如需手动向其他地址转账 DAI，须在钱包内「添加自定义代币」填入 Anubis ERC-20 DAI 合约地址 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14（精度 18）。两者映射同一笔链上余额，绝非重复发币。
 - **OTC One-Click Listing & 5-Layer Guardrails (#/otc)**: 2026-12-20 在 https://ailgns.dev/#/otc 上线的挂单安全与提速架构：包含行情陈旧暂停、超位小数/灰尘/0.5x/2x/跨盘 ±5%/无风险套利带 (1-1%)² 硬拦截、BigInt 抗诱饵与 1% 吃单费净到手对比、偏离 ≥1.5% 精确 DAI 损失二次确认弹窗，以及提交前与授权后双次链上盘口复核。
 - **LP 24h Actual Gauge Emission & 3-Day Compounding APY**: 2026-12-20 在 https://ailgns.dev/#/lpmatch 与 #/earn 上线的真实年化口径：不再使用静态周预算估算，而是每日直读官方 Gauge 合约近 24 小时实发给质押 LP 的 AiLGNS 产量实时核算，主显每 3 天滚投复利年化 APY，并同步列明不复投单利净年化 APR 对照。
+- **Genesis Domain Deflation Paths (2026-12-20 Rules)**: 2026-12-20 每日预言家取消每日前三安慰奖后，创世 .ailgns 域名的三大现行链上通缩路径：① OTC 手续费周榜（#/weekly）分润 > 50 DAI 者须在 3 天内烧毁 1 枚创世名；② 2026-12-19 及以前仍在 3 天窗口内的旧期每日前三领奖；③ 持有人通过无管理员批量销毁合约 AilgnsNameBatchBurner（#/names/burn）主动销毁创世域名冲击 6 档稀缺里程碑。已销毁创世名永久失去创世编号，不可逆转。
+- **OTC Maker 0% vs Taker 1% Fee Mechanics**: AiLGNS OTC 担保合约的费用归属规则：无论买入或卖出，自己发布限价挂单（Maker，含 2026-12-20 升级的「⚡ 一键挂单」）及撤单均享 0% 平台手续费；1% 平台手续费固定由主动点击盘口吃单或使用官方做市机器人即时成交的一方（Taker）承担。交易 gLGNS 时需同时叠加合约底层 2% 代币转账税。
 
 ## Anti-Scam Threat Profiles
 - **假冒「每日预言家 20 DAI 安慰奖补领」与「解除 OTC 改价风控拦截」私聊钓鱼诈骗** (high): 随着 2026-12-20 每日预言家（#/oracle）正式取消每晚 20 DAI「每日前三」安慰奖（改由神算子平分 100% 大奖池）以及 OTC「⚡ 一键挂单」上线 5 重防挂错硬拦截，部分骗子在群聊或私信中冒充客服，谎称「可通过内部旧通道补领每日 20 DAI 安慰奖」或「OTC 报误挂拦截需点击第三方链接交保证金解除风控限制」，实则诱导用户签署恶意授权或转账。 防骗核验：① 2026-12-20 期起每日预言家已无每日 20 DAI 前三安慰奖，2026-12-19 及以前 3 天领奖期内的历史前三名仅在 https://ailgns.dev/#/oracle 网页自助提交；② OTC 防挂错拦截旨在保护用户不因输错小数或倒挂亏损，只能调整到合法价格区间挂单或直接在盘口成交，不存在任何“付费解锁风控”入口；③ 官方永不私聊指导领奖或索要私钥/转账。
@@ -1263,6 +1274,7 @@ A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实�
 - **剪贴板木马替换 0x 转账地址** (medium): 感染恶意软件的设备会在你复制 42 位 0x 地址时偷偷替换为攻击者的近似首尾地址。 核对完整地址首尾至少 6–8 位，或通过 https://ailgns.dev/#/names 绑定可读 .ailgns 主名字降低抄错风险。
 - **ailgns.fun 仿冒站与假 AILGNS（0xdf14...2092）盗授权骗局** (critical): 仿冒网站 ailgns.fun 兜售假 AILGNS 代币（合约 0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092），并已通过关联钱包 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 利用客户签过的合约授权划走真 AiLGNS。 严禁访问或连接 ailgns.fun（真站仅有 ailgns.dev 及 5 个 ailgnsotc.* 备用域）；误点过授权请立即在 https://ailgns.dev/#/scan/~/appr 取消所有标红风险及未知授权。
 - **跨链桥「付费加急解冻」私聊骗局与波场 TRC20 误充入陷阱** (high): 官方桥从 Anubis 提回 Polygon 或 Ethereum 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20-USDT 直接转给 EVM 0x 跨链合约，或误以为官方桥支持从波场直接充入。 防骗核验：① 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；② 波场 TRC20-USDT 目前仅支持通过同页「⚡ 秒到通道（GaleBridge）」从 Anubis 往外秒出，仍不支持从波场充入 Anubis（充入仅支持 Polygon / BSC / Ethereum）。
+- **假冒「代烧创世域名领奖」与「OTC 卖大 G 零税免 1% 手续费代售」私聊诈骗** (high): 部分用户看到每日预言家规则调整或卖出 gLGNS（2% 合约税 + 1% 吃单费）时，骗子借机私聊声称可用「内部低税通道」「专属回收合约」代卖 gLGNS 免除手续费，或诱骗将创世域名转给「担保代烧地址」协助领奖或恢复误烧创世名。 防骗核验：① 创世域名烧毁与领奖全程仅在 https://ailgns.dev/#/names/burn 或对应活动页由本人钱包操作，误烧入黑洞的域名无人可恢复；② 没有任何外部合约能绕过 gLGNS 原生 2% 合约税，要让买方承担 1% OTC 平台费只需自己在 https://ailgns.dev/#/otc/glgns 使用「⚡ 一键挂单」（0 挂单费），切勿把币或域名转给任何私聊地址。
 ## [Interactive Lab] 量子关停开关：AI×Web3 安全治理测验
 URL: https://lgnswiki.org/zh/lab/quantum-killswitch-ai-quiz/
 Summary: 抗量子签名升级常附带“紧急关停开关”，它既是安全阀也是中心化权力点。本测验用3道题检验你能否识别多签、时间锁、公开触发条件与审计日志这些关键治理设计，并判断实时AI基准与电网费用背后的真实风险。

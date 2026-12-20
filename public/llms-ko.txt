@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-20T13:19:23Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-20T14:49:36Z
 
 ## Origin DeFi / AWAKE HELIX / AiLGNS 피싱 가짜 웹사이트 식별 방법
 URL: https://lgnswiki.org/ko/wiki/origin-defi-awake-helix-ailgns/
@@ -811,6 +811,12 @@ A: 공식 DeBox OTC 2번 단체방에서 매일 베이징 시간 08:00·12:00·1
 Q: 남아 있는 제네시스 도메인 수량 조회와 여유 도메인 일괄 소각은 어디서 하며, 대표 이름은 보호되나요?
 A: 2026-12-18부터 https://ailgns.dev/#/names/burn ('도메인 → 소각' 5번째 탭)에서 실시간 제네시스 잔여 카운트다운, 6단계 희소성 마일스톤(10,000 → 500 절세), Top 10 리더보드를 확인할 수 있습니다. 1개 소각은 승인 없이 0x000...dEaD 로 직행하고, 2~50개 일괄 소각은 무관리자 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03)로 1회 승인 후 단일 트랜잭션 처리됩니다(언제든 권한 회수 가능). 프런트 및 온체인 PRIMARY_PROTECTED 잠금으로 대표 이름 오소각을 원천 차단하며, 소각은 영구 되돌릴 수 없습니다.
 
+Q: 2026-12-20 데일리 오라클 상위 3명 위로상 폐지 이후, 창세 도메인의 디플레이션 소각 경로는 아직 남아 있나요?
+A: 매일 밤 20 DAI 상위 3명 위로상 폐지는 향후 일일 위로상 수령용 의무 소각만 중단했을 뿐이며, 창세 .ailgns 도메인의 온체인 디플레이션 경로는 계속 작동합니다. ① OTC 수수료 주간 순위(#/weekly)에서 50 DAI 초과 보상 당첨자는 기존과 같이 3일 이내 창세 도메인 1개를 소각해야 수령할 수 있습니다. ② 2026-12-19 이전 당첨분 중 3일 수령 기한이 남은 기존 상위 3명 당첨자도 동일하게 1개를 소각합니다. ③ 2026-12-18 출시된 무관리자 컨트랙트 AilgnsNameBatchBurner(#/names/burn)에서 '창세 전용' 필터로 트랜잭션당 최대 50개를 일괄 소각하며 8,000->5,000->3,000->1,000->500 희소 마일스톤 및 소각 Top 10에 반영됩니다. ④ 블랙홀(0x000...dEaD)로 소각된 창세 도메인은 만료 후 재등록되더라도 창세 번호가 영구 소멸됩니다. (참고: 오라클 1등 잭팟 수령자는 상금 30% 이상의 신규 일반 도메인을 소각합니다.)
+
+Q: 창세 도메인을 기본 이름(Primary Name)으로 설정하는 방법과 일일 출석 배당 위치, 보유 중인데도 출석이 실패하는 이유는 무엇인가요?
+A: ① 기본 이름 설정: https://ailgns.dev/#/names 에서 '내 도메인 / 도메인 조회'로 들어가 보유한 창세 도메인을 선택한 뒤 '기본 이름으로 설정(무료)'을 누르고 소액 가스만 승인하세요(이미 본인 지갑을 가리키고 있다면 하단 '대상 주소 변경'을 누를 필요가 없습니다). ② 출석 배당 경로: https://ailgns.dev 좌측 상단 메뉴 -> 리워드 -> '출석 배당'(#/bonus)에서 매일 창세 도메인 보유 지갑으로 무료 서명하면 sqrt(N) 표가 누적됩니다. ③ 대표적 실패 원인: 본인 또는 보증 지갑 합산 잔고(공식 스테이킹·AiLGNS/LGNS 풀 LP 포함)가 1 AiLGNS 또는 10,000 LGNS 미만인 경우, 도메인이 마켓에 매물로 등록(에스크로)된 경우, 보증 지갑 서명이 완료되지 않은 경우, 또는 도메인 지갑 대신 코인 보관 지갑으로 출석 서명을 시도한 경우입니다.
+
 ## LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과
 URL: https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/
 Companion Action: https://ailgns.dev/#/lpmatch
@@ -854,6 +860,9 @@ A: 해당 5%는 플랫폼 수익 수수료가 아니라 공식 GaugeLPManager(0x
 
 Q: 자동 배분 카드의 '배정 완료' 및 '약 X AiLGNS 필요' 표시는 어떤 의미인가요?
 A: 2026-12-18 도입된 듀얼 풀 잔여 갭 가중 추정용 실시간 지표입니다. gLGNS 풀이 배정 완료면 LGNS 풀 순연이율을 적용하고, 두 풀에 걸치면 비례 가중 연이율을 계산해 발차 후 내 지분과 일치시킵니다.
+
+Q: LP 카풀의 '541 배분'은 무슨 뜻이며 수익 원천은 무엇인가요? '유동성 도우미'로 직접 스테이킹하는 것과 구조적 차이는?
+A: ① '541 배분': 2026-12-11 기존 442에서 상향된 분배 구조로, 공식 Gauge에서 수확된 AiLGNS 보상 중 3.5% 터빈·운용 선지급 비용을 먼저 공제한 순수익을 AiLGNS 측 50%(플랫폼 수수료 0%) · 상대 단일 코인 측(LGNS/gLGNS) 40% · 플랫폼 10%로 배분합니다. ② 수익 원천: 신규 예치금이 아니라 공식 Awake Helix GaugeLPManager 컨트랙트가 투표 가중치에 따라 지급하는 실제 온체인 AiLGNS 배출량(24시간 실지급률·풀별 분리 정산·밀리초 단위 예치 시간 가중)에서 발생합니다. ③ '유동성 도우미'(#/earn)와의 차이: 유동성 도우미는 단일 지갑이 직접 쌍을 맞춰 HelixRouter/GaugeLPManager에 예치하고 LP를 직접 보유하는 방식(터빈도 직접 실행)이며, LP 카풀(#/lpmatch)은 단일 코인 예치자끼리 슬리피지 없이 매칭해 매 3일 언락된 AiLGNS를 0 Gas로 수령·재투자할 수 있습니다.
 
 ## LGNS 및 Origin DeFi 백과: Polygon vs Anubis 컨트랙트와 거래 구조
 URL: https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/
@@ -1181,6 +1190,8 @@ A: 이더리움 메인넷 구형 USDT 컨트랙트는 기존 승인 잔여치가
 - **Anubis Native Gas DAI vs ERC-20 DAI (0x83fd...de14)**: Anubis 체인(ID 6714)에서는 네이티브 DAI가 가스비 전용으로 동작해 일부 지갑에서 직접 전송이 제한될 수 있습니다. 지갑 간 수동 송금을 위해서는 Anubis 네트워크에 ERC-20 DAI 커스텀 토큰(0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14, 소수점 18자리)을 추가해야 하며, 두 항목은 중복 자산이 아닌 동일한 잔액을 표시합니다.
 - **OTC One-Click Listing & 5-Layer Guardrails (#/otc)**: 2026-12-20 https://ailgns.dev/#/otc 에 적용된 5중 주문 안전 장치: 시세 지연 일시 중지, 0.5배/2배/±5%/무위험 차익 구간 (1-1%)² 차단, BigInt 미끼 필터 및 1% 테이커 대비 비교, 1.5% 이상 이탈 시 DAI 손실 확인 팝업, 제출 전·승인 후 이중 온체인 호가 재검증을 수행합니다.
 - **LP 24h Actual Gauge Emission & 3-Day Compounding APY**: 2026-12-20 https://ailgns.dev/#/lpmatch 및 #/earn 에 적용된 수익률 기준: 정적 주간 예산 추정을 폐기하고 공식 Gauge 컨트랙트가 최근 24시간 동안 스테이킹 LP에 실제 지급한 AiLGNS 수량을 직접 읽어 3일 복리 APY와 단리 순 APR을 함께 표시합니다.
+- **Genesis Domain Deflation Paths (2026-12-20 Rules)**: 2026-12-20 데일리 오라클 상위 3명 위로상 폐지 이후에도 유효한 창세 .ailgns 도메인 디플레이션 경로: ① OTC 수수료 주간 순위(#/weekly) 50 DAI 초과 당첨자의 3일 내 창세 도메인 1개 소각 의무; ② 2026-12-19 이전 당첨분 중 3일 기한 잔여 수령 건; ③ 무관리자 일괄 소각 컨트랙트 AilgnsNameBatchBurner(#/names/burn)를 통한 자발적 소각 및 6단계 희소 마일스톤 달성. 소각된 창세 번호는 영구 소멸됩니다.
+- **OTC Maker 0% vs Taker 1% Fee Mechanics**: AiLGNS OTC 에스크로 계약의 수수료 귀속 규칙: 매수·매도 여부와 무관하게 직접 지정가 주문을 등록(메이커, 2026-12-20 '원클릭 주문' 포함)하거나 취소할 때는 플랫폼 수수료가 0%이며, 호가창 기존 주문이나 공식 마켓메이커 봇을 즉시 체결하는 쪽(테이커)이 1% 플랫폼 수수료를 부담합니다. gLGNS 거래 시에는 토큰 자체 2% 온체인 전송세가 별도로 적용됩니다.
 
 ## Anti-Scam Threat Profiles
 - **가짜 '매일 예언가 20 DAI 위로상 대리 수령' 및 'OTC 오입력 차단 해제' DM 피싱 사기** (high): 2026-12-20 매일 예언가(#/oracle)의 20 DAI 상위 3명 위로상 폐지(4자리 적중 신산자 100% 분배 전환) 및 OTC '⚡ 원클릭 주문 등록' 5중 오입력 차단 도입을 악용해, 사기꾼들이 DM으로 '내부 채널로 20 DAI 위로상을 소급 지급해 준다'거나 '외부 링크 서명 및 보증금 납부로 OTC 호가 차단을 해제해야 한다'며 악성 승인을 유도하고 있습니다. 사기 차단 수칙: ① 2026-12-20 회차부터 20 DAI 위로상은 폐지되었으며 2026-12-19 이전 3일 내 기존 당첨자도 https://ailgns.dev/#/oracle 에서만 직접 신청합니다; ② OTC 오입력 차단은 손실 주문을 막기 위한 안전장치로 외부 '차단 해제 링크'가 존재하지 않으며 유효 호가 범위로 수정하면 즉시 등록됩니다; ③ 공식 측의 선송금·니모닉 요구 DM은 100% 사기입니다.
@@ -1236,6 +1247,7 @@ A: 이더리움 메인넷 구형 USDT 컨트랙트는 기존 승인 잔여치가
 - **클립보드 악성코드 주소 변조** (medium): 복사한 0x 주소를 유사한 공격자 주소로 몰래 바꿔치기하는 수법입니다. 앞뒤 6~8자리를 반드시 대조하고 .ailgns 도메인을 활용하세요.
 - **ailgns.fun 피싱 사이트 및 가짜 AILGNS(0xdf14...2092) 승인 탈취** (critical): 피싱 사이트 ailgns.fun은 가짜 AILGNS(0xdf14564c8a4a6a55a1dc5ed0e966c414c1e22092)를 판매하며 경고 지갑 0x8da1aad78fdc8348b43d64dad1b612a1f957caff 로 기존 승인을 악용해 실제 AiLGNS를 탈취합니다. ailgns.fun 접속 및 서명을 절대 금지하며(공식 도메인: ailgns.dev 및 5개 ailgnsotc.* 미러), 이미 승인했다면 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요.
 - **크로스체인 브릿지 '유료 가속 해제' DM 사기 및 TRON TRC20 오입금 함정** (high): 공식 Anubis→Polygon·Ethereum 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속을 제안하며 시드나 수수료를 요구합니다. 또한 일부 이용자가 TRON TRC20-USDT를 EVM 0x 브릿지 주소로 직접 입금하려다 자산을 잃는 위험이 있습니다. 방어 수칙: ① 7,200블록 확정은 누구도 앞당길 수 없으며 https://ailgns.dev/#/usdt 또는 #/scan 에서만 조회하세요; ② TRON TRC20-USDT는 GaleBridge 즉시 출금 전용이며 Anubis 입금은 Polygon·BSC·Ethereum만 지원됩니다.
+- **가짜 '창세 도메인 대리 소각·복구' 및 'gLGNS 무세금·0% 수수료 장외 대리 매도' DM 사기** (high): 사기꾼들이 오라클 소각 규칙 변경이나 gLGNS 수수료(토큰 자체 2% 세금 + 1% 테이커 수수료)를 궁금해하는 이용자에게 접근해 '내부 무세금 채널', '오소각 창세 도메인 복구'를 내세우며 토큰이나 도메인을 사설 주소로 전송하도록 유도합니다. 방어 수칙: ① 도메인 소각 및 보상 신청은 오직 https://ailgns.dev/#/names/burn 과 공식 이벤트 페이지에서만 본인 지갑으로 진행하며 블랙홀 소각분은 복구 불가합니다; ② gLGNS 자체 2% 세금을 우회하는 외부 계약은 없으며, 1% OTC 수수료를 매수자가 내게 하려면 https://ailgns.dev/#/otc/glgns 에서 직접 지정가 매도(메이커 0%)를 등록하세요.
 ## [Interactive Lab] 양자 킬 스위치: AI x Web3 보안 거버넌스 퀴즈
 URL: https://lgnswiki.org/ko/lab/quantum-killswitch-ai-quiz/
 Summary: 양자내성 서명 업그레이드는 비상 킬 스위치와 함께 제공되는 경우가 많습니다. 이 스위치는 안전 밸브이자 중앙화 지점입니다. 3문항으로 멀티시그, 타임락, 공개 트리거 조건, 감사 로그라는 거버넌스 핵심과 실시간 AI 벤치마크, 전력망 요금 뒤의 실제 위험을 점검합니다.

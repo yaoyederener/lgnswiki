@@ -776,6 +776,22 @@
       "en": "Yield methodology deployed on 2026-12-20 across https://ailgns.dev/#/lpmatch and #/earn: replaces static weekly-budget estimates by reading live 24-hour actual Gauge AiLGNS emissions distributed to staked LP, headlining 3-day compounding APY alongside uncompounded net APR references.",
       "ko": "2026-12-20 https://ailgns.dev/#/lpmatch 및 #/earn 에 적용된 수익률 기준: 정적 주간 예산 추정을 폐기하고 공식 Gauge 컨트랙트가 최근 24시간 동안 스테이킹 LP에 실제 지급한 AiLGNS 수량을 직접 읽어 3일 복리 APY와 단리 순 APR을 함께 표시합니다.",
       "hi": "2026-12-20 को https://ailgns.dev/#/lpmatch और #/earn पर लागू यील्ड गणना: स्थिर साप्ताहिक बजट के बजाय आधिकारिक Gauge कॉन्ट्रैक्ट से पिछले 24 घंटों में स्टेक किए गए LP को मिले वास्तविक AiLGNS उत्सर्जन को पढ़कर 3-दिन कम्पाउंडिंग APY और साधारण शुद्ध APR दिखाती है।"
+    },
+    {
+      "id": "genesis-domain-deflation-paths",
+      "term": "Genesis Domain Deflation Paths (2026-12-20 Rules)",
+      "zh": "2026-12-20 每日预言家取消每日前三安慰奖后，创世 .ailgns 域名的三大现行链上通缩路径：① OTC 手续费周榜（#/weekly）分润 > 50 DAI 者须在 3 天内烧毁 1 枚创世名；② 2026-12-19 及以前仍在 3 天窗口内的旧期每日前三领奖；③ 持有人通过无管理员批量销毁合约 AilgnsNameBatchBurner（#/names/burn）主动销毁创世域名冲击 6 档稀缺里程碑。已销毁创世名永久失去创世编号，不可逆转。",
+      "en": "Active on-chain deflation mechanisms for Genesis .ailgns domains after the 2026-12-20 Daily Oracle Top-3 retirement: (1) OTC Weekly Fee Leaderboard (#/weekly) winners > 50 DAI must burn 1 Genesis domain within 3 days; (2) pre-2026-12-20 Top-3 winners still inside their 3-day claim window; (3) voluntary atomic burns of up to 50 Genesis domains per tx via adminless AilgnsNameBatchBurner (#/names/burn) toward the 6 scarcity milestones. Burned Genesis IDs are permanently voided.",
+      "ko": "2026-12-20 데일리 오라클 상위 3명 위로상 폐지 이후에도 유효한 창세 .ailgns 도메인 디플레이션 경로: ① OTC 수수료 주간 순위(#/weekly) 50 DAI 초과 당첨자의 3일 내 창세 도메인 1개 소각 의무; ② 2026-12-19 이전 당첨분 중 3일 기한 잔여 수령 건; ③ 무관리자 일괄 소각 컨트랙트 AilgnsNameBatchBurner(#/names/burn)를 통한 자발적 소각 및 6단계 희소 마일스톤 달성. 소각된 창세 번호는 영구 소멸됩니다.",
+      "hi": "2026-12-20 को डेली ओरेकल टॉप-3 समाप्ति के बाद जेनेसिस .ailgns डोमेन के सक्रिय डिफ्लेशन मार्ग: (1) OTC वीकली फी लीडरबोर्ड (#/weekly) में >50 DAI विजेताओं द्वारा 3 दिनों में 1 जेनेसिस डोमेन बर्न करना; (2) 2026-12-19 से पहले के 3-दिन क्लेम विंडो वाले विजेता; (3) बिना-एडमिन AilgnsNameBatchBurner (#/names/burn) के जरिए 6 दुर्लभता मील के पत्थरों के लिए स्वैच्छिक बैच बर्न। बर्न किए गए जेनेसिस आईडी स्थायी रूप से समाप्त हो जाते हैं।"
+    },
+    {
+      "id": "otc-maker-vs-taker-fee-routing",
+      "term": "OTC Maker 0% vs Taker 1% Fee Mechanics",
+      "zh": "AiLGNS OTC 担保合约的费用归属规则：无论买入或卖出，自己发布限价挂单（Maker，含 2026-12-20 升级的「⚡ 一键挂单」）及撤单均享 0% 平台手续费；1% 平台手续费固定由主动点击盘口吃单或使用官方做市机器人即时成交的一方（Taker）承担。交易 gLGNS 时需同时叠加合约底层 2% 代币转账税。",
+      "en": "Fee allocation rule in AiLGNS OTC escrow contracts: posting limit orders as Maker (including the 2026-12-20 'One-Click Order' engine) and canceling unfilled orders always carry 0% platform fee; the 1% platform fee is always paid by the Taker who hits an existing orderbook quote or executes against an Official Market Maker bot. gLGNS trades additionally incur the token contract's native 2% transfer tax on-chain.",
+      "ko": "AiLGNS OTC 에스크로 계약의 수수료 귀속 규칙: 매수·매도 여부와 무관하게 직접 지정가 주문을 등록(메이커, 2026-12-20 '원클릭 주문' 포함)하거나 취소할 때는 플랫폼 수수료가 0%이며, 호가창 기존 주문이나 공식 마켓메이커 봇을 즉시 체결하는 쪽(테이커)이 1% 플랫폼 수수료를 부담합니다. gLGNS 거래 시에는 토큰 자체 2% 온체인 전송세가 별도로 적용됩니다.",
+      "hi": "AiLGNS OTC एस्क्रो कॉन्ट्रैक्ट का शुल्क नियम: खरीद या बिक्री में लिमिट ऑर्डर पोस्ट करने (मेकर, जिसमें 2026-12-20 का 'वन-क्लिक ऑर्डर' शामिल है) और ऑर्डर रद्द करने पर 0% प्लेटफॉर्म शुल्क लगता है; 1% प्लेटफॉर्म शुल्क हमेशा मौजूदा ऑर्डर या आधिकारिक मार्केट मेकर बॉट पर तुरंत ट्रेड करने वाले पक्ष (टेकर) से लिया जाता है। gLGNS ट्रेड में कॉन्ट्रैक्ट का 2% ऑन-चेन ट्रांसफर टैक्स अलग से लागू होता है।"
     }
   ]
 }

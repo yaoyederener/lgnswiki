@@ -705,6 +705,20 @@
           "name": "LP 24h Actual Gauge Emission & 3-Day Compounding APY",
           "description": "Yield methodology deployed on 2026-12-20 across https://ailgns.dev/#/lpmatch and #/earn: replaces static weekly-budget estimates by reading live 24-hour actual Gauge AiLGNS emissions distributed to staked LP, headlining 3-day compounding APY alongside uncompounded net APR references.",
           "url": "https://lgnswiki.org/en/glossary/#lp-24h-gauge-apy-calibration"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "genesis-domain-deflation-paths",
+          "name": "Genesis Domain Deflation Paths (2026-12-20 Rules)",
+          "description": "Active on-chain deflation mechanisms for Genesis .ailgns domains after the 2026-12-20 Daily Oracle Top-3 retirement: (1) OTC Weekly Fee Leaderboard (#/weekly) winners > 50 DAI must burn 1 Genesis domain within 3 days; (2) pre-2026-12-20 Top-3 winners still inside their 3-day claim window; (3) voluntary atomic burns of up to 50 Genesis domains per tx via adminless AilgnsNameBatchBurner (#/names/burn) toward the 6 scarcity milestones. Burned Genesis IDs are permanently voided.",
+          "url": "https://lgnswiki.org/en/glossary/#genesis-domain-deflation-paths"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "otc-maker-vs-taker-fee-routing",
+          "name": "OTC Maker 0% vs Taker 1% Fee Mechanics",
+          "description": "Fee allocation rule in AiLGNS OTC escrow contracts: posting limit orders as Maker (including the 2026-12-20 'One-Click Order' engine) and canceling unfilled orders always carry 0% platform fee; the 1% platform fee is always paid by the Taker who hits an existing orderbook quote or executes against an Official Market Maker bot. gLGNS trades additionally incur the token contract's native 2% transfer tax on-chain.",
+          "url": "https://lgnswiki.org/en/glossary/#otc-maker-vs-taker-fee-routing"
         }
       ]
     }

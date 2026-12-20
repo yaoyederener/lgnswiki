@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-20T13:19:23Z",
-  "total_answers": 1461,
+  "updated_utc": "2026-12-20T14:49:36Z",
+  "total_answers": 1485,
   "answers": [
     {
       "lang": "zh",
@@ -1077,6 +1077,20 @@
     },
     {
       "lang": "zh",
+      "question": "2026-12-20 每日预言家取消每日前三安慰奖后，创世域名现在还有哪些通缩销毁途径？",
+      "answer": "取消每晚 20 DAI「每日前三」安慰奖仅停止了未来每日固定前三名所需的强制烧号，创世 .ailgns 域名依然具备明确的链上通缩路径：①「OTC 手续费周榜（#/weekly）」分到超过 50 DAI 的上榜领奖钱包，仍须在结算后 3 天内销毁 1 枚创世 .ailgns 域名方可领奖；② 2026-12-19 及以前已中「每日前三」且仍在 3 天领奖期内的历史奖励，照旧须销毁 1 枚创世域名；③ 自愿批量通缩销毁（#/names/burn）：2026-12-18 上线的无管理员合约 AilgnsNameBatchBurner 支持按「🌟 仅创世」筛选并单笔原子销毁最多 50 枚创世域名，持续冲击 8,000 → 5,000 → 3,000 → 1,000 → 500 六档稀缺里程碑并计入创世销毁英雄榜 Top 10；④ 一旦转入黑洞 0x000...dEaD 即永久丧失创世编号与属性（即便过期过宽限期也不再恢复为创世域名）。注：每日预言家「🔮 神算子」大奖按规则销毁新注册普通域名（≥奖金 30%），而非创世域名。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "zh",
+      "question": "创世域名怎么设为主名字？「每日签到分红」入口在哪里，为何有时显示有创世域名却签到失败？",
+      "answer": "① 设置主名字步骤：打开 https://ailgns.dev/#/names，进入「我的域名 / 🔍 查询域名」点开已持有的创世域名，点击黄色引导框中的「设为我的主名字（免费）」并在钱包确认少量 DAI Gas（注意：域名已指向本人钱包时，无需点击下方「改指向地址」）；② 每日签到入口：打开 https://ailgns.dev 后点击左上角「☰ 更多 → 发奖活动 → 📅 签到分红」（#/bonus），每日用持有创世域名的钱包免费签名即可累计当日开平方票数；③ 常见签到失败原因：本钱包或作保主钱包持仓不足门槛（须 ≥ 1 AiLGNS 或 ≥ 10,000 LGNS/官方 6 种质押/AiLGNS-LGNS 池质押 LP）、创世域名正在二级市场挂单出售（托管中不计入）、作保主钱包尚未先签名绑定，或错用「放币主钱包」去点签到而非「有创世域名的钱包」。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "zh",
       "question": "创世域名与普通 .ailgns 域名区别、签到分红作保及预言家燃烧领奖规则百科",
       "answer": "创世域名为全站前 10,000 个带永久编号的限量批次（2026-11-21 已全部铸完，现仅能从二级市场购买），除基础主名字功能外，还对应每日预言家永久免次数资格与创世签到分红（#/bonus，需满足 >=1 AiLGNS 或 >=10,000 LGNS 持仓并按枚数开平方计票，跨钱包作保改绑需等 7 天）。2026-12-20 起每日预言家（#/oracle）整页精简为「1 拿门票（5 DAI 得 5 次，95% 进奖池）→ 2 设主名 → 3 填 4 位小数」三步引导（移除旧版 K 线与实时排行），并正式取消原每晚 20 DAI「每日前三」安慰奖，改为仅 4 位小数全猜中的「神算子」平分 100% 超级大奖池（无人猜中则 100% 滚存；2026-12-19 及以前 3 天领奖期内旧期前三仍按烧 1 枚创世域名领奖）。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
@@ -1142,6 +1156,13 @@
       "lang": "zh",
       "question": "投入 AiLGNS 时智能配池卡片显示的「当前已配满」与「约缺 X AiLGNS」有什么用？",
       "answer": "2026-12-18 上线的双池剩余缺口实时加权测算会读取这两项实时状态：当 gLGNS 高息池已配满时自动按 LGNS 池净年化测算，跨两池拆分时按预计入池比例加权计算，两池均无缺口时显示区间提示，让投入前预估更贴近发车后的「我的份额」。",
+      "source_url": "https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "zh",
+      "question": "LP 拼车「541 分账」是什么意思，利润从哪里来？与自己用「流动性助手」单钱包质押有何机制差异？",
+      "answer": "①「541 分账」含义：自 2026-12-11 起由原 442 让利升级（又称 451），即官方 Gauge 合约产出 AiLGNS 后，先扣除 3.5% 用于垫付涡轮与周转成本，剩余净收益按「AiLGNS 端 50%（0 平台管理费）· 对手单币端（LGNS/gLGNS）40% · 平台 10%」分配；② 利润来源：100% 来自官方 Awake Helix GaugeLPManager 合约按投票权重向质押 LP 实时发放的链上 AiLGNS 排放（按 24 小时实发产量、单池严格隔离与毫秒级在池时长加权核算），并非后金补前金；③ 与「流动性助手」（#/earn）的机制区别：流动性助手由用户单钱包自行通过 OTC/DEX 凑齐双币并直连 HelixRouter 与 GaugeLPManager 质押，LP 凭证自持、净收益独享但须自行操作拆合与涡轮激活；LP 拼车（#/lpmatch）则由同池单币用户免滑点配平进官方池，分红直接以已解锁 AiLGNS 每 3 天 0 Gas 结算领取或复投。",
       "source_url": "https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -2148,6 +2169,20 @@
     },
     {
       "lang": "zh",
+      "question": "What is Genesis Domain Deflation Paths (2026-12-20 Rules)?",
+      "answer": "2026-12-20 每日预言家取消每日前三安慰奖后，创世 .ailgns 域名的三大现行链上通缩路径：① OTC 手续费周榜（#/weekly）分润 > 50 DAI 者须在 3 天内烧毁 1 枚创世名；② 2026-12-19 及以前仍在 3 天窗口内的旧期每日前三领奖；③ 持有人通过无管理员批量销毁合约 AilgnsNameBatchBurner（#/names/burn）主动销毁创世域名冲击 6 档稀缺里程碑。已销毁创世名永久失去创世编号，不可逆转。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#genesis-domain-deflation-paths",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is OTC Maker 0% vs Taker 1% Fee Mechanics?",
+      "answer": "AiLGNS OTC 担保合约的费用归属规则：无论买入或卖出，自己发布限价挂单（Maker，含 2026-12-20 升级的「⚡ 一键挂单」）及撤单均享 0% 平台手续费；1% 平台手续费固定由主动点击盘口吃单或使用官方做市机器人即时成交的一方（Taker）承担。交易 gLGNS 时需同时叠加合约底层 2% 代币转账税。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#otc-maker-vs-taker-fee-routing",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「每日预言家 20 DAI 安慰奖补领」与「解除 OTC 改价风控拦截」私聊钓鱼诈骗",
       "answer": "随着 2026-12-20 每日预言家（#/oracle）正式取消每晚 20 DAI「每日前三」安慰奖（改由神算子平分 100% 大奖池）以及 OTC「⚡ 一键挂单」上线 5 重防挂错硬拦截，部分骗子在群聊或私信中冒充客服，谎称「可通过内部旧通道补领每日 20 DAI 安慰奖」或「OTC 报误挂拦截需点击第三方链接交保证金解除风控限制」，实则诱导用户签署恶意授权或转账。 防骗核验：① 2026-12-20 期起每日预言家已无每日 20 DAI 前三安慰奖，2026-12-19 及以前 3 天领奖期内的历史前三名仅在 https://ailgns.dev/#/oracle 网页自助提交；② OTC 防挂错拦截旨在保护用户不因输错小数或倒挂亏损，只能调整到合法价格区间挂单或直接在盘口成交，不存在任何“付费解锁风控”入口；③ 官方永不私聊指导领奖或索要私钥/转账。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-oracle-top3-consolation-and-otc-guard-unlock-scam",
@@ -2515,6 +2550,13 @@
       "question": "跨链桥「付费加急解冻」私聊骗局与波场 TRC20 误充入陷阱",
       "answer": "官方桥从 Anubis 提回 Polygon 或 Ethereum 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20-USDT 直接转给 EVM 0x 跨链合约，或误以为官方桥支持从波场直接充入。 防骗核验：① 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；② 波场 TRC20-USDT 目前仅支持通过同页「⚡ 秒到通道（GaleBridge）」从 Anubis 往外秒出，仍不支持从波场充入 Anubis（充入仅支持 Polygon / BSC / Ethereum）。",
       "source_url": "https://lgnswiki.org/zh/security/#bridge-expedite-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「代烧创世域名领奖」与「OTC 卖大 G 零税免 1% 手续费代售」私聊诈骗",
+      "answer": "部分用户看到每日预言家规则调整或卖出 gLGNS（2% 合约税 + 1% 吃单费）时，骗子借机私聊声称可用「内部低税通道」「专属回收合约」代卖 gLGNS 免除手续费，或诱骗将创世域名转给「担保代烧地址」协助领奖或恢复误烧创世名。 防骗核验：① 创世域名烧毁与领奖全程仅在 https://ailgns.dev/#/names/burn 或对应活动页由本人钱包操作，误烧入黑洞的域名无人可恢复；② 没有任何外部合约能绕过 gLGNS 原生 2% 合约税，要让买方承担 1% OTC 平台费只需自己在 https://ailgns.dev/#/otc/glgns 使用「⚡ 一键挂单」（0 挂单费），切勿把币或域名转给任何私聊地址。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-genesis-burn-and-otc-1pct-fee-bypass-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
     {
@@ -3674,6 +3716,20 @@
     },
     {
       "lang": "en",
+      "question": "After the Daily Oracle retired its Top-3 consolation prize on 2026-12-20, what active deflation paths still burn Genesis .ailgns domains?",
+      "answer": "Retiring the nightly 20 DAI Top-3 consolation prize only stops future daily Top-3 mandatory burns; Genesis .ailgns domains still have active on-chain deflation mechanisms: (1) OTC Weekly Fee Leaderboard (#/weekly) winners earning > 50 DAI must still burn 1 Genesis .ailgns domain within 3 days to claim; (2) pre-2026-12-20 Top-3 winners still inside their 3-day claim window burn 1 Genesis domain as usual; (3) voluntary deflation via AilgnsNameBatchBurner (#/names/burn, launched 2026-12-18), where holders filter 'Genesis Only' and atomically burn up to 50 Genesis domains per transaction toward the 8,000 -> 5,000 -> 3,000 -> 1,000 -> 500 scarcity milestones and the Top 10 Genesis Burn Leaderboard; (4) burned Genesis domains are permanently voided and never regain their Genesis ID even after expiration. (Daily Oracle Jackpot winners burn newly registered standard .ailgns domains >= 30% of the prize, not Genesis domains.)",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "en",
+      "question": "How do I set a Genesis domain as my Primary Name, where is Daily Check-In, and why can check-in fail even when I hold one?",
+      "answer": "(1) Set Primary Name: open https://ailgns.dev/#/names -> 'My Domains / Lookup', select your Genesis domain, and tap 'Set as Primary Name (Free)' with tiny gas (do not tap 'Change Target Address' if it already points to your wallet); (2) Check-In Entry: open https://ailgns.dev -> Menu -> Rewards -> 'Check-In Dividend' (#/bonus) and sign free with the Genesis-holding wallet daily for sqrt(N) tickets; (3) Common check-in failures: combined balance + official staking/AiLGNS-LGNS LP is below 1 AiLGNS or 10,000 LGNS, the Genesis domain is currently listed for sale in the marketplace (escrowed domains do not count), the guarantor wallet has not signed yet, or you attempted to sign check-in using the coin-holding guarantor wallet instead of the Genesis-holding wallet.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "en",
       "question": "Genesis vs Standard .ailgns Domains: Check-in Dividends, Cross-Wallet Guarantor & Oracle Burn Rules",
       "answer": "Genesis .ailgns domains comprise the capped first 10,000 numbered registrations (sold out on 2026-11-21, secondary market only at #/names with a 3% buyer fee), conferring permanent Daily Oracle eligibility and check-in dividends (#/bonus, >=1 AiLGNS or >=10,000 LGNS/LP with square-root tickets and a 7-day guarantor rebind cooldown). Effective 2026-12-20, Daily Oracle (#/oracle) streamlined to a 3-step UI (1. Get 5 tries via 5 DAI domain, 95% to pool -> 2. Set Primary Name -> 3. Pick 4 decimals, removing K-line charts and live leaderboards) and retired its 20 DAI daily Top-3 consolation prize so exact 4-decimal Oracle Masters split 100% of the super jackpot (or 100% rolls over; <=2026-12-19 Top-3 winners within 3 days retain the 1-Genesis-burn claim rule).",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
@@ -3739,6 +3795,13 @@
       "lang": "en",
       "question": "What do the 'Filled' and '~X AiLGNS needed' tags on the smart pool cards mean?",
       "answer": "Added on 2026-12-18, these live indicators drive the dual-pool gap-weighted estimator: if the gLGNS pool is Filled, projected yield uses the LGNS net APR; if an order splits across both pools, it computes a proportional weighted APR so estimates match post-launch shares.",
+      "source_url": "https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "en",
+      "question": "What does the '541 Split' in LP Carpool mean, where does the yield come from, and how does it differ from self-staking via Liquidity Helper?",
+      "answer": "(1) '541 Split': Upgraded from 442 on 2026-12-11, after deducting 3.5% for platform-advanced turbine & turnover costs from harvested Gauge AiLGNS emissions, net yield is split 50% to the AiLGNS side (0% platform cut), 40% to the counterparty single-coin side (LGNS/gLGNS), and 10% to the platform. (2) Yield Source: All returns originate strictly from live on-chain AiLGNS emissions distributed by the official Awake Helix GaugeLPManager contract (calibrated by 24h actual emissions with strict per-pool isolation and millisecond in-pool weighting), not from new deposits. (3) Difference vs Liquidity Helper (#/earn): Liquidity Helper lets one wallet self-swap, pair via HelixRouter, and hold its own Gauge LP (keeping full net emissions after self-run turbine fees), whereas LP Carpool (#/lpmatch) pairs single-coin depositors with zero swap slippage and distributes unlocked AiLGNS every 3 days via gasless claim or compound.",
       "source_url": "https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -4724,6 +4787,20 @@
     },
     {
       "lang": "en",
+      "question": "What is Genesis Domain Deflation Paths (2026-12-20 Rules)?",
+      "answer": "Active on-chain deflation mechanisms for Genesis .ailgns domains after the 2026-12-20 Daily Oracle Top-3 retirement: (1) OTC Weekly Fee Leaderboard (#/weekly) winners > 50 DAI must burn 1 Genesis domain within 3 days; (2) pre-2026-12-20 Top-3 winners still inside their 3-day claim window; (3) voluntary atomic burns of up to 50 Genesis domains per tx via adminless AilgnsNameBatchBurner (#/names/burn) toward the 6 scarcity milestones. Burned Genesis IDs are permanently voided.",
+      "source_url": "https://lgnswiki.org/en/glossary/#genesis-domain-deflation-paths",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is OTC Maker 0% vs Taker 1% Fee Mechanics?",
+      "answer": "Fee allocation rule in AiLGNS OTC escrow contracts: posting limit orders as Maker (including the 2026-12-20 'One-Click Order' engine) and canceling unfilled orders always carry 0% platform fee; the 1% platform fee is always paid by the Taker who hits an existing orderbook quote or executes against an Official Market Maker bot. gLGNS trades additionally incur the token contract's native 2% transfer tax on-chain.",
+      "source_url": "https://lgnswiki.org/en/glossary/#otc-maker-vs-taker-fee-routing",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'Daily Oracle 20 DAI Top-3 Backfill' & 'OTC Mispricing Guard Unlock' DM Phishing",
       "answer": "Following the 2026-12-20 retirement of Daily Oracle's 20 DAI Top-3 consolation prize (now 100% exact-match jackpot splits) and the launch of 5-layer OTC '⚡ One-Click Listing' mispricing blocks on #/otc, scammers impersonate support via DMs claiming they can 'manually claim legacy 20 DAI consolation payouts' or 'lift OTC price-guard blocks if you sign an external unlock link or pay a deposit'. Anti-Scam Verification: (1) Daily Oracle no longer issues daily 20 DAI Top-3 consolation prizes from 2026-12-20 onward, and valid <=2026-12-19 Top-3 winners within their 3-day window claim solely self-service at https://ailgns.dev/#/oracle; (2) OTC mispricing blocks exist to prevent costly typos and cannot be bypassed via external 'unlock' sites—simply enter a valid price inside the band or fill the book directly; (3) Official support never DMs users to guide claims or ask for deposits or seed phrases.",
       "source_url": "https://lgnswiki.org/en/security/#fake-oracle-top3-consolation-and-otc-guard-unlock-scam",
@@ -5091,6 +5168,13 @@
       "question": "Fake 'Bridge Acceleration' DM Scams & TRON TRC20 Inbound Misrouting",
       "answer": "Because official Anubis outbound exits to Polygon or Ethereum wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release,' while others mistakenly send TRON TRC20-USDT directly to 0x bridge contracts thinking TRON inbound deposits are supported. Defense: (1) Nobody can speed up the 7,200-block finality—track progress read-only at https://ailgns.dev/#/usdt or #/scan; (2) TRON TRC20-USDT is strictly outbound-only via the GaleBridge Instant Exit tab inside https://ailgns.dev/#/usdt; inbound deposits must originate from Polygon, BSC, or Ethereum.",
       "source_url": "https://lgnswiki.org/en/security/#bridge-expedite-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Proxy Genesis Burn' & 'Zero-Tax Zero-Fee gLGNS Private Sale' DM Scams",
+      "answer": "Scammers target users navigating the updated Genesis burn rules or gLGNS fees (2% contract tax + 1% taker fee) by offering 'internal zero-fee OTC channels,' 'burned Genesis recovery,' or asking victims to transfer Genesis domains to a 'guarantor burn address.' Defense: (1) All domain burns and reward claims happen strictly on https://ailgns.dev/#/names/burn or official reward pages—nobody can restore a burned Genesis domain; (2) No external route bypasses gLGNS's native 2% contract tax, and to let the buyer pay the 1% OTC fee simply post your own limit sell order (0% maker fee) on https://ailgns.dev/#/otc/glgns.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-genesis-burn-and-otc-1pct-fee-bypass-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
     {
@@ -6243,6 +6327,20 @@
     },
     {
       "lang": "ko",
+      "question": "2026-12-20 데일리 오라클 상위 3명 위로상 폐지 이후, 창세 도메인의 디플레이션 소각 경로는 아직 남아 있나요?",
+      "answer": "매일 밤 20 DAI 상위 3명 위로상 폐지는 향후 일일 위로상 수령용 의무 소각만 중단했을 뿐이며, 창세 .ailgns 도메인의 온체인 디플레이션 경로는 계속 작동합니다. ① OTC 수수료 주간 순위(#/weekly)에서 50 DAI 초과 보상 당첨자는 기존과 같이 3일 이내 창세 도메인 1개를 소각해야 수령할 수 있습니다. ② 2026-12-19 이전 당첨분 중 3일 수령 기한이 남은 기존 상위 3명 당첨자도 동일하게 1개를 소각합니다. ③ 2026-12-18 출시된 무관리자 컨트랙트 AilgnsNameBatchBurner(#/names/burn)에서 '창세 전용' 필터로 트랜잭션당 최대 50개를 일괄 소각하며 8,000->5,000->3,000->1,000->500 희소 마일스톤 및 소각 Top 10에 반영됩니다. ④ 블랙홀(0x000...dEaD)로 소각된 창세 도메인은 만료 후 재등록되더라도 창세 번호가 영구 소멸됩니다. (참고: 오라클 1등 잭팟 수령자는 상금 30% 이상의 신규 일반 도메인을 소각합니다.)",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "ko",
+      "question": "창세 도메인을 기본 이름(Primary Name)으로 설정하는 방법과 일일 출석 배당 위치, 보유 중인데도 출석이 실패하는 이유는 무엇인가요?",
+      "answer": "① 기본 이름 설정: https://ailgns.dev/#/names 에서 '내 도메인 / 도메인 조회'로 들어가 보유한 창세 도메인을 선택한 뒤 '기본 이름으로 설정(무료)'을 누르고 소액 가스만 승인하세요(이미 본인 지갑을 가리키고 있다면 하단 '대상 주소 변경'을 누를 필요가 없습니다). ② 출석 배당 경로: https://ailgns.dev 좌측 상단 메뉴 -> 리워드 -> '출석 배당'(#/bonus)에서 매일 창세 도메인 보유 지갑으로 무료 서명하면 sqrt(N) 표가 누적됩니다. ③ 대표적 실패 원인: 본인 또는 보증 지갑 합산 잔고(공식 스테이킹·AiLGNS/LGNS 풀 LP 포함)가 1 AiLGNS 또는 10,000 LGNS 미만인 경우, 도메인이 마켓에 매물로 등록(에스크로)된 경우, 보증 지갑 서명이 완료되지 않은 경우, 또는 도메인 지갑 대신 코인 보관 지갑으로 출석 서명을 시도한 경우입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "ko",
       "question": "창세 도메인과 일반 .ailgns 도메인 차이, 출석 배당 보증 및 예언가 도메인 소각 수령 규칙",
       "answer": "창세 도메인은 초기 10,000개 한정 고유 번호 도메인(2026-11-21 완판, 현재 #/names 2차 마켓에서만 3% 매수 수수료로 구매 가능)으로 매일 예언가 영구 자격과 출석 배당(#/bonus, AiLGNS 1개 또는 LGNS 10,000개/LP 보유·제곱근 티켓·보증 변경 시 7일 대기)을 제공합니다. 2026-12-20부터 매일 예언가(#/oracle)는 K선·실시간 순위표를 제거한 3단계 UI(1. 5 DAI 도메인 5회권·95% 풀 적립 -> 2. 대표 이름 -> 3. 소수점 4자리 입력)로 개편되었고, 기존 일일 20 DAI 상위 3명 위로상이 폐지되어 4자리를 정확히 맞힌 '신산자'만 슈퍼 풀 100%를 균등 분배받습니다(미적중 시 100% 이월; 2026-12-19 이전 3일 내 당첨자는 기존 규칙대로 수령).",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
@@ -6308,6 +6406,13 @@
       "lang": "ko",
       "question": "자동 배분 카드의 '배정 완료' 및 '약 X AiLGNS 필요' 표시는 어떤 의미인가요?",
       "answer": "2026-12-18 도입된 듀얼 풀 잔여 갭 가중 추정용 실시간 지표입니다. gLGNS 풀이 배정 완료면 LGNS 풀 순연이율을 적용하고, 두 풀에 걸치면 비례 가중 연이율을 계산해 발차 후 내 지분과 일치시킵니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "ko",
+      "question": "LP 카풀의 '541 배분'은 무슨 뜻이며 수익 원천은 무엇인가요? '유동성 도우미'로 직접 스테이킹하는 것과 구조적 차이는?",
+      "answer": "① '541 배분': 2026-12-11 기존 442에서 상향된 분배 구조로, 공식 Gauge에서 수확된 AiLGNS 보상 중 3.5% 터빈·운용 선지급 비용을 먼저 공제한 순수익을 AiLGNS 측 50%(플랫폼 수수료 0%) · 상대 단일 코인 측(LGNS/gLGNS) 40% · 플랫폼 10%로 배분합니다. ② 수익 원천: 신규 예치금이 아니라 공식 Awake Helix GaugeLPManager 컨트랙트가 투표 가중치에 따라 지급하는 실제 온체인 AiLGNS 배출량(24시간 실지급률·풀별 분리 정산·밀리초 단위 예치 시간 가중)에서 발생합니다. ③ '유동성 도우미'(#/earn)와의 차이: 유동성 도우미는 단일 지갑이 직접 쌍을 맞춰 HelixRouter/GaugeLPManager에 예치하고 LP를 직접 보유하는 방식(터빈도 직접 실행)이며, LP 카풀(#/lpmatch)은 단일 코인 예치자끼리 슬리피지 없이 매칭해 매 3일 언락된 AiLGNS를 0 Gas로 수령·재투자할 수 있습니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -7279,6 +7384,20 @@
     },
     {
       "lang": "ko",
+      "question": "What is Genesis Domain Deflation Paths (2026-12-20 Rules)?",
+      "answer": "2026-12-20 데일리 오라클 상위 3명 위로상 폐지 이후에도 유효한 창세 .ailgns 도메인 디플레이션 경로: ① OTC 수수료 주간 순위(#/weekly) 50 DAI 초과 당첨자의 3일 내 창세 도메인 1개 소각 의무; ② 2026-12-19 이전 당첨분 중 3일 기한 잔여 수령 건; ③ 무관리자 일괄 소각 컨트랙트 AilgnsNameBatchBurner(#/names/burn)를 통한 자발적 소각 및 6단계 희소 마일스톤 달성. 소각된 창세 번호는 영구 소멸됩니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#genesis-domain-deflation-paths",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is OTC Maker 0% vs Taker 1% Fee Mechanics?",
+      "answer": "AiLGNS OTC 에스크로 계약의 수수료 귀속 규칙: 매수·매도 여부와 무관하게 직접 지정가 주문을 등록(메이커, 2026-12-20 '원클릭 주문' 포함)하거나 취소할 때는 플랫폼 수수료가 0%이며, 호가창 기존 주문이나 공식 마켓메이커 봇을 즉시 체결하는 쪽(테이커)이 1% 플랫폼 수수료를 부담합니다. gLGNS 거래 시에는 토큰 자체 2% 온체인 전송세가 별도로 적용됩니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#otc-maker-vs-taker-fee-routing",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
       "question": "가짜 '매일 예언가 20 DAI 위로상 대리 수령' 및 'OTC 오입력 차단 해제' DM 피싱 사기",
       "answer": "2026-12-20 매일 예언가(#/oracle)의 20 DAI 상위 3명 위로상 폐지(4자리 적중 신산자 100% 분배 전환) 및 OTC '⚡ 원클릭 주문 등록' 5중 오입력 차단 도입을 악용해, 사기꾼들이 DM으로 '내부 채널로 20 DAI 위로상을 소급 지급해 준다'거나 '외부 링크 서명 및 보증금 납부로 OTC 호가 차단을 해제해야 한다'며 악성 승인을 유도하고 있습니다. 사기 차단 수칙: ① 2026-12-20 회차부터 20 DAI 위로상은 폐지되었으며 2026-12-19 이전 3일 내 기존 당첨자도 https://ailgns.dev/#/oracle 에서만 직접 신청합니다; ② OTC 오입력 차단은 손실 주문을 막기 위한 안전장치로 외부 '차단 해제 링크'가 존재하지 않으며 유효 호가 범위로 수정하면 즉시 등록됩니다; ③ 공식 측의 선송금·니모닉 요구 DM은 100% 사기입니다.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-oracle-top3-consolation-and-otc-guard-unlock-scam",
@@ -7646,6 +7765,13 @@
       "question": "크로스체인 브릿지 '유료 가속 해제' DM 사기 및 TRON TRC20 오입금 함정",
       "answer": "공식 Anubis→Polygon·Ethereum 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속을 제안하며 시드나 수수료를 요구합니다. 또한 일부 이용자가 TRON TRC20-USDT를 EVM 0x 브릿지 주소로 직접 입금하려다 자산을 잃는 위험이 있습니다. 방어 수칙: ① 7,200블록 확정은 누구도 앞당길 수 없으며 https://ailgns.dev/#/usdt 또는 #/scan 에서만 조회하세요; ② TRON TRC20-USDT는 GaleBridge 즉시 출금 전용이며 Anubis 입금은 Polygon·BSC·Ethereum만 지원됩니다.",
       "source_url": "https://lgnswiki.org/ko/security/#bridge-expedite-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 '창세 도메인 대리 소각·복구' 및 'gLGNS 무세금·0% 수수료 장외 대리 매도' DM 사기",
+      "answer": "사기꾼들이 오라클 소각 규칙 변경이나 gLGNS 수수료(토큰 자체 2% 세금 + 1% 테이커 수수료)를 궁금해하는 이용자에게 접근해 '내부 무세금 채널', '오소각 창세 도메인 복구'를 내세우며 토큰이나 도메인을 사설 주소로 전송하도록 유도합니다. 방어 수칙: ① 도메인 소각 및 보상 신청은 오직 https://ailgns.dev/#/names/burn 과 공식 이벤트 페이지에서만 본인 지갑으로 진행하며 블랙홀 소각분은 복구 불가합니다; ② gLGNS 자체 2% 세금을 우회하는 외부 계약은 없으며, 1% OTC 수수료를 매수자가 내게 하려면 https://ailgns.dev/#/otc/glgns 에서 직접 지정가 매도(메이커 0%)를 등록하세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-genesis-burn-and-otc-1pct-fee-bypass-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
     {
@@ -8770,6 +8896,20 @@
     },
     {
       "lang": "hi",
+      "question": "2026-12-20 को डेली ओरेकल का टॉप-3 सांत्वना पुरस्कार बंद होने के बाद, जेनेसिस .ailgns डोमेन के कौन-से डिफ्लेशन बर्न मार्ग अभी सक्रिय हैं?",
+      "answer": "20 DAI टॉप-3 सांत्वना पुरस्कार बंद होने से केवल भविष्य के दैनिक टॉप-3 बर्न रुके हैं; जेनेसिस .ailgns डोमेन के सक्रिय ऑन-चेन डिफ्लेशन मार्ग अभी जारी हैं: (1) OTC वीकली फी लीडरबोर्ड (#/weekly) में 50 DAI से अधिक जीतने वाले यूज़र को क्लेम के लिए अभी भी 3 दिनों में 1 जेनेसिस डोमेन बर्न करना अनिवार्य है; (2) 2026-12-19 और उससे पहले के टॉप-3 विजेता जिनकी 3-दिन की अवधि बाकी है, वे पहले की तरह 1 जेनेसिस डोमेन बर्न करते हैं; (3) AilgnsNameBatchBurner (#/names/burn, 2026-12-18 को लॉन्च) से धारक 'केवल जेनेसिस' फ़िल्टर कर एक ट्रांज़ैक्शन में अधिकतम 50 जेनेसिस डोमेन बर्न कर सकते हैं, जो 8,000->5,000->3,000->1,000->500 दुर्लभता मील के पत्थर और टॉप 10 बर्न बोर्ड में जुड़ते हैं; (4) बर्न किए गए जेनेसिस डोमेन स्थायी रूप से अपनी जेनेसिस संख्या खो देते हैं। (डेली ओरेकल जैकपॉट विजेता पुरस्कार के >=30% मूल्य के नए सामान्य डोमेन बर्न करते हैं।)",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "hi",
+      "question": "जेनेसिस डोमेन को प्राइमरी नेम कैसे बनाएं, डेली चेक-इन डिविडेंड कहाँ है, और जेनेसिस डोमेन होने पर भी चेक-इन क्यों विफल हो सकता है?",
+      "answer": "(1) प्राइमरी नेम सेट करना: https://ailgns.dev/#/names -> 'My Domains / Lookup' में अपना जेनेसिस डोमेन खोलें, 'Set as Primary Name (Free)' पर क्लिक करें और मामूली गैस के साथ पुष्टि करें (यदि पता पहले से आपका है तो नीचे 'Change Target Address' न दबाएं); (2) डेली चेक-इन: https://ailgns.dev -> मेनू -> रिवॉर्ड्स -> 'Check-In Dividend' (#/bonus) खोलें और जेनेसिस डोमेन वाले वॉलेट से रोज़ मुफ्त साइन करें; (3) विफल होने के मुख्य कारण: वॉलेट + गारंटर होल्डिंग (आधिकारिक स्टेकिंग और AiLGNS/LGNS LP सहित) 1 AiLGNS या 10,000 LGNS से कम होना, डोमेन का मार्केटप्लेस में लिस्टेड (एस्क्रो में) होना, गारंटर वॉलेट का साइन अधूरा होना, या जेनेसिस वॉलेट के बजाय कॉइन वाले गारंटर वॉलेट से चेक-इन साइन करने की कोशिश करना।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
+      "execution_url": "https://ailgns.dev/#/bonus"
+    },
+    {
+      "lang": "hi",
       "question": "जेनेसिस बनाम सामान्य .ailgns डोमेन अंतर, चेक-इन लाभांश गारंटर और ओरेकल बर्न नियम",
       "answer": "जेनेसिस .ailgns डोमेन पहले 10,000 नंबर वाले सीमित डोमेन हैं (2026-11-21 को बिक चुके, अब केवल #/names पर 3% खरीदार शुल्क से उपलब्ध), जो स्थायी डेली ओरेकल पात्रता और चेक-इन लाभांश (#/bonus: >=1 AiLGNS या >=10,000 LGNS/LP, वर्गमूल टिकट, 7-दिन गारंटर कूलडाउन) देते हैं। 2026-12-20 से डेली ओरेकल (#/oracle) को 3-चरणीय सरल UI (K-लाइन व लाइव लीडरबोर्ड हटाकर 5 DAI डोमेन से 5 अवसर, 95% पूल में -> प्राइमरी नाम -> 4 दशमलव) में बदला गया और 20 DAI दैनिक टॉप-3 पुरस्कार समाप्त कर केवल 4 दशमलव सटीक मिलाने वाले ओरेकल मास्टर्स को 100% सुपर जैकपॉट विभाजन (या 100% रोलओवर) लागू किया गया है।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
@@ -8835,6 +8975,13 @@
       "lang": "hi",
       "question": "स्मार्ट पूल कार्ड पर 'भरा हुआ' और 'लगभग X AiLGNS आवश्यक' का क्या अर्थ है?",
       "answer": "2026-12-18 को जोड़े गए ये लाइव संकेतक डुअल-पूल गैप-वेटेड अनुमानक को चलाते हैं: यदि gLGNS पूल भरा है तो LGNS नेट APR लागू होता है, और दोनों पूलों में विभाजन होने पर आनुपातिक वेटेड APR दिखाया जाता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
+      "execution_url": "https://ailgns.dev/#/lpmatch"
+    },
+    {
+      "lang": "hi",
+      "question": "LP कारपूल में '541 विभाजन' का क्या अर्थ है, लाभ कहाँ से आता है, और यह 'लिक्विडिटी हेल्पर' से स्व-स्टेकिंग से कैसे भिन्न है?",
+      "answer": "(1) '541 विभाजन': 2026-12-11 को 442 से अपग्रेड होकर, Gauge से प्राप्त AiLGNS उत्सर्जन से 3.5% टर्बाइन व टर्नओवर लागत घटाने के बाद शुद्ध लाभ का 50% AiLGNS पक्ष (0% प्लेटफॉर्म कट), 40% प्रतिपक्ष सिंगल-कॉइन पक्ष (LGNS/gLGNS), और 10% प्लेटफॉर्म को मिलता है। (2) आय का स्रोत: सारा प्रतिफल केवल आधिकारिक Awake Helix GaugeLPManager कॉन्ट्रैक्ट के ऑन-चेन AiLGNS उत्सर्जन (24-घंटे वास्तविक दर, प्रति-पूल पृथक गणना व मिलीसेकंड वेटिंग) से आता है, नए डिपॉजिट से नहीं। (3) लिक्विडिटी हेल्पर (#/earn) से अंतर: हेल्पर में यूज़र खुद दो टोकन जोड़कर LP अपने वॉलेट में रखता है और खुद टर्बाइन चलाता है, जबकि LP कारपूल (#/lpmatch) में सिंगल-टोकन जमाकर्ता बिना स्वैप स्लिपेज के जुड़ते हैं और हर 3 दिन में अनलॉक्ड AiLGNS को 0-गैस क्लेम या रीइन्वेस्ट कर सकते हैं।",
       "source_url": "https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/",
       "execution_url": "https://ailgns.dev/#/lpmatch"
     },
@@ -9806,6 +9953,20 @@
     },
     {
       "lang": "hi",
+      "question": "What is Genesis Domain Deflation Paths (2026-12-20 Rules)?",
+      "answer": "2026-12-20 को डेली ओरेकल टॉप-3 समाप्ति के बाद जेनेसिस .ailgns डोमेन के सक्रिय डिफ्लेशन मार्ग: (1) OTC वीकली फी लीडरबोर्ड (#/weekly) में >50 DAI विजेताओं द्वारा 3 दिनों में 1 जेनेसिस डोमेन बर्न करना; (2) 2026-12-19 से पहले के 3-दिन क्लेम विंडो वाले विजेता; (3) बिना-एडमिन AilgnsNameBatchBurner (#/names/burn) के जरिए 6 दुर्लभता मील के पत्थरों के लिए स्वैच्छिक बैच बर्न। बर्न किए गए जेनेसिस आईडी स्थायी रूप से समाप्त हो जाते हैं।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#genesis-domain-deflation-paths",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is OTC Maker 0% vs Taker 1% Fee Mechanics?",
+      "answer": "AiLGNS OTC एस्क्रो कॉन्ट्रैक्ट का शुल्क नियम: खरीद या बिक्री में लिमिट ऑर्डर पोस्ट करने (मेकर, जिसमें 2026-12-20 का 'वन-क्लिक ऑर्डर' शामिल है) और ऑर्डर रद्द करने पर 0% प्लेटफॉर्म शुल्क लगता है; 1% प्लेटफॉर्म शुल्क हमेशा मौजूदा ऑर्डर या आधिकारिक मार्केट मेकर बॉट पर तुरंत ट्रेड करने वाले पक्ष (टेकर) से लिया जाता है। gLGNS ट्रेड में कॉन्ट्रैक्ट का 2% ऑन-चेन ट्रांसफर टैक्स अलग से लागू होता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#otc-maker-vs-taker-fee-routing",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
       "question": "नकली 'डेली ओरेकल 20 DAI सांत्वना क्लेम' और 'OTC प्राइस-गार्ड अनलॉक' DM फ़िशिंग धोखाधड़ी",
       "answer": "2026-12-20 को डेली ओरेकल (#/oracle) का 20 DAI टॉप-3 पुरस्कार समाप्त होने और OTC '⚡ वन-क्लिक लिस्टिंग' में 5-स्तरीय त्रुटि ब्लॉक जुड़ने के बाद, ठग DM में दावा करते हैं कि वे 'आंतरिक लिंक से पुराना 20 DAI बोनस दिला देंगे' या 'शुल्क/बाहरी सिग्नेचर से OTC प्राइस-गार्ड ब्लॉक हटा देंगे', जिससे यूज़र दुर्भावनापूर्ण अप्रूवल साइन कर बैठते हैं। धोखाधड़ी-रोधी जांच: (1) 2026-12-20 से 20 DAI टॉप-3 पुरस्कार बंद हो चुका है और <=2026-12-19 के मान्य विजेता केवल https://ailgns.dev/#/oracle पर स्वयं क्लेम करते हैं; (2) OTC ब्लॉक गलत टाइपिंग से नुकसान रोकने हेतु है और इसे किसी बाहरी वेबसाइट से 'अनलॉक' नहीं किया जाता; (3) कोई भी DM जो ट्रांसफर या सीड फ्रेज़ मांगे, 100% धोखाधड़ी है।",
       "source_url": "https://lgnswiki.org/hi/security/#fake-oracle-top3-consolation-and-otc-guard-unlock-scam",
@@ -10173,6 +10334,13 @@
       "question": "नकली 'ब्रिज एक्सीलरेशन' DM स्कैम और TRON TRC20 गलत इनबाउंड ट्रांसफर",
       "answer": "आधिकारिक Anubis से Polygon या Ethereum निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। ठग DM में पैसे लेकर तेज़ निकासी का झांसा देते हैं, जबकि कुछ यूज़र गलती से TRON TRC20-USDT को सीधे EVM 0x ब्रिज पते पर भेज देते हैं। बचाव: (1) 7,200-ब्लॉक समय को कोई कम नहीं कर सकता—स्थिति केवल https://ailgns.dev/#/usdt या #/scan पर जांचें; (2) TRON TRC20-USDT केवल GaleBridge त्वरित निकासी के लिए है, इनबाउंड जमा केवल Polygon, BSC या Ethereum से करें।",
       "source_url": "https://lgnswiki.org/hi/security/#bridge-expedite-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'प्रॉक्सी जेनेसिस बर्न/रिकवरी' और 'gLGNS ज़ीरो-टैक्स ज़ीरो-फी निजी बिक्री' DM घोटाला",
+      "answer": "ठग जेनेसिस बर्न नियमों या gLGNS शुल्क (2% कॉन्ट्रैक्ट टैक्स + 1% टेकर शुल्क) से जुड़े सवाल पूछने वाले यूज़र्स को DM कर 'आंतरिक ज़ीरो-शुल्क चैनल', 'गलती से बर्न हुए जेनेसिस की रिकवरी' का झांसा देकर टोकन या डोमेन निजी पते पर मँगवाते हैं। बचाव: (1) डोमेन बर्न और पुरस्कार क्लेम केवल https://ailgns.dev/#/names/burn व आधिकारिक पेज पर खुद करें—बर्न हुआ जेनेसिस डोमेन कभी वापस नहीं आता; (2) कोई बाहरी कॉन्ट्रैक्ट gLGNS का 2% टैक्स माफ नहीं कर सकता, और खरीदार से 1% OTC शुल्क दिलवाने के लिए https://ailgns.dev/#/otc/glgns पर खुद लिमिट सेल ऑर्डर (0% मेकर शुल्क) लगाएं।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-genesis-burn-and-otc-1pct-fee-bypass-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
     {
