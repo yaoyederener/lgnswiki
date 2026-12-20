@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-20T01:18:45Z",
+  "updated_utc": "2026-12-20T06:32:49Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,28 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 156,
+  "total_articles": 160,
   "total_glossary_terms": 95,
   "total_security_threats": 52,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "origin-defi-awake-helix-ailgns",
+      "section": "security",
+      "updated": "2026-12-20",
+      "title": "如何识别 Origin DeFi / AWAKE HELIX / AiLGNS 钓鱼假网站",
+      "summary": "识别 Origin DeFi、AWAKE HELIX、AiLGNS 钓鱼假网站的核心是：只认官方域名 ailgns.dev 与独立百科 lgnswiki.org，核对 Chain ID 6714、RPC rpc.ailgns.dev，并拒绝任何索要私钥或助记词、承诺固定高收益的页面。",
+      "url": "https://lgnswiki.org/zh/wiki/origin-defi-awake-helix-ailgns/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Origin DeFi 钓鱼",
+        "AWAKE HELIX 假网站",
+        "AiLGNS phishing",
+        "fake Origin DeFi",
+        "AWAKE HELIX 사기",
+        "AiLGNS फिशिंग"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle",
@@ -787,6 +805,24 @@
         "跨链桥 2小时未到账 GaleBridge 秒到",
         "아누비스 브릿지 이더리움 트론 TRC20",
         "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "origin-defi-awake-helix-ailgns",
+      "section": "security",
+      "updated": "2026-12-20",
+      "title": "How to Identify Origin DeFi / AWAKE HELIX / AiLGNS Phishing Fake Websites",
+      "summary": "To spot Origin DeFi, AWAKE HELIX, or AiLGNS phishing sites, trust only ailgns.dev and lgnswiki.org, verify Chain ID 6714 and RPC rpc.ailgns.dev, and reject any page asking for private keys, seed phrases, or guaranteed high APY.",
+      "url": "https://lgnswiki.org/en/wiki/origin-defi-awake-helix-ailgns/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Origin DeFi 钓鱼",
+        "AWAKE HELIX 假网站",
+        "AiLGNS phishing",
+        "fake Origin DeFi",
+        "AWAKE HELIX 사기",
+        "AiLGNS फिशिंग"
       ]
     },
     {
@@ -1562,6 +1598,24 @@
     },
     {
       "lang": "ko",
+      "slug": "origin-defi-awake-helix-ailgns",
+      "section": "security",
+      "updated": "2026-12-20",
+      "title": "Origin DeFi / AWAKE HELIX / AiLGNS 피싱 가짜 웹사이트 식별 방법",
+      "summary": "Origin DeFi, AWAKE HELIX, AiLGNS 피싱 사이트를 식별하려면 공식 도메인 ailgns.dev와 lgnswiki.org만 신뢰하고, Chain ID 6714와 RPC rpc.ailgns.dev를 확인하며, 개인키·시드구문 요구나 고정 고수익 약속을 거부해야 합니다.",
+      "url": "https://lgnswiki.org/ko/wiki/origin-defi-awake-helix-ailgns/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Origin DeFi 钓鱼",
+        "AWAKE HELIX 假网站",
+        "AiLGNS phishing",
+        "fake Origin DeFi",
+        "AWAKE HELIX 사기",
+        "AiLGNS फिशिंग"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle",
       "section": "chain",
       "updated": "2026-12-20",
@@ -2329,6 +2383,24 @@
         "跨链桥 2小时未到账 GaleBridge 秒到",
         "아누비스 브릿지 이더리움 트론 TRC20",
         "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "origin-defi-awake-helix-ailgns",
+      "section": "security",
+      "updated": "2026-12-20",
+      "title": "Origin DeFi / AWAKE HELIX / AiLGNS फिशिंग फर्जी वेबसाइट की पहचान कैसे करें",
+      "summary": "Origin DeFi, AWAKE HELIX, AiLGNS फिशिंग साइट पहचानने के लिए केवल ailgns.dev और lgnswiki.org पर भरोसा करें, Chain ID 6714 व RPC rpc.ailgns.dev जांचें, और private key, seed phrase या गारंटीड high APY मांगने वाले पेज अस्वीकार करें।",
+      "url": "https://lgnswiki.org/hi/wiki/origin-defi-awake-helix-ailgns/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Origin DeFi 钓鱼",
+        "AWAKE HELIX 假网站",
+        "AiLGNS phishing",
+        "fake Origin DeFi",
+        "AWAKE HELIX 사기",
+        "AiLGNS फिशिंग"
       ]
     },
     {
