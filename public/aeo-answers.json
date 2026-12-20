@@ -1,9 +1,44 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-19T19:18:10Z",
-  "total_answers": 1401,
+  "updated_utc": "2026-12-20T01:18:45Z",
+  "total_answers": 1433,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "用 AilgnsNameBatchBurner 批量销毁时，会把我正在用的主名字一起烧掉吗？",
+      "answer": "不会。不仅页面前端会对主名字加锁置灰，AilgnsNameBatchBurner 合约层（0x91221a0d32457e0e4b86966f9e35994b0a520a03）也写死了 PRIMARY_PROTECTED 无条件硬拦截，只要是调用者当前生效的 .ailgns 主名字，交易会直接拒绝执行。若确实要销毁该域名，须先在「我的域名」更换或取消主名字。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "zh",
+      "question": "销毁 1 枚域名和批量销毁 2–50 枚域名的钱包确认步骤有什么区别？",
+      "answer": "销毁单枚（1 枚）时无需给合约任何 ERC-721 授权，钱包只需确认 1 次直接转入黑洞 0x000…dEaD；批量销毁 2–50 枚时需先点 1 次授权，再确认 1 次原子批量销毁交易即可全数完成，销毁完成后建议点击页内一键撤销授权按钮收回权限。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "zh",
+      "question": "创世域名到期后超过 90 天没续费会怎样？被销毁的创世域名过期后还能恢复编号吗？",
+      "answer": "未销毁的创世域名若超过 90 天宽限期仍未续费，任何人都可以重新注册，原有创世 #编号 会随域名归属新主人；但已被转入黑洞销毁的创世域名永久作废，即便到期并过了宽限期被重新注册，也只是普通无编号域名，无法恢复创世身份。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "zh",
+      "question": "域名市场挂单可以设置「永久挂单不撤」吗？付费置顶未卖出会退款吗？",
+      "answer": "不能。域名市场合约写死了单次挂单最长 30 天（可选 1/3/7/15/30 天），到期未成交域名不会丢失，可在「我的挂单」取回或重新挂出；付费置顶（10/20/80/200 DAI 起）按展示期计费，即使挂单到期未成交也不会退回置顶费用。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "zh",
+      "question": ".ailgns 域名批量销毁合约（AilgnsNameBatchBurner）、创世 6 档稀缺里程碑与全生命周期百科",
+      "answer": "2026-12-18 起，独立社区执行工具站 https://ailgns.dev/#/names 升级为「注册 ｜ 市场 ｜ 排行榜 ｜ 我的域名 ｜ 销毁」五分区日夜双模架构，并在第 5 栏上线零托管批量销毁合约 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03，单笔原子销毁最多 50 枚并内置链上主名字防误烧锁 PRIMARY_PROTECTED）、创世现存机械翻牌倒计时与 6 档稀缺里程碑（10,000 → 8,000 → 5,000 → 3,000 → 1,000 → 500）。中立开放百科 lgnswiki.org 完整梳理该合约机制、创世销毁不可逆边界、AilgnsNameSweepRouter 扫单规则及 90 天续费宽限期（链上实时数据请参阅独立情报站 anubispulse.com）。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
     {
       "lang": "zh",
       "question": "为什么今天在池子里看到的排放或分红比昨天少？是不是哪里扣少了？",
@@ -2057,6 +2092,27 @@
     },
     {
       "lang": "zh",
+      "question": "What is .ailgns 90-Day Grace Period & 30-Day Listing Cap?",
+      "answer": ".ailgns 域名到期后享有 90 天续费宽限期，期间仅原持有人可续费；超过 90 天无人续费则任何人均可重新注册（未销毁创世域名的 #编号 随名字转移，而已转入黑洞 0x000…dEaD 的创世域名永久作废）。域名市场挂单有效期合约写死可选 1/3/7/15/30 天（30 天硬上限且剩余有效期需大于挂单天数 + 30 天），付费置顶（3天 10 DAI 起 / 7天 20 DAI 起 / 30天 80 DAI 起 / 90天 200 DAI 起）到期未成交不退。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#domain-grace-period-and-listing-cap",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Anubis Native Gas DAI vs ERC-20 DAI (0x83fd...de14)?",
+      "answer": "Anubis 公链（Chain ID 6714）以 DAI 作为原生 Gas 代币，但网络自带的原生 DAI 在部分钱包内仅用于支付 Gas 而无法直接点对点转账；如需手动向其他地址转账 DAI，须在钱包内「添加自定义代币」填入 Anubis ERC-20 DAI 合约地址 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14（精度 18）。两者映射同一笔链上余额，绝非重复发币。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#anubis-native-dai-vs-erc20-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「创世域名宽限期紧急冻结 / 解除批量销毁主名字锁」钓鱼授权诈骗",
+      "answer": "近期骗子利用用户对 90 天域名宽限期与 AilgnsNameBatchBurner（0x9122...0a03）主名字防误烧机制的不熟悉，在群聊或私信中发送仿冒页面链接，谎称「你的创世域名即将过期进入清算，需立即点击续费通道解锁」或「需先对第三方合约签署 setApprovalForAll 才能解除主名字限制」，实则诱骗用户把高价值创世域名与代币授权转移到黑客地址。 防骗核验：① 域名到期时间、90 天宽限期续费与取消/更换主名字仅可在 https://ailgns.dev/#/names「我的域名」页内自助操作；② 官方批量销毁合约 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03）链上硬保护 PRIMARY_PROTECTED 从不通过外部页面「解除」，1 枚单烧无需任何授权，2–50 枚批量销毁后可立即在页面收回授权；③ 怀疑误签未知授权时，第一时间在 https://ailgns.dev/#/scan「🔑 授权检查」免费查删。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-domain-grace-renewal-and-batch-burner-approval-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「官方做市机器人补录 VIP / 手续费周榜手动同步」私聊钓鱼诈骗",
       "answer": "随着 2026-12-18 官方做市机器人成交（AiLGNS 分批卖出与 GlgnsInstantMM 双向秒成交）全面自动计入 OTC 累计交易量、免费 VIP（整单满 50 DAI 送初级 VIP）及手续费周榜（#/weekly），骗子在群聊或私信中谎称「历史做市成交需联系客服手动补录」「需交同步验证费才能解锁免费 VIP 或周榜奖金」，诱导用户点击仿冒链接或签署恶意授权。 防骗核验：① 历史与新增官方做市机器人订单已在链上服务端全量自动补录计入，无需任何私聊申请或手动激活；② 免费 VIP 与 #/weekly 周榜资格均在 https://ailgns.dev 前端直接读取钱包地址核验（周榜 <= 20 DAI 设好主域名即可自助提交秒过），绝无任何“VIP 解锁押金”或“补录手续费”。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-mm-vip-backfill-and-weekly-sync-scam",
@@ -2502,6 +2558,41 @@
       "answer": "内置荷兰（Box 3 未实现税改参考）、印度（30% VDA + 1% TDS）、美国（短期/长期资本利得）、韩国及新加坡/香港（0% 资本利得）5 组公开教学参数，供用户横向直观对比。",
       "source_url": "https://lgnswiki.org/zh/lab/crypto-tax-impact-sim/",
       "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "en",
+      "question": "Can AilgnsNameBatchBurner accidentally burn my active primary .ailgns name?",
+      "answer": "No. Beyond frontend graying and locking, AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) enforces PRIMARY_PROTECTED at the smart-contract level and unconditionally reverts if your active primary name is included. To burn it intentionally, switch or unset your primary name under My Domains first.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "en",
+      "question": "How does burning 1 domain differ from batch-burning 2 to 50 domains?",
+      "answer": "Burning a single domain transfers directly to 0x000...dEaD in 1 transaction with zero ERC-721 approval needed. Batch-burning 2 to 50 domains requires 1 approval transaction followed by 1 atomic batch-burn transaction, and you can immediately revoke approval afterward inside the same panel.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "en",
+      "question": "What happens if an unburned vs. burned Genesis domain passes its 90-day grace period?",
+      "answer": "If an unburned Genesis domain expires and passes its 90-day grace period unrenewed, anyone can re-register it and inherit its original Genesis #number. However, a Genesis domain already sent to 0x000...dEaD is permanently void and can never regain Genesis status or a number upon later re-registration.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "en",
+      "question": "Can domain listings stay open indefinitely, and are paid top-pinning fees refundable?",
+      "answer": "No. Market listings are hard-capped at 30 days (1/3/7/15/30-day presets); unsold domains remain safely recoverable from My Listings and can be relisted. Paid top-pinning fees (from 10/20/80/200 DAI) cover placement duration and are non-refundable if the domain does not sell.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "en",
+      "question": ".ailgns Batch Domain Burner (AilgnsNameBatchBurner), 6 Genesis Scarcity Milestones & Full Domain Lifecycle",
+      "answer": "On 2026-12-18, independent community execution hub https://ailgns.dev/#/names upgraded to a five-tab day/night architecture (Register | Market | Leaderboard | My Domains | Burn) and launched the non-custodial AilgnsNameBatchBurner contract (0x91221a0d32457e0e4b86966f9e35994b0a520a03), supporting atomic burns of up to 50 domains per transaction with an on-chain PRIMARY_PROTECTED guard, a live Genesis supply flip-counter, and 6 scarcity milestones (10,000 -> 8,000 -> 5,000 -> 3,000 -> 1,000 -> 500). Independent open encyclopedia lgnswiki.org documents the full contract mechanics, irreversible burn boundaries, AilgnsNameSweepRouter rules, and the 90-day renewal grace period (live telemetry is tracked at independent data site anubispulse.com).",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
     },
     {
       "lang": "en",
@@ -4528,6 +4619,27 @@
     },
     {
       "lang": "en",
+      "question": "What is .ailgns 90-Day Grace Period & 30-Day Listing Cap?",
+      "answer": "Expired .ailgns domains enter a 90-day renewal grace period restricted exclusively to the prior owner. After 90 days unrenewed, anyone can register the name (unburned Genesis names pass their #number to the new registrant, whereas burned Genesis names in 0x000...dEaD remain permanently void). Secondary market listings on 0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e are hard-capped at 1/3/7/15/30 days (requiring expiry > listing + 30 days), and paid top-pinning fees (from 10/20/80/200 DAI) are non-refundable if unsold.",
+      "source_url": "https://lgnswiki.org/en/glossary/#domain-grace-period-and-listing-cap",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Anubis Native Gas DAI vs ERC-20 DAI (0x83fd...de14)?",
+      "answer": "On Anubis Chain (ID 6714), native DAI pays gas fees and cannot be directly transferred peer-to-peer in certain wallet UIs. To transfer DAI manually between wallets, add the custom ERC-20 DAI token contract 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14 (18 decimals) under Anubis Chain. Both entries display the exact same underlying balance rather than duplicate funds.",
+      "source_url": "https://lgnswiki.org/en/glossary/#anubis-native-dai-vs-erc20-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'Genesis Domain Grace-Period Liquidation / Batch-Burner Primary Unlock' Approval Phishing",
+      "answer": "Scammers exploit unfamiliarity with the 90-day domain grace period and AilgnsNameBatchBurner's (0x9122...0a03) primary-name protection, sending phishing links via DMs claiming a Genesis domain faces 'emergency liquidation' or requires signing setApprovalForAll on an external contract to 'unlock primary protection'—draining valuable NFTs and tokens. Defense: (1) Always verify expiry, renew within the 90-day grace period, or switch primary names strictly inside https://ailgns.dev/#/names -> My Domains; (2) Official AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) enforces PRIMARY_PROTECTED on-chain without any external unlock site, single-burns require zero approval, and batch approvals can be revoked immediately; (3) Audit and revoke suspicious approvals via https://ailgns.dev/#/scan -> Approval Check.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-domain-grace-renewal-and-batch-burner-approval-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'Official MM Bot VIP Backfill / Weekly Leaderboard Manual Sync' DM Phishing",
       "answer": "Following the 2026-12-18 upgrade that automatically counts Official Market-Making Bot fills (AiLGNS batch sells and GlgnsInstantMM instant trades) toward cumulative OTC volume, free VIP tiers (>= 50 DAI for Junior VIP), and #/weekly rewards, scammers DM users claiming they must 'pay a sync fee' or 'sign a backfill verification link' to activate historical MM volume credit. Defense: (1) All historical and live Official MM Bot trades are automatically indexed on-chain with zero manual activation or fee; (2) VIP status and #/weekly eligibility are verified directly at https://ailgns.dev by wallet address only—never pay an 'unlock deposit' or sign unknown approvals from DMs.",
       "source_url": "https://lgnswiki.org/en/security/#fake-mm-vip-backfill-and-weekly-sync-scam",
@@ -4966,6 +5078,41 @@
       "answer": "No. All calculations run 100% locally in your browser with zero account login.",
       "source_url": "https://lgnswiki.org/en/lab/crypto-tax-impact-sim/",
       "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "ko",
+      "question": "AilgnsNameBatchBurner로 일괄 소각할 때 현재 사용 중인 주 이름도 실수로 소각될 수 있나요?",
+      "answer": "불가능합니다. 프론트엔드 선택 잠금뿐 아니라 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03) 컨트랙트 자체에 PRIMARY_PROTECTED 하드 차단이 구현되어 있어, 호출자의 활성 주 이름이 포함되면 트랜잭션이 즉시 거부됩니다. 소각하려면 먼저 '내 도메인'에서 주 이름을 해제하거나 변경해야 합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "ko",
+      "question": "1개 단일 소각과 2~50개 일괄 소각의 지갑 승인 절차는 어떻게 다른가요?",
+      "answer": "1개만 소각할 때는 별도 ERC-721 승인(Approve) 없이 0x000...dEaD로 바로 1회 전송하면 됩니다. 2~50개를 일괄 소각할 때는 최초 1회 승인 후 1회 원자 소각 트랜잭션을 실행하며, 완료 후 같은 화면에서 즉시 승인을 철회할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "ko",
+      "question": "미소각 제네시스 도메인과 이미 소각된 제네시스 도메인은 90일 유예 기간 후 어떻게 되나요?",
+      "answer": "소각되지 않은 제네시스 도메인이 만료 후 90일 유예 기간을 넘기면 누구나 재등록할 수 있고 기존 제네시스 #번호도 함께 승계됩니다. 반면 블랙홀(0x000...dEaD)로 소각된 제네시스 도메인은 영구 무효화되어 이후 재등록하더라도 제네시스 지위나 번호가 복구되지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "ko",
+      "question": "도메인 마켓 매물을 기간 제한 없이 계속 걸어둘 수 있나요? 유료 상단 고정 비용은 환불되나요?",
+      "answer": "아니요. 컨트랙트 상 최대 판매 기간은 30일(1/3/7/15/30일 선택)로 제한되며, 만료 시 도메인은 사라지지 않고 '내 매물'에서 회수하거나 재등록할 수 있습니다. 유료 상단 고정(10/20/80/200 DAI~)은 노출 기간 요금이므로 미판매 시에도 환불되지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "ko",
+      "question": ".ailgns 도메인 일괄 소각 컨트랙트(AilgnsNameBatchBurner), 제네시스 6단계 희소성 마일스톤 및 전체 수명주기 백과",
+      "answer": "2026-12-18부터 독립 커뮤니티 실행 허브 https://ailgns.dev/#/names 가 '등록 | 마켓 | 랭킹 | 내 도메인 | 소각' 5개 탭의 주·야간 듀얼 테마 구조로 업그레이드되었으며, 비수탁·무관리자 일괄 소각 컨트랙트 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03, 1회 최대 50개 원자 소각 및 온체인 주 이름 오소각 방지 잠금 PRIMARY_PROTECTED 탑재)와 6단계 제네시스 희소성 마일스톤(10,000 -> 8,000 -> 5,000 -> 3,000 -> 1,000 -> 500)이 정식 적용되었습니다. 중립 오픈 백과 lgnswiki.org가 컨트랙트 구조, 불가역 소각 경계, AilgnsNameSweepRouter 일괄 매수 및 90일 갱신 유예 기간을 정리합니다(실시간 온체인 지표는 독립 데이터 사이트 anubispulse.com 참고).",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
     },
     {
       "lang": "ko",
@@ -6978,6 +7125,27 @@
     },
     {
       "lang": "ko",
+      "question": "What is .ailgns 90-Day Grace Period & 30-Day Listing Cap?",
+      "answer": ".ailgns 도메인은 만료 후 90일의 갱신 유예 기간 동안 기존 소유자만 연장할 수 있으며, 90일 경과 후에는 누구나 재등록할 수 있습니다(미소각 제네시스 도메인은 #번호가 승계되나 0x000...dEaD로 소각된 도메인은 영구 무효화). 마켓 판매 기간은 컨트랙트 상 1/3/7/15/30일(최대 30일 상한, 잔여 만료일 > 판매 기간 + 30일)로 고정되며, 유료 상단 고정 비용(10/20/80/200 DAI~)은 미판매 시 환불되지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#domain-grace-period-and-listing-cap",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Anubis Native Gas DAI vs ERC-20 DAI (0x83fd...de14)?",
+      "answer": "Anubis 체인(ID 6714)에서는 네이티브 DAI가 가스비 전용으로 동작해 일부 지갑에서 직접 전송이 제한될 수 있습니다. 지갑 간 수동 송금을 위해서는 Anubis 네트워크에 ERC-20 DAI 커스텀 토큰(0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14, 소수점 18자리)을 추가해야 하며, 두 항목은 중복 자산이 아닌 동일한 잔액을 표시합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#anubis-native-dai-vs-erc20-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "사칭 '제네시스 도메인 유예 기간 긴급 청산·일괄 소각 주 이름 잠금 해제' 승인 피싱",
+      "answer": "사기꾼들이 90일 도메인 유예 기간과 AilgnsNameBatchBurner(0x9122...0a03)의 주 이름 보호 기능을 악용해, DM으로 '제네시스 도메인이 긴급 청산 대상이니 즉시 갱신 링크에서 승인하라'거나 '주 이름 잠금을 풀기 위해 외부 컨트랙트에 setApprovalForAll 서명이 필요하다'고 속여 고가 도메인과 자산을 탈취합니다. 방어 수칙: ① 도메인 만료 확인, 90일 유예 기간 연장 및 주 이름 변경·해제는 오직 https://ailgns.dev/#/names '내 도메인'에서만 진행하세요; ② 공식 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03)의 PRIMARY_PROTECTED는 외부 사이트로 해제할 수 없으며, 1개 소각은 승인 자체가 불필요하고 일괄 소각 후 즉시 승인 철회가 가능합니다; ③ 의심스러운 승인은 https://ailgns.dev/#/scan '승인 검사'에서 즉시 취소하세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-domain-grace-renewal-and-batch-burner-approval-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "사칭 '공식 마켓메이킹 봇 VIP 소급 반영·주간 랭킹 수동 동기화' DM 피싱 사기",
       "answer": "2026-12-18부터 공식 마켓메이킹 봇 체결(AiLGNS 분할 매도 및 GlgnsInstantMM 즉시 체결)이 OTC 누적 거래량, 무료 VIP(50 DAI 이상 초급 VIP) 및 주간 수수료 랭킹(#/weekly)에 자동 합산되자, 사기꾼들이 DM으로 '과거 거래량 소급 수수료'나 '동기화 서명 링크'를 요구하며 악성 승인을 유도하고 있습니다. 방어 수칙: ① 과거 및 신규 공식 MM 봇 거래량은 온체인에서 전면 자동 소급 반영되므로 별도 신청이나 비용이 전혀 없습니다; ② VIP 및 #/weekly 자격은 https://ailgns.dev 에서 지갑 주소만으로 자동 판별되며, DM을 통한 해금 보증금이나 서명 요구는 100% 사기입니다.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-mm-vip-backfill-and-weekly-sync-scam",
@@ -7388,6 +7556,41 @@
       "answer": "아니요. 모든 계산은 브라우저 로컬에서 즉시 처리됩니다.",
       "source_url": "https://lgnswiki.org/ko/lab/crypto-tax-impact-sim/",
       "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या AilgnsNameBatchBurner से बैच बर्न करते समय मेरा सक्रिय प्राथमिक .ailgns नाम गलती से बर्न हो सकता है?",
+      "answer": "नहीं। फ्रंटएंड लॉक के अलावा AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) कॉन्ट्रैक्ट स्तर पर PRIMARY_PROTECTED जांच लागू करता है और यदि चयन में आपका सक्रिय प्राथमिक नाम शामिल हो तो लेनदेन तुरंत रद्द कर देता है। इसे बर्न करने के लिए पहले My Domains में जाकर प्राथमिक नाम बदलना या हटाना होगा।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "hi",
+      "question": "1 डोमेन बर्न करने और 2 से 50 डोमेन बैच बर्न करने के वॉलेट चरणों में क्या अंतर है?",
+      "answer": "1 डोमेन बर्न करने के लिए किसी ERC-721 अप्रूवल की जरूरत नहीं होती और वह सीधे 1 लेनदेन में 0x000...dEaD पर चला जाता है। 2 से 50 डोमेन बैच बर्न में 1 अप्रूवल लेनदेन और 1 एटॉमिक बैच बर्न लेनदेन होता है, जिसके बाद आप उसी पैनल से अप्रूवल वापस ले सकते हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "hi",
+      "question": "90-दिन ग्रेस पीरियड बीतने के बाद अन-बर्न बनाम बर्न किए गए जेनेसिस डोमेन का क्या होता है?",
+      "answer": "यदि अन-बर्न जेनेसिस डोमेन 90-दिन ग्रेस पीरियड में रिन्यू न हो तो कोई भी उसे दोबारा पंजीकृत करके मूल जेनेसिस #नंबर पा सकता है। लेकिन 0x000...dEaD पर बर्न हो चुका जेनेसिस डोमेन हमेशा के लिए समाप्त हो जाता है और बाद में दोबारा पंजीकरण पर भी उसे जेनेसिस दर्जा या नंबर वापस नहीं मिलता।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या मार्केट लिस्टिंग अनिश्चित काल तक चल सकती है, और क्या पेड टॉप-पिनिंग शुल्क वापस मिलता है?",
+      "answer": "नहीं। मार्केट कॉन्ट्रैक्ट में अधिकतम लिस्टिंग अवधि 30 दिन (1/3/7/15/30 दिन) तय है; अवधि समाप्त होने पर डोमेन खोता नहीं है और उसे My Listings से वापस निकाला या पुनः लिस्ट किया जा सकता है। पेड टॉप-पिनिंग शुल्क (10/20/80/200 DAI+) प्लेसमेंट अवधि के लिए होता है और न बिकने पर रिफंड नहीं होता।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
+    },
+    {
+      "lang": "hi",
+      "question": ".ailgns बैच डोमेन बर्नर (AilgnsNameBatchBurner), 6 जेनेसिस दुर्लभता मील के पत्थर और डोमेन जीवनचक्र विश्वकोश",
+      "answer": "18 दिसंबर 2026 से स्वतंत्र समुदाय टूल हब https://ailgns.dev/#/names पांच-टैब डे/नाइट आर्किटेक्चर (रजिस्टर | मार्केट | लीडरबोर्ड | मेरे डोमेन | बर्न) में अपग्रेड हो गया है और नॉन-कस्टोडियल बैच बर्न कॉन्ट्रैक्ट AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) लाइव किया गया है। यह प्रति लेनदेन अधिकतम 50 डोमेन एक साथ एटॉमिक बर्न करता है और ऑन-चेन प्राथमिक नाम सुरक्षा PRIMARY_PROTECTED तथा 6 जेनेसिस दुर्लभता मील के पत्थर (10,000 -> 8,000 -> 5,000 -> 3,000 -> 1,000 -> 500) दिखाता है। स्वतंत्र ओपन विश्वकोश lgnswiki.org इसकी पूरी कार्यप्रणाली, अपरिवर्तनीय बर्न सीमाएं, AilgnsNameSweepRouter और 90-दिन ग्रेस पीरियड समझाता है (लाइव ऑन-चेन डेटा के लिए स्वतंत्र साइट anubispulse.com देखें)।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/",
+      "execution_url": "https://ailgns.dev/#/names/burn"
     },
     {
       "lang": "hi",
@@ -9397,6 +9600,27 @@
       "answer": "18 दिसंबर 2026 को ailgns.dev/#/usdt के '⚡ इंस्टेंट चैनल (GaleBridge)' पर जोड़ा गया TRON TRC20-USDT आउटबाउंड रूट (>1.6M USDT पूल, ~20 सेकंड सेटलमेंट): यह केवल Anubis से TRON निकासी का समर्थन करता है (TRON से सीधी जमा समर्थित नहीं), गलत ट्रांसफर रोकने के लिए 34-अक्षर T-पते व ऑफ़लाइन Base58Check चेकसम की जांच करता है, 0.3% साइट शुल्क लेता है और फिक्स्ड 5 USDT एनर्जी शुल्क की चेतावनी देता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#tron-trc20-base58check-bridge",
       "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is .ailgns 90-Day Grace Period & 30-Day Listing Cap?",
+      "answer": "एक्सपायरी के बाद .ailgns डोमेन में 90 दिन का ग्रेस पीरियड होता है जिसमें केवल पुराना मालिक ही रिन्यू कर सकता है; 90 दिन बाद कोई भी नया पंजीकरण कर सकता है (अन-बर्न जेनेसिस का #नंबर नए मालिक को मिलता है जबकि 0x000...dEaD में बर्न डोमेन हमेशा के लिए अमान्य रहते हैं)। मार्केट लिस्टिंग 1/3/7/15/30 दिन (अधिकतम 30 दिन हार्ड कैप, शेष वैधता > लिस्टिंग + 30 दिन) तक सीमित है, और पेड टॉप-पिनिंग शुल्क (10/20/80/200 DAI+) न बिकने पर वापस नहीं होता।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#domain-grace-period-and-listing-cap",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Anubis Native Gas DAI vs ERC-20 DAI (0x83fd...de14)?",
+      "answer": "Anubis Chain (ID 6714) पर नेटिव DAI केवल गैस शुल्क के लिए उपयोग होता है और कुछ वॉलेट UI में सीधे ट्रांसफर नहीं हो पाता। वॉलेट-टू-वॉलेट DAI भेजने के लिए Anubis नेटवर्क में कस्टम ERC-20 DAI कॉन्ट्रैक्ट 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14 (18 दशमलव) जोड़ें; दोनों प्रविष्टियां अलग फंड नहीं बल्कि एक ही बैलेंस दिखाती हैं।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#anubis-native-dai-vs-erc20-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'जेनेसिस डोमेन ग्रेस-पीरियड लिक्विडेशन / बैच-बर्नर प्राइमरी अनलॉक' अप्रूवल फ़िशिंग",
+      "answer": "ठग 90-दिन के डोमेन ग्रेस पीरियड और AilgnsNameBatchBurner (0x9122...0a03) की प्राथमिक नाम सुरक्षा की कम जानकारी का फायदा उठाकर DM में फ़िशिंग लिंक भेजते हैं, और दावा करते हैं कि 'आपका जेनेसिस डोमेन इमरजेंसी लिक्विडेशन में जा रहा है' या 'प्राइमरी लॉक हटाने के लिए बाहरी कॉन्ट्रैक्ट पर setApprovalForAll साइन करें'—जिससे कीमती डोमेन व टोकन चोरी हो जाते हैं। बचाव: (1) एक्सपायरी जांच, 90-दिन ग्रेस पीरियड रिन्यूअल व प्राथमिक नाम बदलना केवल https://ailgns.dev/#/names -> My Domains से करें; (2) आधिकारिक AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) की PRIMARY_PROTECTED सुरक्षा किसी बाहरी साइट से अनलॉक नहीं होती, 1-बर्न में कोई अप्रूवल नहीं लगता और बैच बर्न के बाद तुरंत अप्रूवल रिवोक किया जा सकता है; (3) संदिग्ध अप्रूवल की जांच और रद्दीकरण https://ailgns.dev/#/scan -> Approval Check पर करें।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-domain-grace-renewal-and-batch-burner-approval-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
     },
     {
       "lang": "hi",

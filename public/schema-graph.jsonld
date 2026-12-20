@@ -677,6 +677,20 @@
           "name": "TRON TRC20-USDT GaleBridge Outbound & Base58Check Guard",
           "description": "The TRON TRC20-USDT fast-exit route integrated into ailgns.dev/#/usdt on 2026-12-18 via GaleBridge (>1.6M USDT liquidity, ~20s settlement): outbound-only from Anubis to TRON (inbound TRON deposits are not supported), enforces a 34-character T-address input with offline Base58Check checksum verification to prevent misdirected transfers, charges a unified 0.3% site fee, and warns users of TRON's fixed 5 USDT energy fee (recommending Polygon/BSC for smaller exits).",
           "url": "https://lgnswiki.org/en/glossary/#tron-trc20-base58check-bridge"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "domain-grace-period-and-listing-cap",
+          "name": ".ailgns 90-Day Grace Period & 30-Day Listing Cap",
+          "description": "Expired .ailgns domains enter a 90-day renewal grace period restricted exclusively to the prior owner. After 90 days unrenewed, anyone can register the name (unburned Genesis names pass their #number to the new registrant, whereas burned Genesis names in 0x000...dEaD remain permanently void). Secondary market listings on 0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e are hard-capped at 1/3/7/15/30 days (requiring expiry > listing + 30 days), and paid top-pinning fees (from 10/20/80/200 DAI) are non-refundable if unsold.",
+          "url": "https://lgnswiki.org/en/glossary/#domain-grace-period-and-listing-cap"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "anubis-native-dai-vs-erc20-dai",
+          "name": "Anubis Native Gas DAI vs ERC-20 DAI (0x83fd...de14)",
+          "description": "On Anubis Chain (ID 6714), native DAI pays gas fees and cannot be directly transferred peer-to-peer in certain wallet UIs. To transfer DAI manually between wallets, add the custom ERC-20 DAI token contract 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14 (18 decimals) under Anubis Chain. Both entries display the exact same underlying balance rather than duplicate funds.",
+          "url": "https://lgnswiki.org/en/glossary/#anubis-native-dai-vs-erc20-dai"
         }
       ]
     }

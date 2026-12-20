@@ -2,6 +2,208 @@
   "version": 1,
   "entries": [
     {
+      "slug": "ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle",
+      "section": "chain",
+      "updated": "2026-12-20",
+      "infobox": [
+        [
+          "Batch Burner",
+          "AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03)"
+        ],
+        [
+          "Sweep Router",
+          "AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E)"
+        ],
+        [
+          "Registrar / Market",
+          "0xbc408e9d7350967e7247c917a086cb4ece0ed988 / 0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e"
+        ],
+        [
+          "Batch Caps",
+          "Burn: 1 direct or 2-50 atomic/tx | Sweep: 2-20 names/tx (3% buyer fee)"
+        ],
+        [
+          "Genesis Milestones",
+          "10,000 -> 8,000 -> 5,000 -> 3,000 -> 1,000 -> 500"
+        ],
+        [
+          "Lifecycle Rules",
+          "1-100 yr reg | 90-day grace period | 30-day max market listing"
+        ]
+      ],
+      "keywords": [
+        "AilgnsNameBatchBurner 0x91221a0d32457e0e4b86966f9e35994b0a520a03 批量销毁",
+        "创世域名 6 档稀缺里程碑 PRIMARY_PROTECTED 主名字防误烧",
+        "AilgnsNameSweepRouter 域名市场 90天宽限期 30天挂单上限",
+        "ailgns domain batch burn scarcity milestones 90 day grace period",
+        "ailgns 도메인 일괄 소각 희소성 마일스톤 90일 유예 기간",
+        "ailgns डोमेन बैच बर्न दुर्लभता मील के पत्थर 90 दिन ग्रेस पीरियड"
+      ],
+      "action_url": "https://ailgns.dev/#/names/burn",
+      "locales": {
+        "zh": {
+          "title": ".ailgns 域名批量销毁合约（AilgnsNameBatchBurner）、创世 6 档稀缺里程碑与全生命周期百科",
+          "summary": "2026-12-18 起，独立社区执行工具站 https://ailgns.dev/#/names 升级为「注册 ｜ 市场 ｜ 排行榜 ｜ 我的域名 ｜ 销毁」五分区日夜双模架构，并在第 5 栏上线零托管批量销毁合约 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03，单笔原子销毁最多 50 枚并内置链上主名字防误烧锁 PRIMARY_PROTECTED）、创世现存机械翻牌倒计时与 6 档稀缺里程碑（10,000 → 8,000 → 5,000 → 3,000 → 1,000 → 500）。中立开放百科 lgnswiki.org 完整梳理该合约机制、创世销毁不可逆边界、AilgnsNameSweepRouter 扫单规则及 90 天续费宽限期（链上实时数据请参阅独立情报站 anubispulse.com）。",
+          "sections": [
+            [
+              "一、五分区架构与注册定价规范（DAI / AiLGNS 付款与 5 档年费）",
+              "在独立工具站 https://ailgns.dev/#/names 中，内容区支持浅紫白晨雾玻璃与深空黑金夜间双套主题联动，顶部划分为「注册 ｜ 市场 ｜ 排行榜 ｜ 我的域名 ｜ 销毁」五大清晰分区。注册合约（0xbc408e9d7350967e7247c917a086cb4ece0ed988）支持中文、小写英文字母、数字及非首尾连字符「-」（纯英文/数字至少 3 位、含中文至少 2 字、最长 32 字符），单次可注册 1 至 100 年。公开 5 档年费为：英文/数字 3 位 640 DAI/年、4 位 160 DAI/年、5 位及以上 5 DAI/年；中文 2 字 50 DAI/年、3 字及以上 5 DAI/年。自 2026-11-27 起全站已停用 LGNS 支付域名费（避免 DEX 卖出税差价引发两笔交易卡单），仅支持 DAI 或按实时 DEX 价格折算的 AiLGNS 付款，一笔交易即可完成铸造。"
+            ],
+            [
+              "二、AilgnsNameBatchBurner 链上批量销毁机制与主名字硬保护",
+              "「销毁」页（https://ailgns.dev/#/names/burn）集成 2026-12-18 部署于区块 #21,987,918 的零托管、无管理员、不可升级批量销毁合约 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03，拒收任何原生币）。销毁操作按数量自动分流：① 销毁单枚（1 枚）时无需授权，直接由钱包转入黑洞地址 0x000000000000000000000000000000000000dEaD；② 批量销毁 2 至 50 枚时，仅需 1 次授权 + 1 次钱包确认即可单笔原子销毁完毕，事后可在页内一键收回授权；③ 防误烧双重锁定：不仅前端列表支持按「全部 / 仅创世 / 买来的 / 普通」筛选及 10/20/50 快捷勾选并对短名高价值域名弹出提醒，合约层更写死 PRIMARY_PROTECTED 校验，无条件禁止销毁调用者当前生效的 .ailgns 主名字，从底层杜绝误烧主身份。"
+            ],
+            [
+              "三、创世域名 6 档稀缺里程碑、销毁英雄榜与不可逆边界",
+              "全站前 10,000 枚付费注册的创世 .ailgns 域名（#1–#10000）已于 2026-11-21 全部铸满，现仅可在二级市场交易。「销毁」页通过机械翻牌实时展示创世现存数量、创世永久销毁数、通缩率、「🏆 创世销毁英雄榜 Top 10」及黑洞验账链接，并设立 6 档稀缺里程碑：10,000（初始总量）→ 8,000（稀有）→ 5,000（珍稀）→ 3,000（史诗）→ 1,000（传说）→ 500（绝世）。需严格注意：域名转入黑洞 0x000…dEaD 后永久不可逆，原创世编号与黑金黑卡身份即时作废——即使该域名一年到期且走完 90 天宽限期后被其他人重新注册，也只会变为无编号的普通 .ailgns 域名（2026-11-09 起执行）。每日预言家每日前三（20 DAI）领奖需在 3 天内销毁 1 枚创世域名；神算子大奖则须按 5 DAI/枚向上取整，销毁价值 >= 奖金 30% 的开奖后本钱包新注册普通域名。"
+            ],
+            [
+              "四、AilgnsNameSweepRouter 市场扫单、90 天宽限期与 30 天挂单上限",
+              "二级域名市场合约（0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e）与普通扫单路由 AilgnsNameSweepRouter（0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E，2026-12-13 区块 #21,513,929 部署）支持在单笔交易内连买 2 至 20 枚域名（买家付标价 + 3% 手续费，两阶段精确扣款并自动跳过已被买走、下架、改价或本人挂出的订单）。卖家挂单有效期写死可选 1 / 3 / 7 / 15 / 30 天（30 天为合约硬上限，且域名剩余有效期须多于「挂单天数 + 30 天」），并可选付费置顶（3 天 10 DAI 起 / 7 天 20 DAI 起 / 30 天 80 DAI 起 / 90 天 200 DAI 起，未成交不退）。域名到期后享有 90 天续费宽限期，期间仅原主人可续费；若超过 90 天仍未续费，任何地址均可重新注册（未销毁创世域名的 #编号 将随名字转移给新注册人）。在 Epoch 12 期间（参考独立链上情报站 https://anubispulse.com/zh/ 2026-12-19 16:30 UTC 区块 #22,071,044 快照：AiLGNS $928.08），任何域名注册、销毁、市场成交与只读核验均统一在 https://ailgns.dev/#/scan 中文账本查证，无需授权即可核验真伪。"
+            ]
+          ],
+          "faq": [
+            [
+              "用 AilgnsNameBatchBurner 批量销毁时，会把我正在用的主名字一起烧掉吗？",
+              "不会。不仅页面前端会对主名字加锁置灰，AilgnsNameBatchBurner 合约层（0x91221a0d32457e0e4b86966f9e35994b0a520a03）也写死了 PRIMARY_PROTECTED 无条件硬拦截，只要是调用者当前生效的 .ailgns 主名字，交易会直接拒绝执行。若确实要销毁该域名，须先在「我的域名」更换或取消主名字。"
+            ],
+            [
+              "销毁 1 枚域名和批量销毁 2–50 枚域名的钱包确认步骤有什么区别？",
+              "销毁单枚（1 枚）时无需给合约任何 ERC-721 授权，钱包只需确认 1 次直接转入黑洞 0x000…dEaD；批量销毁 2–50 枚时需先点 1 次授权，再确认 1 次原子批量销毁交易即可全数完成，销毁完成后建议点击页内一键撤销授权按钮收回权限。"
+            ],
+            [
+              "创世域名到期后超过 90 天没续费会怎样？被销毁的创世域名过期后还能恢复编号吗？",
+              "未销毁的创世域名若超过 90 天宽限期仍未续费，任何人都可以重新注册，原有创世 #编号 会随域名归属新主人；但已被转入黑洞销毁的创世域名永久作废，即便到期并过了宽限期被重新注册，也只是普通无编号域名，无法恢复创世身份。"
+            ],
+            [
+              "域名市场挂单可以设置「永久挂单不撤」吗？付费置顶未卖出会退款吗？",
+              "不能。域名市场合约写死了单次挂单最长 30 天（可选 1/3/7/15/30 天），到期未成交域名不会丢失，可在「我的挂单」取回或重新挂出；付费置顶（10/20/80/200 DAI 起）按展示期计费，即使挂单到期未成交也不会退回置顶费用。"
+            ]
+          ]
+        },
+        "en": {
+          "title": ".ailgns Batch Domain Burner (AilgnsNameBatchBurner), 6 Genesis Scarcity Milestones & Full Domain Lifecycle",
+          "summary": "On 2026-12-18, independent community execution hub https://ailgns.dev/#/names upgraded to a five-tab day/night architecture (Register | Market | Leaderboard | My Domains | Burn) and launched the non-custodial AilgnsNameBatchBurner contract (0x91221a0d32457e0e4b86966f9e35994b0a520a03), supporting atomic burns of up to 50 domains per transaction with an on-chain PRIMARY_PROTECTED guard, a live Genesis supply flip-counter, and 6 scarcity milestones (10,000 -> 8,000 -> 5,000 -> 3,000 -> 1,000 -> 500). Independent open encyclopedia lgnswiki.org documents the full contract mechanics, irreversible burn boundaries, AilgnsNameSweepRouter rules, and the 90-day renewal grace period (live telemetry is tracked at independent data site anubispulse.com).",
+          "sections": [
+            [
+              "1. Five-Tab Architecture, Naming Rules & Dual-Token Registration Pricing",
+              "At https://ailgns.dev/#/names, the interface adapts between light frosted-glass and dark obsidian-gold themes across five tabs: Register, Market, Leaderboard, My Domains, and Burn. The registrar contract (0xbc408e9d7350967e7247c917a086cb4ece0ed988) supports lowercase English letters, digits, Chinese characters, and internal hyphens (minimum 3 characters for English/digits, 2 characters when Chinese characters are included, maximum 32 characters) for 1 to 100 years per registration. Public annual pricing has five tiers: 3-char EN/digit at 640 DAI/yr, 4-char at 160 DAI/yr, 5+ char at 5 DAI/yr, 2-char Chinese at 50 DAI/yr, and 3+ char Chinese at 5 DAI/yr. Since 2026-11-27, LGNS payments were retired to eliminate DEX sell-tax split errors; registrations settle in a single transaction using DAI or real-time DEX-quoted AiLGNS."
+            ],
+            [
+              "2. AilgnsNameBatchBurner Mechanics & On-Chain PRIMARY_PROTECTED Lock",
+              "The Burn tab (https://ailgns.dev/#/names/burn) connects directly to AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03, deployed 2026-12-18 at block #21,987,918), which is non-custodial, adminless, immutable, and rejects native coins. Execution automatically routes by batch size: (1) burning 1 domain requires zero ERC-721 approval and transfers directly to the dead address 0x000000000000000000000000000000000000dEaD; (2) burning 2 to 50 domains requires 1 approval plus 1 atomic transaction, with a built-in one-click revoke button immediately available afterward; (3) dual anti-mistake guards allow filtering by All / Genesis Only / Purchased / Standard, quick-selecting 10/20/50 items, triggering short-name high-value warnings, and enforcing the contract-level PRIMARY_PROTECTED check that unconditionally blocks burning the caller's active primary .ailgns name."
+            ],
+            [
+              "3. Six Genesis Scarcity Milestones, Hero Leaderboard & Irreversibility",
+              "All 10,000 Genesis .ailgns names (#1-#10000) minted out on 2026-11-21 and are now obtainable only on the secondary market. The Burn tab tracks live remaining Genesis supply, total burned count, deflation rate, the Top 10 Genesis Burn Hero Leaderboard, and dead-address audit links across 6 scarcity milestones: 10,000 (initial cap) -> 8,000 (Rare) -> 5,000 (Precious) -> 3,000 (Epic) -> 1,000 (Legendary) -> 500 (Mythic). Sending any domain to 0x000...dEaD is permanent: burned Genesis domains lose their #number and black-gold badge forever, and even after expiration plus the 90-day grace period, re-registration yields only an unnumbered standard .ailgns domain (rule enforced since 2026-11-09). For Daily Oracle claims, Top-3 daily winners (20 DAI) must burn 1 Genesis domain within 3 days, whereas Jackpot winners must burn newly self-registered post-draw domains worth >= 30% of the prize (5 DAI/name, rounded up)."
+            ],
+            [
+              "4. AilgnsNameSweepRouter, 90-Day Grace Period & 30-Day Listing Cap",
+              "The secondary market escrow (0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e) and AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E, deployed 2026-12-13 at block #21,513,929) enable buying 2 to 20 listed domains in a single transaction (3% buyer fee) using two-phase exact deduction that automatically skips sold, delisted, repriced, or self-listed orders. Seller listing durations are contract-capped at 1, 3, 7, 15, or 30 days (remaining domain validity must exceed listing duration + 30 days), with optional paid top-pinning starting at 10/20/80/200 DAI for 3/7/30/90 days (non-refundable if unsold). Expired domains enter a 90-day grace period during which only the prior owner may renew; after 90 days anyone may register the name (and for unburned Genesis names, the #number transfers to the new registrant). Per independent telemetry site https://anubispulse.com/en/ (2026-12-19 16:30 UTC, Epoch 12, Block #22,071,044; AiLGNS $928.08), every domain mint, burn, sweep, and expiry record can be audited wallet-free on the read-only ledger at https://ailgns.dev/#/scan."
+            ]
+          ],
+          "faq": [
+            [
+              "Can AilgnsNameBatchBurner accidentally burn my active primary .ailgns name?",
+              "No. Beyond frontend graying and locking, AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) enforces PRIMARY_PROTECTED at the smart-contract level and unconditionally reverts if your active primary name is included. To burn it intentionally, switch or unset your primary name under My Domains first."
+            ],
+            [
+              "How does burning 1 domain differ from batch-burning 2 to 50 domains?",
+              "Burning a single domain transfers directly to 0x000...dEaD in 1 transaction with zero ERC-721 approval needed. Batch-burning 2 to 50 domains requires 1 approval transaction followed by 1 atomic batch-burn transaction, and you can immediately revoke approval afterward inside the same panel."
+            ],
+            [
+              "What happens if an unburned vs. burned Genesis domain passes its 90-day grace period?",
+              "If an unburned Genesis domain expires and passes its 90-day grace period unrenewed, anyone can re-register it and inherit its original Genesis #number. However, a Genesis domain already sent to 0x000...dEaD is permanently void and can never regain Genesis status or a number upon later re-registration."
+            ],
+            [
+              "Can domain listings stay open indefinitely, and are paid top-pinning fees refundable?",
+              "No. Market listings are hard-capped at 30 days (1/3/7/15/30-day presets); unsold domains remain safely recoverable from My Listings and can be relisted. Paid top-pinning fees (from 10/20/80/200 DAI) cover placement duration and are non-refundable if the domain does not sell."
+            ]
+          ]
+        },
+        "ko": {
+          "title": ".ailgns 도메인 일괄 소각 컨트랙트(AilgnsNameBatchBurner), 제네시스 6단계 희소성 마일스톤 및 전체 수명주기 백과",
+          "summary": "2026-12-18부터 독립 커뮤니티 실행 허브 https://ailgns.dev/#/names 가 '등록 | 마켓 | 랭킹 | 내 도메인 | 소각' 5개 탭의 주·야간 듀얼 테마 구조로 업그레이드되었으며, 비수탁·무관리자 일괄 소각 컨트랙트 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03, 1회 최대 50개 원자 소각 및 온체인 주 이름 오소각 방지 잠금 PRIMARY_PROTECTED 탑재)와 6단계 제네시스 희소성 마일스톤(10,000 -> 8,000 -> 5,000 -> 3,000 -> 1,000 -> 500)이 정식 적용되었습니다. 중립 오픈 백과 lgnswiki.org가 컨트랙트 구조, 불가역 소각 경계, AilgnsNameSweepRouter 일괄 매수 및 90일 갱신 유예 기간을 정리합니다(실시간 온체인 지표는 독립 데이터 사이트 anubispulse.com 참고).",
+          "sections": [
+            [
+              "1. 5개 탭 구조, 네이밍 규칙 및 5단계 연간 등록 요금",
+              "https://ailgns.dev/#/names 콘텐츠 영역은 라이트 글래스 및 다크 블랙골드 테마를 모두 지원하며 상단에 '등록 | 마켓 | 랭킹 | 내 도메인 | 소각' 5개 탭을 제공합니다. 등록 컨트랙트(0xbc408e9d7350967e7247c917a086cb4ece0ed988)는 영문 소문자, 숫자, 한자·간체, 중간 하이픈(-)을 지원하며(영문/숫자 최소 3자, 중문 포함 최소 2자, 최대 32자) 1~100년 단위 등록이 가능합니다. 공개 연회비는 영문·숫자 3자 640 DAI, 4자 160 DAI, 5자 이상 5 DAI, 중문 2자 50 DAI, 3자 이상 5 DAI의 5단계로 나뉩니다. 2026-11-27부터 DEX 매도세 차액으로 인한 분할 결제 오류를 막기 위해 LGNS 결제는 중단되었으며, 현재는 DAI 또는 실시간 DEX 시세 환산 AiLGNS로만 1회 트랜잭션 결제가 지원됩니다."
+            ],
+            [
+              "2. AilgnsNameBatchBurner 온체인 일괄 소각 메커니즘과 주 이름 하드 보호",
+              "'소각' 탭(https://ailgns.dev/#/names/burn)은 2026-12-18 블록 #21,987,918에 배포된 비수탁·무관리자·업그레이드 불가 컨트랙트 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03, 네이티브 코인 수신 거부)와 직접 연결됩니다. 수량에 따라 경로가 자동 분기됩니다: ① 1개 단일 소각은 ERC-721 승인 없이 블랙홀 주소 0x000000000000000000000000000000000000dEaD로 즉시 전송됩니다; ② 2~50개 일괄 소각은 1회 승인 후 1회 트랜잭션으로 원자적 일괄 소각되며 완료 후 페이지 내 원클릭 승인 철회가 가능합니다; ③ 오소각 방지 이중 잠금으로 프론트엔드 필터(전체/제네시스만/매수분/일반 및 10/20/50 빠른 선택, 짧은 이름 고가치 경고)와 함께 컨트랙트 레벨 PRIMARY_PROTECTED 검사가 호출자의 활성 주 이름(.ailgns) 소각을 무조건 차단합니다."
+            ],
+            [
+              "3. 제네시스 6단계 희소성 마일스톤, 소각 영웅 랭킹 및 불가역 경계",
+              "초기 유료 민팅 10,000개 제네시스 .ailgns 도메인(#1~#10000)은 2026-11-21 전량 매진되어 현재는 마켓 2차 거래만 가능합니다. '소각' 탭은 기계식 플립 카운터로 현존 수량, 누적 소각 수량, 디플레이션율, Top 10 소각 영웅 보드 및 블랙홀 검증 링크를 제공하며 6단계 마일스톤(10,000 -> 8,000 희귀 -> 5,000 진귀 -> 3,000 에픽 -> 1,000 전설 -> 500 신화)을 표시합니다. 블랙홀 0x000...dEaD로 보낸 도메인은 영구 복구 불가이며, 소각된 제네시스 도메인은 만료 후 90일 유예 기간이 지나 타인이 재등록하더라도 번호 없는 일반 .ailgns 도메인으로만 생성됩니다(2026-11-09 시행). 일일 예언자 일일 톱3(20 DAI) 수령은 3일 내 제네시스 1개 소각이 필요하며, 잭팟 당첨자는 추첨 후 본인 지갑으로 신규 등록한 일반 도메인(개당 5 DAI 환산, 올림)으로 상금의 30% 이상을 소각해야 합니다."
+            ],
+            [
+              "4. AilgnsNameSweepRouter 마켓 일괄 매수, 90일 유예 기간 및 30일 등록 상한",
+              "2차 마켓 에스크로(0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e)와 스윕 라우터 AilgnsNameSweepRouter(0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E, 2026-12-13 블록 #21,513,929 배포)는 1회 트랜잭션으로 2~20개 도메인을 일괄 매수하며(매수자 3% 수수료), 2단계 정밀 차감으로 이미 팔렸거나 취소·가격 변동된 매물 및 본인 매물을 자동 건너뜁니다. 마켓 판매 기간은 1/3/7/15/30일로 고정되며(최대 30일 상한, 잔여 만료일이 '판매 기간 + 30일'을 초과해야 등록 가능), 유료 상단 고정(3일 10 DAI~ / 7일 20 DAI~ / 30일 80 DAI~ / 90일 200 DAI~, 미체결 시 환불 불가)을 지원합니다. 만료 후 90일 유예 기간에는 기존 소유자만 갱신할 수 있으며 90일 경과 후에는 누구나 재등록할 수 있습니다(미소각 제네시스 도메인은 #번호가 새 소유자에게 승계). 독립 텔레메트리 https://anubispulse.com/ko/ (2026-12-19 16:30 UTC Epoch 12 블록 #22,071,044 기준 AiLGNS $928.08)와 함께 모든 내역은 지갑 연결 없이 https://ailgns.dev/#/scan 읽기 전용 원장에서 검증할 수 있습니다."
+            ]
+          ],
+          "faq": [
+            [
+              "AilgnsNameBatchBurner로 일괄 소각할 때 현재 사용 중인 주 이름도 실수로 소각될 수 있나요?",
+              "불가능합니다. 프론트엔드 선택 잠금뿐 아니라 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03) 컨트랙트 자체에 PRIMARY_PROTECTED 하드 차단이 구현되어 있어, 호출자의 활성 주 이름이 포함되면 트랜잭션이 즉시 거부됩니다. 소각하려면 먼저 '내 도메인'에서 주 이름을 해제하거나 변경해야 합니다."
+            ],
+            [
+              "1개 단일 소각과 2~50개 일괄 소각의 지갑 승인 절차는 어떻게 다른가요?",
+              "1개만 소각할 때는 별도 ERC-721 승인(Approve) 없이 0x000...dEaD로 바로 1회 전송하면 됩니다. 2~50개를 일괄 소각할 때는 최초 1회 승인 후 1회 원자 소각 트랜잭션을 실행하며, 완료 후 같은 화면에서 즉시 승인을 철회할 수 있습니다."
+            ],
+            [
+              "미소각 제네시스 도메인과 이미 소각된 제네시스 도메인은 90일 유예 기간 후 어떻게 되나요?",
+              "소각되지 않은 제네시스 도메인이 만료 후 90일 유예 기간을 넘기면 누구나 재등록할 수 있고 기존 제네시스 #번호도 함께 승계됩니다. 반면 블랙홀(0x000...dEaD)로 소각된 제네시스 도메인은 영구 무효화되어 이후 재등록하더라도 제네시스 지위나 번호가 복구되지 않습니다."
+            ],
+            [
+              "도메인 마켓 매물을 기간 제한 없이 계속 걸어둘 수 있나요? 유료 상단 고정 비용은 환불되나요?",
+              "아니요. 컨트랙트 상 최대 판매 기간은 30일(1/3/7/15/30일 선택)로 제한되며, 만료 시 도메인은 사라지지 않고 '내 매물'에서 회수하거나 재등록할 수 있습니다. 유료 상단 고정(10/20/80/200 DAI~)은 노출 기간 요금이므로 미판매 시에도 환불되지 않습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": ".ailgns बैच डोमेन बर्नर (AilgnsNameBatchBurner), 6 जेनेसिस दुर्लभता मील के पत्थर और डोमेन जीवनचक्र विश्वकोश",
+          "summary": "18 दिसंबर 2026 से स्वतंत्र समुदाय टूल हब https://ailgns.dev/#/names पांच-टैब डे/नाइट आर्किटेक्चर (रजिस्टर | मार्केट | लीडरबोर्ड | मेरे डोमेन | बर्न) में अपग्रेड हो गया है और नॉन-कस्टोडियल बैच बर्न कॉन्ट्रैक्ट AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) लाइव किया गया है। यह प्रति लेनदेन अधिकतम 50 डोमेन एक साथ एटॉमिक बर्न करता है और ऑन-चेन प्राथमिक नाम सुरक्षा PRIMARY_PROTECTED तथा 6 जेनेसिस दुर्लभता मील के पत्थर (10,000 -> 8,000 -> 5,000 -> 3,000 -> 1,000 -> 500) दिखाता है। स्वतंत्र ओपन विश्वकोश lgnswiki.org इसकी पूरी कार्यप्रणाली, अपरिवर्तनीय बर्न सीमाएं, AilgnsNameSweepRouter और 90-दिन ग्रेस पीरियड समझाता है (लाइव ऑन-चेन डेटा के लिए स्वतंत्र साइट anubispulse.com देखें)।",
+          "sections": [
+            [
+              "1. पांच-टैब संरचना, नामकरण नियम और 5-स्तरीय वार्षिक पंजीकरण शुल्क",
+              "https://ailgns.dev/#/names पर इंटरफ़ेस लाइट व डार्क दोनों थीम में पांच स्पष्ट अनुभाग प्रदान करता है: Register, Market, Leaderboard, My Domains और Burn। रजिस्ट्रार कॉन्ट्रैक्ट (0xbc408e9d7350967e7247c917a086cb4ece0ed988) छोटे अंग्रेज़ी अक्षर, अंक, चीनी अक्षर और आंतरिक हाइफ़न '-' की अनुमति देता है (अंग्रेज़ी/अंक न्यूनतम 3 अक्षर, चीनी अक्षर सहित न्यूनतम 2 अक्षर, अधिकतम 32 अक्षर) और 1 से 100 वर्ष तक पंजीकरण करता है। पांच वार्षिक दरें हैं: 3-अक्षर EN/अंक 640 DAI/वर्ष, 4-अक्षर 160 DAI/वर्ष, 5+ अक्षर 5 DAI/वर्ष, 2-अक्षर चीनी 50 DAI/वर्ष और 3+ अक्षर चीनी 5 DAI/वर्ष। 27 नवंबर 2026 से DEX सेल-टैक्स त्रुटियां रोकने के लिए LGNS भुगतान बंद है; अब केवल DAI या लाइव DEX दर पर AiLGNS से एक ही लेनदेन में भुगतान होता है।"
+            ],
+            [
+              "2. AilgnsNameBatchBurner ऑन-चेन बैच बर्न तंत्र और PRIMARY_PROTECTED लॉक",
+              "Burn टैब (https://ailgns.dev/#/names/burn) 18 दिसंबर 2026 को ब्लॉक #21,987,918 पर डिप्लॉय किए गए नॉन-कस्टोडियल, एडमिन-मुक्त और अपरिवर्तनीय कॉन्ट्रैक्ट AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03, नेटिव कॉइन अस्वीकार) से जुड़ता है। संख्या के आधार पर प्रक्रिया बदलती है: (1) केवल 1 डोमेन बर्न करने पर किसी ERC-721 अप्रूवल की आवश्यकता नहीं होती और यह सीधे 0x000000000000000000000000000000000000dEaD पर भेजा जाता है; (2) 2 से 50 डोमेन बैच बर्न करने के लिए 1 अप्रूवल + 1 एटॉमिक पुष्टि लगती है और तुरंत बाद वन-क्लिक अप्रूवल रिवोक विकल्प मिलता है; (3) दोहरी सुरक्षा के तहत फ्रंटएंड फ़िल्टर (सभी / केवल जेनेसिस / खरीदे गए / सामान्य, 10/20/50 चयन व छोटे नाम चेतावनी) के साथ कॉन्ट्रैक्ट स्तर पर PRIMARY_PROTECTED नियम लागू है जो कॉलर के सक्रिय प्राथमिक .ailgns नाम को बर्न होने से पूरी तरह रोकता है।"
+            ],
+            [
+              "3. छह जेनेसिस दुर्लभता मील के पत्थर, बर्न हीरो बोर्ड और अपरिवर्तनीय सीमाएं",
+              "सभी 10,000 जेनेसिस .ailgns डोमेन (#1-#10000) 21 नवंबर 2026 को पूर्णतः मिंट हो चुके हैं और अब केवल सेकेंडरी मार्केट में उपलब्ध हैं। Burn टैब लाइव मैकेनिकल फ्लिप काउंटर, कुल बर्न संख्या, डिफ्लेशन दर, Top 10 जेनेसिस बर्न हीरो लीडरबोर्ड और 6 दुर्लभता मील के पत्थर दिखाता है: 10,000 (प्रारंभिक कुल) -> 8,000 (दुर्लभ) -> 5,000 (अमूल्य) -> 3,000 (महाकाव्य) -> 1,000 (पौराणिक) -> 500 (मिथिक)। 0x000...dEaD पर भेजा गया डोमेन हमेशा के लिए नष्ट हो जाता है—एक्सपायरी और 90-दिन ग्रेस पीरियड के बाद भी यदि कोई उसे दोबारा पंजीकृत करे, तो वह केवल बिना नंबर का सामान्य .ailgns डोमेन बनेगा (9 नवंबर 2026 से लागू)। Daily Oracle टॉप-3 (20 DAI) क्लेम के लिए 3 दिनों में 1 जेनेसिस डोमेन बर्न करना होता है, जबकि जैकपॉट विजेताओं को ड्रॉ के बाद स्वयं नए पंजीकृत सामान्य डोमेन (5 DAI/नाम, ऊपर की ओर पूर्णांक) से पुरस्कार के >= 30% मूल्य का बर्न करना होता है।"
+            ],
+            [
+              "4. AilgnsNameSweepRouter मार्केट स्वीप, 90-दिन ग्रेस पीरियड और 30-दिन लिस्टिंग सीमा",
+              "मार्केट एस्क्रो (0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e) और AilgnsNameSweepRouter (0xdCF7429615615d02bF77D30EA6FA2e19cDD03A8E, 13 दिसंबर 2026 ब्लॉक #21,513,929) एक ही लेनदेन में 2 से 20 डोमेन खरीदने देते हैं (3% खरीदार शुल्क), जहां दो-चरणीय सटीक कटौती बिके हुए, डीलिस्ट किए गए, बदले मूल्य या स्वयं के ऑर्डर को स्वतः छोड़ देती है। लिस्टिंग अवधि 1/3/7/15/30 दिन तय है (अधिकतम 30 दिन हार्ड कैप; शेष वैधता 'लिस्टिंग अवधि + 30 दिन' से अधिक होनी चाहिए), और पेड टॉप-पिनिंग (3 दिन 10 DAI+ / 7 दिन 20 DAI+ / 30 दिन 80 DAI+ / 90 दिन 200 DAI+, न बिकने पर नॉन-रिफंडेबल) उपलब्ध है। एक्सपायरी के बाद 90 दिन के ग्रेस पीरियड में केवल पुराना मालिक ही नवीनीकरण कर सकता है; 90 दिन बाद कोई भी पंजीकृत कर सकता है (अन-बर्न जेनेसिस का #नंबर नए मालिक को मिलता है)। स्वतंत्र डेटा साइट https://anubispulse.com/hi/ (2026-12-19 16:30 UTC Epoch 12 ब्लॉक #22,071,044 पर AiLGNS $928.08) के साथ सभी रिकॉर्ड वॉलेट जोड़े बिना https://ailgns.dev/#/scan पर सत्यापित किए जा सकते हैं।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या AilgnsNameBatchBurner से बैच बर्न करते समय मेरा सक्रिय प्राथमिक .ailgns नाम गलती से बर्न हो सकता है?",
+              "नहीं। फ्रंटएंड लॉक के अलावा AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) कॉन्ट्रैक्ट स्तर पर PRIMARY_PROTECTED जांच लागू करता है और यदि चयन में आपका सक्रिय प्राथमिक नाम शामिल हो तो लेनदेन तुरंत रद्द कर देता है। इसे बर्न करने के लिए पहले My Domains में जाकर प्राथमिक नाम बदलना या हटाना होगा।"
+            ],
+            [
+              "1 डोमेन बर्न करने और 2 से 50 डोमेन बैच बर्न करने के वॉलेट चरणों में क्या अंतर है?",
+              "1 डोमेन बर्न करने के लिए किसी ERC-721 अप्रूवल की जरूरत नहीं होती और वह सीधे 1 लेनदेन में 0x000...dEaD पर चला जाता है। 2 से 50 डोमेन बैच बर्न में 1 अप्रूवल लेनदेन और 1 एटॉमिक बैच बर्न लेनदेन होता है, जिसके बाद आप उसी पैनल से अप्रूवल वापस ले सकते हैं।"
+            ],
+            [
+              "90-दिन ग्रेस पीरियड बीतने के बाद अन-बर्न बनाम बर्न किए गए जेनेसिस डोमेन का क्या होता है?",
+              "यदि अन-बर्न जेनेसिस डोमेन 90-दिन ग्रेस पीरियड में रिन्यू न हो तो कोई भी उसे दोबारा पंजीकृत करके मूल जेनेसिस #नंबर पा सकता है। लेकिन 0x000...dEaD पर बर्न हो चुका जेनेसिस डोमेन हमेशा के लिए समाप्त हो जाता है और बाद में दोबारा पंजीकरण पर भी उसे जेनेसिस दर्जा या नंबर वापस नहीं मिलता।"
+            ],
+            [
+              "क्या मार्केट लिस्टिंग अनिश्चित काल तक चल सकती है, और क्या पेड टॉप-पिनिंग शुल्क वापस मिलता है?",
+              "नहीं। मार्केट कॉन्ट्रैक्ट में अधिकतम लिस्टिंग अवधि 30 दिन (1/3/7/15/30 दिन) तय है; अवधि समाप्त होने पर डोमेन खोता नहीं है और उसे My Listings से वापस निकाला या पुनः लिस्ट किया जा सकता है। पेड टॉप-पिनिंग शुल्क (10/20/80/200 DAI+) प्लेसमेंट अवधि के लिए होता है और न बिकने पर रिफंड नहीं होता।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status",
       "section": "basics",
       "updated": "2026-12-19",
@@ -6355,7 +6557,7 @@
     {
       "slug": "how-turbine-and-dynamic-emissions-work",
       "section": "trading",
-      "updated": "2026-12-18",
+      "updated": "2026-12-20",
       "infobox": [
         [
           "Turbine Contract",
@@ -6394,12 +6596,16 @@
           "summary": "在 AWAKE HELIX 协议中，流动性挖矿或算力产出的排放奖励需经由官方 Turbine 合约（0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad）完成「领取排放 → 支付激活成本开启涡轮 → 等待 24 小时解锁 → 领取可用 AiLGNS」四步闭环。通过独立一站式助手 https://ailgns.dev/#/turbine 可在单页内直接调用官方合约完成全流程，无需在多页间来回跳转。",
           "sections": [
             [
-              "涡轮四步标准流程",
-              "① 第 1 步（Claim）：一站式扫描官方全部 5 个 LP 池（其中 AiLGNS/gLGNS 与 AiLGNS/LGNS 为生效中 DAO 排放池，AiLGNS/DAI、AiLGNS/A、AiLGNS/USDT 处于待处理状态）的待领 AiLGNS 排放及 LFEO 仓位奖励，一键领进涡轮；② 第 2 步（Activate）：查询当前涡轮激活报价（Quote）并确认激活；③ 第 3 步（24h 锁定）：涡轮锁定期默认 24 小时，期间进度与解锁时间链上公开可查；④ 第 4 步（Unlock）：到期后点击解锁，可用 AiLGNS 直接回到自己钱包。"
+              "一、涡轮四步标准流程与 1+1 激活逻辑",
+              "在 AWAKE HELIX 协议中，官方流动性池排放与算力产出均需通过 Turbine 合约（0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad）完成四步闭环：① 第 1 步（Claim）：一站式扫描官方全部 5 个 LP 池（Epoch 12 期间 AiLGNS/gLGNS 与 AiLGNS/LGNS 为生效中 DAO 排放池，AiLGNS/DAI、AiLGNS/A、AiLGNS/USDT 处于待处理状态）的待领 AiLGNS 排放及 LFEO 仓位奖励，一键领进涡轮；② 第 2 步（Activate）：查询当前涡轮激活报价（Quote）并用钱包 DAI 完成激活（含市场买入与 24 小时解锁协同）；③ 第 3 步（24h 锁定）：涡轮锁定期默认 24 小时，进度与解锁时间链上公开可查；④ 第 4 步（Unlock）：到期后点击解锁，可用 AiLGNS 直接回到自己钱包。"
             ],
             [
-              "抢算力额度（#/power）与涡轮助手（#/turbine）的分工",
-              "每日 00:00 与 12:00 放出的热门算力额度可通过 https://ailgns.dev/#/power 提前做好授权与参数准备；日常排放领取与复投则统一在 https://ailgns.dev/#/turbine 一页直连官方合约执行。自 2026-12-14 起（Epoch 12 仅 AiLGNS/gLGNS 与 AiLGNS/LGNS 为生效中 DAO 排放池），涡轮助手在上游节点繁忙时统一返回 HTTP 503 并完整保留中文重试提示（取代易误导的 502 报错），同时清晰区分 0 Gas 客户签名操作与后台清算提示。"
+              "二、2026-12-18 涡轮精确清零升级（0.15% / 99.7% 两步收敛 / 1 DAI 粉尘止停 / 120 锁仓扫描）",
+              "针对此前部分用户激活后常残留几美元待激活零头的痛点，独立工具站 https://ailgns.dev/#/turbine 于 2026-12-18 完成精准清零架构升级：① 全额一次清零：只要钱包可用 DAI 满足激活报价加 0.15% 保护余量，系统即可一次 100% 清零不留零头；② 部分 DAI 两步精确收敛：预算不足全额时，自动执行两步精确收敛吃满 99.7% 可用 DAI 额度，并设置 1 DAI 粉尘止停门槛，防止反复微额残留；③ 扩容与防延迟双刷：锁仓扫描上限从 30 笔扩至 120 笔、LFEO 奖励扫描扩至 60 个，且在链上确认后增加防节点延迟二次刷新，确保领干净；自 2026-12-14 起上游节点繁忙统一返回 HTTP 503 并保留中文重试提示。"
+            ],
+            [
+              "三、抢算力额度（#/power）、11:59 500 LGNS 销毁名额与 Epoch 12 基准",
+              "每日北京时间 00:00 与 12:00 在 PowerLedger 合约（0x9e68f61e2615cc1d2c4a2d0026bfc1ebfdf68c1b）各释放 1,000,000 DAI 算力额度，可通过 https://ailgns.dev/#/power 提前做好授权与高优先 Gas 准备；而每日 11:59 开放的算力合约销毁通道全网仅限 400 个固定 500 LGNS/笔名额（1–2 秒抢空，未抢到则交易回滚、LGNS 仍在钱包，区别于质押合约按市价销毁且不计入算力入金统计）。参照独立链上情报站 https://anubispulse.com/zh/ 于 2026-12-19 16:30 UTC（Epoch 12，区块 #22,071,044）快照：AiLGNS $928.08、LGNS $0.103858、gLGNS $85,275.70，两大生效池 AiLGNS/LGNS（TVL $75.46M，毛年化 49.9%）与 AiLGNS/gLGNS（TVL $6.90M，毛年化 226.1%）均可在 https://ailgns.dev/#/scan 只读核验。"
             ]
           ],
           "faq": [
@@ -6430,12 +6636,16 @@
           "summary": "LP and hashrate emissions in AWAKE HELIX settle through the official Turbine smart contract (0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) in four steps: Claim emissions → Activate Turbine → Wait 24h lock → Unlock spendable AiLGNS. The non-custodial one-page Turbine Helper at https://ailgns.dev/#/turbine connects directly to those official contracts.",
           "sections": [
             [
-              "The Four-Step Turbine Cycle",
-              "1) Step 1 (Claim): Scan all 5 official LP pools in one click (AiLGNS/gLGNS and AiLGNS/LGNS are active DAO emission pools, while AiLGNS/DAI, AiLGNS/A, and AiLGNS/USDT are pending) to claim pending AiLGNS emissions and LFEO position rewards directly into Turbine; 2) Step 2 (Activate): Fetch the live Turbine activation quote and submit activation; 3) Step 3 (24h Lock): Wait through the 24-hour on-chain lock timer; 4) Step 4 (Unlock): Unlock spendable AiLGNS straight into your wallet."
+              "1. Standard Four-Step Turbine Loop & 1+1 Activation Mechanics",
+              "In AWAKE HELIX, LP emissions and hashrate payouts settle through the official Turbine contract (0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) in four non-custodial steps: (1) Claim: scan all 5 official LP pools (under Epoch 12, AiLGNS/gLGNS and AiLGNS/LGNS are the active DAO emission pools, while AiLGNS/DAI, AiLGNS/A, and AiLGNS/USDT remain pending) plus LFEO position rewards into Turbine; (2) Activate: fetch the live Turbine Quote and activate with DAI (coordinating market buy execution and 24-hour unlock scheduling); (3) 24h Lock: track the on-chain unlock countdown publicly; (4) Unlock: claim unlocked AiLGNS directly to your wallet after 24 hours."
             ],
             [
-              "Turbine Helper (#/turbine) vs Hashrate Quota Prep (#/power)",
-              "Use https://ailgns.dev/#/turbine for daily claim/activate/unlock cycles and https://ailgns.dev/#/power to pre-approve allowances ahead of the 00:00 and 12:00 quota windows. Since 2026-12-14 (with AiLGNS/gLGNS and AiLGNS/LGNS active in Epoch 12), transient upstream congestion in Turbine Helper returns HTTP 503 rather than misleading 502 errors, retaining clear retry prompts that distinguish 0-gas user signatures from backend payout status."
+              "2. 2026-12-18 Turbine Precision Clear-Out (0.15% Buffer, 99.7% Convergence & 120-Lock Scan)",
+              "On 2026-12-18, independent execution hub https://ailgns.dev/#/turbine resolved residual-dollar leftovers with a precision clear-out upgrade: (1) Full single-transaction clear-out triggers whenever wallet DAI covers the Quote plus a 0.15% safety margin, achieving 100% activation without fractional leftovers; (2) Partial-DAI mode executes a two-step convergence algorithm utilizing up to 99.7% of available DAI with a 1 DAI dust-stop threshold; (3) Lock scanning expanded from 30 to 120 entries and LFEO scanning to 60 entries, paired with a post-confirmation double refresh to counter RPC lag (upstream congestion cleanly returns HTTP 503 with localized retry prompts since 2026-12-14)."
+            ],
+            [
+              "3. PowerLedger Quotas (#/power), 11:59 500-LGNS Burn Slots & Epoch 12 Baseline",
+              "Daily 00:00 and 12:00 CST hashrate quotas of 1,000,000 DAI each on PowerLedger (0x9e68f61e2615cc1d2c4a2d0026bfc1ebfdf68c1b) are prepared via https://ailgns.dev/#/power, separate from the daily 11:59 CST 400-slot fixed 500-LGNS hashrate-burn quota (which sells out in 1-2 seconds; failed transactions revert with LGNS remaining in-wallet, unlike market-price staking burns that do not add hashrate deposit volume). Per independent data site https://anubispulse.com/en/ (2026-12-19 16:30 UTC, Epoch 12, Block #22,071,044: AiLGNS $928.08, LGNS $0.103858, gLGNS $85,275.70), AiLGNS/LGNS ($75.46M TVL, 49.9% gross APR) and AiLGNS/gLGNS ($6.90M TVL, 226.1% gross APR) can be audited wallet-free at https://ailgns.dev/#/scan."
             ]
           ],
           "faq": [
@@ -6466,12 +6676,16 @@
           "summary": "배출 보상은 공식 Turbine 컨트랙트(0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad)를 통해 수령 → 활성화 → 24시간 대기 → 잠금 해제 순서로 완료됩니다. https://ailgns.dev/#/turbine 에서 한 페이지로 비수탁 실행할 수 있습니다.",
           "sections": [
             [
-              "터빈 4단계 사이클",
-              "1) 1단계(수령): 공식 5개 LP 풀(AiLGNS/gLGNS·AiLGNS/LGNS 활성 DAO 배출 풀 및 AiLGNS/DAI·AiLGNS/A·AiLGNS/USDT 대기 풀)의 미수령 배출량과 LFEO 포지션 보상을 한 번에 터빈으로 수령; 2) 2단계(활성화): 실시간 터빈 견적 조회 후 활성화 서명; 3) 3단계(24시간 락업): 온체인 24시간 대기; 4) 4단계(잠금 해제): 지갑으로 사용 가능한 AiLGNS 인출."
+              "1. 터빈 4단계 표준 절차 및 1+1 활성화 구조",
+              "AWAKE HELIX 프로토콜에서 유동성 배출 및 해시레이트 보상은 공식 Turbine 컨트랙트(0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad)를 통해 4단계로 정산됩니다: ① 1단계(Claim): 공식 5개 LP 풀(Epoch 12 기준 AiLGNS/gLGNS 및 AiLGNS/LGNS가 활성 DAO 배출 풀이며 AiLGNS/DAI·AiLGNS/A·AiLGNS/USDT는 대기 상태)과 LFEO 보상을 한 번에 터빈으로 수령; ② 2단계(Activate): 실시간 Quote 조회 후 DAI로 활성화(시장 매수 및 24시간 잠금 연계); ③ 3단계(24h 잠금): 온체인 해제 카운트다운 공개 확인; ④ 4단계(Unlock): 24시간 후 가용 AiLGNS를 내 지갑으로 직접 수령."
             ],
             [
-              "할당량 준비(#/power)",
-              "00:00 / 12:00 할당량은 https://ailgns.dev/#/power 에서 사전 승인해 준비할 수 있습니다. 2026-12-14부터(Epoch 12 기준 AiLGNS/gLGNS·AiLGNS/LGNS 활성 풀) 터빈 도우미는 업스트림 혼잡 시 오해를 부르는 502 대신 HTTP 503과 명확한 재시도 안내를 반환해 0 Gas 사용자 서명과 백엔드 정산 상태를 구분합니다."
+              "2. 2026-12-18 터빈 정밀 제로화 업그레이드(0.15% 버퍼 · 99.7% 2단계 수렴 · 120건 스캔)",
+              "2026-12-18 독립 실행 도구 사이트 https://ailgns.dev/#/turbine 은 소액 잔여금 문제를 해결하는 정밀 제로화 업그레이드를 적용했습니다: ① 전액 활성화 시 지갑 가용 DAI가 견적 + 0.15% 보호 버퍼를 충족하면 단 1회로 100% 깔끔하게 소진됩니다; ② 부분 DAI 활성화 시 가용 잔액의 99.7%까지 채우는 2단계 정밀 수렴과 1 DAI 먼지 정지 임계값이 적용됩니다; ③ 잠금 스캔 한도를 30건에서 120건으로, LFEO 스캔을 60개로 확장하고 노드 지연 방지를 위한 확인 후 2차 새로고침을 추가했습니다(2026-12-14부터 노드 혼잡 시 HTTP 503 안내 제공)."
+            ],
+            [
+              "3. 해시레이트 할당량(#/power), 11:59 500 LGNS 소각 슬롯 및 Epoch 12 기준",
+              "매일 00:00·12:00(UTC+8) PowerLedger(0x9e68f61e2615cc1d2c4a2d0026bfc1ebfdf68c1b)에서 방출되는 각 1,000,000 DAI 할당량은 https://ailgns.dev/#/power 에서 사전 준비할 수 있으며, 매일 11:59(UTC+8)에 열리는 고정 500 LGNS 해시레이트 소각 슬롯 400개(1~2초 내 마감, 실패 시 LGNS는 지갑에 그대로 남음)와는 별개입니다. 독립 데이터 사이트 https://anubispulse.com/ko/ (2026-12-19 16:30 UTC, Epoch 12, 블록 #22,071,044: AiLGNS $928.08, LGNS $0.103858, gLGNS $85,275.70) 기준 AiLGNS/LGNS(TVL $75.46M, 총 연이율 49.9%) 및 AiLGNS/gLGNS(TVL $6.90M, 총 연이율 226.1%) 내역은 https://ailgns.dev/#/scan 에서 지갑 연결 없이 검증할 수 있습니다."
             ]
           ],
           "faq": [
@@ -6502,12 +6716,16 @@
           "summary": "एमिशन रिवॉर्ड आधिकारिक Turbine कॉन्ट्रैक्ट (0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) में 4 चरणों में अनलॉक होते हैं: क्लेम → एक्टिवेट → 24 घंटे प्रतीक्षा → अनलॉक। https://ailgns.dev/#/turbine से इसे एक ही पेज पर नॉन-कस्टोडियल तरीके से पूरा किया जा सकता है।",
           "sections": [
             [
-              "4-चरण टर्बाइन प्रक्रिया",
-              "1) चरण 1 (क्लेम): सभी 5 आधिकारिक LP पूल (AiLGNS/gLGNS और AiLGNS/LGNS सक्रिय DAO पूल, तथा AiLGNS/DAI, AiLGNS/A, AiLGNS/USDT पेंडिंग पूल) से लंबित AiLGNS एमिशन और LFEO पोजीशन रिवॉर्ड एक क्लिक में टर्बाइन में क्लेम करें; 2) चरण 2 (एक्टिवेट): लाइव टर्बाइन कोट जांच कर एक्टिवेट करें; 3) चरण 3 (24 घंटे लॉक): 24 घंटे ऑन-चेन लॉक पूरा होने दें; 4) चरण 4 (अनलॉक): वॉलेट में खर्च योग्य AiLGNS अनलॉक करें।"
+              "1. मानक 4-चरणीय टर्बाइन चक्र और 1+1 एक्टिवेशन संरचना",
+              "AWAKE HELIX प्रोटोकॉल में LP उत्सर्जन और हैशरेट रिवॉर्ड आधिकारिक Turbine कॉन्ट्रैक्ट (0xe884a336550a4482ca6a17a3f93aa30ed4ed9bad) के माध्यम से चार चरणों में अनलॉक होते हैं: (1) Claim: सभी 5 आधिकारिक LP पूलों (Epoch 12 में AiLGNS/gLGNS और AiLGNS/LGNS सक्रिय DAO पूल हैं, जबकि AiLGNS/DAI, AiLGNS/A और AiLGNS/USDT पेंडिंग हैं) व LFEO रिवॉर्ड को एक साथ टर्बाइन में क्लेम करना; (2) Activate: लाइव Quote जांचकर DAI से सक्रिय करना (मार्केट बाय और 24-घंटे अनलॉक समन्वय सहित); (3) 24h लॉक: ऑन-चेन अनलॉक समय ट्रैक करना; (4) Unlock: 24 घंटे बाद उपलब्ध AiLGNS सीधे अपने वॉलेट में प्राप्त करना।"
             ],
             [
-              "पावर कोटा तैयारी (#/power)",
-              "00:00 और 12:00 कोटा के लिए https://ailgns.dev/#/power पर प्री-अप्रूवल किया जा सकता है। 2026-12-14 से (Epoch 12 में AiLGNS/gLGNS व AiLGNS/LGNS सक्रिय पूल) टर्बाइन हेल्पर में अपस्ट्रीम व्यस्तता पर भ्रामक 502 के बजाय स्पष्ट HTTP 503 रीट्राई संदेश दिया जाता है जो 0-Gas यूज़र साइन और बैकएंड पेआउट को अलग स्पष्ट करता है।"
+              "2. 2026-12-18 टर्बाइन प्रिसिजन क्लियर-आउट (0.15% बफर, 99.7% कन्वर्जेंस व 120 लॉक स्कैन)",
+              "18 दिसंबर 2026 को स्वतंत्र निष्पादन हब https://ailgns.dev/#/turbine में बची हुई छोटी राशि की समस्या खत्म करने हेतु प्रिसिजन क्लियर-आउट अपग्रेड लागू किया गया: (1) पूर्ण एक्टिवेशन में यदि वॉलेट DAI कोट + 0.15% सुरक्षा मार्जिन पूरा करता है तो एक ही लेनदेन में 100% क्लियर-आउट हो जाता है; (2) आंशिक DAI में 2-चरणीय सटीक कन्वर्जेंस से उपलब्ध DAI का 99.7% तक उपयोग होता है और 1 DAI डस्ट स्टॉप सीमा लागू रहती है; (3) लॉक स्कैन सीमा 30 से बढ़ाकर 120 एंट्री व LFEO स्कैन 60 पूल तक बढ़ाई गई है तथा RPC विलंब रोकने हेतु डबल-रिफ्रेश जोड़ा गया है (14 दिसंबर 2026 से व्यस्त नोड पर HTTP 503 संदेश मिलता है)।"
+            ],
+            [
+              "3. PowerLedger कोटा (#/power), 11:59 500-LGNS बर्न स्लॉट और Epoch 12 मानक",
+              "प्रतिदिन 00:00 व 12:00 (UTC+8) PowerLedger (0x9e68f61e2615cc1d2c4a2d0026bfc1ebfdf68c1b) पर जारी होने वाले 1,000,000 DAI हैशरेट कोटा की तैयारी https://ailgns.dev/#/power पर की जाती है, जो प्रतिदिन 11:59 (UTC+8) पर खुलने वाले 400 फिक्स्ड 500-LGNS बर्न स्लॉट (1-2 सेकंड में समाप्त; विफल होने पर LGNS वॉलेट में सुरक्षित रहता है) से अलग है। स्वतंत्र डेटा साइट https://anubispulse.com/hi/ (2026-12-19 16:30 UTC, Epoch 12, ब्लॉक #22,071,044: AiLGNS $928.08, LGNS $0.103858, gLGNS $85,275.70) के अनुसार AiLGNS/LGNS ($75.46M TVL, 49.9% ग्रॉस APR) व AiLGNS/gLGNS ($6.90M TVL, 226.1% ग्रॉस APR) की जांच https://ailgns.dev/#/scan पर बिना वॉलेट जोड़े की जा सकती है।"
             ]
           ],
           "faq": [

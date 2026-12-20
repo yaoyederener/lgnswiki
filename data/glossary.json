@@ -744,6 +744,22 @@
       "en": "The TRON TRC20-USDT fast-exit route integrated into ailgns.dev/#/usdt on 2026-12-18 via GaleBridge (>1.6M USDT liquidity, ~20s settlement): outbound-only from Anubis to TRON (inbound TRON deposits are not supported), enforces a 34-character T-address input with offline Base58Check checksum verification to prevent misdirected transfers, charges a unified 0.3% site fee, and warns users of TRON's fixed 5 USDT energy fee (recommending Polygon/BSC for smaller exits).",
       "ko": "2026-12-18 ailgns.dev/#/usdt '⚡ 즉시 채널(GaleBridge)'에 추가된 트론(TRC20-USDT, 풀 깊이 160만 U 이상, 약 20초 정산) 출금 경로입니다. Anubis에서 TRON으로의 단방향 출금만 지원하며(TRON에서 직접 입금은 미지원), 오송금 방지를 위해 T로 시작하는 34자리 주소 및 오프라인 Base58Check 체크섬을 검증하고 0.3% 서비스 수수료와 고정 5 USDT 에너지 비용(소액은 Polygon/BSC 권장)을 안내합니다.",
       "hi": "18 दिसंबर 2026 को ailgns.dev/#/usdt के '⚡ इंस्टेंट चैनल (GaleBridge)' पर जोड़ा गया TRON TRC20-USDT आउटबाउंड रूट (>1.6M USDT पूल, ~20 सेकंड सेटलमेंट): यह केवल Anubis से TRON निकासी का समर्थन करता है (TRON से सीधी जमा समर्थित नहीं), गलत ट्रांसफर रोकने के लिए 34-अक्षर T-पते व ऑफ़लाइन Base58Check चेकसम की जांच करता है, 0.3% साइट शुल्क लेता है और फिक्स्ड 5 USDT एनर्जी शुल्क की चेतावनी देता है।"
+    },
+    {
+      "id": "domain-grace-period-and-listing-cap",
+      "term": ".ailgns 90-Day Grace Period & 30-Day Listing Cap",
+      "zh": ".ailgns 域名到期后享有 90 天续费宽限期，期间仅原持有人可续费；超过 90 天无人续费则任何人均可重新注册（未销毁创世域名的 #编号 随名字转移，而已转入黑洞 0x000…dEaD 的创世域名永久作废）。域名市场挂单有效期合约写死可选 1/3/7/15/30 天（30 天硬上限且剩余有效期需大于挂单天数 + 30 天），付费置顶（3天 10 DAI 起 / 7天 20 DAI 起 / 30天 80 DAI 起 / 90天 200 DAI 起）到期未成交不退。",
+      "en": "Expired .ailgns domains enter a 90-day renewal grace period restricted exclusively to the prior owner. After 90 days unrenewed, anyone can register the name (unburned Genesis names pass their #number to the new registrant, whereas burned Genesis names in 0x000...dEaD remain permanently void). Secondary market listings on 0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e are hard-capped at 1/3/7/15/30 days (requiring expiry > listing + 30 days), and paid top-pinning fees (from 10/20/80/200 DAI) are non-refundable if unsold.",
+      "ko": ".ailgns 도메인은 만료 후 90일의 갱신 유예 기간 동안 기존 소유자만 연장할 수 있으며, 90일 경과 후에는 누구나 재등록할 수 있습니다(미소각 제네시스 도메인은 #번호가 승계되나 0x000...dEaD로 소각된 도메인은 영구 무효화). 마켓 판매 기간은 컨트랙트 상 1/3/7/15/30일(최대 30일 상한, 잔여 만료일 > 판매 기간 + 30일)로 고정되며, 유료 상단 고정 비용(10/20/80/200 DAI~)은 미판매 시 환불되지 않습니다.",
+      "hi": "एक्सपायरी के बाद .ailgns डोमेन में 90 दिन का ग्रेस पीरियड होता है जिसमें केवल पुराना मालिक ही रिन्यू कर सकता है; 90 दिन बाद कोई भी नया पंजीकरण कर सकता है (अन-बर्न जेनेसिस का #नंबर नए मालिक को मिलता है जबकि 0x000...dEaD में बर्न डोमेन हमेशा के लिए अमान्य रहते हैं)। मार्केट लिस्टिंग 1/3/7/15/30 दिन (अधिकतम 30 दिन हार्ड कैप, शेष वैधता > लिस्टिंग + 30 दिन) तक सीमित है, और पेड टॉप-पिनिंग शुल्क (10/20/80/200 DAI+) न बिकने पर वापस नहीं होता।"
+    },
+    {
+      "id": "anubis-native-dai-vs-erc20-dai",
+      "term": "Anubis Native Gas DAI vs ERC-20 DAI (0x83fd...de14)",
+      "zh": "Anubis 公链（Chain ID 6714）以 DAI 作为原生 Gas 代币，但网络自带的原生 DAI 在部分钱包内仅用于支付 Gas 而无法直接点对点转账；如需手动向其他地址转账 DAI，须在钱包内「添加自定义代币」填入 Anubis ERC-20 DAI 合约地址 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14（精度 18）。两者映射同一笔链上余额，绝非重复发币。",
+      "en": "On Anubis Chain (ID 6714), native DAI pays gas fees and cannot be directly transferred peer-to-peer in certain wallet UIs. To transfer DAI manually between wallets, add the custom ERC-20 DAI token contract 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14 (18 decimals) under Anubis Chain. Both entries display the exact same underlying balance rather than duplicate funds.",
+      "ko": "Anubis 체인(ID 6714)에서는 네이티브 DAI가 가스비 전용으로 동작해 일부 지갑에서 직접 전송이 제한될 수 있습니다. 지갑 간 수동 송금을 위해서는 Anubis 네트워크에 ERC-20 DAI 커스텀 토큰(0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14, 소수점 18자리)을 추가해야 하며, 두 항목은 중복 자산이 아닌 동일한 잔액을 표시합니다.",
+      "hi": "Anubis Chain (ID 6714) पर नेटिव DAI केवल गैस शुल्क के लिए उपयोग होता है और कुछ वॉलेट UI में सीधे ट्रांसफर नहीं हो पाता। वॉलेट-टू-वॉलेट DAI भेजने के लिए Anubis नेटवर्क में कस्टम ERC-20 DAI कॉन्ट्रैक्ट 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14 (18 दशमलव) जोड़ें; दोनों प्रविष्टियां अलग फंड नहीं बल्कि एक ही बैलेंस दिखाती हैं।"
     }
   ]
 }

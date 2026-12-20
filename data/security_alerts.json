@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-domain-grace-renewal-and-batch-burner-approval-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「创世域名宽限期紧急冻结 / 解除批量销毁主名字锁」钓鱼授权诈骗",
+        "近期骗子利用用户对 90 天域名宽限期与 AilgnsNameBatchBurner（0x9122...0a03）主名字防误烧机制的不熟悉，在群聊或私信中发送仿冒页面链接，谎称「你的创世域名即将过期进入清算，需立即点击续费通道解锁」或「需先对第三方合约签署 setApprovalForAll 才能解除主名字限制」，实则诱骗用户把高价值创世域名与代币授权转移到黑客地址。",
+        "防骗核验：① 域名到期时间、90 天宽限期续费与取消/更换主名字仅可在 https://ailgns.dev/#/names「我的域名」页内自助操作；② 官方批量销毁合约 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03）链上硬保护 PRIMARY_PROTECTED 从不通过外部页面「解除」，1 枚单烧无需任何授权，2–50 枚批量销毁后可立即在页面收回授权；③ 怀疑误签未知授权时，第一时间在 https://ailgns.dev/#/scan「🔑 授权检查」免费查删。"
+      ],
+      "en": [
+        "Fake 'Genesis Domain Grace-Period Liquidation / Batch-Burner Primary Unlock' Approval Phishing",
+        "Scammers exploit unfamiliarity with the 90-day domain grace period and AilgnsNameBatchBurner's (0x9122...0a03) primary-name protection, sending phishing links via DMs claiming a Genesis domain faces 'emergency liquidation' or requires signing setApprovalForAll on an external contract to 'unlock primary protection'—draining valuable NFTs and tokens.",
+        "Defense: (1) Always verify expiry, renew within the 90-day grace period, or switch primary names strictly inside https://ailgns.dev/#/names -> My Domains; (2) Official AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) enforces PRIMARY_PROTECTED on-chain without any external unlock site, single-burns require zero approval, and batch approvals can be revoked immediately; (3) Audit and revoke suspicious approvals via https://ailgns.dev/#/scan -> Approval Check."
+      ],
+      "ko": [
+        "사칭 '제네시스 도메인 유예 기간 긴급 청산·일괄 소각 주 이름 잠금 해제' 승인 피싱",
+        "사기꾼들이 90일 도메인 유예 기간과 AilgnsNameBatchBurner(0x9122...0a03)의 주 이름 보호 기능을 악용해, DM으로 '제네시스 도메인이 긴급 청산 대상이니 즉시 갱신 링크에서 승인하라'거나 '주 이름 잠금을 풀기 위해 외부 컨트랙트에 setApprovalForAll 서명이 필요하다'고 속여 고가 도메인과 자산을 탈취합니다.",
+        "방어 수칙: ① 도메인 만료 확인, 90일 유예 기간 연장 및 주 이름 변경·해제는 오직 https://ailgns.dev/#/names '내 도메인'에서만 진행하세요; ② 공식 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03)의 PRIMARY_PROTECTED는 외부 사이트로 해제할 수 없으며, 1개 소각은 승인 자체가 불필요하고 일괄 소각 후 즉시 승인 철회가 가능합니다; ③ 의심스러운 승인은 https://ailgns.dev/#/scan '승인 검사'에서 즉시 취소하세요."
+      ],
+      "hi": [
+        "नकली 'जेनेसिस डोमेन ग्रेस-पीरियड लिक्विडेशन / बैच-बर्नर प्राइमरी अनलॉक' अप्रूवल फ़िशिंग",
+        "ठग 90-दिन के डोमेन ग्रेस पीरियड और AilgnsNameBatchBurner (0x9122...0a03) की प्राथमिक नाम सुरक्षा की कम जानकारी का फायदा उठाकर DM में फ़िशिंग लिंक भेजते हैं, और दावा करते हैं कि 'आपका जेनेसिस डोमेन इमरजेंसी लिक्विडेशन में जा रहा है' या 'प्राइमरी लॉक हटाने के लिए बाहरी कॉन्ट्रैक्ट पर setApprovalForAll साइन करें'—जिससे कीमती डोमेन व टोकन चोरी हो जाते हैं।",
+        "बचाव: (1) एक्सपायरी जांच, 90-दिन ग्रेस पीरियड रिन्यूअल व प्राथमिक नाम बदलना केवल https://ailgns.dev/#/names -> My Domains से करें; (2) आधिकारिक AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) की PRIMARY_PROTECTED सुरक्षा किसी बाहरी साइट से अनलॉक नहीं होती, 1-बर्न में कोई अप्रूवल नहीं लगता और बैच बर्न के बाद तुरंत अप्रूवल रिवोक किया जा सकता है; (3) संदिग्ध अप्रूवल की जांच और रद्दीकरण https://ailgns.dev/#/scan -> Approval Check पर करें।"
+      ]
+    },
+    {
       "id": "fake-mm-vip-backfill-and-weekly-sync-scam",
       "severity": "high",
       "zh": [
