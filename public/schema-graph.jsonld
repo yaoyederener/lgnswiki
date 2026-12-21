@@ -747,6 +747,13 @@
           "name": "CNH Irreversible FX Settlement & Card-Bounce Policy (#/cnh)",
           "description": "Settlement rule under the 2026-12-21 V2 CNH payout upgrade (#/cnh): once Anubis DAI arrival is verified on-chain, the order enters irreversible real-time FX settlement with no DAI refund; if a bank payout bounces due to card limits or status issues, contact support to re-payout CNH to another debit card under the same recipient's legal name.",
           "url": "https://lgnswiki.org/en/glossary/#cnh-irreversible-fx-settlement"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "anubis-chart-honeypot-and-clone-filter",
+          "name": "Anubis Chart Clone Filter & Sell-Tax Audit (#/chart)",
+          "description": "On-chain safety defense built into Anubis Chart (https://ailgns.dev/#/chart): reading directly from Anubis Chain (ID 6714) archive nodes and Swap logs, it automatically filters out same-ticker spoofed clone pools while displaying multi-timeframe K-lines, Top 20 holder distribution, and contract sell-tax / counterfeit-token warnings.",
+          "url": "https://lgnswiki.org/en/glossary/#anubis-chart-honeypot-and-clone-filter"
         }
       ]
     }

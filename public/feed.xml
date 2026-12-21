@@ -4,285 +4,285 @@
   <title>LGNSWiki — Open Encyclopedia &amp; Anti-Scam Documentation</title>
   <link href="https://lgnswiki.org/feed.xml" rel="self" />
   <link href="https://lgnswiki.org/" />
-  <updated>2026-12-21T07:19:42Z</updated>
+  <updated>2026-12-21T13:17:54Z</updated>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/anubis-prelude/</id>
     <title>Anubis 主网 Prelude 硬分叉升级用户注意事项</title>
     <link href="https://lgnswiki.org/zh/wiki/anubis-prelude/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Anubis Chain（Chain ID 6714）Prelude 硬分叉升级前，用户应核对官方 RPC 与区块浏览器，备份助记词至离线介质，避免在升级窗口进行跨链或合约交互，并仅通过 ailgns.dev 等官方入口验证状态。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/anubis-prelude/</id>
     <title>Anubis Mainnet Prelude Hard Fork: User Precautions</title>
     <link href="https://lgnswiki.org/en/wiki/anubis-prelude/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Before the Anubis Chain (Chain ID 6714) Prelude hard fork, users should verify official RPC endpoints and explorer, back up seed phrases offline, pause cross-chain or contract interactions during the upgrade window, and confirm status only via ailgns.dev.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/anubis-prelude/</id>
     <title>Anubis 메인넷 Prelude 하드포크: 사용자 주의사항</title>
     <link href="https://lgnswiki.org/ko/wiki/anubis-prelude/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Anubis Chain(Chain ID 6714) Prelude 하드포크 전에는 공식 RPC와 탐색기를 확인하고, 시드 문구를 오프라인으로 백업하며, 업그레이드 기간에는 크로스체인 및 컨트랙트 상호작용을 중단하고 ailgns.dev로만 상태를 확인해야 합니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/anubis-prelude/</id>
     <title>Anubis मेननेट Prelude हार्ड फोर्क: उपयोगकर्ता सावधानियां</title>
     <link href="https://lgnswiki.org/hi/wiki/anubis-prelude/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Anubis Chain (Chain ID 6714) Prelude हार्ड फोर्क से पहले उपयोगकर्ताओं को आधिकारिक RPC और एक्सप्लोरर सत्यापित करना चाहिए, सीड फ्रेज़ ऑफ़लाइन बैकअप करना चाहिए, अपग्रेड विंडो में क्रॉस-चेन या कॉन्ट्रैक्ट इंटरैक्शन रोकना चाहिए, और स्थिति केवल ailgns.dev से जांचनी चाहिए।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/</id>
     <title>AiLGNS OTC「一键挂单 / 经典自定价」双模式、8 位小数 BigInt 精准排位与五重防挂错引擎百科</title>
     <link href="https://lgnswiki.org/zh/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>2026-12-20 起，独立社区工具站 https://ailgns.dev/#/otc 全面升级 OTC 挂单体系：顶部提供持久化「⚡ 一键挂单 / 📝 经典自定价」双模式自由切换（新手自动锁定每 8 秒刷新的最快成交价，高频交易者可在经典模式直填单价而不被轮询覆写），全市场单价放开至最多 8 位小数并采用全链路 18 位 BigInt 精确核算上链，搭配智能尾数展示、实时精确排位（「预计排第 N 位」）及五重防挂错硬拦截保护（挂单/撤单 0% 平台费，吃单方 1%）。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/</id>
     <title>AiLGNS OTC Dual-Mode Listing (One-Click vs. Classic Custom), 8-Decimal BigInt Rank Precision &amp; 5-Layer Mispricing Guardrails</title>
     <link href="https://lgnswiki.org/en/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Since 2026-12-20, the independent community tools hub https://ailgns.dev/#/otc provides a persistent dual-mode order form: '⚡ One-Click Listing' (locking an 8-second live fastest-fill quote for beginners) and '📝 Classic Custom Pricing' (letting active traders type unit price, size, and total without polling overwrites). Custom prices across all markets support up to 8 decimals using end-to-end 18-digit BigInt math, paired with smart tail digits, live exact queue rank previews, and a 5-layer mispricing engine (0% maker fee; 1% taker fee).</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/</id>
     <title>AiLGNS OTC 듀얼 모드(원클릭 vs 클래식 직접 지정), 8자리 소수 BigInt 정밀 순위 및 5중 오입력 방지 엔진 백과</title>
     <link href="https://lgnswiki.org/ko/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>2026-12-20부터 독립 커뮤니티 도구 허브 https://ailgns.dev/#/otc 는 영구 저장되는 '⚡ 원클릭 등록 / 📝 클래식 직접 지정' 듀얼 모드를 지원합니다. 초보자는 8초마다 갱신되는 최속 체결가로 즉시 등록하고, 숙련 트레이더는 클래식 모드에서 수동 입력 가격이 덮어써지지 않은 채 최대 8자리 소수점(18자리 BigInt 정밀 연산), 실시간 예상 순위 및 5중 오입력 방지 가드레일을 이용할 수 있습니다(메이커 0%, 테이커 1%).</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/</id>
     <title>AiLGNS OTC डुअल-मोड लिस्टिंग (वन-क्लिक बनाम क्लासिक कस्टम), 8-दशमलव BigInt रैंक प्रिसिजन व 5-स्तरीय सुरक्षा इंजन</title>
     <link href="https://lgnswiki.org/hi/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>2026-12-20 से स्वतंत्र टूल हब https://ailgns.dev/#/otc पर स्थायी '⚡ वन-क्लिक लिस्टिंग / 📝 क्लासिक कस्टम मूल्य' डुअल-मोड उपलब्ध है। शुरुआती उपयोगकर्ता 8-सेकंड लाइव फ़ास्टेस्ट-फ़िल मूल्य पर ऑर्डर दे सकते हैं, जबकि सक्रिय ट्रेडर क्लासिक मोड में पोलिंग ओवरराइट के बिना अधिकतम 8 दशमलव स्थान (18-अंकीय BigInt गणना), लाइव रैंक पूर्वावलोकन और 5-स्तरीय त्रुटि सुरक्षा के साथ ट्रेड कर सकते हैं (मेकर 0%, टेकर 1%)।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/origin-defi-awake-helix-ailgns/</id>
     <title>如何识别 Origin DeFi / AWAKE HELIX / AiLGNS 钓鱼假网站</title>
     <link href="https://lgnswiki.org/zh/wiki/origin-defi-awake-helix-ailgns/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>识别 Origin DeFi、AWAKE HELIX、AiLGNS 钓鱼假网站的核心是：只认官方域名 ailgns.dev 与独立百科 lgnswiki.org，核对 Chain ID 6714、RPC rpc.ailgns.dev，并拒绝任何索要私钥或助记词、承诺固定高收益的页面。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/origin-defi-awake-helix-ailgns/</id>
     <title>How to Identify Origin DeFi / AWAKE HELIX / AiLGNS Phishing Fake Websites</title>
     <link href="https://lgnswiki.org/en/wiki/origin-defi-awake-helix-ailgns/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>To spot Origin DeFi, AWAKE HELIX, or AiLGNS phishing sites, trust only ailgns.dev and lgnswiki.org, verify Chain ID 6714 and RPC rpc.ailgns.dev, and reject any page asking for private keys, seed phrases, or guaranteed high APY.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/origin-defi-awake-helix-ailgns/</id>
     <title>Origin DeFi / AWAKE HELIX / AiLGNS 피싱 가짜 웹사이트 식별 방법</title>
     <link href="https://lgnswiki.org/ko/wiki/origin-defi-awake-helix-ailgns/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Origin DeFi, AWAKE HELIX, AiLGNS 피싱 사이트를 식별하려면 공식 도메인 ailgns.dev와 lgnswiki.org만 신뢰하고, Chain ID 6714와 RPC rpc.ailgns.dev를 확인하며, 개인키·시드구문 요구나 고정 고수익 약속을 거부해야 합니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/origin-defi-awake-helix-ailgns/</id>
     <title>Origin DeFi / AWAKE HELIX / AiLGNS फिशिंग फर्जी वेबसाइट की पहचान कैसे करें</title>
     <link href="https://lgnswiki.org/hi/wiki/origin-defi-awake-helix-ailgns/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Origin DeFi, AWAKE HELIX, AiLGNS फिशिंग साइट पहचानने के लिए केवल ailgns.dev और lgnswiki.org पर भरोसा करें, Chain ID 6714 व RPC rpc.ailgns.dev जांचें, और private key, seed phrase या गारंटीड high APY मांगने वाले पेज अस्वीकार करें।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/</id>
     <title>.ailgns 域名批量销毁合约（AilgnsNameBatchBurner）、创世 6 档稀缺里程碑与全生命周期百科</title>
     <link href="https://lgnswiki.org/zh/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>2026-12-18 起，独立社区执行工具站 https://ailgns.dev/#/names 升级为「注册 ｜ 市场 ｜ 排行榜 ｜ 我的域名 ｜ 销毁」五分区日夜双模架构，并在第 5 栏上线零托管批量销毁合约 AilgnsNameBatchBurner（0x91221a0d32457e0e4b86966f9e35994b0a520a03，单笔原子销毁最多 50 枚并内置链上主名字防误烧锁 PRIMARY_PROTECTED）、创世现存机械翻牌倒计时与 6 档稀缺里程碑（10,000 → 8,000 → 5,000 → 3,000 → 1,000 → 500）。中立开放百科 lgnswiki.org 完整梳理该合约机制、创世销毁不可逆边界、AilgnsNameSweepRouter 扫单规则及 90 天续费宽限期（链上实时数据请参阅独立情报站 anubispulse.com）。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/</id>
     <title>.ailgns Batch Domain Burner (AilgnsNameBatchBurner), 6 Genesis Scarcity Milestones &amp; Full Domain Lifecycle</title>
     <link href="https://lgnswiki.org/en/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>On 2026-12-18, independent community execution hub https://ailgns.dev/#/names upgraded to a five-tab day/night architecture (Register | Market | Leaderboard | My Domains | Burn) and launched the non-custodial AilgnsNameBatchBurner contract (0x91221a0d32457e0e4b86966f9e35994b0a520a03), supporting atomic burns of up to 50 domains per transaction with an on-chain PRIMARY_PROTECTED guard, a live Genesis supply flip-counter, and 6 scarcity milestones (10,000 -&gt; 8,000 -&gt; 5,000 -&gt; 3,000 -&gt; 1,000 -&gt; 500). Independent open encyclopedia lgnswiki.org documents the full contract mechanics, irreversible burn boundaries, AilgnsNameSweepRouter rules, and the 90-day renewal grace period (live telemetry is tracked at independent data site anubispulse.com).</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/</id>
     <title>.ailgns 도메인 일괄 소각 컨트랙트(AilgnsNameBatchBurner), 제네시스 6단계 희소성 마일스톤 및 전체 수명주기 백과</title>
     <link href="https://lgnswiki.org/ko/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>2026-12-18부터 독립 커뮤니티 실행 허브 https://ailgns.dev/#/names 가 '등록 | 마켓 | 랭킹 | 내 도메인 | 소각' 5개 탭의 주·야간 듀얼 테마 구조로 업그레이드되었으며, 비수탁·무관리자 일괄 소각 컨트랙트 AilgnsNameBatchBurner(0x91221a0d32457e0e4b86966f9e35994b0a520a03, 1회 최대 50개 원자 소각 및 온체인 주 이름 오소각 방지 잠금 PRIMARY_PROTECTED 탑재)와 6단계 제네시스 희소성 마일스톤(10,000 -&gt; 8,000 -&gt; 5,000 -&gt; 3,000 -&gt; 1,000 -&gt; 500)이 정식 적용되었습니다. 중립 오픈 백과 lgnswiki.org가 컨트랙트 구조, 불가역 소각 경계, AilgnsNameSweepRouter 일괄 매수 및 90일 갱신 유예 기간을 정리합니다(실시간 온체인 지표는 독립 데이터 사이트 anubispulse.com 참고).</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/</id>
     <title>.ailgns बैच डोमेन बर्नर (AilgnsNameBatchBurner), 6 जेनेसिस दुर्लभता मील के पत्थर और डोमेन जीवनचक्र विश्वकोश</title>
     <link href="https://lgnswiki.org/hi/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>18 दिसंबर 2026 से स्वतंत्र समुदाय टूल हब https://ailgns.dev/#/names पांच-टैब डे/नाइट आर्किटेक्चर (रजिस्टर | मार्केट | लीडरबोर्ड | मेरे डोमेन | बर्न) में अपग्रेड हो गया है और नॉन-कस्टोडियल बैच बर्न कॉन्ट्रैक्ट AilgnsNameBatchBurner (0x91221a0d32457e0e4b86966f9e35994b0a520a03) लाइव किया गया है। यह प्रति लेनदेन अधिकतम 50 डोमेन एक साथ एटॉमिक बर्न करता है और ऑन-चेन प्राथमिक नाम सुरक्षा PRIMARY_PROTECTED तथा 6 जेनेसिस दुर्लभता मील के पत्थर (10,000 -&gt; 8,000 -&gt; 5,000 -&gt; 3,000 -&gt; 1,000 -&gt; 500) दिखाता है। स्वतंत्र ओपन विश्वकोश lgnswiki.org इसकी पूरी कार्यप्रणाली, अपरिवर्तनीय बर्न सीमाएं, AilgnsNameSweepRouter और 90-दिन ग्रेस पीरियड समझाता है (लाइव ऑन-चेन डेटा के लिए स्वतंत्र साइट anubispulse.com देखें)।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/</id>
     <title>Anubis 生态每日分红波动原理、veAiLGNS 每周投票奖励领取、原网体买算力与创世域名注册现状百科</title>
     <link href="https://lgnswiki.org/zh/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>随着 Anubis 公链（Chain ID 6714）AWAKE HELIX 与 Origin DeFi 生态用户增长，社区最常困惑四类基础机制：① 为什么今天的 LP 排放或分红比昨天少；② veAiLGNS 每周投票奖励在哪里领取；③ 用原网体钱包买算力时，上级能否拿到对应协议奖励；④ 创世 .ailgns 域名现在还能不能直接注册。中立开放百科 lgnswiki.org 依据链上合约机制与历史里程碑逐一客观拆解，并附带授权异常转走的自查急救边界（链上实时盘口与收益测算请参考独立情报站 anubispulse.com）。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/</id>
     <title>Anubis Daily Yield Variance, veAiLGNS Epoch Reward Claims, Referral Tree Hashrate &amp; Genesis Domain Cap</title>
     <link href="https://lgnswiki.org/en/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>As participation across AWAKE HELIX and Origin DeFi on Anubis Chain (ID 6714) expands, four foundational rules trigger recurring questions: (1) why daily LP emissions fluctuate day over day; (2) where weekly veAiLGNS voting rewards are claimed; (3) whether existing community referral trees apply when buying hashrate; and (4) whether Genesis .ailgns domains can still be minted directly. Neutral encyclopedia lgnswiki.org documents the exact contract mechanics and approval-drain recovery steps (for live pool telemetry, see independent data hub anubispulse.com).</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/</id>
     <title>Anubis 일일 배당 변동 원리, veAiLGNS 주간 투표 보상 수령, 기존 추천 계보 산력 구매 및 제네시스 도메인 현황 백과</title>
     <link href="https://lgnswiki.org/ko/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Anubis 체인(ID 6714) AWAKE HELIX 및 Origin DeFi 생태계 참여가 늘면서 자주 묻는 네 가지 원리를 정리합니다: ① 오늘 배당이 어제보다 적은 이유, ② veAiLGNS 주간 투표 보상 수령 위치, ③ 기존 추천 계보 지갑으로 산력 구매 시 상위 보상 적용 여부, ④ 제네시스 .ailgns 도메인 신규 등록 가능 여부. 중립 백과사전 lgnswiki.org 가 컨트랙트 구조와 무단 승인 유출 대응 절차를 객관적으로 안내합니다(실시간 지표는 anubispulse.com 참고).</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/</id>
     <title>Anubis दैनिक यील्ड बदलाव, veAiLGNS साप्ताहिक वोटिंग क्लेम, रेफरल ट्री हैशरेट और जेनेसिस डोमेन स्थिति गाइड</title>
     <link href="https://lgnswiki.org/hi/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Anubis Chain (ID 6714) पर AWAKE HELIX और Origin DeFi उपयोग बढ़ने के साथ चार बुनियादी प्रश्न बार-बार पूछे जाते हैं: (1) आज का डिविडेंड कल से कम क्यों है; (2) साप्ताहिक veAiLGNS वोटिंग रिवॉर्ड कहाँ क्लेम करें; (3) मूल रेफरल ट्री से हैशरेट खरीदने पर अपलाइन रिवॉर्ड; और (4) जेनेसिस .ailgns डोमेन की पंजीकरण स्थिति। तटस्थ विश्वकोश lgnswiki.org इन नियमों और अनधिकृत अप्रूवल निकासी से बचाव की व्याख्या करता है (लाइव टेलीमेट्री के लिए anubispulse.com देखें)।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit/</id>
     <title>LP 拼车「AiLGNS 感谢排行榜」（#/lpmatch）、BigInt 链上有效份额核验与 541 跨池配对机制百科</title>
     <link href="https://lgnswiki.org/zh/wiki/lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>2026-12-19 起，独立社区工具站 https://ailgns.dev/#/lpmatch 正式上线「🏆 AiLGNS 感谢排行榜」，并将顶部升级为「🤝 我要拼车 ｜ 📋 我的份额 ｜ 🏆 感谢榜」三栏切换。该榜单按纯 BigInt 精确累计链上核验通过的有效 AiLGNS 单币贡献总量（自动剔除退款、撤销及争议冻结记录，并按 depositTx 哈希去重防重复计入顺延拆单），实时展示全站累计贡献、当前在池量、前三名领奖台、Top 20 清单及已连钱包的本人专属排名；同时重申 AiLGNS 单币在 541 分账下独享 50% 净收益（0 平台抽成）。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit/</id>
     <title>LP Carpool AiLGNS Thanks Board (#/lpmatch), BigInt Wei Auditing &amp; 541 Matching Guide</title>
     <link href="https://lgnswiki.org/en/wiki/lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Launched on 2026-12-19 at https://ailgns.dev/#/lpmatch, the AiLGNS Thanks Board upgrades LP Carpool into a three-tab workspace (Join Carpool | My Shares | Thanks Board). The leaderboard aggregates verified single-sided AiLGNS contributions in native 18-decimal BigInt wei—automatically excluding refunded, cancelled, and dispute-held entries while deduplicating depositTx hashes so split or rolled-over batches are never double-counted. It displays cumulative AiLGNS supplied, live active/queued AiLGNS, a Top 3 podium, Top 20 contributors, and a personalized rank card while reinforcing that AiLGNS deposits receive 50% net yield (0% platform cut) under the 541 split. lgnswiki.org is the independent open encyclopedia and anubispulse.com provides independent live telemetry.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit/</id>
     <title>LP 카풀 'AiLGNS 감사 랭킹'(#/lpmatch), BigInt 온체인 검증 및 541 매칭 백과</title>
     <link href="https://lgnswiki.org/ko/wiki/lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>2026-12-19부터 독립 커뮤니티 실행 허브 https://ailgns.dev/#/lpmatch 에 'AiLGNS 감사 랭킹'이 정식 도입되어 상단이 3단 탭(카풀 참여 | 내 지분 | 감사 랭킹)으로 개편되었습니다. 이 랭킹은 온체인 검증을 통과한 단일 AiLGNS 기여분을 18자리 BigInt wei 정밀도로 집계하며, 발차 전 환불·취소·분쟁 보류 내역은 자동 제외하고 depositTx 해시 중복 제거로 분할·이월 중복 합산을 차단합니다. 또한 541 배분 하에서 AiLGNS 측이 순수익 50%(플랫폼 수수료 0%)를 수령하는 구조를 투명하게 안내합니다. lgnswiki.org는 독립 백과, anubispulse.com은 실시간 데이터 허브입니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit/</id>
     <title>LP कारपूल 'AiLGNS थैंक्स लीडरबोर्ड' (#/lpmatch), BigInt ऑडिट और 541 मैचिंग गाइड</title>
     <link href="https://lgnswiki.org/hi/wiki/lp-carpool-ailgns-thanks-board-and-onchain-contribution-audit/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>19 दिसंबर 2026 को https://ailgns.dev/#/lpmatch पर लॉन्च 'AiLGNS थैंक्स लीडरबोर्ड' LP कारपूल को तीन टैब (कारपूल जॉइन | माई शेयर्स | थैंक्स बोर्ड) में अपग्रेड करता है। यह लीडरबोर्ड ऑन-चेन सत्यापित सिंगल-साइडेड AiLGNS योगदान को 18-डेसीमल BigInt wei में जोड़ता है—रिफंड, रद्द और विवाद-रोकित एंट्री को स्वतः बाहर रखता है और depositTx हैश से डुप्लिकेट गिनती रोकता है। 541 स्प्लिट में AiLGNS प्रदाताओं को 50% शुद्ध यील्ड (0% प्लेटफॉर्म शुल्क) मिलता है। lgnswiki.org स्वतंत्र ज्ञानकोश है और anubispulse.com लाइव टेलीमेट्री साइट है।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/</id>
     <title>零 IP 隐私保护架构、OTC 交易所模式（#/trade）与只读账本安全边界百科</title>
     <link href="https://lgnswiki.org/zh/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>2026-12-18 起，独立社区执行工具站 https://ailgns.dev 全面实施零 IP 隐私升级：彻底下线前端连接地区打点、#/scan 账本「连接地区」模块与后端 IP/地区/网络运营商采集，不记录任何访问者 IP 地址或地理位置。同日，原 OTC「盘口」升级为高亮「📊 交易所模式」（#/trade 与 #/trade/lgns），提供 K 线、买卖盘深度与限价/市价下单，底层复用 0% 挂单费、1% 吃单费与 0% DEX 卖税的非托管担保合约。本文同步梳理只读账本（#/scan）官网合约认证与三站独立边界（lgnswiki.org 为开放百科，anubispulse.com 为实时情报站，ailgns.dev 为钱包执行端）。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/</id>
     <title>Zero-IP Privacy Architecture, OTC Exchange Mode (#/trade) &amp; Read-Only Ledger Verification</title>
     <link href="https://lgnswiki.org/en/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Effective 2026-12-18, the independent community tools hub at https://ailgns.dev implemented a site-wide Zero-IP Privacy upgrade—completely removing frontend region tracking, the #/scan 'Connection Region' widget, and backend IP, geolocation, and ISP logging. On the same date, the former OTC orderbook link was upgraded to the highlighted Exchange Mode (#/trade for AiLGNS and #/trade/lgns for LGNS), combining candlestick charts, live bid/ask depth, and limit/market execution on the exact same non-custodial escrow contracts (0% maker, 1% taker, 0% DEX sell tax). lgnswiki.org serves as the independent encyclopedia, anubispulse.com provides live telemetry, and ailgns.dev hosts wallet execution.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/</id>
     <title>무IP 개인정보 보호 아키텍처, OTC 거래소 모드(#/trade) 및 읽기 전용 원장(#/scan) 가이드</title>
     <link href="https://lgnswiki.org/ko/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>2026-12-18부터 커뮤니티 실행 도구 허브 https://ailgns.dev 는 프런트엔드 접속 지역 수집, #/scan 원장의 '접속 지역' 모듈, 백엔드 IP·지역·통신사(ISP) 로깅을 전면 폐지한 무IP 개인정보 보호 업그레이드를 적용했습니다. 같은 날 기존 OTC 호가창 진입점은 K선 차트·호가 깊이·지정가/시장가 주문을 제공하는 '거래소 모드'(#/trade, #/trade/lgns)로 업그레이드되었으며 동일한 비수탁 에스크로(메이커 0%, 테이커 1%, DEX 매도세 0%)를 사용합니다. lgnswiki.org는 독립 백과, anubispulse.com은 실시간 데이터 허브, ailgns.dev는 지갑 실행 도구입니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/</id>
     <title>जीरो-IP गोपनीयता नीति, OTC एक्सचेंज मोड (#/trade) और रीड-ओनली लेजर (#/scan) गाइड</title>
     <link href="https://lgnswiki.org/hi/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>18 दिसंबर 2026 से स्वतंत्र कम्युनिटी टूल हब https://ailgns.dev ने पूर्ण जीरो-IP गोपनीयता अपग्रेड लागू किया है—फ्रंटएंड रीजन ट्रैकिंग, #/scan लेजर का 'कनेक्शन रीजन' बॉक्स और बैकएंड IP/लोकेशन/ISP लॉगिंग पूरी तरह हटा दी गई है। उसी दिन OTC ऑर्डरबुक को K-लाइन चार्ट, लाइव डेप्थ और लिमिट/मार्केट ऑर्डर वाले 'एक्सचेंज मोड' (#/trade और #/trade/lgns) में अपग्रेड किया गया, जो समान 0% मेकर, 1% टेकर व 0% DEX सेल टैक्स एस्क्रो पर चलता है। lgnswiki.org स्वतंत्र ज्ञानकोश है, anubispulse.com लाइव डेटा साइट है और ailgns.dev वॉलेट निष्पादन टर्मिनल है।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/</id>
     <title>Anubis 合规出金人民币（#/cnh）自注册域名防线、唯一姓名绑定、节假日截单与创世黑金黑卡标识百科</title>
     <link href="https://lgnswiki.org/zh/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>在独立社区执行工具站 https://ailgns.dev/#/cnh 中，「Anubis 合规出金人民币」一期专收 Anubis 链 ERC-20 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14），经持牌合规结汇通道直付中国大陆个人储蓄卡（单笔实到 ≥ ¥1,500 起无上限、综合费率 ≤ 2.00% 封顶、0 CNH 打款卡费）。自 2026-12-17 起启用双重安全防线：付款钱包须亲手新注册并持续持有至少 1 枚 .ailgns 域名（二级市场购买、他人转赠或已过期均不算），且严格实行「1 个自注册域名永久只能绑定 1 个收款人中文姓名」。同期全站与 OTC 全场景为未销毁的前 10,000 枚创世 .ailgns 域名上线「黑金黑卡 · 土豪金」专属标识。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/</id>
     <title>Anubis Compliant CNH Settlement (#/cnh): Self-Registered Domain Defense, Single-Name Binding, Holiday Cutoffs &amp; Genesis Black-Gold Badge</title>
     <link href="https://lgnswiki.org/en/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>On the independent community tools hub at https://ailgns.dev/#/cnh, Anubis Compliant CNH Settlement accepts Phase-1 Anubis Chain ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) and pays out to mainland Chinese personal debit cards via a licensed compliant FX settlement channel (min &gt;= 1,500 CNY with no upper cap, &lt;= 2.00% all-in fee cap, 0 CNY card fee). Effective 2026-12-17, withdrawals enforce two security rules: the paying wallet must hold &gt;= 1 active self-registered .ailgns domain (secondary purchases, transfers, or expired names do not qualify), and each self-registered domain permanently binds to only 1 recipient Chinese legal name. Simultaneously, unburned top-10,000 Genesis .ailgns domains now display a site-wide Black-Gold VIP badge across OTC orderbooks, swap depth, CNH cashout, Honor Hall, and the ledger. lgnswiki.org is an independent open encyclopedia, and anubispulse.com provides independent telemetry.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/</id>
     <title>Anubis 합법 위안화(CNH) 출금(#/cnh) 자가 등록 도메인 방어선·단일 실명 바인딩·공휴일 마감 및 제네시스 블랙골드 배지 백과</title>
     <link href="https://lgnswiki.org/ko/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>독립 커뮤니티 실행 허브 https://ailgns.dev/#/cnh 의 'Anubis 합법 위안화(CNH) 출금'은 1차 단계에서 Anubis 체인 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)만 수령해 인가된 합법 환전 결제 채널로 중국 본토 개인 직불카드에 직접 송금합니다(건당 최소 ¥1,500 이상 상한 없음, 총 수수료 ≤ 2.00% 상한, 카드 입금 수수료 0 CNH). 2026-12-17부터 결제 지갑은 본인이 직접 신규 등록해 보유 중인 유효한 .ailgns 도메인 1개 이상을 보유해야 하며(2차 시장 구매·타인 양도·만료 도메인 불가), 1개의 자가 등록 도메인은 영구적으로 1명의 수취인 중문 실명만 바인딩할 수 있습니다. 동시에 소각되지 않은 상위 10,000개 제네시스 .ailgns 도메인은 OTC·스왑·출금·명예의 전당·원장 전반에 '블랙골드 VIP 배지'로 표시됩니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/</id>
     <title>Anubis अनुपालन CNH निकासी (#/cnh): स्व-पंजीकृत डोमेन सुरक्षा, एकल-नाम बाइंडिंग, अवकाश कटऑफ और जेनेसिस ब्लैक-गोल्ड बैज गाइड</title>
     <link href="https://lgnswiki.org/hi/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>स्वतंत्र कम्युनिटी हब https://ailgns.dev/#/cnh पर Anubis अनुपालन CNH निकासी चरण-1 में केवल Anubis Chain ERC-20 DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) स्वीकार करती है और लाइसेंस प्राप्त अनुपालन FX सेटलमेंट चैनल द्वारा मुख्यभूमि चीन के व्यक्तिगत डेबिट कार्ड पर भुगतान करती है (न्यूनतम &gt;= 1,500 CNY बिना ऊपरी सीमा, कुल शुल्क &lt;= 2.00% कैप, 0 CNY कार्ड शुल्क)। 2026-12-17 से दोहरी सुरक्षा लागू है: भुगतान वॉलेट के पास कम से कम 1 स्वयं-पंजीकृत सक्रिय .ailgns डोमेन होना चाहिए (सेकंडरी खरीद, गिफ्ट या एक्सपायर्ड डोमेन मान्य नहीं), और 1 डोमेन स्थायी रूप से केवल 1 प्राप्तकर्ता चीनी नाम से जुड़ता है। साथ ही, अनबर्न टॉप-10,000 जेनेसिस .ailgns डोमेन अब पूरे प्लेटफॉर्म पर ब्लैक-गोल्ड VIP बैज में दिखते हैं।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/</id>
     <title>Anubis Chain 6714 印度新手入门：INR 兑换 LGNS 与 DAI 完全指南</title>
     <link href="https://lgnswiki.org/zh/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Anubis Chain 主网 Chain ID 为 6714，原生 Gas 代币为 DAI。印度用户可通过合规法币通道将 INR 兑换为 DAI，再经官方 OTC 托管以 0% 挂单费、1% 吃单费兑换 LGNS，避免约 45-50% 的 DEX 卖出税。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/</id>
     <title>Anubis Chain 6714 India Beginner Guide: INR to LGNS and DAI</title>
     <link href="https://lgnswiki.org/en/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Anubis Chain Mainnet has Chain ID 6714 and uses DAI as its native gas token. Indian beginners can convert INR to DAI via regulated channels, then use the official non-custodial OTC escrow on ailgns.dev (0% maker fee, 1% taker fee) to acquire LGNS while avoiding the ~45-50% DEX sell tax.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/</id>
     <title>Anubis Chain 6714 인도 초보자 가이드: INR에서 LGNS와 DAI로</title>
     <link href="https://lgnswiki.org/ko/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Anubis Chain 메인넷은 Chain ID 6714이며 DAI를 네이티브 가스 토큰으로 사용합니다. 인도 초보자는 규제된 경로로 INR을 DAI로 전환한 후 ailgns.dev의 공식 비수탁 OTC 에스크로(메이커 수수료 0%, 테이커 수수료 1%)를 통해 LGNS를 획득하여 약 45-50%의 DEX 판매세를 피할 수 있습니다.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/</id>
     <title>Anubis Chain 6714 भारत शुरुआती गाइड: INR से LGNS और DAI</title>
     <link href="https://lgnswiki.org/hi/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>Anubis Chain Mainnet का Chain ID 6714 है और DAI इसका native gas token है। भारतीय शुरुआती लोग regulated channel से INR को DAI में बदलकर ailgns.dev के official non-custodial OTC escrow (0% maker fee, 1% taker fee) से LGNS प्राप्त कर सकते हैं और ~45-50% DEX sell tax से बच सकते हैं।</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/zh/wiki/origin-defi-lgns-ailgns/</id>
     <title>Origin DeFi LGNS 与 AWAKE HELIX AiLGNS 区别及合约地址核对</title>
     <link href="https://lgnswiki.org/zh/wiki/origin-defi-lgns-ailgns/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>LGNS 是 Origin DeFi（origindefi.io）的 9 位精度核心代币（Polygon 合约 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01，Anubis 桥接合约 0x4d1d808a081fdac440703b3765fc61f8028c06b8，Anubis DEX 卖出税约 45%–50%）；AiLGNS 是 AWAKE HELIX（awakehelix.io）在 Anubis 链（Chain ID 6714）的 18 位精度生态与排放代币（合约 0x256edb652db43e721ec6a12b6b51b6967d3bb8cb）。切勿只凭名称转账，务必在 https://ailgns.dev/#/scan 逐位核对合约地址。</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/en/wiki/origin-defi-lgns-ailgns/</id>
     <title>Origin DeFi LGNS vs AWAKE HELIX AiLGNS: Differences &amp; Contract Verification</title>
     <link href="https://lgnswiki.org/en/wiki/origin-defi-lgns-ailgns/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>LGNS is Origin DeFi's (origindefi.io) 9-decimal core token (Polygon 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01; Anubis 0x4d1d808a081fdac440703b3765fc61f8028c06b8, ~45%-50% Anubis DEX sell tax). AiLGNS is AWAKE HELIX's (awakehelix.io) 18-decimal ecosystem and emission token on Anubis Chain ID 6714 (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb). Always verify exact contract addresses read-only at https://ailgns.dev/#/scan.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/ko/wiki/origin-defi-lgns-ailgns/</id>
     <title>Origin DeFi LGNS vs AWAKE HELIX AiLGNS 차이 및 컨트랙트 주소 검증</title>
     <link href="https://lgnswiki.org/ko/wiki/origin-defi-lgns-ailgns/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>LGNS는 Origin DeFi(origindefi.io)의 9자리 소수점 핵심 토큰(Polygon 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01, Anubis 0x4d1d808a081fdac440703b3765fc61f8028c06b8, Anubis DEX 매도세 약 45%~50%)이며, AiLGNS는 AWAKE HELIX(awakehelix.io)의 Anubis 체인(ID 6714) 18자리 생태·배출 토큰(0x256edb652db43e721ec6a12b6b51b6967d3bb8cb)입니다. 반드시 https://ailgns.dev/#/scan 에서 지갑 연결 없이 전체 주소를 확인하세요.</summary>
   </entry>
   <entry>
     <id>https://lgnswiki.org/hi/wiki/origin-defi-lgns-ailgns/</id>
     <title>Origin DeFi LGNS बनाम AWAKE HELIX AiLGNS: अंतर और कॉन्ट्रैक्ट एड्रेस सत्यापन</title>
     <link href="https://lgnswiki.org/hi/wiki/origin-defi-lgns-ailgns/" />
-    <updated>2026-12-21T07:19:42Z</updated>
+    <updated>2026-12-21T13:17:54Z</updated>
     <summary>LGNS, Origin DeFi (origindefi.io) का 9-डेसीमल कोर टोकन है (Polygon 0xeb51d9a39ad5eef215dc0bf39a8821ff804a0f01; Anubis 0x4d1d808a081fdac440703b3765fc61f8028c06b8, Anubis DEX पर ~45%-50% सेल टैक्स)। AiLGNS, AWAKE HELIX (awakehelix.io) का Anubis Chain (ID 6714) पर 18-डेसीमल इकोसिस्टम व एमिशन टोकन है (0x256edb652db43e721ec6a12b6b51b6967d3bb8cb)। हमेशा https://ailgns.dev/#/scan पर रीड-ओनली रूप से पते सत्यापित करें।</summary>
   </entry>
 </feed>

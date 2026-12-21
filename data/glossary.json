@@ -824,6 +824,14 @@
       "en": "Settlement rule under the 2026-12-21 V2 CNH payout upgrade (#/cnh): once Anubis DAI arrival is verified on-chain, the order enters irreversible real-time FX settlement with no DAI refund; if a bank payout bounces due to card limits or status issues, contact support to re-payout CNH to another debit card under the same recipient's legal name.",
       "ko": "2026-12-21 V2 CNH 출금 업그레이드(#/cnh) 기준 정산 규칙: Anubis DAI 입금이 온체인 검증되면 즉시 비가역 실시간 환전 정산이 시작되어 DAI 환불이 불가하며, 카드 한도·상태 이상으로 반송된 경우 고객센터를 통해 동일 명의 타 직불카드로 위안화를 재지급합니다.",
       "hi": "2026-12-21 के V2 CNH पेआउट अपग्रेड (#/cnh) के अंतर्गत सेटलमेंट नियम: Anubis DAI की ऑन-चेन पुष्टि होते ही ऑर्डर अपरिवर्तनीय रियल-टाइम FX सेटलमेंट में प्रवेश करता है और DAI रिफंड संभव नहीं होता; बैंक कार्ड सीमा या त्रुटि से पेआउट बाउंस होने पर सपोर्ट के माध्यम से उसी प्राप्तकर्ता के नाम के दूसरे डेबिट कार्ड पर CNH पुनः भेजा जाता है।"
+    },
+    {
+      "id": "anubis-chart-honeypot-and-clone-filter",
+      "term": "Anubis Chart Clone Filter & Sell-Tax Audit (#/chart)",
+      "zh": "Anubis 看盘（https://ailgns.dev/#/chart）内置的链上安全防护机制：系统直连 Anubis 公链（Chain ID 6714）归档节点与 Swap 成交日志，自动识别并拦截同名非官方仿冒假盘，同时在单币详情页展示多周期 K 线、Top 20 筹码分布及合约卖税与仿冒假币体检提醒，防止误买高卖税蜜罐盘。",
+      "en": "On-chain safety defense built into Anubis Chart (https://ailgns.dev/#/chart): reading directly from Anubis Chain (ID 6714) archive nodes and Swap logs, it automatically filters out same-ticker spoofed clone pools while displaying multi-timeframe K-lines, Top 20 holder distribution, and contract sell-tax / counterfeit-token warnings.",
+      "ko": "Anubis 차트(https://ailgns.dev/#/chart)에 내장된 온체인 보안 필터: Anubis 체인(ID 6714) 아카이브 노드와 Swap 로그를 직접 조회하여 동명 사칭 가짜 풀을 자동 차단하고, 멀티 타임프레임 캔들·상위 20개 지갑 분포·매도세 및 가짜 토큰 경고를 함께 제공합니다.",
+      "hi": "Anubis चार्ट (https://ailgns.dev/#/chart) में अंतर्निहित ऑन-चेन सुरक्षा फ़िल्टर: Anubis चेन (ID 6714) आर्काइव नोड्स और Swap लॉग से सीधे जुड़कर यह समान-टिकर वाले नकली क्लोन पूल को स्वचालित रूप से फ़िल्टर करता है और मल्टी-टाइमफ़्रेम K-लाइन, टॉप-20 होल्डर वितरण तथा कॉन्ट्रैक्ट सेल-टैक्स चेतावनियां दिखाता है।"
     }
   ]
 }

@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-anubis-chart-clone-token-and-high-sell-tax-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「Anubis 生态同名仿冒新币 / 假池高卖税蜜罐」群聊引流钓鱼诈骗",
+        "部分诈骗分子在外部群聊或私聊中批量创建与 AiLGNS、LGNS、gLGNS 或热门美股 RWA 相同代号的伪造合约，利用短期拉盘截图诱骗用户在未知第三方 DEX 页面盲目按代币符号搜币买入，实则对方合约自带 50%–100% 隐形卖出税或黑名单锁死无法卖出。",
+        "防骗核验：① 切勿仅凭代币缩写买卖陌生币，务必先在 https://ailgns.dev/#/chart（Anubis 看盘，自动拦截同名非官方仿冒假盘并提示卖税体检）或只读账本 https://ailgns.dev/#/scan 核对真实 0x 合约地址；② 真实 AiLGNS（0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB）、LGNS 与 gLGNS 请优先在 https://ailgns.dev/#/otc 担保盘口交易以避开 DEX 高卖税；③ 发现误授权陌生路由合约时，立即在 https://ailgns.dev/#/scan/~/appr 免费撤销授权。"
+      ],
+      "en": [
+        "Fake 'Anubis Same-Ticker Clone Pool & Hidden High Sell-Tax Honeypot' DM Scam",
+        "Attackers deploy counterfeit tokens on Anubis Chain sharing identical ticker symbols with AiLGNS, LGNS, gLGNS, or mapped RWA stocks, sharing fake pump screenshots in group chats to lure buyers into third-party DEX pools with 50%-100% hidden sell taxes or transfer blacklists that trap funds.",
+        "Defense: (1) Never buy by ticker name alone—verify the exact 0x contract via Anubis Chart (https://ailgns.dev/#/chart, which auto-filters spoofed clone pools and flags contract sell taxes) or the read-only explorer (https://ailgns.dev/#/scan); (2) Trade genuine AiLGNS (0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB), LGNS, and gLGNS via https://ailgns.dev/#/otc escrow to avoid DEX sell taxes; (3) Revoke unfamiliar approvals immediately at https://ailgns.dev/#/scan/~/appr."
+      ],
+      "ko": [
+        "사칭 'Anubis 동명 복제 토큰 풀·고액 매도세 허니팟' 그룹 채팅 유도 사기",
+        "사기범들이 AiLGNS·LGNS·gLGNS 또는 RWA 주식 토큰과 동일한 티커로 가짜 컨트랙트를 배포한 뒤 단기 급등 스크린샷으로 외부 DEX 매수를 유도하여, 50%~100% 숨겨진 매도세나 전송 차단 블랙리스트로 출금을 막는 수법입니다.",
+        "방어 수칙: ① 티커 이름만 보고 매수하지 말고 동명 가짜 풀 차단 및 매도세 진단이 적용된 Anubis 차트(https://ailgns.dev/#/chart) 또는 읽기 전용 원장(https://ailgns.dev/#/scan)에서 실제 0x 컨트랙트를 검증하세요; ② 정품 AiLGNS(0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB)·LGNS·gLGNS는 DEX 매도세를 피하기 위해 https://ailgns.dev/#/otc 에서 거래하세요; ③ 불필요한 승인은 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요."
+      ],
+      "hi": [
+        "नकली 'Anubis समान-टिकर क्लोन पूल व छिपा हुआ उच्च सेल-टैक्स हनीपॉट' चैट स्कैम",
+        "धोखेबाज AiLGNS, LGNS, gLGNS या RWA स्टॉक्स जैसे समान टिकर नाम से नकली कॉन्ट्रैक्ट बनाते हैं और फर्जी पंप स्क्रीनशॉट दिखाकर यूजर्स को बाहरी DEX पूल में खरीदारी के लिए फंसाते हैं, जहां 50%-100% छिपा सेल-टैक्स या ट्रांसफर ब्लैकलिस्ट फंड को लॉक कर देती है।",
+        "सुरक्षा नियम: (1) केवल टिकर नाम देखकर कभी न खरीदें—Anubis चार्ट (https://ailgns.dev/#/chart, जो नकली क्लोन पूल को स्वतः फ़िल्टर कर सेल-टैक्स चेतावनी देता है) या https://ailgns.dev/#/scan पर असली 0x कॉन्ट्रैक्ट सत्यापित करें; (2) असली AiLGNS (0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB), LGNS और gLGNS के लिए DEX सेल-टैक्स से बचने हेतु https://ailgns.dev/#/otc का उपयोग करें; (3) संदिग्ध अप्रूवल तुरंत https://ailgns.dev/#/scan/~/appr पर रद्द करें।"
+      ]
+    },
+    {
       "id": "fake-cnh-v2-dai-refund-and-bounce-fee-scam",
       "severity": "high",
       "zh": [
