@@ -52,10 +52,10 @@
     {
       "id": "otc-escrow",
       "term": "Non-Custodial OTC Escrow",
-      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-21 04:30 UTC 累计 9,686 笔成交、省费 $1,918,650.74 DAI）。",
-      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; $1,918,650.74 DAI saved across 9,686 trades as of 2026-12-21 04:30 UTC).",
-      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-21 04:30 UTC 기준 9,686건 체결·$1,918,650.74 DAI 절감).",
-      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-21 04:30 UTC तक 9,686 ट्रेड में $1,918,650.74 DAI की बचत।"
+      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-21 16:30 UTC 累计 9,835 笔成交、省费 $1,939,392.29 DAI）。",
+      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; $1,939,392.29 DAI saved across 9,835 trades as of 2026-12-21 16:30 UTC).",
+      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-21 16:30 UTC 기준 9,835건 체결·$1,939,392.29 DAI 절감).",
+      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-21 16:30 UTC तक 9,835 ट्रेड में $1,939,392.29 DAI की बचत।"
     },
     {
       "id": "lp-carpool-442",
@@ -171,11 +171,11 @@
     },
     {
       "id": "wallet-guarantor-binding",
-      "term": "Cross-Wallet Guarantor Binding",
-      "zh": "创世域名分红（#/bonus）跨钱包作保机制：由持有 >=1 AiLGNS 或 >=10,000 LGNS/LP 的主钱包免费签名绑定持创世域名的小号钱包，改绑须等待 7 天冷却期，资产不发生转移。",
-      "en": "Zero-gas cross-wallet signature link on #/bonus allowing a wallet holding >=1 AiLGNS or >=10,000 LGNS/LP to sponsor a separate wallet holding Genesis domains; rebinding requires a 7-day cooldown.",
-      "ko": "#/bonus 출석 배당에서 AiLGNS 1개 또는 LGNS 10,000개/LP를 보유한 메인 지갑이 창세 도메인 지갑을 가스비 없이 서명 보증하는 기능이며, 변경 시 7일 대기가 적용됩니다.",
-      "hi": "#/bonus पर शून्य-गैस क्रॉस-वॉलेट सिग्नेचर लिंक, जिससे >=1 AiLGNS या >=10,000 LGNS/LP वाला वॉलेट दूसरे जेनेसिस डोमेन वॉलेट को स्पॉन्सर कर सकता है; बदलने के लिए 7 दिन का कूलडाउन लगता है।"
+      "term": "Cross-Wallet Guarantor Binding (Legacy #/bonus Rule)",
+      "zh": "原创世域名分红（#/bonus，已于 2026-12-21 合并至统一奖池 #/lucky）历史使用的跨钱包作保机制：曾允许持 >=1 AiLGNS 或 >=10,000 LGNS/LP 的主钱包免费签名绑定持创世域名的小号（改绑 7 天冷却）。现行 #/lucky 直接按入池钱包评估 7 维权重，不再需要每日签到或作保绑定。",
+      "en": "Legacy cross-wallet signature link used on retired #/bonus rounds prior to the 2026-12-21 consolidation into #/lucky: allowed a wallet holding >=1 AiLGNS or >=10,000 LGNS/LP to sponsor a Genesis-holding wallet (7-day switch cooldown). Current #/lucky rounds evaluate 7 ecological weights directly on the joining wallet without daily check-ins.",
+      "ko": "2026-12-21 #/lucky 통합 이전의 기존 #/bonus 출석 배당에서 사용되던 교차 지갑 보증 규칙(>=1 AiLGNS 또는 >=10,000 LGNS/LP 보유 메인 지갑이 창세 지갑을 7일 쿨타임 조건으로 보증)입니다. 현행 #/lucky는 참여 지갑의 7차원 가중치를 직접 집계하므로 일일 출석이나 보증이 필요 없습니다.",
+      "hi": "2026-12-21 को #/lucky में विलय से पहले पुराने #/bonus राउंड में प्रयुक्त क्रॉस-वॉलेट गारंटर लिंक (>=1 AiLGNS या >=10,000 LGNS/LP वाला मुख्य वॉलेट 7-दिन कूलडाउन के साथ जेनेसिस वॉलेट को स्पॉन्सर करता था)। वर्तमान #/lucky सीधे जॉइन करने वाले वॉलेट के 7 इकोसिस्टम वेट गिनता है।"
     },
     {
       "id": "anubis-rwa-stocks",
@@ -227,11 +227,11 @@
     },
     {
       "id": "ailgns-reward-claims-hub",
-      "term": "Reward Claims Hub & 20-DAI Fast-Track",
-      "zh": "ailgns.dev 自 2026-12-11 起在「☰ 更多」设立专属「发奖活动」分组，集中整合免费空投（#/airdrop）、签到分红（#/bonus）、周榜奖金（#/weekly）与每日预言家（#/oracle）；设好 .ailgns 主域名并填写 DeBox 二群昵称后，单笔 <= 20 DAI 奖励自动秒通过，> 20 DAI 经风控或人工复核后自动发放。",
-      "en": "The dedicated Reward Claims menu section launched on ailgns.dev on 2026-12-11 uniting #/airdrop, #/bonus, #/weekly, and #/oracle; after setting a .ailgns primary name and entering DeBox group nicknames, claims <= 20 DAI auto-approve instantly while larger tiers undergo automated risk screening or manual review.",
-      "ko": "2026-12-11 ailgns.dev 메뉴에 신설된 전용 '보상 이벤트' 그룹(#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns 기본 이름 설정 및 DeBox 2번 그룹 닉네임 제출 시 20 DAI 이하 보상은 즉시 자동 승인됩니다.",
-      "hi": "2026-12-11 को ailgns.dev मेन्यू में जुड़ा समर्पित 'Reward Claims' अनुभाग (#/airdrop, #/bonus, #/weekly, #/oracle): .ailgns प्राइमरी नाम और DeBox ग्रुप निकनेम भरने पर <= 20 DAI रिवॉर्ड तुरंत ऑटो-स्वीकृत होते हैं।"
+      "term": "Reward Claims Hub (#/lucky, #/oracle, #/topics)",
+      "zh": "ailgns.dev「发奖活动」分组于 2026-12-21 将原免费空投（#/airdrop）、创世签到分红（#/bonus）与 OTC 周榜（#/weekly）合并升级为统一奖池「🎲 幸运随机空投（#/lucky，公开地址 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2）」，与每日预言家（#/oracle）及热点盘口（#/topics）并行；#/lucky 领奖需设 .ailgns 主域名并上传 DeBox 宣传帖截图，<= 30 DAI 经 AI 视觉秒审自动发 AiLGNS。",
+      "en": "On 2026-12-21, ailgns.dev's Reward Claims menu retired #/airdrop, #/bonus, and #/weekly and merged them into the unified Lucky Random Airdrop pool (#/lucky at 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2), alongside #/oracle and #/topics. #/lucky claims require a Primary .ailgns Name and a DeBox promo post screenshot, with <= 30 DAI auto-passing AI vision for OTC AiLGNS payouts.",
+      "ko": "2026-12-21 ailgns.dev '보상 이벤트' 메뉴는 기존 #/airdrop·#/bonus·#/weekly를 종료하고 단일 통합 풀 '럭키 랜덤 에어드랍(#/lucky, 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)'으로 통합했으며 #/oracle·#/topics와 함께 운영됩니다. .ailgns 기본 이름과 DeBox 홍보 스크린샷 제출 시 30 DAI 이하는 AI 비전 심사로 즉시 AiLGNS가 지급됩니다.",
+      "hi": "2026-12-21 को ailgns.dev के Reward Claims मेन्यू ने पुराने #/airdrop, #/bonus व #/weekly को बंद कर एकीकृत 'लकी रैंडम एयरड्रॉप (#/lucky, 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)' में विलय किया, जो #/oracle व #/topics के साथ चलता है। प्राइमरी .ailgns नाम व DeBox स्क्रीनशॉट के साथ <= 30 DAI क्लेम AI विज़न द्वारा तुरंत पास होकर AiLGNS में मिलते हैं।"
     },
     {
       "id": "lp-carpool-launching-and-ailgns-only",
@@ -779,11 +779,11 @@
     },
     {
       "id": "genesis-domain-deflation-paths",
-      "term": "Genesis Domain Deflation Paths (2026-12-20 Rules)",
-      "zh": "2026-12-20 每日预言家取消每日前三安慰奖后，创世 .ailgns 域名的三大现行链上通缩路径：① OTC 手续费周榜（#/weekly）分润 > 50 DAI 者须在 3 天内烧毁 1 枚创世名；② 2026-12-19 及以前仍在 3 天窗口内的旧期每日前三领奖；③ 持有人通过无管理员批量销毁合约 AilgnsNameBatchBurner（#/names/burn）主动销毁创世域名冲击 6 档稀缺里程碑。已销毁创世名永久失去创世编号，不可逆转。",
-      "en": "Active on-chain deflation mechanisms for Genesis .ailgns domains after the 2026-12-20 Daily Oracle Top-3 retirement: (1) OTC Weekly Fee Leaderboard (#/weekly) winners > 50 DAI must burn 1 Genesis domain within 3 days; (2) pre-2026-12-20 Top-3 winners still inside their 3-day claim window; (3) voluntary atomic burns of up to 50 Genesis domains per tx via adminless AilgnsNameBatchBurner (#/names/burn) toward the 6 scarcity milestones. Burned Genesis IDs are permanently voided.",
-      "ko": "2026-12-20 데일리 오라클 상위 3명 위로상 폐지 이후에도 유효한 창세 .ailgns 도메인 디플레이션 경로: ① OTC 수수료 주간 순위(#/weekly) 50 DAI 초과 당첨자의 3일 내 창세 도메인 1개 소각 의무; ② 2026-12-19 이전 당첨분 중 3일 기한 잔여 수령 건; ③ 무관리자 일괄 소각 컨트랙트 AilgnsNameBatchBurner(#/names/burn)를 통한 자발적 소각 및 6단계 희소 마일스톤 달성. 소각된 창세 번호는 영구 소멸됩니다.",
-      "hi": "2026-12-20 को डेली ओरेकल टॉप-3 समाप्ति के बाद जेनेसिस .ailgns डोमेन के सक्रिय डिफ्लेशन मार्ग: (1) OTC वीकली फी लीडरबोर्ड (#/weekly) में >50 DAI विजेताओं द्वारा 3 दिनों में 1 जेनेसिस डोमेन बर्न करना; (2) 2026-12-19 से पहले के 3-दिन क्लेम विंडो वाले विजेता; (3) बिना-एडमिन AilgnsNameBatchBurner (#/names/burn) के जरिए 6 दुर्लभता मील के पत्थरों के लिए स्वैच्छिक बैच बर्न। बर्न किए गए जेनेसिस आईडी स्थायी रूप से समाप्त हो जाते हैं।"
+      "term": "Genesis Domain Deflation Paths (2026-12-21 Rules)",
+      "zh": "继 2026-12-20 每日预言家取消每日前三安慰奖、2026-12-21 周榜与分红并入 #/lucky 后，创世 .ailgns 域名的链上通缩路径为：① 仍在 3 天窗口内的 <=2026-12-19 历史每日前三/旧周榜待领记录按原规则销毁 1 枚创世名；② 持有人通过无管理员批量销毁合约 AilgnsNameBatchBurner（#/names/burn）主动销毁创世域名冲击 6 档稀缺里程碑。已销毁创世名永久失去编号。",
+      "en": "Active on-chain deflation paths for Genesis .ailgns domains following the 2026-12-20 Oracle Top-3 retirement and 2026-12-21 #/lucky merger: (1) remaining <=2026-12-19 Top-3 / legacy claims still inside their 3-day burn window; and (2) voluntary atomic burns of up to 50 Genesis domains per tx via adminless AilgnsNameBatchBurner (#/names/burn) toward the 6 scarcity milestones. Burned Genesis IDs are permanently voided.",
+      "ko": "2026-12-20 오라클 위로상 폐지 및 2026-12-21 #/lucky 통합 이후 창세 .ailgns 도메인의 온체인 디플레이션 경로: ① 3일 기한이 남은 2026-12-19 이전 기존 보상 수령 시 창세 도메인 1개 소각; ② 무관리자 AilgnsNameBatchBurner(#/names/burn)를 통한 자발적 일괄 소각(6단계 희소 마일스톤). 소각된 창세 번호는 영구 소멸됩니다.",
+      "hi": "2026-12-20 ओरेकल टॉप-3 समाप्ति और 2026-12-21 #/lucky विलय के बाद जेनेसिस .ailgns डोमेन के सक्रिय डिफ्लेशन मार्ग: (1) 3-दिन क्लेम विंडो में बचे <=2026-12-19 पुराने क्लेम हेतु 1 जेनेसिस बर्न; (2) एडमिन-रहित AilgnsNameBatchBurner (#/names/burn) के जरिए 6 दुर्लभता मील के पत्थरों के लिए स्वैच्छिक बैच बर्न। बर्न किए गए जेनेसिस आईडी स्थायी रूप से समाप्त हो जाते हैं।"
     },
     {
       "id": "otc-maker-vs-taker-fee-routing",
@@ -848,6 +848,14 @@
       "en": "The 3-day LP Carpool settlement accounting rule: gross Gauge AiLGNS output first deducts the fronted turbine and turnover cost (default 3.5%), and the net yield splits 541 (50% AiLGNS side with 0% fee, 40% LGNS/gLGNS side, 10% platform) weighted by per-pool in-pool milliseconds. The claimable balance in 'My Shares' is already final net entitlement and is sent 100% via AilgnsBatchTransferV2 with no second deduction.",
       "ko": "LP 카풀의 3일 정산 기준: 공식 Gauge 총 AiLGNS 수확량에서 선지급 터빈·운용 비용(기본 3.5%)을 먼저 공제한 뒤 순수익을 541(AiLGNS 50%·관리비 0%, 상대 단일 코인 40%, 플랫폼 10%) 및 풀별 체류 밀리초 가중치로 '내 지분'에 반영합니다. 표시된 수령 가능 잔액은 최종 순액이므로 출금 시 재차감되지 않습니다.",
       "hi": "LP कारपूल का 3-दिवसीय निपटान नियम: आधिकारिक Gauge के कुल AiLGNS उत्पादन से पहले 3.5% अग्रिम टर्बाइन लागत काटी जाती है, फिर शुद्ध लाभ को 541 (AiLGNS पक्ष 50% शून्य शुल्क, समकक्ष टोकन 40%, प्लेटफॉर्म 10%) और पूल-वार मिलीसेकंड अवधि के आधार पर 'My Shares' में जोड़ा जाता है। क्लेम योग्य बैलेंस पहले से अंतिम शुद्ध राशि है और AilgnsBatchTransferV2 से 100% भेजी जाती है।"
+    },
+    {
+      "id": "lucky-unified-airdrop-pool",
+      "term": "Unified Lucky Random Airdrop Pool (#/lucky)",
+      "zh": "2026-12-21 上线的全站唯一合并空投奖池（替代原免费空投、创世签到分红与 OTC 周榜，公开地址 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2）：按 7 维生态权重（创世域名 +3/+4、近 30 天 OTC +2/+3、VIP +2/+4、App 打卡 +2、LP 拼车 +2、.ailgns 主域名 +1、有效好友邀请 +2/人最高 +6）0 Gas 免费入池，采用 SHA-256 快照与未来第 +30 区块哈希公开抽签（30% 锦鲤大奖 + 70% 随机普照），中奖 7 天内绑定主域名并上传 DeBox 宣传帖截图，<= 30 DAI 经 AI 视觉秒审自动在 OTC 买成 AiLGNS 发放。",
+      "en": "The single unified airdrop pool launched on 2026-12-21 (consolidating legacy #/airdrop, #/bonus, and #/weekly; public pool 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2). Users join via 0-gas signature scored across 7 ecological dimensions (Genesis +3/+4, 30d OTC +2/+3, VIP +2/+4, App +2, LP Carpool +2, Primary .ailgns +1, valid referrals +2 each up to +6). Draws use a SHA-256 snapshot plus the +30 future block hash (30% Koi Jackpot + 70% Lucky shares); winners claim within 7 days via Primary Name + DeBox post screenshot (<= 30 DAI auto-passes AI vision for OTC AiLGNS payout).",
+      "ko": "2026-12-21 기존 무료 에어드랍·창세 배당·OTC 주간 랭킹을 대체해 출시된 단일 통합 에어드랍 풀(공개 주소 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)입니다. 7차원 생태계 가중치(창세 +3/+4, 30일 OTC +2/+3, VIP +2/+4, App +2, LP 카풀 +2, 기본 .ailgns +1, 초대 +2·최대 +6)로 0 Gas 참여 후 SHA-256 스냅샷 및 +30 미래 블록 해시 추첨(30% 잉어 대상 + 70% 행운상)을 진행하며, 7일 내 기본 이름 + DeBox 홍보 스크린샷 제출 시 30 DAI 이하는 AI 비전 심사로 즉시 AiLGNS를 지급합니다.",
+      "hi": "2026-12-21 को पुराने #/airdrop, #/bonus और #/weekly को मिलाकर लॉन्च किया गया एकीकृत एयरड्रॉप पूल (सार्वजनिक पता 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)। उपयोगकर्ता 7 इकोसिस्टम वेट (जेनेसिस +3/+4, 30-दिन OTC +2/+3, VIP +2/+4, App +2, LP कारपूल +2, प्राइमरी .ailgns +1, वैध रेफ़रल +2 प्रत्येक अधिकतम +6) के साथ 0-गैस जॉइन करते हैं; SHA-256 स्नैपशॉट व +30 फ्यूचर ब्लॉक हैश ड्रॉ (30% कोई + 70% लकी) के बाद <= 30 DAI क्लेम AI विज़न द्वारा तुरंत पास होकर AiLGNS में मिलते हैं।"
     }
   ]
 }

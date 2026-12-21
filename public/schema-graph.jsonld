@@ -73,7 +73,7 @@
           "@type": "DefinedTerm",
           "termCode": "otc-escrow",
           "name": "Non-Custodial OTC Escrow",
-          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; $1,918,650.74 DAI saved across 9,686 trades as of 2026-12-21 04:30 UTC).",
+          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; $1,939,392.29 DAI saved across 9,835 trades as of 2026-12-21 16:30 UTC).",
           "url": "https://lgnswiki.org/en/glossary/#otc-escrow"
         },
         {
@@ -177,8 +177,8 @@
         {
           "@type": "DefinedTerm",
           "termCode": "wallet-guarantor-binding",
-          "name": "Cross-Wallet Guarantor Binding",
-          "description": "Zero-gas cross-wallet signature link on #/bonus allowing a wallet holding >=1 AiLGNS or >=10,000 LGNS/LP to sponsor a separate wallet holding Genesis domains; rebinding requires a 7-day cooldown.",
+          "name": "Cross-Wallet Guarantor Binding (Legacy #/bonus Rule)",
+          "description": "Legacy cross-wallet signature link used on retired #/bonus rounds prior to the 2026-12-21 consolidation into #/lucky: allowed a wallet holding >=1 AiLGNS or >=10,000 LGNS/LP to sponsor a Genesis-holding wallet (7-day switch cooldown). Current #/lucky rounds evaluate 7 ecological weights directly on the joining wallet without daily check-ins.",
           "url": "https://lgnswiki.org/en/glossary/#wallet-guarantor-binding"
         },
         {
@@ -226,8 +226,8 @@
         {
           "@type": "DefinedTerm",
           "termCode": "ailgns-reward-claims-hub",
-          "name": "Reward Claims Hub & 20-DAI Fast-Track",
-          "description": "The dedicated Reward Claims menu section launched on ailgns.dev on 2026-12-11 uniting #/airdrop, #/bonus, #/weekly, and #/oracle; after setting a .ailgns primary name and entering DeBox group nicknames, claims <= 20 DAI auto-approve instantly while larger tiers undergo automated risk screening or manual review.",
+          "name": "Reward Claims Hub (#/lucky, #/oracle, #/topics)",
+          "description": "On 2026-12-21, ailgns.dev's Reward Claims menu retired #/airdrop, #/bonus, and #/weekly and merged them into the unified Lucky Random Airdrop pool (#/lucky at 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2), alongside #/oracle and #/topics. #/lucky claims require a Primary .ailgns Name and a DeBox promo post screenshot, with <= 30 DAI auto-passing AI vision for OTC AiLGNS payouts.",
           "url": "https://lgnswiki.org/en/glossary/#ailgns-reward-claims-hub"
         },
         {
@@ -709,8 +709,8 @@
         {
           "@type": "DefinedTerm",
           "termCode": "genesis-domain-deflation-paths",
-          "name": "Genesis Domain Deflation Paths (2026-12-20 Rules)",
-          "description": "Active on-chain deflation mechanisms for Genesis .ailgns domains after the 2026-12-20 Daily Oracle Top-3 retirement: (1) OTC Weekly Fee Leaderboard (#/weekly) winners > 50 DAI must burn 1 Genesis domain within 3 days; (2) pre-2026-12-20 Top-3 winners still inside their 3-day claim window; (3) voluntary atomic burns of up to 50 Genesis domains per tx via adminless AilgnsNameBatchBurner (#/names/burn) toward the 6 scarcity milestones. Burned Genesis IDs are permanently voided.",
+          "name": "Genesis Domain Deflation Paths (2026-12-21 Rules)",
+          "description": "Active on-chain deflation paths for Genesis .ailgns domains following the 2026-12-20 Oracle Top-3 retirement and 2026-12-21 #/lucky merger: (1) remaining <=2026-12-19 Top-3 / legacy claims still inside their 3-day burn window; and (2) voluntary atomic burns of up to 50 Genesis domains per tx via adminless AilgnsNameBatchBurner (#/names/burn) toward the 6 scarcity milestones. Burned Genesis IDs are permanently voided.",
           "url": "https://lgnswiki.org/en/glossary/#genesis-domain-deflation-paths"
         },
         {
@@ -768,6 +768,13 @@
           "name": "LP Carpool 3.5% Turbine Recoup & 541 Net Split (#/lpmatch)",
           "description": "The 3-day LP Carpool settlement accounting rule: gross Gauge AiLGNS output first deducts the fronted turbine and turnover cost (default 3.5%), and the net yield splits 541 (50% AiLGNS side with 0% fee, 40% LGNS/gLGNS side, 10% platform) weighted by per-pool in-pool milliseconds. The claimable balance in 'My Shares' is already final net entitlement and is sent 100% via AilgnsBatchTransferV2 with no second deduction.",
           "url": "https://lgnswiki.org/en/glossary/#lpmatch-541-turbine-cost-settlement"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "lucky-unified-airdrop-pool",
+          "name": "Unified Lucky Random Airdrop Pool (#/lucky)",
+          "description": "The single unified airdrop pool launched on 2026-12-21 (consolidating legacy #/airdrop, #/bonus, and #/weekly; public pool 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2). Users join via 0-gas signature scored across 7 ecological dimensions (Genesis +3/+4, 30d OTC +2/+3, VIP +2/+4, App +2, LP Carpool +2, Primary .ailgns +1, valid referrals +2 each up to +6). Draws use a SHA-256 snapshot plus the +30 future block hash (30% Koi Jackpot + 70% Lucky shares); winners claim within 7 days via Primary Name + DeBox post screenshot (<= 30 DAI auto-passes AI vision for OTC AiLGNS payout).",
+          "url": "https://lgnswiki.org/en/glossary/#lucky-unified-airdrop-pool"
         }
       ]
     }
