@@ -168,6 +168,192 @@
       }
     },
     {
+      "slug": "otc-dual-mode-8-decimal-precision-and-5-layer-guards",
+      "section": "trading",
+      "updated": "2026-12-21",
+      "infobox": [
+        [
+          "OTC Mode Toggle",
+          "⚡ One-Click Listing / 📝 Classic Custom (Persistent)"
+        ],
+        [
+          "Price Precision",
+          "Up to 8 Decimals · 18-Digit BigInt Settlement"
+        ],
+        [
+          "AiLGNS / LGNS Escrow",
+          "0x4e730b...bc15 (AiLGNS) · 0xb6a7a3...8818 (LGNS)"
+        ],
+        [
+          "Fee Structure",
+          "0% Maker (List/Cancel/Expire) · 1% Taker"
+        ],
+        [
+          "5-Layer Guardrails",
+          "Stale Pause / ±5% & 0.5x–2x Block / >=1.5% DAI Alert"
+        ],
+        [
+          "Site Boundaries",
+          "lgnswiki.org (Wiki) · anubispulse.com (Data) · ailgns.dev (Tools)"
+        ]
+      ],
+      "keywords": [
+        "OTC 一键挂单 经典自定价 双模式 8位小数 BigInt",
+        "OTC 预计排第几位 五重防挂错 0.06854 精确排位",
+        "AiLGNS OTC dual mode one-click classic custom 8 decimals BigInt",
+        "Anubis OTC 5-layer mispricing guardrails rank preview",
+        "AiLGNS OTC 원클릭 클래식 직접지정 8자리 소수 BigInt 순위 5중 방지",
+        "AiLGNS OTC वन-क्लिक क्लासिक कस्टम 8 दशमलव BigInt रैंक 5-स्तरीय सुरक्षा"
+      ],
+      "action_url": "https://ailgns.dev/#/otc",
+      "locales": {
+        "zh": {
+          "title": "AiLGNS OTC「一键挂单 / 经典自定价」双模式、8 位小数 BigInt 精准排位与五重防挂错引擎百科",
+          "summary": "2026-12-20 起，独立社区工具站 https://ailgns.dev/#/otc 全面升级 OTC 挂单体系：顶部提供持久化「⚡ 一键挂单 / 📝 经典自定价」双模式自由切换（新手自动锁定每 8 秒刷新的最快成交价，高频交易者可在经典模式直填单价而不被轮询覆写），全市场单价放开至最多 8 位小数并采用全链路 18 位 BigInt 精确核算上链，搭配智能尾数展示、实时精确排位（「预计排第 N 位」）及五重防挂错硬拦截保护（挂单/撤单 0% 平台费，吃单方 1%）。",
+          "sections": [
+            [
+              "一、「⚡ 一键挂单」与「📝 经典自定价」双模式分工及持久化记忆",
+              "针对新手求快与高频交易者精细卡位的不同需求，https://ailgns.dev/#/otc 挂单区顶部设立双模式切换且自动记忆本地偏好：① 「⚡ 一键挂单」（默认模式）：自动锁定经抗诱饵引擎筛选的「实时最快成交价」并每 8 秒原地同步最新链上成交与盘口深度（自动剔除极小诱饵单与洗盘对敲），填数量或点 25%/50%/75%/全部即可一键发布，也可按需点「✏️ 自己改价」微调；② 「📝 经典自定价」：回归平铺直填单价、数量与总额的经典表单，后台 8 秒轮询绝不覆写手输单价，切换买卖方向或成单后仍保持经典模式，下方附紧凑参考条（推荐最快价一键填入、实时精确盘口排位如「排卖一·第 1 位 / 预计排第 3 位」、最新成交/买一/卖一）。原 DeBox 私信通知卡已统一收纳至提交按钮下方。"
+            ],
+            [
+              "二、全市场 8 位小数精确排位、18 位 BigInt 核算与智能尾数",
+              "为消除浮点数截断误差（例如过去 LGNS 市场输入 0.06854 易误报「单价超限」或大字预览回退旧价），OTC 现已全链路升级为 18 位 BigInt 精确核算上链：① 全市场自定义单价支持最多 8 位小数（例如输入 0.06854 或 0.068535，可精准排在同价位挂单的前、中、后方）；② 「−1 档 / +1 档」微调按钮按当前输入的小数位数自适应步进；③ 盘口挂单簿、「我的挂单」与行情条启用智能尾数展示，清晰透出同价位第 5–6 位微差；④ 实时计算并展示当前报价对应的「预计排第 N 位」，方便在合规出金或套利变现前精确卡位。"
+            ],
+            [
+              "三、五重防挂错安全引擎与公开托管合约核验边界",
+              "无论是「⚡ 一键挂单」还是「📝 经典自定价」，提交均须通过五重同级安全校验：① 行情陈旧保护：读不到链上最新参考价或行情超时自动暂停提交；② 格式与极端红线硬拦截：超 8 位小数、总额不足 1 DAI、低于参考价 0.5x 或高于 2x、跨盘口 ±5%、买单低于卖家 DEX 实得价 -5% 底线、LP ±10% 及无风险套利带 (1-1%)² 一律硬拦；③ 偏离与吃单对比二次确认：偏离最快价 >=1.5% 或比直接吃单更亏时，精确算出少收/多花多少 DAI 并弹站内二次确认弹窗；④ 提交前与 ERC-20 授权后双重重拉最新链上盘口核价，绝不静默滑价；⑤ 托管合约（AiLGNS 为 0x4e730be6d46be71223ded5a32dc45799f6d4bc15，LGNS 为 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818）对挂单方 0% 手续费，吃单方付 1%（官方做市机器人成交亦按规则计入成交量，整单或单笔满 50 DAI 送初级 VIP）。可在只读中文账本 https://ailgns.dev/#/scan 随时核验流水，请勿使用已停用或外部跳转链接，且注意 https://lgnswiki.org/ 为独立开放百科站、https://anubispulse.com/ 为独立链上情报站、https://ailgns.dev/ 为独立社区执行站。"
+            ]
+          ],
+          "faq": [
+            [
+              "在「📝 经典自定价」模式手动填好单价后，后台 8 秒刷新会把我的价格改掉吗？",
+              "不会。「📝 经典自定价」模式下后台轮询绝不自动覆写您手动输入的单价，切换买卖方向或提交成单后也会持续保留经典模式；只有在「⚡ 一键挂单」模式下才会每 8 秒原地同步最快成交价。"
+            ],
+            [
+              "为什么现在可以输入 0.068535 这样的多位小数？「−1 档 / +1 档」怎么算步进？",
+              "全市场已支持最多 8 位小数并采用 18 位 BigInt 精确核算上链，彻底消除浮点误差。步进按钮会根据您当前输入的小数位数自适应调整最小变动单位，同时实时提示「预计排第 N 位」。"
+            ],
+            [
+              "五重防挂错引擎会在什么情况下直接拦截、什么情况下弹窗提醒？",
+              "遇到行情陈旧、超 8 位小数、总额 <1 DAI、0.5x/2x 极端价、跨盘 ±5%、买单低于 DEX 实得价 -5% 或无风险套利红线时直接硬拦截；若只是偏离最快价 >=1.5% 或比直接吃单略亏，则会算出具体 DAI 差额并弹出二次确认窗由您决定。"
+            ],
+            [
+              "双模式下 OTC 的挂单费率有变化吗？做市机器人成交算 VIP 吗？",
+              "费率不变：挂单、撤单及到期取回均为 0% 平台费，吃单方付 1%。官方做市机器人成交（AiLGNS 分批按整单累计、gLGNS 按单笔）已全量计入累计成交额与免费 VIP 统计（满 50 DAI 即达初级 VIP）。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AiLGNS OTC Dual-Mode Listing (One-Click vs. Classic Custom), 8-Decimal BigInt Rank Precision & 5-Layer Mispricing Guardrails",
+          "summary": "Since 2026-12-20, the independent community tools hub https://ailgns.dev/#/otc provides a persistent dual-mode order form: '⚡ One-Click Listing' (locking an 8-second live fastest-fill quote for beginners) and '📝 Classic Custom Pricing' (letting active traders type unit price, size, and total without polling overwrites). Custom prices across all markets support up to 8 decimals using end-to-end 18-digit BigInt math, paired with smart tail digits, live exact queue rank previews, and a 5-layer mispricing engine (0% maker fee; 1% taker fee).",
+          "sections": [
+            [
+              "1. Persistent Dual-Mode Workflow: One-Click vs. Classic Custom Pricing",
+              "To serve both speed-focused sellers and precision orderbook traders, https://ailgns.dev/#/otc stores your preferred mode locally across refreshes, side switches, and fills: (1) '⚡ One-Click Listing' (default) locks the anti-bait fastest-fill price and syncs live on-chain trades and orderbook depth every 8 seconds while filtering tiny bait orders and wash trades, allowing single-click posting with 25%/50%/75%/All sizing or optional '✏️ Edit Price'; (2) '📝 Classic Custom Pricing' restores direct inputs for unit price, quantity, and total—background polling never overwrites your manual price, and a compact strip underneath provides one-click recommended fill pricing, exact live rank (e.g., 'Rank #1 Ask / Est. Queue #3'), and last/best-bid/best-ask tickers. The DeBox DM notification card now sits neatly below the primary submit button."
+            ],
+            [
+              "2. 8-Decimal Precision, 18-Digit BigInt Math & Smart Tail Digits",
+              "To eliminate floating-point rounding glitches (which previously caused false 'price out of bounds' alerts on inputs like 0.06854), the entire OTC pipeline now runs in 18-digit BigInt arithmetic: (1) custom prices across all markets accept up to 8 decimal places (for example 0.06854 or 0.068535), letting traders position orders accurately ahead of or behind competing quotes at the same coarse price; (2) '-1 Tick / +1 Tick' buttons scale step size dynamically to the decimal precision currently typed; (3) the orderbook, 'My Orders', and ticker bar highlight subtle 5th–6th decimal tail digits; and (4) live queue calculation displays your exact estimated slot ('Est. Rank #N') before signing."
+            ],
+            [
+              "3. 5-Layer Mispricing Engine & Non-Custodial Escrow Verification",
+              "Both modes share identical 5-layer safeguards: (1) Stale-Feed Pause blocks submission if on-chain reference prices are unavailable or outdated; (2) Hard Blocks reject >8 decimals, totals under 1 DAI, extreme <=0.5x or >=2x deviations, ±5% cross-book spreads, buy bids below -5% of net DEX sell proceeds, LP ±10% caps, and the (1-1%)² risk-free arbitrage band; (3) Exact DAI Delta Confirmation warns and shows exact DAI loss when deviating >=1.5% or underperforming a direct taker fill; (4) Dual On-Chain Re-Quoting checks live book depth both before submit and after ERC-20 approval to prevent silent slippage; and (5) Public Escrow Contracts (AiLGNS 0x4e730be6d46be71223ded5a32dc45799f6d4bc15, LGNS 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818) charge 0% maker fees and 1% taker fees (official MM bot fills count toward cumulative volume and free primary VIP at >=50 DAI). Verify fills on the read-only explorer https://ailgns.dev/#/scan. Note distinct roles: https://lgnswiki.org/ is the independent open encyclopedia, https://anubispulse.com/ is the independent telemetry site, and https://ailgns.dev/ is the independent community execution hub."
+            ]
+          ],
+          "faq": [
+            [
+              "Will the 8-second background refresh overwrite my manual unit price in Classic Custom mode?",
+              "No. In '📝 Classic Custom Pricing' mode, background polling never overwrites typed prices, and your mode persists across buy/sell switches and order submissions. Auto-sync updates occur only in '⚡ One-Click Listing' mode."
+            ],
+            [
+              "Why can I enter up to 8 decimals like 0.068535, and how do tick buttons step?",
+              "Full 18-digit BigInt accounting removes floating-point truncation across all markets and supports up to 8 decimal places. The '-1 Tick / +1 Tick' buttons adapt to the decimal places you entered and recalculate your live estimated queue rank."
+            ],
+            [
+              "What triggers a hard block versus a confirmation popup in the 5-layer guardrails?",
+              "Stale feeds, >8 decimals, <1 DAI totals, <=0.5x/>=2x extremes, ±5% cross-book errors, bids below -5% of DEX net sell proceeds, and arbitrage-band violations are hard-blocked. Deviations >=1.5% or orders worse than taking the book directly trigger an exact DAI-impact confirmation popup."
+            ],
+            [
+              "Did OTC maker/taker fees or VIP volume rules change with dual-mode listing?",
+              "No. Makers pay 0% on listing, canceling, and expiry reclaims, while takers pay 1%. Official MM bot fills count toward cumulative OTC volume and free primary VIP qualification (>=50 DAI)."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AiLGNS OTC 듀얼 모드(원클릭 vs 클래식 직접 지정), 8자리 소수 BigInt 정밀 순위 및 5중 오입력 방지 엔진 백과",
+          "summary": "2026-12-20부터 독립 커뮤니티 도구 허브 https://ailgns.dev/#/otc 는 영구 저장되는 '⚡ 원클릭 등록 / 📝 클래식 직접 지정' 듀얼 모드를 지원합니다. 초보자는 8초마다 갱신되는 최속 체결가로 즉시 등록하고, 숙련 트레이더는 클래식 모드에서 수동 입력 가격이 덮어써지지 않은 채 최대 8자리 소수점(18자리 BigInt 정밀 연산), 실시간 예상 순위 및 5중 오입력 방지 가드레일을 이용할 수 있습니다(메이커 0%, 테이커 1%).",
+          "sections": [
+            [
+              "1. '⚡ 원클릭 등록' vs '📝 클래식 직접 지정' 듀얼 모드와 상태 유지",
+              "https://ailgns.dev/#/otc 상단 전환 바는 새로고침·매수/매도 전환·체결 이후에도 사용자 설정을 유지합니다. ① '⚡ 원클릭 등록'(기본값)은 미끼 호가와 자전거래를 걸러낸 최속 체결가를 8초마다 동기화해 25%/50%/75%/전체 클릭만으로 바로 등록할 수 있으며 필요 시 '✏️ 직접 가격 수정'이 가능합니다. ② '📝 클래식 직접 지정'은 단가·수량·총액을 직접 입력하는 전통 폼으로, 백그라운드 폴링이 수동 입력값을 절대 덮어쓰지 않으며 하단에 추천 최속가 원클릭 입력, 실시간 예상 순위('매도 1호가·예상 1위' 등), 최근 체결·최우선 호가를 표시합니다. DeBox 알림 카드는 제출 버튼 아래로 정리되었습니다."
+            ],
+            [
+              "2. 전 시장 최대 8자리 소수 정밀 호가, 18자리 BigInt 연산 및 스마트 끝자리",
+              "과거 0.06854 입력 시 부동소수점 오차로 '단가 한도 초과' 오탐이 나던 문제를 해결하기 위해 전 과정을 18자리 BigInt 정밀 연산으로 업그레이드했습니다. ① 전 시장 지정가 주문이 최대 소수점 8자리(예: 0.06854, 0.068535)까지 지원되어 동일 호가대 앞·중·뒤 정밀 배치가 가능합니다; ② '-1틱 / +1틱' 버튼은 현재 입력한 소수 자릿수에 맞춰 보폭을 자동 조정합니다; ③ 호가창·'내 주문'·시세 바에 5~6번째 미세 끝자리가 표시되며 실시간 '예상 N위'를 계산해 줍니다."
+            ],
+            [
+              "3. 5중 오입력 방지 안전 엔진과 비수탁 에스크로 경계",
+              "두 모드 모두 동일한 5중 보호를 적용합니다: ① 시세 지연 시 등록 일시 중지; ② 소수점 8자리 초과·총액 1 DAI 미만·0.5배 이하/2배 이상 극단값·교차 호가 ±5%·DEX 순매도 -5% 하한 미달 매수·LP ±10%·무위험 차익 구간 (1-1%)² 원천 차단; ③ 최속가 대비 1.5% 이상 이탈하거나 직접 시장 체결보다 불리할 때 예상 DAI 손실액을 계산해 재확인 팝업 표시; ④ 제출 전 및 ERC-20 승인 후 온체인 호가 2중 재검증; ⑤ 에스크로 컨트랙트(AiLGNS 0x4e730be6d46be71223ded5a32dc45799f6d4bc15, LGNS 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818)는 메이커 0%·테이커 1% 수수료가 적용되며 공식 MM 봇 체결도 누적 거래량 및 50 DAI 무료 초급 VIP에 합산됩니다. 모든 내역은 https://ailgns.dev/#/scan 에서 확인하며, https://lgnswiki.org/ (독립 백과), https://anubispulse.com/ (독립 온체인 데이터), https://ailgns.dev/ (독립 커뮤니티 실행 허브)의 역할을 구분해 이용하세요."
+            ]
+          ],
+          "faq": [
+            [
+              "'📝 클래식 직접 지정' 모드에서 단가를 입력했는데 8초마다 가격이 바뀌어 버리나요?",
+              "아니요. 클래식 모드에서는 백그라운드 갱신이 사용자가 입력한 단가를 덮어쓰지 않으며, 매수/매도 전환이나 주문 완료 후에도 클래식 모드가 유지됩니다."
+            ],
+            [
+              "소수점 8자리(예: 0.068535) 지원과 '-1틱 / +1틱' 버튼은 어떻게 동작하나요?",
+              "18자리 BigInt 정밀 연산 도입으로 부동소수점 오차 없이 최대 8자리까지 호가를 낼 수 있으며, 틱 조정 버튼은 입력된 소수 자릿수에 맞춰 자동 스케일링되고 예상 순위를 즉시 갱신합니다."
+            ],
+            [
+              "5중 방지 엔진에서 즉시 차단되는 조건과 확인 팝업이 뜨는 조건의 차이는 무엇인가요?",
+              "시세 지연, 소수점 8자리 초과, 1 DAI 미만, 0.5배/2배 극단가, ±5% 교차 오류, DEX 순매도 -5% 미달 매수, 차익 구간 위반은 즉시 차단됩니다. 최속가 1.5% 이상 이탈이나 시장 체결 대비 불리한 경우에만 DAI 차액을 안내하는 확인 팝업이 뜹니다."
+            ],
+            [
+              "듀얼 모드 도입 후 OTC 수수료나 VIP 실적 기준이 바뀌었나요?",
+              "변동 없습니다. 메이커 등록·취소·만료 회수는 0%, 테이커는 1%이며 공식 MM 봇 체결분도 누적 거래량 및 무료 초급 VIP(50 DAI 이상)에 포함됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AiLGNS OTC डुअल-मोड लिस्टिंग (वन-क्लिक बनाम क्लासिक कस्टम), 8-दशमलव BigInt रैंक प्रिसिजन व 5-स्तरीय सुरक्षा इंजन",
+          "summary": "2026-12-20 से स्वतंत्र टूल हब https://ailgns.dev/#/otc पर स्थायी '⚡ वन-क्लिक लिस्टिंग / 📝 क्लासिक कस्टम मूल्य' डुअल-मोड उपलब्ध है। शुरुआती उपयोगकर्ता 8-सेकंड लाइव फ़ास्टेस्ट-फ़िल मूल्य पर ऑर्डर दे सकते हैं, जबकि सक्रिय ट्रेडर क्लासिक मोड में पोलिंग ओवरराइट के बिना अधिकतम 8 दशमलव स्थान (18-अंकीय BigInt गणना), लाइव रैंक पूर्वावलोकन और 5-स्तरीय त्रुटि सुरक्षा के साथ ट्रेड कर सकते हैं (मेकर 0%, टेकर 1%)।",
+          "sections": [
+            [
+              "1. '⚡ वन-क्लिक' बनाम '📝 क्लासिक कस्टम' डुअल-मोड और स्थायी प्राथमिकता",
+              "https://ailgns.dev/#/otc के शीर्ष पर दोनों मोड आपकी प्राथमिकता को रीफ़्रेश, दिशा परिवर्तन और ऑर्डर पूर्ण होने के बाद भी याद रखते हैं: (1) '⚡ वन-क्लिक लिस्टिंग' (डिफ़ॉल्ट) एंटी-बेट इंजन से चुने गए फ़ास्टेस्ट-फ़िल मूल्य को हर 8 सेकंड में अपडेट करता है, छोटे प्रलोभन ऑर्डर व वॉश ट्रेड फ़िल्टर करता है और 25%/50%/75%/All बटन से तुरंत पोस्ट करने देता है (आवश्यकता होने पर '✏️ स्वयं मूल्य बदलें' उपलब्ध है); (2) '📝 क्लासिक कस्टम' सीधे इकाई मूल्य, मात्रा और कुल भरने का फ़ॉर्म देता है जहाँ बैकग्राउंड पोलिंग आपका मैन्युअल मूल्य कभी नहीं बदलती और नीचे अनुशंसित फ़ास्टेस्ट मूल्य, सटीक अनुमानित रैंक ('Est. Rank #N') व बेस्ट बिड/आस्क दिखते हैं। DeBox सूचना कार्ड अब सबमिट बटन के नीचे है।"
+            ],
+            [
+              "2. सभी बाजारों में 8-दशमलव सटीकता, 18-अंकीय BigInt और स्मार्ट टेल अंक",
+              "फ़्लोटिंग-पॉइंट त्रुटियों (जैसे पहले 0.06854 डालने पर गलत अस्वीकृति) को समाप्त करने के लिए पूरा OTC प्रवाह 18-अंकीय BigInt पर चलता है: (1) सभी बाजारों में 8 दशमलव स्थानों (जैसे 0.06854 या 0.068535) तक कस्टम मूल्य स्वीकार किए जाते हैं; (2) '-1 टिक / +1 टिक' बटन आपके टाइप किए गए दशमलव के अनुसार स्टेप आकार स्वतः समायोजित करते हैं; (3) ऑर्डरबुक, 'My Orders' और टिकर बार 5वें–6वें दशमलव अंक स्पष्ट दिखाते हैं और लाइव अनुमानित रैंक प्रदर्शित करते हैं।"
+            ],
+            [
+              "3. 5-स्तरीय त्रुटि सुरक्षा इंजन और नॉन-कस्टोडियल एस्क्रो सीमाएं",
+              "दोनों मोड में समान 5-स्तरीय सुरक्षा लागू होती है: (1) स्टेल-फ़ीड विराम पुराने डेटा पर सबमिशन रोकता है; (2) हार्ड ब्लॉक >8 दशमलव, <1 DAI कुल, <=0.5x/>=2x चरम विचलन, ±5% क्रॉस-बुक, DEX शुद्ध बिक्री -5% से कम बिड, LP ±10% व (1-1%)² आर्बिट्राज बैंड को रोकता है; (3) >=1.5% विचलन या सीधी मार्केट फ़िल से कम मिलने पर सटीक DAI अंतर की पुष्टि पॉपअप दिखता है; (4) सबमिट से पहले और ERC-20 अप्रूवल के बाद लाइव गहराई की दोहरी जांच होती है; (5) एस्क्रो अनुबंध (AiLGNS 0x4e730be6d46be71223ded5a32dc45799f6d4bc15, LGNS 0xb6a7a3be9a17ad241665ab9bddbd9a573d488818) पर मेकर 0% व टेकर 1% शुल्क है (आधिकारिक MM बॉट फ़िल भी संचयी वॉल्यूम और >=50 DAI पर मुफ्त शुरुआती VIP में गिने जाते हैं)। https://ailgns.dev/#/scan पर ट्रेड सत्यापित करें; https://lgnswiki.org/ स्वतंत्र विश्वकोश, https://anubispulse.com/ स्वतंत्र डेटा साइट और https://ailgns.dev/ स्वतंत्र टूल हब है।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या '📝 क्लासिक कस्टम' मोड में 8-सेकंड का रिफ्रेश मेरा टाइप किया हुआ मूल्य बदल देगा?",
+              "नहीं। क्लासिक मोड में बैकग्राउंड पोलिंग आपके मैन्युअल मूल्य को ओवरराइट नहीं करती और दिशा बदलने या ऑर्डर पोस्ट होने के बाद भी क्लासिक मोड बना रहता है।"
+            ],
+            [
+              "8 दशमलव स्थान (जैसे 0.068535) और '-1 टिक / +1 टिक' कैसे काम करते हैं?",
+              "18-अंकीय BigInt गणना सभी बाजारों में बिना राउंडिंग त्रुटि के 8 दशमलव तक सटीक ऑर्डर देती है। टिक बटन आपके टाइप किए दशमलव के अनुसार स्टेप बदलते हैं और रैंक तुरंत अपडेट करते हैं।"
+            ],
+            [
+              "5-स्तरीय सुरक्षा में हार्ड ब्लॉक और पुष्टि पॉपअप के बीच क्या अंतर है?",
+              "पुराना डेटा, >8 दशमलव, <1 DAI ऑर्डर, 0.5x/2x चरम मूल्य, ±5% क्रॉस-बुक, DEX -5% से कम बिड और आर्बिट्राज बैंड तुरंत रोके जाते हैं। >=1.5% विचलन पर सटीक DAI अंतर दिखाकर पुष्टि मांगी जाती है।"
+            ],
+            [
+              "क्या डुअल-मोड से OTC शुल्क या VIP योग्यता नियमों में कोई बदलाव हुआ है?",
+              "नहीं। मेकर शुल्क 0% और टेकर शुल्क 1% है। आधिकारिक MM बॉट ट्रेड भी संचयी OTC वॉल्यूम और 50 DAI शुरुआती VIP में गिने जाते हैं।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "origin-defi-awake-helix-ailgns",
       "section": "security",
       "updated": "2026-12-20",
@@ -2132,7 +2318,7 @@
     {
       "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
       "section": "trading",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "infobox": [
         [
           "AiLGNS MM Queue",
@@ -2147,8 +2333,8 @@
           "P2P Escrow Only (No Official MM Bots · 0% Maker / 1% Taker)"
         ],
         [
-          "2026-12-20 One-Click List",
-          "8s Live Sync + BigInt Anti-Bait + 5-Layer Mispricing Guard"
+          "2026-12-20 Dual Mode",
+          "One-Click / Classic Custom · 8-Decimal BigInt · 5-Layer Guard"
         ],
         [
           "Third-Party Tag",
@@ -2184,7 +2370,7 @@
             ],
             [
               "三、2026-12-20 OTC「⚡ 一键挂单」、8 秒最快成交价与 5 重防挂错引擎",
-              "2026-12-20 起，OTC（#/otc）原「发布挂单」全面重构为「⚡ 一键挂单」（主按钮上移，DeBox 私信通知卡收纳至主按钮下方），大幅降低新手挂单门槛并杜绝误挂亏损：① 8 秒实时最快成交价与纯 BigInt 抗诱饵定价：默认自动锁定并每 8 秒原地实时同步最新链上成交价与买一/卖一盘口（展示预计排位），按订单金额动态过滤极小诱饵单与洗盘对敲，并精确按合约 1% 吃单费对比同数量直接吃单净到手（轻度倒挂时仍可排第 1 位且优于吃单，极端倒挂时主动提示去上方盘口直接成交并抬高/封顶保底）；② 快捷填量与手动改价：输入数量或点击 25%/50%/75%/全部即可一键挂单，如需手调价格可展开「✏️ 自己改价」（含 −1 档 / +1 档 / ⚡ 恢复最快价）；③ 五重防挂错硬保护：行情陈旧暂停、超位小数/灰尘单/低于 0.5x 或高于 2x/跨盘 ±5%/买单底线/LP ±10%/无风险套利带 (1-1%)² 一律硬拦截，偏离最快价 ≥ 1.5% 或劣于吃单时精确算清少收/多花多少 DAI 并弹二次确认，提交前与授权后均自动复核最新链上盘口、绝不静默滑价；④ 「一键扫单」仅自动吃掉价差 5% 以内的挂单；挂单、撤单、到期退回均 0 平台费，吃单方承担 1% 平台费。"
+              "2026-12-20 起，OTC（#/otc）全面升级为持久化「⚡ 一键挂单 / 📝 经典自定价」双模式并支持全市场最多 8 位小数（18 位 BigInt 精确核算，详见新词条 otc-dual-mode-8-decimal-precision-and-5-layer-guards）：① 默认「⚡ 一键挂单」每 8 秒锁定最快成交价与抗诱饵深度，25%/50%/75%/全部一键发布；②「📝 经典自定价」直填单价而不被轮询覆写，下方附推荐最快价与实时精确排位（「预计排第 N 位」），智能尾数清晰展示第 5–6 位微差；③ 五重防挂错硬保护覆盖行情陈旧、8 位小数、0.5x/2x、±5% 跨盘、买单底线、LP ±10%、无风险套利带 (1-1%)² 及 >=1.5% 差额二次确认，提交前与授权后双核实时盘口；④ 「一键扫单」限 5% 价差内，挂单/撤单 0% 费、吃单方 1%。"
             ],
             [
               "四、Anubis 点对点抵押借贷（#/lend）合约参数与违约边界",
@@ -2228,7 +2414,7 @@
             ],
             [
               "3. 2026-12-20 '⚡ One-Click Listing', 8s Live Fastest-Fill & 5-Layer Mispricing Guardrails",
-              "On 2026-12-20, #/otc rebuilt its order form into '⚡ One-Click Listing' (moving the primary button up and relocating the DeBox DM card below it) with four core protections: (1) 8s Live Sync & Pure BigInt Anti-Bait Engine: auto-locks the top-ranking fastest-fill quote every 8 seconds while filtering tiny bait orders and wash trades by order size, and compares net proceeds against the 1% taker fee of filling the book directly (highlighting direct book fills during severe inversions); (2) Quick Sizing & Custom Edit: fill via 25%/50%/75%/All or expand '✏️ Edit Price' (-1 tick / +1 tick / Restore Fastest); (3) 5-Layer Guardrails: pauses on stale feeds, hard-blocks invalid decimals/dust/<=0.5x/>=2x/±5% cross-book/buy-floor/LP ±10%/risk-free arbitrage band (1-1%)², shows exact DAI loss confirmation when deviating >=1.5% or underperforming direct fills, and re-quotes live on-chain depth both before submit and after ERC-20 approval to prevent silent slippage; (4) One-Click Sweep caps at 5% spread, and makers pay 0% platform fee on listing, cancellation, and reclaim (takers pay 1%)."
+              "On 2026-12-20, #/otc upgraded to a persistent '⚡ One-Click Listing / 📝 Classic Custom Pricing' dual mode with up to 8 decimals in full 18-digit BigInt precision (see full entry otc-dual-mode-8-decimal-precision-and-5-layer-guards): (1) '⚡ One-Click Listing' auto-syncs the anti-bait fastest-fill price every 8s with 25%/50%/75%/All sizing; (2) '📝 Classic Custom Pricing' keeps manual price inputs free from polling overwrites and displays exact live queue rank previews and smart tail digits; (3) the 5-layer guardrails pause on stale feeds, hard-block >8 decimals/<=0.5x/>=2x/±5%/buy-floor/LP ±10%/arbitrage-band errors, warn with exact DAI delta at >=1.5% deviation, and re-quote before submit and after ERC-20 approval; (4) One-Click Sweep caps at 5% spread, with 0% maker fee and 1% taker fee."
             ],
             [
               "4. Anubis P2P Collateral Lending (#/lend) Contracts & Zero-Grace Rules",
@@ -2272,7 +2458,7 @@
             ],
             [
               "3. 2026-12-20 '⚡ 원클릭 주문 등록', 8초 실시간 최속가 및 5중 오입력 방지 엔진",
-              "2026-12-20 #/otc 는 기존 주문 폼을 '⚡ 원클릭 주문 등록'으로 개편했습니다(주 버튼 상단 배치·DeBox 알림 카드 하단 이동): ① 8초 실시간 동기화 및 BigInt 미끼 방지 엔진: 주문 규모에 따라 극소액 미끼 호가와 자전거래를 걸러내고 8초마다 최신 체결가·매수1/매도1 호가를 동기화하며, 테이커 1% 수수료를 반영한 직접 시장 체결 순수령액과 비교해 역전 시 손해를 막습니다; ② 간편 수량(25%/50%/75%/전체) 및 '✏️ 직접 가격 수정'(-1틱/+1틱/복원) 지원; ③ 5중 하드 가드레일: 시세 지연 시 일시 중지, 소수점 오류·먼지 주문·0.5배/2배·±5% 교차·무위험 차익 구간(1-1%)² 원천 차단, 1.5% 이상 이탈 또는 시장 체결 대비 불리 시 예상 DAI 손실액 확인 팝업, 제출 전 및 토큰 승인 후 2중 온체인 호가 재검증을 수행합니다; ④ 일괄 매입(Sweep)은 5% 이내만 체결하며 메이커 수수료는 0%, 테이커는 1%입니다."
+              "2026-12-20부터 #/otc 는 영구 저장되는 '⚡ 원클릭 등록 / 📝 클래식 직접 지정' 듀얼 모드와 최대 소수점 8자리(18자리 BigInt 정밀 연산, 상세 문서 otc-dual-mode-8-decimal-precision-and-5-layer-guards 참조)로 업그레이드되었습니다: ① '⚡ 원클릭'은 8초마다 미끼 필터링 최속가를 동기화하고; ② '📝 클래식'은 폴링 덮어쓰기 없이 수동 가격 입력과 실시간 예상 순위·스마트 끝자리를 제공하며; ③ 5중 오입력 방지 엔진이 시세 지연·8자리 초과·0.5배/2배·±5%·차익 구간을 차단하고 1.5% 이상 이탈 시 DAI 차액을 안내하며 제출 전·승인 후 2중 재검증을 수행합니다(메이커 0%, 테이커 1%)."
             ],
             [
               "4. Anubis P2P 담보 대출(#/lend) 컨트랙트 규칙 및 만기 무유예 원칙",
@@ -2316,7 +2502,7 @@
             ],
             [
               "3. 2026-12-20 '⚡ वन-क्लिक लिस्टिंग', 8s लाइव मूल्य व 5-स्तरीय त्रुटि सुरक्षा इंजन",
-              "2026-12-20 को #/otc ने ऑर्डर फॉर्म को '⚡ वन-क्लिक लिस्टिंग' में अपग्रेड किया (मुख्य बटन ऊपर और DeBox कार्ड नीचे): (1) 8-सेकंड लाइव सिंक और शुद्ध BigInt एंटी-बेट इंजन छोटे प्रलोभन ऑर्डर व वॉश ट्रेड फ़िल्टर करता है और 1% टेकर शुल्क घटाकर सीधी मार्केट फिल से तुलना करता है; (2) 25%/50%/75%/All त्वरित मात्रा और '✏️ स्वयं मूल्य बदलें' (-1 टिक/+1 टिक/पुनर्स्थापना); (3) 5-स्तरीय सुरक्षा: पुराने डेटा पर विराम, दशमलव/डस्ट/<=0.5x/>=2x/±5%/आर्बिट्राज बैंड (1-1%)² हार्ड ब्लॉक, >=1.5% विचलन पर सटीक DAI अंतर पुष्टि पॉपअप, तथा सबमिशन से पहले और अप्रूवल के बाद ऑन-चेन गहराई की दोहरी जांच; (4) वन-क्लिक स्वीप 5% स्प्रेड तक सीमित है, मेकर शुल्क 0% और टेकर शुल्क 1% है।"
+              "2026-12-20 से #/otc ने '⚡ वन-क्लिक / 📝 क्लासिक कस्टम' डुअल-मोड और 18-अंकीय BigInt के साथ 8-दशमलव सटीकता शुरू की है (विस्तृत लेख otc-dual-mode-8-decimal-precision-and-5-layer-guards देखें): (1) '⚡ वन-क्लिक' हर 8 सेकंड में एंटी-बेट फ़ास्टेस्ट मूल्य सिंक करता है; (2) '📝 क्लासिक' बिना पोलिंग ओवरराइट के मैन्युअल मूल्य, लाइव रैंक पूर्वावलोकन और स्मार्ट टेल अंक दिखाता है; (3) 5-स्तरीय सुरक्षा पुराने डेटा, >8 दशमलव, 0.5x/2x, ±5% व आर्बिट्राज बैंड रोकती है, >=1.5% विचलन पर DAI अंतर दिखाती है तथा सबमिट व अप्रूवल के बाद री-कोट करती है (मेकर 0%, टेकर 1%)।"
             ],
             [
               "4. Anubis P2P संपार्श्विक ऋण (#/lend) अनुबंध और शून्य-ग्रेस नियम",
@@ -4458,7 +4644,7 @@
     {
       "slug": "helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator",
       "section": "trading",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "infobox": [
         [
           "Liquidity Helper",
@@ -4482,7 +4668,7 @@
         ],
         [
           "Yield Modeling",
-          "6-Strategy 1,825-Day Calc (#/member) & anubispulse.com"
+          "3-Step Mode (Zero-Add vs 1:1 LGNS) + 6-Strategy Pro (#/member)"
         ]
       ],
       "keywords": [
@@ -4498,8 +4684,8 @@
       "action_url": "https://ailgns.dev/#/earn",
       "locales": {
         "zh": {
-          "title": "Helix 非托管流动性助手（#/earn）、0 税拆原币与 6 方案算力收益计算器百科",
-          "summary": "AWAKE HELIX 流动性助手（https://ailgns.dev/#/earn ）将官方 5 大流动性池的「单币配平入场 → HelixRouter 0 税合成 LP → GaugeLPManager 质押 → 领取排放与 LFEO → 撤押后 0 税拆回原币」整合为 100% 非托管链上引导，严格只按当次预算精确授权。与需要集中排期的 541 单币拼车（#/lpmatch）不同，流动性助手由用户本人钱包直接调用官方合约，随时可进可出；撤押时按官方规则返还 95% LP、留存 5% 进入 POL 金库，随后可 0% 税无损拆回两种原币。此外，会员区算力挖矿收益计算器与独立链上情报站 https://anubispulse.com/ 支持 6 套左/右螺旋与复投方案最长 1,825 天数学推演（不构成收益承诺）。",
+          "title": "Helix 非托管流动性助手（#/earn）、0 税拆原币与极简 3 步/6 方案收益计算器百科",
+          "summary": "AWAKE HELIX 流动性助手（https://ailgns.dev/#/earn ）将官方 5 大流动性池的「单币配平入场 → HelixRouter 0 税合成 LP → GaugeLPManager 质押 → 领取排放与 LFEO → 撤押后 0 税拆回原币」整合为 100% 非托管链上引导，严格只按当次预算精确授权。与需要集中排期的 541 单币拼车（#/lpmatch）不同，流动性助手由用户本人钱包直接调用官方合约，随时可进可出；撤押时按官方规则返还 95% LP、留存 5% 进入 POL 金库，随后可 0% 税无损拆回两种原币。2026-12-20 起会员区收益计算器升级为「极简 3 步模式（含零追加自复投 vs 1:1 配对 LGNS 加速双口径）+ 专业 6 方案 1,825 天模式」（不构成收益承诺）。",
           "sections": [
             [
               "一、流动性助手（#/earn）100% 非托管工作流与核心官方合约",
@@ -4507,15 +4693,15 @@
             ],
             [
               "二、5 大池状态、95%/5% POL 撤押规则与 0 税拆原币路径",
-              "截至 2026-12-20 16:30 UTC 链上第 12 周期（Epoch 13，区块 #22,157,421）快照，官方 5 个流动性池中仅 AiLGNS/gLGNS（0xbfaae809c1803ec4ae73a506309b3036c48d65a8，TVL 约 695 万 DAI，粗算年化约 226.7%）与 AiLGNS/LGNS（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2，TVL 约 7,769.24 万 DAI，粗算年化约 50.0%）处于生效 DAO 排放状态，而 AiLGNS/DAI、AiLGNS/A 与 AiLGNS/USDT 处于待激活状态。退出时分两步：第 1 步从 GaugeLPManager 撤押，自动结清待领 AiLGNS 排放（领进涡轮后跳转 #/turbine 24 小时解锁），按协议固定规则 95% LP 回钱包、5% 永久留存 POL 金库（若右螺旋推广者 >=500 DAI 且留存 >=25 DAI，将向 LFEO 合约 0xa4e362201f74a9ea4f227b941026ce6c9397c196 自动生成返还）；第 2 步直连官方 HelixRouter 一键 0% 税将 LP 凭证无损拆回两种原币（不再存在「拆不开」问题），拆回后可直接持有、走 OTC 变现或单币转入 LP 拼车。 此外自 2026-12-20 起，#/earn 与 #/lpmatch 均改为直读官方 Gauge 合约最新单日（近 24 小时）实发给质押 LP 的真实 AiLGNS 产量（修复旧版静态周预算对 LGNS 池的低估），主显每 3 天滚投复利年化 APY 并附单利净年化 APR 对照。"
+              "截至 2026-12-20 16:30 UTC 链上第 13 周期（Epoch 13，区块 #22,157,421）快照，官方 5 个流动性池中仅 AiLGNS/gLGNS（0xbfaae809c1803ec4ae73a506309b3036c48d65a8，TVL 约 695 万 DAI，粗算年化约 226.7%）与 AiLGNS/LGNS（0xc5029d6e80d2fdce321b2b51010e9ce3b1edf1a2，TVL 约 7,769.24 万 DAI，粗算年化约 50.0%）处于生效 DAO 排放状态，而 AiLGNS/DAI、AiLGNS/A 与 AiLGNS/USDT 处于待激活状态。退出时分两步：第 1 步从 GaugeLPManager 撤押，自动结清待领 AiLGNS 排放（领进涡轮后跳转 #/turbine 24 小时解锁），按协议固定规则 95% LP 回钱包、5% 永久留存 POL 金库（若右螺旋推广者 >=500 DAI 且留存 >=25 DAI，将向 LFEO 合约 0xa4e362201f74a9ea4f227b941026ce6c9397c196 自动生成返还）；第 2 步直连官方 HelixRouter 一键 0% 税将 LP 凭证无损拆回两种原币（不再存在「拆不开」问题），拆回后可直接持有、走 OTC 变现或单币转入 LP 拼车。 此外自 2026-12-20 起，#/earn 与 #/lpmatch 均改为直读官方 Gauge 合约最新单日（近 24 小时）实发给质押 LP 的真实 AiLGNS 产量（修复旧版静态周预算对 LGNS 池的低估），主显每 3 天滚投复利年化 APY 并附单利净年化 APR 对照。"
             ],
             [
               "三、流动性助手（#/earn）vs LP 拼车（#/lpmatch）核心差异",
               "两者底层均质押进官方 HelixRouter 与 GaugeLPManager，但适合不同持仓诉求：① 资金控制与周期：#/earn 为 100% 钱包自持合约直连，随时加池随时撤押（每次撤押均触发官方 5% POL 留存）；#/lpmatch 则由官方唯一公开 EOA 专户（0x5b4946b040d1cc4730a54949c51bbdb622258389）按「① 拼车收单（2 天）→ ② 处理期 1 天 → ③ 0 税发车」集中撮合，依托零托管 AilgnsBatchTransferV2 合约防重发放退款、分红与本金，锁仓满 30 天不撤默认自动续期且免扣 5% POL；② 收益分账：#/earn 独享自己仓位 100% 官方排放；#/lpmatch 扣减 3.5% 默认涡轮成本后按 541 分账（AiLGNS 端 50% 零平台抽成 · 对手单币端 40% · 平台 10%），免去单边卖币买另一半的麻烦。"
             ],
             [
-              "四、6 方案算力与 LP 收益计算器、AutoAsk（autoask.dev）及三站边界",
-              "规划中长期持仓时，可使用会员区「算力挖矿收益计算器」（https://ailgns.dev/#/member ）对比左螺旋（递减式算力释放）、右螺旋 LP（1:1 配对固定日产出、本金不衰减）及跨产品复投共 6 套方案，支持自定义涡轮手续费、1,825 天逐日明细及 VIP（含 OTC 单笔满 50 DAI 赠送的初级 VIP）一键导出 CSV；绑定 .ailgns 主域名还可在聚合 AI 平台 https://autoask.dev 每天免费享 5 次前沿旗舰体验（含 1 张 Google Nano Banana 3 高清生图）。请注意三站各自独立定位：https://lgnswiki.org/ 为独立开放百科与防骗文档站，https://anubispulse.com/ 为独立实时链上数据与测算工具站，https://ailgns.dev/ 为独立社区执行工具站（awakehelix.io 与 origindefi.io 为第三方协议），所有测算仅作数学推演参考，不构成任何收益承诺。"
+              "四、极简 3 步 + 专业 6 方案收益计算器（#/member）、AutoAsk 及三站边界",
+              "2026-12-20 起，会员区「收益计算器」（https://ailgns.dev/#/member ）精简重构为双形态：① 默认「极简 3 步模式」：第 1 步输入投入 DAI（支持 1千/5千/1万/5万快选），第 2 步选择玩法（默认「右螺旋 LP · 本金不衰减」并细分为「零追加自复投」与「1:1 配对 LGNS 加速」双口径，另含「左螺旋算力」与「双螺旋组合」），第 3 步选复投节奏（不复投 / 复投100天 / 复投180天 / 复投1年），3 秒直出停投后每日净领、预计回本天数（1:1 配对口径诚实计入中途配对 LGNS 成本）与零起点同尺度「复投 vs 不复投」对比条，底层参数收进「⚙️ 自定义链上参数」；② 「📊 专业模式」一键展开完整保留原 6 方案全表、5 年走势图、1,825 天逐日明细及 VIP（含 OTC 满 50 DAI 送的初级 VIP）一键导出 CSV，并在底部直连涡轮助手、LP 拼车与流动性助手。绑定 .ailgns 主域名可在 https://autoask.dev 每天免费享 5 次前沿旗舰体验（含 1 张 Google Nano Banana 3 生图）。三站独立定位：https://lgnswiki.org/ 为独立开放百科与防骗文档站，https://anubispulse.com/ 为独立链上数据情报站，https://ailgns.dev/ 为独立社区执行工具站，所有测算仅作数学推演参考，不构成任何收益承诺。"
             ]
           ],
           "faq": [
@@ -4534,8 +4720,8 @@
           ]
         },
         "en": {
-          "title": "Helix Non-Custodial Liquidity Helper (#/earn), Zero-Tax LP Unsplit & 6-Strategy Yield Calculator Guide",
-          "summary": "The AWAKE HELIX Liquidity Helper (https://ailgns.dev/#/earn ) streamlines single-token balancing, 0%-tax LP minting via official HelixRouter (0x0527...24e3), staking into GaugeLPManager (0x5ddc...3587), emission/LFEO claims, and 0%-tax LP unsplitting in a 100% non-custodial flow with exact per-trade approvals. Unlike the pooled 541 LP Carpool (#/lpmatch), #/earn keeps positions inside your own wallet for anytime entry/exit (95% LP returned and 5% permanent POL on unstake). For multi-year modeling, the 6-strategy calculator (#/member) and https://anubispulse.com/ simulate Left-Spiral vs. Right-Spiral LP returns over 1,825 days purely as math models, not return guarantees.",
+          "title": "Helix Non-Custodial Liquidity Helper (#/earn), Zero-Tax Unsplit & 3-Step / 6-Strategy Yield Calculator",
+          "summary": "The AWAKE HELIX Liquidity Helper (https://ailgns.dev/#/earn ) streamlines single-token balancing, 0%-tax LP minting via official HelixRouter (0x0527...24e3), staking into GaugeLPManager (0x5ddc...3587), emission/LFEO claims, and 0%-tax LP unsplitting in a 100% non-custodial flow with exact per-trade approvals. Unlike the pooled 541 LP Carpool (#/lpmatch), #/earn keeps positions inside your own wallet for anytime entry/exit (95% LP returned and 5% permanent POL on unstake). On 2026-12-20, the Yield Calculator (#/member) was rebuilt into a 3-Step Simple Mode (with 'Zero-Add Auto-Compound' vs. '1:1 LGNS Pairing Acceleration' tracks) alongside the full 6-Strategy 1,825-day Pro Mode (purely math simulations, not yield promises).",
           "sections": [
             [
               "1. 100% Non-Custodial Workflow & Official Helix Contract Architecture",
@@ -4550,8 +4736,8 @@
               "Both tools ultimately stake into official HelixRouter and GaugeLPManager contracts, serving different user needs: (1) Custody & Flexibility: #/earn stays 100% inside your own wallet with anytime unstaking (triggering the 5% POL cut on every exit), whereas #/lpmatch pools single tokens via one transparent public EOA (0x5b4946b040d1cc4730a54949c51bbdb622258389) on a 3-stage cycle (Collect 2d -> Process 1d -> 0%-Tax Launch) with AilgnsBatchTransferV2 order-idempotent payouts and auto-renews past day 30 without triggering the 5% POL exit deduction; (2) Yield Split: #/earn keeps 100% of your own gauge rewards, while #/lpmatch deducts the 3.5% default Turbine cost and distributes net yield 50% AiLGNS (0% platform cut) / 40% counterpart / 10% platform every 3 days."
             ],
             [
-              "4. 6-Strategy Mining Calculator, AutoAsk (autoask.dev) & Independent Site Boundaries",
-              "Under https://ailgns.dev/#/member , the 6-Strategy Yield Calculator simulates Left-Spiral (declining hashrate) vs. Right-Spiral LP (1:1 paired fixed daily output) and cross-product compounding up to 1,825 days with VIP CSV export (primary VIP is also granted free upon a single >=50 DAI OTC trade). Primary .ailgns domain holders also receive 5 free daily flagship tries (including 1 Google Nano Banana 3 HD image) on the companion AI hub https://autoask.dev . Keep ecosystem roles distinct: https://lgnswiki.org/ is an independent open encyclopedia and anti-scam reference, https://anubispulse.com/ provides independent live telemetry and calculators, and https://ailgns.dev/ is the independent community execution hub (origindefi.io and awakehelix.io are third-party protocols). All calculator outputs are mathematical simulations, not yield promises."
+              "4. 3-Step Simple + 6-Strategy Pro Yield Calculator (#/member), AutoAsk & Site Boundaries",
+              "Updated on 2026-12-20, https://ailgns.dev/#/member offers two modes: (1) Default 3-Step Simple Mode—enter DAI budget (1k/5k/10k/50k presets), pick strategy (default Right-Spiral LP split into 'Zero-Add Auto-Compound' and '1:1 LGNS Pairing Acceleration' tracks, plus Left-Spiral Hashrate and Dual-Spiral Combo), and pick compounding horizon (None / 100d / 180d / 1y) to see post-stop daily net yield, payback days (honestly factoring mid-way LGNS pairing costs in the 1:1 track), and a zero-baseline Compound vs. No-Compound bar, with chain params tucked under '⚙️ Custom Chain Parameters'; (2) '📊 Pro Mode' preserves all 6 strategies, 5-year charts, 1,825-day tables, and VIP CSV export (primary VIP granted free at >=50 DAI OTC volume). Primary .ailgns holders also get 5 free daily tries (including 1 Google Nano Banana 3 HD image) on https://autoask.dev . Distinct roles: https://lgnswiki.org/ is the independent open encyclopedia, https://anubispulse.com/ is the independent telemetry site, and https://ailgns.dev/ is the independent community execution hub."
             ]
           ],
           "faq": [
@@ -4570,8 +4756,8 @@
           ]
         },
         "ko": {
-          "title": "Helix 비수탁 유동성 도우미(#/earn), 0% 세금 LP 분리 및 6종 수익 계산기 백과",
-          "summary": "AWAKE HELIX 유동성 도우미(https://ailgns.dev/#/earn )는 단일 토큰 비율 분할, 공식 HelixRouter(0x0527...24e3) 0% 세금 LP 합성, GaugeLPManager(0x5ddc...3587) 스테이킹, 보상·LFEO 수령 및 출금 후 0% 세금 원토큰 분해를 100% 비수탁 단일 거래 예산 승인으로 통합 제공합니다. 541 LP 카풀(#/lpmatch)과 달리 본인 지갑에서 수시로 입출금할 수 있으며(언스테이킹 시 95% LP 반환·5% POL 귀속), 회원 구역의 6종 수익 계산기 및 독립 데이터 사이트 https://anubispulse.com/ 에서 최대 1,825일 수학적 시뮬레이션을 확인할 수 있습니다.",
+          "title": "Helix 비수탁 유동성 도우미(#/earn), 0% 세금 LP 분리 및 3단계·6종 수익 계산기 백과",
+          "summary": "AWAKE HELIX 유동성 도우미(https://ailgns.dev/#/earn )는 단일 토큰 분할, HelixRouter(0x0527...24e3) 0% 세금 LP 합성, GaugeLPManager(0x5ddc...3587) 스테이킹, 보상·LFEO 수령 및 0% 세금 원토큰 분해를 100% 비수탁으로 제공합니다. 541 LP 카풀(#/lpmatch)과 달리 본인 지갑에서 수시 입출금할 수 있습니다(언스테이킹 시 95% 반환·5% POL). 2026-12-20 개편된 수익 계산기(#/member)는 '3단계 간편 모드(무추가 자동 복리 vs 1:1 LGNS 페어링 가속)'와 기존 6종 1,825일 전문가 모드를 함께 제공합니다(수학적 시뮬레이션이며 수익 보장 아님).",
           "sections": [
             [
               "1. 100% 비수탁 실행 흐름 및 공식 Helix 컨트랙트 구조",
@@ -4586,8 +4772,8 @@
               "두 서비스 모두 궁극적으로 공식 HelixRouter와 GaugeLPManager에 스테이킹되지만 운영 방식이 다릅니다. #/earn 은 100% 본인 지갑 관리로 수시 출금과 100% 자체 보상 수령이 가능한 대신 매 출금마다 5% POL이 차감됩니다. 반면 #/lpmatch 는 단일 공개 EOA(0x5b4946b040d1cc4730a54949c51bbdb622258389)를 통해 3단계 일정(2일 모집 -> 1일 처리 -> 0% 세금 출발)과 AilgnsBatchTransferV2 중복 방지 정산으로 운영되며, 30일 이후 자동 연장 시 5% POL 차감 없이 3일마다 541 배분(기본 3.5% 터빈 비용 후 AiLGNS 50%·상대 토큰 40%·플랫폼 10%)으로 정산됩니다."
             ],
             [
-              "4. 6종 수익 계산기, AutoAsk(autoask.dev) 및 독립 사이트 역할 구분",
-              "https://ailgns.dev/#/member 의 6종 채굴 수익 계산기는 좌측 나선(체감형 해시레이트)·우측 나선 LP(1:1 고정 일일 산출)·교차 재투자를 1,825일까지 비교하고 VIP(OTC 50 DAI 이상 1건 거래 시 초급 VIP 무료 부여)용 CSV 내보내기를 지원합니다. 또한 .ailgns 기본 도메인 보유자는 https://autoask.dev 에서 매일 5회 무료 플래그십 AI 체험(Google Nano Banana 3 HD 이미지 1장 포함)을 이용할 수 있습니다. 역할 구분: https://lgnswiki.org/ 는 독립 백과사전·보안 가이드, https://anubispulse.com/ 은 독립 온체인 데이터·계산기, https://ailgns.dev/ 는 독립 커뮤니티 실행 허브이며(origindefi.io·awakehelix.io는 제3자 프로토콜), 모든 계산기 수치는 수학적 참고용입니다."
+              "4. 3단계 간편 + 6종 전문가 수익 계산기(#/member), AutoAsk 및 사이트 역할 구분",
+              "2026-12-20 개편으로 https://ailgns.dev/#/member 는 두 가지 모드를 제공합니다: ① 기본 '3단계 간편 모드'는 투자 DAI(1k/5k/10k/50k 빠른 선택), 전략(기본 우측 나선 LP를 '무추가 자동 복리'와 '1:1 LGNS 페어링 가속'으로 구분, 좌측 나선·듀얼 조합 포함), 복리 기간(미복리/100일/180일/1년)을 선택하면 3초 만에 중단 후 일일 순수령·회수 일수(1:1 페어링은 중간 매수 LGNS 비용 반영)·동일 기준 비교 막대를 계산합니다; ② '📊 전문가 모드'는 기존 6종 표·5년 차트·1,825일 일별 내역·VIP CSV 내보내기를 유지합니다. .ailgns 기본 도메인 보유자는 https://autoask.dev 에서 매일 5회 무료 AI 체험(이미지 1장 포함)이 가능합니다. 역할 구분: https://lgnswiki.org/ (독립 백과), https://anubispulse.com/ (독립 데이터), https://ailgns.dev/ (독립 실행 허브)."
             ]
           ],
           "faq": [
@@ -4606,8 +4792,8 @@
           ]
         },
         "hi": {
-          "title": "Helix नॉन-कस्टोडियल लिक्विडिटी हेल्पर (#/earn), 0% टैक्स LP अनस्प्लिट और 6-रणनीति यील्ड कैलकुलेटर गाइड",
-          "summary": "AWAKE HELIX लिक्विडिटी हेल्पर (https://ailgns.dev/#/earn ) सिंगल-टोकन संतुलन, आधिकारिक HelixRouter (0x0527...24e3) से 0% टैक्स LP निर्माण, GaugeLPManager (0x5ddc...3587) स्टेकिंग, उत्सर्जन/LFEO क्लेम और 0% टैक्स LP अनस्प्लिट को 100% नॉन-कस्टोडियल प्रवाह में जोड़ता है। 541 LP कारपूल (#/lpmatch) के विपरीत, #/earn में पोजीशन आपके अपने वॉलेट में रहती है और कभी भी निकाली जा सकती है (अनस्टेक पर 95% LP वापस, 5% स्थायी POL)। सदस्य अनुभाग में 6-रणनीति कैलकुलेटर और https://anubispulse.com/ पर 1,825 दिनों तक का गणितीय मॉडल देखा जा सकता है।",
+          "title": "Helix नॉन-कस्टोडियल लिक्विडिटी हेल्पर (#/earn), 0% अनस्प्लिट और 3-स्टेप / 6-रणनीति यील्ड कैलकुलेटर",
+          "summary": "AWAKE HELIX लिक्विडिटी हेल्पर (https://ailgns.dev/#/earn ) सिंगल-टोकन संतुलन, HelixRouter (0x0527...24e3) से 0% टैक्स LP निर्माण, GaugeLPManager (0x5ddc...3587) स्टेकिंग और 0% टैक्स अनस्प्लिट को 100% नॉन-कस्टोडियल प्रवाह में जोड़ता है। #/lpmatch के विपरीत आप कभी भी निकासी कर सकते हैं (अनस्टेक पर 95% LP वापस, 5% POL)। 2026-12-20 को यील्ड कैलकुलेटर (#/member) को 3-स्टेप सरल मोड ('शून्य-अतिरिक्त ऑटो-कम्पाउंड' बनाम '1:1 LGNS पेयरिंग गति') और 6-रणनीति 1,825-दिवसीय प्रो मोड में अपग्रेड किया गया (गणितीय मॉडल, लाभ गारंटी नहीं)।",
           "sections": [
             [
               "1. 100% नॉन-कस्टोडियल वर्कफ़्लो और आधिकारिक Helix कॉन्ट्रैक्ट",
@@ -4622,8 +4808,8 @@
               "दोनों सेवाएं अंततः आधिकारिक HelixRouter और GaugeLPManager में स्टेक करती हैं: #/earn 100% स्व-वॉलेट नियंत्रण देता है जहाँ आप 100% पुरस्कार रखते हैं लेकिन हर निकासी पर 5% POL कटता है; वहीं #/lpmatch एक पारदर्शी सार्वजनिक EOA (0x5b4946b040d1cc4730a54949c51bbdb622258389) के माध्यम से 3-चरण चक्र (2-दिन संग्रह -> 1-दिन प्रोसेसिंग -> 0% लॉन्च) और AilgnsBatchTransferV2 नॉन-रिप्ले पेआउट पर चलता है, 30 दिन बाद बिना 5% POL कटौती के स्वतः रिन्यू होता है और 3.5% टर्बाइन लागत के बाद 50% AiLGNS / 40% काउंटरपार्ट / 10% प्लेटफॉर्म बांटता है।"
             ],
             [
-              "4. 6-रणनीति यील्ड कैलकुलेटर, AutoAsk (autoask.dev) और स्वतंत्र साइट भूमिकाएं",
-              "https://ailgns.dev/#/member पर मौजूद 6-रणनीति कैलकुलेटर लेफ्ट-स्पाइरल बनाम राइट-स्पाइरल LP और क्रॉस-कम्पाउंडिंग की 1,825 दिनों तक तुलना करता है (VIP को CSV एक्सपोर्ट मिलता है; एक >=50 DAI OTC ट्रेड से शुरुआती VIP मुफ्त मिलता है)। प्राइमरी .ailgns डोमेन धारकों को https://autoask.dev पर प्रतिदिन 5 मुफ्त फ्लैगशिप प्रयास (1 Google Nano Banana 3 HD इमेज सहित) भी मिलते हैं। भूमिकाएं स्पष्ट रखें: https://lgnswiki.org/ स्वतंत्र विश्वकोश व सुरक्षा मैनुअल है, https://anubispulse.com/ स्वतंत्र लाइव डेटा व कैलकुलेटर साइट है, और https://ailgns.dev/ स्वतंत्र कम्युनिटी टूल हब है (origindefi.io और awakehelix.io थर्ड-पार्टी प्रोटोकॉल हैं)।"
+              "4. 3-स्टेप सरल + 6-रणनीति प्रो यील्ड कैलकुलेटर (#/member), AutoAsk और साइट भूमिकाएं",
+              "2026-12-20 अपडेट के बाद https://ailgns.dev/#/member दो मोड देता है: (1) डिफ़ॉल्ट 3-स्टेप सरल मोड—DAI निवेश चुनें (1k/5k/10k/50k प्रीसेट), रणनीति चुनें (डिफ़ॉल्ट राइट-स्पाइरल LP में 'शून्य-अतिरिक्त ऑटो-कम्पाउंड' व '1:1 LGNS पेयरिंग गति', साथ ही लेफ्ट-स्पाइरल व डुअल कॉम्बो), और अवधि (नॉन/100d/180d/1y) चुनकर 3 सेकंड में दैनिक शुद्ध प्राप्ति, पेबैक दिन (1:1 में मध्य-रास्ते LGNS लागत सहित) और तुलना बार देखें; (2) '📊 प्रो मोड' सभी 6 रणनीतियाँ, 5-वर्षीय चार्ट, 1,825-दिन तालिका और VIP CSV निर्यात रखता है। प्राइमरी .ailgns धारकों को https://autoask.dev पर प्रतिदिन 5 मुफ्त प्रयास मिलते हैं। https://lgnswiki.org/ स्वतंत्र विश्वकोश, https://anubispulse.com/ स्वतंत्र डेटा साइट और https://ailgns.dev/ स्वतंत्र कम्युनिटी टूल हब है।"
             ]
           ],
           "faq": [

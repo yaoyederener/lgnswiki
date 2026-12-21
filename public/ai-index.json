@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-21T00:36:35Z",
+  "updated_utc": "2026-12-21T01:17:57Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,9 +14,9 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 164,
-  "total_glossary_terms": 100,
-  "total_security_threats": 55,
+  "total_articles": 168,
+  "total_glossary_terms": 102,
+  "total_security_threats": 56,
   "articles": [
     {
       "lang": "zh",
@@ -34,6 +34,24 @@
         "Anubis Chain hard fork checklist",
         "아누비스 프렐류드 하드포크 사용자 주의사항",
         "Anubis Prelude हार्ड फोर्क उपयोगकर्ता सावधानियां"
+      ]
+    },
+    {
+      "lang": "zh",
+      "slug": "otc-dual-mode-8-decimal-precision-and-5-layer-guards",
+      "section": "trading",
+      "updated": "2026-12-21",
+      "title": "AiLGNS OTC「一键挂单 / 经典自定价」双模式、8 位小数 BigInt 精准排位与五重防挂错引擎百科",
+      "summary": "2026-12-20 起，独立社区工具站 https://ailgns.dev/#/otc 全面升级 OTC 挂单体系：顶部提供持久化「⚡ 一键挂单 / 📝 经典自定价」双模式自由切换（新手自动锁定每 8 秒刷新的最快成交价，高频交易者可在经典模式直填单价而不被轮询覆写），全市场单价放开至最多 8 位小数并采用全链路 18 位 BigInt 精确核算上链，搭配智能尾数展示、实时精确排位（「预计排第 N 位」）及五重防挂错硬拦截保护（挂单/撤单 0% 平台费，吃单方 1%）。",
+      "url": "https://lgnswiki.org/zh/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "OTC 一键挂单 经典自定价 双模式 8位小数 BigInt",
+        "OTC 预计排第几位 五重防挂错 0.06854 精确排位",
+        "AiLGNS OTC dual mode one-click classic custom 8 decimals BigInt",
+        "Anubis OTC 5-layer mispricing guardrails rank preview",
+        "AiLGNS OTC 원클릭 클래식 직접지정 8자리 소수 BigInt 순위 5중 방지",
+        "AiLGNS OTC वन-क्लिक क्लासिक कस्टम 8 दशमलव BigInt रैंक 5-स्तरीय सुरक्षा"
       ]
     },
     {
@@ -226,7 +244,7 @@
       "lang": "zh",
       "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
       "section": "trading",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "title": "OTC 官方做市队列（600 额度）、第三方套利程序识别、最快成交推荐价与点对点借贷规则百科",
       "summary": "在独立社区工具站 https://ailgns.dev/#/otc 与只读中文账本 https://ailgns.dev/#/scan 中，OTC 成交对手方分为普通点对点挂单、官方做市机器人队列（AiLGNS 3 台合计 600 额度 AilgnsSplitSellQueue 与 gLGNS 双向 6+6 GlgnsInstantMM）及外部「第三方程序 / 第三方合约」三类。本词条客观拆解这三类做市与吃单主体的链上边界、2026-12-20 重磅升级的「⚡ 一键挂单 + 8 秒实时最快成交价 + 纯 BigInt 抗诱饵与 5 重防挂错引擎」及 -5%～+5% 价格护栏，以及 #/lend 点对点抵押借贷（无价格强平、到期无宽限期）的完整合约参数。lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上数据情报站。",
       "url": "https://lgnswiki.org/zh/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
@@ -440,9 +458,9 @@
       "lang": "zh",
       "slug": "helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator",
       "section": "trading",
-      "updated": "2026-12-20",
-      "title": "Helix 非托管流动性助手（#/earn）、0 税拆原币与 6 方案算力收益计算器百科",
-      "summary": "AWAKE HELIX 流动性助手（https://ailgns.dev/#/earn ）将官方 5 大流动性池的「单币配平入场 → HelixRouter 0 税合成 LP → GaugeLPManager 质押 → 领取排放与 LFEO → 撤押后 0 税拆回原币」整合为 100% 非托管链上引导，严格只按当次预算精确授权。与需要集中排期的 541 单币拼车（#/lpmatch）不同，流动性助手由用户本人钱包直接调用官方合约，随时可进可出；撤押时按官方规则返还 95% LP、留存 5% 进入 POL 金库，随后可 0% 税无损拆回两种原币。此外，会员区算力挖矿收益计算器与独立链上情报站 https://anubispulse.com/ 支持 6 套左/右螺旋与复投方案最长 1,825 天数学推演（不构成收益承诺）。",
+      "updated": "2026-12-21",
+      "title": "Helix 非托管流动性助手（#/earn）、0 税拆原币与极简 3 步/6 方案收益计算器百科",
+      "summary": "AWAKE HELIX 流动性助手（https://ailgns.dev/#/earn ）将官方 5 大流动性池的「单币配平入场 → HelixRouter 0 税合成 LP → GaugeLPManager 质押 → 领取排放与 LFEO → 撤押后 0 税拆回原币」整合为 100% 非托管链上引导，严格只按当次预算精确授权。与需要集中排期的 541 单币拼车（#/lpmatch）不同，流动性助手由用户本人钱包直接调用官方合约，随时可进可出；撤押时按官方规则返还 95% LP、留存 5% 进入 POL 金库，随后可 0% 税无损拆回两种原币。2026-12-20 起会员区收益计算器升级为「极简 3 步模式（含零追加自复投 vs 1:1 配对 LGNS 加速双口径）+ 专业 6 方案 1,825 天模式」（不构成收益承诺）。",
       "url": "https://lgnswiki.org/zh/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/",
       "action_url": "https://ailgns.dev/#/earn",
       "keywords": [
@@ -845,6 +863,24 @@
     },
     {
       "lang": "en",
+      "slug": "otc-dual-mode-8-decimal-precision-and-5-layer-guards",
+      "section": "trading",
+      "updated": "2026-12-21",
+      "title": "AiLGNS OTC Dual-Mode Listing (One-Click vs. Classic Custom), 8-Decimal BigInt Rank Precision & 5-Layer Mispricing Guardrails",
+      "summary": "Since 2026-12-20, the independent community tools hub https://ailgns.dev/#/otc provides a persistent dual-mode order form: '⚡ One-Click Listing' (locking an 8-second live fastest-fill quote for beginners) and '📝 Classic Custom Pricing' (letting active traders type unit price, size, and total without polling overwrites). Custom prices across all markets support up to 8 decimals using end-to-end 18-digit BigInt math, paired with smart tail digits, live exact queue rank previews, and a 5-layer mispricing engine (0% maker fee; 1% taker fee).",
+      "url": "https://lgnswiki.org/en/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "OTC 一键挂单 经典自定价 双模式 8位小数 BigInt",
+        "OTC 预计排第几位 五重防挂错 0.06854 精确排位",
+        "AiLGNS OTC dual mode one-click classic custom 8 decimals BigInt",
+        "Anubis OTC 5-layer mispricing guardrails rank preview",
+        "AiLGNS OTC 원클릭 클래식 직접지정 8자리 소수 BigInt 순위 5중 방지",
+        "AiLGNS OTC वन-क्लिक क्लासिक कस्टम 8 दशमलव BigInt रैंक 5-स्तरीय सुरक्षा"
+      ]
+    },
+    {
+      "lang": "en",
       "slug": "origin-defi-awake-helix-ailgns",
       "section": "security",
       "updated": "2026-12-20",
@@ -1033,7 +1069,7 @@
       "lang": "en",
       "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
       "section": "trading",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "title": "OTC Official 3-Bot MM Queues (600 Cap), Third-Party Arbitrage Bots, Fastest-Fill Pricing & P2P Lending Rules",
       "summary": "Across the independent community tools hub https://ailgns.dev/#/otc and read-only explorer https://ailgns.dev/#/scan, OTC counterparties fall into three distinct categories: standard peer-to-peer makers/takers, official non-custodial market-making contracts (AilgnsSplitSellQueue with 600 AiLGNS capacity across 3 bots and GlgnsInstantMM with 6+6 gLGNS two-way depth), and external 'Third-Party Program / Third-Party Contract' arbitrage callers. This encyclopedia entry details their on-chain execution boundaries, the 2026-12-20 upgrade to '⚡ One-Click Listing' (8s live sync, pure BigInt anti-bait pricing, and 5-layer mispricing guardrails), and the fixed-term P2P collateral lending rules at #/lend. lgnswiki.org is an independent open encyclopedia; anubispulse.com provides independent on-chain telemetry.",
       "url": "https://lgnswiki.org/en/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
@@ -1247,9 +1283,9 @@
       "lang": "en",
       "slug": "helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator",
       "section": "trading",
-      "updated": "2026-12-20",
-      "title": "Helix Non-Custodial Liquidity Helper (#/earn), Zero-Tax LP Unsplit & 6-Strategy Yield Calculator Guide",
-      "summary": "The AWAKE HELIX Liquidity Helper (https://ailgns.dev/#/earn ) streamlines single-token balancing, 0%-tax LP minting via official HelixRouter (0x0527...24e3), staking into GaugeLPManager (0x5ddc...3587), emission/LFEO claims, and 0%-tax LP unsplitting in a 100% non-custodial flow with exact per-trade approvals. Unlike the pooled 541 LP Carpool (#/lpmatch), #/earn keeps positions inside your own wallet for anytime entry/exit (95% LP returned and 5% permanent POL on unstake). For multi-year modeling, the 6-strategy calculator (#/member) and https://anubispulse.com/ simulate Left-Spiral vs. Right-Spiral LP returns over 1,825 days purely as math models, not return guarantees.",
+      "updated": "2026-12-21",
+      "title": "Helix Non-Custodial Liquidity Helper (#/earn), Zero-Tax Unsplit & 3-Step / 6-Strategy Yield Calculator",
+      "summary": "The AWAKE HELIX Liquidity Helper (https://ailgns.dev/#/earn ) streamlines single-token balancing, 0%-tax LP minting via official HelixRouter (0x0527...24e3), staking into GaugeLPManager (0x5ddc...3587), emission/LFEO claims, and 0%-tax LP unsplitting in a 100% non-custodial flow with exact per-trade approvals. Unlike the pooled 541 LP Carpool (#/lpmatch), #/earn keeps positions inside your own wallet for anytime entry/exit (95% LP returned and 5% permanent POL on unstake). On 2026-12-20, the Yield Calculator (#/member) was rebuilt into a 3-Step Simple Mode (with 'Zero-Add Auto-Compound' vs. '1:1 LGNS Pairing Acceleration' tracks) alongside the full 6-Strategy 1,825-day Pro Mode (purely math simulations, not yield promises).",
       "url": "https://lgnswiki.org/en/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/",
       "action_url": "https://ailgns.dev/#/earn",
       "keywords": [
@@ -1652,6 +1688,24 @@
     },
     {
       "lang": "ko",
+      "slug": "otc-dual-mode-8-decimal-precision-and-5-layer-guards",
+      "section": "trading",
+      "updated": "2026-12-21",
+      "title": "AiLGNS OTC 듀얼 모드(원클릭 vs 클래식 직접 지정), 8자리 소수 BigInt 정밀 순위 및 5중 오입력 방지 엔진 백과",
+      "summary": "2026-12-20부터 독립 커뮤니티 도구 허브 https://ailgns.dev/#/otc 는 영구 저장되는 '⚡ 원클릭 등록 / 📝 클래식 직접 지정' 듀얼 모드를 지원합니다. 초보자는 8초마다 갱신되는 최속 체결가로 즉시 등록하고, 숙련 트레이더는 클래식 모드에서 수동 입력 가격이 덮어써지지 않은 채 최대 8자리 소수점(18자리 BigInt 정밀 연산), 실시간 예상 순위 및 5중 오입력 방지 가드레일을 이용할 수 있습니다(메이커 0%, 테이커 1%).",
+      "url": "https://lgnswiki.org/ko/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "OTC 一键挂单 经典自定价 双模式 8位小数 BigInt",
+        "OTC 预计排第几位 五重防挂错 0.06854 精确排位",
+        "AiLGNS OTC dual mode one-click classic custom 8 decimals BigInt",
+        "Anubis OTC 5-layer mispricing guardrails rank preview",
+        "AiLGNS OTC 원클릭 클래식 직접지정 8자리 소수 BigInt 순위 5중 방지",
+        "AiLGNS OTC वन-क्लिक क्लासिक कस्टम 8 दशमलव BigInt रैंक 5-स्तरीय सुरक्षा"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "origin-defi-awake-helix-ailgns",
       "section": "security",
       "updated": "2026-12-20",
@@ -1840,7 +1894,7 @@
       "lang": "ko",
       "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
       "section": "trading",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "title": "OTC 공식 마켓메이킹 큐(600 한도), 제3자 차익거래 프로그램, 최속 체결 추천가 및 P2P 대출 백과",
       "summary": "독립 커뮤니티 도구 허브 https://ailgns.dev/#/otc 와 읽기 전용 탐색기 https://ailgns.dev/#/scan 에서 OTC 거래 상대방은 일반 P2P 메이커/테이커, 공식 비수탁 마켓메이킹 컨트랙트(AiLGNS 3대 합산 600 한도 AilgnsSplitSellQueue 및 gLGNS 양방향 6+6 GlgnsInstantMM), 외부 '제3자 프로그램 / 제3자 컨트랙트'로 나뉩니다. 본 문서는 각 주체의 온체인 권한 경계와 2026-12-20 '⚡ 원클릭 주문 등록(8초 실시간 동기화·순수 BigInt 미끼 필터링·5중 오입력 방지 엔진)' 및 #/lend P2P 담보 대출 규칙을 정리합니다. lgnswiki.org는 독립 백과사전이며 anubispulse.com은 독립 온체인 데이터 허브입니다.",
       "url": "https://lgnswiki.org/ko/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
@@ -2054,9 +2108,9 @@
       "lang": "ko",
       "slug": "helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator",
       "section": "trading",
-      "updated": "2026-12-20",
-      "title": "Helix 비수탁 유동성 도우미(#/earn), 0% 세금 LP 분리 및 6종 수익 계산기 백과",
-      "summary": "AWAKE HELIX 유동성 도우미(https://ailgns.dev/#/earn )는 단일 토큰 비율 분할, 공식 HelixRouter(0x0527...24e3) 0% 세금 LP 합성, GaugeLPManager(0x5ddc...3587) 스테이킹, 보상·LFEO 수령 및 출금 후 0% 세금 원토큰 분해를 100% 비수탁 단일 거래 예산 승인으로 통합 제공합니다. 541 LP 카풀(#/lpmatch)과 달리 본인 지갑에서 수시로 입출금할 수 있으며(언스테이킹 시 95% LP 반환·5% POL 귀속), 회원 구역의 6종 수익 계산기 및 독립 데이터 사이트 https://anubispulse.com/ 에서 최대 1,825일 수학적 시뮬레이션을 확인할 수 있습니다.",
+      "updated": "2026-12-21",
+      "title": "Helix 비수탁 유동성 도우미(#/earn), 0% 세금 LP 분리 및 3단계·6종 수익 계산기 백과",
+      "summary": "AWAKE HELIX 유동성 도우미(https://ailgns.dev/#/earn )는 단일 토큰 분할, HelixRouter(0x0527...24e3) 0% 세금 LP 합성, GaugeLPManager(0x5ddc...3587) 스테이킹, 보상·LFEO 수령 및 0% 세금 원토큰 분해를 100% 비수탁으로 제공합니다. 541 LP 카풀(#/lpmatch)과 달리 본인 지갑에서 수시 입출금할 수 있습니다(언스테이킹 시 95% 반환·5% POL). 2026-12-20 개편된 수익 계산기(#/member)는 '3단계 간편 모드(무추가 자동 복리 vs 1:1 LGNS 페어링 가속)'와 기존 6종 1,825일 전문가 모드를 함께 제공합니다(수학적 시뮬레이션이며 수익 보장 아님).",
       "url": "https://lgnswiki.org/ko/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/",
       "action_url": "https://ailgns.dev/#/earn",
       "keywords": [
@@ -2459,6 +2513,24 @@
     },
     {
       "lang": "hi",
+      "slug": "otc-dual-mode-8-decimal-precision-and-5-layer-guards",
+      "section": "trading",
+      "updated": "2026-12-21",
+      "title": "AiLGNS OTC डुअल-मोड लिस्टिंग (वन-क्लिक बनाम क्लासिक कस्टम), 8-दशमलव BigInt रैंक प्रिसिजन व 5-स्तरीय सुरक्षा इंजन",
+      "summary": "2026-12-20 से स्वतंत्र टूल हब https://ailgns.dev/#/otc पर स्थायी '⚡ वन-क्लिक लिस्टिंग / 📝 क्लासिक कस्टम मूल्य' डुअल-मोड उपलब्ध है। शुरुआती उपयोगकर्ता 8-सेकंड लाइव फ़ास्टेस्ट-फ़िल मूल्य पर ऑर्डर दे सकते हैं, जबकि सक्रिय ट्रेडर क्लासिक मोड में पोलिंग ओवरराइट के बिना अधिकतम 8 दशमलव स्थान (18-अंकीय BigInt गणना), लाइव रैंक पूर्वावलोकन और 5-स्तरीय त्रुटि सुरक्षा के साथ ट्रेड कर सकते हैं (मेकर 0%, टेकर 1%)।",
+      "url": "https://lgnswiki.org/hi/wiki/otc-dual-mode-8-decimal-precision-and-5-layer-guards/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "OTC 一键挂单 经典自定价 双模式 8位小数 BigInt",
+        "OTC 预计排第几位 五重防挂错 0.06854 精确排位",
+        "AiLGNS OTC dual mode one-click classic custom 8 decimals BigInt",
+        "Anubis OTC 5-layer mispricing guardrails rank preview",
+        "AiLGNS OTC 원클릭 클래식 직접지정 8자리 소수 BigInt 순위 5중 방지",
+        "AiLGNS OTC वन-क्लिक क्लासिक कस्टम 8 दशमलव BigInt रैंक 5-स्तरीय सुरक्षा"
+      ]
+    },
+    {
+      "lang": "hi",
       "slug": "origin-defi-awake-helix-ailgns",
       "section": "security",
       "updated": "2026-12-20",
@@ -2647,7 +2719,7 @@
       "lang": "hi",
       "slug": "otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending",
       "section": "trading",
-      "updated": "2026-12-20",
+      "updated": "2026-12-21",
       "title": "OTC आधिकारिक 3-बॉट MM क्यू (600 सीमा), थर्ड-पार्टी आर्बिट्राज बॉट, फ़ास्टेस्ट-फ़िल मूल्य व P2P ऋण नियम",
       "summary": "स्वतंत्र टूल हब https://ailgns.dev/#/otc और रीड-ओनली एक्सप्लोरर https://ailgns.dev/#/scan में OTC प्रतिपक्ष तीन श्रेणियों में आते हैं: सामान्य P2P मेकर/टेकर, आधिकारिक नॉन-कस्टोडियल MM अनुबंध (AilgnsSplitSellQueue 600 क्षमता व GlgnsInstantMM 6+6 gLGNS) और बाहरी 'थर्ड-पार्टी प्रोग्राम'। यह लेख इनकी ऑन-चेन सीमाएं, 2026-12-20 का नया '⚡ वन-क्लिक लिस्टिंग (8-सेकंड लाइव सिंक + BigInt एंटी-बेट + 5-स्तरीय त्रुटि सुरक्षा इंजन)' और #/lend निश्चित-अवधि P2P ऋण नियम समझाता है। lgnswiki.org स्वतंत्र विश्वकोश है और anubispulse.com स्वतंत्र डेटा पोर्टल है।",
       "url": "https://lgnswiki.org/hi/wiki/otc-mm-queues-third-party-bots-fastest-fill-and-p2p-lending/",
@@ -2861,9 +2933,9 @@
       "lang": "hi",
       "slug": "helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator",
       "section": "trading",
-      "updated": "2026-12-20",
-      "title": "Helix नॉन-कस्टोडियल लिक्विडिटी हेल्पर (#/earn), 0% टैक्स LP अनस्प्लिट और 6-रणनीति यील्ड कैलकुलेटर गाइड",
-      "summary": "AWAKE HELIX लिक्विडिटी हेल्पर (https://ailgns.dev/#/earn ) सिंगल-टोकन संतुलन, आधिकारिक HelixRouter (0x0527...24e3) से 0% टैक्स LP निर्माण, GaugeLPManager (0x5ddc...3587) स्टेकिंग, उत्सर्जन/LFEO क्लेम और 0% टैक्स LP अनस्प्लिट को 100% नॉन-कस्टोडियल प्रवाह में जोड़ता है। 541 LP कारपूल (#/lpmatch) के विपरीत, #/earn में पोजीशन आपके अपने वॉलेट में रहती है और कभी भी निकाली जा सकती है (अनस्टेक पर 95% LP वापस, 5% स्थायी POL)। सदस्य अनुभाग में 6-रणनीति कैलकुलेटर और https://anubispulse.com/ पर 1,825 दिनों तक का गणितीय मॉडल देखा जा सकता है।",
+      "updated": "2026-12-21",
+      "title": "Helix नॉन-कस्टोडियल लिक्विडिटी हेल्पर (#/earn), 0% अनस्प्लिट और 3-स्टेप / 6-रणनीति यील्ड कैलकुलेटर",
+      "summary": "AWAKE HELIX लिक्विडिटी हेल्पर (https://ailgns.dev/#/earn ) सिंगल-टोकन संतुलन, HelixRouter (0x0527...24e3) से 0% टैक्स LP निर्माण, GaugeLPManager (0x5ddc...3587) स्टेकिंग और 0% टैक्स अनस्प्लिट को 100% नॉन-कस्टोडियल प्रवाह में जोड़ता है। #/lpmatch के विपरीत आप कभी भी निकासी कर सकते हैं (अनस्टेक पर 95% LP वापस, 5% POL)। 2026-12-20 को यील्ड कैलकुलेटर (#/member) को 3-स्टेप सरल मोड ('शून्य-अतिरिक्त ऑटो-कम्पाउंड' बनाम '1:1 LGNS पेयरिंग गति') और 6-रणनीति 1,825-दिवसीय प्रो मोड में अपग्रेड किया गया (गणितीय मॉडल, लाभ गारंटी नहीं)।",
       "url": "https://lgnswiki.org/hi/wiki/helix-liquidity-helper-zero-tax-unsplit-and-yield-calculator/",
       "action_url": "https://ailgns.dev/#/earn",
       "keywords": [

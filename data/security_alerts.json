@@ -1320,6 +1320,30 @@
         "ठग जेनेसिस बर्न नियमों या gLGNS शुल्क (2% कॉन्ट्रैक्ट टैक्स + 1% टेकर शुल्क) से जुड़े सवाल पूछने वाले यूज़र्स को DM कर 'आंतरिक ज़ीरो-शुल्क चैनल', 'गलती से बर्न हुए जेनेसिस की रिकवरी' का झांसा देकर टोकन या डोमेन निजी पते पर मँगवाते हैं।",
         "बचाव: (1) डोमेन बर्न और पुरस्कार क्लेम केवल https://ailgns.dev/#/names/burn व आधिकारिक पेज पर खुद करें—बर्न हुआ जेनेसिस डोमेन कभी वापस नहीं आता; (2) कोई बाहरी कॉन्ट्रैक्ट gLGNS का 2% टैक्स माफ नहीं कर सकता, और खरीदार से 1% OTC शुल्क दिलवाने के लिए https://ailgns.dev/#/otc/glgns पर खुद लिमिट सेल ऑर्डर (0% मेकर शुल्क) लगाएं।"
       ]
+    },
+    {
+      "id": "fake-prelude-airdrop-and-oracle-consolation-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「Prelude 硬分叉快照领币」与「预言家包中前 3 名安慰奖代投」诈骗",
+        "针对 2026-12-20 每日预言家取消每日前三 20 DAI 安慰奖与 2026-12-21 Anubis Prelude 硬分叉升级，骗子借机搭建「Prelude 硬分叉快照空投 / 钱包补签验证」钓鱼站诱导输入助记词或签署无限授权，并在私聊兜售「内幕稳中每日预言家前 3 名 20 DAI 安慰奖」或假代烧创世名。",
+        "防骗核验：① Prelude 硬分叉为协议层节点升级，绝无任何“领新币”或“快照签名”入口；② 每日预言家自 2026-12-20 起已正式取消每日前三 20 DAI 安慰奖，仅 4 位小数全猜中的神算子平分 100% 奖池；③ 一律只通过 https://ailgns.dev/#/scan 只读核验状态，切勿向陌生链接签名、交出助记词或转账。"
+      ],
+      "en": [
+        "Fake \"Prelude Hard-Fork Snapshot Airdrop\" & \"Guaranteed Top-3 Oracle Consolation\" Scams",
+        "Exploiting the 2026-12-20 Daily Oracle rule change and the 2026-12-21 Anubis Prelude hard fork, attackers promote fake \"Prelude snapshot claim / wallet re-verification\" phishing sites to steal seed phrases or unlimited ERC-20 approvals, or sell \"guaranteed Top-3 (20 DAI) Daily Oracle picks\" via direct messages.",
+        "Defense: (1) Protocol hard forks never require claiming new tokens or signing snapshot verifications; (2) the 20 DAI Top-3 Daily Oracle consolation prize was officially discontinued on 2026-12-20—only exact 4-decimal matches split 100% of the super pool; (3) verify chain state read-only at https://ailgns.dev/#/scan and never sign unknown prompts or share seed phrases."
+      ],
+      "ko": [
+        "가짜 \"Prelude 하드포크 스냅샷 에어드롭\" 및 \"예언가 상위 3위 보장 대리 베팅\" 사기",
+        "2026-12-20 데일리 오라클 개편과 2026-12-21 Anubis Prelude 하드포크를 악용해 사기꾼들이 \"하드포크 스냅샷 클레임 / 지갑 재인증\" 피싱 링크로 니모닉과 무제한 승인을 탈취하거나, 개인 메시지로 \"매일 예언가 상위 3위 20 DAI 위로금 확정 예측\"을 판매합니다.",
+        "방어 수칙: ① 프로토콜 하드포크에는 별도 토큰 클레임이나 스냅샷 서명 절차가 없습니다; ② 20 DAI 상위 3위 위로금은 2026-12-20부로 공식 폐지되어 소수점 4자리 완전 일치자만 100% 풀을 나눕니다; ③ 반드시 https://ailgns.dev/#/scan 에서만 읽기 전용으로 확인하고 출처 불명 링크 서명을 거부하세요."
+      ],
+      "hi": [
+        "नकली \"Prelude हार्ड-फ़ोर्क स्नैपशॉट एयरड्रॉप\" और \"गारंटीड टॉप-3 ऑरेकल सांत्वना पुरस्कार\" घोटाला",
+        "2026-12-20 डेली ऑरेकल नियम बदलाव और 2026-12-21 Anubis Prelude हार्ड फ़ोर्क का फायदा उठाकर ठग \"हार्ड-फ़ोर्क स्नैपशॉट क्लेम / वॉलेट री-वेरिफ़िकेशन\" फ़िशिंग साइट से सीड वाक्यांश या असीमित अप्रूवल चुराते हैं, या DM में \"गारंटीड टॉप-3 (20 DAI) ऑरेकल पिक\" बेचते हैं।",
+        "बचाव: (1) प्रोटोकॉल हार्ड फ़ोर्क में कभी नया टोकन क्लेम या स्नैपशॉट हस्ताक्षर नहीं होता; (2) 20 DAI टॉप-3 सांत्वना पुरस्कार 2026-12-20 से बंद हो चुका है—केवल सटीक 4-दशमलव मिलान वाले 100% पूल बांटते हैं; (3) हमेशा https://ailgns.dev/#/scan पर रीड-ओनली जांच करें और अज्ञात लिंक पर हस्ताक्षर न करें।"
+      ]
     }
   ]
 }

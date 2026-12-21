@@ -726,6 +726,20 @@
           "name": "Pure BigInt Anti-Bait & Wash-Trade Filter (#/otc)",
           "description": "Pure BigInt anti-bait pricing filter launched with #/otc '⚡ One-Click Listing' on 2026-12-20: dynamically filters tiny bait quotes and wash-trade orders scaled by order size, compares net proceeds against filling the orderbook with the 1% taker fee, and syncs live every 8s to prevent mispriced postings.",
           "url": "https://lgnswiki.org/en/glossary/#otc-bait-order-filter"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "otc-dual-mode-8-decimals",
+          "name": "OTC Dual-Mode Listing & 8-Decimal BigInt Precision (#/otc)",
+          "description": "Persistent dual-mode OTC order flow launched on 2026-12-20 at https://ailgns.dev/#/otc: users toggle between '⚡ One-Click Listing' (8s live fastest-fill sync) and '📝 Classic Custom Pricing' (manual price protected from polling overwrites with live estimated rank). All markets support up to 8 decimals via end-to-end 18-digit BigInt math and adaptive tick buttons.",
+          "url": "https://lgnswiki.org/en/glossary/#otc-dual-mode-8-decimals"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "yield-calculator-3step-dual-track",
+          "name": "3-Step Yield Calculator (Zero-Add Auto-Compound vs. 1:1 LGNS Pairing)",
+          "description": "Streamlined 3-step simulator launched on 2026-12-20 at https://ailgns.dev/#/member: after entering a DAI budget and selecting Right-Spiral LP, users compare 'Zero-Add Auto-Compound' against '1:1 LGNS Pairing Acceleration' (honestly factoring mid-way LGNS pairing costs) with a zero-baseline bar, while '📊 Pro Mode' retains all 6 strategies and 1,825-day tables. Math reference only, not a return guarantee.",
+          "url": "https://lgnswiki.org/en/glossary/#yield-calculator-3step-dual-track"
         }
       ]
     }

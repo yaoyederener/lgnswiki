@@ -800,6 +800,22 @@
       "en": "Pure BigInt anti-bait pricing filter launched with #/otc '⚡ One-Click Listing' on 2026-12-20: dynamically filters tiny bait quotes and wash-trade orders scaled by order size, compares net proceeds against filling the orderbook with the 1% taker fee, and syncs live every 8s to prevent mispriced postings.",
       "ko": "2026-12-20 #/otc '⚡ 원클릭 주문'과 함께 도입된 순수 BigInt 미끼·가장매매 필터 엔진: 주문 규모에 따라 소액 미끼 주문과 자전 거래를 동적으로 걸러내고, 1% 테이커 수수료 기준 직접 체결 순수령액과 비교해 8초마다 최빠른 체결가를 보정해 손실 등록을 방지합니다.",
       "hi": "2026-12-20 को #/otc '⚡ वन-क्लिक लिस्टिंग' के साथ शुरू किया गया शुद्ध BigInt एंटी-बेट और वॉश-ट्रेड फ़िल्टर: ऑर्डर के आकार के अनुसार छोटे प्रलोभन (bait) और वॉश-ट्रेड ऑर्डर हटाता है, 1% टेकर शुल्क के बाद सीधे ऑर्डरबुक से मिलने वाली शुद्ध राशि की तुलना करता है, और हर 8 सेकंड में लाइव सिंक करता है।"
+    },
+    {
+      "id": "otc-dual-mode-8-decimals",
+      "term": "OTC Dual-Mode Listing & 8-Decimal BigInt Precision (#/otc)",
+      "zh": "2026-12-20 在 https://ailgns.dev/#/otc 上线的持久化双模式挂单与高精度核算机制：支持「⚡ 一键挂单」（每 8 秒锁定最快成交价）与「📝 经典自定价」（轮询不覆写手填单价并实时显示预计排第 N 位），全市场单价放开至最多 8 位小数且采用全链路 18 位 BigInt 精确上链，「−1 档 / +1 档」自适应输入小数位步进。",
+      "en": "Persistent dual-mode OTC order flow launched on 2026-12-20 at https://ailgns.dev/#/otc: users toggle between '⚡ One-Click Listing' (8s live fastest-fill sync) and '📝 Classic Custom Pricing' (manual price protected from polling overwrites with live estimated rank). All markets support up to 8 decimals via end-to-end 18-digit BigInt math and adaptive tick buttons.",
+      "ko": "2026-12-20 https://ailgns.dev/#/otc 에 도입된 듀얼 모드 호가 및 정밀 연산 체계: '⚡ 원클릭 등록'(8초 최속가 동기화)과 '📝 클래식 직접 지정'(폴링 덮어쓰기 방지 및 실시간 예상 순위 표시)을 전환할 수 있으며, 전 시장 최대 소수점 8자리와 18자리 BigInt 정밀 연산을 지원합니다.",
+      "hi": "2026-12-20 को https://ailgns.dev/#/otc पर लॉन्च की गई स्थायी डुअल-मोड लिस्टिंग व सटीक प्रणाली: '⚡ वन-क्लिक लिस्टिंग' (8-सेकंड लाइव सिंक) और '📝 क्लासिक कस्टम मूल्य' (बिना पोलिंग ओवरराइट के लाइव रैंक पूर्वावलोकन) के बीच स्विच किया जा सकता है, और सभी बाजारों में 18-अंकीय BigInt के साथ 8 दशमलव तक मूल्य समर्थित हैं।"
+    },
+    {
+      "id": "yield-calculator-3step-dual-track",
+      "term": "3-Step Yield Calculator (Zero-Add Auto-Compound vs. 1:1 LGNS Pairing)",
+      "zh": "2026-12-20 在 https://ailgns.dev/#/member 上线的极简 3 步收益测算模型：输入 DAI 本金并选择「右螺旋 LP · 本金不衰减」时，提供「零追加自复投」与「1:1 配对 LGNS 加速」（诚实计入中途配对 LGNS 成本）双口径及零起点对比条，同时一键保留「📊 专业模式」6 方案 1,825 天明细；仅作数学推演参考，不构成收益承诺。",
+      "en": "Streamlined 3-step simulator launched on 2026-12-20 at https://ailgns.dev/#/member: after entering a DAI budget and selecting Right-Spiral LP, users compare 'Zero-Add Auto-Compound' against '1:1 LGNS Pairing Acceleration' (honestly factoring mid-way LGNS pairing costs) with a zero-baseline bar, while '📊 Pro Mode' retains all 6 strategies and 1,825-day tables. Math reference only, not a return guarantee.",
+      "ko": "2026-12-20 https://ailgns.dev/#/member 에 도입된 3단계 간편 시뮬레이터: DAI 투자금 입력 후 우측 나선 LP 선택 시 '무추가 자동 복리'와 '1:1 LGNS 페어링 가속'(중간 LGNS 매수 비용 반영)을 동일 기준 막대로 비교하며, '📊 전문가 모드'에서 기존 6종 1,825일 상세표를 유지합니다(수학적 참고용).",
+      "hi": "2026-12-20 को https://ailgns.dev/#/member पर लॉन्च 3-स्टेप सरल सिम्युलेटर: DAI बजट और राइट-स्पाइरल LP चुनने पर 'शून्य-अतिरिक्त ऑटो-कम्पाउंड' और '1:1 LGNS पेयरिंग गति' (मध्य-रास्ते LGNS लागत सहित) की तुलना मिलती है, जबकि '📊 प्रो मोड' सभी 6 रणनीतियों और 1,825-दिन तालिका को सुरक्षित रखता है (केवल गणितीय मॉडल)।"
     }
   ]
 }
