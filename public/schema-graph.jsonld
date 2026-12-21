@@ -754,6 +754,20 @@
           "name": "Anubis Chart Clone Filter & Sell-Tax Audit (#/chart)",
           "description": "On-chain safety defense built into Anubis Chart (https://ailgns.dev/#/chart): reading directly from Anubis Chain (ID 6714) archive nodes and Swap logs, it automatically filters out same-ticker spoofed clone pools while displaying multi-timeframe K-lines, Top 20 holder distribution, and contract sell-tax / counterfeit-token warnings.",
           "url": "https://lgnswiki.org/en/glossary/#anubis-chart-honeypot-and-clone-filter"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns-domain-target-address-vs-primary-name",
+          "name": ".ailgns Target Address vs. Primary Name (#/names)",
+          "description": "Target Address is forward resolution (which 0x address a .ailgns name resolves to), whereas Primary Name is reverse resolution (displaying a 0x wallet as that .ailgns name across OTC, #/scan, Oracle, Airdrop, and Inbox). Changing the target address alone never activates a Primary Name—you must explicitly click 'Set as My Primary Name' at https://ailgns.dev/#/names.",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns-domain-target-address-vs-primary-name"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "lpmatch-541-turbine-cost-settlement",
+          "name": "LP Carpool 3.5% Turbine Recoup & 541 Net Split (#/lpmatch)",
+          "description": "The 3-day LP Carpool settlement accounting rule: gross Gauge AiLGNS output first deducts the fronted turbine and turnover cost (default 3.5%), and the net yield splits 541 (50% AiLGNS side with 0% fee, 40% LGNS/gLGNS side, 10% platform) weighted by per-pool in-pool milliseconds. The claimable balance in 'My Shares' is already final net entitlement and is sent 100% via AilgnsBatchTransferV2 with no second deduction.",
+          "url": "https://lgnswiki.org/en/glossary/#lpmatch-541-turbine-cost-settlement"
         }
       ]
     }

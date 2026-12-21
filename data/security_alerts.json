@@ -1392,6 +1392,30 @@
         "2026-12-20 डेली ऑरेकल नियम बदलाव और 2026-12-21 Anubis Prelude हार्ड फ़ोर्क का फायदा उठाकर ठग \"हार्ड-फ़ोर्क स्नैपशॉट क्लेम / वॉलेट री-वेरिफ़िकेशन\" फ़िशिंग साइट से सीड वाक्यांश या असीमित अप्रूवल चुराते हैं, या DM में \"गारंटीड टॉप-3 (20 DAI) ऑरेकल पिक\" बेचते हैं।",
         "बचाव: (1) प्रोटोकॉल हार्ड फ़ोर्क में कभी नया टोकन क्लेम या स्नैपशॉट हस्ताक्षर नहीं होता; (2) 20 DAI टॉप-3 सांत्वना पुरस्कार 2026-12-20 से बंद हो चुका है—केवल सटीक 4-दशमलव मिलान वाले 100% पूल बांटते हैं; (3) हमेशा https://ailgns.dev/#/scan पर रीड-ओनली जांच करें और अज्ञात लिंक पर हस्ताक्षर न करें।"
       ]
+    },
+    {
+      "id": "fake-power-sniping-proxy-and-domain-target-hijack",
+      "severity": "high",
+      "zh": [
+        "假冒「代抢算力收款」与诱导「修改域名指向地址 / 私发 LP 拼车地址」诈骗",
+        "近期不法分子针对高频咨询客户实施三类套路：① 声称可代抢每日北京时间 00:00 / 12:00 的 100 万 DAI 算力额度，要求先私下转 DAI/LGNS 或交出助记词；② 在 DeBox/社交私聊冒充客服发送非官方 LP 拼车收款地址；③ 借“帮你绑定预言家或创世分红资格”诱导用户将 .ailgns 域名「改指向地址」或转赠给骗子钱包。",
+        "防骗核验：① 官方 PowerLedger.participate(uint256) 仅认本人签名发起地址，任何第三方合约或个人均无法代抢算力，请在 https://ailgns.dev/#/turbine 自行直连官方合约（0 手续费）；② LP 拼车唯一专户 0x5b4946b040d1cc4730a54949c51bbdb622258389 仅认 https://ailgns.dev/#/lpmatch 与 #/scan 核验栏，绝不向私聊发来的地址转币；③ 设主名字只点「设为我的主名字」，切勿把域名指向或转赠给陌生 0x 地址。"
+      ],
+      "en": [
+        "Fake 'Hashrate Sniping Proxy' & DM 'LP Address / Domain Target Hijack' Scams",
+        "Attackers exploit frequent beginner queries in three ways: (1) claiming to run paid bots or proxy deposits to snipe the daily 00:00 / 12:00 UTC+8 1M DAI PowerLedger windows; (2) sending spoofed 'official LP Carpool deposit addresses' via private messages; (3) tricking users into changing their .ailgns domain target address or gifting the domain to a scammer wallet under the pretext of 'activating Oracle or Genesis bonus'.",
+        "Defense: (1) PowerLedger.participate(uint256) credits only the EOA address that signs the transaction—third-party proxy sniping is impossible, so use https://ailgns.dev/#/turbine directly at 0% platform fee; (2) verify the sole LP Carpool vault 0x5b4946b040d1cc4730a54949c51bbdb622258389 strictly inside https://ailgns.dev/#/lpmatch and #/scan; (3) never point or gift a .ailgns domain to any unfamiliar 0x address."
+      ],
+      "ko": [
+        "가짜 '해시레이트 대리 선점 입금' 및 DM 'LP 주소 / 도메인 대상 주소 탈취' 사기",
+        "사기꾼들은 초보자 질문을 악용해 ① 매일 00:00 / 12:00(UTC+8) 100만 DAI 해시레이트 한도를 대신 선점해 준다며 개인 송금이나 니모닉을 요구하거나, ② 개인 메시지로 가짜 '공식 LP 카풀 주소'를 전송하거나, ③ '오라클·제네시스 배당 연동'을 핑계로 .ailgns 도메인의 대상 주소를 사기꾼 지갑으로 변경·전송하도록 유도합니다.",
+        "방어 수칙: ① 공식 PowerLedger.participate(uint256)는 직접 서명한 본인 지갑에만 귀속되므로 제3자 대리 선점은 불가능하며 https://ailgns.dev/#/turbine 에서만 직접 실행하세요(수수료 0%); ② LP 카풀 유일 전용 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 및 #/scan 에서만 확인하세요; ③ 낯선 0x 주소로 도메인 대상 주소를 바꾸거나 양도하지 마세요."
+      ],
+      "hi": [
+        "नकली 'हैशरेट स्निपिंग प्रॉक्सी' और DM 'LP एड्रेस / डोमेन टार्गेट हाईजैक' घोटाला",
+        "ठग नए उपयोगकर्ताओं के सवालों का फायदा उठाकर (1) रोज़ 00:00 / 12:00 UTC+8 के 1M DAI हैशरेट स्लॉट 'प्रॉक्सी से बुक' करने के नाम पर निजी ट्रांसफर या सीड वाक्यांश मांगते हैं; (2) DM में नकली 'आधिकारिक LP कारपूल एड्रेस' भेजते हैं; (3) ऑरेकल या जेनेसिस बोनस चालू करने के बहाने .ailgns डोमेन का टार्गेट एड्रेस बदलने या गिफ्ट करने के लिए कहते हैं।",
+        "बचाव: (1) आधिकारिक PowerLedger.participate(uint256) केवल उसी वॉलेट को क्रेडिट देता है जो स्वयं ट्रांजैक्शन साइन करे—किसी थर्ड-पार्टी प्रॉक्सी से स्निपिंग असंभव है, इसलिए सीधे https://ailgns.dev/#/turbine (0% प्लेटफॉर्म शुल्क) का उपयोग करें; (2) एकमात्र आधिकारिक LP कारपूल एड्रेस 0x5b4946b040d1cc4730a54949c51bbdb622258389 केवल https://ailgns.dev/#/lpmatch और #/scan पर जांचें; (3) किसी अनजान 0x पते पर डोमेन पॉइंट या ट्रांसफर न करें।"
+      ]
     }
   ]
 }

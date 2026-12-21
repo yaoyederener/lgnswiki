@@ -832,6 +832,22 @@
       "en": "On-chain safety defense built into Anubis Chart (https://ailgns.dev/#/chart): reading directly from Anubis Chain (ID 6714) archive nodes and Swap logs, it automatically filters out same-ticker spoofed clone pools while displaying multi-timeframe K-lines, Top 20 holder distribution, and contract sell-tax / counterfeit-token warnings.",
       "ko": "Anubis 차트(https://ailgns.dev/#/chart)에 내장된 온체인 보안 필터: Anubis 체인(ID 6714) 아카이브 노드와 Swap 로그를 직접 조회하여 동명 사칭 가짜 풀을 자동 차단하고, 멀티 타임프레임 캔들·상위 20개 지갑 분포·매도세 및 가짜 토큰 경고를 함께 제공합니다.",
       "hi": "Anubis चार्ट (https://ailgns.dev/#/chart) में अंतर्निहित ऑन-चेन सुरक्षा फ़िल्टर: Anubis चेन (ID 6714) आर्काइव नोड्स और Swap लॉग से सीधे जुड़कर यह समान-टिकर वाले नकली क्लोन पूल को स्वचालित रूप से फ़िल्टर करता है और मल्टी-टाइमफ़्रेम K-लाइन, टॉप-20 होल्डर वितरण तथा कॉन्ट्रैक्ट सेल-टैक्स चेतावनियां दिखाता है।"
+    },
+    {
+      "id": "ailgns-domain-target-address-vs-primary-name",
+      "term": ".ailgns Target Address vs. Primary Name (#/names)",
+      "zh": "「指向地址」是 .ailgns 域名的正向解析（别人输入名字转账时指向哪个 0x 地址），而「主名字」是反向解析（全站与账本把 0x 地址展示为该名字，且是预言家、空投与站内信的硬门槛）。仅修改指向地址不会自动设为主名字，必须在 https://ailgns.dev/#/names 再点击「设为我的主名字」。",
+      "en": "Target Address is forward resolution (which 0x address a .ailgns name resolves to), whereas Primary Name is reverse resolution (displaying a 0x wallet as that .ailgns name across OTC, #/scan, Oracle, Airdrop, and Inbox). Changing the target address alone never activates a Primary Name—you must explicitly click 'Set as My Primary Name' at https://ailgns.dev/#/names.",
+      "ko": "'대상 주소'는 .ailgns 도메인의 정방향 해석(도메인 입력 시 연결되는 0x 주소)이고, '기본 이름'은 역방향 해석(지갑 주소를 도메인으로 표시하며 오라클·에어드롭·우편함 참여의 필수 조건)입니다. 대상 주소만 변경해서는 기본 이름이 적용되지 않으며 https://ailgns.dev/#/names 에서 '내 기본 이름으로 설정'을 별도로 완료해야 합니다.",
+      "hi": "'टार्गेट एड्रेस' .ailgns डोमेन का फॉरवर्ड रिज़ॉल्यूशन है (नाम किस 0x पते पर पॉइंट करता है), जबकि 'प्राइमरी नाम' रिवर्स रिज़ॉल्यूशन है (0x वॉलेट को साइट, #/scan, ऑरेकल और एयरड्रॉप में नाम के रूप में दिखाना)। केवल टार्गेट एड्रेस बदलने से प्राइमरी नाम सेट नहीं होता—https://ailgns.dev/#/names पर 'Set as My Primary Name' क्लिक करना आवश्यक है।"
+    },
+    {
+      "id": "lpmatch-541-turbine-cost-settlement",
+      "term": "LP Carpool 3.5% Turbine Recoup & 541 Net Split (#/lpmatch)",
+      "zh": "LP 拼车每 3 天结算的统一口径：先从官方 Gauge 毛产出中扣除平台垫付涡轮与周转成本（默认 3.5%），剩余净 AiLGNS 按 541 分账（AiLGNS 端 50% 免平台管理费 · 对手单币端 40% · 平台 10%）按各池在池毫秒加权计入「我的份额」。页面可领余额已是净实得，领取时由 AilgnsBatchTransferV2 100% 足额发放，不二次扣费。",
+      "en": "The 3-day LP Carpool settlement accounting rule: gross Gauge AiLGNS output first deducts the fronted turbine and turnover cost (default 3.5%), and the net yield splits 541 (50% AiLGNS side with 0% fee, 40% LGNS/gLGNS side, 10% platform) weighted by per-pool in-pool milliseconds. The claimable balance in 'My Shares' is already final net entitlement and is sent 100% via AilgnsBatchTransferV2 with no second deduction.",
+      "ko": "LP 카풀의 3일 정산 기준: 공식 Gauge 총 AiLGNS 수확량에서 선지급 터빈·운용 비용(기본 3.5%)을 먼저 공제한 뒤 순수익을 541(AiLGNS 50%·관리비 0%, 상대 단일 코인 40%, 플랫폼 10%) 및 풀별 체류 밀리초 가중치로 '내 지분'에 반영합니다. 표시된 수령 가능 잔액은 최종 순액이므로 출금 시 재차감되지 않습니다.",
+      "hi": "LP कारपूल का 3-दिवसीय निपटान नियम: आधिकारिक Gauge के कुल AiLGNS उत्पादन से पहले 3.5% अग्रिम टर्बाइन लागत काटी जाती है, फिर शुद्ध लाभ को 541 (AiLGNS पक्ष 50% शून्य शुल्क, समकक्ष टोकन 40%, प्लेटफॉर्म 10%) और पूल-वार मिलीसेकंड अवधि के आधार पर 'My Shares' में जोड़ा जाता है। क्लेम योग्य बैलेंस पहले से अंतिम शुद्ध राशि है और AilgnsBatchTransferV2 से 100% भेजी जाती है।"
     }
   ]
 }

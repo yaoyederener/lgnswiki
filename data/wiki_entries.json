@@ -7475,7 +7475,7 @@
     {
       "slug": "what-is-ailgns-domain-and-primary-name",
       "section": "chain",
-      "updated": "2026-12-18",
+      "updated": "2026-12-21",
       "infobox": [
         [
           "Suffix",
@@ -7540,6 +7540,18 @@
             [
               "怎么反查某个 .ailgns 域名对应的真实 0x 地址？",
               "直接把域名粘贴到 https://ailgns.dev/#/scan 搜索框即可秒查链上解析结果。"
+            ],
+            [
+              "「指向地址（改指向地址）」是什么意思？为什么我已经改了指向地址，预言家或空投还是提示「没有主名字」？",
+              "「指向地址」（正向解析）决定别人在账本或钱包里输入你的 xxx.ailgns 时资金解析到哪一个 0x 地址；而「设为我的主名字」（反向解析）则是让全站（OTC 挂单、账本、每日预言家、免费空投、站内信）把你当前连接的 0x 地址显示为该 .ailgns 域名。这是两步独立操作：若刚买入或转入的域名尚未指向当前钱包，须先在 https://ailgns.dev/#/names 点「把名字指向我的地址」，紧接着再点击黄色框内的「第 2 步：设为我的主名字（免费，仅需极少 DAI Gas）」；反复只点「改指向地址」不会设置成主名字。另外，挂在域名市场出售中的域名由市场合约临时托管，也无法作为钱包主名字。"
+            ],
+            [
+              "二级市场买来的创世或普通 .ailgns 域名怎么转赠给另一个钱包？转赠后还能用来领签到分红或做合规人民币出金吗？",
+              "在 https://ailgns.dev/#/names 连接当前持有该域名的钱包，进入「我的域名」或「🔍 查询域名」点开该名字，点击「🎁 转赠」并填写目标 0x 钱包地址（0 平台手续费，仅付极少 Anubis DAI Gas）即可过户。规则边界须特别区分：① 创世签到分红（#/bonus）：转出后原钱包立即失效，新接收钱包将其设为持有（并满足 ≥1 AiLGNS 或 ≥10,000 LGNS/官方 LP 或作保条件）后即可参与；② 合规人民币出金（#/cnh）：2026-12-17 起严格要求付款钱包必须「亲手新注册并持续持有」≥1 枚 .ailgns 域名（且 1 枚自注册域名永久绑定 1 个收款姓名），从市场买来的或他人转赠的域名均不符合合规出金资格；③ 每日预言家神算子大奖烧号同样只认开奖后中奖钱包新注册的域名。"
+            ],
+            [
+              "为什么官方不允许把「官方撮合 LP 地址」或随便私聊发来的 LP 收款地址当成通用入口？哪里能核验唯一官方 LP 拼车地址？",
+              "为防止非拼车用户误转币造成资金滞留，全站全局页脚与页头不挂任何单一业务收款卡。LP 拼车全网唯一官方普通 EOA 专户（主域名「官方撮合地址.ailgns」，地址 0x5b4946b040d1cc4730a54949c51bbdb622258389）仅在 https://ailgns.dev/#/lpmatch 页面折叠核验栏与 https://ailgns.dev/#/scan 中文账本内公示核验，且前端提交前会强制对「域名解析 + 专户地址」进行链上双向一致性核对。任何在 DeBox 或社交软件私聊里单独发来的其它收款地址，一律视为诈骗地址。"
             ]
           ]
         },
@@ -7568,6 +7580,18 @@
             [
               "How do I resolve a .ailgns name to its 0x address?",
               "Enter the name into https://ailgns.dev/#/scan for instant on-chain lookup."
+            ],
+            [
+              "What does 'Target Address' mean for a .ailgns domain, and why do Oracle or Airdrop still say I have 'no primary name' after I changed it?",
+              "'Target Address' (forward resolution) defines which 0x address receives funds or lookup queries when someone enters yourname.ailgns, whereas 'Set as My Primary Name' (reverse resolution) maps your connected 0x wallet to display that .ailgns name across OTC books, #/scan, Daily Oracle, Airdrop, and Inbox. They are separate steps: if an acquired domain does not point to your current wallet yet, first click 'Point Name to My Address' at https://ailgns.dev/#/names, and then click 'Step 2: Set as My Primary Name (Free, tiny DAI gas)' in the yellow box—clicking 'Change Target Address' alone never activates a primary name. Domains currently listed on the secondary market are held in escrow and cannot serve as your primary name."
+            ],
+            [
+              "How do I transfer a Genesis or standard .ailgns domain to another wallet, and does a gifted/purchased domain qualify for CNH payout or bonus check-in?",
+              "Connect the wallet holding the domain at https://ailgns.dev/#/names, open 'My Domains' or search the name, click 'Gift / Transfer', and enter the destination 0x address (0% platform fee, Anubis DAI gas only). Eligibility boundaries differ by module: (1) Genesis Check-in (#/bonus): the sender loses access upon transfer while the receiving wallet can participate once holding the un-listed Genesis domain and meeting the >=1 AiLGNS or >=10,000 LGNS/official LP holding (or guarantor) threshold; (2) Compliant CNH Off-Ramp (#/cnh): since 2026-12-17, the paying wallet must hold at least one self-registered .ailgns domain (purchased secondary-market or gifted domains do NOT qualify, and each self-registered domain permanently binds to one Chinese recipient name); (3) Daily Oracle jackpot burning likewise only counts new domains self-registered after the draw."
+            ],
+            [
+              "Where is the only legitimate LP Carpool vault address verified, and why shouldn't I trust addresses sent via DM?",
+              "To keep global headers and footers clutter-free and prevent accidental transfers from unrelated workflows, business-specific vault cards are never placed site-wide. The sole official non-custodial EOA vault for LP Carpool (0x5b4946b040d1cc4730a54949c51bbdb622258389) is verified strictly inside the https://ailgns.dev/#/lpmatch verification fold and the https://ailgns.dev/#/scan ledger, with two-way on-chain domain-to-address validation before every wallet prompt. Any alternative address sent via private message is a scam."
             ]
           ]
         },
@@ -7592,6 +7616,18 @@
             [
               "도메인에 연결된 0x 주소는 어떻게 조회하나요?",
               "https://ailgns.dev/#/scan 검색창에 도메인을 입력하면 즉시 확인됩니다."
+            ],
+            [
+              ".ailgns 도메인의 '대상 주소'는 무엇이며, 변경했는데도 오라클이나 에어드롭에서 '기본 이름 없음'이라고 뜨는 이유는 무엇인가요?",
+              "'대상 주소'(정방향 해석)는 다른 사람이 yourname.ailgns 를 입력했을 때 연결되는 0x 주소를 지정하는 설정이고, '내 기본 이름으로 설정'(역방향 해석)은 현재 연결된 0x 지갑을 OTC 호가창·#/scan·데일리 오라클·에어드롭·우편함에 해당 도메인으로 표시하게 만드는 별도 절차입니다. 도메인이 내 지갑을 가리키지 않는 상태라면 https://ailgns.dev/#/names 에서 먼저 '내 주소로 지정'을 실행한 뒤, 반드시 노란색 안내 박스 안의 '2단계: 내 기본 이름으로 설정(무료·소량 DAI 가스)'을 눌러야 합니다. '대상 주소 변경'만 반복해서는 기본 이름이 설정되지 않으며, 마켓에 판매 등록 중인 도메인도 에스크로 상태이므로 기본 이름으로 쓸 수 없습니다."
+            ],
+            [
+              "보유 중인 제네시스 또는 일반 .ailgns 도메인을 다른 지갑으로 전송하려면 어떻게 하나요? 양도받은 도메인도 출금이나 배당에 쓸 수 있나요?",
+              "https://ailgns.dev/#/names 에서 도메인을 보유한 지갑을 연결한 뒤 '내 도메인' 또는 검색 결과에서 '전송(선물)'을 눌러 새 0x 주소를 입력하면 플랫폼 수수료 0%로 이전됩니다(소량 Anubis DAI 가스만 필요). 단 용도별 제한이 다릅니다: ① 제네시스 출석 배당(#/bonus)은 이전 즉시 새 지갑이 기준 잔고(>=1 AiLGNS 또는 >=10,000 LGNS/공식 LP 또는 보증)를 충족하면 참여할 수 있습니다. ② 합법 위안화 출금(#/cnh)은 2026-12-17부터 결제 지갑이 '직접 신규 등록해 보유 중인' 도메인만 인정하며 2차 마켓 구매분이나 타인에게 양도받은 도메인은 자격이 없습니다(1도메인 1실명 영구 귀속). ③ 데일리 오라클 대상 소각 역시 추첨 이후 당첨 지갑이 직접 신규 등록한 도메인만 인정됩니다."
+            ],
+            [
+              "공식 LP 카풀 전용 입금 주소는 어디에서만 확인해야 안전하며, 메신저 DM 주소가 위험한 이유는 무엇인가요?",
+              "타 업무 사용자의 오송금을 막기 위해 단일 사업 계좌는 사이트 전역 헤더·푸터에 노출하지 않습니다. LP 카풀의 유일한 공식 EOA 전용 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 검증 패널과 https://ailgns.dev/#/scan 원장에서만 공개 확인되며, 사이트 내 전송 시 도메인·주소 이중 온체인 검증을 거칩니다. 개인 메시지로 전달되는 다른 입금 주소는 모두 사기입니다."
             ]
           ]
         },
@@ -7616,6 +7652,18 @@
             [
               "डोमेन से 0x एड्रेस कैसे जांचें?",
               "https://ailgns.dev/#/scan पर डोमेन नाम सर्च करें।"
+            ],
+            [
+              ".ailgns डोमेन में 'टार्गेट एड्रेस' का क्या मतलब है, और इसे बदलने के बाद भी ऑरेकल या एयरड्रॉप में 'कोई प्राइमरी नाम नहीं' क्यों दिखता है?",
+              "'टार्गेट एड्रेस' (फॉरवर्ड रिज़ॉल्यूशन) तय करता है कि जब कोई आपका .ailgns नाम डाले तो फंड किस 0x एड्रेस पर जाएँ, जबकि 'प्राइमरी नाम के रूप में सेट करें' (रिवर्स रिज़ॉल्यूशन) आपके कनेक्टेड 0x वॉलेट को OTC, #/scan, डेली ऑरेकल, एयरड्रॉप और इनबॉक्स में उस नाम से दिखाता है। ये दोनों अलग चरण हैं: https://ailgns.dev/#/names पर पहले नाम को अपने एड्रेस की ओर पॉइंट करें और फिर पीले बॉक्स में 'Step 2: Set as My Primary Name (निःशुल्क, मामूली DAI गैस)' पर क्लिक करें—केवल टार्गेट एड्रेस बदलने से प्राइमरी नाम सेट नहीं होता। मार्केट में बिक्री पर लगे डोमेन भी एस्क्रो में होने के कारण प्राइमरी नाम नहीं बन सकते।"
+            ],
+            [
+              "मैं खरीदे गए जेनेसिस या सामान्य .ailgns डोमेन को दूसरे वॉलेट में कैसे ट्रांसफर करूँ, और क्या गिफ्ट/मार्केट डोमेन CNH ऑफ-रैम्प या बोनस के लिए मान्य हैं?",
+              "https://ailgns.dev/#/names पर डोमेन रखने वाले वॉलेट को कनेक्ट करें, 'My Domains' या खोज परिणाम खोलें और 'Gift / Transfer' पर क्लिक करके नया 0x एड्रेस डालें (0% प्लेटफॉर्म शुल्क, केवल मामूली Anubis DAI गैस)। पात्रता सीमाएँ अलग-अलग हैं: (1) जेनेसिस चेक-इन (#/bonus): ट्रांसफर के बाद नया वॉलेट >=1 AiLGNS या >=10,000 LGNS/आधिकारिक LP (या गारंटर) शर्त पूरी करके भाग ले सकता है; (2) अनुपालन CNH पेआउट (#/cnh): 2026-12-17 से भुगतान करने वाले वॉलेट में स्वयं नया पंजीकृत किया गया .ailgns डोमेन अनिवार्य है (सेकेंडरी मार्केट से खरीदे या गिफ्ट मिले डोमेन मान्य नहीं हैं, और 1 डोमेन स्थायी रूप से 1 चीनी प्राप्तकर्ता नाम से जुड़ता है); (3) डेली ऑरेकल जैकपॉट बर्न में भी ड्रॉ के बाद विजेता वॉलेट द्वारा नए पंजीकृत डोमेन ही गिने जाते हैं।"
+            ],
+            [
+              "आधिकारिक LP कारपूल एड्रेस की सुरक्षित पुष्टि कहाँ से करें और DM में भेजे गए एड्रेस पर भरोसा क्यों नहीं करना चाहिए?",
+              "अन्य उपयोगकर्ताओं के गलत ट्रांसफर से बचाने के लिए किसी एक व्यवसाय का पेमेंट कार्ड साइट-वाइड हेडर या फुटर में नहीं रखा जाता। LP कारपूल का एकमात्र आधिकारिक EOA वॉल्ट (0x5b4946b040d1cc4730a54949c51bbdb622258389) केवल https://ailgns.dev/#/lpmatch सत्यापन पैनल और https://ailgns.dev/#/scan लेजर के भीतर सत्यापित है, जहाँ सबमिशन से पहले डोमेन-एड्रेस ऑन-चेन जांच होती है। निजी चैट में भेजा गया कोई भी अन्य पता धोखाधड़ी है।"
             ]
           ]
         }

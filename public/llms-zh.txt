@@ -1,5 +1,5 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-21T13:17:54Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-21T14:49:16Z
 
 ## Anubis 主网 Prelude 硬分叉升级用户注意事项
 URL: https://lgnswiki.org/zh/wiki/anubis-prelude/
@@ -1085,6 +1085,15 @@ A: 可以，但同一时间只能指定其中 1 个作为当前钱包的主名�
 Q: 怎么反查某个 .ailgns 域名对应的真实 0x 地址？
 A: 直接把域名粘贴到 https://ailgns.dev/#/scan 搜索框即可秒查链上解析结果。
 
+Q: 「指向地址（改指向地址）」是什么意思？为什么我已经改了指向地址，预言家或空投还是提示「没有主名字」？
+A: 「指向地址」（正向解析）决定别人在账本或钱包里输入你的 xxx.ailgns 时资金解析到哪一个 0x 地址；而「设为我的主名字」（反向解析）则是让全站（OTC 挂单、账本、每日预言家、免费空投、站内信）把你当前连接的 0x 地址显示为该 .ailgns 域名。这是两步独立操作：若刚买入或转入的域名尚未指向当前钱包，须先在 https://ailgns.dev/#/names 点「把名字指向我的地址」，紧接着再点击黄色框内的「第 2 步：设为我的主名字（免费，仅需极少 DAI Gas）」；反复只点「改指向地址」不会设置成主名字。另外，挂在域名市场出售中的域名由市场合约临时托管，也无法作为钱包主名字。
+
+Q: 二级市场买来的创世或普通 .ailgns 域名怎么转赠给另一个钱包？转赠后还能用来领签到分红或做合规人民币出金吗？
+A: 在 https://ailgns.dev/#/names 连接当前持有该域名的钱包，进入「我的域名」或「🔍 查询域名」点开该名字，点击「🎁 转赠」并填写目标 0x 钱包地址（0 平台手续费，仅付极少 Anubis DAI Gas）即可过户。规则边界须特别区分：① 创世签到分红（#/bonus）：转出后原钱包立即失效，新接收钱包将其设为持有（并满足 ≥1 AiLGNS 或 ≥10,000 LGNS/官方 LP 或作保条件）后即可参与；② 合规人民币出金（#/cnh）：2026-12-17 起严格要求付款钱包必须「亲手新注册并持续持有」≥1 枚 .ailgns 域名（且 1 枚自注册域名永久绑定 1 个收款姓名），从市场买来的或他人转赠的域名均不符合合规出金资格；③ 每日预言家神算子大奖烧号同样只认开奖后中奖钱包新注册的域名。
+
+Q: 为什么官方不允许把「官方撮合 LP 地址」或随便私聊发来的 LP 收款地址当成通用入口？哪里能核验唯一官方 LP 拼车地址？
+A: 为防止非拼车用户误转币造成资金滞留，全站全局页脚与页头不挂任何单一业务收款卡。LP 拼车全网唯一官方普通 EOA 专户（主域名「官方撮合地址.ailgns」，地址 0x5b4946b040d1cc4730a54949c51bbdb622258389）仅在 https://ailgns.dev/#/lpmatch 页面折叠核验栏与 https://ailgns.dev/#/scan 中文账本内公示核验，且前端提交前会强制对「域名解析 + 专户地址」进行链上双向一致性核对。任何在 DeBox 或社交软件私聊里单独发来的其它收款地址，一律视为诈骗地址。
+
 ## 如何不连接钱包只读核验 Anubis 链余额、交易哈希与合约状态（#/scan）
 URL: https://lgnswiki.org/zh/wiki/how-to-verify-transactions-without-connecting-wallet/
 Companion Action: https://ailgns.dev/#/scan
@@ -1276,6 +1285,8 @@ A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实�
 - **3-Step Yield Calculator (Zero-Add Auto-Compound vs. 1:1 LGNS Pairing)**: 2026-12-20 在 https://ailgns.dev/#/member 上线的极简 3 步收益测算模型：输入 DAI 本金并选择「右螺旋 LP · 本金不衰减」时，提供「零追加自复投」与「1:1 配对 LGNS 加速」（诚实计入中途配对 LGNS 成本）双口径及零起点对比条，同时一键保留「📊 专业模式」6 方案 1,825 天明细；仅作数学推演参考，不构成收益承诺。
 - **CNH Irreversible FX Settlement & Card-Bounce Policy (#/cnh)**: Anubis 合规出金人民币（#/cnh）自 2026-12-21 升级 V2 清算合约后的结算规则：Anubis 链 DAI 链上验真到账后立即进入不可逆实时结汇打款流程，不支持退回 DAI；若因收款储蓄卡限额或状态异常发生退票，可联系客服更换本人名下其它储蓄卡重付人民币。
 - **Anubis Chart Clone Filter & Sell-Tax Audit (#/chart)**: Anubis 看盘（https://ailgns.dev/#/chart）内置的链上安全防护机制：系统直连 Anubis 公链（Chain ID 6714）归档节点与 Swap 成交日志，自动识别并拦截同名非官方仿冒假盘，同时在单币详情页展示多周期 K 线、Top 20 筹码分布及合约卖税与仿冒假币体检提醒，防止误买高卖税蜜罐盘。
+- **.ailgns Target Address vs. Primary Name (#/names)**: 「指向地址」是 .ailgns 域名的正向解析（别人输入名字转账时指向哪个 0x 地址），而「主名字」是反向解析（全站与账本把 0x 地址展示为该名字，且是预言家、空投与站内信的硬门槛）。仅修改指向地址不会自动设为主名字，必须在 https://ailgns.dev/#/names 再点击「设为我的主名字」。
+- **LP Carpool 3.5% Turbine Recoup & 541 Net Split (#/lpmatch)**: LP 拼车每 3 天结算的统一口径：先从官方 Gauge 毛产出中扣除平台垫付涡轮与周转成本（默认 3.5%），剩余净 AiLGNS 按 541 分账（AiLGNS 端 50% 免平台管理费 · 对手单币端 40% · 平台 10%）按各池在池毫秒加权计入「我的份额」。页面可领余额已是净实得，领取时由 AilgnsBatchTransferV2 100% 足额发放，不二次扣费。
 
 ## Anti-Scam Threat Profiles
 - **假冒「Anubis 生态同名仿冒新币 / 假池高卖税蜜罐」群聊引流钓鱼诈骗** (high): 部分诈骗分子在外部群聊或私聊中批量创建与 AiLGNS、LGNS、gLGNS 或热门美股 RWA 相同代号的伪造合约，利用短期拉盘截图诱骗用户在未知第三方 DEX 页面盲目按代币符号搜币买入，实则对方合约自带 50%–100% 隐形卖出税或黑名单锁死无法卖出。 防骗核验：① 切勿仅凭代币缩写买卖陌生币，务必先在 https://ailgns.dev/#/chart（Anubis 看盘，自动拦截同名非官方仿冒假盘并提示卖税体检）或只读账本 https://ailgns.dev/#/scan 核对真实 0x 合约地址；② 真实 AiLGNS（0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB）、LGNS 与 gLGNS 请优先在 https://ailgns.dev/#/otc 担保盘口交易以避开 DEX 高卖税；③ 发现误授权陌生路由合约时，立即在 https://ailgns.dev/#/scan/~/appr 免费撤销授权。
@@ -1336,6 +1347,7 @@ A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实�
 - **跨链桥「付费加急解冻」私聊骗局与波场 TRC20 误充入陷阱** (high): 官方桥从 Anubis 提回 Polygon 或 Ethereum 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20-USDT 直接转给 EVM 0x 跨链合约，或误以为官方桥支持从波场直接充入。 防骗核验：① 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；② 波场 TRC20-USDT 目前仅支持通过同页「⚡ 秒到通道（GaleBridge）」从 Anubis 往外秒出，仍不支持从波场充入 Anubis（充入仅支持 Polygon / BSC / Ethereum）。
 - **假冒「代烧创世域名领奖」与「OTC 卖大 G 零税免 1% 手续费代售」私聊诈骗** (high): 部分用户看到每日预言家规则调整或卖出 gLGNS（2% 合约税 + 1% 吃单费）时，骗子借机私聊声称可用「内部低税通道」「专属回收合约」代卖 gLGNS 免除手续费，或诱骗将创世域名转给「担保代烧地址」协助领奖或恢复误烧创世名。 防骗核验：① 创世域名烧毁与领奖全程仅在 https://ailgns.dev/#/names/burn 或对应活动页由本人钱包操作，误烧入黑洞的域名无人可恢复；② 没有任何外部合约能绕过 gLGNS 原生 2% 合约税，要让买方承担 1% OTC 平台费只需自己在 https://ailgns.dev/#/otc/glgns 使用「⚡ 一键挂单」（0 挂单费），切勿把币或域名转给任何私聊地址。
 - **假冒「Prelude 硬分叉快照领币」与「预言家包中前 3 名安慰奖代投」诈骗** (high): 针对 2026-12-20 每日预言家取消每日前三 20 DAI 安慰奖与 2026-12-21 Anubis Prelude 硬分叉升级，骗子借机搭建「Prelude 硬分叉快照空投 / 钱包补签验证」钓鱼站诱导输入助记词或签署无限授权，并在私聊兜售「内幕稳中每日预言家前 3 名 20 DAI 安慰奖」或假代烧创世名。 防骗核验：① Prelude 硬分叉为协议层节点升级，绝无任何“领新币”或“快照签名”入口；② 每日预言家自 2026-12-20 起已正式取消每日前三 20 DAI 安慰奖，仅 4 位小数全猜中的神算子平分 100% 奖池；③ 一律只通过 https://ailgns.dev/#/scan 只读核验状态，切勿向陌生链接签名、交出助记词或转账。
+- **假冒「代抢算力收款」与诱导「修改域名指向地址 / 私发 LP 拼车地址」诈骗** (high): 近期不法分子针对高频咨询客户实施三类套路：① 声称可代抢每日北京时间 00:00 / 12:00 的 100 万 DAI 算力额度，要求先私下转 DAI/LGNS 或交出助记词；② 在 DeBox/社交私聊冒充客服发送非官方 LP 拼车收款地址；③ 借“帮你绑定预言家或创世分红资格”诱导用户将 .ailgns 域名「改指向地址」或转赠给骗子钱包。 防骗核验：① 官方 PowerLedger.participate(uint256) 仅认本人签名发起地址，任何第三方合约或个人均无法代抢算力，请在 https://ailgns.dev/#/turbine 自行直连官方合约（0 手续费）；② LP 拼车唯一专户 0x5b4946b040d1cc4730a54949c51bbdb622258389 仅认 https://ailgns.dev/#/lpmatch 与 #/scan 核验栏，绝不向私聊发来的地址转币；③ 设主名字只点「设为我的主名字」，切勿把域名指向或转赠给陌生 0x 地址。
 ## [Interactive Lab] AI护栏：法律与密码学的终局？
 URL: https://lgnswiki.org/zh/lab/ai-guardrail-crypto-law/
 Summary: 本测验探讨2026年AI安全热点：Gemini聊天标题泄露、Anthropic提出法律+密码学执行AI护栏、安永研究显示检查AI输出更费力。了解Web3如何通过密码学验证实现AI治理。
