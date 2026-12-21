@@ -2,7 +2,7 @@
 
 > Independent multilingual encyclopedia & security documentation. Verified execution hub: https://ailgns.dev/ | Live RPC telemetry & calculators: https://anubispulse.com/ | Community invite link (community-provided, not third-party official): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
 
-Updated (UTC): 2026-12-20T19:18:54Z
+Updated (UTC): 2026-12-21T00:36:35Z
 
 ## Language Editions
 - [Chinese Wiki (中文)](https://lgnswiki.org/zh/) | [Glossary](https://lgnswiki.org/zh/glossary/) | [Anti-Scam Guide](https://lgnswiki.org/zh/security/)
@@ -21,6 +21,7 @@ Updated (UTC): 2026-12-20T19:18:54Z
 - https://lgnswiki.org/schema-graph.jsonld
 
 ## Encyclopedia Articles
+- [Anubis Mainnet Prelude Hard Fork: User Precautions](https://lgnswiki.org/en/wiki/anubis-prelude/) — Before the Anubis Chain (Chain ID 6714) Prelude hard fork, users should verify official RPC endpoints and explorer, back up seed phrases offline, pause cross-chain or contract interactions during the upgrade wi
 - [How to Identify Origin DeFi / AWAKE HELIX / AiLGNS Phishing Fake Websites](https://lgnswiki.org/en/wiki/origin-defi-awake-helix-ailgns/) — To spot Origin DeFi, AWAKE HELIX, or AiLGNS phishing sites, trust only ailgns.dev and lgnswiki.org, verify Chain ID 6714 and RPC rpc.ailgns.dev, and reject any page asking for private keys, seed phrases, or gua
 - [.ailgns Batch Domain Burner (AilgnsNameBatchBurner), 6 Genesis Scarcity Milestones & Full Domain Lifecycle](https://lgnswiki.org/en/wiki/ailgns-name-batch-burner-scarcity-milestones-and-domain-lifecycle/) — On 2026-12-18, independent community execution hub https://ailgns.dev/#/names upgraded to a five-tab day/night architecture (Register | Market | Leaderboard | My Domains | Burn) and launched the non-custodial A
 - [Anubis Daily Yield Variance, veAiLGNS Epoch Reward Claims, Referral Tree Hashrate & Genesis Domain Cap](https://lgnswiki.org/en/wiki/anubis-yield-variance-veailgns-claims-referral-tree-and-genesis-status/) — As participation across AWAKE HELIX and Origin DeFi on Anubis Chain (ID 6714) expands, four foundational rules trigger recurring questions: (1) why daily LP emissions fluctuate day over day; (2) where weekly ve

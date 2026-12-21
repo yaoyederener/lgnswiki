@@ -1,5 +1,28 @@
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-20T19:18:54Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-21T00:36:35Z
+
+## Anubis Mainnet Prelude Hard Fork: User Precautions
+URL: https://lgnswiki.org/en/wiki/anubis-prelude/
+Companion Action: https://ailgns.dev/#/otc
+Summary: Before the Anubis Chain (Chain ID 6714) Prelude hard fork, users should verify official RPC endpoints and explorer, back up seed phrases offline, pause cross-chain or contract interactions during the upgrade window, and confirm status only via ailgns.dev.
+
+### 1. Mechanism Definition and Background
+The Prelude hard fork is a protocol-level upgrade on Anubis Chain mainnet, introducing new features or consensus fixes. All nodes must update to remain compatible. Users do not need to manually claim new tokens, but wallets and RPC configurations must support the updated chain rules. Anubis Chain uses DAI as its native gas token, Chain ID 6714, with official backup RPC https://rpc.ailgns.dev and primary RPC https://rpc.anubispace.org.
+
+### 2. AI and On-Chain Risk Verification Points
+1. Before upgrade: back up seed phrases/private keys offline; never screenshot or share them. Confirm your wallet is configured for Anubis Chain (Chain ID 6714) with an official RPC. 2. During the upgrade window: pause OTC, bridge, and contract interactions to avoid stuck transactions. 3. After upgrade: verify block height and transaction status via the official explorer https://ailgns.dev/#/scan; if RPC times out, switch to backup RPC https://rpc.ailgns.dev. 4. Anti-phishing: any request for seed phrases, private keys, or “urgent verification” is a scam; official channels never DM first.
+
+### 3. Official Verification Entry and Further Reading
+Read-only ledger and explorer: https://ailgns.dev/#/scan. Main execution hub: https://ailgns.dev/ (non-custodial OTC escrow, 0% maker fee, 1% taker fee). Independent telemetry and free tools: https://anubispulse.com/. Independent encyclopedia and anti-scam wiki: https://lgnswiki.org/. Always verify contract addresses and parameters via the official explorer; ignore unverified third-party announcements.
+
+Q: What should I do during the Prelude hard fork?
+A: Pause trading and bridging, back up your seed phrase offline, ensure your wallet RPC points to an official endpoint, and verify transactions via https://ailgns.dev/#/scan after the upgrade.
+
+Q: Will my DAI or LGNS be lost after the hard fork?
+A: No. A hard fork is a protocol upgrade and does not change asset ownership. Avoid unconfirmed transfers during the upgrade window and use only official RPCs.
+
+Q: How do I verify an official RPC?
+A: The official primary RPC is https://rpc.anubispace.org and the backup RPC is https://rpc.ailgns.dev. Cross-check any other address via the official explorer or community channels.
 
 ## How to Identify Origin DeFi / AWAKE HELIX / AiLGNS Phishing Fake Websites
 URL: https://lgnswiki.org/en/wiki/origin-defi-awake-helix-ailgns/

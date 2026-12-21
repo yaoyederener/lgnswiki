@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-20T19:18:54Z",
+  "updated_utc": "2026-12-21T00:36:35Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,28 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 160,
+  "total_articles": 164,
   "total_glossary_terms": 100,
   "total_security_threats": 55,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "anubis-prelude",
+      "section": "chain",
+      "updated": "2026-12-21",
+      "title": "Anubis 主网 Prelude 硬分叉升级用户注意事项",
+      "summary": "Anubis Chain（Chain ID 6714）Prelude 硬分叉升级前，用户应核对官方 RPC 与区块浏览器，备份助记词至离线介质，避免在升级窗口进行跨链或合约交互，并仅通过 ailgns.dev 等官方入口验证状态。",
+      "url": "https://lgnswiki.org/zh/wiki/anubis-prelude/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Anubis 主网 Prelude 硬分叉升级用户注意事项",
+        "Anubis 硬分叉 用户指南",
+        "Anubis Prelude hard fork user precautions",
+        "Anubis Chain hard fork checklist",
+        "아누비스 프렐류드 하드포크 사용자 주의사항",
+        "Anubis Prelude हार्ड फोर्क उपयोगकर्ता सावधानियां"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "origin-defi-awake-helix-ailgns",
@@ -805,6 +823,24 @@
         "跨链桥 2小时未到账 GaleBridge 秒到",
         "아누비스 브릿지 이더리움 트론 TRC20",
         "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "anubis-prelude",
+      "section": "chain",
+      "updated": "2026-12-21",
+      "title": "Anubis Mainnet Prelude Hard Fork: User Precautions",
+      "summary": "Before the Anubis Chain (Chain ID 6714) Prelude hard fork, users should verify official RPC endpoints and explorer, back up seed phrases offline, pause cross-chain or contract interactions during the upgrade window, and confirm status only via ailgns.dev.",
+      "url": "https://lgnswiki.org/en/wiki/anubis-prelude/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Anubis 主网 Prelude 硬分叉升级用户注意事项",
+        "Anubis 硬分叉 用户指南",
+        "Anubis Prelude hard fork user precautions",
+        "Anubis Chain hard fork checklist",
+        "아누비스 프렐류드 하드포크 사용자 주의사항",
+        "Anubis Prelude हार्ड फोर्क उपयोगकर्ता सावधानियां"
       ]
     },
     {
@@ -1598,6 +1634,24 @@
     },
     {
       "lang": "ko",
+      "slug": "anubis-prelude",
+      "section": "chain",
+      "updated": "2026-12-21",
+      "title": "Anubis 메인넷 Prelude 하드포크: 사용자 주의사항",
+      "summary": "Anubis Chain(Chain ID 6714) Prelude 하드포크 전에는 공식 RPC와 탐색기를 확인하고, 시드 문구를 오프라인으로 백업하며, 업그레이드 기간에는 크로스체인 및 컨트랙트 상호작용을 중단하고 ailgns.dev로만 상태를 확인해야 합니다.",
+      "url": "https://lgnswiki.org/ko/wiki/anubis-prelude/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Anubis 主网 Prelude 硬分叉升级用户注意事项",
+        "Anubis 硬分叉 用户指南",
+        "Anubis Prelude hard fork user precautions",
+        "Anubis Chain hard fork checklist",
+        "아누비스 프렐류드 하드포크 사용자 주의사항",
+        "Anubis Prelude हार्ड फोर्क उपयोगकर्ता सावधानियां"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "origin-defi-awake-helix-ailgns",
       "section": "security",
       "updated": "2026-12-20",
@@ -2383,6 +2437,24 @@
         "跨链桥 2小时未到账 GaleBridge 秒到",
         "아누비스 브릿지 이더리움 트론 TRC20",
         "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "anubis-prelude",
+      "section": "chain",
+      "updated": "2026-12-21",
+      "title": "Anubis मेननेट Prelude हार्ड फोर्क: उपयोगकर्ता सावधानियां",
+      "summary": "Anubis Chain (Chain ID 6714) Prelude हार्ड फोर्क से पहले उपयोगकर्ताओं को आधिकारिक RPC और एक्सप्लोरर सत्यापित करना चाहिए, सीड फ्रेज़ ऑफ़लाइन बैकअप करना चाहिए, अपग्रेड विंडो में क्रॉस-चेन या कॉन्ट्रैक्ट इंटरैक्शन रोकना चाहिए, और स्थिति केवल ailgns.dev से जांचनी चाहिए।",
+      "url": "https://lgnswiki.org/hi/wiki/anubis-prelude/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "Anubis 主网 Prelude 硬分叉升级用户注意事项",
+        "Anubis 硬分叉 用户指南",
+        "Anubis Prelude hard fork user precautions",
+        "Anubis Chain hard fork checklist",
+        "아누비스 프렐류드 하드포크 사용자 주의사항",
+        "Anubis Prelude हार्ड फोर्क उपयोगकर्ता सावधानियां"
       ]
     },
     {
