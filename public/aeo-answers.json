@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-21T19:20:00Z",
-  "total_answers": 1611,
+  "updated_utc": "2026-12-21T22:19:34Z",
+  "total_answers": 1616,
   "answers": [
     {
       "lang": "zh",
@@ -616,14 +616,14 @@
     {
       "lang": "zh",
       "question": "我的创世域名在另一个钱包里，怎么转到当前钱包？一定要转过来才能签到分红吗？",
-      "answer": "连接持有该创世域名的钱包打开 https://ailgns.dev/#/names，点进域名选择「🎁 转赠」并填写目标地址即可（平台免费，仅付极少 Anubis DAI Gas）。如果只为参加创世签到分红且币在主钱包、创世域名在小号，也可以不转域名，直接用主钱包在分红页进行一次 0 Gas「主钱包作保」签名绑定（切换作保对象需间隔 7 天）。",
+      "answer": "连接持有该创世域名的钱包打开 https://ailgns.dev/#/names，点进域名选择「🎁 转赠」并填写目标地址即可（平台免费，仅付极少 Anubis DAI Gas）。自 2026-12-21 起，原 #/bonus 签到分红已并入统一奖池 #/lucky，无需转币作保或每日签到，持有创世域名的钱包直接在 #/lucky 0 Gas 登记入池即可获 +3/+4 签。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
       "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "zh",
       "question": "买 1 个域名和买 5 个以上有什么区别？域名买在主号还是小号好？",
-      "answer": "2026-12-03 起从预言家入口每自注册 1 个普通域名给 5 次每日预测（不会因多买普通域名叠加单轮竞猜个数），10 分钟内批量买 2 个以上才送极速预言票，创世分红票数按持有创世域名数开平方计算。由于农场、荣耀榜、AutoAsk 免费额度均认「当前活跃钱包自身」的域名与主名字，建议优先确保常用主号持有一个自注册或创世域名并设为主名字。",
+      "answer": "2026-12-03 起从预言家入口每自注册 1 个普通域名给 5 次每日预测（不会因多买普通域名叠加单轮竞猜个数），10 分钟内批量买 2 个以上才送极速预言票；在 2026-12-21 上线的 #/lucky 统一空投池中，持有创世域名可获 +3 签（>=3 枚获 +4 签）。由于农场、荣耀榜、#/lucky 领奖与 AutoAsk 免费额度均认「当前活跃钱包自身」的域名与主名字，建议优先确保常用主号持有一个自注册或创世域名并设为主名字。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -741,8 +741,8 @@
     },
     {
       "lang": "zh",
-      "question": "创世域名怎么签到分红？三天前单币质押了 5,000 个 LGNS 为何在 OTC 查不到记录？",
-      "answer": "创世签到分红（#/bonus）需同时持有 >=1 枚创世域名与 >=1 AiLGNS 或 >=10,000 LGNS（可由主钱包免费签名作保联动小号），每日免费签名按创世数量开平方记票。至于 5,000 LGNS 单币质押属于第三方 Origin DeFi 协议合约，其记录与复利收益需在 Origin DeFi 原页面查看，不在 ailgns.dev OTC 或 LP 拼车面板内。",
+      "question": "创世域名现在还每天签到分红吗？三天前单币质押了 5,000 个 LGNS 为何在 OTC 查不到记录？",
+      "answer": "原独立 #/bonus 创世签到分红已于 2026-12-21 合并升级为统一奖池「幸运随机空投（#/lucky）」：无需每日签到或主钱包作保，持有创世域名直接在 #/lucky 0 Gas 入池即得 +3/+4 签。至于 5,000 LGNS 单币质押属于第三方 Origin DeFi 协议合约，其记录与复利收益需在 Origin DeFi 原页面查看，不在 ailgns.dev OTC 或 LP 拼车面板内。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -833,7 +833,7 @@
     {
       "lang": "zh",
       "question": "OTC 页面提示「单笔成交不足 50 DAI，不送会员」是什么意思？成为会员有哪些权益？",
-      "answer": "只有单笔满 50 DAI 的 OTC 或卡牌成交才会免费赠送永久初级 VIP（也可直付 20 美元等值开通）；低于 50 DAI 不送会员且不计入荣耀榜。会员可在 https://ailgns.dev/#/member 查看团队与等级、团队新增业绩（含销毁与入金）、新生态 Helix 涡轮激活地址明细及使用 1,825 天收益计算器；高级 VIP（累计满 1 万 DAI）还支持「谁在激活涡轮」地址雷达与一键导出 CSV。",
+      "answer": "只有单笔满 50 DAI 的 OTC 或卡牌成交才会免费赠送永久初级 VIP（也可直付 20 美元等值开通）；低于 50 DAI 不送会员且不计入荣耀榜。会员可在 https://ailgns.dev/#/member 查看团队与等级、团队新增业绩（含销毁与入金）、新生态 Helix 涡轮激活地址明细、使用极简 3 步（及专业版 1,825 天）收益计算器并在 #/lucky 统一空投池获 VIP 权重（初级 +2 签 / 高级 +4 签）；高级 VIP（累计满 1 万 DAI）还支持「谁在激活涡轮」地址雷达与一键导出 CSV。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
       "execution_url": "https://ailgns.dev/#/member"
     },
@@ -1078,7 +1078,7 @@
     {
       "lang": "zh",
       "question": "创世域名跟普通 .ailgns 域名有什么本质区别？",
-      "answer": "创世域名是前 1 万个带永久编号的限量域名（2026-11-21 已售完，现只能在市场购买），拥有创世签到分红资格与每日预言家永久预测资格；普通域名 5 DAI/年起随时可注册，用于钱包主名字展示及按注册次数参加预言家（每次 5 次），不能领创世签到分红。",
+      "answer": "创世域名是前 1 万个带永久编号的限量域名（2026-11-21 已售完，现只能在市场购买），拥有每日预言家永久预测资格、全站黑金标识以及 #/lucky 统一空投池 +3/+4 幸运签权重（2026-12-21 起合并替代原 #/bonus 签到分红）；普通域名 5 DAI/年起随时可注册，用于钱包主名字展示（#/lucky +1 签）及从预言家入口注册每次 5 次预测。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -1120,14 +1120,14 @@
     {
       "lang": "zh",
       "question": "买了创世域名没中奖却不小心销毁了，还能恢复吗？现在如何继续参与才能利益最大化？",
-      "answer": "链上销毁是将 NFT 转入 0x000...dEaD 黑洞地址，属于永久不可逆操作，无法恢复（即便一年到期过宽限期后被重新注册，也不再带有创世编号与创世权限）。若仍需创世域名参加 #/bonus 签到分红与每日预言家永久资格，目前仅可在 https://ailgns.dev/#/names 二级市场向其他持有人购买现存创世域名；若只希望低成本参与每日预言家，直接在 #/oracle 页面注册 5 DAI 普通域名即可获每次 5 次预测机会。请警惕任何私聊宣称「可收费找回已销毁创世域名」的诈骗。",
+      "answer": "链上销毁是将 NFT 转入 0x000...dEaD 黑洞地址，属于永久不可逆操作，无法恢复（即便一年到期过宽限期后被重新注册，也不再带有创世编号与创世权限）。若仍需创世域名参加 #/lucky 统一空投池（+3/+4 签）与每日预言家永久资格，目前仅可在 https://ailgns.dev/#/names 二级市场向其他持有人购买现存创世域名；若只希望低成本参与每日预言家，直接在 #/oracle 页面注册 5 DAI 普通域名即可获每次 5 次预测机会。请警惕任何私聊宣称「可收费找回已销毁创世域名」的诈骗。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
     {
       "lang": "zh",
-      "question": "创世域名签到有什么条件？币在别的钱包怎么作保？忘了以前注册过的域名名字怎么找回？",
-      "answer": "① 签到条件：钱包内须持有至少 1 枚未挂单、未销毁的创世域名，且本钱包或作保主钱包须持仓 >= 1 AiLGNS 或 >= 10,000 LGNS（含官方 6 种质押及 AiLGNS/LGNS 池质押 LP）；② 跨钱包作保：先用「放币/LP 的主钱包」打开 https://ailgns.dev/#/bonus 在作保区填入创世域名钱包地址免费签名（1 对 1 绑定，改绑需等 7 天冷却），再切回创世钱包每天免费签名签到；③ 找回遗忘域名：打开 https://ailgns.dev/#/names 点「🔍 查询域名 → 👛 查我的钱包」（或去 https://ailgns.dev/#/scan 输入钱包地址），即可列出名下所有域名、创世编号与主名字状态，无需重复注册。",
+      "question": "以前「创世域名签到分红（#/bonus）」的持仓和主钱包作保规则，合并到 #/lucky 后还怎么运作？",
+      "answer": "① 2026-12-21 起原 #/bonus 已正式停办并并入统一奖池 #/lucky：现在不再需要每日签名签到、不再要求 >=1 AiLGNS 或 >=10,000 LGNS 持仓门槛，也不再需要「主钱包作保（7 天冷却）」；只需用持有未销毁、未挂单创世域名的钱包打开 https://ailgns.dev/#/lucky 0 Gas 一键入池即可直接获得 +3 签（>=3 枚获 +4 签）；② 历史提示：仅有过往停办前的 #/bonus 旧轮次曾使用过开平方计票与作保机制；③ 找回遗忘域名：打开 https://ailgns.dev/#/names 点「🔍 查询域名 → 👛 查我的钱包」（或去 https://ailgns.dev/#/scan 输入钱包地址），即可列出名下所有域名、创世编号与主名字状态，无需重复注册。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -1140,8 +1140,8 @@
     },
     {
       "lang": "zh",
-      "question": "DeBox 官方二群里每天播报点名没领奖的人，到底是在领什么奖励？进群有什么条件和用处？",
-      "answer": "DeBox 官方「Ailgns OTC2群」每日北京时间 08:00、12:00、16:00、20:00 的例行播报，是提醒每日预言家（#/oracle）与 OTC 手续费周榜（#/weekly）的中奖者在 3 天截止期限前及时去 https://ailgns.dev 网页领奖（逾期未领视为放弃、奖金留回奖池）。加入「Ailgns OTC2群」的条件是在申请入群前先把 DeBox 个人资料名字改为「志愿者+名字」，入群后可实时接收开奖与系统更新通知并满足每日预言家、周榜、创世分红及免费空投等领奖活动的社群核验要求。切记所有领奖均在官网自助提交，群播报点名后绝不会有官方人员私聊「指导领奖」或索要转账。",
+      "question": "DeBox 官方二群里播报提醒领奖是什么活动？进群有什么条件和用处？",
+      "answer": "DeBox 官方「Ailgns OTC2群」每日定时播报，是提醒每日预言家（#/oracle）及合并后的统一「幸运随机空投（#/lucky）」中奖者（含 2026-12-21 合并前尚在领奖期内的历史旧期中奖者）在截止期限前及时去 https://ailgns.dev 网页领奖（逾期未领视为放弃、奖金留回奖池）。加入「Ailgns OTC2群」的条件是在申请入群前先把 DeBox 个人资料名字改为「志愿者+名字」，入群后可实时接收开奖与系统更新通知并满足 #/oracle、#/lucky 等领奖活动的发帖与社群核验要求。切记所有领奖均在官网自助提交，群播报点名后绝不会有官方人员私聊「指导领奖」或索要转账。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -1161,8 +1161,8 @@
     },
     {
       "lang": "zh",
-      "question": "创世域名怎么设为主名字？「每日签到分红」入口在哪里，为何有时显示有创世域名却签到失败？",
-      "answer": "① 设置主名字步骤：打开 https://ailgns.dev/#/names，进入「我的域名 / 🔍 查询域名」点开已持有的创世域名，点击黄色引导框中的「设为我的主名字（免费）」并在钱包确认少量 DAI Gas（注意：域名已指向本人钱包时，无需点击下方「改指向地址」）；② 每日签到入口：打开 https://ailgns.dev 后点击左上角「☰ 更多 → 发奖活动 → 📅 签到分红」（#/bonus），每日用持有创世域名的钱包免费签名即可累计当日开平方票数；③ 常见签到失败原因：本钱包或作保主钱包持仓不足门槛（须 ≥ 1 AiLGNS 或 ≥ 10,000 LGNS/官方 6 种质押/AiLGNS-LGNS 池质押 LP）、创世域名正在二级市场挂单出售（托管中不计入）、作保主钱包尚未先签名绑定，或错用「放币主钱包」去点签到而非「有创世域名的钱包」。",
+      "question": "创世域名怎么设为主名字？「#/bonus 签到分红」入口去哪了，现在如何领空投？",
+      "answer": "① 设置主名字步骤：打开 https://ailgns.dev/#/names，进入「我的域名 / 🔍 查询域名」点开已持有的创世域名，点击黄色引导框中的「设为我的主名字（免费）」并在钱包确认少量 DAI Gas（注意：域名已指向本人钱包时，无需点击下方「改指向地址」）；② 活动入口变更（2026-12-21 升级）：原独立「📅 签到分红（#/bonus）」与周榜、免费空投已合并升级为「☰ 更多 → 发奖活动 → 🎲 随机空投（#/lucky）」；持有未销毁、未挂单创世域名的钱包打开 #/lucky 0 Gas 免费登记入池即可直获 +3/+4 签，再无每日签到漏签或作保未生效的问题。",
       "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -1456,7 +1456,7 @@
     {
       "lang": "zh",
       "question": "「指向地址（改指向地址）」是什么意思？为什么我已经改了指向地址，预言家或空投还是提示「没有主名字」？",
-      "answer": "「指向地址」（正向解析）决定别人在账本或钱包里输入你的 xxx.ailgns 时资金解析到哪一个 0x 地址；而「设为我的主名字」（反向解析）则是让全站（OTC 挂单、账本、每日预言家、免费空投、站内信）把你当前连接的 0x 地址显示为该 .ailgns 域名。这是两步独立操作：若刚买入或转入的域名尚未指向当前钱包，须先在 https://ailgns.dev/#/names 点「把名字指向我的地址」，紧接着再点击黄色框内的「第 2 步：设为我的主名字（免费，仅需极少 DAI Gas）」；反复只点「改指向地址」不会设置成主名字。另外，挂在域名市场出售中的域名由市场合约临时托管，也无法作为钱包主名字。",
+      "answer": "「指向地址」（正向解析）决定别人在账本或钱包里输入你的 xxx.ailgns 时资金解析到哪一个 0x 地址；而「设为我的主名字」（反向解析）则是让全站（OTC 挂单、账本、每日预言家、幸运随机空投（#/lucky）、站内信）把你当前连接的 0x 地址显示为该 .ailgns 域名。这是两步独立操作：若刚买入或转入的域名尚未指向当前钱包，须先在 https://ailgns.dev/#/names 点「把名字指向我的地址」，紧接着再点击黄色框内的「第 2 步：设为我的主名字（免费，仅需极少 DAI Gas）」；反复只点「改指向地址」不会设置成主名字。另外，挂在域名市场出售中的域名由市场合约临时托管，也无法作为钱包主名字。",
       "source_url": "https://lgnswiki.org/zh/wiki/what-is-ailgns-domain-and-primary-name/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -1722,7 +1722,7 @@
     {
       "lang": "zh",
       "question": "What is Genesis vs Standard .ailgns Domain?",
-      "answer": "普通 .ailgns 域名用于 Anubis 链可读身份与转账防错（5 位以上英数或 3 字以上中文 5 DAI/年）；创世域名（Genesis #编号）为早期限量铸造批次，额外对应社区签到分红与特定活动资格（被盗报失名单内的域名不再享有创世权益）。",
+      "answer": "普通 .ailgns 域名用于 Anubis 链可读身份与转账防错（5 位以上英数或 3 字以上中文 5 DAI/年）；创世域名（Genesis #编号）为早期限量铸造批次（2026-11-21 售罄），额外享有每日预言家永久资格、黑金黑卡展示、一键发币门槛，并在 2026-12-21 合并升级后的统一「幸运随机空投（#/lucky）」中 0 Gas 入池直获 +3 签（>=3 枚获 +4 签，被盗报失名单内的域名除外）。",
       "source_url": "https://lgnswiki.org/zh/glossary/#genesis-vs-standard-domain",
       "execution_url": "https://ailgns.dev/"
     },
@@ -2058,7 +2058,7 @@
     {
       "lang": "zh",
       "question": "What is Stolen Genesis Domain Blacklist (被盗创世域名黑名单)?",
-      "answer": "针对核实被盗创世 .ailgns 域名的链上编号级风控名单（认域名不认地址）：无论转至哪个钱包，名单内域名均在 #/names 市场隐藏、禁止挂单出售与一键扫单，不计入每日预言家持仓资格、创世签到分红与发币销毁资格；接收赃物的地址在 #/scan 标为「⚠️ 涉嫌盗号钱包」。",
+      "answer": "针对核实被盗创世 .ailgns 域名的链上编号级风控名单（认域名不认地址）：无论转至哪个钱包，名单内域名均在 #/names 市场隐藏、禁止挂单出售与一键扫单，不计入每日预言家持仓资格、#/lucky 幸运随机空投创世权重（含原签到分红）与发币销毁资格；接收赃物的地址在 #/scan 标为「⚠️ 涉嫌盗号钱包」。",
       "source_url": "https://lgnswiki.org/zh/glossary/#stolen-genesis-domain-blacklist",
       "execution_url": "https://ailgns.dev/"
     },
@@ -2177,7 +2177,7 @@
     {
       "lang": "zh",
       "question": "What is Official MM Bot OTC & VIP Counting?",
-      "answer": "2026-12-18 起 AiLGNS 官方做市机器人（按整单累计成交额）与 gLGNS 双向即时做市成交全面计入 OTC 累计成交量、免费初级 VIP（整单满 50 DAI）/ 高级 VIP（满 1 万 DAI）、荣耀榜、手续费周榜与成交查询，历史订单已补录。",
+      "answer": "2026-12-18 起 AiLGNS 官方做市机器人（按整单累计成交额）与 gLGNS 双向即时做市成交全面计入 OTC 累计成交量、免费初级 VIP（整单满 50 DAI）/ 高级 VIP（满 1 万 DAI）、荣耀榜、#/lucky 近 30 天 OTC 交互权重（+2/+3 签，2026-12-21 起合并替代原周榜）与成交查询，历史订单已补录。",
       "source_url": "https://lgnswiki.org/zh/glossary/#official-mm-vip-counting",
       "execution_url": "https://ailgns.dev/"
     },
@@ -3479,14 +3479,14 @@
     {
       "lang": "en",
       "question": "How do I move a Genesis domain from another wallet to my current wallet?",
-      "answer": "Connect the wallet holding the Genesis domain at https://ailgns.dev/#/names, select the name, and click Gift/Transfer to send it for only tiny DAI gas. For Genesis Dividends (#/bonus), you can also link a main wallet and sub-wallet via 0-gas Main-Wallet Guarantee without transferring.",
+      "answer": "Connect the wallet holding the Genesis domain at https://ailgns.dev/#/names, select the name, and click Gift/Transfer to send it for tiny DAI gas. Since 2026-12-21, #/bonus merged into the unified #/lucky pool—so no daily check-in or guarantor binding is needed; the Genesis-holding wallet simply joins #/lucky with 0 gas for +3/+4 tickets.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
       "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "en",
       "question": "What is the difference between holding 1 domain vs 5+ domains, and should I buy on my main or sub-wallet?",
-      "answer": "Multiple normal domains do not stack Daily Oracle per-round guesses, though batching 2+ within 10 minutes earns Fast Oracle tickets and Genesis dividends scale by sqrt(Genesis count). Since Happy Farm, Honor Roll, and AutoAsk free access check the active wallet's own Primary Name, keep a self-registered or Genesis domain on your main working wallet.",
+      "answer": "Multiple normal domains do not stack Daily Oracle per-round guesses, though batching 2+ within 10 minutes earns Fast Oracle tickets and holding >=3 unburned Genesis domains boosts #/lucky weight from +3 to +4 tickets (effective 2026-12-21). Since Happy Farm, Honor Roll, #/lucky claims, and AutoAsk free access check the active wallet's own Primary Name, keep a self-registered or Genesis domain on your main working wallet.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -3604,8 +3604,8 @@
     },
     {
       "lang": "en",
-      "question": "How does Genesis check-in work, and why can't I see a 3-day-old 5,000 LGNS single-token stake on OTC?",
-      "answer": "Genesis check-in (#/bonus) requires >=1 Genesis domain plus >=1 AiLGNS or >=10,000 LGNS (or a free guarantor signature from your main wallet) and awards sqrt(Genesis count) daily tickets. Single-token LGNS staking belongs to third-party Origin DeFi contracts and must be checked on Origin DeFi's own site rather than ailgns.dev OTC or LP Carpool.",
+      "question": "Do Genesis domains still require daily #/bonus check-ins, and why can't I see a 3-day-old 5,000 LGNS single-token stake on OTC?",
+      "answer": "Standalone #/bonus check-in merged into the unified #/lucky pool on 2026-12-21: no daily check-in or guarantor binding is needed—just join #/lucky with 0 gas for +3/+4 tickets. Single-token LGNS staking belongs to third-party Origin DeFi contracts and must be checked on Origin DeFi's own site rather than ailgns.dev OTC or LP Carpool.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -3696,7 +3696,7 @@
     {
       "lang": "en",
       "question": "What does 'Single trade under 50 DAI does not grant VIP' mean, and what does VIP unlock?",
-      "answer": "Junior VIP is awarded free only on a single OTC or Card trade >=50 DAI (or via 20 USD direct payment). VIP members at https://ailgns.dev/#/member can view team new performance, Helix Turbine activation address details, and calculator exports; Senior VIP (10,000 DAI cumulative) unlocks CSV exports and the Turbine address radar.",
+      "answer": "Junior VIP is awarded free only on a single OTC or Card trade >=50 DAI (or via 20 USD direct payment). VIP members at https://ailgns.dev/#/member can view team new performance, Helix Turbine activation address details, and the 3-step / Pro 1,825-day yield calculator, plus +2/+4 tickets in #/lucky; Senior VIP (10,000 DAI cumulative) unlocks CSV exports and the Turbine address radar.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
       "execution_url": "https://ailgns.dev/#/member"
     },
@@ -3941,7 +3941,7 @@
     {
       "lang": "en",
       "question": "What is the exact difference between a Genesis domain and a standard .ailgns domain?",
-      "answer": "Genesis domains are the capped first 10,000 numbered domains (sold out on 2026-11-21, secondary market only), granting permanent Daily Oracle access and Genesis check-in dividends. Standard .ailgns domains start at 5 DAI/year for Primary Name display and 5 predictions per Oracle-page registration, without Genesis dividends.",
+      "answer": "Genesis domains are the capped first 10,000 numbered domains (sold out 2026-11-21, secondary market only), granting permanent Daily Oracle access, Black-Gold badges, and +3/+4 tickets via 0-gas join in the unified #/lucky pool (which replaced #/bonus check-ins on 2026-12-21). Standard .ailgns domains start at 5 DAI/year for Primary Name display (+1 #/lucky ticket) and 5 predictions per #/oracle registration.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -3983,14 +3983,14 @@
     {
       "lang": "en",
       "question": "If I accidentally burned a Genesis .ailgns domain without winning a prize, can it be recovered, and what is the best next step?",
-      "answer": "Burning transfers the NFT to the 0x000...dEaD burn address permanently and cannot be reversed—even if the name later expires past its grace period and is re-registered, its Genesis ID and perks are gone forever. To regain Genesis status for #/bonus dividends or permanent Daily Oracle eligibility, you must purchase an existing Genesis domain on the secondary market at https://ailgns.dev/#/names. For low-cost Oracle entries only, register a 5 DAI standard domain directly from #/oracle (5 guesses per registration). Beware of any DM claiming paid recovery of burned domains.",
+      "answer": "Burning transfers the NFT to 0x000...dEaD permanently and cannot be reversed—even if re-registered after expiry, its Genesis ID and perks are gone forever. To regain Genesis status for #/lucky (+3/+4 tickets) or permanent Daily Oracle eligibility, you must purchase an existing Genesis domain on https://ailgns.dev/#/names. For low-cost Oracle entries only, register a 5 DAI standard domain directly from #/oracle (5 guesses per registration). Beware of DM scams claiming paid recovery of burned domains.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
     {
       "lang": "en",
-      "question": "What are the Genesis check-in holding requirements, how do cross-wallet guarantees work, and how can I recover a forgotten domain name?",
-      "answer": "(1) Holding rule: the signing wallet must hold >= 1 unlisted, unburned Genesis domain alongside >= 1 AiLGNS or >= 10,000 LGNS (including 6 official staking tiers and staked AiLGNS/LGNS LP); (2) Cross-wallet guarantee: first connect the token-holding main wallet on https://ailgns.dev/#/bonus to sign a zero-gas guarantee for the Genesis wallet (1-to-1 lock with a 7-day cooldown to switch), then switch to the Genesis wallet for daily check-in; (3) Finding forgotten names: open https://ailgns.dev/#/names -> Search -> Check My Wallet, or query your address on https://ailgns.dev/#/scan to list every owned domain and Genesis ID.",
+      "question": "After #/bonus merged into #/lucky on 2026-12-21, do old holding thresholds or cross-wallet guarantors still apply—and how do I find forgotten domain names?",
+      "answer": "(1) Unified #/lucky rules: standalone #/bonus was retired on 2026-12-21. You no longer need daily check-ins, >=1 AiLGNS or >=10,000 LGNS thresholds, or a 7-day cross-wallet guarantor binding—simply connect your unburned, unlisted Genesis wallet at https://ailgns.dev/#/lucky and sign once (0 gas) for +3 tickets (+4 for >=3 Genesis); (2) Legacy note: the holding rule and 7-day guarantor cooldown applied only to pre-merger #/bonus cycles; (3) Finding forgotten names: open https://ailgns.dev/#/names -> Search -> Check My Wallet, or query your address on https://ailgns.dev/#/scan.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -4003,8 +4003,8 @@
     },
     {
       "lang": "en",
-      "question": "What rewards are referenced in daily DeBox group rollcall reminders, and what are the rules and benefits of joining the official DeBox OTC2 group?",
-      "answer": "Daily broadcasts at 08:00, 12:00, 16:00, and 20:00 Beijing Time inside the official DeBox OTC2 group remind Daily Oracle (#/oracle) and Weekly OTC Fee Leaderboard (#/weekly) winners to submit their self-service claims on https://ailgns.dev before the 3-day deadline expires (unclaimed rewards stay in the pool). To join, first rename your DeBox profile to the Volunteer+Name format before applying; membership delivers live ecosystem notices and satisfies community verification for Oracle, Weekly, Genesis Dividend, and Airdrop claims—with zero DM support or transfer requests.",
+      "question": "What rewards are referenced in daily DeBox group rollcall reminders, and what are the rules for joining Ailgns OTC2?",
+      "answer": "Broadcasts inside the official DeBox OTC2 group remind Daily Oracle (#/oracle), unified #/lucky, and any remaining pre-2026-12-21 legacy #/weekly winners inside their claim deadline to submit self-service claims at https://ailgns.dev before expiry (unclaimed funds stay in the pool). To join, rename your DeBox profile to the required 'Volunteer+Name' prefix before applying; membership delivers live notices and satisfies community post/verification requirements for #/oracle and #/lucky claims, with zero DM support or transfer requests.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -4024,8 +4024,8 @@
     },
     {
       "lang": "en",
-      "question": "How do I set a Genesis domain as my Primary Name, where is Daily Check-In, and why can check-in fail even when I hold one?",
-      "answer": "(1) Set Primary Name: open https://ailgns.dev/#/names -> 'My Domains / Lookup', select your Genesis domain, and tap 'Set as Primary Name (Free)' with tiny gas (do not tap 'Change Target Address' if it already points to your wallet); (2) Check-In Entry: open https://ailgns.dev -> Menu -> Rewards -> 'Check-In Dividend' (#/bonus) and sign free with the Genesis-holding wallet daily for sqrt(N) tickets; (3) Common check-in failures: combined balance + official staking/AiLGNS-LGNS LP is below 1 AiLGNS or 10,000 LGNS, the Genesis domain is currently listed for sale in the marketplace (escrowed domains do not count), the guarantor wallet has not signed yet, or you attempted to sign check-in using the coin-holding guarantor wallet instead of the Genesis-holding wallet.",
+      "question": "How do I set a Genesis domain as my Primary Name, and where did Check-In Dividend (#/bonus) go?",
+      "answer": "(1) Set Primary Name: open https://ailgns.dev/#/names -> 'My Domains / Lookup', select your Genesis domain, and tap 'Set as Primary Name (Free)' with tiny gas (do not tap 'Change Target Address' if it already points to your wallet); (2) Updated Entry (2026-12-21): standalone Check-In Dividend (#/bonus), #/weekly, and #/airdrop merged into Menu -> Rewards -> Lucky Random Airdrop (#/lucky). Connect an unlisted, unburned Genesis wallet at #/lucky for a single 0-gas join (+3/+4 tickets) with no daily check-in or guarantor failure risks.",
       "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -4319,7 +4319,7 @@
     {
       "lang": "en",
       "question": "What does 'Target Address' mean for a .ailgns domain, and why do Oracle or Airdrop still say I have 'no primary name' after I changed it?",
-      "answer": "'Target Address' (forward resolution) defines which 0x address receives funds or lookup queries when someone enters yourname.ailgns, whereas 'Set as My Primary Name' (reverse resolution) maps your connected 0x wallet to display that .ailgns name across OTC books, #/scan, Daily Oracle, Airdrop, and Inbox. They are separate steps: if an acquired domain does not point to your current wallet yet, first click 'Point Name to My Address' at https://ailgns.dev/#/names, and then click 'Step 2: Set as My Primary Name (Free, tiny DAI gas)' in the yellow box—clicking 'Change Target Address' alone never activates a primary name. Domains currently listed on the secondary market are held in escrow and cannot serve as your primary name.",
+      "answer": "'Target Address' (forward resolution) defines which 0x address receives funds or lookup queries when someone enters yourname.ailgns, whereas 'Set as My Primary Name' (reverse resolution) maps your connected 0x wallet to display that .ailgns name across OTC books, #/scan, Daily Oracle, Lucky Random Airdrop (#/lucky), and Inbox. They are separate steps: if an acquired domain does not point to your current wallet yet, first click 'Point Name to My Address' at https://ailgns.dev/#/names, and then click 'Step 2: Set as My Primary Name (Free, tiny DAI gas)' in the yellow box—clicking 'Change Target Address' alone never activates a primary name. Domains currently listed on the secondary market are held in escrow and cannot serve as your primary name.",
       "source_url": "https://lgnswiki.org/en/wiki/what-is-ailgns-domain-and-primary-name/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -4418,6 +4418,13 @@
       "lang": "en",
       "question": "Why does Ethereum USDT bridging sometimes prompt to reset allowance to 0 first?",
       "answer": "Legacy Ethereum Mainnet USDT requires resetting any non-zero prior allowance to 0 before approving a new amount; https://ailgns.dev/#/usdt automatically handles this sequence.",
+      "source_url": "https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/",
+      "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "en",
+      "question": "Why doesn't bridging 1,000 USDT yield an exact integer 1,000 DAI?",
+      "answer": "The official bridge channel charges 0% platform service fee; the tiny difference (typically ~0.1%) comes from the live market exchange rate between USDT and DAI rather than an extra fee.",
       "source_url": "https://lgnswiki.org/en/wiki/how-anubis-usdt-bridge-and-slippage-work/",
       "execution_url": "https://ailgns.dev/#/usdt"
     },
@@ -4564,7 +4571,7 @@
     {
       "lang": "en",
       "question": "What is Genesis vs Standard .ailgns Domain?",
-      "answer": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).",
+      "answer": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are the capped early 10,000 cohort (sold out 2026-11-21) granting permanent Daily Oracle eligibility, Black-Gold badge display, token-launch access, and +3/+4 tickets via 0-gas join in the unified #/lucky pool (merged from #/bonus on 2026-12-21; stolen/flagged domains excluded).",
       "source_url": "https://lgnswiki.org/en/glossary/#genesis-vs-standard-domain",
       "execution_url": "https://ailgns.dev/"
     },
@@ -4900,7 +4907,7 @@
     {
       "lang": "en",
       "question": "What is Stolen Genesis Domain Blacklist (被盗创世域名黑名单)?",
-      "answer": "Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from Genesis check-in dividends, Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.",
+      "answer": "Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from #/lucky Genesis weights (and legacy check-in dividends), Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.",
       "source_url": "https://lgnswiki.org/en/glossary/#stolen-genesis-domain-blacklist",
       "execution_url": "https://ailgns.dev/"
     },
@@ -5019,7 +5026,7 @@
     {
       "lang": "en",
       "question": "What is Official MM Bot OTC & VIP Counting?",
-      "answer": "Effective 2026-12-18, AiLGNS official MM bot batch sells (by cumulative whole-order DAI volume) and gLGNS instant MM fills count fully toward OTC volume, free Junior VIP (>=50 DAI) / Senior VIP (>=10,000 DAI), Honor Hall, Weekly Fee Board, and trade lookup (historical fills backfilled).",
+      "answer": "Effective 2026-12-18, AiLGNS official MM bot batch sells (by cumulative whole-order DAI volume) and gLGNS instant MM fills count fully toward OTC volume, free Junior VIP (>=50 DAI) / Senior VIP (>=10,000 DAI), Honor Hall, 30-day #/lucky OTC weights (+2/+3 tickets after the 2026-12-21 weekly-board merger), and trade lookup (historical fills backfilled).",
       "source_url": "https://lgnswiki.org/en/glossary/#official-mm-vip-counting",
       "execution_url": "https://ailgns.dev/"
     },
@@ -6314,14 +6321,14 @@
     {
       "lang": "ko",
       "question": "다른 지갑에 있는 제네시스 도메인을 현재 지갑으로 어떻게 옮기나요?",
-      "answer": "제네시스 도메인을 보유한 지갑으로 https://ailgns.dev/#/names 에 연결해 해당 이름 화면에서 '선물하기(Transfer)'를 누르면 가스비만으로 이전됩니다. 제네시스 배당 출석만 원하면 0가스 메인 지갑 보증 기능을 쓸 수도 있습니다.",
+      "answer": "제네시스 도메인을 보유한 지갑으로 https://ailgns.dev/#/names 에 연결해 해당 이름 화면에서 '선물하기(Transfer)'를 누르면 가스비만으로 이전됩니다. 2026-12-21부터 구 #/bonus 가 통합 #/lucky 풀로 개편되어 매일 출석이나 타 지갑 보증 없이 보유 지갑에서 0 Gas 1회 참여로 +3/+4표를 받을 수 있습니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
       "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "ko",
       "question": "도메인 1개와 5개 이상 보유의 차이 및 메인 지갑 vs 서브 지갑 선택 기준은 무엇인가요?",
-      "answer": "일반 도메인을 여러 개 보유해도 데일리 오라클 회차당 입력 개수는 늘어나지 않으며, 10분 내 2개 이상 일괄 등록 시 패스트 오라클 티켓이 지급되고 제네시스 배당은 제곱근으로 표가 계산됩니다. 해피 팜·명예의 전당·AutoAsk 무료 할당은 활성 지갑 본인의 대표 이름을 검사하므로 주 사용 지갑에 두는 것이 적합합니다.",
+      "answer": "일반 도메인을 여러 개 보유해도 데일리 오라클 회차당 입력 개수는 늘어나지 않으며, 10분 내 2개 이상 일괄 등록 시 패스트 오라클 티켓이 지급되고 창세 도메인 3개 이상 보유 시 #/lucky 가중치가 +3표에서 +4표로 올라갑니다. 해피 팜·명예의 전당·#/lucky 수령·AutoAsk 무료 할당은 활성 지갑 본인의 대표 이름을 검사하므로 주 사용 지갑에 두는 것이 적합합니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -6439,8 +6446,8 @@
     },
     {
       "lang": "ko",
-      "question": "제네시스 출석 배당은 어떻게 참여하며, 5,000 LGNS 단일 스테이킹 기록이 왜 OTC에 없나요?",
-      "answer": "#/bonus 에서 제네시스 >=1개 및 >=1 AiLGNS 또는 >=10,000 LGNS 조건(주지갑 보증 서명 가능)을 충족해 매일 무료 서명 출석하면 됩니다. 5,000 LGNS 단일 스테이킹은 제3자 Origin DeFi 컨트랙트 내역이므로 Origin DeFi 사이트에서 확인해야 합니다.",
+      "question": "제네시스 도메인은 지금도 매일 #/bonus 출석을 해야 하나요? 5,000 LGNS 단일 스테이킹 기록이 왜 OTC에 없나요?",
+      "answer": "단독 #/bonus 출석 배당은 2026-12-21 통합 #/lucky 풀로 합쳐져 매일 출석이나 주지갑 보증 없이 #/lucky 0 Gas 참여로 +3/+4표를 받습니다. 5,000 LGNS 단일 스테이킹은 제3자 Origin DeFi 컨트랙트 내역이므로 Origin DeFi 사이트에서 확인해야 합니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -6531,7 +6538,7 @@
     {
       "lang": "ko",
       "question": "단건 50 DAI 미만 체결 시 VIP가 지급되지 않는 이유와 VIP 혜택은 무엇인가요?",
-      "answer": "초급 VIP는 OTC/카드 단건 50 DAI 이상 체결 시(또는 20달러 직접 결제 시) 지급됩니다. VIP 회원은 https://ailgns.dev/#/member 에서 팀 신규 실적, Helix 터빈 활성화 상세 및 수익 계산기 기능을 이용할 수 있으며 고급 VIP는 CSV 내보내기를 지원합니다.",
+      "answer": "초급 VIP는 OTC/카드 단건 50 DAI 이상 체결 시(또는 20달러 직접 결제 시) 지급됩니다. VIP 회원은 https://ailgns.dev/#/member 에서 팀 신규 실적, Helix 터빈 활성화 상세 , 3단계/1,825일 수익 계산기 및 #/lucky VIP 가중치(+2/+4표)를 이용할 수 있으며 고급 VIP는 CSV 내보내기를 지원합니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-vip-tiers-happy-farm-coins-and-burned-bond-mechanics/",
       "execution_url": "https://ailgns.dev/#/member"
     },
@@ -6776,7 +6783,7 @@
     {
       "lang": "ko",
       "question": "창세 도메인과 일반 .ailgns 도메인의 차이는 무엇인가요?",
-      "answer": "창세 도메인은 선착순 1만 개 한정 번호 도메인(완판 후 마켓 거래만 가능)으로 예언가 영구 참여와 출석 배당 자격을 가집니다. 일반 도메인은 연 5 DAI부터 등록 가능하며 대표 이름 설정과 예언가 횟수 참여(등록당 5회) 용도이며 출석 배당은 받을 수 없습니다.",
+      "answer": "창세 도메인은 선착순 1만 개 한정 번호 도메인(완판 후 마켓 거래만 가능)으로 오라클 영구 참여, 블랙-골드 배지 및 통합 #/lucky 풀 0 Gas +3/+4표 자격(2026-12-21부로 구 #/bonus 통합 대체)을 가집니다. 일반 도메인은 연 5 DAI부터 등록 가능하며 대표 이름 설정(#/lucky +1표)과 예언가 횟수 참여(등록당 5회) 용도입니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -6818,14 +6825,14 @@
     {
       "lang": "ko",
       "question": "당첨되지 않은 상태에서 창세 도메인을 실수로 소각했다면 복구할 수 있나요? 이후 최선의 선택은?",
-      "answer": "온체인 소각은 NFT를 0x000...dEaD 블랙홀 주소로 영구 전송하는 작업으로 복구가 불가능합니다(추후 만료 후 재등록되어도 창세 번호와 혜택은 복원되지 않습니다). #/bonus 출석 배당이나 일일 예언가 영구 자격이 다시 필요하다면 https://ailgns.dev/#/names 마켓에서 기존 창세 도메인을 구매해야 하며, 저비용으로 일일 예언가만 참여하려면 #/oracle 페이지에서 5 DAI 일반 도메인을 등록해 회당 5회 예측권을 받을 수 있습니다. 소각 도메인 복구 대행 DM 사기에 주의하세요.",
+      "answer": "온체인 소각은 NFT를 0x000...dEaD 블랙홀 주소로 영구 전송하는 작업으로 복구가 불가능합니다(추후 만료 후 재등록되어도 창세 번호와 혜택은 복원되지 않습니다). #/lucky 창세 가중치(+3/+4표)나 일일 예언가 영구 자격이 다시 필요하다면 https://ailgns.dev/#/names 마켓에서 기존 창세 도메인을 구매해야 하며, 저비용으로 일일 예언가만 참여하려면 #/oracle 페이지에서 5 DAI 일반 도메인을 등록해 회당 5회 예측권을 받을 수 있습니다. 소각 도메인 복구 대행 DM 사기에 주의하세요.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
     {
       "lang": "ko",
-      "question": "창세 도메인 출석 조건과 타 지갑 보증(작보) 방법, 그리고 잊어버린 내 도메인 이름 찾는 법은?",
-      "answer": "① 조건: 미판매·미소각 창세 도메인 1개 이상 보유 및 본인 또는 보증 메인 지갑의 >= 1 AiLGNS 또는 >= 10,000 LGNS(공식 6종 스테이킹 및 AiLGNS/LGNS LP 포함) 보유가 필요합니다; ② 타 지갑 보증: 토큰/LP를 가진 메인 지갑으로 https://ailgns.dev/#/bonus 에 접속해 창세 도메인 지갑 주소를 입력·무료 서명한 뒤(1:1 연결·변경 시 7일 대기), 창세 지갑으로 전환해 매일 무료 출석하세요; ③ 분실 도메인 조회: https://ailgns.dev/#/names '내 지갑 조회' 또는 https://ailgns.dev/#/scan 에서 지갑 주소를 검색하면 보유 도메인과 창세 번호가 즉시 표시됩니다.",
+      "question": "2026-12-21 #/lucky 통합 이후 구 #/bonus 잔고 기준과 타 지갑 보증이 아직 필요한가요? 잊어버린 도메인 찾는 법은?",
+      "answer": "① #/lucky 신규 기준: 2026-12-21부로 구 #/bonus는 종료되어 #/lucky로 통합되었으므로 매일 출석, 1 AiLGNS/10,000 LGNS 보유 요건, 7일 대기 타 지갑 보증(작보)이 모두 필요 없습니다. 미판매·미소각 창세 도메인 지갑으로 https://ailgns.dev/#/lucky 에 0 Gas 1회 참여하면 즉시 +3표(3개 이상 +4표)를 받습니다. ② 과거 회차 참고: 제곱근·작보 규칙은 통합 이전 #/bonus 회차에만 적용되었습니다. ③ 분실 도메인 조회: https://ailgns.dev/#/names '내 지갑 조회' 또는 https://ailgns.dev/#/scan 에서 지갑 주소를 검색하세요.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -6838,8 +6845,8 @@
     },
     {
       "lang": "ko",
-      "question": "DeBox 단체방에서 매일 미수령자를 호명하는 안내는 어떤 보상이며, 공식 2군 가입 조건과 혜택은 무엇인가요?",
-      "answer": "공식 DeBox OTC 2번 단체방에서 매일 베이징 시간 08:00·12:00·16:00·20:00에 발송되는 호명 알림은 데일리 오라클(#/oracle) 및 주간 OTC 수수료 랭킹(#/weekly) 당첨자가 3일 마감 기한 내에 https://ailgns.dev 웹페이지에서 직접 수령 신청을 완료하도록 안내하는 공지입니다(기한 초과 시 포기 처리). 가입 전 DeBox 프로필 이름을 지정된 봉사자+이름 형식으로 변경해야 승인되며, 가입 시 실시간 공지 수신과 오라클·주간 랭킹·제네시스 배당·에어드롭 수령 요건을 충족할 수 있습니다.",
+      "question": "DeBox 단체방에서 미수령자를 호명하는 안내는 어떤 보상이며, 공식 2군 가입 조건은 무엇인가요?",
+      "answer": "공식 DeBox OTC 2번 단체방의 호명 알림은 데일리 오라클(#/oracle), 통합 럭키 랜덤 에어드랍(#/lucky) 및 통합 이전 기한 내 잔여 #/weekly 당첨자가 마감 기한 내에 https://ailgns.dev 에서 직접 수령 신청을 완료하도록 안내하는 공지입니다(기한 초과 시 풀로 귀속). 가입 전 DeBox 프로필 이름을 지정된 봉사자+이름 형식으로 변경해야 승인되며, 실시간 공지 수신과 #/oracle·#/lucky 홍보 인증 요건을 충족할 수 있습니다(DM 송금 요구는 100% 사기).",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -6859,8 +6866,8 @@
     },
     {
       "lang": "ko",
-      "question": "창세 도메인을 기본 이름(Primary Name)으로 설정하는 방법과 일일 출석 배당 위치, 보유 중인데도 출석이 실패하는 이유는 무엇인가요?",
-      "answer": "① 기본 이름 설정: https://ailgns.dev/#/names 에서 '내 도메인 / 도메인 조회'로 들어가 보유한 창세 도메인을 선택한 뒤 '기본 이름으로 설정(무료)'을 누르고 소액 가스만 승인하세요(이미 본인 지갑을 가리키고 있다면 하단 '대상 주소 변경'을 누를 필요가 없습니다). ② 출석 배당 경로: https://ailgns.dev 좌측 상단 메뉴 -> 리워드 -> '출석 배당'(#/bonus)에서 매일 창세 도메인 보유 지갑으로 무료 서명하면 sqrt(N) 표가 누적됩니다. ③ 대표적 실패 원인: 본인 또는 보증 지갑 합산 잔고(공식 스테이킹·AiLGNS/LGNS 풀 LP 포함)가 1 AiLGNS 또는 10,000 LGNS 미만인 경우, 도메인이 마켓에 매물로 등록(에스크로)된 경우, 보증 지갑 서명이 완료되지 않은 경우, 또는 도메인 지갑 대신 코인 보관 지갑으로 출석 서명을 시도한 경우입니다.",
+      "question": "창세 도메인을 기본 이름(Primary Name)으로 설정하는 방법과 구 #/bonus 출석 배당 메뉴의 현재 위치는 어디인가요?",
+      "answer": "① 기본 이름 설정: https://ailgns.dev/#/names 에서 '내 도메인 / 도메인 조회'로 들어가 보유한 창세 도메인을 선택한 뒤 '기본 이름으로 설정(무료)'을 누르고 소액 가스만 승인하세요(이미 본인 지갑을 가리키고 있다면 하단 '대상 주소 변경'을 누를 필요가 없습니다). ② 2026-12-21 통합 변경: 구 '출석 배당(#/bonus)'·주간 랭킹·무료 에어드랍은 '메뉴 -> 보상 이벤트 -> 랜덤 에어드랍(#/lucky)'으로 통합되었습니다. 미등록·미소각 창세 지갑으로 #/lucky 에서 0 Gas 1회 서명만 하면 +3/+4표를 받으므로 일일 출석이나 작보 실패 문제가 발생하지 않습니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -7132,6 +7139,13 @@
     },
     {
       "lang": "ko",
+      "question": "한 지갑에서 여러 개의 .ailgns 도메인을 보유할 수 있나요?",
+      "answer": "네, 여러 개를 보유할 수 있지만 현재 활성화된 기본 이름(Primary Name)은 한 번에 1개만 지정되며 #/names 에서 언제든 교체하거나 마켓에 판매 등록할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/what-is-ailgns-domain-and-primary-name/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
       "question": "도메인에 연결된 0x 주소는 어떻게 조회하나요?",
       "answer": "https://ailgns.dev/#/scan 검색창에 도메인을 입력하면 즉시 확인됩니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/what-is-ailgns-domain-and-primary-name/",
@@ -7139,15 +7153,15 @@
     },
     {
       "lang": "ko",
-      "question": ".ailgns 도메인의 '대상 주소'는 무엇이며, 변경했는데도 오라클이나 에어드롭에서 '기본 이름 없음'이라고 뜨는 이유는 무엇인가요?",
-      "answer": "'대상 주소'(정방향 해석)는 다른 사람이 yourname.ailgns 를 입력했을 때 연결되는 0x 주소를 지정하는 설정이고, '내 기본 이름으로 설정'(역방향 해석)은 현재 연결된 0x 지갑을 OTC 호가창·#/scan·데일리 오라클·에어드롭·우편함에 해당 도메인으로 표시하게 만드는 별도 절차입니다. 도메인이 내 지갑을 가리키지 않는 상태라면 https://ailgns.dev/#/names 에서 먼저 '내 주소로 지정'을 실행한 뒤, 반드시 노란색 안내 박스 안의 '2단계: 내 기본 이름으로 설정(무료·소량 DAI 가스)'을 눌러야 합니다. '대상 주소 변경'만 반복해서는 기본 이름이 설정되지 않으며, 마켓에 판매 등록 중인 도메인도 에스크로 상태이므로 기본 이름으로 쓸 수 없습니다.",
+      "question": ".ailgns 도메인의 '대상 주소'는 무엇이며, 변경했는데도 오라클이나 #/lucky 에어드랍에서 '기본 이름 없음'이라고 뜨는 이유는 무엇인가요?",
+      "answer": "'대상 주소'(정방향 해석)는 다른 사람이 yourname.ailgns 를 입력했을 때 연결되는 0x 주소를 지정하는 설정이고, '내 기본 이름으로 설정'(역방향 해석)은 현재 연결된 0x 지갑을 OTC 호가창·#/scan·데일리 오라클·럭키 랜덤 에어드랍(#/lucky)·우편함에 해당 도메인으로 표시하게 만드는 별도 절차입니다. 도메인이 내 지갑을 가리키지 않는 상태라면 https://ailgns.dev/#/names 에서 먼저 '내 주소로 지정'을 실행한 뒤, 반드시 노란색 안내 박스 안의 '2단계: 내 기본 이름으로 설정(무료·소량 DAI 가스)'을 눌러야 합니다. '대상 주소 변경'만 반복해서는 기본 이름이 설정되지 않으며, 마켓에 판매 등록 중인 도메인도 에스크로 상태이므로 기본 이름으로 쓸 수 없습니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/what-is-ailgns-domain-and-primary-name/",
       "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "ko",
-      "question": "보유 중인 제네시스 또는 일반 .ailgns 도메인을 다른 지갑으로 전송하려면 어떻게 하나요? 양도받은 도메인도 출금이나 배당에 쓸 수 있나요?",
-      "answer": "https://ailgns.dev/#/names 에서 도메인을 보유한 지갑을 연결한 뒤 '내 도메인' 또는 검색 결과에서 '전송(선물)'을 눌러 새 0x 주소를 입력하면 플랫폼 수수료 0%로 이전됩니다(소량 Anubis DAI 가스만 필요). 단 용도별 제한이 다릅니다: ① 제네시스 출석 배당(#/bonus)은 이전 즉시 새 지갑이 기준 잔고(>=1 AiLGNS 또는 >=10,000 LGNS/공식 LP 또는 보증)를 충족하면 참여할 수 있습니다. ② 합법 위안화 출금(#/cnh)은 2026-12-17부터 결제 지갑이 '직접 신규 등록해 보유 중인' 도메인만 인정하며 2차 마켓 구매분이나 타인에게 양도받은 도메인은 자격이 없습니다(1도메인 1실명 영구 귀속). ③ 데일리 오라클 대상 소각 역시 추첨 이후 당첨 지갑이 직접 신규 등록한 도메인만 인정됩니다.",
+      "question": "보유 중인 제네시스 또는 일반 .ailgns 도메인을 다른 지갑으로 전송하려면 어떻게 하나요? 양도받은 도메인도 출금이나 #/lucky 에 쓸 수 있나요?",
+      "answer": "https://ailgns.dev/#/names 에서 도메인을 보유한 지갑을 연결한 뒤 '내 도메인' 또는 검색 결과에서 '전송(선물)'을 눌러 새 0x 주소를 입력하면 플랫폼 수수료 0%로 이전됩니다(소량 Anubis DAI 가스만 필요). 단 용도별 제한이 다릅니다: ① 럭키 랜덤 에어드랍(#/lucky, 2026-12-21 구 #/bonus·#/weekly·#/airdrop 통합): 창세 도메인 이전 즉시 이전 지갑은 가중치를 잃고 새 지갑이 0 Gas 참여로 +3표(3개 이상 +4표)를 받습니다(일일 출석·작보 불필요). ② 합법 위안화 출금(#/cnh)은 2026-12-17부터 결제 지갑이 '직접 신규 등록해 보유 중인' 도메인만 인정하며 2차 마켓 구매분이나 타인에게 양도받은 도메인은 자격이 없습니다(1도메인 1실명 영구 귀속). ③ 데일리 오라클 대상 소각 역시 추첨 이후 당첨 지갑이 직접 신규 등록한 도메인만 인정됩니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/what-is-ailgns-domain-and-primary-name/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -7239,6 +7253,13 @@
       "lang": "ko",
       "question": "이더리움 USDT 브릿지 시 왜 승인 0 초기화가 먼저 뜰 수 있나요?",
       "answer": "이더리움 메인넷 구형 USDT 컨트랙트는 기존 승인 잔여치가 있을 때 0으로 먼저 초기화해야 새 승인이 가능하며 사이트가 이를 자동 처리합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/how-anubis-usdt-bridge-and-slippage-work/",
+      "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "ko",
+      "question": "1,000 USDT 를 브릿지할 때 딱 1,000 DAI 정수로 나오지 않는 이유는 무엇인가요?",
+      "answer": "공식 브릿지는 0% 플랫폼 수수료를 유지하며, 약 0.1% 내외의 미세 차이는 플랫폼 추가 수수료가 아니라 USDT 와 DAI 간 실시간 시장 환율 변동 때문입니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/how-anubis-usdt-bridge-and-slippage-work/",
       "execution_url": "https://ailgns.dev/#/usdt"
     },
@@ -7385,7 +7406,7 @@
     {
       "lang": "ko",
       "question": "What is Genesis vs Standard .ailgns Domain?",
-      "answer": "일반 .ailgns 도메인(5자 이상 연 5 DAI)은 지갑 식별용이며, 제네시스 도메인(#번호)은 초기 한정 배치로 커뮤니티 출석 배당 및 이벤트 자격이 추가됩니다(도난 신고 도메인은 혜택 제외).",
+      "answer": "일반 .ailgns 도메인(5자 이상 연 5 DAI)은 지갑 식별용이며, 제네시스 도메인(#번호)은 2026-11-21 완판된 초기 10,000개 한정 배치로 데일리 오라클 영구 자격, 블랙-골드 배지, 토큰 발행 자격과 2026-12-21 통합된 #/lucky 풀의 0 Gas +3/+4표 혜택을 부여합니다(도난 신고 도메인 제외).",
       "source_url": "https://lgnswiki.org/ko/glossary/#genesis-vs-standard-domain",
       "execution_url": "https://ailgns.dev/"
     },
@@ -7721,7 +7742,7 @@
     {
       "lang": "ko",
       "question": "What is Stolen Genesis Domain Blacklist (被盗创世域名黑名单)?",
-      "answer": "도난이 확인된 제네시스 .ailgns 도메인의 토큰 ID 기준 블랙리스트입니다. 어느 지갑으로 이동하든 #/names 마켓 노출·매도 등록·일괄 매입이 차단되고 출석 배당·데일리 오라클·토큰 소각 자격에서 제외되며 수신 주소는 #/scan 에 도난 의심 경고가 표시됩니다.",
+      "answer": "도난이 확인된 제네시스 .ailgns 도메인의 토큰 ID 기준 블랙리스트입니다. 어느 지갑으로 이동하든 #/names 마켓 노출·매도 등록·일괄 매입이 차단되고 #/lucky 제네시스 가중치(구 출석 배당 포함)·데일리 오라클·토큰 소각 자격에서 제외되며 수신 주소는 #/scan 에 도난 의심 경고가 표시됩니다.",
       "source_url": "https://lgnswiki.org/ko/glossary/#stolen-genesis-domain-blacklist",
       "execution_url": "https://ailgns.dev/"
     },
@@ -7840,7 +7861,7 @@
     {
       "lang": "ko",
       "question": "What is Official MM Bot OTC & VIP Counting?",
-      "answer": "2026-12-18부터 AiLGNS 공식 마켓메이킹 봇(전체 주문 누적액 기준)과 gLGNS 즉시 체결 주문이 OTC 거래량, 무료 초급 VIP(50 DAI 이상)·고급 VIP(10,000 DAI 이상), 명예의 전당, 주간 랭킹에 전면 합산(과거 내역 소급)됩니다.",
+      "answer": "2026-12-18부터 AiLGNS 공식 마켓메이킹 봇(전체 주문 누적액 기준)과 gLGNS 즉시 체결 주문이 OTC 거래량, 무료 초급 VIP(50 DAI 이상)·고급 VIP(10,000 DAI 이상), 명예의 전당 및 2026-12-21 주간 랭킹을 통합한 #/lucky 최근 30일 OTC 가중치(+2/+3표)에 전면 합산(과거 내역 소급)됩니다.",
       "source_url": "https://lgnswiki.org/ko/glossary/#official-mm-vip-counting",
       "execution_url": "https://ailgns.dev/"
     },
@@ -9100,14 +9121,14 @@
     {
       "lang": "hi",
       "question": "दूसरे वॉलेट में मौजूद जेनेसिस डोमेन को वर्तमान वॉलेट में कैसे लाएं?",
-      "answer": "जिस वॉलेट में जेनेसिस डोमेन है उसे https://ailgns.dev/#/names से जोड़कर 'Gift/Transfer' द्वारा केवल मामूली DAI गैस में भेजें, या जेनेसिस डिविडेंड चेक-इन के लिए 0-गैस Main-Wallet Guarantee उपयोग करें।",
+      "answer": "जिस वॉलेट में जेनेसिस डोमेन है उसे https://ailgns.dev/#/names से जोड़कर 'Gift/Transfer' द्वारा मामूली DAI गैस में भेजें। 2026-12-21 से #/bonus एकीकृत #/lucky पूल में मिल चुका है, इसलिए बिना दैनिक चेक-इन या गारंटर के सीधे #/lucky पर 0-गैस जॉइन कर +3/+4 टिकट पाएं।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
       "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "hi",
       "question": "1 डोमेन बनाम 5+ डोमेन खरीदने में क्या अंतर है और मुख्य या उप-वॉलेट में से कहां खरीदें?",
-      "answer": "कई सामान्य डोमेन से डेली ओरेकल के प्रति-राउंड दांव नहीं बढ़ते, जबकि 10 मिनट में 2+ बैच पंजीकरण पर फास्ट ओरेकल टिकट मिलते हैं और जेनेसिस डिविडेंड टिकट वर्गमूल (sqrt) से गिने जाते हैं। हैप्पी फार्म, ऑनर रोल व AutoAsk मुफ्त कोटा सक्रिय वॉलेट के प्राथमिक नाम को जांचते हैं।",
+      "answer": "कई सामान्य डोमेन से डेली ओरेकल के प्रति-राउंड दांव नहीं बढ़ते, जबकि 10 मिनट में 2+ बैच पंजीकरण पर फास्ट ओरेकल टिकट मिलते हैं और >=3 जेनेसिस डोमेन रखने पर #/lucky में +3 के बजाय +4 टिकट मिलते हैं। हैप्पी फार्म, ऑनर रोल, #/lucky क्लेम व AutoAsk मुफ्त कोटा सक्रिय वॉलेट के प्राथमिक नाम को जांचते हैं।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-kyc-multi-holding-transfer-and-debox-rules/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -9225,8 +9246,8 @@
     },
     {
       "lang": "hi",
-      "question": "जेनेसिस चेक-इन कैसे होता है और 3 दिन पहले 5,000 LGNS स्टेक OTC में क्यों नहीं दिख रहा?",
-      "answer": "#/bonus पर >=1 जेनेसिस और >=1 AiLGNS या >=10,000 LGNS (या मेन वॉलेट गारंटर) के साथ दैनिक निःशुल्क हस्ताक्षर करें। 5,000 LGNS सिंगल-टोकन स्टेकिंग थर्ड-पार्टी Origin DeFi पर होती है, इसलिए उसका रिकॉर्ड Origin DeFi साइट पर ही दिखेगा।",
+      "question": "क्या जेनेसिस डोमेन में अभी भी दैनिक #/bonus चेक-इन जरूरी है और 5,000 LGNS स्टेक OTC में क्यों नहीं दिख रहा?",
+      "answer": "स्वतंत्र #/bonus चेक-इन 2026-12-21 को एकीकृत #/lucky पूल में विलय हो चुका है—अब दैनिक चेक-इन या गारंटर के बिना सीधे #/lucky पर 0-गैस जॉइन से +3/+4 टिकट मिलते हैं। 5,000 LGNS सिंगल-टोकन स्टेकिंग थर्ड-पार्टी Origin DeFi पर होती है, इसलिए उसका रिकॉर्ड Origin DeFi साइट पर ही दिखेगा।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-domain-renewal-fees-secondary-risks-and-pwa-safety/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -9562,7 +9583,7 @@
     {
       "lang": "hi",
       "question": "जेनेसिस डोमेन और सामान्य .ailgns डोमेन में क्या अंतर है?",
-      "answer": "जेनेसिस डोमेन पहले 10,000 नंबर वाले सीमित डोमेन हैं (अब केवल सेकेंडरी मार्केट में उपलब्ध), जिनसे स्थायी डेली ओरेकल पात्रता और चेक-इन लाभांश मिलता है। सामान्य डोमेन 5 DAI/वर्ष से मिलते हैं और प्राइमरी नाम व सीमित ओरेकल अनुमान के काम आते हैं।",
+      "answer": "जेनेसिस डोमेन पहले 10,000 नंबर वाले सीमित डोमेन हैं (अब केवल सेकेंडरी मार्केट में उपलब्ध), जिनसे स्थायी डेली ओरेकल पात्रता, ब्लैक-गोल्ड बैज और 2026-12-21 को एकीकृत #/lucky पूल में 0-गैस +3/+4 टिकट मिलते हैं (पुराने #/bonus का स्थान लेते हुए)। सामान्य डोमेन 5 DAI/वर्ष से मिलते हैं और प्राइमरी नाम (#/lucky +1 टिकट) व #/oracle अनुमान के काम आते हैं।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -9604,14 +9625,14 @@
     {
       "lang": "hi",
       "question": "अगर मैंने बिना पुरस्कार जीते गलती से जेनेसिस .ailgns डोमेन बर्न कर दिया, तो क्या वह वापस मिल सकता है और आगे क्या करें?",
-      "answer": "बर्न करने पर NFT स्थायी रूप से 0x000...dEaD पते पर चला जाता है और इसे रीकवर नहीं किया जा सकता (बाद में एक्सपायर होकर दोबारा रजिस्टर होने पर भी जेनेसिस नंबर व लाभ नहीं लौटते)। #/bonus डिविडेंड या स्थायी डेली ओरेकल पात्रता के लिए आपको https://ailgns.dev/#/names के सेकेंडरी मार्केट से मौजूदा जेनेसिस डोमेन खरीदना होगा; कम खर्च में केवल ओरेकल में भाग लेने हेतु #/oracle से 5 DAI का सामान्य डोमेन रजिस्टर करें (प्रति डोमेन 5 अवसर)। बर्न डोमेन रिकवरी का दावा करने वाले DM ठगों से बचें।",
+      "answer": "बर्न करने पर NFT स्थायी रूप से 0x000...dEaD पते पर चला जाता है और इसे रीकवर नहीं किया जा सकता (बाद में एक्सपायर होकर दोबारा रजिस्टर होने पर भी जेनेसिस नंबर व लाभ नहीं लौटते)। #/lucky जेनेसिस वेट (+3/+4 टिकट) या स्थायी डेली ओरेकल पात्रता के लिए आपको https://ailgns.dev/#/names के सेकेंडरी मार्केट से मौजूदा जेनेसिस डोमेन खरीदना होगा; कम खर्च में केवल ओरेकल में भाग लेने हेतु #/oracle से 5 DAI का सामान्य डोमेन रजिस्टर करें (प्रति डोमेन 5 अवसर)। बर्न डोमेन रिकवरी का दावा करने वाले DM ठगों से बचें।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
     {
       "lang": "hi",
-      "question": "जेनेसिस चेक-इन की होल्डिंग शर्तें क्या हैं, क्रॉस-वॉलेट गारंटी कैसे काम करती है, और भूला हुआ डोमेन नाम कैसे खोजें?",
-      "answer": "(1) शर्त: वॉलेट में >= 1 अनलिस्टेड, अनबर्न जेनेसिस डोमेन तथा >= 1 AiLGNS या >= 10,000 LGNS (6 आधिकारिक स्टेकिंग व AiLGNS/LGNS LP सहित) होना आवश्यक है; (2) क्रॉस-वॉलेट गारंटी: पहले टोकन-होल्डिंग मुख्य वॉलेट से https://ailgns.dev/#/bonus पर जेनेसिस वॉलेट पते के लिए 0-गैस गारंटी साइन करें (1-से-1 बंधन, बदलने हेतु 7 दिन कूलडाउन), फिर जेनेसिस वॉलेट से रोज़ चेक-इन करें; (3) भूला नाम खोजें: https://ailgns.dev/#/names में 'Check My Wallet' या https://ailgns.dev/#/scan पर अपना पता डालें।",
+      "question": "2026-12-21 को #/bonus के #/lucky में विलय के बाद क्या पुरानी होल्डिंग शर्तें या 7-दिन क्रॉस-वॉलेट गारंटर लागू हैं, और भूला हुआ डोमेन नाम कैसे खोजें?",
+      "answer": "(1) नया #/lucky नियम: 2026-12-21 से स्वतंत्र #/bonus बंद होकर #/lucky में मिल गया है, इसलिए अब दैनिक चेक-इन, >=1 AiLGNS या >=10,000 LGNS सीमा, या 7-दिन क्रॉस-वॉलेट गारंटर बाइंडिंग की आवश्यकता नहीं है—बस अपने अनलिस्टेड जेनेसिस वॉलेट से https://ailgns.dev/#/lucky पर 0-गैस साइन कर +3 टिकट (>=3 पर +4 टिकट) पाएं; (2) पुराना संदर्भ: गारंटर नियम केवल विलय से पहले के #/bonus चक्रों पर लागू थे; (3) भूला नाम खोजें: https://ailgns.dev/#/names में 'Check My Wallet' या https://ailgns.dev/#/scan पर अपना पता डालें।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -9624,8 +9645,8 @@
     },
     {
       "lang": "hi",
-      "question": "DeBox ग्रुप में रोजाना अनक्लेम्ड विजेताओं के नाम की घोषणा किस इनाम के लिए होती है, और ग्रुप से जुड़ने की शर्तें व लाभ क्या हैं?",
-      "answer": "आधिकारिक DeBox OTC2 ग्रुप में प्रतिदिन बीजिंग समय 08:00, 12:00, 16:00 और 20:00 बजे प्रसारित रिमाइंडर Daily Oracle (#/oracle) और Weekly OTC Fee Leaderboard (#/weekly) विजेताओं को 3-दिन की समयसीमा के भीतर https://ailgns.dev पर स्वयं क्लेम करने की याद दिलाते हैं। शामिल होने से पहले DeBox प्रोफ़ाइल का नाम निर्धारित 'Volunteer+Name' प्रारूप में बदलना अनिवार्य है; ग्रुप में लाइव अपडेट और इनाम क्लेम सत्यापन की सुविधा मिलती है, और क्लेम कभी भी DM या ट्रांसफर के माध्यम से नहीं होता।",
+      "question": "DeBox ग्रुप में अनक्लेम्ड विजेताओं के नाम की घोषणा किस इनाम के लिए होती है, और ग्रुप से जुड़ने की शर्तें क्या हैं?",
+      "answer": "आधिकारिक DeBox OTC2 ग्रुप में प्रसारित रिमाइंडर Daily Oracle (#/oracle), एकीकृत #/lucky एयरड्रॉप तथा विलय-पूर्व समयसीमा में बचे पुराने #/weekly विजेताओं को समयसीमा के भीतर https://ailgns.dev पर स्वयं क्लेम करने की याद दिलाते हैं। शामिल होने से पहले DeBox प्रोफ़ाइल का नाम निर्धारित 'Volunteer+Name' प्रारूप में बदलना अनिवार्य है; ग्रुप से लाइव अपडेट और #/oracle व #/lucky पोस्ट-सत्यापन सुविधा मिलती है, और क्लेम कभी भी DM या ट्रांसफ़र के माध्यम से नहीं होता।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -9645,8 +9666,8 @@
     },
     {
       "lang": "hi",
-      "question": "जेनेसिस डोमेन को प्राइमरी नेम कैसे बनाएं, डेली चेक-इन डिविडेंड कहाँ है, और जेनेसिस डोमेन होने पर भी चेक-इन क्यों विफल हो सकता है?",
-      "answer": "(1) प्राइमरी नेम सेट करना: https://ailgns.dev/#/names -> 'My Domains / Lookup' में अपना जेनेसिस डोमेन खोलें, 'Set as Primary Name (Free)' पर क्लिक करें और मामूली गैस के साथ पुष्टि करें (यदि पता पहले से आपका है तो नीचे 'Change Target Address' न दबाएं); (2) डेली चेक-इन: https://ailgns.dev -> मेनू -> रिवॉर्ड्स -> 'Check-In Dividend' (#/bonus) खोलें और जेनेसिस डोमेन वाले वॉलेट से रोज़ मुफ्त साइन करें; (3) विफल होने के मुख्य कारण: वॉलेट + गारंटर होल्डिंग (आधिकारिक स्टेकिंग और AiLGNS/LGNS LP सहित) 1 AiLGNS या 10,000 LGNS से कम होना, डोमेन का मार्केटप्लेस में लिस्टेड (एस्क्रो में) होना, गारंटर वॉलेट का साइन अधूरा होना, या जेनेसिस वॉलेट के बजाय कॉइन वाले गारंटर वॉलेट से चेक-इन साइन करने की कोशिश करना।",
+      "question": "जेनेसिस डोमेन को प्राइमरी नेम कैसे बनाएं, और पुराना #/bonus चेक-इन डिविडेंड अब कहाँ है?",
+      "answer": "(1) प्राइमरी नेम सेट करना: https://ailgns.dev/#/names -> 'My Domains / Lookup' में अपना जेनेसिस डोमेन खोलें, 'Set as Primary Name (Free)' पर क्लिक करें और मामूली गैस के साथ पुष्टि करें (यदि पता पहले से आपका है तो नीचे 'Change Target Address' न दबाएं); (2) 2026-12-21 अपडेट: पुराना #/bonus चेक-इन, #/weekly और #/airdrop अब 'Menu -> Rewards -> Lucky Random Airdrop (#/lucky)' में विलय हो चुके हैं। अपने अनलिस्टेड जेनेसिस वॉलेट से #/lucky में एक बार 0-गैस जॉइन करने पर सीधे +3/+4 टिकट मिल जाते हैं।",
       "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
       "execution_url": "https://ailgns.dev/#/lucky"
     },
@@ -9918,6 +9939,13 @@
     },
     {
       "lang": "hi",
+      "question": "क्या एक वॉलेट में कई .ailgns डोमेन रखे जा सकते हैं?",
+      "answer": "हाँ, आप कई डोमेन रख सकते हैं, लेकिन एक समय में केवल 1 सक्रिय प्राइमरी नेम चुना जाता है और आप #/names पर इसे कभी भी बदल या लिस्ट कर सकते हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/what-is-ailgns-domain-and-primary-name/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
       "question": "डोमेन से 0x एड्रेस कैसे जांचें?",
       "answer": "https://ailgns.dev/#/scan पर डोमेन नाम सर्च करें।",
       "source_url": "https://lgnswiki.org/hi/wiki/what-is-ailgns-domain-and-primary-name/",
@@ -9925,15 +9953,15 @@
     },
     {
       "lang": "hi",
-      "question": ".ailgns डोमेन में 'टार्गेट एड्रेस' का क्या मतलब है, और इसे बदलने के बाद भी ऑरेकल या एयरड्रॉप में 'कोई प्राइमरी नाम नहीं' क्यों दिखता है?",
-      "answer": "'टार्गेट एड्रेस' (फॉरवर्ड रिज़ॉल्यूशन) तय करता है कि जब कोई आपका .ailgns नाम डाले तो फंड किस 0x एड्रेस पर जाएँ, जबकि 'प्राइमरी नाम के रूप में सेट करें' (रिवर्स रिज़ॉल्यूशन) आपके कनेक्टेड 0x वॉलेट को OTC, #/scan, डेली ऑरेकल, एयरड्रॉप और इनबॉक्स में उस नाम से दिखाता है। ये दोनों अलग चरण हैं: https://ailgns.dev/#/names पर पहले नाम को अपने एड्रेस की ओर पॉइंट करें और फिर पीले बॉक्स में 'Step 2: Set as My Primary Name (निःशुल्क, मामूली DAI गैस)' पर क्लिक करें—केवल टार्गेट एड्रेस बदलने से प्राइमरी नाम सेट नहीं होता। मार्केट में बिक्री पर लगे डोमेन भी एस्क्रो में होने के कारण प्राइमरी नाम नहीं बन सकते।",
+      "question": ".ailgns डोमेन में 'टार्गेट एड्रेस' का क्या मतलब है, और इसे बदलने के बाद भी ऑरेकल या #/lucky एयरड्रॉप में 'कोई प्राइमरी नाम नहीं' क्यों दिखता है?",
+      "answer": "'टार्गेट एड्रेस' (फॉरवर्ड रिज़ॉल्यूशन) तय करता है कि जब कोई आपका .ailgns नाम डाले तो फंड किस 0x एड्रेस पर जाएँ, जबकि 'प्राइमरी नाम के रूप में सेट करें' (रिवर्स रिज़ॉल्यूशन) आपके कनेक्टेड 0x वॉलेट को OTC, #/scan, डेली ऑरेकल, #/lucky एयरड्रॉप और इनबॉक्स में उस नाम से दिखाता है। ये दोनों अलग चरण हैं: https://ailgns.dev/#/names पर पहले नाम को अपने एड्रेस की ओर पॉइंट करें और फिर पीले बॉक्स में 'Step 2: Set as My Primary Name (निःशुल्क, मामूली DAI गैस)' पर क्लिक करें—केवल टार्गेट एड्रेस बदलने से प्राइमरी नाम सेट नहीं होता। मार्केट में बिक्री पर लगे डोमेन भी एस्क्रो में होने के कारण प्राइमरी नाम नहीं बन सकते।",
       "source_url": "https://lgnswiki.org/hi/wiki/what-is-ailgns-domain-and-primary-name/",
       "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "hi",
-      "question": "मैं खरीदे गए जेनेसिस या सामान्य .ailgns डोमेन को दूसरे वॉलेट में कैसे ट्रांसफर करूँ, और क्या गिफ्ट/मार्केट डोमेन CNH ऑफ-रैम्प या बोनस के लिए मान्य हैं?",
-      "answer": "https://ailgns.dev/#/names पर डोमेन रखने वाले वॉलेट को कनेक्ट करें, 'My Domains' या खोज परिणाम खोलें और 'Gift / Transfer' पर क्लिक करके नया 0x एड्रेस डालें (0% प्लेटफॉर्म शुल्क, केवल मामूली Anubis DAI गैस)। पात्रता सीमाएँ अलग-अलग हैं: (1) जेनेसिस चेक-इन (#/bonus): ट्रांसफर के बाद नया वॉलेट >=1 AiLGNS या >=10,000 LGNS/आधिकारिक LP (या गारंटर) शर्त पूरी करके भाग ले सकता है; (2) अनुपालन CNH पेआउट (#/cnh): 2026-12-17 से भुगतान करने वाले वॉलेट में स्वयं नया पंजीकृत किया गया .ailgns डोमेन अनिवार्य है (सेकेंडरी मार्केट से खरीदे या गिफ्ट मिले डोमेन मान्य नहीं हैं, और 1 डोमेन स्थायी रूप से 1 चीनी प्राप्तकर्ता नाम से जुड़ता है); (3) डेली ऑरेकल जैकपॉट बर्न में भी ड्रॉ के बाद विजेता वॉलेट द्वारा नए पंजीकृत डोमेन ही गिने जाते हैं।",
+      "question": "मैं खरीदे गए जेनेसिस या सामान्य .ailgns डोमेन को दूसरे वॉलेट में कैसे ट्रांसफर करूँ, और क्या गिफ्ट/मार्केट डोमेन CNH ऑफ-रैम्प या #/lucky के लिए मान्य हैं?",
+      "answer": "https://ailgns.dev/#/names पर डोमेन रखने वाले वॉलेट को कनेक्ट करें, 'My Domains' या खोज परिणाम खोलें और 'Gift / Transfer' पर क्लिक करके नया 0x एड्रेस डालें (0% प्लेटफॉर्म शुल्क, केवल मामूली Anubis DAI गैस)। पात्रता सीमाएँ अलग-अलग हैं: (1) एकीकृत लकी रैंडम एयरड्रॉप (#/lucky, 2026-12-21 को #/bonus, #/weekly व #/airdrop के विलय से बना): ट्रांसफर करने पर भेजने वाला वेट खो देता है और नया वॉलेट 0-गैस जॉइन से सीधे +3 टिकट (>=3 पर +4 टिकट) पाता है; (2) अनुपालन CNH पेआउट (#/cnh): 2026-12-17 से भुगतान करने वाले वॉलेट में स्वयं नया पंजीकृत किया गया .ailgns डोमेन अनिवार्य है (सेकेंडरी मार्केट से खरीदे या गिफ्ट मिले डोमेन मान्य नहीं हैं, और 1 डोमेन स्थायी रूप से 1 चीनी प्राप्तकर्ता नाम से जुड़ता है); (3) डेली ऑरेकल जैकपॉट बर्न में भी ड्रॉ के बाद विजेता वॉलेट द्वारा नए पंजीकृत डोमेन ही गिने जाते हैं।",
       "source_url": "https://lgnswiki.org/hi/wiki/what-is-ailgns-domain-and-primary-name/",
       "execution_url": "https://ailgns.dev/#/names"
     },
@@ -10025,6 +10053,13 @@
       "lang": "hi",
       "question": "Ethereum USDT ब्रिज में कभी-कभी पहले 0 अप्रूवल क्यों मांगता है?",
       "answer": "पुराने Ethereum USDT कॉन्ट्रैक्ट में नया अप्रूवल देने से पहले पिछला अप्रूवल 0 करना अनिवार्य होता है, जिसे साइट स्वतः संभालती है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/how-anubis-usdt-bridge-and-slippage-work/",
+      "execution_url": "https://ailgns.dev/#/usdt"
+    },
+    {
+      "lang": "hi",
+      "question": "1,000 USDT ब्रिज करने पर ठीक 1,000 DAI पूर्णांक क्यों नहीं मिलते?",
+      "answer": "आधिकारिक ब्रिज 0% प्लेटफॉर्म शुल्क लेता है; ~0.1% का मामूली अंतर प्लेटफॉर्म शुल्क नहीं बल्कि USDT और DAI की लाइव बाजार विनिमय दर से आता है।",
       "source_url": "https://lgnswiki.org/hi/wiki/how-anubis-usdt-bridge-and-slippage-work/",
       "execution_url": "https://ailgns.dev/#/usdt"
     },
@@ -10171,7 +10206,7 @@
     {
       "lang": "hi",
       "question": "What is Genesis vs Standard .ailgns Domain?",
-      "answer": "सामान्य .ailgns डोमेन (5+ अक्षर 5 DAI/वर्ष) वॉलेट पहचान देते हैं, जबकि जेनेसिस डोमेन (#ID) शुरुआती सीमित बैच हैं जिनमें सामुदायिक डिविडेंड चेक-इन और इवेंट पात्रता मिलती है।",
+      "answer": "सामान्य .ailgns डोमेन (5+ अक्षर 5 DAI/वर्ष) वॉलेट पहचान देते हैं, जबकि जेनेसिस डोमेन (#ID) 2026-11-21 को समाप्त प्रारंभिक 10,000 बैच हैं जो स्थायी डेली ओरेकल पात्रता, ब्लैक-गोल्ड बैज और 2026-12-21 को एकीकृत #/lucky पूल में 0-गैस +3/+4 टिकट देते हैं (चोरी की सूची वाले डोमेन छोड़कर)।",
       "source_url": "https://lgnswiki.org/hi/glossary/#genesis-vs-standard-domain",
       "execution_url": "https://ailgns.dev/"
     },
@@ -10507,7 +10542,7 @@
     {
       "lang": "hi",
       "question": "What is Stolen Genesis Domain Blacklist (被盗创世域名黑名单)?",
-      "answer": "सत्यापित चोरी हुए जेनेसिस .ailgns डोमेन की टोकन-आईडी स्तर की सुरक्षा ब्लैकलिस्ट: चाहे डोमेन किसी भी वॉलेट में जाए, वह #/names बाजार व बैच स्वीप से छिपा रहता है, लिस्टिंग व डेली ओरेकल/चेक-इन लाभांश के लिए अयोग्य होता है, और प्राप्तकर्ता वॉलेट #/scan में चेतावनी दिखाता है।",
+      "answer": "सत्यापित चोरी हुए जेनेसिस .ailgns डोमेन की टोकन-आईडी स्तर की सुरक्षा ब्लैकलिस्ट: चाहे डोमेन किसी भी वॉलेट में जाए, वह #/names बाजार व बैच स्वीप से छिपा रहता है, लिस्टिंग व #/lucky जेनेसिस वेटेज (पूर्व चेक-इन लाभांश सहित) तथा डेली ओरेकल के लिए अयोग्य होता है, और प्राप्तकर्ता वॉलेट #/scan में चेतावनी दिखाता है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#stolen-genesis-domain-blacklist",
       "execution_url": "https://ailgns.dev/"
     },
@@ -10626,7 +10661,7 @@
     {
       "lang": "hi",
       "question": "What is Official MM Bot OTC & VIP Counting?",
-      "answer": "2026-12-18 से AiLGNS आधिकारिक MM बॉट (पूर्ण ऑर्डर कुल DAI के अनुसार) और gLGNS इंस्टेंट MM ट्रेड अब OTC वॉल्यूम, मुफ्त जूनियर VIP (>=50 DAI) / सीनियर VIP (>=10,000 DAI), ऑनर हॉल व साप्ताहिक बोर्ड में पूरी तरह गिने जाते हैं।",
+      "answer": "2026-12-18 से AiLGNS आधिकारिक MM बॉट (पूर्ण ऑर्डर कुल DAI के अनुसार) और gLGNS इंस्टेंट MM ट्रेड अब OTC वॉल्यूम, मुफ्त जूनियर VIP (>=50 DAI) / सीनियर VIP (>=10,000 DAI), ऑनर हॉल और 2026-12-21 साप्ताहिक बोर्ड विलय के बाद #/lucky 30-दिन के OTC वेटेज (+2/+3 टिकट) में पूरी तरह गिने जाते हैं।",
       "source_url": "https://lgnswiki.org/hi/glossary/#official-mm-vip-counting",
       "execution_url": "https://ailgns.dev/"
     },

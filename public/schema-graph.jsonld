@@ -164,7 +164,7 @@
           "@type": "DefinedTerm",
           "termCode": "genesis-vs-standard-domain",
           "name": "Genesis vs Standard .ailgns Domain",
-          "description": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).",
+          "description": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are the capped early 10,000 cohort (sold out 2026-11-21) granting permanent Daily Oracle eligibility, Black-Gold badge display, token-launch access, and +3/+4 tickets via 0-gas join in the unified #/lucky pool (merged from #/bonus on 2026-12-21; stolen/flagged domains excluded).",
           "url": "https://lgnswiki.org/en/glossary/#genesis-vs-standard-domain"
         },
         {
@@ -500,7 +500,7 @@
           "@type": "DefinedTerm",
           "termCode": "stolen-genesis-domain-blacklist",
           "name": "Stolen Genesis Domain Blacklist (被盗创世域名黑名单)",
-          "description": "Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from Genesis check-in dividends, Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.",
+          "description": "Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from #/lucky Genesis weights (and legacy check-in dividends), Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.",
           "url": "https://lgnswiki.org/en/glossary/#stolen-genesis-domain-blacklist"
         },
         {
@@ -619,7 +619,7 @@
           "@type": "DefinedTerm",
           "termCode": "official-mm-vip-counting",
           "name": "Official MM Bot OTC & VIP Counting",
-          "description": "Effective 2026-12-18, AiLGNS official MM bot batch sells (by cumulative whole-order DAI volume) and gLGNS instant MM fills count fully toward OTC volume, free Junior VIP (>=50 DAI) / Senior VIP (>=10,000 DAI), Honor Hall, Weekly Fee Board, and trade lookup (historical fills backfilled).",
+          "description": "Effective 2026-12-18, AiLGNS official MM bot batch sells (by cumulative whole-order DAI volume) and gLGNS instant MM fills count fully toward OTC volume, free Junior VIP (>=50 DAI) / Senior VIP (>=10,000 DAI), Honor Hall, 30-day #/lucky OTC weights (+2/+3 tickets after the 2026-12-21 weekly-board merger), and trade lookup (historical fills backfilled).",
           "url": "https://lgnswiki.org/en/glossary/#official-mm-vip-counting"
         },
         {

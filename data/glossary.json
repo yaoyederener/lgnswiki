@@ -156,10 +156,10 @@
     {
       "id": "genesis-vs-standard-domain",
       "term": "Genesis vs Standard .ailgns Domain",
-      "zh": "普通 .ailgns 域名用于 Anubis 链可读身份与转账防错（5 位以上英数或 3 字以上中文 5 DAI/年）；创世域名（Genesis #编号）为早期限量铸造批次，额外对应社区签到分红与特定活动资格（被盗报失名单内的域名不再享有创世权益）。",
-      "en": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are a limited early cohort carrying community dividend check-in and event perks (stolen/flagged domains lose Genesis perks).",
-      "ko": "일반 .ailgns 도메인(5자 이상 연 5 DAI)은 지갑 식별용이며, 제네시스 도메인(#번호)은 초기 한정 배치로 커뮤니티 출석 배당 및 이벤트 자격이 추가됩니다(도난 신고 도메인은 혜택 제외).",
-      "hi": "सामान्य .ailgns डोमेन (5+ अक्षर 5 DAI/वर्ष) वॉलेट पहचान देते हैं, जबकि जेनेसिस डोमेन (#ID) शुरुआती सीमित बैच हैं जिनमें सामुदायिक डिविडेंड चेक-इन और इवेंट पात्रता मिलती है।"
+      "zh": "普通 .ailgns 域名用于 Anubis 链可读身份与转账防错（5 位以上英数或 3 字以上中文 5 DAI/年）；创世域名（Genesis #编号）为早期限量铸造批次（2026-11-21 售罄），额外享有每日预言家永久资格、黑金黑卡展示、一键发币门槛，并在 2026-12-21 合并升级后的统一「幸运随机空投（#/lucky）」中 0 Gas 入池直获 +3 签（>=3 枚获 +4 签，被盗报失名单内的域名除外）。",
+      "en": "Standard .ailgns domains provide readable Anubis wallet identity (5 DAI/yr for 5+ chars), whereas Genesis domains (#ID) are the capped early 10,000 cohort (sold out 2026-11-21) granting permanent Daily Oracle eligibility, Black-Gold badge display, token-launch access, and +3/+4 tickets via 0-gas join in the unified #/lucky pool (merged from #/bonus on 2026-12-21; stolen/flagged domains excluded).",
+      "ko": "일반 .ailgns 도메인(5자 이상 연 5 DAI)은 지갑 식별용이며, 제네시스 도메인(#번호)은 2026-11-21 완판된 초기 10,000개 한정 배치로 데일리 오라클 영구 자격, 블랙-골드 배지, 토큰 발행 자격과 2026-12-21 통합된 #/lucky 풀의 0 Gas +3/+4표 혜택을 부여합니다(도난 신고 도메인 제외).",
+      "hi": "सामान्य .ailgns डोमेन (5+ अक्षर 5 DAI/वर्ष) वॉलेट पहचान देते हैं, जबकि जेनेसिस डोमेन (#ID) 2026-11-21 को समाप्त प्रारंभिक 10,000 बैच हैं जो स्थायी डेली ओरेकल पात्रता, ब्लैक-गोल्ड बैज और 2026-12-21 को एकीकृत #/lucky पूल में 0-गैस +3/+4 टिकट देते हैं (चोरी की सूची वाले डोमेन छोड़कर)।"
     },
     {
       "id": "oracle-domain-burn",
@@ -540,10 +540,10 @@
     {
       "id": "stolen-genesis-domain-blacklist",
       "term": "Stolen Genesis Domain Blacklist (被盗创世域名黑名单)",
-      "zh": "针对核实被盗创世 .ailgns 域名的链上编号级风控名单（认域名不认地址）：无论转至哪个钱包，名单内域名均在 #/names 市场隐藏、禁止挂单出售与一键扫单，不计入每日预言家持仓资格、创世签到分红与发币销毁资格；接收赃物的地址在 #/scan 标为「⚠️ 涉嫌盗号钱包」。",
-      "en": "Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from Genesis check-in dividends, Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.",
-      "ko": "도난이 확인된 제네시스 .ailgns 도메인의 토큰 ID 기준 블랙리스트입니다. 어느 지갑으로 이동하든 #/names 마켓 노출·매도 등록·일괄 매입이 차단되고 출석 배당·데일리 오라클·토큰 소각 자격에서 제외되며 수신 주소는 #/scan 에 도난 의심 경고가 표시됩니다.",
-      "hi": "सत्यापित चोरी हुए जेनेसिस .ailgns डोमेन की टोकन-आईडी स्तर की सुरक्षा ब्लैकलिस्ट: चाहे डोमेन किसी भी वॉलेट में जाए, वह #/names बाजार व बैच स्वीप से छिपा रहता है, लिस्टिंग व डेली ओरेकल/चेक-इन लाभांश के लिए अयोग्य होता है, और प्राप्तकर्ता वॉलेट #/scan में चेतावनी दिखाता है।"
+      "zh": "针对核实被盗创世 .ailgns 域名的链上编号级风控名单（认域名不认地址）：无论转至哪个钱包，名单内域名均在 #/names 市场隐藏、禁止挂单出售与一键扫单，不计入每日预言家持仓资格、#/lucky 幸运随机空投创世权重（含原签到分红）与发币销毁资格；接收赃物的地址在 #/scan 标为「⚠️ 涉嫌盗号钱包」。",
+      "en": "Token-ID-level security blacklist covering verified stolen Genesis .ailgns domains across any receiving wallet: blacklisted domain IDs are hidden from the #/names market, blocked from listings and batch sweeps, and disqualified from #/lucky Genesis weights (and legacy check-in dividends), Daily Oracle eligibility, and token-launch burns, while recipient addresses show a theft warning in #/scan.",
+      "ko": "도난이 확인된 제네시스 .ailgns 도메인의 토큰 ID 기준 블랙리스트입니다. 어느 지갑으로 이동하든 #/names 마켓 노출·매도 등록·일괄 매입이 차단되고 #/lucky 제네시스 가중치(구 출석 배당 포함)·데일리 오라클·토큰 소각 자격에서 제외되며 수신 주소는 #/scan 에 도난 의심 경고가 표시됩니다.",
+      "hi": "सत्यापित चोरी हुए जेनेसिस .ailgns डोमेन की टोकन-आईडी स्तर की सुरक्षा ब्लैकलिस्ट: चाहे डोमेन किसी भी वॉलेट में जाए, वह #/names बाजार व बैच स्वीप से छिपा रहता है, लिस्टिंग व #/lucky जेनेसिस वेटेज (पूर्व चेक-इन लाभांश सहित) तथा डेली ओरेकल के लिए अयोग्य होता है, और प्राप्तकर्ता वॉलेट #/scan में चेतावनी दिखाता है।"
     },
     {
       "id": "ddz-escrow-contract",
@@ -676,10 +676,10 @@
     {
       "id": "official-mm-vip-counting",
       "term": "Official MM Bot OTC & VIP Counting",
-      "zh": "2026-12-18 起 AiLGNS 官方做市机器人（按整单累计成交额）与 gLGNS 双向即时做市成交全面计入 OTC 累计成交量、免费初级 VIP（整单满 50 DAI）/ 高级 VIP（满 1 万 DAI）、荣耀榜、手续费周榜与成交查询，历史订单已补录。",
-      "en": "Effective 2026-12-18, AiLGNS official MM bot batch sells (by cumulative whole-order DAI volume) and gLGNS instant MM fills count fully toward OTC volume, free Junior VIP (>=50 DAI) / Senior VIP (>=10,000 DAI), Honor Hall, Weekly Fee Board, and trade lookup (historical fills backfilled).",
-      "ko": "2026-12-18부터 AiLGNS 공식 마켓메이킹 봇(전체 주문 누적액 기준)과 gLGNS 즉시 체결 주문이 OTC 거래량, 무료 초급 VIP(50 DAI 이상)·고급 VIP(10,000 DAI 이상), 명예의 전당, 주간 랭킹에 전면 합산(과거 내역 소급)됩니다.",
-      "hi": "2026-12-18 से AiLGNS आधिकारिक MM बॉट (पूर्ण ऑर्डर कुल DAI के अनुसार) और gLGNS इंस्टेंट MM ट्रेड अब OTC वॉल्यूम, मुफ्त जूनियर VIP (>=50 DAI) / सीनियर VIP (>=10,000 DAI), ऑनर हॉल व साप्ताहिक बोर्ड में पूरी तरह गिने जाते हैं।"
+      "zh": "2026-12-18 起 AiLGNS 官方做市机器人（按整单累计成交额）与 gLGNS 双向即时做市成交全面计入 OTC 累计成交量、免费初级 VIP（整单满 50 DAI）/ 高级 VIP（满 1 万 DAI）、荣耀榜、#/lucky 近 30 天 OTC 交互权重（+2/+3 签，2026-12-21 起合并替代原周榜）与成交查询，历史订单已补录。",
+      "en": "Effective 2026-12-18, AiLGNS official MM bot batch sells (by cumulative whole-order DAI volume) and gLGNS instant MM fills count fully toward OTC volume, free Junior VIP (>=50 DAI) / Senior VIP (>=10,000 DAI), Honor Hall, 30-day #/lucky OTC weights (+2/+3 tickets after the 2026-12-21 weekly-board merger), and trade lookup (historical fills backfilled).",
+      "ko": "2026-12-18부터 AiLGNS 공식 마켓메이킹 봇(전체 주문 누적액 기준)과 gLGNS 즉시 체결 주문이 OTC 거래량, 무료 초급 VIP(50 DAI 이상)·고급 VIP(10,000 DAI 이상), 명예의 전당 및 2026-12-21 주간 랭킹을 통합한 #/lucky 최근 30일 OTC 가중치(+2/+3표)에 전면 합산(과거 내역 소급)됩니다.",
+      "hi": "2026-12-18 से AiLGNS आधिकारिक MM बॉट (पूर्ण ऑर्डर कुल DAI के अनुसार) और gLGNS इंस्टेंट MM ट्रेड अब OTC वॉल्यूम, मुफ्त जूनियर VIP (>=50 DAI) / सीनियर VIP (>=10,000 DAI), ऑनर हॉल और 2026-12-21 साप्ताहिक बोर्ड विलय के बाद #/lucky 30-दिन के OTC वेटेज (+2/+3 टिकट) में पूरी तरह गिने जाते हैं।"
     },
     {
       "id": "ailgns-name-batch-burner",
