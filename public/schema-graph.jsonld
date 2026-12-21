@@ -73,7 +73,7 @@
           "@type": "DefinedTerm",
           "termCode": "otc-escrow",
           "name": "Non-Custodial OTC Escrow",
-          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.91M DAI saved across 9,644 trades as of 2026-12-20 16:30 UTC).",
+          "description": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; $1,918,650.74 DAI saved across 9,686 trades as of 2026-12-21 04:30 UTC).",
           "url": "https://lgnswiki.org/en/glossary/#otc-escrow"
         },
         {
@@ -597,8 +597,8 @@
         {
           "@type": "DefinedTerm",
           "termCode": "ailgns-cnh-gale-sweeper",
-          "name": "AilgnsCnhGaleSweeper (0x0188...ba54)",
-          "description": "Admin-less, zero-retention, order-idempotent whitelist settlement contract (0x0188cb88025571652853c847f6db7bddf4abba54) deployed on 2026-12-17 for Anubis Compliant CNH Settlement (#/cnh). Verified as a safe platform contract inside #/scan and #/scan/~/appr to streamline compliant FX liquidity rebalancing.",
+          "name": "AilgnsCnhGaleSweeperV2 (0xBF96...4931)",
+          "description": "Open-source, admin-less, non-upgradeable, zero-retention, cross-version anti-replay whitelist settlement contract (0xBF962402Ffeb49E695d22b53bFea421b94594931; legacy V1 0x0188cb88025571652853c847f6db7bddf4abba54) deployed on 2026-12-21 for Anubis Compliant CNH Settlement (#/cnh). Verified as a safe platform contract inside #/scan and #/scan/~/appr for zero-advance high-concurrency FX settlement.",
           "url": "https://lgnswiki.org/en/glossary/#ailgns-cnh-gale-sweeper"
         },
         {
@@ -740,6 +740,13 @@
           "name": "3-Step Yield Calculator (Zero-Add Auto-Compound vs. 1:1 LGNS Pairing)",
           "description": "Streamlined 3-step simulator launched on 2026-12-20 at https://ailgns.dev/#/member: after entering a DAI budget and selecting Right-Spiral LP, users compare 'Zero-Add Auto-Compound' against '1:1 LGNS Pairing Acceleration' (honestly factoring mid-way LGNS pairing costs) with a zero-baseline bar, while '📊 Pro Mode' retains all 6 strategies and 1,825-day tables. Math reference only, not a return guarantee.",
           "url": "https://lgnswiki.org/en/glossary/#yield-calculator-3step-dual-track"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "cnh-irreversible-fx-settlement",
+          "name": "CNH Irreversible FX Settlement & Card-Bounce Policy (#/cnh)",
+          "description": "Settlement rule under the 2026-12-21 V2 CNH payout upgrade (#/cnh): once Anubis DAI arrival is verified on-chain, the order enters irreversible real-time FX settlement with no DAI refund; if a bank payout bounces due to card limits or status issues, contact support to re-payout CNH to another debit card under the same recipient's legal name.",
+          "url": "https://lgnswiki.org/en/glossary/#cnh-irreversible-fx-settlement"
         }
       ]
     }

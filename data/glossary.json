@@ -52,10 +52,10 @@
     {
       "id": "otc-escrow",
       "term": "Non-Custodial OTC Escrow",
-      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-20 16:30 UTC 累计 9,644 笔成交、省费超 190.9 万 DAI）。",
-      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.91M DAI saved across 9,644 trades as of 2026-12-20 16:30 UTC).",
-      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-20 16:30 UTC 기준 9,644건 체결·190.9만 DAI 이상 절감).",
-      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-20 16:30 UTC तक 9,644 ट्रेड में ~$1.91M DAI की बचत।"
+      "zh": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-21 04:30 UTC 累计 9,686 笔成交、省费 $1,918,650.74 DAI）。",
+      "en": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; $1,918,650.74 DAI saved across 9,686 trades as of 2026-12-21 04:30 UTC).",
+      "ko": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-21 04:30 UTC 기준 9,686건 체결·$1,918,650.74 DAI 절감).",
+      "hi": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-21 04:30 UTC तक 9,686 ट्रेड में $1,918,650.74 DAI की बचत।"
     },
     {
       "id": "lp-carpool-442",
@@ -651,11 +651,11 @@
     },
     {
       "id": "ailgns-cnh-gale-sweeper",
-      "term": "AilgnsCnhGaleSweeper (0x0188...ba54)",
-      "zh": "2026-12-17 为 Anubis 合规出金人民币（#/cnh）部署的无管理员、零留存、链上订单防重白名单清算合约（0x0188cb88025571652853c847f6db7bddf4abba54），在 #/scan 与 #/scan/~/appr 中官方认证为「🛡️ 合规出金自动跨链白名单合约（本站合约 · 安全）」，用于稳定合规结汇备付金自动周转。",
-      "en": "Admin-less, zero-retention, order-idempotent whitelist settlement contract (0x0188cb88025571652853c847f6db7bddf4abba54) deployed on 2026-12-17 for Anubis Compliant CNH Settlement (#/cnh). Verified as a safe platform contract inside #/scan and #/scan/~/appr to streamline compliant FX liquidity rebalancing.",
-      "ko": "2026-12-17 Anubis 합법 위안화(CNH) 출금(#/cnh)을 위해 배포된 무관리자·무보관·주문 중복 방지 화이트리스트 정산 컨트랙트(0x0188cb88025571652853c847f6db7bddf4abba54)입니다. #/scan 및 #/scan/~/appr 에서 안전 공식 컨트랙트로 인증되었습니다.",
-      "hi": "Anubis अनुपालन CNH निकासी (#/cnh) के लिए 2026-12-17 को डिप्लॉय किया गया एडमिन-रहित, शून्य-अवधारण और ऑर्डर-आइडेम्पोटेंट व्हाइटलिस्ट सेटलमेंट कॉन्ट्रैक्ट (0x0188cb88025571652853c847f6db7bddf4abba54), जिसे #/scan और #/scan/~/appr में सुरक्षित प्लेटफॉर्म कॉन्ट्रैक्ट के रूप में प्रमाणित किया गया है।"
+      "term": "AilgnsCnhGaleSweeperV2 (0xBF96...4931)",
+      "zh": "2026-12-21 为 Anubis 合规出金人民币（#/cnh）升级部署的开源、无管理员、不可升级、零留存、跨版本防重白名单自动清算合约（0xBF962402Ffeb49E695d22b53bFea421b94594931；2026-12-17 V1 为 0x0188cb88025571652853c847f6db7bddf4abba54），在 #/scan 与 #/scan/~/appr 中官方认证为「🛡️ 合规出金自动跨链白名单合约（V2）· 本站合约安全」，实现高并发零垫资结汇周转。",
+      "en": "Open-source, admin-less, non-upgradeable, zero-retention, cross-version anti-replay whitelist settlement contract (0xBF962402Ffeb49E695d22b53bFea421b94594931; legacy V1 0x0188cb88025571652853c847f6db7bddf4abba54) deployed on 2026-12-21 for Anubis Compliant CNH Settlement (#/cnh). Verified as a safe platform contract inside #/scan and #/scan/~/appr for zero-advance high-concurrency FX settlement.",
+      "ko": "2026-12-21 Anubis 합법 위안화(CNH) 출금(#/cnh)을 위해 업그레이드 배포된 오픈소스·무관리자·업그레이드 불가·무보관·교차 버전 재전송 방지 화이트리스트 정산 컨트랙트(0xBF962402Ffeb49E695d22b53bFea421b94594931, 구 V1 0x0188cb88025571652853c847f6db7bddf4abba54)입니다. #/scan 및 #/scan/~/appr 에서 안전 공식 컨트랙트로 인증되었습니다.",
+      "hi": "Anubis अनुपालन CNH निकासी (#/cnh) के लिए 2026-12-21 को अपग्रेड किया गया ओपन-सोर्स, एडमिन-रहित, अपग्रेड-अयोग्य, शून्य-अवधारण व क्रॉस-वर्जन एंटी-रीप्ले व्हाइटलिस्ट सेटलमेंट कॉन्ट्रैक्ट (0xBF962402Ffeb49E695d22b53bFea421b94594931; पुराना V1 0x0188cb88025571652853c847f6db7bddf4abba54), जिसे #/scan और #/scan/~/appr में सुरक्षित प्लेटफॉर्म कॉन्ट्रैक्ट के रूप में प्रमाणित किया गया है।"
     },
     {
       "id": "lp-carpool-dual-pool-gap-weighting",
@@ -816,6 +816,14 @@
       "en": "Streamlined 3-step simulator launched on 2026-12-20 at https://ailgns.dev/#/member: after entering a DAI budget and selecting Right-Spiral LP, users compare 'Zero-Add Auto-Compound' against '1:1 LGNS Pairing Acceleration' (honestly factoring mid-way LGNS pairing costs) with a zero-baseline bar, while '📊 Pro Mode' retains all 6 strategies and 1,825-day tables. Math reference only, not a return guarantee.",
       "ko": "2026-12-20 https://ailgns.dev/#/member 에 도입된 3단계 간편 시뮬레이터: DAI 투자금 입력 후 우측 나선 LP 선택 시 '무추가 자동 복리'와 '1:1 LGNS 페어링 가속'(중간 LGNS 매수 비용 반영)을 동일 기준 막대로 비교하며, '📊 전문가 모드'에서 기존 6종 1,825일 상세표를 유지합니다(수학적 참고용).",
       "hi": "2026-12-20 को https://ailgns.dev/#/member पर लॉन्च 3-स्टेप सरल सिम्युलेटर: DAI बजट और राइट-स्पाइरल LP चुनने पर 'शून्य-अतिरिक्त ऑटो-कम्पाउंड' और '1:1 LGNS पेयरिंग गति' (मध्य-रास्ते LGNS लागत सहित) की तुलना मिलती है, जबकि '📊 प्रो मोड' सभी 6 रणनीतियों और 1,825-दिन तालिका को सुरक्षित रखता है (केवल गणितीय मॉडल)।"
+    },
+    {
+      "id": "cnh-irreversible-fx-settlement",
+      "term": "CNH Irreversible FX Settlement & Card-Bounce Policy (#/cnh)",
+      "zh": "Anubis 合规出金人民币（#/cnh）自 2026-12-21 升级 V2 清算合约后的结算规则：Anubis 链 DAI 链上验真到账后立即进入不可逆实时结汇打款流程，不支持退回 DAI；若因收款储蓄卡限额或状态异常发生退票，可联系客服更换本人名下其它储蓄卡重付人民币。",
+      "en": "Settlement rule under the 2026-12-21 V2 CNH payout upgrade (#/cnh): once Anubis DAI arrival is verified on-chain, the order enters irreversible real-time FX settlement with no DAI refund; if a bank payout bounces due to card limits or status issues, contact support to re-payout CNH to another debit card under the same recipient's legal name.",
+      "ko": "2026-12-21 V2 CNH 출금 업그레이드(#/cnh) 기준 정산 규칙: Anubis DAI 입금이 온체인 검증되면 즉시 비가역 실시간 환전 정산이 시작되어 DAI 환불이 불가하며, 카드 한도·상태 이상으로 반송된 경우 고객센터를 통해 동일 명의 타 직불카드로 위안화를 재지급합니다.",
+      "hi": "2026-12-21 के V2 CNH पेआउट अपग्रेड (#/cnh) के अंतर्गत सेटलमेंट नियम: Anubis DAI की ऑन-चेन पुष्टि होते ही ऑर्डर अपरिवर्तनीय रियल-टाइम FX सेटलमेंट में प्रवेश करता है और DAI रिफंड संभव नहीं होता; बैंक कार्ड सीमा या त्रुटि से पेआउट बाउंस होने पर सपोर्ट के माध्यम से उसी प्राप्तकर्ता के नाम के दूसरे डेबिट कार्ड पर CNH पुनः भेजा जाता है।"
     }
   ]
 }

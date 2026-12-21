@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-21T03:01:47Z",
-  "total_answers": 1555,
+  "updated_utc": "2026-12-21T07:19:42Z",
+  "total_answers": 1567,
   "answers": [
     {
       "lang": "zh",
@@ -217,7 +217,7 @@
     {
       "lang": "zh",
       "question": "在 #/scan 授权检查里看到 AilgnsCnhGaleSweeper 或 AilgnsNameBatchBurner 需要撤销吗？",
-      "answer": "二者均为已认证的本站无管理员合约（0x0188...ba54 用于合规出金清算，0x9122...0a03 用于域名批量销毁）。不过按照最小权限安全原则，每次完成域名批量销毁后可在页面或 #/scan/~/appr 随时收回 .ailgns ERC-721 授权；若看到任何未知或标红风险合约，应立即撤销。",
+      "answer": "二者均为已认证的本站无管理员合约（0xBF96...4931 / V1 0x0188...ba54 用于合规出金清算，0x9122...0a03 用于域名批量销毁）。不过按照最小权限安全原则，每次完成域名批量销毁后可在页面或 #/scan/~/appr 随时收回 .ailgns ERC-721 授权；若看到任何未知或标红风险合约，应立即撤销。",
       "source_url": "https://lgnswiki.org/zh/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/",
       "execution_url": "https://ailgns.dev/#/trade"
     },
@@ -260,6 +260,13 @@
       "lang": "zh",
       "question": "为什么有的创世域名在 OTC 和合规出金页显示「黑金黑卡」，有的却不显示？",
       "answer": "只有全站前 10,000 枚付费铸造且「当前尚未转入黑洞销毁」的创世 .ailgns 域名设为主名字时，才会在 OTC 盘口、闪兑深度、合规出金、荣耀榜与中文账本等全站场景显示「黑金黑卡 · 土豪金」标识及永久 #创世编号；普通域名保持蓝色，已销毁的创世域名不再展示黑金标识。",
+      "source_url": "https://lgnswiki.org/zh/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
+      "execution_url": "https://ailgns.dev/#/cnh"
+    },
+    {
+      "lang": "zh",
+      "question": "合规出金转入 Anubis DAI 后可以申请退回 DAI 吗？如果银行卡退票怎么办？",
+      "answer": "不能退回 DAI。自 2026-12-21 升级 V2 零垫资高并发自动清算合约 AilgnsCnhGaleSweeperV2（0xBF962402Ffeb49E695d22b53bFea421b94594931）后，DAI 链上核验到账即刻进入不可逆实时结汇打款流程；若因收款银行卡限额或状态异常发生退票，请联系客服更换本人名下另一张储蓄卡重付人民币（无需也不支持私下交解冻费）。",
       "source_url": "https://lgnswiki.org/zh/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
       "execution_url": "https://ailgns.dev/#/cnh"
     },
@@ -1596,7 +1603,7 @@
     {
       "lang": "zh",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-20 16:30 UTC 累计 9,644 笔成交、省费超 190.9 万 DAI）。",
+      "answer": "链上智能合约点对点原子交割机制（ailgns.dev/#/otc）：挂单 0 手续费、撤单/到期退回 0 手续费、吃单 1%，并集成 3 台共 600 AiLGNS 做市机器人队列（截至 2026-12-21 04:30 UTC 累计 9,686 笔成交、省费 $1,918,650.74 DAI）。",
       "source_url": "https://lgnswiki.org/zh/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -2120,8 +2127,8 @@
     },
     {
       "lang": "zh",
-      "question": "What is AilgnsCnhGaleSweeper (0x0188...ba54)?",
-      "answer": "2026-12-17 为 Anubis 合规出金人民币（#/cnh）部署的无管理员、零留存、链上订单防重白名单清算合约（0x0188cb88025571652853c847f6db7bddf4abba54），在 #/scan 与 #/scan/~/appr 中官方认证为「🛡️ 合规出金自动跨链白名单合约（本站合约 · 安全）」，用于稳定合规结汇备付金自动周转。",
+      "question": "What is AilgnsCnhGaleSweeperV2 (0xBF96...4931)?",
+      "answer": "2026-12-21 为 Anubis 合规出金人民币（#/cnh）升级部署的开源、无管理员、不可升级、零留存、跨版本防重白名单自动清算合约（0xBF962402Ffeb49E695d22b53bFea421b94594931；2026-12-17 V1 为 0x0188cb88025571652853c847f6db7bddf4abba54），在 #/scan 与 #/scan/~/appr 中官方认证为「🛡️ 合规出金自动跨链白名单合约（V2）· 本站合约安全」，实现高并发零垫资结汇周转。",
       "source_url": "https://lgnswiki.org/zh/glossary/#ailgns-cnh-gale-sweeper",
       "execution_url": "https://ailgns.dev/"
     },
@@ -2267,6 +2274,20 @@
     },
     {
       "lang": "zh",
+      "question": "What is CNH Irreversible FX Settlement & Card-Bounce Policy (#/cnh)?",
+      "answer": "Anubis 合规出金人民币（#/cnh）自 2026-12-21 升级 V2 清算合约后的结算规则：Anubis 链 DAI 链上验真到账后立即进入不可逆实时结汇打款流程，不支持退回 DAI；若因收款储蓄卡限额或状态异常发生退票，可联系客服更换本人名下其它储蓄卡重付人民币。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#cnh-irreversible-fx-settlement",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「CNH V2 清算退回 DAI / 银行卡退票重付手续费」私聊钓鱼诈骗",
+      "answer": "随着 2026-12-21 合规人民币出金（#/cnh）升级 V2 零垫资高并发清算合约 AilgnsCnhGaleSweeperV2（0xBF96...4931）并明确「DAI 到账后不可逆实时结汇、不支持退回 DAI」，部分骗子在群聊或私信冒充结汇客服，谎称「交验证费可从 V2 合约手动拦截退回 DAI」或「银行卡退票需先往个人地址补转 DAI 重付手续费」，诱导用户转账或签署恶意授权。 防骗核验：① 链上验真 DAI 到账后即刻进入不可逆实时结汇流程，任何人无法从无管理员的 AilgnsCnhGaleSweeperV2（0xBF962402Ffeb49E695d22b53bFea421b94594931）拦截退回 DAI；② 若因银行卡限额/状态异常退票，仅需联系官方客服更换本人名下其它储蓄卡重付人民币，绝无任何“退票重付手续费”或“退 DAI 保证金”；③ 核验合约请仅通过只读账本 https://ailgns.dev/#/scan 。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-cnh-v2-dai-refund-and-bounce-fee-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「OTC 自动抢最快成交价插件 / 诱饵差价套利脚本」私聊授权诈骗",
       "answer": "部分诈骗分子利用 OTC「⚡ 一键挂单（每 8 秒同步实时最快成交价）」热度，在群聊或私信兜售所谓的「自动抢单外挂」「破防诱饵单高息搬砖脚本」或伪造挂单面板，要求用户粘贴助记词、导入浏览器扩展或签署无限 ERC-20 授权。 防骗核验：① 正版 OTC 纯 BigInt 抗诱饵定价与 5 重防挂错引擎均已原生内置在 https://ailgns.dev/#/otc 页面，完全免费且 0 挂单费，无需安装任何外部插件或第三方脚本；② 任何要求导入私钥、输入助记词或开启外部网站无限授权的「自动套利工具」均为盗币钓鱼骗局；③ 若曾对不明合约点过授权，请立即在 https://ailgns.dev/#/scan 「🔑 授权检查」撤销风险授权。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-otc-bait-order-and-fake-fastest-fill-tool-scam",
@@ -2331,7 +2352,7 @@
     {
       "lang": "zh",
       "question": "假冒「LP 拼车高息池内部配额 / 双池缺口加权插队 / 付费进 CNH 白名单」私聊诈骗",
-      "answer": "诈骗分子利用客户关注 gLGNS 高息池与 LGNS 池剩余缺口差异、或合规出金自动清算合约上线的心理，在群聊私信谎称「可付费帮你锁定 gLGNS 高息池内部配额」「转手续费优先配平双池缺口」或「交费加入 AilgnsCnhGaleSweeper 出金白名单」，诱导直接转币给个人地址或签署恶意授权。 防骗核验：① https://ailgns.dev/#/lpmatch 采用公开透明的智能配池与先到先得（FIFO）队列，两池实时「当前已配满 / 约缺 X AiLGNS」及加权测算完全在前端链上数据公开展示，没有任何「内部高息配额」或付费插队通道；② 合规出金清算合约 AilgnsCnhGaleSweeper（0x0188...ba54）为无管理员自动化合约，不存在付费开通白名单；③ 切勿向任何私聊账号转账或签署未知合约授权。",
+      "answer": "诈骗分子利用客户关注 gLGNS 高息池与 LGNS 池剩余缺口差异、或合规出金自动清算合约上线的心理，在群聊私信谎称「可付费帮你锁定 gLGNS 高息池内部配额」「转手续费优先配平双池缺口」或「交费加入 AilgnsCnhGaleSweeper 出金白名单」，诱导直接转币给个人地址或签署恶意授权。 防骗核验：① https://ailgns.dev/#/lpmatch 采用公开透明的智能配池与先到先得（FIFO）队列，两池实时「当前已配满 / 约缺 X AiLGNS」及加权测算完全在前端链上数据公开展示，没有任何「内部高息配额」或付费插队通道；② 合规出金清算合约 AilgnsCnhGaleSweeperV2（0xBF96...4931，V1 0x0188...ba54）为无管理员自动化合约，不存在付费开通白名单；③ 切勿向任何私聊账号转账或签署未知合约授权。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-carpool-high-yield-quota-and-gap-fill-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
@@ -2989,7 +3010,7 @@
     {
       "lang": "en",
       "question": "Should I revoke AilgnsCnhGaleSweeper or AilgnsNameBatchBurner in #/scan/~/appr?",
-      "answer": "Both are verified admin-less site contracts (0x0188...ba54 for CNH settlement liquidity and 0x9122...0a03 for domain batch-burning). Under least-privilege hygiene, you can still revoke .ailgns ERC-721 approvals right after finishing a batch burn, and immediately revoke any unknown or red-flagged contract.",
+      "answer": "Both are verified admin-less site contracts (0xBF96...4931 / V1 0x0188...ba54 for CNH settlement liquidity and 0x9122...0a03 for domain batch-burning). Under least-privilege hygiene, you can still revoke .ailgns ERC-721 approvals right after finishing a batch burn, and immediately revoke any unknown or red-flagged contract.",
       "source_url": "https://lgnswiki.org/en/wiki/zero-ip-privacy-otc-exchange-mode-and-ledger-verification/",
       "execution_url": "https://ailgns.dev/#/trade"
     },
@@ -3025,6 +3046,13 @@
       "lang": "en",
       "question": "Why do some Genesis .ailgns domains display the Black-Gold badge while others do not?",
       "answer": "Only unburned Genesis .ailgns domains from the original 10,000 paid mints display the Black-Gold VIP card and #Genesis number when set as a wallet's Primary Name. Standard domains display in blue, and Genesis domains sent to the 0x000...dEaD burn address lose the Black-Gold badge permanently.",
+      "source_url": "https://lgnswiki.org/en/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
+      "execution_url": "https://ailgns.dev/#/cnh"
+    },
+    {
+      "lang": "en",
+      "question": "Can DAI be refunded after it is verified for CNH cashout, or what happens if a bank payout bounces?",
+      "answer": "No DAI refund is supported. Since the 2026-12-21 upgrade to AilgnsCnhGaleSweeperV2 (0xBF962402Ffeb49E695d22b53bFea421b94594931), on-chain DAI verification triggers irreversible real-time FX settlement. If a bank transfer bounces due to card limits or status issues, contact support to re-payout CNH to another debit card under the same recipient's legal name.",
       "source_url": "https://lgnswiki.org/en/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
       "execution_url": "https://ailgns.dev/#/cnh"
     },
@@ -4340,7 +4368,7 @@
     {
       "lang": "en",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; ~$1.91M DAI saved across 9,644 trades as of 2026-12-20 16:30 UTC).",
+      "answer": "Peer-to-peer on-chain atomic escrow at ailgns.dev/#/otc: 0% fee to list, cancel, or reclaim expired orders, 1% taker fee, plus 3 parallel AiLGNS market-making bot queues (600 AiLGNS cap; $1,918,650.74 DAI saved across 9,686 trades as of 2026-12-21 04:30 UTC).",
       "source_url": "https://lgnswiki.org/en/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -4864,8 +4892,8 @@
     },
     {
       "lang": "en",
-      "question": "What is AilgnsCnhGaleSweeper (0x0188...ba54)?",
-      "answer": "Admin-less, zero-retention, order-idempotent whitelist settlement contract (0x0188cb88025571652853c847f6db7bddf4abba54) deployed on 2026-12-17 for Anubis Compliant CNH Settlement (#/cnh). Verified as a safe platform contract inside #/scan and #/scan/~/appr to streamline compliant FX liquidity rebalancing.",
+      "question": "What is AilgnsCnhGaleSweeperV2 (0xBF96...4931)?",
+      "answer": "Open-source, admin-less, non-upgradeable, zero-retention, cross-version anti-replay whitelist settlement contract (0xBF962402Ffeb49E695d22b53bFea421b94594931; legacy V1 0x0188cb88025571652853c847f6db7bddf4abba54) deployed on 2026-12-21 for Anubis Compliant CNH Settlement (#/cnh). Verified as a safe platform contract inside #/scan and #/scan/~/appr for zero-advance high-concurrency FX settlement.",
       "source_url": "https://lgnswiki.org/en/glossary/#ailgns-cnh-gale-sweeper",
       "execution_url": "https://ailgns.dev/"
     },
@@ -5011,6 +5039,20 @@
     },
     {
       "lang": "en",
+      "question": "What is CNH Irreversible FX Settlement & Card-Bounce Policy (#/cnh)?",
+      "answer": "Settlement rule under the 2026-12-21 V2 CNH payout upgrade (#/cnh): once Anubis DAI arrival is verified on-chain, the order enters irreversible real-time FX settlement with no DAI refund; if a bank payout bounces due to card limits or status issues, contact support to re-payout CNH to another debit card under the same recipient's legal name.",
+      "source_url": "https://lgnswiki.org/en/glossary/#cnh-irreversible-fx-settlement",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'CNH V2 Sweeper DAI Refund / Bounced-Card Re-Payout Fee' DM Phishing",
+      "answer": "Following the 2026-12-21 CNH settlement upgrade to AilgnsCnhGaleSweeperV2 (0xBF96...4931) and its explicit rule that on-chain DAI receipt triggers irreversible FX settlement with no DAI refunds, scammers impersonate FX support in DMs—claiming they can 'manually reverse DAI out of V2' for a fee or demanding extra DAI deposits to re-send a bounced bank payout. Defense: (1) Nobody can intercept or refund DAI from the admin-less AilgnsCnhGaleSweeperV2 (0xBF962402Ffeb49E695d22b53bFea421b94594931) once on-chain arrival triggers real-time FX settlement; (2) If a bank payout bounces due to card limits, legitimate re-payout simply switches to another debit card under the same recipient's legal name with zero extra DAI fee; (3) Verify all contracts read-only at https://ailgns.dev/#/scan.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-cnh-v2-dai-refund-and-bounce-fee-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "Fake 'OTC Fastest-Fill Plugin' & 'Bait-Order Arbitrage Script' Approval Phishing",
       "answer": "Scammers exploit interest in ailgns.dev's 2026-12-20 '⚡ One-Click Listing' update by promoting fake browser extensions, automated 'fastest-fill sniper scripts,' or cloned OTC order panels in DMs that ask for seed phrases or unlimited ERC-20 approvals. Verification: (1) The real pure-BigInt anti-bait engine and 5-layer guardrails run natively at https://ailgns.dev/#/otc with 0 listing fee—no external plugin or script is needed or endorsed; (2) any tool requesting private keys, mnemonics, or third-party unlimited approvals is a drain scam; (3) revoke suspicious allowances immediately via the read-only checker at https://ailgns.dev/#/scan.",
       "source_url": "https://lgnswiki.org/en/security/#fake-otc-bait-order-and-fake-fastest-fill-tool-scam",
@@ -5075,7 +5117,7 @@
     {
       "lang": "en",
       "question": "Fake 'LP Carpool Private High-APR Quota / Priority Gap-Fill / Paid CNH Whitelist' DM Scam",
-      "answer": "Scammers exploit user interest in gLGNS vs. LGNS pool APR gaps and new settlement contracts by DMing offers for 'private high-APR gLGNS pool slots', 'paid priority gap matching', or 'paid AilgnsCnhGaleSweeper CNH whitelist access', tricking victims into personal transfers or malicious approvals. Defense: (1) https://ailgns.dev/#/lpmatch uses transparent FIFO queues and public live dual-pool gap indicators ('Filled' / '~X AiLGNS needed')—there are zero private quotas or paid priority lanes; (2) AilgnsCnhGaleSweeper (0x0188...ba54) is an admin-less automated contract with no paid whitelist; (3) Never send tokens or sign approvals from DMs.",
+      "answer": "Scammers exploit user interest in gLGNS vs. LGNS pool APR gaps and new settlement contracts by DMing offers for 'private high-APR gLGNS pool slots', 'paid priority gap matching', or 'paid AilgnsCnhGaleSweeper CNH whitelist access', tricking victims into personal transfers or malicious approvals. Defense: (1) https://ailgns.dev/#/lpmatch uses transparent FIFO queues and public live dual-pool gap indicators ('Filled' / '~X AiLGNS needed')—there are zero private quotas or paid priority lanes; (2) AilgnsCnhGaleSweeperV2 (0xBF96...4931; V1 0x0188...ba54) is an admin-less automated contract with no paid whitelist; (3) Never send tokens or sign approvals from DMs.",
       "source_url": "https://lgnswiki.org/en/security/#fake-carpool-high-yield-quota-and-gap-fill-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
@@ -5762,6 +5804,13 @@
       "lang": "ko",
       "question": "일부 제네시스 도메인만 OTC와 출금 페이지에서 '블랙골드' 배지로 보이는 이유는 무엇인가요?",
       "answer": "최초 유료 민팅된 10,000개 중 아직 소각되지 않은 제네시스 .ailgns 도메인을 대표 이름으로 설정한 경우에만 블랙골드 배지와 #제네시스 번호가 표시됩니다. 일반 도메인은 파란색이며 소각된 제네시스는 표시되지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
+      "execution_url": "https://ailgns.dev/#/cnh"
+    },
+    {
+      "lang": "ko",
+      "question": "CNH 출금용 DAI 입금 후 환불이 가능한가요? 은행 송금이 반송되면 어떻게 되나요?",
+      "answer": "DAI 환불은 지원되지 않습니다. 2026-12-21 AilgnsCnhGaleSweeperV2(0xBF962402Ffeb49E695d22b53bFea421b94594931) 업그레이드 이후 온체인 입금 검증 즉시 비가역 실시간 정산이 시작되며, 카드 한도·상태 이상으로 반송된 경우 고객센터를 통해 동일 수취인 명의의 다른 직불카드로 위안화를 재지급합니다.",
       "source_url": "https://lgnswiki.org/ko/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
       "execution_url": "https://ailgns.dev/#/cnh"
     },
@@ -7063,7 +7112,7 @@
     {
       "lang": "ko",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-20 16:30 UTC 기준 9,644건 체결·190.9만 DAI 이상 절감).",
+      "answer": "온체인 원자적 P2P 에스크로(ailgns.dev/#/otc): 등록·취소·만료 회수 0%, 테이커 1% 수수료 및 3개 봇 큐(600 AiLGNS) 연동(2026-12-21 04:30 UTC 기준 9,686건 체결·$1,918,650.74 DAI 절감).",
       "source_url": "https://lgnswiki.org/ko/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -7587,8 +7636,8 @@
     },
     {
       "lang": "ko",
-      "question": "What is AilgnsCnhGaleSweeper (0x0188...ba54)?",
-      "answer": "2026-12-17 Anubis 합법 위안화(CNH) 출금(#/cnh)을 위해 배포된 무관리자·무보관·주문 중복 방지 화이트리스트 정산 컨트랙트(0x0188cb88025571652853c847f6db7bddf4abba54)입니다. #/scan 및 #/scan/~/appr 에서 안전 공식 컨트랙트로 인증되었습니다.",
+      "question": "What is AilgnsCnhGaleSweeperV2 (0xBF96...4931)?",
+      "answer": "2026-12-21 Anubis 합법 위안화(CNH) 출금(#/cnh)을 위해 업그레이드 배포된 오픈소스·무관리자·업그레이드 불가·무보관·교차 버전 재전송 방지 화이트리스트 정산 컨트랙트(0xBF962402Ffeb49E695d22b53bFea421b94594931, 구 V1 0x0188cb88025571652853c847f6db7bddf4abba54)입니다. #/scan 및 #/scan/~/appr 에서 안전 공식 컨트랙트로 인증되었습니다.",
       "source_url": "https://lgnswiki.org/ko/glossary/#ailgns-cnh-gale-sweeper",
       "execution_url": "https://ailgns.dev/"
     },
@@ -7734,6 +7783,20 @@
     },
     {
       "lang": "ko",
+      "question": "What is CNH Irreversible FX Settlement & Card-Bounce Policy (#/cnh)?",
+      "answer": "2026-12-21 V2 CNH 출금 업그레이드(#/cnh) 기준 정산 규칙: Anubis DAI 입금이 온체인 검증되면 즉시 비가역 실시간 환전 정산이 시작되어 DAI 환불이 불가하며, 카드 한도·상태 이상으로 반송된 경우 고객센터를 통해 동일 명의 타 직불카드로 위안화를 재지급합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#cnh-irreversible-fx-settlement",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "사칭 'CNH V2 정산 DAI 환불·반송 카드 재송금 수수료' DM 피싱 사기",
+      "answer": "2026-12-21 합법 위안화 출금(#/cnh)이 AilgnsCnhGaleSweeperV2(0xBF96...4931)로 업그레이드되며 'DAI 온체인 입금 검증 후 비가역 실시간 정산·DAI 환불 불가' 규칙이 적용되자, 사기꾼들이 DM으로 '수수료를 내면 V2 컨트랙트에서 DAI를 강제 회수해 준다'거나 '반송 재지급용 추가 DAI 입금이 필요하다'며 자산을 편취하고 있습니다. 방어 수칙: ① 무관리자 컨트랙트 AilgnsCnhGaleSweeperV2(0xBF962402Ffeb49E695d22b53bFea421b94594931)는 입금 검증 즉시 비가역 정산으로 전환되므로 유료 DAI 환불 기능 자체가 존재하지 않습니다; ② 카드 한도 초과 등으로 반송 시 동일 명의 타 직불카드로 무료 재지급 처리됩니다; ③ 모든 컨트랙트 검증은 읽기 전용 https://ailgns.dev/#/scan 에서만 확인하세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-cnh-v2-dai-refund-and-bounce-fee-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "가짜 'OTC 최빠른 체결가 플러그인·미끼 차익거래 스크립트' 승인 피싱 사기",
       "answer": "사기범들이 2026-12-20 OTC '⚡ 원클릭 주문' 개편을 악용해 비공식 브라우저 확장 프로그램, '자동 최빠른 호가 스나이퍼 스크립트' 또는 복제 주문 페이지를 DM으로 유포하며 시드 구문 입력이나 무제한 ERC-20 승인을 유도합니다. 검증 수칙: ① 정식 순수 BigInt 미끼 필터 및 5중 오기입 방지 엔진은 https://ailgns.dev/#/otc 에 기본 내장(등록 수수료 0%)되어 있으며 외부 플러그인이 전혀 필요 없습니다. ② 개인키·시드 구문 또는 외부 사이트 무제한 승인을 요구하는 도구는 100% 탈취 사기입니다. ③ 의심 승인은 https://ailgns.dev/#/scan 의 읽기 전용 승인 검사기에서 즉시 취소하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-otc-bait-order-and-fake-fastest-fill-tool-scam",
@@ -7798,7 +7861,7 @@
     {
       "lang": "ko",
       "question": "사칭 'LP 카풀 고이율 풀 내부 할당 / 잔여 갭 우선 배정 / 유료 CNH 화이트리스트' DM 사기",
-      "answer": "사기꾼이 gLGNS·LGNS 풀 이율 격차나 신규 정산 컨트랙트를 악용해 '고이율 gLGNS 풀 비공개 할당', '수수료를 내면 잔여 갭 우선 배정', 'AilgnsCnhGaleSweeper 유료 화이트리스트 등록'을 제안하며 개인 지갑 송금이나 악성 서명을 유도합니다. 방어 수칙: ① https://ailgns.dev/#/lpmatch 는 선착순(FIFO) 공개 큐와 실시간 듀얼 풀 잔여 갭('배정 완료' / '약 X AiLGNS 필요')을 투명하게 운영하며 비공개 할당이나 유료 새치기가 없습니다. ② AilgnsCnhGaleSweeper(0x0188...ba54)는 무관리자 자동 컨트랙트이며 유료 화이트리스트가 존재하지 않습니다. ③ 개인 DM의 송금·서명 요구는 모두 거절하세요.",
+      "answer": "사기꾼이 gLGNS·LGNS 풀 이율 격차나 신규 정산 컨트랙트를 악용해 '고이율 gLGNS 풀 비공개 할당', '수수료를 내면 잔여 갭 우선 배정', 'AilgnsCnhGaleSweeper 유료 화이트리스트 등록'을 제안하며 개인 지갑 송금이나 악성 서명을 유도합니다. 방어 수칙: ① https://ailgns.dev/#/lpmatch 는 선착순(FIFO) 공개 큐와 실시간 듀얼 풀 잔여 갭('배정 완료' / '약 X AiLGNS 필요')을 투명하게 운영하며 비공개 할당이나 유료 새치기가 없습니다. ② AilgnsCnhGaleSweeperV2(0xBF96...4931, 구 V1 0x0188...ba54)는 무관리자 자동 컨트랙트이며 유료 화이트리스트가 존재하지 않습니다. ③ 개인 DM의 송금·서명 요구는 모두 거절하세요.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-carpool-high-yield-quota-and-gap-fill-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
@@ -8450,6 +8513,13 @@
       "lang": "hi",
       "question": "कुछ जेनेसिस .ailgns डोमेन ब्लैक-गोल्ड बैज में क्यों दिखते हैं और अन्य क्यों नहीं?",
       "answer": "केवल मूल 10,000 मिंट्स के अनबर्न जेनेसिस .ailgns डोमेन को प्राइमरी नेम सेट करने पर ब्लैक-गोल्ड बैज और #जेनेसिस नंबर दिखता है; सामान्य डोमेन नीले रहते हैं और बर्न किए गए जेनेसिस डोमेन से यह बैज स्थायी रूप से हट जाता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
+      "execution_url": "https://ailgns.dev/#/cnh"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या CNH निकासी के लिए DAI सत्यापित होने के बाद DAI रिफंड मिल सकता है, और कार्ड बाउंस होने पर क्या होता है?",
+      "answer": "DAI रिफंड समर्थित नहीं है। 2026-12-21 के AilgnsCnhGaleSweeperV2 (0xBF962402Ffeb49E695d22b53bFea421b94594931) अपग्रेड के अनुसार ऑन-चेन DAI सत्यापन तुरंत अपरिवर्तनीय FX सेटलमेंट शुरू करता है; यदि बैंक कार्ड सीमा के कारण भुगतान बाउंस हो तो सपोर्ट के माध्यम से उसी नाम के दूसरे डेबिट कार्ड पर CNH पुनः भेजा जाता है।",
       "source_url": "https://lgnswiki.org/hi/wiki/anubis-compliant-cnh-settlement-domain-binding-and-genesis-badge/",
       "execution_url": "https://ailgns.dev/#/cnh"
     },
@@ -9751,7 +9821,7 @@
     {
       "lang": "hi",
       "question": "What is Non-Custodial OTC Escrow?",
-      "answer": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-20 16:30 UTC तक 9,644 ट्रेड में ~$1.91M DAI की बचत।",
+      "answer": "ऑन-चेन पीयर-टू-पीयर एटॉमिक एस्क्रो (ailgns.dev/#/otc): ऑर्डर लिस्ट/रद्द 0%, टेकर शुल्क 1%, और 3 बॉट क्यू (600 AiLGNS); 2026-12-21 04:30 UTC तक 9,686 ट्रेड में $1,918,650.74 DAI की बचत।",
       "source_url": "https://lgnswiki.org/hi/glossary/#otc-escrow",
       "execution_url": "https://ailgns.dev/"
     },
@@ -10275,8 +10345,8 @@
     },
     {
       "lang": "hi",
-      "question": "What is AilgnsCnhGaleSweeper (0x0188...ba54)?",
-      "answer": "Anubis अनुपालन CNH निकासी (#/cnh) के लिए 2026-12-17 को डिप्लॉय किया गया एडमिन-रहित, शून्य-अवधारण और ऑर्डर-आइडेम्पोटेंट व्हाइटलिस्ट सेटलमेंट कॉन्ट्रैक्ट (0x0188cb88025571652853c847f6db7bddf4abba54), जिसे #/scan और #/scan/~/appr में सुरक्षित प्लेटफॉर्म कॉन्ट्रैक्ट के रूप में प्रमाणित किया गया है।",
+      "question": "What is AilgnsCnhGaleSweeperV2 (0xBF96...4931)?",
+      "answer": "Anubis अनुपालन CNH निकासी (#/cnh) के लिए 2026-12-21 को अपग्रेड किया गया ओपन-सोर्स, एडमिन-रहित, अपग्रेड-अयोग्य, शून्य-अवधारण व क्रॉस-वर्जन एंटी-रीप्ले व्हाइटलिस्ट सेटलमेंट कॉन्ट्रैक्ट (0xBF962402Ffeb49E695d22b53bFea421b94594931; पुराना V1 0x0188cb88025571652853c847f6db7bddf4abba54), जिसे #/scan और #/scan/~/appr में सुरक्षित प्लेटफॉर्म कॉन्ट्रैक्ट के रूप में प्रमाणित किया गया है।",
       "source_url": "https://lgnswiki.org/hi/glossary/#ailgns-cnh-gale-sweeper",
       "execution_url": "https://ailgns.dev/"
     },
@@ -10422,6 +10492,20 @@
     },
     {
       "lang": "hi",
+      "question": "What is CNH Irreversible FX Settlement & Card-Bounce Policy (#/cnh)?",
+      "answer": "2026-12-21 के V2 CNH पेआउट अपग्रेड (#/cnh) के अंतर्गत सेटलमेंट नियम: Anubis DAI की ऑन-चेन पुष्टि होते ही ऑर्डर अपरिवर्तनीय रियल-टाइम FX सेटलमेंट में प्रवेश करता है और DAI रिफंड संभव नहीं होता; बैंक कार्ड सीमा या त्रुटि से पेआउट बाउंस होने पर सपोर्ट के माध्यम से उसी प्राप्तकर्ता के नाम के दूसरे डेबिट कार्ड पर CNH पुनः भेजा जाता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#cnh-irreversible-fx-settlement",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'CNH V2 स्वीपर DAI रिफंड / बाउंस-कार्ड री-पेआउट शुल्क' DM फ़िशिंग घोटाला",
+      "answer": "2026-12-21 को CNH सेटलमेंट के AilgnsCnhGaleSweeperV2 (0xBF96...4931) अपग्रेड और 'ऑन-चेन DAI सत्यापन के बाद अपरिवर्तनीय FX सेटलमेंट, कोई DAI रिफंड नहीं' नियम के बाद, ठग DM में दावा करते हैं कि वे 'शुल्क लेकर V2 से DAI वापस दिला सकते हैं' या 'बाउंस पेआउट दोबारा भेजने के लिए अतिरिक्त DAI ट्रांसफर जरूरी है'। बचाव: (1) एडमिन-रहित AilgnsCnhGaleSweeperV2 (0xBF962402Ffeb49E695d22b53bFea421b94594931) से ऑन-चेन सत्यापन के बाद कोई भी DAI वापस या इंटरसेप्ट नहीं कर सकता; (2) यदि बैंक कार्ड सीमा से पेआउट बाउंस हो, तो उसी प्राप्तकर्ता के नाम के दूसरे डेबिट कार्ड पर बिना किसी अतिरिक्त DAI शुल्क के CNH पुनः भेजा जाता है; (3) केवल https://ailgns.dev/#/scan पर रीड-ओनली सत्यापन करें।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-cnh-v2-dai-refund-and-bounce-fee-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
       "question": "नकली 'OTC फास्टेस्ट-फिल प्लगइन' और 'बेट-ऑर्डर आर्बिट्राज स्क्रिप्ट' फ़िशिंग घोटाला",
       "answer": "ठग 2026-12-20 के OTC '⚡ वन-क्लिक लिस्टिंग' अपडेट का फायदा उठाकर DM या ग्रुप में नकली ब्राउज़र एक्सटेंशन, 'ऑटोमैटिक स्नाइपर स्क्रिप्ट' या क्लोन वेबसाइट लिंक भेजते हैं, जो सीड फ्रेज़ या अनलिमिटेड ERC-20 अप्रूवल मांगते हैं। सुरक्षा जांच: (1) असली शुद्ध BigInt एंटी-बेट इंजन और 5-स्तरीय सुरक्षा केवल https://ailgns.dev/#/otc पर 0% लिस्टिंग शुल्क के साथ मूल रूप से चलती है—किसी बाहरी प्लगइन की आवश्यकता नहीं है; (2) प्राइवेट की, मेमनिक या थर्ड-पार्टी अनलिमिटेड अप्रूवल मांगने वाला हर टूल चोरी का घोटाला है; (3) संदिग्ध अप्रूवल तुरंत https://ailgns.dev/#/scan पर रद्द करें।",
       "source_url": "https://lgnswiki.org/hi/security/#fake-otc-bait-order-and-fake-fastest-fill-tool-scam",
@@ -10486,7 +10570,7 @@
     {
       "lang": "hi",
       "question": "फर्जी 'LP कारपूल प्राइवेट हाई-APR कोटा / प्रायोरिटी गैप-फिल / पेड CNH व्हाइटलिस्ट' DM घोटाला",
-      "answer": "धोखेबाज gLGNS बनाम LGNS पूल APR अंतर का फायदा उठाकर DM में 'प्राइवेट हाई-APR gLGNS कोटा', 'पेड गैप प्राथमिकता मिलान' या 'AilgnsCnhGaleSweeper व्हाइटलिस्ट शुल्क' का झांसा देकर निजी पते पर ट्रांसफर या दुर्भावनापूर्ण अप्रूवल कराते हैं। बचाव: (1) https://ailgns.dev/#/lpmatch पारदर्शी FIFO कतार और लाइव डुअल-पूल गैप संकेतक ('भरा हुआ' / 'लगभग X AiLGNS आवश्यक') दिखाता है—कोई प्राइवेट कोटा या पेड प्राथमिकता नहीं है; (2) AilgnsCnhGaleSweeper (0x0188...ba54) एक एडमिन-रहित ऑटोमेटेड कॉन्ट्रैक्ट है; (3) DM से आने वाले किसी भी ट्रांसफर या अप्रूवल अनुरोध को अस्वीकार करें।",
+      "answer": "धोखेबाज gLGNS बनाम LGNS पूल APR अंतर का फायदा उठाकर DM में 'प्राइवेट हाई-APR gLGNS कोटा', 'पेड गैप प्राथमिकता मिलान' या 'AilgnsCnhGaleSweeper व्हाइटलिस्ट शुल्क' का झांसा देकर निजी पते पर ट्रांसफर या दुर्भावनापूर्ण अप्रूवल कराते हैं। बचाव: (1) https://ailgns.dev/#/lpmatch पारदर्शी FIFO कतार और लाइव डुअल-पूल गैप संकेतक ('भरा हुआ' / 'लगभग X AiLGNS आवश्यक') दिखाता है—कोई प्राइवेट कोटा या पेड प्राथमिकता नहीं है; (2) AilgnsCnhGaleSweeperV2 (0xBF96...4931; V1 0x0188...ba54) एक एडमिन-रहित ऑटोमेटेड कॉन्ट्रैक्ट है; (3) DM से आने वाले किसी भी ट्रांसफर या अप्रूवल अनुरोध को अस्वीकार करें।",
       "source_url": "https://lgnswiki.org/hi/security/#fake-carpool-high-yield-quota-and-gap-fill-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },

@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-cnh-v2-dai-refund-and-bounce-fee-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「CNH V2 清算退回 DAI / 银行卡退票重付手续费」私聊钓鱼诈骗",
+        "随着 2026-12-21 合规人民币出金（#/cnh）升级 V2 零垫资高并发清算合约 AilgnsCnhGaleSweeperV2（0xBF96...4931）并明确「DAI 到账后不可逆实时结汇、不支持退回 DAI」，部分骗子在群聊或私信冒充结汇客服，谎称「交验证费可从 V2 合约手动拦截退回 DAI」或「银行卡退票需先往个人地址补转 DAI 重付手续费」，诱导用户转账或签署恶意授权。",
+        "防骗核验：① 链上验真 DAI 到账后即刻进入不可逆实时结汇流程，任何人无法从无管理员的 AilgnsCnhGaleSweeperV2（0xBF962402Ffeb49E695d22b53bFea421b94594931）拦截退回 DAI；② 若因银行卡限额/状态异常退票，仅需联系官方客服更换本人名下其它储蓄卡重付人民币，绝无任何“退票重付手续费”或“退 DAI 保证金”；③ 核验合约请仅通过只读账本 https://ailgns.dev/#/scan 。"
+      ],
+      "en": [
+        "Fake 'CNH V2 Sweeper DAI Refund / Bounced-Card Re-Payout Fee' DM Phishing",
+        "Following the 2026-12-21 CNH settlement upgrade to AilgnsCnhGaleSweeperV2 (0xBF96...4931) and its explicit rule that on-chain DAI receipt triggers irreversible FX settlement with no DAI refunds, scammers impersonate FX support in DMs—claiming they can 'manually reverse DAI out of V2' for a fee or demanding extra DAI deposits to re-send a bounced bank payout.",
+        "Defense: (1) Nobody can intercept or refund DAI from the admin-less AilgnsCnhGaleSweeperV2 (0xBF962402Ffeb49E695d22b53bFea421b94594931) once on-chain arrival triggers real-time FX settlement; (2) If a bank payout bounces due to card limits, legitimate re-payout simply switches to another debit card under the same recipient's legal name with zero extra DAI fee; (3) Verify all contracts read-only at https://ailgns.dev/#/scan."
+      ],
+      "ko": [
+        "사칭 'CNH V2 정산 DAI 환불·반송 카드 재송금 수수료' DM 피싱 사기",
+        "2026-12-21 합법 위안화 출금(#/cnh)이 AilgnsCnhGaleSweeperV2(0xBF96...4931)로 업그레이드되며 'DAI 온체인 입금 검증 후 비가역 실시간 정산·DAI 환불 불가' 규칙이 적용되자, 사기꾼들이 DM으로 '수수료를 내면 V2 컨트랙트에서 DAI를 강제 회수해 준다'거나 '반송 재지급용 추가 DAI 입금이 필요하다'며 자산을 편취하고 있습니다.",
+        "방어 수칙: ① 무관리자 컨트랙트 AilgnsCnhGaleSweeperV2(0xBF962402Ffeb49E695d22b53bFea421b94594931)는 입금 검증 즉시 비가역 정산으로 전환되므로 유료 DAI 환불 기능 자체가 존재하지 않습니다; ② 카드 한도 초과 등으로 반송 시 동일 명의 타 직불카드로 무료 재지급 처리됩니다; ③ 모든 컨트랙트 검증은 읽기 전용 https://ailgns.dev/#/scan 에서만 확인하세요."
+      ],
+      "hi": [
+        "नकली 'CNH V2 स्वीपर DAI रिफंड / बाउंस-कार्ड री-पेआउट शुल्क' DM फ़िशिंग घोटाला",
+        "2026-12-21 को CNH सेटलमेंट के AilgnsCnhGaleSweeperV2 (0xBF96...4931) अपग्रेड और 'ऑन-चेन DAI सत्यापन के बाद अपरिवर्तनीय FX सेटलमेंट, कोई DAI रिफंड नहीं' नियम के बाद, ठग DM में दावा करते हैं कि वे 'शुल्क लेकर V2 से DAI वापस दिला सकते हैं' या 'बाउंस पेआउट दोबारा भेजने के लिए अतिरिक्त DAI ट्रांसफर जरूरी है'।",
+        "बचाव: (1) एडमिन-रहित AilgnsCnhGaleSweeperV2 (0xBF962402Ffeb49E695d22b53bFea421b94594931) से ऑन-चेन सत्यापन के बाद कोई भी DAI वापस या इंटरसेप्ट नहीं कर सकता; (2) यदि बैंक कार्ड सीमा से पेआउट बाउंस हो, तो उसी प्राप्तकर्ता के नाम के दूसरे डेबिट कार्ड पर बिना किसी अतिरिक्त DAI शुल्क के CNH पुनः भेजा जाता है; (3) केवल https://ailgns.dev/#/scan पर रीड-ओनली सत्यापन करें।"
+      ]
+    },
+    {
       "id": "fake-otc-bait-order-and-fake-fastest-fill-tool-scam",
       "severity": "high",
       "zh": [
@@ -223,22 +247,22 @@
       "zh": [
         "假冒「LP 拼车高息池内部配额 / 双池缺口加权插队 / 付费进 CNH 白名单」私聊诈骗",
         "诈骗分子利用客户关注 gLGNS 高息池与 LGNS 池剩余缺口差异、或合规出金自动清算合约上线的心理，在群聊私信谎称「可付费帮你锁定 gLGNS 高息池内部配额」「转手续费优先配平双池缺口」或「交费加入 AilgnsCnhGaleSweeper 出金白名单」，诱导直接转币给个人地址或签署恶意授权。",
-        "防骗核验：① https://ailgns.dev/#/lpmatch 采用公开透明的智能配池与先到先得（FIFO）队列，两池实时「当前已配满 / 约缺 X AiLGNS」及加权测算完全在前端链上数据公开展示，没有任何「内部高息配额」或付费插队通道；② 合规出金清算合约 AilgnsCnhGaleSweeper（0x0188...ba54）为无管理员自动化合约，不存在付费开通白名单；③ 切勿向任何私聊账号转账或签署未知合约授权。"
+        "防骗核验：① https://ailgns.dev/#/lpmatch 采用公开透明的智能配池与先到先得（FIFO）队列，两池实时「当前已配满 / 约缺 X AiLGNS」及加权测算完全在前端链上数据公开展示，没有任何「内部高息配额」或付费插队通道；② 合规出金清算合约 AilgnsCnhGaleSweeperV2（0xBF96...4931，V1 0x0188...ba54）为无管理员自动化合约，不存在付费开通白名单；③ 切勿向任何私聊账号转账或签署未知合约授权。"
       ],
       "en": [
         "Fake 'LP Carpool Private High-APR Quota / Priority Gap-Fill / Paid CNH Whitelist' DM Scam",
         "Scammers exploit user interest in gLGNS vs. LGNS pool APR gaps and new settlement contracts by DMing offers for 'private high-APR gLGNS pool slots', 'paid priority gap matching', or 'paid AilgnsCnhGaleSweeper CNH whitelist access', tricking victims into personal transfers or malicious approvals.",
-        "Defense: (1) https://ailgns.dev/#/lpmatch uses transparent FIFO queues and public live dual-pool gap indicators ('Filled' / '~X AiLGNS needed')—there are zero private quotas or paid priority lanes; (2) AilgnsCnhGaleSweeper (0x0188...ba54) is an admin-less automated contract with no paid whitelist; (3) Never send tokens or sign approvals from DMs."
+        "Defense: (1) https://ailgns.dev/#/lpmatch uses transparent FIFO queues and public live dual-pool gap indicators ('Filled' / '~X AiLGNS needed')—there are zero private quotas or paid priority lanes; (2) AilgnsCnhGaleSweeperV2 (0xBF96...4931; V1 0x0188...ba54) is an admin-less automated contract with no paid whitelist; (3) Never send tokens or sign approvals from DMs."
       ],
       "ko": [
         "사칭 'LP 카풀 고이율 풀 내부 할당 / 잔여 갭 우선 배정 / 유료 CNH 화이트리스트' DM 사기",
         "사기꾼이 gLGNS·LGNS 풀 이율 격차나 신규 정산 컨트랙트를 악용해 '고이율 gLGNS 풀 비공개 할당', '수수료를 내면 잔여 갭 우선 배정', 'AilgnsCnhGaleSweeper 유료 화이트리스트 등록'을 제안하며 개인 지갑 송금이나 악성 서명을 유도합니다.",
-        "방어 수칙: ① https://ailgns.dev/#/lpmatch 는 선착순(FIFO) 공개 큐와 실시간 듀얼 풀 잔여 갭('배정 완료' / '약 X AiLGNS 필요')을 투명하게 운영하며 비공개 할당이나 유료 새치기가 없습니다. ② AilgnsCnhGaleSweeper(0x0188...ba54)는 무관리자 자동 컨트랙트이며 유료 화이트리스트가 존재하지 않습니다. ③ 개인 DM의 송금·서명 요구는 모두 거절하세요."
+        "방어 수칙: ① https://ailgns.dev/#/lpmatch 는 선착순(FIFO) 공개 큐와 실시간 듀얼 풀 잔여 갭('배정 완료' / '약 X AiLGNS 필요')을 투명하게 운영하며 비공개 할당이나 유료 새치기가 없습니다. ② AilgnsCnhGaleSweeperV2(0xBF96...4931, 구 V1 0x0188...ba54)는 무관리자 자동 컨트랙트이며 유료 화이트리스트가 존재하지 않습니다. ③ 개인 DM의 송금·서명 요구는 모두 거절하세요."
       ],
       "hi": [
         "फर्जी 'LP कारपूल प्राइवेट हाई-APR कोटा / प्रायोरिटी गैप-फिल / पेड CNH व्हाइटलिस्ट' DM घोटाला",
         "धोखेबाज gLGNS बनाम LGNS पूल APR अंतर का फायदा उठाकर DM में 'प्राइवेट हाई-APR gLGNS कोटा', 'पेड गैप प्राथमिकता मिलान' या 'AilgnsCnhGaleSweeper व्हाइटलिस्ट शुल्क' का झांसा देकर निजी पते पर ट्रांसफर या दुर्भावनापूर्ण अप्रूवल कराते हैं।",
-        "बचाव: (1) https://ailgns.dev/#/lpmatch पारदर्शी FIFO कतार और लाइव डुअल-पूल गैप संकेतक ('भरा हुआ' / 'लगभग X AiLGNS आवश्यक') दिखाता है—कोई प्राइवेट कोटा या पेड प्राथमिकता नहीं है; (2) AilgnsCnhGaleSweeper (0x0188...ba54) एक एडमिन-रहित ऑटोमेटेड कॉन्ट्रैक्ट है; (3) DM से आने वाले किसी भी ट्रांसफर या अप्रूवल अनुरोध को अस्वीकार करें।"
+        "बचाव: (1) https://ailgns.dev/#/lpmatch पारदर्शी FIFO कतार और लाइव डुअल-पूल गैप संकेतक ('भरा हुआ' / 'लगभग X AiLGNS आवश्यक') दिखाता है—कोई प्राइवेट कोटा या पेड प्राथमिकता नहीं है; (2) AilgnsCnhGaleSweeperV2 (0xBF96...4931; V1 0x0188...ba54) एक एडमिन-रहित ऑटोमेटेड कॉन्ट्रैक्ट है; (3) DM से आने वाले किसी भी ट्रांसफर या अप्रूवल अनुरोध को अस्वीकार करें।"
       ]
     },
     {
