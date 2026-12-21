@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-21T01:17:57Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-21T03:01:47Z
 
 ## Anubis 메인넷 Prelude 하드포크: 사용자 주의사항
 URL: https://lgnswiki.org/ko/wiki/anubis-prelude/
@@ -1302,6 +1302,10 @@ A: 이더리움 메인넷 구형 USDT 컨트랙트는 기존 승인 잔여치가
 - **크로스체인 브릿지 '유료 가속 해제' DM 사기 및 TRON TRC20 오입금 함정** (high): 공식 Anubis→Polygon·Ethereum 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속을 제안하며 시드나 수수료를 요구합니다. 또한 일부 이용자가 TRON TRC20-USDT를 EVM 0x 브릿지 주소로 직접 입금하려다 자산을 잃는 위험이 있습니다. 방어 수칙: ① 7,200블록 확정은 누구도 앞당길 수 없으며 https://ailgns.dev/#/usdt 또는 #/scan 에서만 조회하세요; ② TRON TRC20-USDT는 GaleBridge 즉시 출금 전용이며 Anubis 입금은 Polygon·BSC·Ethereum만 지원됩니다.
 - **가짜 '창세 도메인 대리 소각·복구' 및 'gLGNS 무세금·0% 수수료 장외 대리 매도' DM 사기** (high): 사기꾼들이 오라클 소각 규칙 변경이나 gLGNS 수수료(토큰 자체 2% 세금 + 1% 테이커 수수료)를 궁금해하는 이용자에게 접근해 '내부 무세금 채널', '오소각 창세 도메인 복구'를 내세우며 토큰이나 도메인을 사설 주소로 전송하도록 유도합니다. 방어 수칙: ① 도메인 소각 및 보상 신청은 오직 https://ailgns.dev/#/names/burn 과 공식 이벤트 페이지에서만 본인 지갑으로 진행하며 블랙홀 소각분은 복구 불가합니다; ② gLGNS 자체 2% 세금을 우회하는 외부 계약은 없으며, 1% OTC 수수료를 매수자가 내게 하려면 https://ailgns.dev/#/otc/glgns 에서 직접 지정가 매도(메이커 0%)를 등록하세요.
 - **가짜 "Prelude 하드포크 스냅샷 에어드롭" 및 "예언가 상위 3위 보장 대리 베팅" 사기** (high): 2026-12-20 데일리 오라클 개편과 2026-12-21 Anubis Prelude 하드포크를 악용해 사기꾼들이 "하드포크 스냅샷 클레임 / 지갑 재인증" 피싱 링크로 니모닉과 무제한 승인을 탈취하거나, 개인 메시지로 "매일 예언가 상위 3위 20 DAI 위로금 확정 예측"을 판매합니다. 방어 수칙: ① 프로토콜 하드포크에는 별도 토큰 클레임이나 스냅샷 서명 절차가 없습니다; ② 20 DAI 상위 3위 위로금은 2026-12-20부로 공식 폐지되어 소수점 4자리 완전 일치자만 100% 풀을 나눕니다; ③ 반드시 https://ailgns.dev/#/scan 에서만 읽기 전용으로 확인하고 출처 불명 링크 서명을 거부하세요.
+## [Interactive Lab] AI 가드레일: 법과 암호화의 종말?
+URL: https://lgnswiki.org/ko/lab/ai-guardrail-crypto-law/
+Summary: 이 퀴즈는 2026년 AI 보안 이슈인 Gemini 채팅 제목 유출, Anthropic의 법+암호화 AI 가드레일, AI 출력 검증 노력에 대한 EY 연구를 다룹니다. Web3가 어떻게 암호화 AI 거버넌스를 가능하게 하는지 알아보세요.
+
 ## [Interactive Lab] 양자 킬 스위치: AI x Web3 보안 거버넌스 퀴즈
 URL: https://lgnswiki.org/ko/lab/quantum-killswitch-ai-quiz/
 Summary: 양자내성 서명 업그레이드는 비상 킬 스위치와 함께 제공되는 경우가 많습니다. 이 스위치는 안전 밸브이자 중앙화 지점입니다. 3문항으로 멀티시그, 타임락, 공개 트리거 조건, 감사 로그라는 거버넌스 핵심과 실시간 AI 벤치마크, 전력망 요금 뒤의 실제 위험을 점검합니다.

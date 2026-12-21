@@ -1,5 +1,5 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-21T01:17:57Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-21T03:01:47Z
 
 ## Anubis 主网 Prelude 硬分叉升级用户注意事项
 URL: https://lgnswiki.org/zh/wiki/anubis-prelude/
@@ -1329,6 +1329,10 @@ A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实�
 - **跨链桥「付费加急解冻」私聊骗局与波场 TRC20 误充入陷阱** (high): 官方桥从 Anubis 提回 Polygon 或 Ethereum 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20-USDT 直接转给 EVM 0x 跨链合约，或误以为官方桥支持从波场直接充入。 防骗核验：① 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；② 波场 TRC20-USDT 目前仅支持通过同页「⚡ 秒到通道（GaleBridge）」从 Anubis 往外秒出，仍不支持从波场充入 Anubis（充入仅支持 Polygon / BSC / Ethereum）。
 - **假冒「代烧创世域名领奖」与「OTC 卖大 G 零税免 1% 手续费代售」私聊诈骗** (high): 部分用户看到每日预言家规则调整或卖出 gLGNS（2% 合约税 + 1% 吃单费）时，骗子借机私聊声称可用「内部低税通道」「专属回收合约」代卖 gLGNS 免除手续费，或诱骗将创世域名转给「担保代烧地址」协助领奖或恢复误烧创世名。 防骗核验：① 创世域名烧毁与领奖全程仅在 https://ailgns.dev/#/names/burn 或对应活动页由本人钱包操作，误烧入黑洞的域名无人可恢复；② 没有任何外部合约能绕过 gLGNS 原生 2% 合约税，要让买方承担 1% OTC 平台费只需自己在 https://ailgns.dev/#/otc/glgns 使用「⚡ 一键挂单」（0 挂单费），切勿把币或域名转给任何私聊地址。
 - **假冒「Prelude 硬分叉快照领币」与「预言家包中前 3 名安慰奖代投」诈骗** (high): 针对 2026-12-20 每日预言家取消每日前三 20 DAI 安慰奖与 2026-12-21 Anubis Prelude 硬分叉升级，骗子借机搭建「Prelude 硬分叉快照空投 / 钱包补签验证」钓鱼站诱导输入助记词或签署无限授权，并在私聊兜售「内幕稳中每日预言家前 3 名 20 DAI 安慰奖」或假代烧创世名。 防骗核验：① Prelude 硬分叉为协议层节点升级，绝无任何“领新币”或“快照签名”入口；② 每日预言家自 2026-12-20 起已正式取消每日前三 20 DAI 安慰奖，仅 4 位小数全猜中的神算子平分 100% 奖池；③ 一律只通过 https://ailgns.dev/#/scan 只读核验状态，切勿向陌生链接签名、交出助记词或转账。
+## [Interactive Lab] AI护栏：法律与密码学的终局？
+URL: https://lgnswiki.org/zh/lab/ai-guardrail-crypto-law/
+Summary: 本测验探讨2026年AI安全热点：Gemini聊天标题泄露、Anthropic提出法律+密码学执行AI护栏、安永研究显示检查AI输出更费力。了解Web3如何通过密码学验证实现AI治理。
+
 ## [Interactive Lab] 量子关停开关：AI×Web3 安全治理测验
 URL: https://lgnswiki.org/zh/lab/quantum-killswitch-ai-quiz/
 Summary: 抗量子签名升级常附带“紧急关停开关”，它既是安全阀也是中心化权力点。本测验用3道题检验你能否识别多签、时间锁、公开触发条件与审计日志这些关键治理设计，并判断实时AI基准与电网费用背后的真实风险。

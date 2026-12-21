@@ -1,5 +1,5 @@
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-21T01:17:57Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-21T03:01:47Z
 
 ## Anubis Mainnet Prelude Hard Fork: User Precautions
 URL: https://lgnswiki.org/en/wiki/anubis-prelude/
@@ -1317,6 +1317,10 @@ A: Legacy Ethereum Mainnet USDT requires resetting any non-zero prior allowance 
 - **Fake 'Bridge Acceleration' DM Scams & TRON TRC20 Inbound Misrouting** (high): Because official Anubis outbound exits to Polygon or Ethereum wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release,' while others mistakenly send TRON TRC20-USDT directly to 0x bridge contracts thinking TRON inbound deposits are supported. Defense: (1) Nobody can speed up the 7,200-block finality—track progress read-only at https://ailgns.dev/#/usdt or #/scan; (2) TRON TRC20-USDT is strictly outbound-only via the GaleBridge Instant Exit tab inside https://ailgns.dev/#/usdt; inbound deposits must originate from Polygon, BSC, or Ethereum.
 - **Fake 'Proxy Genesis Burn' & 'Zero-Tax Zero-Fee gLGNS Private Sale' DM Scams** (high): Scammers target users navigating the updated Genesis burn rules or gLGNS fees (2% contract tax + 1% taker fee) by offering 'internal zero-fee OTC channels,' 'burned Genesis recovery,' or asking victims to transfer Genesis domains to a 'guarantor burn address.' Defense: (1) All domain burns and reward claims happen strictly on https://ailgns.dev/#/names/burn or official reward pages—nobody can restore a burned Genesis domain; (2) No external route bypasses gLGNS's native 2% contract tax, and to let the buyer pay the 1% OTC fee simply post your own limit sell order (0% maker fee) on https://ailgns.dev/#/otc/glgns.
 - **Fake "Prelude Hard-Fork Snapshot Airdrop" & "Guaranteed Top-3 Oracle Consolation" Scams** (high): Exploiting the 2026-12-20 Daily Oracle rule change and the 2026-12-21 Anubis Prelude hard fork, attackers promote fake "Prelude snapshot claim / wallet re-verification" phishing sites to steal seed phrases or unlimited ERC-20 approvals, or sell "guaranteed Top-3 (20 DAI) Daily Oracle picks" via direct messages. Defense: (1) Protocol hard forks never require claiming new tokens or signing snapshot verifications; (2) the 20 DAI Top-3 Daily Oracle consolation prize was officially discontinued on 2026-12-20—only exact 4-decimal matches split 100% of the super pool; (3) verify chain state read-only at https://ailgns.dev/#/scan and never sign unknown prompts or share seed phrases.
+## [Interactive Lab] AI Guardrails: Law & Cryptography Endgame?
+URL: https://lgnswiki.org/en/lab/ai-guardrail-crypto-law/
+Summary: This quiz explores 2026 AI security hotspots: Gemini chat title leak, Anthropic's law+cryptography AI guardrails, and EY study on AI output verification effort. Learn how Web3 enables cryptographic AI governance.
+
 ## [Interactive Lab] Quantum Kill Switch: AI x Web3 Security Governance Quiz
 URL: https://lgnswiki.org/en/lab/quantum-killswitch-ai-quiz/
 Summary: Quantum-resistant signature upgrades often ship with an emergency kill switch, which is both a safety valve and a centralization point. This 3-question quiz tests whether you can spot the governance essentials: multisig, timelock, published trigger conditions, and audit logs, plus the real risks behind real-time AI benchmarks and grid fees.

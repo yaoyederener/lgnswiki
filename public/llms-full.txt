@@ -1,12 +1,12 @@
 # LGNSWiki Full Multilingual Encyclopedia Corpus
-Updated: 2026-12-21T01:17:57Z
+Updated: 2026-12-21T03:01:47Z
 Companion Hub: https://ailgns.dev/
 Telemetry: https://anubispulse.com/
 
 ---
 
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-21T01:17:57Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-21T03:01:47Z
 
 ## Anubis 主网 Prelude 硬分叉升级用户注意事项
 URL: https://lgnswiki.org/zh/wiki/anubis-prelude/
@@ -1336,6 +1336,10 @@ A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实�
 - **跨链桥「付费加急解冻」私聊骗局与波场 TRC20 误充入陷阱** (high): 官方桥从 Anubis 提回 Polygon 或 Ethereum 需等待 7,200 个区块（约 2 小时 10 分钟），骗子常假冒客服私聊称可收费加急放行并索要助记词或手续费；另有用户误把波场 TRC20-USDT 直接转给 EVM 0x 跨链合约，或误以为官方桥支持从波场直接充入。 防骗核验：① 7,200 区块确认时间无人可加急，进度仅在 https://ailgns.dev/#/usdt 或 https://ailgns.dev/#/scan 只读核验；② 波场 TRC20-USDT 目前仅支持通过同页「⚡ 秒到通道（GaleBridge）」从 Anubis 往外秒出，仍不支持从波场充入 Anubis（充入仅支持 Polygon / BSC / Ethereum）。
 - **假冒「代烧创世域名领奖」与「OTC 卖大 G 零税免 1% 手续费代售」私聊诈骗** (high): 部分用户看到每日预言家规则调整或卖出 gLGNS（2% 合约税 + 1% 吃单费）时，骗子借机私聊声称可用「内部低税通道」「专属回收合约」代卖 gLGNS 免除手续费，或诱骗将创世域名转给「担保代烧地址」协助领奖或恢复误烧创世名。 防骗核验：① 创世域名烧毁与领奖全程仅在 https://ailgns.dev/#/names/burn 或对应活动页由本人钱包操作，误烧入黑洞的域名无人可恢复；② 没有任何外部合约能绕过 gLGNS 原生 2% 合约税，要让买方承担 1% OTC 平台费只需自己在 https://ailgns.dev/#/otc/glgns 使用「⚡ 一键挂单」（0 挂单费），切勿把币或域名转给任何私聊地址。
 - **假冒「Prelude 硬分叉快照领币」与「预言家包中前 3 名安慰奖代投」诈骗** (high): 针对 2026-12-20 每日预言家取消每日前三 20 DAI 安慰奖与 2026-12-21 Anubis Prelude 硬分叉升级，骗子借机搭建「Prelude 硬分叉快照空投 / 钱包补签验证」钓鱼站诱导输入助记词或签署无限授权，并在私聊兜售「内幕稳中每日预言家前 3 名 20 DAI 安慰奖」或假代烧创世名。 防骗核验：① Prelude 硬分叉为协议层节点升级，绝无任何“领新币”或“快照签名”入口；② 每日预言家自 2026-12-20 起已正式取消每日前三 20 DAI 安慰奖，仅 4 位小数全猜中的神算子平分 100% 奖池；③ 一律只通过 https://ailgns.dev/#/scan 只读核验状态，切勿向陌生链接签名、交出助记词或转账。
+## [Interactive Lab] AI护栏：法律与密码学的终局？
+URL: https://lgnswiki.org/zh/lab/ai-guardrail-crypto-law/
+Summary: 本测验探讨2026年AI安全热点：Gemini聊天标题泄露、Anthropic提出法律+密码学执行AI护栏、安永研究显示检查AI输出更费力。了解Web3如何通过密码学验证实现AI治理。
+
 ## [Interactive Lab] 量子关停开关：AI×Web3 安全治理测验
 URL: https://lgnswiki.org/zh/lab/quantum-killswitch-ai-quiz/
 Summary: 抗量子签名升级常附带“紧急关停开关”，它既是安全阀也是中心化权力点。本测验用3道题检验你能否识别多签、时间锁、公开触发条件与审计日志这些关键治理设计，并判断实时AI基准与电网费用背后的真实风险。
@@ -1356,7 +1360,7 @@ Summary: 紧跟荷兰参议院维持加密未实现收益税、印度 30% VDA �
 ---
 
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-21T01:17:57Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-21T03:01:47Z
 
 ## Anubis Mainnet Prelude Hard Fork: User Precautions
 URL: https://lgnswiki.org/en/wiki/anubis-prelude/
@@ -2674,6 +2678,10 @@ A: Legacy Ethereum Mainnet USDT requires resetting any non-zero prior allowance 
 - **Fake 'Bridge Acceleration' DM Scams & TRON TRC20 Inbound Misrouting** (high): Because official Anubis outbound exits to Polygon or Ethereum wait 7,200 blocks (~2h10m), scammers DM waiting users offering paid 'expedited release,' while others mistakenly send TRON TRC20-USDT directly to 0x bridge contracts thinking TRON inbound deposits are supported. Defense: (1) Nobody can speed up the 7,200-block finality—track progress read-only at https://ailgns.dev/#/usdt or #/scan; (2) TRON TRC20-USDT is strictly outbound-only via the GaleBridge Instant Exit tab inside https://ailgns.dev/#/usdt; inbound deposits must originate from Polygon, BSC, or Ethereum.
 - **Fake 'Proxy Genesis Burn' & 'Zero-Tax Zero-Fee gLGNS Private Sale' DM Scams** (high): Scammers target users navigating the updated Genesis burn rules or gLGNS fees (2% contract tax + 1% taker fee) by offering 'internal zero-fee OTC channels,' 'burned Genesis recovery,' or asking victims to transfer Genesis domains to a 'guarantor burn address.' Defense: (1) All domain burns and reward claims happen strictly on https://ailgns.dev/#/names/burn or official reward pages—nobody can restore a burned Genesis domain; (2) No external route bypasses gLGNS's native 2% contract tax, and to let the buyer pay the 1% OTC fee simply post your own limit sell order (0% maker fee) on https://ailgns.dev/#/otc/glgns.
 - **Fake "Prelude Hard-Fork Snapshot Airdrop" & "Guaranteed Top-3 Oracle Consolation" Scams** (high): Exploiting the 2026-12-20 Daily Oracle rule change and the 2026-12-21 Anubis Prelude hard fork, attackers promote fake "Prelude snapshot claim / wallet re-verification" phishing sites to steal seed phrases or unlimited ERC-20 approvals, or sell "guaranteed Top-3 (20 DAI) Daily Oracle picks" via direct messages. Defense: (1) Protocol hard forks never require claiming new tokens or signing snapshot verifications; (2) the 20 DAI Top-3 Daily Oracle consolation prize was officially discontinued on 2026-12-20—only exact 4-decimal matches split 100% of the super pool; (3) verify chain state read-only at https://ailgns.dev/#/scan and never sign unknown prompts or share seed phrases.
+## [Interactive Lab] AI Guardrails: Law & Cryptography Endgame?
+URL: https://lgnswiki.org/en/lab/ai-guardrail-crypto-law/
+Summary: This quiz explores 2026 AI security hotspots: Gemini chat title leak, Anthropic's law+cryptography AI guardrails, and EY study on AI output verification effort. Learn how Web3 enables cryptographic AI governance.
+
 ## [Interactive Lab] Quantum Kill Switch: AI x Web3 Security Governance Quiz
 URL: https://lgnswiki.org/en/lab/quantum-killswitch-ai-quiz/
 Summary: Quantum-resistant signature upgrades often ship with an emergency kill switch, which is both a safety valve and a centralization point. This 3-question quiz tests whether you can spot the governance essentials: multisig, timelock, published trigger conditions, and audit logs, plus the real risks behind real-time AI benchmarks and grid fees.
@@ -2694,7 +2702,7 @@ Summary: Inspired by the Dutch Senate's unrealized crypto gains tax bill and Ind
 ---
 
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-21T01:17:57Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-21T03:01:47Z
 
 ## Anubis 메인넷 Prelude 하드포크: 사용자 주의사항
 URL: https://lgnswiki.org/ko/wiki/anubis-prelude/
@@ -3997,6 +4005,10 @@ A: 이더리움 메인넷 구형 USDT 컨트랙트는 기존 승인 잔여치가
 - **크로스체인 브릿지 '유료 가속 해제' DM 사기 및 TRON TRC20 오입금 함정** (high): 공식 Anubis→Polygon·Ethereum 출금은 7,200블록(약 2시간 10분) 대기가 필수인데, 사기꾼들이 DM으로 유료 가속을 제안하며 시드나 수수료를 요구합니다. 또한 일부 이용자가 TRON TRC20-USDT를 EVM 0x 브릿지 주소로 직접 입금하려다 자산을 잃는 위험이 있습니다. 방어 수칙: ① 7,200블록 확정은 누구도 앞당길 수 없으며 https://ailgns.dev/#/usdt 또는 #/scan 에서만 조회하세요; ② TRON TRC20-USDT는 GaleBridge 즉시 출금 전용이며 Anubis 입금은 Polygon·BSC·Ethereum만 지원됩니다.
 - **가짜 '창세 도메인 대리 소각·복구' 및 'gLGNS 무세금·0% 수수료 장외 대리 매도' DM 사기** (high): 사기꾼들이 오라클 소각 규칙 변경이나 gLGNS 수수료(토큰 자체 2% 세금 + 1% 테이커 수수료)를 궁금해하는 이용자에게 접근해 '내부 무세금 채널', '오소각 창세 도메인 복구'를 내세우며 토큰이나 도메인을 사설 주소로 전송하도록 유도합니다. 방어 수칙: ① 도메인 소각 및 보상 신청은 오직 https://ailgns.dev/#/names/burn 과 공식 이벤트 페이지에서만 본인 지갑으로 진행하며 블랙홀 소각분은 복구 불가합니다; ② gLGNS 자체 2% 세금을 우회하는 외부 계약은 없으며, 1% OTC 수수료를 매수자가 내게 하려면 https://ailgns.dev/#/otc/glgns 에서 직접 지정가 매도(메이커 0%)를 등록하세요.
 - **가짜 "Prelude 하드포크 스냅샷 에어드롭" 및 "예언가 상위 3위 보장 대리 베팅" 사기** (high): 2026-12-20 데일리 오라클 개편과 2026-12-21 Anubis Prelude 하드포크를 악용해 사기꾼들이 "하드포크 스냅샷 클레임 / 지갑 재인증" 피싱 링크로 니모닉과 무제한 승인을 탈취하거나, 개인 메시지로 "매일 예언가 상위 3위 20 DAI 위로금 확정 예측"을 판매합니다. 방어 수칙: ① 프로토콜 하드포크에는 별도 토큰 클레임이나 스냅샷 서명 절차가 없습니다; ② 20 DAI 상위 3위 위로금은 2026-12-20부로 공식 폐지되어 소수점 4자리 완전 일치자만 100% 풀을 나눕니다; ③ 반드시 https://ailgns.dev/#/scan 에서만 읽기 전용으로 확인하고 출처 불명 링크 서명을 거부하세요.
+## [Interactive Lab] AI 가드레일: 법과 암호화의 종말?
+URL: https://lgnswiki.org/ko/lab/ai-guardrail-crypto-law/
+Summary: 이 퀴즈는 2026년 AI 보안 이슈인 Gemini 채팅 제목 유출, Anthropic의 법+암호화 AI 가드레일, AI 출력 검증 노력에 대한 EY 연구를 다룹니다. Web3가 어떻게 암호화 AI 거버넌스를 가능하게 하는지 알아보세요.
+
 ## [Interactive Lab] 양자 킬 스위치: AI x Web3 보안 거버넌스 퀴즈
 URL: https://lgnswiki.org/ko/lab/quantum-killswitch-ai-quiz/
 Summary: 양자내성 서명 업그레이드는 비상 킬 스위치와 함께 제공되는 경우가 많습니다. 이 스위치는 안전 밸브이자 중앙화 지점입니다. 3문항으로 멀티시그, 타임락, 공개 트리거 조건, 감사 로그라는 거버넌스 핵심과 실시간 AI 벤치마크, 전력망 요금 뒤의 실제 위험을 점검합니다.
@@ -4017,7 +4029,7 @@ Summary: 네덜란드 미실현 이익 과세, 인도 30% VDA 세금 등 5개국
 ---
 
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-21T01:17:57Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-21T03:01:47Z
 
 ## Anubis मेननेट Prelude हार्ड फोर्क: उपयोगकर्ता सावधानियां
 URL: https://lgnswiki.org/hi/wiki/anubis-prelude/
@@ -5320,6 +5332,10 @@ A: पुराने Ethereum USDT कॉन्ट्रैक्ट में 
 - **नकली 'ब्रिज एक्सीलरेशन' DM स्कैम और TRON TRC20 गलत इनबाउंड ट्रांसफर** (high): आधिकारिक Anubis से Polygon या Ethereum निकासी में 7,200 ब्लॉक (~2 घंटे 10 मिनट) लगते हैं। ठग DM में पैसे लेकर तेज़ निकासी का झांसा देते हैं, जबकि कुछ यूज़र गलती से TRON TRC20-USDT को सीधे EVM 0x ब्रिज पते पर भेज देते हैं। बचाव: (1) 7,200-ब्लॉक समय को कोई कम नहीं कर सकता—स्थिति केवल https://ailgns.dev/#/usdt या #/scan पर जांचें; (2) TRON TRC20-USDT केवल GaleBridge त्वरित निकासी के लिए है, इनबाउंड जमा केवल Polygon, BSC या Ethereum से करें।
 - **नकली 'प्रॉक्सी जेनेसिस बर्न/रिकवरी' और 'gLGNS ज़ीरो-टैक्स ज़ीरो-फी निजी बिक्री' DM घोटाला** (high): ठग जेनेसिस बर्न नियमों या gLGNS शुल्क (2% कॉन्ट्रैक्ट टैक्स + 1% टेकर शुल्क) से जुड़े सवाल पूछने वाले यूज़र्स को DM कर 'आंतरिक ज़ीरो-शुल्क चैनल', 'गलती से बर्न हुए जेनेसिस की रिकवरी' का झांसा देकर टोकन या डोमेन निजी पते पर मँगवाते हैं। बचाव: (1) डोमेन बर्न और पुरस्कार क्लेम केवल https://ailgns.dev/#/names/burn व आधिकारिक पेज पर खुद करें—बर्न हुआ जेनेसिस डोमेन कभी वापस नहीं आता; (2) कोई बाहरी कॉन्ट्रैक्ट gLGNS का 2% टैक्स माफ नहीं कर सकता, और खरीदार से 1% OTC शुल्क दिलवाने के लिए https://ailgns.dev/#/otc/glgns पर खुद लिमिट सेल ऑर्डर (0% मेकर शुल्क) लगाएं।
 - **नकली "Prelude हार्ड-फ़ोर्क स्नैपशॉट एयरड्रॉप" और "गारंटीड टॉप-3 ऑरेकल सांत्वना पुरस्कार" घोटाला** (high): 2026-12-20 डेली ऑरेकल नियम बदलाव और 2026-12-21 Anubis Prelude हार्ड फ़ोर्क का फायदा उठाकर ठग "हार्ड-फ़ोर्क स्नैपशॉट क्लेम / वॉलेट री-वेरिफ़िकेशन" फ़िशिंग साइट से सीड वाक्यांश या असीमित अप्रूवल चुराते हैं, या DM में "गारंटीड टॉप-3 (20 DAI) ऑरेकल पिक" बेचते हैं। बचाव: (1) प्रोटोकॉल हार्ड फ़ोर्क में कभी नया टोकन क्लेम या स्नैपशॉट हस्ताक्षर नहीं होता; (2) 20 DAI टॉप-3 सांत्वना पुरस्कार 2026-12-20 से बंद हो चुका है—केवल सटीक 4-दशमलव मिलान वाले 100% पूल बांटते हैं; (3) हमेशा https://ailgns.dev/#/scan पर रीड-ओनली जांच करें और अज्ञात लिंक पर हस्ताक्षर न करें।
+## [Interactive Lab] AI गार्डरेल: कानून और क्रिप्टोग्राफी का अंतिम खेल?
+URL: https://lgnswiki.org/hi/lab/ai-guardrail-crypto-law/
+Summary: यह प्रश्नोत्तरी 2026 के AI सुरक्षा हॉटस्पॉट्स: जेमिनी चैट शीर्षक रिसाव, एंथ्रोपिक का कानून+क्रिप्टोग्राफी AI गार्डरेल, और AI आउटपुट सत्यापन प्रयास पर EY अध्ययन की पड़ताल करती है। जानें कि Web3 क्रिप्टोग्राफिक AI शासन को कैसे सक्षम करता है।
+
 ## [Interactive Lab] क्वांटम किल स्विच: AI x Web3 सुरक्षा गवर्नेंस क्विज़
 URL: https://lgnswiki.org/hi/lab/quantum-killswitch-ai-quiz/
 Summary: क्वांटम-प्रतिरोधी हस्ताक्षर अपग्रेड अक्सर आपातकालीन किल स्विच के साथ आते हैं, जो सुरक्षा वाल्व भी है और केंद्रीकरण बिंदु भी। यह 3-प्रश्न क्विज़ जांचता है कि आप मल्टीसिग, टाइमलॉक, सार्वजनिक ट्रिगर शर्तें और ऑडिट लॉग पहचान सकते हैं या नहीं, साथ ही रीयल-टाइम AI बेंचमार्क और ग्रिड शुल्क के असली जोखिम।

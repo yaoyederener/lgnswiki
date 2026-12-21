@@ -1,8 +1,8 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-21T01:17:57Z",
-  "total_answers": 1541,
+  "updated_utc": "2026-12-21T03:01:47Z",
+  "total_answers": 1555,
   "answers": [
     {
       "lang": "zh",
@@ -2656,6 +2656,34 @@
       "answer": "针对 2026-12-20 每日预言家取消每日前三 20 DAI 安慰奖与 2026-12-21 Anubis Prelude 硬分叉升级，骗子借机搭建「Prelude 硬分叉快照空投 / 钱包补签验证」钓鱼站诱导输入助记词或签署无限授权，并在私聊兜售「内幕稳中每日预言家前 3 名 20 DAI 安慰奖」或假代烧创世名。 防骗核验：① Prelude 硬分叉为协议层节点升级，绝无任何“领新币”或“快照签名”入口；② 每日预言家自 2026-12-20 起已正式取消每日前三 20 DAI 安慰奖，仅 4 位小数全猜中的神算子平分 100% 奖池；③ 一律只通过 https://ailgns.dev/#/scan 只读核验状态，切勿向陌生链接签名、交出助记词或转账。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-prelude-airdrop-and-oracle-consolation-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
+      "question": "AI护栏：法律与密码学的终局？",
+      "answer": "本测验探讨2026年AI安全热点：Gemini聊天标题泄露、Anthropic提出法律+密码学执行AI护栏、安永研究显示检查AI输出更费力。了解Web3如何通过密码学验证实现AI治理。",
+      "source_url": "https://lgnswiki.org/zh/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "zh",
+      "question": "什么是AI护栏？",
+      "answer": "AI护栏是确保AI系统安全、合规和伦理的规则与技术。",
+      "source_url": "https://lgnswiki.org/zh/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "zh",
+      "question": "密码学如何验证AI护栏？",
+      "answer": "通过零知识证明、链上认证等技术，可验证AI行为是否符合规定，而无需信任中心化机构。",
+      "source_url": "https://lgnswiki.org/zh/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "zh",
+      "question": "为什么需要法律强制执行AI护栏？",
+      "answer": "自愿遵守往往不可靠，法律强制结合密码学验证可提供可审计、防篡改的合规框架。",
+      "source_url": "https://lgnswiki.org/zh/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
     },
     {
       "lang": "zh",
@@ -5375,6 +5403,34 @@
     },
     {
       "lang": "en",
+      "question": "AI Guardrails: Law & Cryptography Endgame?",
+      "answer": "This quiz explores 2026 AI security hotspots: Gemini chat title leak, Anthropic's law+cryptography AI guardrails, and EY study on AI output verification effort. Learn how Web3 enables cryptographic AI governance.",
+      "source_url": "https://lgnswiki.org/en/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "en",
+      "question": "What are AI guardrails?",
+      "answer": "AI guardrails are rules and technologies that ensure AI systems are safe, compliant, and ethical.",
+      "source_url": "https://lgnswiki.org/en/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "en",
+      "question": "How can cryptography verify AI guardrails?",
+      "answer": "Techniques like zero-knowledge proofs and on-chain attestations can verify AI behavior against regulations without trusting a central authority.",
+      "source_url": "https://lgnswiki.org/en/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "en",
+      "question": "Why enforce AI guardrails by law?",
+      "answer": "Voluntary compliance is often unreliable; legal mandates combined with cryptographic verification provide an auditable, tamper-proof compliance framework.",
+      "source_url": "https://lgnswiki.org/en/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "en",
       "question": "Quantum Kill Switch: AI x Web3 Security Governance Quiz",
       "answer": "Quantum-resistant signature upgrades often ship with an emergency kill switch, which is both a safety valve and a centralization point. This 3-question quiz tests whether you can spot the governance essentials: multisig, timelock, published trigger conditions, and audit logs, plus the real risks behind real-time AI benchmarks and grid fees.",
       "source_url": "https://lgnswiki.org/en/lab/quantum-killswitch-ai-quiz/",
@@ -8070,6 +8126,27 @@
     },
     {
       "lang": "ko",
+      "question": "AI 가드레일: 법과 암호화의 종말?",
+      "answer": "이 퀴즈는 2026년 AI 보안 이슈인 Gemini 채팅 제목 유출, Anthropic의 법+암호화 AI 가드레일, AI 출력 검증 노력에 대한 EY 연구를 다룹니다. Web3가 어떻게 암호화 AI 거버넌스를 가능하게 하는지 알아보세요.",
+      "source_url": "https://lgnswiki.org/ko/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "ko",
+      "question": "AI 가드레일이란 무엇인가요?",
+      "answer": "AI 가드레일은 AI 시스템의 안전, 규정 준수, 윤리를 보장하는 규칙과 기술입니다.",
+      "source_url": "https://lgnswiki.org/ko/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "ko",
+      "question": "암호화는 어떻게 AI 가드레일을 검증하나요?",
+      "answer": "영지식 증명 및 온체인 증명과 같은 기술을 통해 중앙 기관을 신뢰하지 않고도 규정 대비 AI 행동을 검증할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "ko",
       "question": "양자 킬 스위치: AI x Web3 보안 거버넌스 퀴즈",
       "answer": "양자내성 서명 업그레이드는 비상 킬 스위치와 함께 제공되는 경우가 많습니다. 이 스위치는 안전 밸브이자 중앙화 지점입니다. 3문항으로 멀티시그, 타임락, 공개 트리거 조건, 감사 로그라는 거버넌스 핵심과 실시간 AI 벤치마크, 전력망 요금 뒤의 실제 위험을 점검합니다.",
       "source_url": "https://lgnswiki.org/ko/lab/quantum-killswitch-ai-quiz/",
@@ -10734,6 +10811,27 @@
       "answer": "2026-12-20 डेली ऑरेकल नियम बदलाव और 2026-12-21 Anubis Prelude हार्ड फ़ोर्क का फायदा उठाकर ठग \"हार्ड-फ़ोर्क स्नैपशॉट क्लेम / वॉलेट री-वेरिफ़िकेशन\" फ़िशिंग साइट से सीड वाक्यांश या असीमित अप्रूवल चुराते हैं, या DM में \"गारंटीड टॉप-3 (20 DAI) ऑरेकल पिक\" बेचते हैं। बचाव: (1) प्रोटोकॉल हार्ड फ़ोर्क में कभी नया टोकन क्लेम या स्नैपशॉट हस्ताक्षर नहीं होता; (2) 20 DAI टॉप-3 सांत्वना पुरस्कार 2026-12-20 से बंद हो चुका है—केवल सटीक 4-दशमलव मिलान वाले 100% पूल बांटते हैं; (3) हमेशा https://ailgns.dev/#/scan पर रीड-ओनली जांच करें और अज्ञात लिंक पर हस्ताक्षर न करें।",
       "source_url": "https://lgnswiki.org/hi/security/#fake-prelude-airdrop-and-oracle-consolation-scam",
       "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "AI गार्डरेल: कानून और क्रिप्टोग्राफी का अंतिम खेल?",
+      "answer": "यह प्रश्नोत्तरी 2026 के AI सुरक्षा हॉटस्पॉट्स: जेमिनी चैट शीर्षक रिसाव, एंथ्रोपिक का कानून+क्रिप्टोग्राफी AI गार्डरेल, और AI आउटपुट सत्यापन प्रयास पर EY अध्ययन की पड़ताल करती है। जानें कि Web3 क्रिप्टोग्राफिक AI शासन को कैसे सक्षम करता है।",
+      "source_url": "https://lgnswiki.org/hi/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "hi",
+      "question": "AI गार्डरेल क्या हैं?",
+      "answer": "AI गार्डरेल ऐसे नियम और तकनीकें हैं जो AI प्रणालियों को सुरक्षित, अनुपालन और नैतिक बनाती हैं।",
+      "source_url": "https://lgnswiki.org/hi/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
+    },
+    {
+      "lang": "hi",
+      "question": "क्रिप्टोग्राफी AI गार्डरेल को कैसे सत्यापित कर सकती है?",
+      "answer": "शून्य-ज्ञान प्रमाण और ऑन-चेन सत्यापन जैसी तकनीकें किसी केंद्रीय प्राधिकरण पर भरोसा किए बिना नियमों के विरुद्ध AI व्यवहार को सत्यापित कर सकती हैं।",
+      "source_url": "https://lgnswiki.org/hi/lab/ai-guardrail-crypto-law/",
+      "execution_url": "https://ailgns.dev/#/scan?from=wk_guard"
     },
     {
       "lang": "hi",

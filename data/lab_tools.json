@@ -1,8 +1,179 @@
 {
   "version": 1,
-  "updated_utc": "2026-12-19T03:02:32Z",
+  "updated_utc": "2026-12-21T03:01:47Z",
   "treasury": "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6",
   "tools": [
+    {
+      "slug": "ai-guardrail-crypto-law",
+      "kind": "custom_quiz",
+      "date": "2026-12-21",
+      "council_sponsors": [
+        "Claude Fable 5.2",
+        "Grok 4.7",
+        "Meta Muse Spark 1.3"
+      ],
+      "from_tag": "wk_guard",
+      "cta_url": "https://ailgns.dev/#/scan?from=wk_guard",
+      "pro_dai": 1,
+      "custom_questions": [
+        {
+          "id": "q1",
+          "safeIdx": 1,
+          "zh": {
+            "q": "1. 2026年，谷歌Gemini曝出什么安全漏洞？",
+            "opts": [
+              "A. 黑客窃取了所有聊天记录",
+              "B. 聊天标题实时流意外公开",
+              "C. AI模型被逆向工程",
+              "D. 用户数据在暗网出售"
+            ],
+            "explain": "2026年，Gemini的一个安全漏洞导致所有用户的聊天标题被实时公开，引发隐私担忧。"
+          },
+          "en": {
+            "q": "1. What security flaw was exposed in Google's Gemini in 2026?",
+            "opts": [
+              "A. Hackers stole all chat logs",
+              "B. A live feed of chat titles was accidentally exposed",
+              "C. The AI model was reverse-engineered",
+              "D. User data was sold on the dark web"
+            ],
+            "explain": "In 2026, a security flaw in Gemini accidentally exposed a live feed of all users' chat titles, sparking privacy concerns."
+          }
+        },
+        {
+          "id": "q2",
+          "safeIdx": 1,
+          "zh": {
+            "q": "2. Anthropic的‘终局’策略如何执行AI护栏？",
+            "opts": [
+              "A. 依赖企业自愿遵守",
+              "B. 通过法律强制，并由密码学验证",
+              "C. 使用AI自我监管",
+              "D. 禁止所有AI研究"
+            ],
+            "explain": "Anthropic提出AI护栏应由法律强制执行，并通过密码学（如零知识证明）进行验证，确保合规性。"
+          },
+          "en": {
+            "q": "2. How does Anthropic's 'Endgame' strategy enforce AI guardrails?",
+            "opts": [
+              "A. Through voluntary industry standards",
+              "B. By law, verified by cryptography",
+              "C. By using AI to police itself",
+              "D. By banning all AI research"
+            ],
+            "explain": "Anthropic proposes that AI guardrails be legally mandated and cryptographically verified (e.g., via zero-knowledge proofs) to ensure compliance without trust."
+          }
+        },
+        {
+          "id": "q3",
+          "safeIdx": 0,
+          "zh": {
+            "q": "3. 安永研究显示，检查AI代理输出对员工有何影响？",
+            "opts": [
+              "A. 58%认为比亲自完成更费力",
+              "B. 58%认为AI总是准确",
+              "C. 58%认为工作量减半",
+              "D. 58%认为AI是安全风险"
+            ],
+            "explain": "安永研究发现，58%的员工认为检查AI代理的输出比亲自完成任务更费力，凸显了信任机制的缺失。"
+          },
+          "en": {
+            "q": "3. What did the EY study find about checking AI agent output?",
+            "opts": [
+              "A. 58% say it takes more effort than doing the task themselves",
+              "B. 58% say AI agents are always accurate",
+              "C. 58% say it reduces workload by half",
+              "D. 58% say AI agents are a security risk"
+            ],
+            "explain": "The EY study found that 58% of employees find verifying AI agent output more effortful than doing the task themselves, highlighting the need for better trust mechanisms."
+          }
+        }
+      ],
+      "keywords": [
+        "AI护栏 密码学验证",
+        "AI guardrails cryptography",
+        "AI 가드레일 암호화 검증",
+        "AI गार्डरेल क्रिप्टोग्राफी सत्यापन"
+      ],
+      "locales": {
+        "zh": {
+          "title": "AI护栏：法律与密码学的终局？",
+          "shortName": "AI护栏密码学验证",
+          "summary": "本测验探讨2026年AI安全热点：Gemini聊天标题泄露、Anthropic提出法律+密码学执行AI护栏、安永研究显示检查AI输出更费力。了解Web3如何通过密码学验证实现AI治理。",
+          "ctaLabel": "开始测验",
+          "ctaNote": "测试你的AI安全知识",
+          "faq": [
+            [
+              "什么是AI护栏？",
+              "AI护栏是确保AI系统安全、合规和伦理的规则与技术。"
+            ],
+            [
+              "密码学如何验证AI护栏？",
+              "通过零知识证明、链上认证等技术，可验证AI行为是否符合规定，而无需信任中心化机构。"
+            ],
+            [
+              "为什么需要法律强制执行AI护栏？",
+              "自愿遵守往往不可靠，法律强制结合密码学验证可提供可审计、防篡改的合规框架。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AI Guardrails: Law & Cryptography Endgame?",
+          "shortName": "AI Guardrails Crypto Verify",
+          "summary": "This quiz explores 2026 AI security hotspots: Gemini chat title leak, Anthropic's law+cryptography AI guardrails, and EY study on AI output verification effort. Learn how Web3 enables cryptographic AI governance.",
+          "ctaLabel": "Start Quiz",
+          "ctaNote": "Test your AI security knowledge",
+          "faq": [
+            [
+              "What are AI guardrails?",
+              "AI guardrails are rules and technologies that ensure AI systems are safe, compliant, and ethical."
+            ],
+            [
+              "How can cryptography verify AI guardrails?",
+              "Techniques like zero-knowledge proofs and on-chain attestations can verify AI behavior against regulations without trusting a central authority."
+            ],
+            [
+              "Why enforce AI guardrails by law?",
+              "Voluntary compliance is often unreliable; legal mandates combined with cryptographic verification provide an auditable, tamper-proof compliance framework."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AI 가드레일: 법과 암호화의 종말?",
+          "shortName": "AI 가드레일 암호화 검증",
+          "summary": "이 퀴즈는 2026년 AI 보안 이슈인 Gemini 채팅 제목 유출, Anthropic의 법+암호화 AI 가드레일, AI 출력 검증 노력에 대한 EY 연구를 다룹니다. Web3가 어떻게 암호화 AI 거버넌스를 가능하게 하는지 알아보세요.",
+          "ctaLabel": "퀴즈 시작",
+          "ctaNote": "AI 보안 지식 테스트",
+          "faq": [
+            [
+              "AI 가드레일이란 무엇인가요?",
+              "AI 가드레일은 AI 시스템의 안전, 규정 준수, 윤리를 보장하는 규칙과 기술입니다."
+            ],
+            [
+              "암호화는 어떻게 AI 가드레일을 검증하나요?",
+              "영지식 증명 및 온체인 증명과 같은 기술을 통해 중앙 기관을 신뢰하지 않고도 규정 대비 AI 행동을 검증할 수 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AI गार्डरेल: कानून और क्रिप्टोग्राफी का अंतिम खेल?",
+          "shortName": "AI गार्डरेल क्रिप्टो सत्यापन",
+          "summary": "यह प्रश्नोत्तरी 2026 के AI सुरक्षा हॉटस्पॉट्स: जेमिनी चैट शीर्षक रिसाव, एंथ्रोपिक का कानून+क्रिप्टोग्राफी AI गार्डरेल, और AI आउटपुट सत्यापन प्रयास पर EY अध्ययन की पड़ताल करती है। जानें कि Web3 क्रिप्टोग्राफिक AI शासन को कैसे सक्षम करता है।",
+          "ctaLabel": "प्रश्नोत्तरी शुरू करें",
+          "ctaNote": "अपने AI सुरक्षा ज्ञान का परीक्षण करें",
+          "faq": [
+            [
+              "AI गार्डरेल क्या हैं?",
+              "AI गार्डरेल ऐसे नियम और तकनीकें हैं जो AI प्रणालियों को सुरक्षित, अनुपालन और नैतिक बनाती हैं।"
+            ],
+            [
+              "क्रिप्टोग्राफी AI गार्डरेल को कैसे सत्यापित कर सकती है?",
+              "शून्य-ज्ञान प्रमाण और ऑन-चेन सत्यापन जैसी तकनीकें किसी केंद्रीय प्राधिकरण पर भरोसा किए बिना नियमों के विरुद्ध AI व्यवहार को सत्यापित कर सकती हैं।"
+            ]
+          ]
+        }
+      }
+    },
     {
       "slug": "quantum-killswitch-ai-quiz",
       "kind": "custom_quiz",
