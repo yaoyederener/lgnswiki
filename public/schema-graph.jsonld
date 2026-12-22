@@ -775,6 +775,20 @@
           "name": "Unified Lucky Random Airdrop Pool (#/lucky)",
           "description": "The single unified airdrop pool launched on 2026-12-21 (consolidating legacy #/airdrop, #/bonus, and #/weekly; public pool 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2). Users join via 0-gas signature scored across 7 ecological dimensions (Genesis +3/+4, 30d OTC +2/+3, VIP +2/+4, App +2, LP Carpool +2, Primary .ailgns +1, valid referrals +2 each up to +6). Draws use a SHA-256 snapshot plus the +30 future block hash (30% Koi Jackpot + 70% Lucky shares); winners claim within 7 days via Primary Name + DeBox post screenshot (<= 30 DAI auto-passes AI vision for OTC AiLGNS payout).",
           "url": "https://lgnswiki.org/en/glossary/#lucky-unified-airdrop-pool"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "cnh-unionpay-type1-card-rule",
+          "name": "合规出金 1 域名 1 姓名与银联 62 一类卡规则",
+          "description": "Dual compliance guardrail on https://ailgns.dev/#/cnh: the paying wallet must hold >=1 self-registered .ailgns domain permanently bound to a single Simplified Chinese legal name, and payouts settle strictly to that same individual's 16–19 digit Mainland China UnionPay 62 Type-1 debit card (credit/FX cards and CNY fiat on-ramps are unsupported).",
+          "url": "https://lgnswiki.org/en/glossary/#cnh-unionpay-type1-card-rule"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "calc-reinvest-35pct-threshold",
+          "name": "涡轮复投 3.5% 二次阈值成本 (Reinvest Threshold Fee)",
+          "description": "A mathematical compounding parameter in the calculator (#/calc) and LP Carpool (#/lpmatch): never deducted from initial principal, the 3.5% reinvest cost triggers only when harvested yield reaches 100 / (1 - 0.035) ≈ 103.627 DAI, deducting ~3.627 DAI for Turbine and re-pairing overhead while compounding 100 DAI net.",
+          "url": "https://lgnswiki.org/en/glossary/#calc-reinvest-35pct-threshold"
         }
       ]
     }

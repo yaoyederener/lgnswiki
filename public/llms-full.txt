@@ -1,12 +1,12 @@
 # LGNSWiki Full Multilingual Encyclopedia Corpus
-Updated: 2026-12-21T22:19:34Z
+Updated: 2026-12-22T14:49:56Z
 Companion Hub: https://ailgns.dev/
 Telemetry: https://anubispulse.com/
 
 ---
 
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-21T22:19:34Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-22T14:49:56Z
 
 ## Anubis 主网 Prelude 硬分叉升级用户注意事项
 URL: https://lgnswiki.org/zh/wiki/anubis-prelude/
@@ -882,6 +882,9 @@ A: 自 2026-12-20 每日预言家取消 20 DAI 安慰奖、以及 2026-12-21 周
 Q: 创世域名怎么设为主名字？「#/bonus 签到分红」入口去哪了，现在如何领空投？
 A: ① 设置主名字步骤：打开 https://ailgns.dev/#/names，进入「我的域名 / 🔍 查询域名」点开已持有的创世域名，点击黄色引导框中的「设为我的主名字（免费）」并在钱包确认少量 DAI Gas（注意：域名已指向本人钱包时，无需点击下方「改指向地址」）；② 活动入口变更（2026-12-21 升级）：原独立「📅 签到分红（#/bonus）」与周榜、免费空投已合并升级为「☰ 更多 → 发奖活动 → 🎲 随机空投（#/lucky）」；持有未销毁、未挂单创世域名的钱包打开 #/lucky 0 Gas 免费登记入池即可直获 +3/+4 签，再无每日签到漏签或作保未生效的问题。
 
+Q: 原来的「创世域名签到分红」菜单栏为什么没有了？以前交过代或买来的创世域名在哪里找回？
+A: 2026-12-21 起，原「创世域名签到分红（#/bonus）」「周榜奖金」「免费空投」已正式停办并升级合并为「☰ 更多 → 发奖活动 → 🎲 随机空投（#/lucky）」统一奖池（0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2）：现在无需每日签到或跨钱包作保，持有未销毁创世域名的钱包打开 #/lucky 0 Gas 免费登记即享 +3 签（≥3 枚 +4 签），满 100 DAI 自动公开抽签发 AiLGNS。要找回以前注册过的创世域名，请用原钱包打开 https://ailgns.dev/#/names 点「🔍 查询域名 → 👛 查我的钱包」，或在 https://ailgns.dev/#/scan 输入钱包地址即可查清全部创世编号与当前归属。
+
 ## LP 拼车规则、客观风险说明、veAiLGNS 投票与创世域名区别百科
 URL: https://lgnswiki.org/zh/wiki/lp-carpool-rules-risks-and-veailgns-voting/
 Companion Action: https://ailgns.dev/#/lpmatch
@@ -1190,6 +1193,38 @@ A: 以太坊主网老版 USDT 合约强制要求「若旧授权额度非零，�
 Q: 为什么 1,000 USDT 换出来的 DAI 不是整数 1,000？
 A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实时市场汇率波动（通常约 0.1%），并非平台加收费用。
 
+## Anubis 合规人民币出金（#/cnh）极简 4 步、OTC 域名门槛区分与本人银联储蓄卡规则百科
+URL: https://lgnswiki.org/zh/wiki/otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules/
+Companion Action: https://ailgns.dev/#/cnh
+Summary: 2026-12-22 起，https://ailgns.dev 将顶部第 3 栏升级为「出金（不冻卡）」（原「预测」移入 ☰ 更多 → 发奖活动），并将「Anubis 合规出金人民币（#/cnh）」重构为极简 4 步。本词条以中立百科视角厘清高频误区：OTC 币币担保交易（买卖 AiLGNS / LGNS / gLGNS）本身无需注册 .ailgns 域名，仅连接钱包即可；而合规出金仅支持将 Anubis 链 DAI 通过持牌结汇通道直付本人名下中国大陆银联 62 开头一类储蓄卡（单笔实到 ≥ ¥1,500 起不限额），暂不开放人民币直接入金买币，且严格实行「1 枚本人自注册 .ailgns 域名永久绑定 1 个简体中文姓名」，不可混用他人或家人银行卡。
+
+### 一、功能边界：只开放「Anubis DAI → 人民币出金」，不开放人民币直接买币入金
+「Anubis 合规出金人民币（#/cnh）」一期专门接收 Anubis 主网（ID 6714）链上 DAI（合约 0x83fd06f0846d9d90b3016bf670efe2e0b11cde14），彻底隔离外链高风险资金；目前**不提供人民币直接购买 AiLGNS、LGNS 或 DAI 的入金通道**。若手中持有 AiLGNS 或 LGNS 需要变现为人民币，应先在站内非托管 OTC（https://ailgns.dev/#/otc）按市场挂单或做市队列零滑点卖成 Anubis DAI（1% 吃单费，避开 DEX 高卖税），再进入「出金（不冻卡）」输入 DAI 数量实时查看翡翠绿预计实到金额（报价已含全部费用、不再另扣，0 银行卡手续费）。
+
+### 二、OTC 交易到底需不需要注册 .ailgns 域名？两类业务门槛严格区分
+社区新用户常混淆「OTC 交易」与「出金/活动」的域名规则：① 在 OTC 挂单、吃单或一键扫单买卖 AiLGNS / LGNS / gLGNS / LP 均**不需要**注册 .ailgns 域名，普通 0x 钱包连网即可交互；② 仅以下四类场景才要求或用到自注册 .ailgns 域名（5 DAI/年起）：1) 「合规出金人民币（#/cnh）」强制要求付款钱包亲手新注册并持续持有 ≥1 枚 .ailgns 域名（二级市场购买、他人转赠或过期均无效）；2) 「开心农场（#/farm）」与「荣耀榜（#/rank）」仅认可自注册主名字或创世域名；3) 「每日预言家（#/oracle）」需设主名字并通过预言家入口注册获 5 次预测或持创世域名；4) 「幸运随机空投（#/lucky）」与「链上留言」需绑定 .ailgns 主名字。
+
+### 三、2026-12-22 极简 4 步流程与防繁体/本人银联 62 一类储蓄卡硬校验
+新版 #/cnh 将操作精简为 4 步：① 第 1 步「核验域名」：自动核验付款钱包的自注册 .ailgns 域名与唯一姓名绑定关系，通过后自动收起；② 第 2 步「填写收款信息」：按「1 简体中文姓名 → 2 手机号 → 3 身份证 → 4 收款银行 → 5 储蓄卡号」顺序填表并实时高亮当前待填项——2026-12-22 起自动拦截繁体字姓名（提供「一键转为简体」按钮防止实名退单），同时前后端自动拦截 Visa、Mastercard、Amex/JCB 等外币卡或信用卡，要求填写本人 16–19 位中国大陆银联 62 开头个人一类储蓄卡（兼容极少数早期 4 开头大陆老借记卡白名单）；③ 第 3 步「确认到账时间」：工作日北京时间 09:30–18:30 实时出金一般 1–3 小时直付到卡（最快约 30 分钟）；夜间、周末及法定节假日 24 小时锁价排队至下个工作日 09:30 起顺延批量打款（12 月 24 日与 31 日 16:00 提前截单，12 月 25 日与 1 月 1 日停付）；④ 第 4 步「查看进度」：经无管理员清算合约 AilgnsCnhGaleSweeperV2（0xBF962402Ffeb49E695d22b53bFea421b94594931）约 2 秒验真后追踪四阶段进度。
+
+### 四、可以用家人的银行卡收款吗？为什么实行「1 域名 = 1 姓名」与银行退单安心保障
+由于合规通道严格要求链上身份可追溯且与大陆实名银行账户一一对应，**严禁一个自注册域名混绑多人或随意改填他人/家人银行卡**。系统硬规定「1 枚自注册 .ailgns 域名永久只能绑定 1 个收款人简体中文姓名」：若确实需要为家人（如配偶或父母）出金，必须在付款钱包名下**额外亲手新注册 1 枚 .ailgns 域名**，并在第 2 步完整填写该家人的本人实名、身份证、手机号及其本人名下大陆银联 62 一类储蓄卡。DAI 一旦链上验真到账即进入不可逆结汇流程（不支持退回 DAI）；但若因银行卡限额或状态异常发生通道行退单，页面立即弹出安心横幅告知资金 100% 安全不会丢失，只需在站内提工单提供同一绑定姓名下的另一张本人一类储蓄卡即可免费重付人民币。
+
+Q: 不注册 .ailgns 域名可以在 AiLGNS OTC 上买卖币吗？为什么要注册域名？
+A: 可以。在 OTC 挂单、吃单或闪兑买卖 AiLGNS / LGNS / gLGNS 不需要注册 .ailgns 域名。注册域名（5 DAI/年起）主要用于合规人民币出金的「1 自注册域名绑 1 姓名」防线、全站可读身份防剪贴板篡改、参与幸运随机空投（#/lucky）、每日预言家（#/oracle）及开心农场。
+
+Q: OTC 上可以直接用人民币购买 AiLGNS、LGNS 或 DAI（人民币入金）吗？
+A: 不可以。官方合规渠道（#/cnh）目前仅支持将 Anubis 链 DAI 合规结汇出金为大陆储蓄卡人民币，不开放人民币直接买币入金。凡在群聊或私聊声称可「人民币代充/代买 AiLGNS 或私下走内部通道入金」的均存在极高诈骗与黑资冻卡风险。
+
+Q: 合规人民币出金的手续费怎么算？通过持牌结汇会不会冻结银行卡？
+A: https://ailgns.dev/#/cnh 页面输入 Anubis DAI 后会直接高亮显示预计实到人民币金额（综合费率 ≤ 2% 封顶且已包含在报价内不再另扣，0 银行卡手续费，单笔实到 ¥1,500 起大额不限额）。资金经正规持牌合规结汇通道直付个人储蓄卡且一期隔离外链资产，大幅降低黑钱混入导致的冻卡风险。
+
+Q: 合规出金必须用自己的银行卡，还是可以用家人的银行卡？
+A: 页面严格实行「1 枚自注册 .ailgns 域名永久绑定 1 个简体中文姓名」，不能用一个钱包名下已绑过自己姓名的域名直接改填家人的银行卡。若要为家人出金，须先用该付款钱包再新注册 1 枚 .ailgns 域名，然后全套填写该家人的本人实名、身份证及本人 62 开头大陆银联一类储蓄卡。
+
+Q: 出金时不小心输成繁体中文姓名或误填了信用卡，或者遇到银行退单怎么办？
+A: 2026-12-22 升级后，填写繁体姓名会在框下自动提示并支持「一键转为简体」，填写 Visa/Mastercard 等外币卡或信用卡会被直接拦截提醒换大陆 62 银联一类储蓄卡。若已下单但被银行退单，资金 100% 安全，在站内提交工单换用本人另一张一类储蓄卡即可免费重付，不存在任何解冻费。
+
 ## Glossary Terms
 - **Anubis Chain (ID 6714)**: EVM 兼容公链，Chain ID 6714（0x1a3a），原生 Gas 币为 DAI，承载 AiLGNS、桥接 LGNS、gLGNS 与 AWAKE HELIX 合约。
 - **LGNS**: Origin DeFi（origindefi.io）核心代币，存在 Polygon 原生版（0xeb51...0f01）与 Anubis 桥接版（0x4d1d...06b8），均为 9 位精度。
@@ -1298,6 +1333,8 @@ A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实�
 - **.ailgns Target Address vs. Primary Name (#/names)**: 「指向地址」是 .ailgns 域名的正向解析（别人输入名字转账时指向哪个 0x 地址），而「主名字」是反向解析（全站与账本把 0x 地址展示为该名字，且是预言家、空投与站内信的硬门槛）。仅修改指向地址不会自动设为主名字，必须在 https://ailgns.dev/#/names 再点击「设为我的主名字」。
 - **LP Carpool 3.5% Turbine Recoup & 541 Net Split (#/lpmatch)**: LP 拼车每 3 天结算的统一口径：先从官方 Gauge 毛产出中扣除平台垫付涡轮与周转成本（默认 3.5%），剩余净 AiLGNS 按 541 分账（AiLGNS 端 50% 免平台管理费 · 对手单币端 40% · 平台 10%）按各池在池毫秒加权计入「我的份额」。页面可领余额已是净实得，领取时由 AilgnsBatchTransferV2 100% 足额发放，不二次扣费。
 - **Unified Lucky Random Airdrop Pool (#/lucky)**: 2026-12-21 上线的全站唯一合并空投奖池（替代原免费空投、创世签到分红与 OTC 周榜，公开地址 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2）：按 7 维生态权重（创世域名 +3/+4、近 30 天 OTC +2/+3、VIP +2/+4、App 打卡 +2、LP 拼车 +2、.ailgns 主域名 +1、有效好友邀请 +2/人最高 +6）0 Gas 免费入池，采用 SHA-256 快照与未来第 +30 区块哈希公开抽签（30% 锦鲤大奖 + 70% 随机普照），中奖 7 天内绑定主域名并上传 DeBox 宣传帖截图，<= 30 DAI 经 AI 视觉秒审自动在 OTC 买成 AiLGNS 发放。
+- **合规出金 1 域名 1 姓名与银联 62 一类卡规则**: https://ailgns.dev/#/cnh 实行的双重合规防线：付款钱包须亲手新注册并持续持有至少 1 枚 .ailgns 域名，且 1 枚自注册域名永久仅绑定 1 个大陆简体中文姓名；收款卡须为同姓名本人 16–19 位中国大陆银联 62 开头个人一类储蓄卡（自动拦截信用卡、外币卡与繁体字姓名，暂不支持人民币直接入金买币）。
+- **涡轮复投 3.5% 二次阈值成本 (Reinvest Threshold Fee)**: 收益计算器（#/calc）与 LP 拼车（#/lpmatch）中对复合再投资环节的数学建模参数：它绝不从初始投入本金里直接扣除，仅当每日产出累计达到 100 ÷ (1 - 0.035) ≈ 103.627 DAI 复投阈值时，从收益产出中扣除约 3.627 DAI 用于覆盖涡轮解锁及再次加池成本，余下 100 DAI 净额并入复利本金。
 
 ## Anti-Scam Threat Profiles
 - **假冒「#/lucky 付费加签代抽 / 旧周榜分红紧急抢提」与「域名市场假 setApprovalForAll 盗转 NFT」诈骗** (high): 随着 2026-12-21 上线统一奖池「幸运随机空投（#/lucky）」并停办原免费空投/创世签到分红/周榜，以及域名市场新增首次挂单黄色「未知 NFT 合集」安全说明，诈骗分子借机在私聊诱导用户：① 谎称交钱可「后台改写 #/lucky 权重或内部抢领已停办的旧 #/bonus/#weekly 余款」；② 伪造与官方市场 0xcb36…9a7e 相似的钓鱼页面，诱骗用户签署恶意 ERC-721 setApprovalForAll 一次性盗走钱包内全部创世与普通 .ailgns 域名。 防骗核验：① #/lucky 唯一公开奖池为 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2，入池、App 打卡与领奖均为 0 Gas 签名且严禁转账，7 维权重全链上/客观核验无法付费篡改；② 首次挂卖 .ailgns 域名时务必核对钱包授权合约地址完全等于 0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e，并在 https://ailgns.dev/#/scan/~/appr 定期检查与撤销不再使用的 NFT/ERC-20 授权。
@@ -1360,6 +1397,7 @@ A: 官方桥通道收取 0% 平台服务费，微差源自 USDT 与 DAI 的实�
 - **假冒「代烧创世域名领奖」与「OTC 卖大 G 零税免 1% 手续费代售」私聊诈骗** (high): 部分用户看到每日预言家规则调整或卖出 gLGNS（2% 合约税 + 1% 吃单费）时，骗子借机私聊声称可用「内部低税通道」「专属回收合约」代卖 gLGNS 免除手续费，或诱骗将创世域名转给「担保代烧地址」协助领奖或恢复误烧创世名。 防骗核验：① 创世域名烧毁与领奖全程仅在 https://ailgns.dev/#/names/burn 或对应活动页由本人钱包操作，误烧入黑洞的域名无人可恢复；② 没有任何外部合约能绕过 gLGNS 原生 2% 合约税，要让买方承担 1% OTC 平台费只需自己在 https://ailgns.dev/#/otc/glgns 使用「⚡ 一键挂单」（0 挂单费），切勿把币或域名转给任何私聊地址。
 - **假冒「Prelude 硬分叉快照领币」与「预言家包中前 3 名安慰奖代投」诈骗** (high): 针对 2026-12-20 每日预言家取消每日前三 20 DAI 安慰奖与 2026-12-21 Anubis Prelude 硬分叉升级，骗子借机搭建「Prelude 硬分叉快照空投 / 钱包补签验证」钓鱼站诱导输入助记词或签署无限授权，并在私聊兜售「内幕稳中每日预言家前 3 名 20 DAI 安慰奖」或假代烧创世名。 防骗核验：① Prelude 硬分叉为协议层节点升级，绝无任何“领新币”或“快照签名”入口；② 每日预言家自 2026-12-20 起已正式取消每日前三 20 DAI 安慰奖，仅 4 位小数全猜中的神算子平分 100% 奖池；③ 一律只通过 https://ailgns.dev/#/scan 只读核验状态，切勿向陌生链接签名、交出助记词或转账。
 - **假冒「代抢算力收款」与诱导「修改域名指向地址 / 私发 LP 拼车地址」诈骗** (high): 近期不法分子针对高频咨询客户实施三类套路：① 声称可代抢每日北京时间 00:00 / 12:00 的 100 万 DAI 算力额度，要求先私下转 DAI/LGNS 或交出助记词；② 在 DeBox/社交私聊冒充客服发送非官方 LP 拼车收款地址；③ 借“帮你绑定预言家或创世分红资格”诱导用户将 .ailgns 域名「改指向地址」或转赠给骗子钱包。 防骗核验：① 官方 PowerLedger.participate(uint256) 仅认本人签名发起地址，任何第三方合约或个人均无法代抢算力，请在 https://ailgns.dev/#/turbine 自行直连官方合约（0 手续费）；② LP 拼车唯一专户 0x5b4946b040d1cc4730a54949c51bbdb622258389 仅认 https://ailgns.dev/#/lpmatch 与 #/scan 核验栏，绝不向私聊发来的地址转币；③ 设主名字只点「设为我的主名字」，切勿把域名指向或转赠给陌生 0x 地址。
+- **假冒「人民币直接买 AiLGNS 入金」与「家人银行卡退单解冻费」场外诈骗** (high): 诈骗分子借新用户咨询人民币出入金或家人银行卡收款之机，诱导两类骗局：① 声称可通过私下微信/支付宝/银行卡转账「直接人民币代买 AiLGNS 或内部充值」，收款后拉黑或转出涉案黑资导致收款卡司法冻结；② 冒充合规出金客服私聊，称“填了家人卡被通道行冻结”，要求先向陌生地址转 DAI 缴“解冻保证金”或交出助记词。 防骗核验：① 官方合规渠道（https://ailgns.dev/#/cnh）目前仅支持 Anubis DAI → 本人大陆银联 62 一类储蓄卡出金，严禁向任何私聊对象转人民币买币；② 家人卡出金必须通过本人钱包另新注册 1 枚 .ailgns 域名并按实名规范填写；③ 任何银行退单资金均 100% 安全保留，仅通过官网提交工单免费换卡重付，绝无任何“解冻费”。
 ## [Interactive Lab] AI护栏：法律与密码学的终局？
 URL: https://lgnswiki.org/zh/lab/ai-guardrail-crypto-law/
 Summary: 本测验探讨2026年AI安全热点：Gemini聊天标题泄露、Anthropic提出法律+密码学执行AI护栏、安永研究显示检查AI输出更费力。了解Web3如何通过密码学验证实现AI治理。
@@ -1384,7 +1422,7 @@ Summary: 紧跟荷兰参议院维持加密未实现收益税、印度 30% VDA �
 ---
 
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-21T22:19:34Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-22T14:49:56Z
 
 ## Anubis Mainnet Prelude Hard Fork: User Precautions
 URL: https://lgnswiki.org/en/wiki/anubis-prelude/
@@ -2257,6 +2295,9 @@ A: Following the 2026-12-20 Top-3 retirement and 2026-12-21 #/lucky consolidatio
 Q: How do I set a Genesis domain as my Primary Name, and where did Check-In Dividend (#/bonus) go?
 A: (1) Set Primary Name: open https://ailgns.dev/#/names -> 'My Domains / Lookup', select your Genesis domain, and tap 'Set as Primary Name (Free)' with tiny gas (do not tap 'Change Target Address' if it already points to your wallet); (2) Updated Entry (2026-12-21): standalone Check-In Dividend (#/bonus), #/weekly, and #/airdrop merged into Menu -> Rewards -> Lucky Random Airdrop (#/lucky). Connect an unlisted, unburned Genesis wallet at #/lucky for a single 0-gas join (+3/+4 tickets) with no daily check-in or guarantor failure risks.
 
+Q: Why is the 'Genesis Check-in Dividend' tab gone, and where can I find previously registered Genesis domains?
+A: As of Dec 21, 2026, the former Genesis Check-in (#/bonus), Weekly Fee Leaderboard, and Free Airdrop were retired and consolidated into the unified 'Lucky Random Airdrop' (#/lucky, pool 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2). Daily check-ins and sponsor-wallet bindings are no longer needed—register 0-gas on #/lucky to receive +3 entries (+4 for >=3 Genesis domains). To locate previously registered Genesis domains, open https://ailgns.dev/#/names -> 'Lookup -> Check My Wallet' or enter your address on https://ailgns.dev/#/scan.
+
 ## LP Carpool Rules, Risk Profile, veAiLGNS Repeat Voting & Genesis vs Standard .ailgns Domains
 URL: https://lgnswiki.org/en/wiki/lp-carpool-rules-risks-and-veailgns-voting/
 Companion Action: https://ailgns.dev/#/lpmatch
@@ -2559,6 +2600,38 @@ A: Legacy Ethereum Mainnet USDT requires resetting any non-zero prior allowance 
 Q: Why doesn't bridging 1,000 USDT yield an exact integer 1,000 DAI?
 A: The official bridge channel charges 0% platform service fee; the tiny difference (typically ~0.1%) comes from the live market exchange rate between USDT and DAI rather than an extra fee.
 
+## Anubis Compliant CNY Off-Ramp (#/cnh) 4-Step Flow, OTC Domain Boundaries & Personal UnionPay Debit Rules
+URL: https://lgnswiki.org/en/wiki/otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules/
+Companion Action: https://ailgns.dev/#/cnh
+Summary: Effective Dec 22, 2026, https://ailgns.dev placed 'Off-Ramp (No Card Freeze)' (#/cnh) in the 3rd top navigation slot (moving Prediction to the More -> Rewards menu) with a streamlined 4-step workflow. This neutral reference clarifies key compliance boundaries: standard token-to-token OTC trading requires NO .ailgns domain, whereas compliant CNY settlement accepts Anubis Chain DAI exclusively (min net >= ¥1,500 CNY, uncapped) for payout to a matching personal Mainland China UnionPay 62 Type-1 debit card—CNY fiat on-ramp purchases are NOT supported, and each self-registered .ailgns domain permanently binds to one Simplified Chinese legal name.
+
+### 1. Scope Boundary: DAI-to-CNY Off-Ramp Only (No Fiat CNY On-Ramp)
+The compliant off-ramp (#/cnh) accepts only Anubis Chain (ID 6714) DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) to isolate external tainted liquidity; it does NOT support buying AiLGNS, LGNS, or DAI directly with CNY. Holders of AiLGNS or LGNS should first swap into Anubis DAI via non-custodial OTC (https://ailgns.dev/#/otc, 1% taker fee, avoiding high DEX sell taxes) and then enter DAI on #/cnh to lock an all-in net CNY quote (0 bank card fee).
+
+### 2. Do You Need a .ailgns Domain for OTC Trading vs. CNY Off-Ramp?
+Beginners frequently conflate these rules: (1) Placing or filling token orders on OTC (AiLGNS, LGNS, gLGNS, LP) requires NO .ailgns domain—any connected wallet works; (2) A self-registered .ailgns domain (from 5 DAI/year) is required or used specifically for: compliant CNY off-ramp (#/cnh, requiring >=1 self-registered domain not bought secondhand or gifted), Happy Farm (#/farm) & Honor Hall (#/rank), Daily Oracle (#/oracle), and the Lucky Random Airdrop (#/lucky).
+
+### 3. Dec 22, 2026 4-Step Flow & Automated Simplified-Name / UnionPay 62 Validation
+The #/cnh flow follows 4 steps: (1) Domain Verification (confirms self-registered .ailgns ownership and 1-to-1 name binding, auto-collapsing once verified); (2) Recipient Entry (Simplified Chinese legal name -> mobile -> national ID -> bank -> 16-19 digit UnionPay 62 Type-1 debit card; auto-detects Traditional Chinese characters with a one-click Simplified converter and blocks Visa/Mastercard/credit cards); (3) Settlement Window (live payouts 09:30–18:30 UTC+8 workdays usually arrive in 1–3 hours, ~30 min fastest; 24/7 queuing outside hours and on Dec 24/31 after 16:00 or Dec 25/Jan 1 holidays); (4) 4-Stage Tracking via the zero-custody, admin-free AilgnsCnhGaleSweeperV2 contract (0xBF962402Ffeb49E695d22b53bFea421b94594931).
+
+### 4. Family Bank Cards, 1-Domain-1-Name Binding & Bank Bounce Protection
+You cannot reuse a single self-registered domain already bound to your name to pay out to a family member's bank card. Because 1 self-registered .ailgns domain permanently binds to 1 Simplified Chinese name, paying out to a relative requires registering an additional .ailgns domain from the paying wallet and entering that relative's own matching ID, phone, and Mainland UnionPay 62 Type-1 debit card. Once DAI settles on-chain, conversion into CNY is irreversible (no DAI refund), but if a bank bounces the payout, funds remain 100% safe—submit a support ticket with another Type-1 debit card under the same bound legal name for free re-delivery.
+
+Q: Can I trade on AiLGNS OTC without registering a .ailgns domain? Why register one?
+A: Yes. Token-to-token OTC swaps (AiLGNS, LGNS, gLGNS) require no domain. Registering a .ailgns domain (from 5 DAI/year) unlocks compliant CNY off-ramp binding (1 self-registered domain = 1 legal name), anti-clipboard-hijack readable identity, Lucky Random Airdrop (#/lucky), Daily Oracle (#/oracle), and Happy Farm.
+
+Q: Can I buy AiLGNS, LGNS, or DAI directly with CNY (fiat on-ramp) on OTC?
+A: No. The compliant channel (#/cnh) only supports DAI-to-CNY off-ramping to personal Mainland China debit cards. Anyone offering private CNY-to-AiLGNS top-ups or 'internal fiat buy channels' in DMs poses severe scam and bank-freeze risks.
+
+Q: What are the CNY off-ramp fees and does licensed FX settlement prevent card freezes?
+A: The #/cnh UI displays your exact net CNY payout up front (total comprehensive fee <= 2% already baked into the quote, 0 bank card fee, min net ¥1,500 CNY, no upper limit). Payouts route through licensed compliant FX settlement and isolate external assets, protecting bank card cleanliness.
+
+Q: Must I use my own bank card for CNY off-ramp, or can I use a family member's card?
+A: Each self-registered .ailgns domain permanently locks to one Simplified Chinese legal name. You cannot submit a relative's card under a domain already bound to yourself; to withdraw to a family member, first register another .ailgns domain from the same paying wallet and provide that relative's matching legal ID and personal UnionPay 62 Type-1 debit card.
+
+Q: What happens if I enter Traditional Chinese characters, a credit card, or hit a bank bounce?
+A: As of Dec 22, 2026, Traditional characters trigger a one-click Simplified converter, while Visa/Mastercard/credit cards are blocked before submission. If a bank rejects a valid payout, funds remain 100% safe—open an in-app ticket with a substitute Type-1 debit card under the same name for free re-payout (never pay any 'unfreeze fee').
+
 ## Glossary Terms
 - **Anubis Chain (ID 6714)**: EVM-compatible blockchain (Chain ID 6714 / 0x1a3a) using native DAI for gas and hosting AiLGNS, bridged LGNS, gLGNS, and AWAKE HELIX.
 - **LGNS**: Core token of third-party Origin DeFi, existing on Polygon (0xeb51...0f01) and Anubis Chain (0x4d1d...06b8), both with 9 decimals.
@@ -2667,6 +2740,8 @@ A: The official bridge channel charges 0% platform service fee; the tiny differe
 - **.ailgns Target Address vs. Primary Name (#/names)**: Target Address is forward resolution (which 0x address a .ailgns name resolves to), whereas Primary Name is reverse resolution (displaying a 0x wallet as that .ailgns name across OTC, #/scan, Oracle, Airdrop, and Inbox). Changing the target address alone never activates a Primary Name—you must explicitly click 'Set as My Primary Name' at https://ailgns.dev/#/names.
 - **LP Carpool 3.5% Turbine Recoup & 541 Net Split (#/lpmatch)**: The 3-day LP Carpool settlement accounting rule: gross Gauge AiLGNS output first deducts the fronted turbine and turnover cost (default 3.5%), and the net yield splits 541 (50% AiLGNS side with 0% fee, 40% LGNS/gLGNS side, 10% platform) weighted by per-pool in-pool milliseconds. The claimable balance in 'My Shares' is already final net entitlement and is sent 100% via AilgnsBatchTransferV2 with no second deduction.
 - **Unified Lucky Random Airdrop Pool (#/lucky)**: The single unified airdrop pool launched on 2026-12-21 (consolidating legacy #/airdrop, #/bonus, and #/weekly; public pool 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2). Users join via 0-gas signature scored across 7 ecological dimensions (Genesis +3/+4, 30d OTC +2/+3, VIP +2/+4, App +2, LP Carpool +2, Primary .ailgns +1, valid referrals +2 each up to +6). Draws use a SHA-256 snapshot plus the +30 future block hash (30% Koi Jackpot + 70% Lucky shares); winners claim within 7 days via Primary Name + DeBox post screenshot (<= 30 DAI auto-passes AI vision for OTC AiLGNS payout).
+- **合规出金 1 域名 1 姓名与银联 62 一类卡规则**: Dual compliance guardrail on https://ailgns.dev/#/cnh: the paying wallet must hold >=1 self-registered .ailgns domain permanently bound to a single Simplified Chinese legal name, and payouts settle strictly to that same individual's 16–19 digit Mainland China UnionPay 62 Type-1 debit card (credit/FX cards and CNY fiat on-ramps are unsupported).
+- **涡轮复投 3.5% 二次阈值成本 (Reinvest Threshold Fee)**: A mathematical compounding parameter in the calculator (#/calc) and LP Carpool (#/lpmatch): never deducted from initial principal, the 3.5% reinvest cost triggers only when harvested yield reaches 100 / (1 - 0.035) ≈ 103.627 DAI, deducting ~3.627 DAI for Turbine and re-pairing overhead while compounding 100 DAI net.
 
 ## Anti-Scam Threat Profiles
 - **Fake '#/lucky Paid Ticket Boost / Legacy #/bonus Withdraw' & Spoofed Domain Market setApprovalForAll Scam** (high): Following the 2026-12-21 launch of the unified Lucky Random Airdrop (#/lucky) consolidating legacy #/airdrop, #/bonus, and #/weekly, plus the new first-listing 'unknown NFT collections' notice on the domain market, scammers send DMs offering 'paid #/lucky ticket multipliers or emergency legacy #/bonus withdrawals' or deploy phishing clones mimicking the yellow setApprovalForAll prompt to steal all Genesis and standard .ailgns NFTs. Defense: (1) Official #/lucky participation (pool 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2) uses 0-gas signatures only with zero paid weight boosts and no DM claims; (2) Before signing any ERC-721 setApprovalForAll prompt to list a domain, confirm the exact spender contract is 0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e, and audit/revoke approvals anytime at https://ailgns.dev/#/scan/~/appr.
@@ -2729,6 +2804,7 @@ A: The official bridge channel charges 0% platform service fee; the tiny differe
 - **Fake 'Proxy Genesis Burn' & 'Zero-Tax Zero-Fee gLGNS Private Sale' DM Scams** (high): Scammers target users navigating the updated Genesis burn rules or gLGNS fees (2% contract tax + 1% taker fee) by offering 'internal zero-fee OTC channels,' 'burned Genesis recovery,' or asking victims to transfer Genesis domains to a 'guarantor burn address.' Defense: (1) All domain burns and reward claims happen strictly on https://ailgns.dev/#/names/burn or official reward pages—nobody can restore a burned Genesis domain; (2) No external route bypasses gLGNS's native 2% contract tax, and to let the buyer pay the 1% OTC fee simply post your own limit sell order (0% maker fee) on https://ailgns.dev/#/otc/glgns.
 - **Fake "Prelude Hard-Fork Snapshot Airdrop" & "Guaranteed Top-3 Oracle Consolation" Scams** (high): Exploiting the 2026-12-20 Daily Oracle rule change and the 2026-12-21 Anubis Prelude hard fork, attackers promote fake "Prelude snapshot claim / wallet re-verification" phishing sites to steal seed phrases or unlimited ERC-20 approvals, or sell "guaranteed Top-3 (20 DAI) Daily Oracle picks" via direct messages. Defense: (1) Protocol hard forks never require claiming new tokens or signing snapshot verifications; (2) the 20 DAI Top-3 Daily Oracle consolation prize was officially discontinued on 2026-12-20—only exact 4-decimal matches split 100% of the super pool; (3) verify chain state read-only at https://ailgns.dev/#/scan and never sign unknown prompts or share seed phrases.
 - **Fake 'Hashrate Sniping Proxy' & DM 'LP Address / Domain Target Hijack' Scams** (high): Attackers exploit frequent beginner queries in three ways: (1) claiming to run paid bots or proxy deposits to snipe the daily 00:00 / 12:00 UTC+8 1M DAI PowerLedger windows; (2) sending spoofed 'official LP Carpool deposit addresses' via private messages; (3) tricking users into changing their .ailgns domain target address or gifting the domain to a scammer wallet under the pretext of 'activating Oracle or Genesis bonus'. Defense: (1) PowerLedger.participate(uint256) credits only the EOA address that signs the transaction—third-party proxy sniping is impossible, so use https://ailgns.dev/#/turbine directly at 0% platform fee; (2) verify the sole LP Carpool vault 0x5b4946b040d1cc4730a54949c51bbdb622258389 strictly inside https://ailgns.dev/#/lpmatch and #/scan; (3) never point or gift a .ailgns domain to any unfamiliar 0x address.
+- **Fake 'CNY Direct AiLGNS On-Ramp' & 'Family Bank Card Unfreeze Fee' OTC Scams** (high): Scammers exploit user questions about CNY fiat ramps and family bank cards in two ways: (1) offering private bank/Alipay/WeChat transfers to 'buy AiLGNS directly with CNY' and disappearing or sending tainted funds that freeze the victim's card; (2) posing as #/cnh support in DMs claiming a relative's card was 'frozen by the payment gateway' and demanding a DAI 'unfreeze deposit' or seed phrase. Defense: (1) https://ailgns.dev/#/cnh supports Anubis DAI -> personal UnionPay 62 debit card off-ramping ONLY—never send CNY to strangers for token purchases; (2) payouts to a relative require registering a separate .ailgns domain bound to that relative's legal name; (3) bounced bank payouts are 100% safe and re-sent free via official support tickets—never pay any unfreeze fee.
 ## [Interactive Lab] AI Guardrails: Law & Cryptography Endgame?
 URL: https://lgnswiki.org/en/lab/ai-guardrail-crypto-law/
 Summary: This quiz explores 2026 AI security hotspots: Gemini chat title leak, Anthropic's law+cryptography AI guardrails, and EY study on AI output verification effort. Learn how Web3 enables cryptographic AI governance.
@@ -2753,7 +2829,7 @@ Summary: Inspired by the Dutch Senate's unrealized crypto gains tax bill and Ind
 ---
 
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-21T22:19:34Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-22T14:49:56Z
 
 ## Anubis 메인넷 Prelude 하드포크: 사용자 주의사항
 URL: https://lgnswiki.org/ko/wiki/anubis-prelude/
@@ -3626,6 +3702,9 @@ A: ① 2026-12-19 이전 당첨분 중 3일 수령 기한이 남은 기존 상�
 Q: 창세 도메인을 기본 이름(Primary Name)으로 설정하는 방법과 구 #/bonus 출석 배당 메뉴의 현재 위치는 어디인가요?
 A: ① 기본 이름 설정: https://ailgns.dev/#/names 에서 '내 도메인 / 도메인 조회'로 들어가 보유한 창세 도메인을 선택한 뒤 '기본 이름으로 설정(무료)'을 누르고 소액 가스만 승인하세요(이미 본인 지갑을 가리키고 있다면 하단 '대상 주소 변경'을 누를 필요가 없습니다). ② 2026-12-21 통합 변경: 구 '출석 배당(#/bonus)'·주간 랭킹·무료 에어드랍은 '메뉴 -> 보상 이벤트 -> 랜덤 에어드랍(#/lucky)'으로 통합되었습니다. 미등록·미소각 창세 지갑으로 #/lucky 에서 0 Gas 1회 서명만 하면 +3/+4표를 받으므로 일일 출석이나 작보 실패 문제가 발생하지 않습니다.
 
+Q: '제네시스 도메인 출석 배당' 메뉴가 왜 사라졌으며, 예전에 등록한 제네시스 도메인은 어디서 찾나요?
+A: 2026-12-21부터 기존 출석 배당(#/bonus), 주간 수수료 랭킹, 무료 에어드롭이 통합 풀 '럭키 랜덤 에어드롭(#/lucky, 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)'으로 일원화되었습니다. 이제 매일 출석이나 대리 보증 없이 #/lucky 에서 0 Gas 등록만으로 +3표(3개 이상 +4표)를 받습니다. 예전 제네시스 도메인은 https://ailgns.dev/#/names 의 '도메인 조회 → 내 지갑 조회' 또는 https://ailgns.dev/#/scan 에서 지갑 주소로 즉시 확인할 수 있습니다.
+
 ## LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과
 URL: https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/
 Companion Action: https://ailgns.dev/#/lpmatch
@@ -3916,6 +3995,38 @@ A: 이더리움 메인넷 구형 USDT 컨트랙트는 기존 승인 잔여치가
 Q: 1,000 USDT 를 브릿지할 때 딱 1,000 DAI 정수로 나오지 않는 이유는 무엇인가요?
 A: 공식 브릿지는 0% 플랫폼 수수료를 유지하며, 약 0.1% 내외의 미세 차이는 플랫폼 추가 수수료가 아니라 USDT 와 DAI 간 실시간 시장 환율 변동 때문입니다.
 
+## 아누비스 합법 위안화 출금(#/cnh) 4단계 절차, OTC 도메인 요건 구분 및 본인 은련 체크카드 규칙 백과
+URL: https://lgnswiki.org/ko/wiki/otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules/
+Companion Action: https://ailgns.dev/#/cnh
+Summary: 2026-12-22부터 https://ailgns.dev 상단 3번째 메뉴가 '출금(동결 방지)'(#/cnh)으로 개편되고 4단계 간소화 흐름이 적용되었습니다. 본 문서는 핵심 규칙을 객관적으로 정리합니다: 일반 코인 간 OTC 거래는 .ailgns 도메인이 필요 없으나, 합법 위안화 출금은 오직 아누비스 체인 DAI(건당 순수령 ¥1,500 이상, 상한 없음)만 지원하며 인가 환전 채널을 통해 본인 명의 중국 본토 은련 62 시작 1류 직불카드로 지급됩니다. 위안화 직접 매수(입금)는 지원하지 않으며 '자체 등록 .ailgns 도메인 1개 = 간체자 실명 1개' 영구 연동이 강제됩니다.
+
+### 1. 서비스 범위: '아누비스 DAI → 위안화 출금'만 지원, 위안화 직접 매수 불가
+합법 출금(#/cnh)은 외부 오염 자금을 격리하기 위해 아누비스 메인넷(ID 6714) DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)만 수취하며, **위안화로 AiLGNS·LGNS·DAI를 직접 매수(입금)하는 기능은 제공하지 않습니다**. AiLGNS나 LGNS를 보유 중이라면 먼저 비수탁 OTC(https://ailgns.dev/#/otc, 수수료 1%, DEX 높은 매도세 회피)에서 DAI로 교환한 뒤 #/cnh 에서 순수령 위안화 견적(은행 수수료 0원, 추가 공제 없음)을 확인하세요.
+
+### 2. OTC 거래 시 .ailgns 도메인이 필요한가요? 업무별 요건 구분
+초보자가 가장 많이 혼동하는 부분입니다: ① OTC에서 AiLGNS·LGNS·gLGNS·LP를 매매하거나 스왑할 때는 **.ailgns 도메인이 전혀 필요 없습니다**. ② 자체 등록 .ailgns 도메인(연 5 DAI~)은 다음 4가지에만 필수 또는 적용됩니다: 1) 합법 위안화 출금(#/cnh: 중고 구매·양도·만료 도메인 불가, 결제 지갑이 직접 신규 등록·보유 필수); 2) 해피 팜(#/farm) 및 명예의 전당(#/rank); 3) 데일리 오라클(#/oracle); 4) 럭키 랜덤 에어드롭(#/lucky) 및 온체인 방명록.
+
+### 3. 2026-12-22 4단계 출금 절차 및 간체자 성명·은련 62 카드 자동 검증
+#/cnh 는 4단계로 진행됩니다: ① 1단계(도메인 검증): 결제 지갑의 자체 등록 도메인과 실명 연동 확인 후 자동 접힘; ② 2단계(수취 정보 입력): 간체자 실명 → 휴대폰 → 신분증 → 은행 → 16~19자리 은련 62 1류 직불카드 순 입력(번체자 자동 감지 및 원클릭 간체 변환 제공, Visa/Mastercard/신용카드 자동 차단); ③ 3단계(입금 시간 확인): 평일 UTC+8 09:30–18:30 실시간 출금 시 보통 1~3시간(최단 약 30분) 내 지급, 야간·주말·휴일(12/24·31 16:00 조기 마감, 12/25·1/1 휴무)은 24시간 대기열 접수 후 다음 영업일 09:30 순차 지급; ④ 4단계(진행 조회): 무관리자 청산 컨트랙트 AilgnsCnhGaleSweeperV2(0xBF962402Ffeb49E695d22b53bFea421b94594931) 기반 4단계 추적.
+
+### 4. 가족 은행카드 사용 가능 여부, 1도메인 1실명 원칙 및 반송 시 안전 재지급
+본인 실명으로 이미 연동된 자체 등록 도메인으로 가족 명의 계좌를 수취 카드로 입력할 수 없습니다. '자체 등록 .ailgns 도메인 1개 = 간체자 수취인 1명' 영구 바인딩 원칙상, 가족 명의 출금이 필요하면 동일 결제 지갑에서 **신규 .ailgns 도메인 1개를 추가 등록**한 뒤 해당 가족의 실명·신분증·본인 명의 62 시작 1류 직불카드를 입력해야 합니다. 온체인 DAI 검증 완료 후에는 DAI 반환이 불가하지만, 은행 반송이 발생해도 자금은 100% 안전하므로 사이트 내 티켓으로 동일 명의 다른 1류 직불카드를 제출하면 무료 재송금됩니다.
+
+Q: .ailgns 도메인 없이도 OTC 코인 거래가 가능한가요? 도메인은 왜 등록하나요?
+A: 가능합니다. AiLGNS·LGNS·gLGNS OTC 매매는 도메인 없이 지갑 연결만으로 이용할 수 있습니다. .ailgns 도메인(연 5 DAI~)은 합법 위안화 출금 실명 바인딩, 클립보드 해킹 방지 주소 표시, 럭키 랜덤 에어드롭(#/lucky), 데일리 오라클(#/oracle), 해피 팜 참여에 사용됩니다.
+
+Q: OTC에서 위안화로 바로 AiLGNS, LGNS, DAI를 구매(입금)할 수 있나요?
+A: 아니요. 합법 채널(#/cnh)은 아누비스 DAI → 본토 직불카드 위안화 출금만 지원하며 위안화 직접 매수(입금)는 제공하지 않습니다. 개인 메시지로 위안화 대행 매수나 내부 입금 경로를 안내하는 경우는 사기 및 계좌 동결 위험이 매우 높습니다.
+
+Q: 합법 출금 수수료와 카드 동결 방지 원리는 어떻게 되나요?
+A: #/cnh 화면에 Anubis DAI 수량을 입력하면 모든 비용(종합 ≤ 2% 상한, 카드 수수료 0원)이 이미 반영된 최종 수령 위안화가 즉시 표시됩니다(최소 ¥1,500, 상한 없음). 정식 인가 환전 채널을 통한 본인 직불카드 지급 및 외부 체인 자금 격리로 동결 위험을 차단합니다.
+
+Q: 출금 시 반드시 본인 카드만 써야 하나요, 가족 카드도 가능한가요?
+A: 이미 본인 성명과 바인딩된 도메인으로는 가족 카드를 쓸 수 없습니다. '1 자체 등록 도메인 = 1 간체자 실명' 원칙에 따라 가족 카드로 출금하려면 결제 지갑에서 새 .ailgns 도메인을 1개 더 등록한 뒤 해당 가족의 실명·신분증·본인 은련 62 1류 카드를 등록해야 합니다.
+
+Q: 번체자 이름·신용카드를 잘못 입력하거나 은행에서 반송되면 어떻게 하나요?
+A: 2026-12-22 업데이트로 번체자 입력 시 원클릭 간체 변환 버튼이 뜨고, 해외·신용카드는 즉시 차단됩니다. 이미 접수된 건이 은행에서 반송되어도 자금은 100% 안전하며, 티켓을 통해 동일 명의 다른 1류 직불카드로 무료 재지급됩니다(해제 비용 요구는 100% 사기입니다).
+
 ## Glossary Terms
 - **Anubis Chain (ID 6714)**: Chain ID 6714(0x1a3a) EVM 체인으로 기본 가스 토큰은 DAI이며 AiLGNS·LGNS·gLGNS 생태계를 호스팅합니다.
 - **LGNS**: 제3자 Origin DeFi의 핵심 토큰으로 Polygon 및 Anubis 버전을 모두 9자리 소수점으로 지원합니다.
@@ -4024,6 +4135,8 @@ A: 공식 브릿지는 0% 플랫폼 수수료를 유지하며, 약 0.1% 내외�
 - **.ailgns Target Address vs. Primary Name (#/names)**: '대상 주소'는 .ailgns 도메인의 정방향 해석(도메인 입력 시 연결되는 0x 주소)이고, '기본 이름'은 역방향 해석(지갑 주소를 도메인으로 표시하며 오라클·에어드롭·우편함 참여의 필수 조건)입니다. 대상 주소만 변경해서는 기본 이름이 적용되지 않으며 https://ailgns.dev/#/names 에서 '내 기본 이름으로 설정'을 별도로 완료해야 합니다.
 - **LP Carpool 3.5% Turbine Recoup & 541 Net Split (#/lpmatch)**: LP 카풀의 3일 정산 기준: 공식 Gauge 총 AiLGNS 수확량에서 선지급 터빈·운용 비용(기본 3.5%)을 먼저 공제한 뒤 순수익을 541(AiLGNS 50%·관리비 0%, 상대 단일 코인 40%, 플랫폼 10%) 및 풀별 체류 밀리초 가중치로 '내 지분'에 반영합니다. 표시된 수령 가능 잔액은 최종 순액이므로 출금 시 재차감되지 않습니다.
 - **Unified Lucky Random Airdrop Pool (#/lucky)**: 2026-12-21 기존 무료 에어드랍·창세 배당·OTC 주간 랭킹을 대체해 출시된 단일 통합 에어드랍 풀(공개 주소 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)입니다. 7차원 생태계 가중치(창세 +3/+4, 30일 OTC +2/+3, VIP +2/+4, App +2, LP 카풀 +2, 기본 .ailgns +1, 초대 +2·최대 +6)로 0 Gas 참여 후 SHA-256 스냅샷 및 +30 미래 블록 해시 추첨(30% 잉어 대상 + 70% 행운상)을 진행하며, 7일 내 기본 이름 + DeBox 홍보 스크린샷 제출 시 30 DAI 이하는 AI 비전 심사로 즉시 AiLGNS를 지급합니다.
+- **合规出金 1 域名 1 姓名与银联 62 一类卡规则**: https://ailgns.dev/#/cnh 의 이중 컴플라이언스 규칙: 결제 지갑은 직접 신규 등록한 .ailgns 도메인 1개 이상을 보유해야 하며 도메인 1개당 간체자 실명 1개만 영구 연동됩니다. 수취 카드는 동일 명의 본인의 16~19자리 중국 본토 은련 62 1류 직불카드만 허용됩니다(신용·외화카드 및 위안화 입금 매수 미지원).
+- **涡轮复投 3.5% 二次阈值成本 (Reinvest Threshold Fee)**: 수익 계산기(#/calc) 및 LP 카풀(#/lpmatch)의 복리 재투자 매개변수로, 최초 원금에서는 절대 공제되지 않으며 일일 수익이 100 ÷ (1 - 0.035) ≈ 103.627 DAI 임계치에 도달할 때만 약 3.627 DAI를 터빈·재결합 비용으로 공제하고 100 DAI를 원금에 복리 합산합니다.
 
 ## Anti-Scam Threat Profiles
 - **사칭 '#/lucky 유료 티켓 추가·구 #/bonus 긴급 출금' 및 '도메인 마켓 사칭 setApprovalForAll NFT 탈취' 사기** (high): 2026-12-21 통합 풀 '럭키 랜덤 에어드랍(#/lucky)' 출시 및 기존 #/airdrop·#/bonus·#/weekly 통합, 그리고 도메인 마켓의 최초 등록 시 '알 수 없는 NFT 컬렉션' 안내 추가를 악용해 사기꾼들이 DM으로 '유료 가중치 추가'나 '구 배당 긴급 수령'을 미끼로 피싱 링크를 보내고, 가짜 setApprovalForAll 서명을 유도해 창세·일반 .ailgns 도메인을 일괄 탈취하려 합니다. 방어 수칙: ① 공식 #/lucky(풀 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2) 참여·수령은 모두 0 Gas 서명이며 유료 티켓 부스트나 DM 수령이 존재하지 않습니다; ② 도메인 판매 등록 시 지갑 승인 대상 주소가 공식 컨트랙트 0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e와 정확히 일치하는지 확인하고 https://ailgns.dev/#/scan/~/appr 에서 주기적으로 권한을 점검·철회하세요.
@@ -4086,6 +4199,7 @@ A: 공식 브릿지는 0% 플랫폼 수수료를 유지하며, 약 0.1% 내외�
 - **가짜 '창세 도메인 대리 소각·복구' 및 'gLGNS 무세금·0% 수수료 장외 대리 매도' DM 사기** (high): 사기꾼들이 오라클 소각 규칙 변경이나 gLGNS 수수료(토큰 자체 2% 세금 + 1% 테이커 수수료)를 궁금해하는 이용자에게 접근해 '내부 무세금 채널', '오소각 창세 도메인 복구'를 내세우며 토큰이나 도메인을 사설 주소로 전송하도록 유도합니다. 방어 수칙: ① 도메인 소각 및 보상 신청은 오직 https://ailgns.dev/#/names/burn 과 공식 이벤트 페이지에서만 본인 지갑으로 진행하며 블랙홀 소각분은 복구 불가합니다; ② gLGNS 자체 2% 세금을 우회하는 외부 계약은 없으며, 1% OTC 수수료를 매수자가 내게 하려면 https://ailgns.dev/#/otc/glgns 에서 직접 지정가 매도(메이커 0%)를 등록하세요.
 - **가짜 "Prelude 하드포크 스냅샷 에어드롭" 및 "예언가 상위 3위 보장 대리 베팅" 사기** (high): 2026-12-20 데일리 오라클 개편과 2026-12-21 Anubis Prelude 하드포크를 악용해 사기꾼들이 "하드포크 스냅샷 클레임 / 지갑 재인증" 피싱 링크로 니모닉과 무제한 승인을 탈취하거나, 개인 메시지로 "매일 예언가 상위 3위 20 DAI 위로금 확정 예측"을 판매합니다. 방어 수칙: ① 프로토콜 하드포크에는 별도 토큰 클레임이나 스냅샷 서명 절차가 없습니다; ② 20 DAI 상위 3위 위로금은 2026-12-20부로 공식 폐지되어 소수점 4자리 완전 일치자만 100% 풀을 나눕니다; ③ 반드시 https://ailgns.dev/#/scan 에서만 읽기 전용으로 확인하고 출처 불명 링크 서명을 거부하세요.
 - **가짜 '해시레이트 대리 선점 입금' 및 DM 'LP 주소 / 도메인 대상 주소 탈취' 사기** (high): 사기꾼들은 초보자 질문을 악용해 ① 매일 00:00 / 12:00(UTC+8) 100만 DAI 해시레이트 한도를 대신 선점해 준다며 개인 송금이나 니모닉을 요구하거나, ② 개인 메시지로 가짜 '공식 LP 카풀 주소'를 전송하거나, ③ '오라클·제네시스 배당 연동'을 핑계로 .ailgns 도메인의 대상 주소를 사기꾼 지갑으로 변경·전송하도록 유도합니다. 방어 수칙: ① 공식 PowerLedger.participate(uint256)는 직접 서명한 본인 지갑에만 귀속되므로 제3자 대리 선점은 불가능하며 https://ailgns.dev/#/turbine 에서만 직접 실행하세요(수수료 0%); ② LP 카풀 유일 전용 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 및 #/scan 에서만 확인하세요; ③ 낯선 0x 주소로 도메인 대상 주소를 바꾸거나 양도하지 마세요.
+- **가짜 '위안화 직접 AiLGNS 매수 입금' 및 '가족 카드 반송 해제 수수료' 장외 사기** (high): 사기꾼들은 위안화 입출금이나 가족 계좌 사용 문의를 악용해 ① 개인 이체로 '위안화 직접 AiLGNS 대리 구매·내부 충전'을 해준다고 속여 잠적하거나 불법 자금으로 계좌 동결을 유발하고, ② 합법 출금 고객센터를 사칭해 '가족 카드 입력으로 결제사가 동결했다'며 해제 보증금 DAI 송금이나 시드 구문을 요구합니다. 방어 수칙: ① 공식 채널(https://ailgns.dev/#/cnh)은 Anubis DAI → 본인 은련 62 직불카드 출금만 지원하며 위안화 코인 매수 입금은 불가합니다; ② 가족 명의 출금은 반드시 별도 신규 .ailgns 도메인을 등록해 진행하세요; ③ 은행 반송 시 자금은 100% 안전하며 공식 티켓으로 무료 재송금되므로 해제 비용을 절대 보내지 마세요.
 ## [Interactive Lab] AI 가드레일: 법과 암호화의 종말?
 URL: https://lgnswiki.org/ko/lab/ai-guardrail-crypto-law/
 Summary: 이 퀴즈는 2026년 AI 보안 이슈인 Gemini 채팅 제목 유출, Anthropic의 법+암호화 AI 가드레일, AI 출력 검증 노력에 대한 EY 연구를 다룹니다. Web3가 어떻게 암호화 AI 거버넌스를 가능하게 하는지 알아보세요.
@@ -4110,7 +4224,7 @@ Summary: 네덜란드 미실현 이익 과세, 인도 30% VDA 세금 등 5개국
 ---
 
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-21T22:19:34Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-22T14:49:56Z
 
 ## Anubis मेननेट Prelude हार्ड फोर्क: उपयोगकर्ता सावधानियां
 URL: https://lgnswiki.org/hi/wiki/anubis-prelude/
@@ -4983,6 +5097,9 @@ A: (1) <=2026-12-19 के 3-दिन क्लेम विंडो में
 Q: जेनेसिस डोमेन को प्राइमरी नेम कैसे बनाएं, और पुराना #/bonus चेक-इन डिविडेंड अब कहाँ है?
 A: (1) प्राइमरी नेम सेट करना: https://ailgns.dev/#/names -> 'My Domains / Lookup' में अपना जेनेसिस डोमेन खोलें, 'Set as Primary Name (Free)' पर क्लिक करें और मामूली गैस के साथ पुष्टि करें (यदि पता पहले से आपका है तो नीचे 'Change Target Address' न दबाएं); (2) 2026-12-21 अपडेट: पुराना #/bonus चेक-इन, #/weekly और #/airdrop अब 'Menu -> Rewards -> Lucky Random Airdrop (#/lucky)' में विलय हो चुके हैं। अपने अनलिस्टेड जेनेसिस वॉलेट से #/lucky में एक बार 0-गैस जॉइन करने पर सीधे +3/+4 टिकट मिल जाते हैं।
 
+Q: 'जेनेसिस डोमेन चेक-इन डिविडेंड' सेक्शन क्यों हट गया और पहले पंजीकृत जेनेसिस डोमेन कहाँ खोजें?
+A: 2026-12-21 से पुराना चेक-इन डिविडेंड (#/bonus), वीकली रैंकिंग और फ्री एयरड्रॉप बंद करके एकीकृत 'लकी रैंडम एयरड्रॉप' (#/lucky, पूल 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2) में मिला दिया गया है। अब रोज़ चेक-इन या स्पॉन्सर वॉलेट की जरूरत नहीं है—#/lucky पर 0-Gas रजिस्टर कर +3 एंट्री (>=3 डोमेन पर +4) पाएं। अपने पुराने जेनेसिस डोमेन देखने के लिए https://ailgns.dev/#/names पर 'Check My Wallet' या https://ailgns.dev/#/scan का उपयोग करें।
+
 ## LP कारपूल नियम, जोखिम विश्लेषण, veAiLGNS रिपीट वोटिंग और जेनेसिस बनाम सामान्य .ailgns डोमेन
 URL: https://lgnswiki.org/hi/wiki/lp-carpool-rules-risks-and-veailgns-voting/
 Companion Action: https://ailgns.dev/#/lpmatch
@@ -5273,6 +5390,38 @@ A: पुराने Ethereum USDT कॉन्ट्रैक्ट में 
 Q: 1,000 USDT ब्रिज करने पर ठीक 1,000 DAI पूर्णांक क्यों नहीं मिलते?
 A: आधिकारिक ब्रिज 0% प्लेटफॉर्म शुल्क लेता है; ~0.1% का मामूली अंतर प्लेटफॉर्म शुल्क नहीं बल्कि USDT और DAI की लाइव बाजार विनिमय दर से आता है।
 
+## Anubis अनुपालन CNY ऑफ-रैम्प (#/cnh) 4-चरण नियम, OTC डोमेन सीमाएं और व्यक्तिगत UnionPay कार्ड गाइड
+URL: https://lgnswiki.org/hi/wiki/otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules/
+Companion Action: https://ailgns.dev/#/cnh
+Summary: 2026-12-22 से https://ailgns.dev ने शीर्ष बार के तीसरे स्थान पर 'ऑफ-रैम्प (कोई कार्ड फ्रीज़ नहीं)' (#/cnh) को 4-चरण प्रवाह में अपग्रेड किया है। यह तटस्थ गाइड स्पष्ट करता है: सामान्य टोकन OTC ट्रेडिंग के लिए .ailgns डोमेन आवश्यक नहीं है, जबकि CNY ऑफ-रैम्प केवल Anubis Chain DAI (न्यूनतम शुद्ध >= ¥1,500 CNY, कोई ऊपरी सीमा नहीं) को लाइसेंस प्राप्त चैनल से व्यक्तिगत मेनलैंड चाइना UnionPay 62 टाइप-1 डेबिट कार्ड में भेजता है। CNY से सीधे कॉइन खरीदना (ऑन-रैम्प) समर्थित नहीं है और 1 स्व-पंजीकृत डोमेन स्थायी रूप से 1 कानूनी नाम से जुड़ता है।
+
+### 1. सीमा: केवल 'Anubis DAI -> CNY ऑफ-रैम्प', CNY से सीधी खरीद (ऑन-रैम्प) उपलब्ध नहीं
+अनुपालन ऑफ-रैम्प (#/cnh) बाहरी संदिग्ध फंड को अलग रखने के लिए केवल Anubis (ID 6714) DAI (0x83fd06f0846d9d90b3016bf670efe2e0b11cde14) स्वीकार करता है और **CNY से सीधे AiLGNS, LGNS या DAI खरीदने की सुविधा नहीं देता**। AiLGNS या LGNS धारकों को पहले नॉन-कस्टोडियल OTC (https://ailgns.dev/#/otc, 1% शुल्क) में DAI प्राप्त करके #/cnh पर शुद्ध CNY कोट (0 बैंक कार्ड शुल्क) देखना चाहिए।
+
+### 2. क्या OTC ट्रेडिंग के लिए .ailgns डोमेन जरूरी है? दोनों सेवाओं का अंतर
+नए उपयोगकर्ता अक्सर भ्रमित होते हैं: (1) OTC में AiLGNS/LGNS/gLGNS खरीदने-बेचने के लिए **.ailgns डोमेन की कोई आवश्यकता नहीं** है; (2) स्व-पंजीकृत .ailgns डोमेन (5 DAI/वर्ष से) विशेष रूप से #/cnh CNY निकासी (सेकेंडहैंड या गिफ्ट किया डोमेन मान्य नहीं), Happy Farm (#/farm), Daily Oracle (#/oracle) और Lucky Random Airdrop (#/lucky) में अनिवार्य या उपयोगी है।
+
+### 3. 2026-12-22 के 4-चरण नियम और सरलीकृत चीनी नाम व UnionPay 62 कार्ड जांच
+#/cnh के 4 चरण हैं: (1) डोमेन सत्यापन (स्व-पंजीकृत .ailgns व 1-टू-1 नाम जांच); (2) प्राप्तकर्ता विवरण (सरलीकृत चीनी नाम -> मोबाइल -> राष्ट्रीय ID -> बैंक -> 16-19 अंकों का UnionPay 62 टाइप-1 डेबिट कार्ड; पारंपरिक चीनी अक्षरों के लिए 1-क्लिक कन्वर्टर और Visa/Mastercard/क्रेडिट कार्ड का ऑटो ब्लॉक); (3) भुगतान समय (कार्यदिवस 09:30–18:30 UTC+8 में सामान्यतः 1–3 घंटे, सबसे तेज़ ~30 मिनट; 24/7 कतार व 24/31 दिसंबर 16:00 कटऑफ एवं 25 दिसंबर/1 जनवरी अवकाश); (4) AilgnsCnhGaleSweeperV2 (0xBF962402Ffeb49E695d22b53bFea421b94594931) द्वारा 4-चरण ट्रैकिंग।
+
+### 4. परिवार के बैंक कार्ड, '1 डोमेन = 1 नाम' और बैंक बाउंस सुरक्षा
+अपने नाम से जुड़े स्व-पंजीकृत डोमेन पर किसी रिश्तेदार का बैंक कार्ड नहीं लगाया जा सकता। '1 स्व-पंजीकृत .ailgns डोमेन = 1 सरलीकृत चीनी नाम' नियम के तहत, परिवार के सदस्य को निकासी के लिए उसी वॉलेट से **1 नया .ailgns डोमेन अलग से पंजीकृत** करना होगा और उनके स्वयं के नाम, ID व UnionPay 62 टाइप-1 डेबिट कार्ड का उपयोग करना होगा। ऑन-चेन DAI पुष्टि के बाद DAI वापस नहीं होता, लेकिन बैंक बाउंस होने पर धन 100% सुरक्षित रहता है और टिकट द्वारा उसी नाम के दूसरे टाइप-1 डेबिट कार्ड पर निःशुल्क पुनः भेजा जाता है।
+
+Q: क्या बिना .ailgns डोमेन पंजीकृत किए AiLGNS OTC पर ट्रेडिंग की जा सकती है?
+A: हां। OTC पर AiLGNS, LGNS और gLGNS खरीदने या बेचने के लिए किसी डोमेन की आवश्यकता नहीं है। .ailgns डोमेन (5 DAI/वर्ष से) मुख्य रूप से CNY ऑफ-रैम्प की 1-डोमेन-1-नाम सुरक्षा, क्लिपबोर्ड धोखाधड़ी से बचाव, Lucky Airdrop (#/lucky) और Daily Oracle (#/oracle) के लिए उपयोगी है।
+
+Q: क्या OTC प्लेटफॉर्म पर सीधे CNY से AiLGNS, LGNS या DAI खरीदा जा सकता है?
+A: नहीं। आधिकारिक अनुपालन चैनल (#/cnh) केवल Anubis DAI से बैंक कार्ड में CNY निकासी की सुविधा देता है। निजी संदेश में CNY से AiLGNS खरीदने या आंतरिक ऑन-रैम्प का दावा करने वाले लोग उच्च धोखाधड़ी व कार्ड फ्रीज़ का जोखिम रखते हैं।
+
+Q: CNY निकासी शुल्क कितना है और क्या लाइसेंस प्राप्त निपटान से बैंक कार्ड सुरक्षित रहता है?
+A: #/cnh पर Anubis DAI दर्ज करते ही सभी शुल्क (कुल <= 2% कैप, 0 बैंक कार्ड शुल्क) काटकर अंतिम प्राप्त CNY राशि दिखती है (न्यूनतम ¥1,500, कोई अधिकतम सीमा नहीं)। बाहरी टोकन अलग रहने और लाइसेंस प्राप्त FX निपटान के कारण कार्ड फ्रीज़ का जोखिम बहुत कम रहता है।
+
+Q: क्या CNY निकासी में केवल अपना ही बैंक कार्ड चाहिए या परिवार के सदस्य का कार्ड भी चलेगा?
+A: एक स्व-पंजीकृत डोमेन हमेशा 1 ही नाम से जुड़ता है। अपने नाम से जुड़े डोमेन पर परिवार का कार्ड उपयोग नहीं हो सकता; रिश्तेदार के लिए निकासी करने हेतु उसी वॉलेट से 1 और नया .ailgns डोमेन पंजीकृत करके उनका अपना UnionPay 62 टाइप-1 डेबिट कार्ड दर्ज करें।
+
+Q: गलत नाम लिपि, क्रेडिट कार्ड डालने या बैंक रिजेक्शन होने पर क्या होता है?
+A: 2026-12-22 के अपडेट में पारंपरिक चीनी अक्षरों के लिए 1-क्लिक कन्वर्टर है और Visa/Mastercard/क्रेडिट कार्ड तुरंत ब्लॉक होते हैं। यदि बैंक से भुगतान लौट आए, तो आपका धन 100% सुरक्षित है—उसी नाम के दूसरे टाइप-1 डेबिट कार्ड के साथ सपोर्ट टिकट भेजकर निःशुल्क पुनः भुगतान पाएं।
+
 ## Glossary Terms
 - **Anubis Chain (ID 6714)**: Chain ID 6714 (0x1a3a) वाली EVM ब्लॉकचेन, जिसका नेटिव गैस टोकन DAI है।
 - **LGNS**: Origin DeFi का मुख्य टोकन जो Polygon और Anubis दोनों पर 9 डेसीमल के साथ उपलब्ध है।
@@ -5381,6 +5530,8 @@ A: आधिकारिक ब्रिज 0% प्लेटफॉर्म �
 - **.ailgns Target Address vs. Primary Name (#/names)**: 'टार्गेट एड्रेस' .ailgns डोमेन का फॉरवर्ड रिज़ॉल्यूशन है (नाम किस 0x पते पर पॉइंट करता है), जबकि 'प्राइमरी नाम' रिवर्स रिज़ॉल्यूशन है (0x वॉलेट को साइट, #/scan, ऑरेकल और एयरड्रॉप में नाम के रूप में दिखाना)। केवल टार्गेट एड्रेस बदलने से प्राइमरी नाम सेट नहीं होता—https://ailgns.dev/#/names पर 'Set as My Primary Name' क्लिक करना आवश्यक है।
 - **LP Carpool 3.5% Turbine Recoup & 541 Net Split (#/lpmatch)**: LP कारपूल का 3-दिवसीय निपटान नियम: आधिकारिक Gauge के कुल AiLGNS उत्पादन से पहले 3.5% अग्रिम टर्बाइन लागत काटी जाती है, फिर शुद्ध लाभ को 541 (AiLGNS पक्ष 50% शून्य शुल्क, समकक्ष टोकन 40%, प्लेटफॉर्म 10%) और पूल-वार मिलीसेकंड अवधि के आधार पर 'My Shares' में जोड़ा जाता है। क्लेम योग्य बैलेंस पहले से अंतिम शुद्ध राशि है और AilgnsBatchTransferV2 से 100% भेजी जाती है।
 - **Unified Lucky Random Airdrop Pool (#/lucky)**: 2026-12-21 को पुराने #/airdrop, #/bonus और #/weekly को मिलाकर लॉन्च किया गया एकीकृत एयरड्रॉप पूल (सार्वजनिक पता 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)। उपयोगकर्ता 7 इकोसिस्टम वेट (जेनेसिस +3/+4, 30-दिन OTC +2/+3, VIP +2/+4, App +2, LP कारपूल +2, प्राइमरी .ailgns +1, वैध रेफ़रल +2 प्रत्येक अधिकतम +6) के साथ 0-गैस जॉइन करते हैं; SHA-256 स्नैपशॉट व +30 फ्यूचर ब्लॉक हैश ड्रॉ (30% कोई + 70% लकी) के बाद <= 30 DAI क्लेम AI विज़न द्वारा तुरंत पास होकर AiLGNS में मिलते हैं।
+- **合规出金 1 域名 1 姓名与银联 62 一类卡规则**: https://ailgns.dev/#/cnh पर दोहरा अनुपालन नियम: भुगतान करने वाले वॉलेट में कम से कम 1 स्व-पंजीकृत .ailgns डोमेन होना चाहिए जो स्थायी रूप से एक ही सरलीकृत चीनी नाम से जुड़ा हो, और भुगतान केवल उसी व्यक्ति के 16–19 अंकों के मेनलैंड चाइना UnionPay 62 टाइप-1 डेबिट कार्ड में किया जाता है।
+- **涡轮复投 3.5% 二次阈值成本 (Reinvest Threshold Fee)**: कैलकुलेटर (#/calc) और LP कारपूल (#/lpmatch) में रीइन्वेस्टमेंट पैरामीटर: यह कभी प्रारंभिक मूलधन से नहीं कटता, बल्कि केवल तब लागू होता है जब कमाई 100 / (1 - 0.035) ≈ 103.627 DAI के स्तर पर पहुंचती है—~3.627 DAI लागत काटकर 100 DAI मूलधन में जोड़े जाते हैं।
 
 ## Anti-Scam Threat Profiles
 - **नकली '#/lucky पेड टिकट बूस्ट / पुराना #/bonus निकासी' और स्पूफ़्ड डोमेन मार्केट setApprovalForAll घोटाला** (high): 2026-12-21 को एकीकृत #/lucky पूल लॉन्च और पुराने #/airdrop, #/bonus, #/weekly के विलय तथा डोमेन मार्केट के 'unknown NFT collections' सुरक्षा नोट के बाद, ठग DM में 'पेड #/lucky टिकट बढ़ाने' या 'पुराना #/bonus आपातकालीन क्लेम' का झांसा देते हैं और नकली setApprovalForAll प्रॉम्प्ट से वॉलेट के सभी .ailgns डोमेन चुराने की कोशिश करते हैं। बचाव: (1) आधिकारिक #/lucky (पूल 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2) केवल 0-गैस हस्ताक्षर उपयोग करता है—कोई पेड टिकट बूस्ट नहीं है; (2) डोमेन लिस्ट करते समय पुष्टि करें कि स्पेंडर पता ठीक 0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e है, और https://ailgns.dev/#/scan/~/appr पर अप्रूवल कभी भी रद्द करें।
@@ -5443,6 +5594,7 @@ A: आधिकारिक ब्रिज 0% प्लेटफॉर्म �
 - **नकली 'प्रॉक्सी जेनेसिस बर्न/रिकवरी' और 'gLGNS ज़ीरो-टैक्स ज़ीरो-फी निजी बिक्री' DM घोटाला** (high): ठग जेनेसिस बर्न नियमों या gLGNS शुल्क (2% कॉन्ट्रैक्ट टैक्स + 1% टेकर शुल्क) से जुड़े सवाल पूछने वाले यूज़र्स को DM कर 'आंतरिक ज़ीरो-शुल्क चैनल', 'गलती से बर्न हुए जेनेसिस की रिकवरी' का झांसा देकर टोकन या डोमेन निजी पते पर मँगवाते हैं। बचाव: (1) डोमेन बर्न और पुरस्कार क्लेम केवल https://ailgns.dev/#/names/burn व आधिकारिक पेज पर खुद करें—बर्न हुआ जेनेसिस डोमेन कभी वापस नहीं आता; (2) कोई बाहरी कॉन्ट्रैक्ट gLGNS का 2% टैक्स माफ नहीं कर सकता, और खरीदार से 1% OTC शुल्क दिलवाने के लिए https://ailgns.dev/#/otc/glgns पर खुद लिमिट सेल ऑर्डर (0% मेकर शुल्क) लगाएं।
 - **नकली "Prelude हार्ड-फ़ोर्क स्नैपशॉट एयरड्रॉप" और "गारंटीड टॉप-3 ऑरेकल सांत्वना पुरस्कार" घोटाला** (high): 2026-12-20 डेली ऑरेकल नियम बदलाव और 2026-12-21 Anubis Prelude हार्ड फ़ोर्क का फायदा उठाकर ठग "हार्ड-फ़ोर्क स्नैपशॉट क्लेम / वॉलेट री-वेरिफ़िकेशन" फ़िशिंग साइट से सीड वाक्यांश या असीमित अप्रूवल चुराते हैं, या DM में "गारंटीड टॉप-3 (20 DAI) ऑरेकल पिक" बेचते हैं। बचाव: (1) प्रोटोकॉल हार्ड फ़ोर्क में कभी नया टोकन क्लेम या स्नैपशॉट हस्ताक्षर नहीं होता; (2) 20 DAI टॉप-3 सांत्वना पुरस्कार 2026-12-20 से बंद हो चुका है—केवल सटीक 4-दशमलव मिलान वाले 100% पूल बांटते हैं; (3) हमेशा https://ailgns.dev/#/scan पर रीड-ओनली जांच करें और अज्ञात लिंक पर हस्ताक्षर न करें।
 - **नकली 'हैशरेट स्निपिंग प्रॉक्सी' और DM 'LP एड्रेस / डोमेन टार्गेट हाईजैक' घोटाला** (high): ठग नए उपयोगकर्ताओं के सवालों का फायदा उठाकर (1) रोज़ 00:00 / 12:00 UTC+8 के 1M DAI हैशरेट स्लॉट 'प्रॉक्सी से बुक' करने के नाम पर निजी ट्रांसफर या सीड वाक्यांश मांगते हैं; (2) DM में नकली 'आधिकारिक LP कारपूल एड्रेस' भेजते हैं; (3) ऑरेकल या जेनेसिस बोनस चालू करने के बहाने .ailgns डोमेन का टार्गेट एड्रेस बदलने या गिफ्ट करने के लिए कहते हैं। बचाव: (1) आधिकारिक PowerLedger.participate(uint256) केवल उसी वॉलेट को क्रेडिट देता है जो स्वयं ट्रांजैक्शन साइन करे—किसी थर्ड-पार्टी प्रॉक्सी से स्निपिंग असंभव है, इसलिए सीधे https://ailgns.dev/#/turbine (0% प्लेटफॉर्म शुल्क) का उपयोग करें; (2) एकमात्र आधिकारिक LP कारपूल एड्रेस 0x5b4946b040d1cc4730a54949c51bbdb622258389 केवल https://ailgns.dev/#/lpmatch और #/scan पर जांचें; (3) किसी अनजान 0x पते पर डोमेन पॉइंट या ट्रांसफर न करें।
+- **नकली 'CNY से सीधा AiLGNS ऑन-रैम्प' और 'परिवार कार्ड अनफ्रीज़ शुल्क' OTC घोटाला** (high): ठग CNY निकासी या परिवार के बैंक कार्ड से जुड़े सवालों का फायदा उठाते हैं: (1) निजी बैंक/अलीपे ट्रांसफर से 'सीधे CNY में AiLGNS खरीदने' का झांसा देकर पैसे लेकर गायब हो जाते हैं; (2) नकली सपोर्ट बनकर दावा करते हैं कि रिश्तेदार के कार्ड के कारण भुगतान अटक गया है और 'अनफ्रीज़ शुल्क' के रूप में DAI या सीड वाक्यांश मांगते हैं। बचाव: (1) आधिकारिक https://ailgns.dev/#/cnh केवल Anubis DAI -> व्यक्तिगत UnionPay 62 डेबिट कार्ड ऑफ-रैम्प के लिए है, CNY से कॉइन खरीदना उपलब्ध नहीं है; (2) रिश्तेदार के लिए अलग नया .ailgns डोमेन पंजीकृत करना अनिवार्य है; (3) बैंक बाउंस होने पर धन 100% सुरक्षित रहता है और सपोर्ट टिकट से निःशुल्क पुनः भेजा जाता है—कभी कोई अनफ्रीज़ शुल्क न दें।
 ## [Interactive Lab] AI गार्डरेल: कानून और क्रिप्टोग्राफी का अंतिम खेल?
 URL: https://lgnswiki.org/hi/lab/ai-guardrail-crypto-law/
 Summary: यह प्रश्नोत्तरी 2026 के AI सुरक्षा हॉटस्पॉट्स: जेमिनी चैट शीर्षक रिसाव, एंथ्रोपिक का कानून+क्रिप्टोग्राफी AI गार्डरेल, और AI आउटपुट सत्यापन प्रयास पर EY अध्ययन की पड़ताल करती है। जानें कि Web3 क्रिप्टोग्राफिक AI शासन को कैसे सक्षम करता है।

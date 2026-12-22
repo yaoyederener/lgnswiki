@@ -856,6 +856,22 @@
       "en": "The single unified airdrop pool launched on 2026-12-21 (consolidating legacy #/airdrop, #/bonus, and #/weekly; public pool 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2). Users join via 0-gas signature scored across 7 ecological dimensions (Genesis +3/+4, 30d OTC +2/+3, VIP +2/+4, App +2, LP Carpool +2, Primary .ailgns +1, valid referrals +2 each up to +6). Draws use a SHA-256 snapshot plus the +30 future block hash (30% Koi Jackpot + 70% Lucky shares); winners claim within 7 days via Primary Name + DeBox post screenshot (<= 30 DAI auto-passes AI vision for OTC AiLGNS payout).",
       "ko": "2026-12-21 기존 무료 에어드랍·창세 배당·OTC 주간 랭킹을 대체해 출시된 단일 통합 에어드랍 풀(공개 주소 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)입니다. 7차원 생태계 가중치(창세 +3/+4, 30일 OTC +2/+3, VIP +2/+4, App +2, LP 카풀 +2, 기본 .ailgns +1, 초대 +2·최대 +6)로 0 Gas 참여 후 SHA-256 스냅샷 및 +30 미래 블록 해시 추첨(30% 잉어 대상 + 70% 행운상)을 진행하며, 7일 내 기본 이름 + DeBox 홍보 스크린샷 제출 시 30 DAI 이하는 AI 비전 심사로 즉시 AiLGNS를 지급합니다.",
       "hi": "2026-12-21 को पुराने #/airdrop, #/bonus और #/weekly को मिलाकर लॉन्च किया गया एकीकृत एयरड्रॉप पूल (सार्वजनिक पता 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)। उपयोगकर्ता 7 इकोसिस्टम वेट (जेनेसिस +3/+4, 30-दिन OTC +2/+3, VIP +2/+4, App +2, LP कारपूल +2, प्राइमरी .ailgns +1, वैध रेफ़रल +2 प्रत्येक अधिकतम +6) के साथ 0-गैस जॉइन करते हैं; SHA-256 स्नैपशॉट व +30 फ्यूचर ब्लॉक हैश ड्रॉ (30% कोई + 70% लकी) के बाद <= 30 DAI क्लेम AI विज़न द्वारा तुरंत पास होकर AiLGNS में मिलते हैं।"
+    },
+    {
+      "id": "cnh-unionpay-type1-card-rule",
+      "term": "合规出金 1 域名 1 姓名与银联 62 一类卡规则",
+      "zh": "https://ailgns.dev/#/cnh 实行的双重合规防线：付款钱包须亲手新注册并持续持有至少 1 枚 .ailgns 域名，且 1 枚自注册域名永久仅绑定 1 个大陆简体中文姓名；收款卡须为同姓名本人 16–19 位中国大陆银联 62 开头个人一类储蓄卡（自动拦截信用卡、外币卡与繁体字姓名，暂不支持人民币直接入金买币）。",
+      "en": "Dual compliance guardrail on https://ailgns.dev/#/cnh: the paying wallet must hold >=1 self-registered .ailgns domain permanently bound to a single Simplified Chinese legal name, and payouts settle strictly to that same individual's 16–19 digit Mainland China UnionPay 62 Type-1 debit card (credit/FX cards and CNY fiat on-ramps are unsupported).",
+      "ko": "https://ailgns.dev/#/cnh 의 이중 컴플라이언스 규칙: 결제 지갑은 직접 신규 등록한 .ailgns 도메인 1개 이상을 보유해야 하며 도메인 1개당 간체자 실명 1개만 영구 연동됩니다. 수취 카드는 동일 명의 본인의 16~19자리 중국 본토 은련 62 1류 직불카드만 허용됩니다(신용·외화카드 및 위안화 입금 매수 미지원).",
+      "hi": "https://ailgns.dev/#/cnh पर दोहरा अनुपालन नियम: भुगतान करने वाले वॉलेट में कम से कम 1 स्व-पंजीकृत .ailgns डोमेन होना चाहिए जो स्थायी रूप से एक ही सरलीकृत चीनी नाम से जुड़ा हो, और भुगतान केवल उसी व्यक्ति के 16–19 अंकों के मेनलैंड चाइना UnionPay 62 टाइप-1 डेबिट कार्ड में किया जाता है।"
+    },
+    {
+      "id": "calc-reinvest-35pct-threshold",
+      "term": "涡轮复投 3.5% 二次阈值成本 (Reinvest Threshold Fee)",
+      "zh": "收益计算器（#/calc）与 LP 拼车（#/lpmatch）中对复合再投资环节的数学建模参数：它绝不从初始投入本金里直接扣除，仅当每日产出累计达到 100 ÷ (1 - 0.035) ≈ 103.627 DAI 复投阈值时，从收益产出中扣除约 3.627 DAI 用于覆盖涡轮解锁及再次加池成本，余下 100 DAI 净额并入复利本金。",
+      "en": "A mathematical compounding parameter in the calculator (#/calc) and LP Carpool (#/lpmatch): never deducted from initial principal, the 3.5% reinvest cost triggers only when harvested yield reaches 100 / (1 - 0.035) ≈ 103.627 DAI, deducting ~3.627 DAI for Turbine and re-pairing overhead while compounding 100 DAI net.",
+      "ko": "수익 계산기(#/calc) 및 LP 카풀(#/lpmatch)의 복리 재투자 매개변수로, 최초 원금에서는 절대 공제되지 않으며 일일 수익이 100 ÷ (1 - 0.035) ≈ 103.627 DAI 임계치에 도달할 때만 약 3.627 DAI를 터빈·재결합 비용으로 공제하고 100 DAI를 원금에 복리 합산합니다.",
+      "hi": "कैलकुलेटर (#/calc) और LP कारपूल (#/lpmatch) में रीइन्वेस्टमेंट पैरामीटर: यह कभी प्रारंभिक मूलधन से नहीं कटता, बल्कि केवल तब लागू होता है जब कमाई 100 / (1 - 0.035) ≈ 103.627 DAI के स्तर पर पहुंचती है—~3.627 DAI लागत काटकर 100 DAI मूलधन में जोड़े जाते हैं।"
     }
   ]
 }

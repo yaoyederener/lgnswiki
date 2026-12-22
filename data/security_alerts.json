@@ -1440,6 +1440,30 @@
         "ठग नए उपयोगकर्ताओं के सवालों का फायदा उठाकर (1) रोज़ 00:00 / 12:00 UTC+8 के 1M DAI हैशरेट स्लॉट 'प्रॉक्सी से बुक' करने के नाम पर निजी ट्रांसफर या सीड वाक्यांश मांगते हैं; (2) DM में नकली 'आधिकारिक LP कारपूल एड्रेस' भेजते हैं; (3) ऑरेकल या जेनेसिस बोनस चालू करने के बहाने .ailgns डोमेन का टार्गेट एड्रेस बदलने या गिफ्ट करने के लिए कहते हैं।",
         "बचाव: (1) आधिकारिक PowerLedger.participate(uint256) केवल उसी वॉलेट को क्रेडिट देता है जो स्वयं ट्रांजैक्शन साइन करे—किसी थर्ड-पार्टी प्रॉक्सी से स्निपिंग असंभव है, इसलिए सीधे https://ailgns.dev/#/turbine (0% प्लेटफॉर्म शुल्क) का उपयोग करें; (2) एकमात्र आधिकारिक LP कारपूल एड्रेस 0x5b4946b040d1cc4730a54949c51bbdb622258389 केवल https://ailgns.dev/#/lpmatch और #/scan पर जांचें; (3) किसी अनजान 0x पते पर डोमेन पॉइंट या ट्रांसफर न करें।"
       ]
+    },
+    {
+      "id": "fake-cnh-onramp-and-family-card-unfreeze-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「人民币直接买 AiLGNS 入金」与「家人银行卡退单解冻费」场外诈骗",
+        "诈骗分子借新用户咨询人民币出入金或家人银行卡收款之机，诱导两类骗局：① 声称可通过私下微信/支付宝/银行卡转账「直接人民币代买 AiLGNS 或内部充值」，收款后拉黑或转出涉案黑资导致收款卡司法冻结；② 冒充合规出金客服私聊，称“填了家人卡被通道行冻结”，要求先向陌生地址转 DAI 缴“解冻保证金”或交出助记词。",
+        "防骗核验：① 官方合规渠道（https://ailgns.dev/#/cnh）目前仅支持 Anubis DAI → 本人大陆银联 62 一类储蓄卡出金，严禁向任何私聊对象转人民币买币；② 家人卡出金必须通过本人钱包另新注册 1 枚 .ailgns 域名并按实名规范填写；③ 任何银行退单资金均 100% 安全保留，仅通过官网提交工单免费换卡重付，绝无任何“解冻费”。"
+      ],
+      "en": [
+        "Fake 'CNY Direct AiLGNS On-Ramp' & 'Family Bank Card Unfreeze Fee' OTC Scams",
+        "Scammers exploit user questions about CNY fiat ramps and family bank cards in two ways: (1) offering private bank/Alipay/WeChat transfers to 'buy AiLGNS directly with CNY' and disappearing or sending tainted funds that freeze the victim's card; (2) posing as #/cnh support in DMs claiming a relative's card was 'frozen by the payment gateway' and demanding a DAI 'unfreeze deposit' or seed phrase.",
+        "Defense: (1) https://ailgns.dev/#/cnh supports Anubis DAI -> personal UnionPay 62 debit card off-ramping ONLY—never send CNY to strangers for token purchases; (2) payouts to a relative require registering a separate .ailgns domain bound to that relative's legal name; (3) bounced bank payouts are 100% safe and re-sent free via official support tickets—never pay any unfreeze fee."
+      ],
+      "ko": [
+        "가짜 '위안화 직접 AiLGNS 매수 입금' 및 '가족 카드 반송 해제 수수료' 장외 사기",
+        "사기꾼들은 위안화 입출금이나 가족 계좌 사용 문의를 악용해 ① 개인 이체로 '위안화 직접 AiLGNS 대리 구매·내부 충전'을 해준다고 속여 잠적하거나 불법 자금으로 계좌 동결을 유발하고, ② 합법 출금 고객센터를 사칭해 '가족 카드 입력으로 결제사가 동결했다'며 해제 보증금 DAI 송금이나 시드 구문을 요구합니다.",
+        "방어 수칙: ① 공식 채널(https://ailgns.dev/#/cnh)은 Anubis DAI → 본인 은련 62 직불카드 출금만 지원하며 위안화 코인 매수 입금은 불가합니다; ② 가족 명의 출금은 반드시 별도 신규 .ailgns 도메인을 등록해 진행하세요; ③ 은행 반송 시 자금은 100% 안전하며 공식 티켓으로 무료 재송금되므로 해제 비용을 절대 보내지 마세요."
+      ],
+      "hi": [
+        "नकली 'CNY से सीधा AiLGNS ऑन-रैम्प' और 'परिवार कार्ड अनफ्रीज़ शुल्क' OTC घोटाला",
+        "ठग CNY निकासी या परिवार के बैंक कार्ड से जुड़े सवालों का फायदा उठाते हैं: (1) निजी बैंक/अलीपे ट्रांसफर से 'सीधे CNY में AiLGNS खरीदने' का झांसा देकर पैसे लेकर गायब हो जाते हैं; (2) नकली सपोर्ट बनकर दावा करते हैं कि रिश्तेदार के कार्ड के कारण भुगतान अटक गया है और 'अनफ्रीज़ शुल्क' के रूप में DAI या सीड वाक्यांश मांगते हैं।",
+        "बचाव: (1) आधिकारिक https://ailgns.dev/#/cnh केवल Anubis DAI -> व्यक्तिगत UnionPay 62 डेबिट कार्ड ऑफ-रैम्प के लिए है, CNY से कॉइन खरीदना उपलब्ध नहीं है; (2) रिश्तेदार के लिए अलग नया .ailgns डोमेन पंजीकृत करना अनिवार्य है; (3) बैंक बाउंस होने पर धन 100% सुरक्षित रहता है और सपोर्ट टिकट से निःशुल्क पुनः भेजा जाता है—कभी कोई अनफ्रीज़ शुल्क न दें।"
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-21T22:19:34Z",
+  "updated_utc": "2026-12-22T14:49:56Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,9 +14,9 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 168,
-  "total_glossary_terms": 107,
-  "total_security_threats": 60,
+  "total_articles": 172,
+  "total_glossary_terms": 109,
+  "total_security_threats": 61,
   "articles": [
     {
       "lang": "zh",
@@ -565,7 +565,7 @@
       "lang": "zh",
       "slug": "ailgns-genesis-domain-and-oracle-burn-rules",
       "section": "basics",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "title": "创世域名与普通 .ailgns 域名区别、签到分红作保及预言家燃烧领奖规则百科",
       "summary": "创世域名为全站前 10,000 个带永久编号的限量批次（2026-11-21 已全部铸完，现仅能从二级市场购买）。2026-12-21 起，原「创世域名签到分红（#/bonus）」「OTC 手续费周榜（#/weekly）」「免费空投（#/airdrop）」正式停办并合并升级为统一奖池「幸运随机空投（#/lucky）」（0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2）：创世持有者无需每天签到或跨钱包作保，只需 0 Gas 免费登记入池即可直接获得 +3 幸运签（>=3 枚为 +4 签，领奖 <= 30 DAI 经 AI 视觉秒审自动发 AiLGNS）。每日预言家（#/oracle）照常独立运行（2026-12-20 起精简为 3 步引导并取消 20 DAI 前三安慰奖，仅 4 位小数全猜中平分 100% 超级大奖池；<=2026-12-19 历史 3 日期内前三仍可按烧 1 枚创世域名领奖）。",
       "url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
@@ -841,6 +841,27 @@
         "跨链桥 2小时未到账 GaleBridge 秒到",
         "아누비스 브릿지 이더리움 트론 TRC20",
         "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "zh",
+      "slug": "otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules",
+      "section": "trading",
+      "updated": "2026-12-22",
+      "title": "Anubis 合规人民币出金（#/cnh）极简 4 步、OTC 域名门槛区分与本人银联储蓄卡规则百科",
+      "summary": "2026-12-22 起，https://ailgns.dev 将顶部第 3 栏升级为「出金（不冻卡）」（原「预测」移入 ☰ 更多 → 发奖活动），并将「Anubis 合规出金人民币（#/cnh）」重构为极简 4 步。本词条以中立百科视角厘清高频误区：OTC 币币担保交易（买卖 AiLGNS / LGNS / gLGNS）本身无需注册 .ailgns 域名，仅连接钱包即可；而合规出金仅支持将 Anubis 链 DAI 通过持牌结汇通道直付本人名下中国大陆银联 62 开头一类储蓄卡（单笔实到 ≥ ¥1,500 起不限额），暂不开放人民币直接入金买币，且严格实行「1 枚本人自注册 .ailgns 域名永久绑定 1 个简体中文姓名」，不可混用他人或家人银行卡。",
+      "url": "https://lgnswiki.org/zh/wiki/otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules/",
+      "action_url": "https://ailgns.dev/#/cnh",
+      "keywords": [
+        "Anubis合规出金人民币",
+        "OTC能用人民币入金买AiLGNS吗",
+        "合规出金可以用家人银行卡吗",
+        "不注册域名能在OTC交易吗",
+        "出金简体姓名银联62一类卡",
+        "anubis cnh offramp rules",
+        "ailgns otc domain requirement",
+        "아누비스 위안화 합법 출금 규칙",
+        "अनुबिस युआन निकासी नियम"
       ]
     },
     {
@@ -1390,7 +1411,7 @@
       "lang": "en",
       "slug": "ailgns-genesis-domain-and-oracle-burn-rules",
       "section": "basics",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "title": "Genesis vs Standard .ailgns Domains: Check-in Dividends, Cross-Wallet Guarantor & Oracle Burn Rules",
       "summary": "Genesis .ailgns domains comprise the capped first 10,000 numbered registrations (sold out on 2026-11-21, secondary market only at #/names with a 3% buyer fee). Effective 2026-12-21, standalone Genesis check-in dividends (#/bonus), OTC Weekly Leaderboard (#/weekly), and Free Airdrop (#/airdrop) were retired and consolidated into the unified Lucky Random Airdrop pool (#/lucky at 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2): Genesis holders earn +3 tickets (+4 for >=3 unburned Genesis names) via a single 0-gas join without daily check-ins or guarantor cooldowns, and <= 30 DAI claims auto-pass AI vision review. Daily Oracle (#/oracle) continues independently under its 2026-12-20 3-step UI and 100% exact-match jackpot split (pre-2026-12-20 Top-3 winners within their 3-day window retain the 1-Genesis burn rule).",
       "url": "https://lgnswiki.org/en/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
@@ -1666,6 +1687,27 @@
         "跨链桥 2小时未到账 GaleBridge 秒到",
         "아누비스 브릿지 이더리움 트론 TRC20",
         "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules",
+      "section": "trading",
+      "updated": "2026-12-22",
+      "title": "Anubis Compliant CNY Off-Ramp (#/cnh) 4-Step Flow, OTC Domain Boundaries & Personal UnionPay Debit Rules",
+      "summary": "Effective Dec 22, 2026, https://ailgns.dev placed 'Off-Ramp (No Card Freeze)' (#/cnh) in the 3rd top navigation slot (moving Prediction to the More -> Rewards menu) with a streamlined 4-step workflow. This neutral reference clarifies key compliance boundaries: standard token-to-token OTC trading requires NO .ailgns domain, whereas compliant CNY settlement accepts Anubis Chain DAI exclusively (min net >= ¥1,500 CNY, uncapped) for payout to a matching personal Mainland China UnionPay 62 Type-1 debit card—CNY fiat on-ramp purchases are NOT supported, and each self-registered .ailgns domain permanently binds to one Simplified Chinese legal name.",
+      "url": "https://lgnswiki.org/en/wiki/otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules/",
+      "action_url": "https://ailgns.dev/#/cnh",
+      "keywords": [
+        "Anubis合规出金人民币",
+        "OTC能用人民币入金买AiLGNS吗",
+        "合规出金可以用家人银行卡吗",
+        "不注册域名能在OTC交易吗",
+        "出金简体姓名银联62一类卡",
+        "anubis cnh offramp rules",
+        "ailgns otc domain requirement",
+        "아누비스 위안화 합법 출금 규칙",
+        "अनुबिस युआन निकासी नियम"
       ]
     },
     {
@@ -2215,7 +2257,7 @@
       "lang": "ko",
       "slug": "ailgns-genesis-domain-and-oracle-burn-rules",
       "section": "basics",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "title": "창세 도메인과 일반 .ailgns 도메인 차이, 출석 배당 보증 및 예언가 도메인 소각 수령 규칙",
       "summary": "창세 도메인은 초기 10,000개 한정 고유 번호 도메인(2026-11-21 완판, 현재 #/names 2차 마켓에서만 3% 매수 수수료로 구매 가능)입니다. 2026-12-21부로 기존 창세 출석 배당(#/bonus)·주간 랭킹(#/weekly)·무료 에어드랍(#/airdrop)이 종료되어 단일 통합 풀 '럭키 랜덤 에어드랍(#/lucky, 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)'으로 통합되었습니다. 창세 도메인 보유자는 매일 출석이나 타 지갑 보증 없이 0 Gas 1회 참여 서명만으로 +3표(3개 이상 +4표)를 받으며 30 DAI 이하 청구는 AI 비전 심사로 즉시 통과됩니다. 매일 예언가(#/oracle)는 기존대로 독립 운영됩니다.",
       "url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
@@ -2491,6 +2533,27 @@
         "跨链桥 2小时未到账 GaleBridge 秒到",
         "아누비스 브릿지 이더리움 트론 TRC20",
         "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "ko",
+      "slug": "otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules",
+      "section": "trading",
+      "updated": "2026-12-22",
+      "title": "아누비스 합법 위안화 출금(#/cnh) 4단계 절차, OTC 도메인 요건 구분 및 본인 은련 체크카드 규칙 백과",
+      "summary": "2026-12-22부터 https://ailgns.dev 상단 3번째 메뉴가 '출금(동결 방지)'(#/cnh)으로 개편되고 4단계 간소화 흐름이 적용되었습니다. 본 문서는 핵심 규칙을 객관적으로 정리합니다: 일반 코인 간 OTC 거래는 .ailgns 도메인이 필요 없으나, 합법 위안화 출금은 오직 아누비스 체인 DAI(건당 순수령 ¥1,500 이상, 상한 없음)만 지원하며 인가 환전 채널을 통해 본인 명의 중국 본토 은련 62 시작 1류 직불카드로 지급됩니다. 위안화 직접 매수(입금)는 지원하지 않으며 '자체 등록 .ailgns 도메인 1개 = 간체자 실명 1개' 영구 연동이 강제됩니다.",
+      "url": "https://lgnswiki.org/ko/wiki/otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules/",
+      "action_url": "https://ailgns.dev/#/cnh",
+      "keywords": [
+        "Anubis合规出金人民币",
+        "OTC能用人民币入金买AiLGNS吗",
+        "合规出金可以用家人银行卡吗",
+        "不注册域名能在OTC交易吗",
+        "出金简体姓名银联62一类卡",
+        "anubis cnh offramp rules",
+        "ailgns otc domain requirement",
+        "아누비스 위안화 합법 출금 규칙",
+        "अनुबिस युआन निकासी नियम"
       ]
     },
     {
@@ -3040,7 +3103,7 @@
       "lang": "hi",
       "slug": "ailgns-genesis-domain-and-oracle-burn-rules",
       "section": "basics",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "title": "जेनेसिस बनाम सामान्य .ailgns डोमेन अंतर, चेक-इन लाभांश गारंटर और ओरेकल बर्न नियम",
       "summary": "जेनेसिस .ailgns डोमेन पहले 10,000 नंबर वाले सीमित डोमेन हैं (2026-11-21 को बिक चुके, अब केवल #/names पर 3% खरीदार शुल्क से उपलब्ध)। 21 दिसंबर 2026 से पुराने #/bonus चेक-इन लाभांश, #/weekly और #/airdrop को समाप्त कर एकीकृत 'लकी रैंडम एयरड्रॉप (#/lucky)' पूल (0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2) में मिला दिया गया है—अब जेनेसिस धारकों को बिना दैनिक चेक-इन या गारंटर कूलडाउन के सीधे 0-गैस पंजीकरण से +3 टिकट (>=3 पर +4 टिकट) मिलते हैं और <= 30 DAI क्लेम AI विज़न द्वारा तुरंत पास होते हैं। डेली ओरेकल (#/oracle) स्वतंत्र रूप से चलता रहता है।",
       "url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-domain-and-oracle-burn-rules/",
@@ -3316,6 +3379,27 @@
         "跨链桥 2小时未到账 GaleBridge 秒到",
         "아누비스 브릿지 이더리움 트론 TRC20",
         "Anubis USDT क्रॉस चेन ब्रिज एथेरियम ट्रॉन"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules",
+      "section": "trading",
+      "updated": "2026-12-22",
+      "title": "Anubis अनुपालन CNY ऑफ-रैम्प (#/cnh) 4-चरण नियम, OTC डोमेन सीमाएं और व्यक्तिगत UnionPay कार्ड गाइड",
+      "summary": "2026-12-22 से https://ailgns.dev ने शीर्ष बार के तीसरे स्थान पर 'ऑफ-रैम्प (कोई कार्ड फ्रीज़ नहीं)' (#/cnh) को 4-चरण प्रवाह में अपग्रेड किया है। यह तटस्थ गाइड स्पष्ट करता है: सामान्य टोकन OTC ट्रेडिंग के लिए .ailgns डोमेन आवश्यक नहीं है, जबकि CNY ऑफ-रैम्प केवल Anubis Chain DAI (न्यूनतम शुद्ध >= ¥1,500 CNY, कोई ऊपरी सीमा नहीं) को लाइसेंस प्राप्त चैनल से व्यक्तिगत मेनलैंड चाइना UnionPay 62 टाइप-1 डेबिट कार्ड में भेजता है। CNY से सीधे कॉइन खरीदना (ऑन-रैम्प) समर्थित नहीं है और 1 स्व-पंजीकृत डोमेन स्थायी रूप से 1 कानूनी नाम से जुड़ता है।",
+      "url": "https://lgnswiki.org/hi/wiki/otc-vs-cnh-ramps-domain-requirements-and-bank-card-rules/",
+      "action_url": "https://ailgns.dev/#/cnh",
+      "keywords": [
+        "Anubis合规出金人民币",
+        "OTC能用人民币入金买AiLGNS吗",
+        "合规出金可以用家人银行卡吗",
+        "不注册域名能在OTC交易吗",
+        "出金简体姓名银联62一类卡",
+        "anubis cnh offramp rules",
+        "ailgns otc domain requirement",
+        "아누비스 위안화 합법 출금 규칙",
+        "अनुबिस युआन निकासी नियम"
       ]
     }
   ]
