@@ -1,8 +1,181 @@
 {
   "version": 1,
-  "updated_utc": "2026-12-21T03:01:47Z",
+  "updated_utc": "2026-12-23T03:02:39Z",
   "treasury": "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6",
   "tools": [
+    {
+      "slug": "ai-crypto-policy-quiz",
+      "kind": "custom_quiz",
+      "date": "2026-12-23",
+      "council_sponsors": [
+        "Claude Fable 5.2",
+        "Grok 4.7",
+        "Meta Muse Spark 1.3"
+      ],
+      "from_tag": "wk_aicp",
+      "cta_url": "https://ailgns.dev/#/scan?from=wk_aicp",
+      "pro_dai": 1,
+      "custom_questions": [
+        {
+          "id": "q1",
+          "safeIdx": 1,
+          "zh": {
+            "q": "1. Anthropic 最近讨论的“Crypto-Notes”项目的主要目标是什么？",
+            "opts": [
+              "A. 为 AI 支付创建一种新的加密货币",
+              "B. 使用加密方法验证 AI 模型的完整性和安全性",
+              "C. 加密 Anthropic 服务器上的所有用户数据"
+            ],
+            "explain": "Anthropic 的 Crypto-Notes 旨在利用密码学技术来确保 AI 模型的行为可验证且安全，而非发行代币或单纯加密数据。"
+          },
+          "en": {
+            "q": "1. What is the primary goal of Anthropic's recently discussed 'Crypto-Notes' initiative?",
+            "opts": [
+              "A. To create a new cryptocurrency for AI payments",
+              "B. To use cryptographic methods to verify AI model integrity and safety",
+              "C. To encrypt all user data on Anthropic's servers"
+            ],
+            "explain": "Anthropic's Crypto-Notes aim to leverage cryptographic techniques to make AI model behavior verifiable and safe, rather than issuing tokens or merely encrypting data."
+          }
+        },
+        {
+          "id": "q2",
+          "safeIdx": 0,
+          "zh": {
+            "q": "2. Cloudflare 最近更新了其负责任 AI 页面，删除了关于不使用用户数据训练 LLM 的声明。在这种情况下，哪种 Web3 解决方案可以确保数据主权？",
+            "opts": [
+              "A. 使用去中心化身份和零知识证明来控制数据访问",
+              "B. 依赖政府法规来强制执行数据隐私",
+              "C. 将所有数据存储在公共区块链上以实现透明"
+            ],
+            "explain": "去中心化身份（DID）和零知识证明（ZKP）允许用户在不泄露原始数据的情况下证明属性，从而在 AI 训练等场景中保持数据控制权。"
+          },
+          "en": {
+            "q": "2. Cloudflare recently updated its Responsible AI page, removing a statement that they do not train LLMs on user data. What is a potential Web3 solution to ensure data sovereignty in such scenarios?",
+            "opts": [
+              "A. Using decentralized identity and zero-knowledge proofs to control data access",
+              "B. Relying on government regulations to enforce data privacy",
+              "C. Storing all data on a public blockchain for transparency"
+            ],
+            "explain": "Decentralized identity (DID) and zero-knowledge proofs (ZKP) allow users to prove attributes without revealing raw data, maintaining control over data in scenarios like AI training."
+          }
+        },
+        {
+          "id": "q3",
+          "safeIdx": 2,
+          "zh": {
+            "q": "3. 美国立法者敦促加密货币和银行采用后量子密码学，为什么这被视为“只许成功不许失败的任务”？",
+            "opts": [
+              "A. 量子计算机已经可以破解所有现有加密",
+              "B. AI 驱动的量子计算机将很快挖出所有剩余的比特币",
+              "C. 过渡到抗量子算法复杂且耗时，失败可能危及金融系统"
+            ],
+            "explain": "向后量子密码学迁移需要多年时间，因为基础设施升级复杂。如果量子计算机成熟时尚未完成迁移，现有加密系统将被破解，导致金融系统崩溃。"
+          },
+          "en": {
+            "q": "3. US lawmakers are urging crypto and banks to adopt post-quantum cryptography. Why is this considered a 'no-fail mission'?",
+            "opts": [
+              "A. Quantum computers can already break all existing encryption",
+              "B. AI-powered quantum computers will soon mine all remaining Bitcoin",
+              "C. The transition to quantum-resistant algorithms is complex and time-consuming, and failure could compromise financial systems"
+            ],
+            "explain": "Migrating to post-quantum cryptography takes years due to complex infrastructure upgrades. If not completed before quantum computers mature, existing encryption will be broken, potentially collapsing financial systems."
+          }
+        }
+      ],
+      "keywords": [
+        "AI加密政策",
+        "AI crypto policy",
+        "AI 암호화 정책",
+        "AI क्रिप्टो नीति"
+      ],
+      "locales": {
+        "zh": {
+          "title": "AI与Web3安全政策互动测验：从Crypto-Notes到后量子时代",
+          "shortName": "AI加密政策测验",
+          "summary": "基于今日热点：Anthropic的Crypto-Notes、Cloudflare数据政策转变、美国立法者推动后量子加密。测试你对AI与Web3安全交叉点的理解。",
+          "ctaLabel": "开始测验",
+          "ctaNote": "了解AI与加密的未来",
+          "faq": [
+            [
+              "这个测验是关于什么的？",
+              "它涵盖了AI安全、数据隐私和后量子加密对Web3的影响。"
+            ],
+            [
+              "我需要什么背景知识？",
+              "基本的AI和区块链知识即可。"
+            ],
+            [
+              "测验有多少题？",
+              "3道选择题，即时反馈。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AI & Web3 Security Policy Quiz: From Crypto-Notes to Post-Quantum",
+          "shortName": "AI Crypto Policy Quiz",
+          "summary": "Based on today's hotspots: Anthropic's Crypto-Notes, Cloudflare's data policy shift, and US lawmakers' post-quantum push. Test your knowledge on the intersection of AI and Web3 security.",
+          "ctaLabel": "Start Quiz",
+          "ctaNote": "Explore the future of AI and crypto",
+          "faq": [
+            [
+              "What is this quiz about?",
+              "It covers AI safety, data privacy, and post-quantum cryptography's impact on Web3."
+            ],
+            [
+              "What background do I need?",
+              "Basic knowledge of AI and blockchain."
+            ],
+            [
+              "How many questions?",
+              "3 multiple-choice questions with instant feedback."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AI 및 Web3 보안 정책 퀴즈: Crypto-Notes에서 포스트 양자까지",
+          "shortName": "AI 암호 정책 퀴즈",
+          "summary": "오늘의 핫스팟 기반: Anthropic의 Crypto-Notes, Cloudflare 데이터 정책 변경, 미국 의원들의 포스트 양자 추진. AI와 Web3 보안의 교차점에 대한 지식을 테스트하세요.",
+          "ctaLabel": "퀴즈 시작",
+          "ctaNote": "AI와 암호화의 미래 탐색",
+          "faq": [
+            [
+              "이 퀴즈는 무엇에 관한 것인가요?",
+              "AI 안전, 데이터 프라이버시, 포스트 양자 암호화가 Web3에 미치는 영향을 다룹니다."
+            ],
+            [
+              "어떤 배경 지식이 필요한가요?",
+              "AI와 블록체인에 대한 기본 지식."
+            ],
+            [
+              "몇 문제인가요?",
+              "즉각적인 피드백이 있는 3개의 객관식 문제."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AI और Web3 सुरक्षा नीति प्रश्नोत्तरी: क्रिप्टो-नोट्स से पोस्ट-क्वांटम तक",
+          "shortName": "AI क्रिप्टो नीति प्रश्नोत्तरी",
+          "summary": "आज के हॉटस्पॉट्स पर आधारित: एंथ्रोपिक के क्रिप्टो-नोट्स, क्लाउडफ्लेयर की डेटा नीति में बदलाव, और अमेरिकी सांसदों का पोस्ट-क्वांटम पर जोर। AI और Web3 सुरक्षा के अंतर्संबंध पर अपने ज्ञान का परीक्षण करें।",
+          "ctaLabel": "प्रश्नोत्तरी शुरू करें",
+          "ctaNote": "AI और क्रिप्टो के भविष्य का अन्वेषण करें",
+          "faq": [
+            [
+              "यह प्रश्नोत्तरी किस बारे में है?",
+              "यह AI सुरक्षा, डेटा गोपनीयता और पोस्ट-क्वांटम क्रिप्टोग्राफी के Web3 पर प्रभाव को कवर करती है।"
+            ],
+            [
+              "मुझे किस पृष्ठभूमि की आवश्यकता है?",
+              "AI और ब्लॉकचेन का बुनियादी ज्ञान।"
+            ],
+            [
+              "कितने प्रश्न हैं?",
+              "तत्काल प्रतिक्रिया के साथ 3 बहुविकल्पीय प्रश्न।"
+            ]
+          ]
+        }
+      }
+    },
     {
       "slug": "ai-guardrail-crypto-law",
       "kind": "custom_quiz",

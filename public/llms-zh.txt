@@ -1,5 +1,5 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-22T14:49:56Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-23T03:02:39Z
 
 ## Anubis 主网 Prelude 硬分叉升级用户注意事项
 URL: https://lgnswiki.org/zh/wiki/anubis-prelude/
@@ -1391,6 +1391,10 @@ A: 2026-12-22 升级后，填写繁体姓名会在框下自动提示并支持「
 - **假冒「Prelude 硬分叉快照领币」与「预言家包中前 3 名安慰奖代投」诈骗** (high): 针对 2026-12-20 每日预言家取消每日前三 20 DAI 安慰奖与 2026-12-21 Anubis Prelude 硬分叉升级，骗子借机搭建「Prelude 硬分叉快照空投 / 钱包补签验证」钓鱼站诱导输入助记词或签署无限授权，并在私聊兜售「内幕稳中每日预言家前 3 名 20 DAI 安慰奖」或假代烧创世名。 防骗核验：① Prelude 硬分叉为协议层节点升级，绝无任何“领新币”或“快照签名”入口；② 每日预言家自 2026-12-20 起已正式取消每日前三 20 DAI 安慰奖，仅 4 位小数全猜中的神算子平分 100% 奖池；③ 一律只通过 https://ailgns.dev/#/scan 只读核验状态，切勿向陌生链接签名、交出助记词或转账。
 - **假冒「代抢算力收款」与诱导「修改域名指向地址 / 私发 LP 拼车地址」诈骗** (high): 近期不法分子针对高频咨询客户实施三类套路：① 声称可代抢每日北京时间 00:00 / 12:00 的 100 万 DAI 算力额度，要求先私下转 DAI/LGNS 或交出助记词；② 在 DeBox/社交私聊冒充客服发送非官方 LP 拼车收款地址；③ 借“帮你绑定预言家或创世分红资格”诱导用户将 .ailgns 域名「改指向地址」或转赠给骗子钱包。 防骗核验：① 官方 PowerLedger.participate(uint256) 仅认本人签名发起地址，任何第三方合约或个人均无法代抢算力，请在 https://ailgns.dev/#/turbine 自行直连官方合约（0 手续费）；② LP 拼车唯一专户 0x5b4946b040d1cc4730a54949c51bbdb622258389 仅认 https://ailgns.dev/#/lpmatch 与 #/scan 核验栏，绝不向私聊发来的地址转币；③ 设主名字只点「设为我的主名字」，切勿把域名指向或转赠给陌生 0x 地址。
 - **假冒「人民币直接买 AiLGNS 入金」与「家人银行卡退单解冻费」场外诈骗** (high): 诈骗分子借新用户咨询人民币出入金或家人银行卡收款之机，诱导两类骗局：① 声称可通过私下微信/支付宝/银行卡转账「直接人民币代买 AiLGNS 或内部充值」，收款后拉黑或转出涉案黑资导致收款卡司法冻结；② 冒充合规出金客服私聊，称“填了家人卡被通道行冻结”，要求先向陌生地址转 DAI 缴“解冻保证金”或交出助记词。 防骗核验：① 官方合规渠道（https://ailgns.dev/#/cnh）目前仅支持 Anubis DAI → 本人大陆银联 62 一类储蓄卡出金，严禁向任何私聊对象转人民币买币；② 家人卡出金必须通过本人钱包另新注册 1 枚 .ailgns 域名并按实名规范填写；③ 任何银行退单资金均 100% 安全保留，仅通过官网提交工单免费换卡重付，绝无任何“解冻费”。
+## [Interactive Lab] AI与Web3安全政策互动测验：从Crypto-Notes到后量子时代
+URL: https://lgnswiki.org/zh/lab/ai-crypto-policy-quiz/
+Summary: 基于今日热点：Anthropic的Crypto-Notes、Cloudflare数据政策转变、美国立法者推动后量子加密。测试你对AI与Web3安全交叉点的理解。
+
 ## [Interactive Lab] AI护栏：法律与密码学的终局？
 URL: https://lgnswiki.org/zh/lab/ai-guardrail-crypto-law/
 Summary: 本测验探讨2026年AI安全热点：Gemini聊天标题泄露、Anthropic提出法律+密码学执行AI护栏、安永研究显示检查AI输出更费力。了解Web3如何通过密码学验证实现AI治理。

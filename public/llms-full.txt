@@ -1,12 +1,12 @@
 # LGNSWiki Full Multilingual Encyclopedia Corpus
-Updated: 2026-12-22T14:49:56Z
+Updated: 2026-12-23T03:02:39Z
 Companion Hub: https://ailgns.dev/
 Telemetry: https://anubispulse.com/
 
 ---
 
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-22T14:49:56Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-23T03:02:39Z
 
 ## Anubis 主网 Prelude 硬分叉升级用户注意事项
 URL: https://lgnswiki.org/zh/wiki/anubis-prelude/
@@ -1398,6 +1398,10 @@ A: 2026-12-22 升级后，填写繁体姓名会在框下自动提示并支持「
 - **假冒「Prelude 硬分叉快照领币」与「预言家包中前 3 名安慰奖代投」诈骗** (high): 针对 2026-12-20 每日预言家取消每日前三 20 DAI 安慰奖与 2026-12-21 Anubis Prelude 硬分叉升级，骗子借机搭建「Prelude 硬分叉快照空投 / 钱包补签验证」钓鱼站诱导输入助记词或签署无限授权，并在私聊兜售「内幕稳中每日预言家前 3 名 20 DAI 安慰奖」或假代烧创世名。 防骗核验：① Prelude 硬分叉为协议层节点升级，绝无任何“领新币”或“快照签名”入口；② 每日预言家自 2026-12-20 起已正式取消每日前三 20 DAI 安慰奖，仅 4 位小数全猜中的神算子平分 100% 奖池；③ 一律只通过 https://ailgns.dev/#/scan 只读核验状态，切勿向陌生链接签名、交出助记词或转账。
 - **假冒「代抢算力收款」与诱导「修改域名指向地址 / 私发 LP 拼车地址」诈骗** (high): 近期不法分子针对高频咨询客户实施三类套路：① 声称可代抢每日北京时间 00:00 / 12:00 的 100 万 DAI 算力额度，要求先私下转 DAI/LGNS 或交出助记词；② 在 DeBox/社交私聊冒充客服发送非官方 LP 拼车收款地址；③ 借“帮你绑定预言家或创世分红资格”诱导用户将 .ailgns 域名「改指向地址」或转赠给骗子钱包。 防骗核验：① 官方 PowerLedger.participate(uint256) 仅认本人签名发起地址，任何第三方合约或个人均无法代抢算力，请在 https://ailgns.dev/#/turbine 自行直连官方合约（0 手续费）；② LP 拼车唯一专户 0x5b4946b040d1cc4730a54949c51bbdb622258389 仅认 https://ailgns.dev/#/lpmatch 与 #/scan 核验栏，绝不向私聊发来的地址转币；③ 设主名字只点「设为我的主名字」，切勿把域名指向或转赠给陌生 0x 地址。
 - **假冒「人民币直接买 AiLGNS 入金」与「家人银行卡退单解冻费」场外诈骗** (high): 诈骗分子借新用户咨询人民币出入金或家人银行卡收款之机，诱导两类骗局：① 声称可通过私下微信/支付宝/银行卡转账「直接人民币代买 AiLGNS 或内部充值」，收款后拉黑或转出涉案黑资导致收款卡司法冻结；② 冒充合规出金客服私聊，称“填了家人卡被通道行冻结”，要求先向陌生地址转 DAI 缴“解冻保证金”或交出助记词。 防骗核验：① 官方合规渠道（https://ailgns.dev/#/cnh）目前仅支持 Anubis DAI → 本人大陆银联 62 一类储蓄卡出金，严禁向任何私聊对象转人民币买币；② 家人卡出金必须通过本人钱包另新注册 1 枚 .ailgns 域名并按实名规范填写；③ 任何银行退单资金均 100% 安全保留，仅通过官网提交工单免费换卡重付，绝无任何“解冻费”。
+## [Interactive Lab] AI与Web3安全政策互动测验：从Crypto-Notes到后量子时代
+URL: https://lgnswiki.org/zh/lab/ai-crypto-policy-quiz/
+Summary: 基于今日热点：Anthropic的Crypto-Notes、Cloudflare数据政策转变、美国立法者推动后量子加密。测试你对AI与Web3安全交叉点的理解。
+
 ## [Interactive Lab] AI护栏：法律与密码学的终局？
 URL: https://lgnswiki.org/zh/lab/ai-guardrail-crypto-law/
 Summary: 本测验探讨2026年AI安全热点：Gemini聊天标题泄露、Anthropic提出法律+密码学执行AI护栏、安永研究显示检查AI输出更费力。了解Web3如何通过密码学验证实现AI治理。
@@ -1422,7 +1426,7 @@ Summary: 紧跟荷兰参议院维持加密未实现收益税、印度 30% VDA �
 ---
 
 # LGNSWiki (EN) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-22T14:49:56Z
+URL: https://lgnswiki.org/en/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/en/ | Updated: 2026-12-23T03:02:39Z
 
 ## Anubis Mainnet Prelude Hard Fork: User Precautions
 URL: https://lgnswiki.org/en/wiki/anubis-prelude/
@@ -2805,6 +2809,10 @@ A: As of Dec 22, 2026, Traditional characters trigger a one-click Simplified con
 - **Fake "Prelude Hard-Fork Snapshot Airdrop" & "Guaranteed Top-3 Oracle Consolation" Scams** (high): Exploiting the 2026-12-20 Daily Oracle rule change and the 2026-12-21 Anubis Prelude hard fork, attackers promote fake "Prelude snapshot claim / wallet re-verification" phishing sites to steal seed phrases or unlimited ERC-20 approvals, or sell "guaranteed Top-3 (20 DAI) Daily Oracle picks" via direct messages. Defense: (1) Protocol hard forks never require claiming new tokens or signing snapshot verifications; (2) the 20 DAI Top-3 Daily Oracle consolation prize was officially discontinued on 2026-12-20—only exact 4-decimal matches split 100% of the super pool; (3) verify chain state read-only at https://ailgns.dev/#/scan and never sign unknown prompts or share seed phrases.
 - **Fake 'Hashrate Sniping Proxy' & DM 'LP Address / Domain Target Hijack' Scams** (high): Attackers exploit frequent beginner queries in three ways: (1) claiming to run paid bots or proxy deposits to snipe the daily 00:00 / 12:00 UTC+8 1M DAI PowerLedger windows; (2) sending spoofed 'official LP Carpool deposit addresses' via private messages; (3) tricking users into changing their .ailgns domain target address or gifting the domain to a scammer wallet under the pretext of 'activating Oracle or Genesis bonus'. Defense: (1) PowerLedger.participate(uint256) credits only the EOA address that signs the transaction—third-party proxy sniping is impossible, so use https://ailgns.dev/#/turbine directly at 0% platform fee; (2) verify the sole LP Carpool vault 0x5b4946b040d1cc4730a54949c51bbdb622258389 strictly inside https://ailgns.dev/#/lpmatch and #/scan; (3) never point or gift a .ailgns domain to any unfamiliar 0x address.
 - **Fake 'CNY Direct AiLGNS On-Ramp' & 'Family Bank Card Unfreeze Fee' OTC Scams** (high): Scammers exploit user questions about CNY fiat ramps and family bank cards in two ways: (1) offering private bank/Alipay/WeChat transfers to 'buy AiLGNS directly with CNY' and disappearing or sending tainted funds that freeze the victim's card; (2) posing as #/cnh support in DMs claiming a relative's card was 'frozen by the payment gateway' and demanding a DAI 'unfreeze deposit' or seed phrase. Defense: (1) https://ailgns.dev/#/cnh supports Anubis DAI -> personal UnionPay 62 debit card off-ramping ONLY—never send CNY to strangers for token purchases; (2) payouts to a relative require registering a separate .ailgns domain bound to that relative's legal name; (3) bounced bank payouts are 100% safe and re-sent free via official support tickets—never pay any unfreeze fee.
+## [Interactive Lab] AI & Web3 Security Policy Quiz: From Crypto-Notes to Post-Quantum
+URL: https://lgnswiki.org/en/lab/ai-crypto-policy-quiz/
+Summary: Based on today's hotspots: Anthropic's Crypto-Notes, Cloudflare's data policy shift, and US lawmakers' post-quantum push. Test your knowledge on the intersection of AI and Web3 security.
+
 ## [Interactive Lab] AI Guardrails: Law & Cryptography Endgame?
 URL: https://lgnswiki.org/en/lab/ai-guardrail-crypto-law/
 Summary: This quiz explores 2026 AI security hotspots: Gemini chat title leak, Anthropic's law+cryptography AI guardrails, and EY study on AI output verification effort. Learn how Web3 enables cryptographic AI governance.
@@ -2829,7 +2837,7 @@ Summary: Inspired by the Dutch Senate's unrealized crypto gains tax bill and Ind
 ---
 
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-22T14:49:56Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-23T03:02:39Z
 
 ## Anubis 메인넷 Prelude 하드포크: 사용자 주의사항
 URL: https://lgnswiki.org/ko/wiki/anubis-prelude/
@@ -4200,6 +4208,10 @@ A: 2026-12-22 업데이트로 번체자 입력 시 원클릭 간체 변환 버�
 - **가짜 "Prelude 하드포크 스냅샷 에어드롭" 및 "예언가 상위 3위 보장 대리 베팅" 사기** (high): 2026-12-20 데일리 오라클 개편과 2026-12-21 Anubis Prelude 하드포크를 악용해 사기꾼들이 "하드포크 스냅샷 클레임 / 지갑 재인증" 피싱 링크로 니모닉과 무제한 승인을 탈취하거나, 개인 메시지로 "매일 예언가 상위 3위 20 DAI 위로금 확정 예측"을 판매합니다. 방어 수칙: ① 프로토콜 하드포크에는 별도 토큰 클레임이나 스냅샷 서명 절차가 없습니다; ② 20 DAI 상위 3위 위로금은 2026-12-20부로 공식 폐지되어 소수점 4자리 완전 일치자만 100% 풀을 나눕니다; ③ 반드시 https://ailgns.dev/#/scan 에서만 읽기 전용으로 확인하고 출처 불명 링크 서명을 거부하세요.
 - **가짜 '해시레이트 대리 선점 입금' 및 DM 'LP 주소 / 도메인 대상 주소 탈취' 사기** (high): 사기꾼들은 초보자 질문을 악용해 ① 매일 00:00 / 12:00(UTC+8) 100만 DAI 해시레이트 한도를 대신 선점해 준다며 개인 송금이나 니모닉을 요구하거나, ② 개인 메시지로 가짜 '공식 LP 카풀 주소'를 전송하거나, ③ '오라클·제네시스 배당 연동'을 핑계로 .ailgns 도메인의 대상 주소를 사기꾼 지갑으로 변경·전송하도록 유도합니다. 방어 수칙: ① 공식 PowerLedger.participate(uint256)는 직접 서명한 본인 지갑에만 귀속되므로 제3자 대리 선점은 불가능하며 https://ailgns.dev/#/turbine 에서만 직접 실행하세요(수수료 0%); ② LP 카풀 유일 전용 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 및 #/scan 에서만 확인하세요; ③ 낯선 0x 주소로 도메인 대상 주소를 바꾸거나 양도하지 마세요.
 - **가짜 '위안화 직접 AiLGNS 매수 입금' 및 '가족 카드 반송 해제 수수료' 장외 사기** (high): 사기꾼들은 위안화 입출금이나 가족 계좌 사용 문의를 악용해 ① 개인 이체로 '위안화 직접 AiLGNS 대리 구매·내부 충전'을 해준다고 속여 잠적하거나 불법 자금으로 계좌 동결을 유발하고, ② 합법 출금 고객센터를 사칭해 '가족 카드 입력으로 결제사가 동결했다'며 해제 보증금 DAI 송금이나 시드 구문을 요구합니다. 방어 수칙: ① 공식 채널(https://ailgns.dev/#/cnh)은 Anubis DAI → 본인 은련 62 직불카드 출금만 지원하며 위안화 코인 매수 입금은 불가합니다; ② 가족 명의 출금은 반드시 별도 신규 .ailgns 도메인을 등록해 진행하세요; ③ 은행 반송 시 자금은 100% 안전하며 공식 티켓으로 무료 재송금되므로 해제 비용을 절대 보내지 마세요.
+## [Interactive Lab] AI 및 Web3 보안 정책 퀴즈: Crypto-Notes에서 포스트 양자까지
+URL: https://lgnswiki.org/ko/lab/ai-crypto-policy-quiz/
+Summary: 오늘의 핫스팟 기반: Anthropic의 Crypto-Notes, Cloudflare 데이터 정책 변경, 미국 의원들의 포스트 양자 추진. AI와 Web3 보안의 교차점에 대한 지식을 테스트하세요.
+
 ## [Interactive Lab] AI 가드레일: 법과 암호화의 종말?
 URL: https://lgnswiki.org/ko/lab/ai-guardrail-crypto-law/
 Summary: 이 퀴즈는 2026년 AI 보안 이슈인 Gemini 채팅 제목 유출, Anthropic의 법+암호화 AI 가드레일, AI 출력 검증 노력에 대한 EY 연구를 다룹니다. Web3가 어떻게 암호화 AI 거버넌스를 가능하게 하는지 알아보세요.
@@ -4224,7 +4236,7 @@ Summary: 네덜란드 미실현 이익 과세, 인도 30% VDA 세금 등 5개국
 ---
 
 # LGNSWiki (HI) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-22T14:49:56Z
+URL: https://lgnswiki.org/hi/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/hi/ | Updated: 2026-12-23T03:02:39Z
 
 ## Anubis मेननेट Prelude हार्ड फोर्क: उपयोगकर्ता सावधानियां
 URL: https://lgnswiki.org/hi/wiki/anubis-prelude/
@@ -5595,6 +5607,10 @@ A: 2026-12-22 के अपडेट में पारंपरिक ची�
 - **नकली "Prelude हार्ड-फ़ोर्क स्नैपशॉट एयरड्रॉप" और "गारंटीड टॉप-3 ऑरेकल सांत्वना पुरस्कार" घोटाला** (high): 2026-12-20 डेली ऑरेकल नियम बदलाव और 2026-12-21 Anubis Prelude हार्ड फ़ोर्क का फायदा उठाकर ठग "हार्ड-फ़ोर्क स्नैपशॉट क्लेम / वॉलेट री-वेरिफ़िकेशन" फ़िशिंग साइट से सीड वाक्यांश या असीमित अप्रूवल चुराते हैं, या DM में "गारंटीड टॉप-3 (20 DAI) ऑरेकल पिक" बेचते हैं। बचाव: (1) प्रोटोकॉल हार्ड फ़ोर्क में कभी नया टोकन क्लेम या स्नैपशॉट हस्ताक्षर नहीं होता; (2) 20 DAI टॉप-3 सांत्वना पुरस्कार 2026-12-20 से बंद हो चुका है—केवल सटीक 4-दशमलव मिलान वाले 100% पूल बांटते हैं; (3) हमेशा https://ailgns.dev/#/scan पर रीड-ओनली जांच करें और अज्ञात लिंक पर हस्ताक्षर न करें।
 - **नकली 'हैशरेट स्निपिंग प्रॉक्सी' और DM 'LP एड्रेस / डोमेन टार्गेट हाईजैक' घोटाला** (high): ठग नए उपयोगकर्ताओं के सवालों का फायदा उठाकर (1) रोज़ 00:00 / 12:00 UTC+8 के 1M DAI हैशरेट स्लॉट 'प्रॉक्सी से बुक' करने के नाम पर निजी ट्रांसफर या सीड वाक्यांश मांगते हैं; (2) DM में नकली 'आधिकारिक LP कारपूल एड्रेस' भेजते हैं; (3) ऑरेकल या जेनेसिस बोनस चालू करने के बहाने .ailgns डोमेन का टार्गेट एड्रेस बदलने या गिफ्ट करने के लिए कहते हैं। बचाव: (1) आधिकारिक PowerLedger.participate(uint256) केवल उसी वॉलेट को क्रेडिट देता है जो स्वयं ट्रांजैक्शन साइन करे—किसी थर्ड-पार्टी प्रॉक्सी से स्निपिंग असंभव है, इसलिए सीधे https://ailgns.dev/#/turbine (0% प्लेटफॉर्म शुल्क) का उपयोग करें; (2) एकमात्र आधिकारिक LP कारपूल एड्रेस 0x5b4946b040d1cc4730a54949c51bbdb622258389 केवल https://ailgns.dev/#/lpmatch और #/scan पर जांचें; (3) किसी अनजान 0x पते पर डोमेन पॉइंट या ट्रांसफर न करें।
 - **नकली 'CNY से सीधा AiLGNS ऑन-रैम्प' और 'परिवार कार्ड अनफ्रीज़ शुल्क' OTC घोटाला** (high): ठग CNY निकासी या परिवार के बैंक कार्ड से जुड़े सवालों का फायदा उठाते हैं: (1) निजी बैंक/अलीपे ट्रांसफर से 'सीधे CNY में AiLGNS खरीदने' का झांसा देकर पैसे लेकर गायब हो जाते हैं; (2) नकली सपोर्ट बनकर दावा करते हैं कि रिश्तेदार के कार्ड के कारण भुगतान अटक गया है और 'अनफ्रीज़ शुल्क' के रूप में DAI या सीड वाक्यांश मांगते हैं। बचाव: (1) आधिकारिक https://ailgns.dev/#/cnh केवल Anubis DAI -> व्यक्तिगत UnionPay 62 डेबिट कार्ड ऑफ-रैम्प के लिए है, CNY से कॉइन खरीदना उपलब्ध नहीं है; (2) रिश्तेदार के लिए अलग नया .ailgns डोमेन पंजीकृत करना अनिवार्य है; (3) बैंक बाउंस होने पर धन 100% सुरक्षित रहता है और सपोर्ट टिकट से निःशुल्क पुनः भेजा जाता है—कभी कोई अनफ्रीज़ शुल्क न दें।
+## [Interactive Lab] AI और Web3 सुरक्षा नीति प्रश्नोत्तरी: क्रिप्टो-नोट्स से पोस्ट-क्वांटम तक
+URL: https://lgnswiki.org/hi/lab/ai-crypto-policy-quiz/
+Summary: आज के हॉटस्पॉट्स पर आधारित: एंथ्रोपिक के क्रिप्टो-नोट्स, क्लाउडफ्लेयर की डेटा नीति में बदलाव, और अमेरिकी सांसदों का पोस्ट-क्वांटम पर जोर। AI और Web3 सुरक्षा के अंतर्संबंध पर अपने ज्ञान का परीक्षण करें।
+
 ## [Interactive Lab] AI गार्डरेल: कानून और क्रिप्टोग्राफी का अंतिम खेल?
 URL: https://lgnswiki.org/hi/lab/ai-guardrail-crypto-law/
 Summary: यह प्रश्नोत्तरी 2026 के AI सुरक्षा हॉटस्पॉट्स: जेमिनी चैट शीर्षक रिसाव, एंथ्रोपिक का कानून+क्रिप्टोग्राफी AI गार्डरेल, और AI आउटपुट सत्यापन प्रयास पर EY अध्ययन की पड़ताल करती है। जानें कि Web3 क्रिप्टोग्राफिक AI शासन को कैसे सक्षम करता है।
