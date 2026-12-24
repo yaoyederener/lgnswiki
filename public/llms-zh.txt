@@ -1,5 +1,28 @@
 # LGNSWiki (ZH) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-23T03:02:39Z
+URL: https://lgnswiki.org/zh/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/zh/ | Updated: 2026-12-24T22:18:30Z
+
+## Butter Network Router V3 多链授权漏洞原理、Anubis 链隔离与免费一键撤销（#/revoke）百科
+URL: https://lgnswiki.org/zh/wiki/butter-network-v3-multichain-approval-revoke-and-anubis-isolation/
+Companion Action: https://ailgns.dev/#/revoke
+Summary: 2026-12-24 第三方跨链协议 Butter Network Router V3.0（0xEE030ec6F4307411607E55aCD08e628Ae6655B86）遭攻击者利用历史 ERC-20 代币授权盗币。独立社区工具站 https://ailgns.dev/ 从未接入 Butter Network（聚合闪兑已加装硬黑名单熔断），且 Anubis 公链（Chain ID 6714）未部署该合约，站内跨链桥与 LP 拼车资产均 0 风险。对于曾在 Polygon、BSC、Ethereum、Arbitrum、Base、Optimism 或波场 TRON 使用外链默认跨链路由的用户，可通过只读免签名页面 https://ailgns.dev/#/revoke 2 秒并发排查并在查出风险后执行标准链上 approve(spender, 0) 撤销。本文由独立开放百科 lgnswiki.org 整理，实时链上指标可查 anubispulse.com。
+
+### 一、事件原理：为什么几个月前的跨链授权会被盗刷？
+在 EVM 公链上使用第三方跨链聚合器时，钱包通常会签署 ERC-20 approve(spender, amount) 授权，允许路由合约在后续划转代币。许多钱包默认路由或老版本跨链桥会请求无限额度授权（allowance >= 2^200 或万亿级代币）。当第三方路由合约自身出现任意外部调用或权限校验缺陷时（如 2026-12-24 爆发的 Butter Network Router V3.0 合约 0xEE030ec6F4307411607E55aCD08e628Ae6655B86 漏洞，以及关联的 V3.1 合约 0xee0319cf0bca5d09333f9f6277743e8de31bd69a），攻击者无需再次获取用户私钥或弹窗签名，即可直接调用历史残留的 allowance 额度转走钱包内对应代币（如 USDT、USDC、DAI、LGNS、WETH、WBTC 等）。因此，即使近期未使用跨链，只要过去曾在外部钱包默认路由触发过 Butter 合约，旧授权依然处于可随时被扣款的敞口状态。
+
+### 二、Anubis 公链（6714）与 AiLGNS 平台的隔离边界
+用户应清晰区分外链路由风险与 Anubis 主网资产状态：① Anubis 公链（Chain ID 6714）从未部署 Butter Network Router V3.0 / V3.1 合约，链上原生 DAI、AiLGNS（0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB）、LGNS（0x4D1D808a081FdAc440703b3765FC61f8028C06B8）与 gLGNS（0xf140a92c156e76f5a1d3d6f96284b250330f8f4c）均不受该漏洞波及；② 独立执行枢纽 https://ailgns.dev/ 的跨链桥仅使用 Anubis 官方桥与 GaleBridge，从未集成 Butter Network，且全站六链聚合闪兑（#/stocks）已对该漏洞地址实施硬编码黑名单拦截；③ 需要特别自查的是曾用同一助记词或同地址在 Polygon（尤其 Polygon 原链 LGNS 0xeB51D9A39AD5EEF215dC0Bf39a8821ff804A0F01）、BSC、Ethereum、Arbitrum、Base、Optimism 或 TRON 执行过默认跨链的用户。
+
+### 三、Fail-Closed 6 链并发检测、标准清零撤销与波场排查规范
+打开 https://ailgns.dev/#/revoke（或 ☰ 更多 → 官方助手 → 授权检测），无需先连钱包或签名，粘贴任意 0x 地址或 .ailgns 域名即可并发查询 6 条主流 EVM 链的常用稳定币、主流币及 Polygon LGNS 对 Butter V3.0 / V3.1 的链上 allowance 与当前余额，并支持输入任意自定义代币合约补查。该工具遵循两项安全工程原则：① Fail-Closed 失败不误报：当某条链公共 RPC 全部超时或单项查询失败时，系统明确标注检测未完成（ok: false）并提示重试，绝不将超时假装成「安全无风险」；② 链上复核归零：点击撤销时钱包仅按标准 ERC-20 ABI 发送 approve(spender, 0)（部分旧合约如 Ethereum USDT 同样适用先清零规范），交易确认后工具会再次链上读取 allowance 并确认严格等于 0 才标记为已撤销（0 平台手续费，仅需目标链极少原生 Gas）。波场 TRON 用户需重点核对并撤销 TPYm4fQJxmoBuhAbNWCBx2ehzhVJ1fxFNP（V3.0）、TRXHvKozuwbyRZLyPShscieHfGduwvsBFo（V3.1）与 TXsDYB9ovFEFg4cja6gn1t1tpmrnSbYhHA（Bridge V3.1）三条授权。Anubis 本链日常合约授权请通过 https://ailgns.dev/#/scan 检查。
+
+Q: Butter Network V3 漏洞会影响 Anubis 链（6714）或 AiLGNS LP 拼车吗？
+A: 不会。Anubis 公链（6714）未部署 Butter 合约，ailgns.dev 也从未接入 Butter Network，且聚合闪兑已加装黑名单熔断；影响范围仅限曾在 Polygon/BSC/ETH/Arb/Base/OP 或 TRON 给 Butter Router V3 签过代币授权的地址。
+
+Q: 只查一下有没有高危授权需要连接钱包或付手续费吗？
+A: 不需要。在 https://ailgns.dev/#/revoke 粘贴 0x 地址或 .ailgns 域名即可纯只读免签名扫描 6 条链，完全免费；只有确实查出风险授权并准备上链执行 approve(spender, 0) 撤销时，才需连接对应钱包支付少量该链原生 Gas。
+
+Q: 为什么撤销页对查询超时不做「安全通过」提示？
+A: 这是 Fail-Closed（安全闭环）设计：如果某条链节点拥堵或超时，若误报成「无风险」会掩盖真实盗币敞口。因此只有链上实际读出 allowance 为 0 且无查询失败时，才会显示安全。
 
 ## Anubis 主网 Prelude 硬分叉升级用户注意事项
 URL: https://lgnswiki.org/zh/wiki/anubis-prelude/
@@ -203,8 +226,8 @@ Summary: 在独立社区执行工具站 https://ailgns.dev/#/cnh 中，「Anubis
 ### 二、双重安全防线：自注册 .ailgns 域名 + 单域名唯一姓名绑定
 为防止恶意脚本批量套用账户、跨号冒名洗钱或异地卡欺诈，2026-12-17 起合规人民币出金启用「自注册域名 + 单域名唯一姓名绑定」双重强校验：① 必须本人亲手自注册且持续持有：发起出金的付款钱包须在 .ailgns 注册合约（0xbc408e9d7350967e7247c917a086cb4ece0ed988，5 DAI/年起，仅支持 DAI 或 AiLGNS 付款）亲手新注册并当前仍有效持有至少 1 枚 .ailgns 域名。从二级市场购买的二手域名、别人转赠的域名、已转出或已过期的域名，均不计入出金资格；② 单域名永久唯一姓名绑定：1 枚自注册域名在系统账本中永久只能绑定 1 个收款人中文姓名，同钱包后续为同一收款人再次出金可无限次复用该域名；若需给另一位不同中文姓名的收款人出金，必须用当前付款钱包再亲手新注册 1 枚 .ailgns 域名。订单排队与自动打款前系统均会实时复核链上持仓，若在打款前将绑定域名转出或过期，订单将被风控自动拦截。
 
-### 三、常规出款时间、官方节假日截单排班与本机收款卡管理
-常规工作日（周一至周五）北京时间（UTC+8）09:30–18:30 为实时自动结汇打款窗口；夜间（18:30 后）及周末全天页面自动显示「排队中」，照常 24 小时接单锁价并在下个工作日 09:30 起按顺序批量打款。遇法定与国际银行结算节假日，官方同步执行明确排班公告：2026年12月24日（周四 · 平安夜）与 2026年12月31日（周四 · 年终结算日）于北京时间 16:00 提前截单；2026年12月25日（周五 · 圣诞节）与 2027年1月1日（周五 · 元旦）全天暂停换汇与打款，期间照常接单锁价排队并顺延至下个工作日 09:30 起按序批付。在收款信息填写体验上，页面支持最多本机保存 5 张常用大陆储蓄卡实名 5 项（仅存于用户本人设备浏览器本地存储，不上传第三方共享库），前台以脱敏胶囊展示并支持一键填入、两步防误删及浏览器/密码管理器标准自动填充（共用设备可取消勾选「记住收款卡到本机」）。
+### 三、24 小时合规到账时效、3 次自助改绑定姓名、英文回执与创世 50% 返佣（2026-12-23 更新）
+1）24 小时合规打款时效：接正规持牌合规结汇渠道方通知，因每笔订单均制作并核验对应合规文件以保障银行直付不冻卡，2026-12-23 起人民币打款时效更新为「24 小时以内」（工作日北京时间 09:30–18:30 一般当天处理出款；夜间、周末及节假日照常 24 小时锁价排队，下个工作日 09:30 起按顺序处理）。遇法定节假日：2026年12月24日与12月31日 16:00 提前截单，12月25日与2027年1月1日全天暂停换汇打款并自动顺延。2）3 次免费自助修改绑定姓名与银联 62 一类卡校验：每枚自注册 .ailgns 域名累计赠送 3 次 0 Gas 免费签名修改绑定中文姓名机会（页内拦截繁体字并提供一键转简体，拦截外币/信用卡，仅收大陆银联 62 开头个人一类储蓄卡；打款中锁定、银行退单则可立即免费更正）。3）英文合规结汇与汇款回执及全链路隐私脱敏：订单到账完结后自动推送站内信并生成隐私脱敏英文回执（FX Settlement & Remittance Receipt，不含区块链或域名信息，支持打印 PDF / 下载 HTML / 复制文本），工单与后台全程脱敏隐藏完整姓名、身份证、手机号与卡号。4）创世域名二级代理返佣（2026-12-22 上线）：持有 ≥1 枚有效未销毁创世 .ailgns 域名即可生成专属推广链接，享平台净服务费利润 50%（一级直推 30% + 二级团队 20%，满 20 DAI 自助 0 Gas 提现 Anubis DAI，内置反自推校验）。
 
 ### 四、创世域名全站「黑金黑卡 · 土豪金」标识与三站独立边界
 与合规出金资格同步升级的还有 2026-12-17 上线的创世域名全站视觉识别体系：当钱包设置的主域名为全站前 10,000 枚付费铸造且尚未销毁的创世 .ailgns 域名时，在 OTC 担保挂单簿、闪兑实时吃单深度、吃单确认弹窗、合规人民币出金、荣耀榜（#/rank）、手续费周榜、预言家、创世分红榜及中文账本（#/scan）等全场景自动升级为「黑金黑卡 + 烫金亮字 + 皇冠/段位徽章 + 永久 #创世编号」，普通 .ailgns 域名保持经典蓝色，一眼区分身份；一旦某枚创世域名被转入黑洞地址（0x000...dEaD）永久销毁，即刻停止展示黑金标识且链上不可逆恢复。用户应牢记三站独立协同边界：在 lgnswiki.org 核查百科机制与防骗红线，在 anubispulse.com 核验链上实时价格与池深，最终仅在 https://ailgns.dev 钱包签名执行，切勿相信任何私聊「内部通道绕过假期」或「付费恢复创世编号」的诈骗话术。 此外自 2026-12-18 起，ailgns.dev 已彻底下线 IP 归属与连接地区采集，任何私聊索要“IP 白名单保证金”均为诈骗；截至 2026-12-21 16:30 UTC（Epoch 13，区块 #22,243,789），AiLGNS 报价 $930.51（AiLGNS/DAI TVL 约 $8,178.16 万）、OTC 累计成交 9,835 笔省费 $1,939,392.29，实时指标可在 https://anubispulse.com/zh/ 公开核对。
@@ -798,14 +821,14 @@ Summary: 当 Anubis 官方公共节点（rpc.anubispace.org）在每日北京时
 ### 一、为什么钱包会卡顿？官方 RPC 与备用专线（rpc.ailgns.dev）机制
 Anubis 公链（Chain ID 6714 / 0x1a3a）在每日高并发窗口易出现官方公共节点 rpc.anubispace.org 响应超时或交易广播排队。打开 https://ailgns.dev/#/rpc 或 https://ailgns.dev/#/power 后，页面内置只读指纹探针（向只读探针地址发送模拟调用）会自动检测钱包后台当前实际连接的是官方节点还是社区备用节点 https://rpc.ailgns.dev 。须注意三项技术事实：1）RPC 节点仅负责读取链上状态与广播本地已签名的原始交易，无法触碰助记词或私钥；2）出于安全防护，MetaMask、OKX Wallet、TokenPocket、Bitget Wallet 通常禁止网页一键覆盖已存在的 Chain ID 6714 网络 RPC，因此点击切换后须按页面展开的 3 步教程在钱包网络设置中手动替换并保存，切回页面即自动变绿验证；3）针对部分欧易（OKX）钱包版本首次连接报错「不支持该网络」却未弹出加链窗口的问题，2026-12-15 全站切链已升级：统一兼容中文/非 4902 错误码、在 blockExplorerUrls 中传入干净根域名 https://ailgns.dev 并支持精简降级参数与加链后自动补切；若因使用欧易 AA 智能账户或观察钱包仍无法自动添加 6714 自定义链，须切换回普通「助记词/私钥 EVM 钱包」，在网络列表点「自定义网络 → 添加网络」手动填写（网络名 Anubis、RPC https://rpc.anubispace.org 或备用 https://rpc.ailgns.dev 、链 ID 6714、币种 DAI、浏览器 https://ailgns.dev ）并用 App 内置发现/DApp 浏览器重开站点（勿用外部浏览器扫码连自定义链）。切勿添加任何私人聊天发来的未知 RPC 地址。
 
-### 二、区分正常 EIP-7702 智能账户与恶意 EIP-7702 自动扫币合约
-部分钱包 App 在更新后会自动将普通 EOA 地址升级为 EIP-7702 智能账户，导致不能直接向自身发送带附加数据的 0 DAI 转账（例如每日预言家链上提交会提示交易被拒绝）；此时在 https://ailgns.dev/#/oracle 切换「0 Gas 签名提交」即可正常参评。与之截然不同的是恶意 EIP-7702 扫币委托：一旦助记词泄露或被钓鱼站诱导签署恶意 7702 委托（例如已被安全档案标记的合约 0xdd849b61783dec0c669c4448b5ae23546f7763c3，曾导致受害钱包在 12 秒内被自动扫走 25,000 LGNS），任何后续转入该钱包的 DAI Gas 或代币都会被脚本瞬间转空。遇到此类情况切勿再往旧钱包转入 Gas 自救；自 2026-12-10 起，ailgns.dev/#/lpmatch 已上线被盗钱包防盗黑名单与 EIP-7702 恶意扫币合约实时拦截，在退款核验阶段检测到异常即冻结自动原路退币并保留资产待工单核实处置。 自 2026-12-12 起，#/feedback 工单与右上角 #/inbox 站内信已全面升级为「24×7 全云端一单一结 + 进展实时推送」（常规咨询与链上核查约 1–2 分钟内回复，状态变更实时推送站内信与已绑定 DeBox 私信）。
+### 二、2026-12-24 EIP-7702 智能钱包全面放行与恶意扫币防盗区分
+部分钱包 App 升级后会将普通 EOA 地址扩展为 EIP-7702 智能账户。早期规则曾对部分 EIP-7702 委托弹窗拦截或要求签署自担风险声明；自 2026-12-24 起，https://ailgns.dev/ 已全面取消对 EIP-7702 智能钱包的自动拦截——在 LP 拼车（#/lpmatch 原路退款、541 分红领取、我的份额）与幸运随机空投（#/lucky）中均直接放行，不再弹出 7702 拦截警告或要求提交自担风险声明（若每日预言家 0 DAI 自转报错，仍可切用 0 Gas 签名提交）。与此同时，原有「被盗钱包主动报失防盗冻结黑名单」与「🛡️ 资产代抢（#/rescue）」完整保留：若助记词/私钥泄露或被诱导签署了已知恶意 EIP-7702 自动扫币合约（例如已核实黑名单合约 0xdd849b61783dec0c669c4448b5ae23546f7763c3，会在数秒内转走入账 DAI 与代币），切勿继续往旧地址充 Gas，请第一时间通过 https://ailgns.dev/#/feedback 提交工单申请防盗冻结拦截，并可使用资产代抢或将剩余安全资产迁入全新助记词钱包。
 
 ### 三、PowerLedger 官方算力放额与抢算力（#/power）链上规则
 AWAKE HELIX 官方算力合约 PowerLedger（0x9e68f61e2615cc1d2c4a2d0026bfc1ebfdf68c1b，辅助只读合约 PowerLedgerLens 0xa69a60b8d97d43031c00f16742eb6989553796fc）每天于北京时间 00:00 与 12:00 整点各释放 1,000,000 DAI 算力额度（全天合计 2,000,000 DAI），通常在 1 分钟内满额并触发合约英文报错 PowerLedger: daily DAI deposit cap reached。关键机制包括：1）本人直调原则：合约入口 participate(uint256) 将算力永久绑定到签名发送方 msg.sender，第三方代抢合约无法替他人地址代领或代持算力；2）预授权加速：提前在 https://ailgns.dev/#/power 对官方 PowerLedger 合约完成 ERC-20 DAI（0x83fd06f0846d9d90b3016bf670efe2e0b11cde14）额度授权可省去开抢时 5–10 秒弹窗；3）高 Gas 优先级：rpc.ailgns.dev 已放开单笔最高 20 DAI Gas 上限，支持 500 至 6,000 gwei（6,000 gwei 单次实付约 1.38 DAI）优先打包档位。
 
 ### 四、防失联链上公告牌（AilgnsDomainBeacon）与只读核验
-为防止极端网络波动或域名解析异常导致用户误入搜索引擎高仿钓鱼站，社区桌面应用壳页（https://ailgns.dev/#/app）内置四层寻址机制，其中第二层直接通过公链节点只读查询无资金链上公告牌合约 AilgnsDomainBeacon（0x88258ef74f372a65b64b0552046d2331623b105c）。无论从哪一条渠道获取交易哈希或合约状态，均建议先在独立社区账本 https://ailgns.dev/#/scan 进行零连接只读查验，同时在独立数据站 https://anubispulse.com/ 核对当前网络区块高度与池子实时指标。 （截至 2026-12-21 16:30 UTC Epoch 13，Anubis 主链参考区块高度已达 #22,243,789，可随时对比区块同步高度以确认本地钱包 RPC 是否处于最新主链。）
+为防止极端网络波动或域名解析异常导致用户误入搜索引擎高仿钓鱼站，社区桌面应用壳页（https://ailgns.dev/#/app）内置四层寻址机制，其中第二层直接通过公链节点只读查询无资金链上公告牌合约 AilgnsDomainBeacon（0x88258ef74f372a65b64b0552046d2331623b105c）。无论从哪一条渠道获取交易哈希或合约状态，均建议先在独立社区账本 https://ailgns.dev/#/scan 进行零连接只读查验，同时在独立数据站 https://anubispulse.com/ 核对当前网络区块高度与池子实时指标。 （截至 2026-12-23 16:40 UTC Epoch 13，Anubis 主链参考区块高度已达 #22,417,130，可随时对比区块同步高度以确认本地钱包 RPC 是否处于最新主链。）
 
 Q: 为什么点了「一键切换私人节点」后，MetaMask 或 OKX 还是连在旧节点？
 A: 主流钱包出于安全策略会阻止网页脚本静默覆盖已保存网络的 RPC 地址。请复制 https://rpc.ailgns.dev ，打开钱包的 Anubis（Chain ID 6714）网络设置手动替换 RPC 并保存，切回 https://ailgns.dev/#/rpc 后页面探针会自动检测变绿。
@@ -1328,8 +1351,11 @@ A: 2026-12-22 升级后，填写繁体姓名会在框下自动提示并支持「
 - **Unified Lucky Random Airdrop Pool (#/lucky)**: 2026-12-21 上线的全站唯一合并空投奖池（替代原免费空投、创世签到分红与 OTC 周榜，公开地址 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2）：按 7 维生态权重（创世域名 +3/+4、近 30 天 OTC +2/+3、VIP +2/+4、App 打卡 +2、LP 拼车 +2、.ailgns 主域名 +1、有效好友邀请 +2/人最高 +6）0 Gas 免费入池，采用 SHA-256 快照与未来第 +30 区块哈希公开抽签（30% 锦鲤大奖 + 70% 随机普照），中奖 7 天内绑定主域名并上传 DeBox 宣传帖截图，<= 30 DAI 经 AI 视觉秒审自动在 OTC 买成 AiLGNS 发放。
 - **合规出金 1 域名 1 姓名与银联 62 一类卡规则**: https://ailgns.dev/#/cnh 实行的双重合规防线：付款钱包须亲手新注册并持续持有至少 1 枚 .ailgns 域名，且 1 枚自注册域名永久仅绑定 1 个大陆简体中文姓名；收款卡须为同姓名本人 16–19 位中国大陆银联 62 开头个人一类储蓄卡（自动拦截信用卡、外币卡与繁体字姓名，暂不支持人民币直接入金买币）。
 - **涡轮复投 3.5% 二次阈值成本 (Reinvest Threshold Fee)**: 收益计算器（#/calc）与 LP 拼车（#/lpmatch）中对复合再投资环节的数学建模参数：它绝不从初始投入本金里直接扣除，仅当每日产出累计达到 100 ÷ (1 - 0.035) ≈ 103.627 DAI 复投阈值时，从收益产出中扣除约 3.627 DAI 用于覆盖涡轮解锁及再次加池成本，余下 100 DAI 净额并入复利本金。
+- **多链高危授权一键检测与清零 (#/revoke · Butter Router V3)**: 针对 2026-12-24 第三方 Butter Network Router V3.0（0xEE030ec6F4307411607E55aCD08e628Ae6655B86）与 V3.1（0xee0319cf0bca5d09333f9f6277743e8de31bd69a）历史授权盗币事件的免费只读排查工具（https://ailgns.dev/#/revoke）：免连钱包免签名并发扫描 Polygon/BSC/ETH/Arbitrum/Base/Optimism 六链及自定义代币，遵循 RPC 超时不误报安全的 Fail-Closed 原则，并提供标准链上 approve(spender, 0) 撤销与归零复核；Anubis 公链（6714）未部署该合约、完全不受影响。
+- **.ailgns 域名批量转移合约 (AilgnsNameBatchTransfer)**: 2026-12-23 部署于 Anubis 主网（合约 0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5）的开源、无管理员、不可升级零托管批量转移合约，0 平台手续费、仅付少量链上 Gas。支持「1 对 1 钱包搬家（单笔原子转移最多 50 枚）」与「1 对多团队分发（单次粘贴最多 200 条、按批 50 枚分发）」，并内置前端+链上双重主名字防误转锁定、42 位防投毒高亮及 safeTransferFrom 防锁死校验。
 
 ## Anti-Scam Threat Profiles
+- **假冒「Butter Network 漏洞赔付 / 紧急签名撤权」钓鱼诈骗（2026-12-24 突发事件次生骗局）** (critical): 2026-12-24 第三方跨链协议 Butter Network Router V3.0（0xEE030ec6F4307411607E55aCD08e628Ae6655B86）遭历史授权盗币后，诈骗分子立刻在私聊与假公告群伪造「Butter 官方赔付申领 / 一键免 Gas 撤权」钓鱼页面，诱骗惊慌用户连接钱包签署 Permit2、ERC-20 无限 approve 或 setApprovalForAll 签名，借「撤权」之名二次洗劫剩余资产与 Anubis 链代币。 防骗核验：① 独立工具站 https://ailgns.dev/ 从未接入 Butter Network，Anubis 公链（6714）未部署该合约、完全安全；② 自查历史授权一律使用只读免签名的 https://ailgns.dev/#/revoke（粘贴 0x 地址或 .ailgns 即可查 Polygon/BSC/ETH/Arb/Base/OP 六链），真正的撤销交易在钱包弹窗中必须且仅显示向原代币合约调用 approve(spender, 0)（数量为 0），绝不会要求签 Permit 离线消息、转账或把授权改给未知新地址。
 - **假冒「#/lucky 付费加签代抽 / 旧周榜分红紧急抢提」与「域名市场假 setApprovalForAll 盗转 NFT」诈骗** (high): 随着 2026-12-21 上线统一奖池「幸运随机空投（#/lucky）」并停办原免费空投/创世签到分红/周榜，以及域名市场新增首次挂单黄色「未知 NFT 合集」安全说明，诈骗分子借机在私聊诱导用户：① 谎称交钱可「后台改写 #/lucky 权重或内部抢领已停办的旧 #/bonus/#weekly 余款」；② 伪造与官方市场 0xcb36…9a7e 相似的钓鱼页面，诱骗用户签署恶意 ERC-721 setApprovalForAll 一次性盗走钱包内全部创世与普通 .ailgns 域名。 防骗核验：① #/lucky 唯一公开奖池为 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2，入池、App 打卡与领奖均为 0 Gas 签名且严禁转账，7 维权重全链上/客观核验无法付费篡改；② 首次挂卖 .ailgns 域名时务必核对钱包授权合约地址完全等于 0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e，并在 https://ailgns.dev/#/scan/~/appr 定期检查与撤销不再使用的 NFT/ERC-20 授权。
 - **假冒「Anubis 生态同名仿冒新币 / 假池高卖税蜜罐」群聊引流钓鱼诈骗** (high): 部分诈骗分子在外部群聊或私聊中批量创建与 AiLGNS、LGNS、gLGNS 或热门美股 RWA 相同代号的伪造合约，利用短期拉盘截图诱骗用户在未知第三方 DEX 页面盲目按代币符号搜币买入，实则对方合约自带 50%–100% 隐形卖出税或黑名单锁死无法卖出。 防骗核验：① 切勿仅凭代币缩写买卖陌生币，务必先在 https://ailgns.dev/#/chart（Anubis 看盘，自动拦截同名非官方仿冒假盘并提示卖税体检）或只读账本 https://ailgns.dev/#/scan 核对真实 0x 合约地址；② 真实 AiLGNS（0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB）、LGNS 与 gLGNS 请优先在 https://ailgns.dev/#/otc 担保盘口交易以避开 DEX 高卖税；③ 发现误授权陌生路由合约时，立即在 https://ailgns.dev/#/scan/~/appr 免费撤销授权。
 - **假冒「CNH V2 清算退回 DAI / 银行卡退票重付手续费」私聊钓鱼诈骗** (high): 随着 2026-12-21 合规人民币出金（#/cnh）升级 V2 零垫资高并发清算合约 AilgnsCnhGaleSweeperV2（0xBF96...4931）并明确「DAI 到账后不可逆实时结汇、不支持退回 DAI」，部分骗子在群聊或私信冒充结汇客服，谎称「交验证费可从 V2 合约手动拦截退回 DAI」或「银行卡退票需先往个人地址补转 DAI 重付手续费」，诱导用户转账或签署恶意授权。 防骗核验：① 链上验真 DAI 到账后即刻进入不可逆实时结汇流程，任何人无法从无管理员的 AilgnsCnhGaleSweeperV2（0xBF962402Ffeb49E695d22b53bFea421b94594931）拦截退回 DAI；② 若因银行卡限额/状态异常退票，仅需联系官方客服更换本人名下其它储蓄卡重付人民币，绝无任何“退票重付手续费”或“退 DAI 保证金”；③ 核验合约请仅通过只读账本 https://ailgns.dev/#/scan 。

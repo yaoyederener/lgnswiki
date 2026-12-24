@@ -789,6 +789,20 @@
           "name": "涡轮复投 3.5% 二次阈值成本 (Reinvest Threshold Fee)",
           "description": "A mathematical compounding parameter in the calculator (#/calc) and LP Carpool (#/lpmatch): never deducted from initial principal, the 3.5% reinvest cost triggers only when harvested yield reaches 100 / (1 - 0.035) ≈ 103.627 DAI, deducting ~3.627 DAI for Turbine and re-pairing overhead while compounding 100 DAI net.",
           "url": "https://lgnswiki.org/en/glossary/#calc-reinvest-35pct-threshold"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "butter-v3-multichain-revoke",
+          "name": "多链高危授权一键检测与清零 (#/revoke · Butter Router V3)",
+          "description": "A free read-only multi-chain scanner and standard approve(spender, 0) revoker (https://ailgns.dev/#/revoke) built in response to the 2026-12-24 Butter Network Router V3.0 (0xEE030ec6F4307411607E55aCD08e628Ae6655B86) & V3.1 (0xee0319cf0bca5d09333f9f6277743e8de31bd69a) approval exploit. Scans Polygon, BSC, Ethereum, Arbitrum, Base, and Optimism plus custom tokens under strict fail-closed rules and post-tx allowance=0 verification; Anubis Chain (6714) has zero exposure.",
+          "url": "https://lgnswiki.org/en/glossary/#butter-v3-multichain-revoke"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns-name-batch-transfer",
+          "name": ".ailgns 域名批量转移合约 (AilgnsNameBatchTransfer)",
+          "description": "An open-source, admin-less, non-upgradeable, zero-custody batch NFT transfer contract on Anubis Mainnet (0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5, deployed 2026-12-23) with 0 platform fee. Supports 1-to-1 wallet migration (up to 50 .ailgns domains per atomic tx) and 1-to-many distribution (up to 200 rows pasted, dispatched in batches of 50) with primary-name transfer locks and safeTransferFrom recipient checks.",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns-name-batch-transfer"
         }
       ]
     }

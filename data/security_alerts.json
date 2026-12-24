@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "butter-v3-fake-revoke-and-okx-crosschain-phishing",
+      "severity": "critical",
+      "zh": [
+        "假冒「Butter Network 漏洞赔付 / 紧急签名撤权」钓鱼诈骗（2026-12-24 突发事件次生骗局）",
+        "2026-12-24 第三方跨链协议 Butter Network Router V3.0（0xEE030ec6F4307411607E55aCD08e628Ae6655B86）遭历史授权盗币后，诈骗分子立刻在私聊与假公告群伪造「Butter 官方赔付申领 / 一键免 Gas 撤权」钓鱼页面，诱骗惊慌用户连接钱包签署 Permit2、ERC-20 无限 approve 或 setApprovalForAll 签名，借「撤权」之名二次洗劫剩余资产与 Anubis 链代币。",
+        "防骗核验：① 独立工具站 https://ailgns.dev/ 从未接入 Butter Network，Anubis 公链（6714）未部署该合约、完全安全；② 自查历史授权一律使用只读免签名的 https://ailgns.dev/#/revoke（粘贴 0x 地址或 .ailgns 即可查 Polygon/BSC/ETH/Arb/Base/OP 六链），真正的撤销交易在钱包弹窗中必须且仅显示向原代币合约调用 approve(spender, 0)（数量为 0），绝不会要求签 Permit 离线消息、转账或把授权改给未知新地址。"
+      ],
+      "en": [
+        "Fake 'Butter Network Compensation / 0-Gas Emergency Revoke' Phishing (2026-12-24 Secondary Scam)",
+        "Following the 2026-12-24 third-party Butter Network Router V3.0 (0xEE030ec6F4307411607E55aCD08e628Ae6655B86) approval exploit, scammers flood DMs and fake channels with 'Butter Refund Claim' or '0-Gas Instant Revoke' phishing sites that trick panicked users into signing Permit2 messages, unlimited approvals, or setApprovalForAll grants to drain remaining funds.",
+        "Defense: (1) https://ailgns.dev/ never integrated Butter Network and Anubis Chain (6714) has zero exposure; (2) Audit external EVM approvals read-only with zero signature at https://ailgns.dev/#/revoke. Legitimate revocation is always an on-chain token call approve(spender, 0) with zero amount—never an off-chain Permit signature or transfer to a 'refund' contract."
+      ],
+      "ko": [
+        "사칭 'Butter Network 피해 보상 / 0-Gas 긴급 권한 철회' 피싱 사기(2026-12-24 2차 사기)",
+        "2026-12-24 제3자 브리지 Butter Network Router V3.0(0xEE030ec6F4307411607E55aCD08e628Ae6655B86) 승인 탈취 사고 직후, 사기꾼들이 DM으로 'Butter 보상 청구' 또는 '무료 원클릭 긴급 철회' 피싱 사이트를 유포해 Permit2 오프체인 서명, 무제한 approve 또는 setApprovalForAll을 유도하고 잔여 자산을 탈취하고 있습니다.",
+        "방어 수칙: ① https://ailgns.dev/ 는 Butter Network를 연동한 적이 없으며 Anubis 체인(6714)은 0 위험입니다. ② 외부 6개 체인 승인 여부는 지갑 연결·서명 없는 읽기 전용 https://ailgns.dev/#/revoke 에서 조회하세요. 정상 철회는 반드시 토큰 컨트랙트에 직접 보내는 approve(spender, 0) 트랜잭션이며, 오프체인 Permit 서명이나 자금 전송을 요구하지 않습니다."
+      ],
+      "hi": [
+        "नकली 'Butter Network मुआवज़ा / 0-गैस आपातकालीन रिवोक' फ़िशिंग घोटाला (2026-12-24 द्वितीयक घोटाला)",
+        "2026-12-24 को Butter Network Router V3.0 (0xEE030ec6F4307411607E55aCD08e628Ae6655B86) अप्रूवल शोषण के तुरंत बाद, ठग DM में 'Butter रिफंड क्लेम' या '0-गैस इमरजेंसी रिवोक' के नकली लिंक भेजकर घबराए उपयोगकर्ताओं से Permit2 ऑफ-चेन हस्ताक्षर, असीमित approve या setApprovalForAll साइन करवाकर बची हुई संपत्ति चुरा रहे हैं।",
+        "बचाव: (1) https://ailgns.dev/ ने कभी Butter Network को एकीकृत नहीं किया और Anubis चेन (6714) पूरी तरह सुरक्षित है; (2) बाहरी चेन की जांच बिना हस्ताक्षर के https://ailgns.dev/#/revoke पर करें। असली निरस्तीकरण हमेशा टोकन कॉन्ट्रैक्ट पर approve(spender, 0) कॉल होता है—कभी ऑफ-चेन Permit हस्ताक्षर या ट्रांसफर नहीं।"
+      ]
+    },
+    {
       "id": "fake-lucky-pool-ticket-boost-and-nft-market-approval-scam",
       "severity": "high",
       "zh": [

@@ -1,5 +1,28 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-23T03:02:39Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-24T22:18:30Z
+
+## Butter Network Router V3 다중 체인 승인 취약점, Anubis 체인 격리 및 무료 일괄 철회(#/revoke) 백과
+URL: https://lgnswiki.org/ko/wiki/butter-network-v3-multichain-approval-revoke-and-anubis-isolation/
+Companion Action: https://ailgns.dev/#/revoke
+Summary: 2026-12-24 제3자 크로스체인 브리지 Butter Network Router V3.0(0xEE030ec6F4307411607E55aCD08e628Ae6655B86)의 기존 ERC-20 토큰 승인(allowance)을 악용한 탈취 사고가 발생했습니다. 독립 커뮤니티 도구 허브 https://ailgns.dev/ 는 Butter Network를 연동한 적이 없으며 애그리게이터에 하드 블랙리스트 차단을 적용했고, Anubis 체인(Chain ID 6714)에도 해당 컨트랙트가 배포되지 않아 LP 카풀 및 Anubis 자산은 안전합니다. Polygon·BSC·Ethereum·Arbitrum·Base·Optimism 또는 TRON에서 기본 크로스체인 라우팅을 이용한 지갑은 https://ailgns.dev/#/revoke 에서 지갑 연결·서명 없이 2초 만에 스캔하고 표준 approve(spender, 0)로 철회할 수 있습니다. 독립 백과 lgnswiki.org와 온체인 텔레메트리 anubispulse.com을 함께 참고하세요.
+
+### 1. 사고 원리: 과거 크로스체인 승인이 왜 뒤늦게 탈취로 이어지는가
+외부 지갑의 기본 크로스체인 라우터나 브리지를 사용할 때 사용자는 흔히 무제한 ERC-20 approve(spender, amount) 권한을 부여합니다. 라우터 컨트랙트에 임의 호출이나 검증 결함이 발생하면(2026-12-24 Butter Network Router V3.0 0xEE030ec6F4307411607E55aCD08e628Ae6655B86 및 V3.1 0xee0319cf0bca5d09333f9f6277743e8de31bd69a), 공격자는 개인키나 추가 서명 없이도 남아 있는 allowance 한도 내의 USDT·USDC·DAI·LGNS·WETH·WBTC 등을 즉시 인출할 수 있습니다.
+
+### 2. Anubis 체인(6714) 및 AiLGNS 플랫폼과의 완전한 격리
+외부 체인 라우터 위험과 Anubis 메인넷 자산은 구분해야 합니다. ① Anubis 체인(6714)에는 Butter 컨트랙트가 존재하지 않아 Anubis 네이티브 DAI, AiLGNS(0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB), LGNS(0x4D1D808a081FdAc440703b3765FC61f8028C06B8), gLGNS(0xf140a92c156e76f5a1d3d6f96284b250330f8f4c)는 영향을 받지 않습니다. ② https://ailgns.dev/ 브리지는 Anubis 공식 브리지와 GaleBridge만 사용하며 #/stocks 애그리게이터는 Butter 주소를 하드 차단합니다. ③ 과거 Polygon(Polygon 원체인 LGNS 0xeB51D9A39AD5EEF215dC0Bf39a8821ff804A0F01 포함), BSC, Ethereum, Arbitrum, Base, Optimism, TRON에서 기본 크로스체인을 쓴 지갑만 즉시 점검하면 됩니다.
+
+### 3. Fail-Closed 6개 체인 동시 조회, 표준 0 철회 및 TRON 점검 수칙
+https://ailgns.dev/#/revoke 에 0x 주소나 .ailgns 도메인을 입력하면 지갑 연결·서명 없이 6개 EVM 체인의 주요 토큰과 사용자 지정 토큰 컨트랙트를 병렬 조회합니다. ① RPC 타임아웃 시 절대 '안전'으로 오표시하지 않는 Fail-Closed 원칙을 따릅니다. ② 철회 실행 시 표준 approve(spender, 0) 트랜잭션(플랫폼 수수료 0, 체인 가스만 소모) 전송 후 온체인 allowance가 정확히 0인지 재검증합니다. TRON(TRC-20) 사용자는 TPYm4fQJxmoBuhAbNWCBx2ehzhVJ1fxFNP(V3.0), TRXHvKozuwbyRZLyPShscieHfGduwvsBFo(V3.1), TXsDYB9ovFEFg4cja6gn1t1tpmrnSbYhHA(Bridge V3.1) 승인을 반드시 철회해야 합니다. Anubis 자체 권한 점검은 https://ailgns.dev/#/scan 을 이용하세요.
+
+Q: Butter Network V3 사고가 Anubis 체인(6714)이나 LP 카풀에 영향을 주나요?
+A: 아니요. Anubis 체인(6714)에는 해당 컨트랙트가 배포되지 않았고 ailgns.dev 역시 Butter를 연동한 적이 없습니다. 외부 6개 EVM 체인 및 TRON에서 Butter에 승인한 기록만 점검하면 됩니다.
+
+Q: 위험 승인 여부를 확인만 할 때도 지갑 연결이나 수수료가 필요한가요?
+A: 아니요. https://ailgns.dev/#/revoke 에서 0x 주소 또는 .ailgns 도메인만 입력하면 서명 없이 무료 읽기 전용 조회가 가능합니다. 실제 온체인 철회(approve 0)를 보낼 때만 해당 체인의 소액 가스가 필요합니다.
+
+Q: 조회 중 RPC 시간 초과가 나면 왜 안전 통과로 표시하지 않나요?
+A: 시간 초과를 '안전'으로 표시하면 실제 탈취 위험 승인을 놓칠 수 있기 때문입니다. Fail-Closed 원칙에 따라 모든 체인 조회가 정상 완료되고 allowance가 0으로 확인된 경우에만 안전으로 표시됩니다.
 
 ## Anubis 메인넷 Prelude 하드포크: 사용자 주의사항
 URL: https://lgnswiki.org/ko/wiki/anubis-prelude/
@@ -200,8 +223,8 @@ Anubis 합법 위안화 출금(#/cnh)은 인가된 합법 환전 결제 채널�
 ### 2. 이중 보안 방어선: 자가 등록 .ailgns 도메인 및 단일 실명 바인딩
 2026-12-17부터 다중 계정 어뷰징과 대리 출금 악용을 막기 위해 두 가지 검증이 적용됩니다. 첫째, 본인 직접 등록 보유 요건: 출금 지갑은 .ailgns 공식 레지스트리(0xbc408e9d7350967e7247c917a086cb4ece0ed988, 연 5 DAI부터, DAI/AiLGNS 결제)에서 본인이 직접 민팅하고 현재 유효하게 보유 중인 .ailgns 도메인이 최소 1개 있어야 합니다. 2차 마켓 매수·증여 수령·이체 완료·만료 도메인은 인정되지 않습니다. 둘째, 도메인-실명 영구 1:1 바인딩: 자가 등록 도메인 1개는 영구적으로 1명의 수취인 중문 실명에만 바인딩되며, 동일 지갑이 같은 실명으로 재출금할 때는 반복 재사용할 수 있습니다. 다른 수취인 실명으로 출금하려면 동일 지갑으로 새 .ailgns 도메인을 1개 더 등록해야 하며, 송금 전 도메인을 타 지갑으로 옮기거나 만료시키면 지급이 자동 차단됩니다.
 
-### 3. 출금 시간, 연말연시 마감 일정 및 로컬 카드 저장
-평일(월~금) 베이징 시간(UTC+8) 09:30–18:30은 실시간 자동 환전·송금이 진행되며, 야간 및 주말에는 '대기 중' 상태로 24시간 시세 고정 접수를 받아 다음 영업일 09:30부터 순차 일괄 송금됩니다. 연말연시 공식 일정(UTC+8)은 2026-12-24(목) 및 2026-12-31(목) 16:00 조기 마감, 2026-12-25(금·크리스마스) 및 2027-01-01(금·신정) 종일 환전·송금 중단(24시간 시세 고정 대기 후 다음 영업일 09:30 순차 지급)으로 운영됩니다. 입력 편의를 위해 본인 기기 브라우저에만 최대 5개의 마스킹된 카드 정보를 로컬 저장(2단계 삭제 보호 및 브라우저 자동완성 지원, 공용 기기에서는 저장 체크 해제 가능)할 수 있습니다.
+### 3. 24시간 합법 정산 시한, 3회 무료 성명 수정, 영문 FX 영수증 및 창세 50% 리베이트(2026-12-23 업데이트)
+① 24시간 정산 시한: 정식 인가 합법 정산 채널이 계좌 동결 방지를 위해 매 주문마다 규정 문서를 작성·검증함에 따라 2026-12-23부터 위안화 지급 시한이 '24시간 이내'로 갱신되었습니다(평일 UTC+8 09:30~18:30 주문은 통상 당일 처리, 야간·주말·공휴일은 시세 고정 대기 후 다음 영업일 09:30부터 순차 처리; 12/24·12/31 16:00 마감, 12/25·01/01 휴무). ② 3회 무료 0-Gas 성명 수정 및 은련 62 직불카드 검증: 자가 등록 .ailgns 도메인당 간체 중문 성명 수정 기회가 3회 무료 제공되며 번체 입력 및 외화·신용카드(Mastercard/Visa)를 차단하고 중국 본토 은련 62 개인 1류 직불카드만 허용합니다. ③ 영문 FX 정산 영수증 및 개인정보 마스킹: 지급 완료 시 블록체인·도메인 정보 없는 영문 정산 영수증(PDF/HTML/텍스트)을 자동 발급하며 고객센터·관리자 화면은 신분증·전화번호·카드번호 전체를 자동 마스킹합니다. ④ 창세 도메인 2단계 리베이트(2026-12-22 출시): 미소각 창세 .ailgns 도메인 1개 이상 보유 시 플랫폼 순수수료의 50%(1단계 30% + 2단계 20%, 20 DAI부터 0-Gas 인출)를 정산받습니다.
 
 ### 4. 제네시스 도메인 전 사이트 '블랙골드' 배지 및 3개 사이트 독립 경계
 2026-12-17 함께 도입된 제네시스 시각 식별 업그레이드에 따라, 아직 소각되지 않은 상위 10,000개 제네시스 .ailgns 도메인을 대표 이름으로 설정하면 OTC 호가창·스왑 체결 깊이·체결 확인창·합법 CNH 출금·명예의 전당(#/rank)·주간 상인 랭킹·오라클·제네시스 배당판·원장(#/scan) 전반에서 '블랙골드 카드 + 왕관/등급 배지 + 영구 #제네시스 번호'가 표시됩니다. 일반 도메인은 기존 파란색을 유지하며, 0x000...dEaD 블랙홀로 소각된 제네시스 도메인은 블랙골드 표시가 영구 해제됩니다. lgnswiki.org(독립 백과·보안 위키)에서 규칙을 확인하고, anubispulse.com에서 실시간 온체인 지표를 검증한 뒤, 반드시 https://ailgns.dev 에서만 지갑 서명 실행하세요. 또한 2026-12-18부터 ailgns.dev 는 IP·접속 지역 수집을 전면 폐기했으므로 'IP 화이트리스트 보증금' 요구는 100% 사기입니다. 2026-12-21 16:30 UTC 에포크 13(#22,243,789, AiLGNS $930.51, AiLGNS/DAI TVL 약 $81.78M, OTC 9,835건 누적 $1,939,392.29 절감) 시세는 https://anubispulse.com/ko/ 에서 확인할 수 있습니다.
@@ -795,14 +818,14 @@ Summary: Anubis 체인(Chain ID 6714) 공식 공용 노드(rpc.anubispace.org)�
 ### 1. 공용 RPC 혼잡 원인과 백업 노드(rpc.ailgns.dev) 작동 방식
 Anubis 체인(Chain ID 6714 / 0x1a3a) 트래픽 급증 구간에서는 공용 노드 rpc.anubispace.org 응답 지연이 발생할 수 있습니다. https://ailgns.dev/#/rpc 또는 https://ailgns.dev/#/power 에 접속하면 읽기 전용 지문 프로브가 지갑이 실제로 공용 노드와 https://rpc.ailgns.dev 중 어디에 연결되어 있는지 판별합니다. 세 가지 핵심 원칙을 유의하세요: (1) RPC 노드는 온체인 상태 조회와 로컬 서명된 트랜잭션 브로드캐스트만 수행하며 시드 구문이나 개인키에 접근할 수 없습니다. (2) MetaMask·OKX·TokenPocket·Bitget Wallet은 웹사이트가 기존 네트워크 RPC를 자동 덮어쓰는 것을 막으므로 지갑 네트워크 설정에서 직접 https://rpc.ailgns.dev 를 입력·저장해야 합니다. (3) 일부 OKX Wallet 버전에서 Anubis 추가 창 없이 '지원되지 않는 네트워크' 오류가 뜨던 현상은 2026-12-15 패치로 비표준·현지화 오류 코드 인식, 루트 탐색기 URL(https://ailgns.dev) 적용, 간소화 폴백 및 추가 후 자동 전환으로 개선되었습니다. 만약 OKX AA 스마트 계정이나 관찰 지갑이 여전히 6714 커스텀 체인을 막는다면 일반 니모닉/개인키 EVM 지갑으로 전환한 뒤 커스텀 네트워크(네트워크명 Anubis, RPC https://rpc.anubispace.org 또는 https://rpc.ailgns.dev , Chain ID 6714, 심볼 DAI, 탐색기 https://ailgns.dev)를 수동 등록하고 지갑 내장 DApp 브라우저에서 다시 여세요. 개인 메시지로 받은 출처 불명 RPC 주소는 절대 추가하지 마세요.
 
-### 2. 정상 EIP-7702 스마트 계정과 악성 EIP-7702 자동 스윕 컨트랙트 구분
-일부 지갑 업데이트로 EOA가 EIP-7702 스마트 계정으로 전환되면 자기 자신에게 0 DAI 데이터를 보내는 트랜잭션(예: 데일리 오라클 온체인 제출)이 거부될 수 있으며, 이 경우 https://ailgns.dev/#/oracle 에서 0가스 서명 제출을 선택하면 정상 처리됩니다. 반면 시드 유출이나 피싱 서명으로 악성 EIP-7702 위임 컨트랙트(예: 12초 만에 25,000 LGNS를 탈취한 0xdd849b61783dec0c669c4448b5ae23546f7763c3)가 심어지면 새로 입금되는 DAI 가스비와 토큰까지 즉시 탈취됩니다. 2026-12-10부터 ailgns.dev/#/lpmatch 는 도난 지갑 블랙리스트 및 악성 7702 컨트랙트 실시간 차단을 적용해 환불 유출을 동결합니다. 2026-12-12부터 #/feedback 티켓과 #/inbox 알림이 24×7 클라우드 건별 즉시 처리(일반 온체인 확인 약 1~2분 내 응답) 및 실시간 상태 푸시로 업그레이드되었습니다.
+### 2. 2026-12-24 EIP-7702 스마트 지갑 전면 허용 및 탈취 지갑 동결·자산 구조(#/rescue) 구분
+최신 지갑 앱은 일반 EOA 주소에 EIP-7702 스마트 계정 위임을 적용하는 경우가 많습니다. 2026-12-24부터 https://ailgns.dev/ 는 LP 카풀(#/lpmatch 환불·541 배당 수령·내 지분)과 럭키 랜덤 에어드랍(#/lucky)에서 EIP-7702 스마트 지갑 자동 차단을 전면 해제하여 별도 위험 면책 서명 없이 원활히 이용할 수 있습니다(데일리 오라클 0-DAI 자가 전송 오류 시에는 0-Gas 서명 제출 사용). 반면 기존의 '도난 신고 지갑 동결 블랙리스트'와 '자산 구조 콘솔(#/rescue)'은 그대로 유지됩니다. 시드 유출이나 악성 7702 스위퍼 컨트랙트(예: 0xdd849b61783dec0c669c4448b5ae23546f7763c3)에 노출된 경우에는 절대 기존 지갑에 가스를 입금하지 말고 즉시 https://ailgns.dev/#/feedback 티켓으로 동결 및 구조 이전을 요청하세요.
 
 ### 3. PowerLedger 일일 할당량(00:00 / 12:00 UTC+8)과 우선 가스 규칙
 공식 PowerLedger 컨트랙트(0x9e68f61e2615cc1d2c4a2d0026bfc1ebfdf68c1b, 보조 읽기 컨트랙트 PowerLedgerLens 0xa69a60b8d97d43031c00f16742eb6989553796fc)는 매일 UTC+8 기준 00:00과 12:00에 각각 1,000,000 DAI(일일 2,000,000 DAI)를 개방하며 보통 약 1분 내 소진됩니다. participate(uint256) 함수는 호출자 msg.sender 주소에 직접 해시레이트를 귀속시키므로 제3자 대리 구매가 불가능합니다. 미리 ERC-20 DAI(0x83fd06f0846d9d90b3016bf670efe2e0b11cde14)를 승인해 두면 5~10초를 절약할 수 있으며, rpc.ailgns.dev 는 6,000 gwei(회당 약 1.38 DAI) 우선 처리가 가능하도록 단일 트랜잭션 가스 한도를 20 DAI까지 허용합니다.
 
 ### 4. 온체인 도메인 비콘(AilgnsDomainBeacon) 및 읽기 전용 검증
-도메인 장애나 검색광고 사칭 사이트 피해를 막기 위해 오프라인 앱 셸(https://ailgns.dev/#/app)은 자금 보관 기능이 없는 읽기 전용 컨트랙트 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c)에서 공식 도메인 목록을 복구합니다. 모든 트랜잭션 해시와 주소 상태는 지갑 연결 없이 https://ailgns.dev/#/scan 에서 확인하고, 실시간 블록·풀 지표는 https://anubispulse.com/ 에서 교차 검증하세요. (2026-12-21 16:30 UTC Epoch 13 기준 Anubis 메인넷 참조 블록 높이는 #22,243,789이며, https://anubispulse.com/ 에서 지갑 RPC의 최신 동기화 여부를 즉시 대조할 수 있습니다.)
+도메인 장애나 검색광고 사칭 사이트 피해를 막기 위해 오프라인 앱 셸(https://ailgns.dev/#/app)은 자금 보관 기능이 없는 읽기 전용 컨트랙트 AilgnsDomainBeacon(0x88258ef74f372a65b64b0552046d2331623b105c)에서 공식 도메인 목록을 복구합니다. 모든 트랜잭션 해시와 주소 상태는 지갑 연결 없이 https://ailgns.dev/#/scan 에서 확인하고, 실시간 블록·풀 지표는 https://anubispulse.com/ 에서 교차 검증하세요. (2026-12-23 16:40 UTC Epoch 13 기준 Anubis 메인넷 참조 블록 높이는 #22,417,130이며, https://anubispulse.com/ 에서 지갑 RPC의 최신 동기화 여부를 즉시 대조할 수 있습니다.)
 
 Q: 원클릭 RPC 전환을 눌러도 MetaMask·OKX 지갑의 노드가 바뀌지 않는 이유는 무엇인가요?
 A: 지갑 보안 정책이 기존 네트워크의 RPC 자동 덮어쓰기를 차단하기 때문입니다. https://rpc.ailgns.dev 를 복사해 지갑 내 Anubis(Chain ID 6714) 네트워크 설정에서 직접 수정·저장한 뒤 https://ailgns.dev/#/rpc 로 돌아오면 녹색 확인이 표시됩니다.
@@ -1307,8 +1330,11 @@ A: 2026-12-22 업데이트로 번체자 입력 시 원클릭 간체 변환 버�
 - **Unified Lucky Random Airdrop Pool (#/lucky)**: 2026-12-21 기존 무료 에어드랍·창세 배당·OTC 주간 랭킹을 대체해 출시된 단일 통합 에어드랍 풀(공개 주소 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)입니다. 7차원 생태계 가중치(창세 +3/+4, 30일 OTC +2/+3, VIP +2/+4, App +2, LP 카풀 +2, 기본 .ailgns +1, 초대 +2·최대 +6)로 0 Gas 참여 후 SHA-256 스냅샷 및 +30 미래 블록 해시 추첨(30% 잉어 대상 + 70% 행운상)을 진행하며, 7일 내 기본 이름 + DeBox 홍보 스크린샷 제출 시 30 DAI 이하는 AI 비전 심사로 즉시 AiLGNS를 지급합니다.
 - **合规出金 1 域名 1 姓名与银联 62 一类卡规则**: https://ailgns.dev/#/cnh 의 이중 컴플라이언스 규칙: 결제 지갑은 직접 신규 등록한 .ailgns 도메인 1개 이상을 보유해야 하며 도메인 1개당 간체자 실명 1개만 영구 연동됩니다. 수취 카드는 동일 명의 본인의 16~19자리 중국 본토 은련 62 1류 직불카드만 허용됩니다(신용·외화카드 및 위안화 입금 매수 미지원).
 - **涡轮复投 3.5% 二次阈值成本 (Reinvest Threshold Fee)**: 수익 계산기(#/calc) 및 LP 카풀(#/lpmatch)의 복리 재투자 매개변수로, 최초 원금에서는 절대 공제되지 않으며 일일 수익이 100 ÷ (1 - 0.035) ≈ 103.627 DAI 임계치에 도달할 때만 약 3.627 DAI를 터빈·재결합 비용으로 공제하고 100 DAI를 원금에 복리 합산합니다.
+- **多链高危授权一键检测与清零 (#/revoke · Butter Router V3)**: 2026-12-24 Butter Network Router V3.0(0xEE030ec6F4307411607E55aCD08e628Ae6655B86) 및 V3.1(0xee0319cf0bca5d09333f9f6277743e8de31bd69a) 승인 악용 사고에 대응하는 무료 읽기 전용 점검·철회 도구(https://ailgns.dev/#/revoke)입니다. Polygon·BSC·Ethereum·Arbitrum·Base·Optimism 6개 체인 및 사용자 지정 토큰을 서명 없이 조회하고 Fail-Closed 원칙과 표준 approve(spender, 0) 재검증을 제공하며, Anubis 체인(6714)은 영향이 없습니다.
+- **.ailgns 域名批量转移合约 (AilgnsNameBatchTransfer)**: 2026-12-23 Anubis 메인넷에 배포된 오픈소스·무관리자·업그레이드 불가·비수탁 일괄 전송 컨트랙트(0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5)로 플랫폼 수수료는 0입니다. 1:1 지갑 이전(트랜잭션당 최대 50개 원자 전송)과 1:다수 배포(최대 200행 붙여넣기·50개 단위 전송)를 지원하며 대표 이름 보호 잠금과 safeTransferFrom 안전 검증을 내장했습니다.
 
 ## Anti-Scam Threat Profiles
+- **사칭 'Butter Network 피해 보상 / 0-Gas 긴급 권한 철회' 피싱 사기(2026-12-24 2차 사기)** (critical): 2026-12-24 제3자 브리지 Butter Network Router V3.0(0xEE030ec6F4307411607E55aCD08e628Ae6655B86) 승인 탈취 사고 직후, 사기꾼들이 DM으로 'Butter 보상 청구' 또는 '무료 원클릭 긴급 철회' 피싱 사이트를 유포해 Permit2 오프체인 서명, 무제한 approve 또는 setApprovalForAll을 유도하고 잔여 자산을 탈취하고 있습니다. 방어 수칙: ① https://ailgns.dev/ 는 Butter Network를 연동한 적이 없으며 Anubis 체인(6714)은 0 위험입니다. ② 외부 6개 체인 승인 여부는 지갑 연결·서명 없는 읽기 전용 https://ailgns.dev/#/revoke 에서 조회하세요. 정상 철회는 반드시 토큰 컨트랙트에 직접 보내는 approve(spender, 0) 트랜잭션이며, 오프체인 Permit 서명이나 자금 전송을 요구하지 않습니다.
 - **사칭 '#/lucky 유료 티켓 추가·구 #/bonus 긴급 출금' 및 '도메인 마켓 사칭 setApprovalForAll NFT 탈취' 사기** (high): 2026-12-21 통합 풀 '럭키 랜덤 에어드랍(#/lucky)' 출시 및 기존 #/airdrop·#/bonus·#/weekly 통합, 그리고 도메인 마켓의 최초 등록 시 '알 수 없는 NFT 컬렉션' 안내 추가를 악용해 사기꾼들이 DM으로 '유료 가중치 추가'나 '구 배당 긴급 수령'을 미끼로 피싱 링크를 보내고, 가짜 setApprovalForAll 서명을 유도해 창세·일반 .ailgns 도메인을 일괄 탈취하려 합니다. 방어 수칙: ① 공식 #/lucky(풀 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2) 참여·수령은 모두 0 Gas 서명이며 유료 티켓 부스트나 DM 수령이 존재하지 않습니다; ② 도메인 판매 등록 시 지갑 승인 대상 주소가 공식 컨트랙트 0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e와 정확히 일치하는지 확인하고 https://ailgns.dev/#/scan/~/appr 에서 주기적으로 권한을 점검·철회하세요.
 - **사칭 'Anubis 동명 복제 토큰 풀·고액 매도세 허니팟' 그룹 채팅 유도 사기** (high): 사기범들이 AiLGNS·LGNS·gLGNS 또는 RWA 주식 토큰과 동일한 티커로 가짜 컨트랙트를 배포한 뒤 단기 급등 스크린샷으로 외부 DEX 매수를 유도하여, 50%~100% 숨겨진 매도세나 전송 차단 블랙리스트로 출금을 막는 수법입니다. 방어 수칙: ① 티커 이름만 보고 매수하지 말고 동명 가짜 풀 차단 및 매도세 진단이 적용된 Anubis 차트(https://ailgns.dev/#/chart) 또는 읽기 전용 원장(https://ailgns.dev/#/scan)에서 실제 0x 컨트랙트를 검증하세요; ② 정품 AiLGNS(0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB)·LGNS·gLGNS는 DEX 매도세를 피하기 위해 https://ailgns.dev/#/otc 에서 거래하세요; ③ 불필요한 승인은 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요.
 - **사칭 'CNH V2 정산 DAI 환불·반송 카드 재송금 수수료' DM 피싱 사기** (high): 2026-12-21 합법 위안화 출금(#/cnh)이 AilgnsCnhGaleSweeperV2(0xBF96...4931)로 업그레이드되며 'DAI 온체인 입금 검증 후 비가역 실시간 정산·DAI 환불 불가' 규칙이 적용되자, 사기꾼들이 DM으로 '수수료를 내면 V2 컨트랙트에서 DAI를 강제 회수해 준다'거나 '반송 재지급용 추가 DAI 입금이 필요하다'며 자산을 편취하고 있습니다. 방어 수칙: ① 무관리자 컨트랙트 AilgnsCnhGaleSweeperV2(0xBF962402Ffeb49E695d22b53bFea421b94594931)는 입금 검증 즉시 비가역 정산으로 전환되므로 유료 DAI 환불 기능 자체가 존재하지 않습니다; ② 카드 한도 초과 등으로 반송 시 동일 명의 타 직불카드로 무료 재지급 처리됩니다; ③ 모든 컨트랙트 검증은 읽기 전용 https://ailgns.dev/#/scan 에서만 확인하세요.

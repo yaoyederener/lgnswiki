@@ -872,6 +872,22 @@
       "en": "A mathematical compounding parameter in the calculator (#/calc) and LP Carpool (#/lpmatch): never deducted from initial principal, the 3.5% reinvest cost triggers only when harvested yield reaches 100 / (1 - 0.035) ≈ 103.627 DAI, deducting ~3.627 DAI for Turbine and re-pairing overhead while compounding 100 DAI net.",
       "ko": "수익 계산기(#/calc) 및 LP 카풀(#/lpmatch)의 복리 재투자 매개변수로, 최초 원금에서는 절대 공제되지 않으며 일일 수익이 100 ÷ (1 - 0.035) ≈ 103.627 DAI 임계치에 도달할 때만 약 3.627 DAI를 터빈·재결합 비용으로 공제하고 100 DAI를 원금에 복리 합산합니다.",
       "hi": "कैलकुलेटर (#/calc) और LP कारपूल (#/lpmatch) में रीइन्वेस्टमेंट पैरामीटर: यह कभी प्रारंभिक मूलधन से नहीं कटता, बल्कि केवल तब लागू होता है जब कमाई 100 / (1 - 0.035) ≈ 103.627 DAI के स्तर पर पहुंचती है—~3.627 DAI लागत काटकर 100 DAI मूलधन में जोड़े जाते हैं।"
+    },
+    {
+      "id": "butter-v3-multichain-revoke",
+      "term": "多链高危授权一键检测与清零 (#/revoke · Butter Router V3)",
+      "zh": "针对 2026-12-24 第三方 Butter Network Router V3.0（0xEE030ec6F4307411607E55aCD08e628Ae6655B86）与 V3.1（0xee0319cf0bca5d09333f9f6277743e8de31bd69a）历史授权盗币事件的免费只读排查工具（https://ailgns.dev/#/revoke）：免连钱包免签名并发扫描 Polygon/BSC/ETH/Arbitrum/Base/Optimism 六链及自定义代币，遵循 RPC 超时不误报安全的 Fail-Closed 原则，并提供标准链上 approve(spender, 0) 撤销与归零复核；Anubis 公链（6714）未部署该合约、完全不受影响。",
+      "en": "A free read-only multi-chain scanner and standard approve(spender, 0) revoker (https://ailgns.dev/#/revoke) built in response to the 2026-12-24 Butter Network Router V3.0 (0xEE030ec6F4307411607E55aCD08e628Ae6655B86) & V3.1 (0xee0319cf0bca5d09333f9f6277743e8de31bd69a) approval exploit. Scans Polygon, BSC, Ethereum, Arbitrum, Base, and Optimism plus custom tokens under strict fail-closed rules and post-tx allowance=0 verification; Anubis Chain (6714) has zero exposure.",
+      "ko": "2026-12-24 Butter Network Router V3.0(0xEE030ec6F4307411607E55aCD08e628Ae6655B86) 및 V3.1(0xee0319cf0bca5d09333f9f6277743e8de31bd69a) 승인 악용 사고에 대응하는 무료 읽기 전용 점검·철회 도구(https://ailgns.dev/#/revoke)입니다. Polygon·BSC·Ethereum·Arbitrum·Base·Optimism 6개 체인 및 사용자 지정 토큰을 서명 없이 조회하고 Fail-Closed 원칙과 표준 approve(spender, 0) 재검증을 제공하며, Anubis 체인(6714)은 영향이 없습니다.",
+      "hi": "2026-12-24 के Butter Network Router V3.0 (0xEE030ec6F4307411607E55aCD08e628Ae6655B86) और V3.1 (0xee0319cf0bca5d09333f9f6277743e8de31bd69a) अप्रूवल शोषण के लिए बनाया गया मुफ्त रीड-ओनली स्कैनर और मानक approve(spender, 0) निरस्तीकरण टूल (https://ailgns.dev/#/revoke)। यह Fail-Closed जांच के साथ 6 EVM चेन स्कैन करता है; Anubis चेन (6714) पूरी तरह अप्रभावित है।"
+    },
+    {
+      "id": "ailgns-name-batch-transfer",
+      "term": ".ailgns 域名批量转移合约 (AilgnsNameBatchTransfer)",
+      "zh": "2026-12-23 部署于 Anubis 主网（合约 0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5）的开源、无管理员、不可升级零托管批量转移合约，0 平台手续费、仅付少量链上 Gas。支持「1 对 1 钱包搬家（单笔原子转移最多 50 枚）」与「1 对多团队分发（单次粘贴最多 200 条、按批 50 枚分发）」，并内置前端+链上双重主名字防误转锁定、42 位防投毒高亮及 safeTransferFrom 防锁死校验。",
+      "en": "An open-source, admin-less, non-upgradeable, zero-custody batch NFT transfer contract on Anubis Mainnet (0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5, deployed 2026-12-23) with 0 platform fee. Supports 1-to-1 wallet migration (up to 50 .ailgns domains per atomic tx) and 1-to-many distribution (up to 200 rows pasted, dispatched in batches of 50) with primary-name transfer locks and safeTransferFrom recipient checks.",
+      "ko": "2026-12-23 Anubis 메인넷에 배포된 오픈소스·무관리자·업그레이드 불가·비수탁 일괄 전송 컨트랙트(0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5)로 플랫폼 수수료는 0입니다. 1:1 지갑 이전(트랜잭션당 최대 50개 원자 전송)과 1:다수 배포(최대 200행 붙여넣기·50개 단위 전송)를 지원하며 대표 이름 보호 잠금과 safeTransferFrom 안전 검증을 내장했습니다.",
+      "hi": "2026-12-23 को Anubis मेननेट पर तैनात ओपन-सोर्स, एडमिन-रहित, नॉन-अपग्रेडेबल ज़ीरो-कस्टडी बैच ट्रांसफर कॉन्ट्रैक्ट (0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5, 0 प्लेटफॉर्म शुल्क)। यह 1-टू-1 वॉलेट माइग्रेशन (प्रति एटॉमिक ट्रांजैक्शन अधिकतम 50 .ailgns डोमेन) और 1-टू-मेनी वितरण (अधिकतम 200 पंक्तियां, 50 के बैच) का समर्थन करता है।"
     }
   ]
 }
