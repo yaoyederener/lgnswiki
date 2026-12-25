@@ -1,5 +1,5 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-24T22:18:30Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-25T03:01:46Z
 
 ## Butter Network Router V3 다중 체인 승인 취약점, Anubis 체인 격리 및 무료 일괄 철회(#/revoke) 백과
 URL: https://lgnswiki.org/ko/wiki/butter-network-v3-multichain-approval-revoke-and-anubis-isolation/
@@ -1396,6 +1396,10 @@ A: 2026-12-22 업데이트로 번체자 입력 시 원클릭 간체 변환 버�
 - **가짜 "Prelude 하드포크 스냅샷 에어드롭" 및 "예언가 상위 3위 보장 대리 베팅" 사기** (high): 2026-12-20 데일리 오라클 개편과 2026-12-21 Anubis Prelude 하드포크를 악용해 사기꾼들이 "하드포크 스냅샷 클레임 / 지갑 재인증" 피싱 링크로 니모닉과 무제한 승인을 탈취하거나, 개인 메시지로 "매일 예언가 상위 3위 20 DAI 위로금 확정 예측"을 판매합니다. 방어 수칙: ① 프로토콜 하드포크에는 별도 토큰 클레임이나 스냅샷 서명 절차가 없습니다; ② 20 DAI 상위 3위 위로금은 2026-12-20부로 공식 폐지되어 소수점 4자리 완전 일치자만 100% 풀을 나눕니다; ③ 반드시 https://ailgns.dev/#/scan 에서만 읽기 전용으로 확인하고 출처 불명 링크 서명을 거부하세요.
 - **가짜 '해시레이트 대리 선점 입금' 및 DM 'LP 주소 / 도메인 대상 주소 탈취' 사기** (high): 사기꾼들은 초보자 질문을 악용해 ① 매일 00:00 / 12:00(UTC+8) 100만 DAI 해시레이트 한도를 대신 선점해 준다며 개인 송금이나 니모닉을 요구하거나, ② 개인 메시지로 가짜 '공식 LP 카풀 주소'를 전송하거나, ③ '오라클·제네시스 배당 연동'을 핑계로 .ailgns 도메인의 대상 주소를 사기꾼 지갑으로 변경·전송하도록 유도합니다. 방어 수칙: ① 공식 PowerLedger.participate(uint256)는 직접 서명한 본인 지갑에만 귀속되므로 제3자 대리 선점은 불가능하며 https://ailgns.dev/#/turbine 에서만 직접 실행하세요(수수료 0%); ② LP 카풀 유일 전용 주소(0x5b4946b040d1cc4730a54949c51bbdb622258389)는 https://ailgns.dev/#/lpmatch 및 #/scan 에서만 확인하세요; ③ 낯선 0x 주소로 도메인 대상 주소를 바꾸거나 양도하지 마세요.
 - **가짜 '위안화 직접 AiLGNS 매수 입금' 및 '가족 카드 반송 해제 수수료' 장외 사기** (high): 사기꾼들은 위안화 입출금이나 가족 계좌 사용 문의를 악용해 ① 개인 이체로 '위안화 직접 AiLGNS 대리 구매·내부 충전'을 해준다고 속여 잠적하거나 불법 자금으로 계좌 동결을 유발하고, ② 합법 출금 고객센터를 사칭해 '가족 카드 입력으로 결제사가 동결했다'며 해제 보증금 DAI 송금이나 시드 구문을 요구합니다. 방어 수칙: ① 공식 채널(https://ailgns.dev/#/cnh)은 Anubis DAI → 본인 은련 62 직불카드 출금만 지원하며 위안화 코인 매수 입금은 불가합니다; ② 가족 명의 출금은 반드시 별도 신규 .ailgns 도메인을 등록해 진행하세요; ③ 은행 반송 시 자금은 100% 안전하며 공식 티켓으로 무료 재송금되므로 해제 비용을 절대 보내지 마세요.
+## [Interactive Lab] 제로클릭 에어드롭 × 승인 철회: AI 시대 3문항 보안 자가점검
+URL: https://lgnswiki.org/ko/lab/airdrop-0click-tls-quiz/
+Summary: 이번 주 핫스팟은 세 가지로 모입니다. 사용자 확인 없이 파일을 파싱하는 제로클릭 에어드롭 체인을 만들 수 있는 TLS 취약점, 300만 달러 이상 손실을 낸 DeFi 승인 익스플로잇, 그리고 2027년 전후로 앞당겨진 양자내성 마이그레이션 일정입니다. 3문항으로 파서 노출, 승인 습관, 키 마이그레이션 준비도를 점검합니다.
+
 ## [Interactive Lab] AI 및 Web3 보안 정책 퀴즈: Crypto-Notes에서 포스트 양자까지
 URL: https://lgnswiki.org/ko/lab/ai-crypto-policy-quiz/
 Summary: 오늘의 핫스팟 기반: Anthropic의 Crypto-Notes, Cloudflare 데이터 정책 변경, 미국 의원들의 포스트 양자 추진. AI와 Web3 보안의 교차점에 대한 지식을 테스트하세요.
