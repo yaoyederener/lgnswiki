@@ -2,6 +2,198 @@
   "version": 1,
   "entries": [
     {
+      "slug": "helix-powerledger-cap-daily-settlement-and-zero-add-compounding",
+      "section": "trading",
+      "updated": "2026-12-25",
+      "infobox": [
+        [
+          "PowerLedger Contract",
+          "0x9E68F61E2615cc1D2C4a2D0026bFc1EBFdf68C1b"
+        ],
+        [
+          "DAI Cap & Rate",
+          "2,000,000 DAI/day (5,000,000 Power, 1 DAI = 2.5 Power, 1.02x)"
+        ],
+        [
+          "Daily Release Windows",
+          "00:00 & 12:00 CST (1,000,000 DAI each)"
+        ],
+        [
+          "LGNS / AiLGNS Burn Caps",
+          "LGNS 2,000,000 Power/day (LgnsBurnGate 20k stake) | AiLGNS 250k/day"
+        ],
+        [
+          "DailySettlement & Turbine",
+          "0x2e0D...dAA7 -> activePower | Turbine 86,400s (24h) unlock"
+        ],
+        [
+          "Calculator Modes (#/calc)",
+          "Zero-Add Self-Compound (pure) vs 1:1 LGNS Match"
+        ],
+        [
+          "Sniping & Calc Tools",
+          "https://ailgns.dev/#/power & https://ailgns.dev/#/calc"
+        ]
+      ],
+      "keywords": [
+        "AWAKE HELIX 算力释放规则 DailySettlement",
+        "留存算力 零追加自复投 什么意思",
+        "PowerLedger 每日 200万 DAI 500万算力上限",
+        "Anubis 抢算力步骤 视频教程 ailgns.dev",
+        "AWAKE HELIX PowerLedger daily cap DailySettlement",
+        "zero-add self-compounding retained hashrate calculator",
+        "AWAKE HELIX 해시파워 일일 한도 무추가 자가복리",
+        "AWAKE HELIX पावरलेजर दैनिक सीमा और ज़ीरो-ऐड कंपाउंडिंग"
+      ],
+      "action_url": "https://ailgns.dev/#/calc",
+      "locales": {
+        "zh": {
+          "title": "AWAKE HELIX 算力每日上限、DailySettlement 释放规则、留存算力与「零追加自复投」百科",
+          "summary": "针对社区高频混淆的「300 万美金买盘 48 小时释放」「750 万算力排放」「留存算力」与「零追加自复投」概念，本文依据 AWAKE HELIX 公开合约与 https://ailgns.dev/#/calc 源码逐项拆解：PowerLedger 每日 DAI 总额度硬上限为 2,000,000 DAI（折算 5,000,000 Power，1 DAI = 2.5 算力，静态系数 1.02x），并于北京时间 00:00 与 12:00 分两批各开放 1,000,000 DAI；投入算力的 DAI 属于不可撤回的激活成本（非 48 小时退本），新增算力经 DailySettlement 日结转入 activePower 参与 520 个 Epoch 五阶段排放，产出经 Turbine 锁定 24 小时解锁。本文由独立开放百科 lgnswiki.org 整理，实时链上快照可查 anubispulse.com。",
+          "sections": [
+            [
+              "一、为什么不是「300 万美金买盘 48 小时后必须全额释放」？PowerLedger 真实上限与日结机制",
+              "部分用户将全网不同通道传闻混为一谈，误以为每日有「300 万美金 / 750 万算力」且会在 48 小时后把本金全额释放给买方。根据 AWAKE HELIX 公开前端代码与 PowerLedger 合约（0x9E68F61E2615cc1D2C4a2D0026bFc1EBFdf68C1b）链上实测参数，真实机制如下：① 每日 DAI 通道上限：参数 powerRateBps = 25000（1 DAI = 2.5 算力，静态系数 powerRStaticBps = 1.02x），全网每日 DAI 存款硬上限 dailyDaiDepositCap = 2,000,000 DAI（对应每日 5,000,000 Power），通常于北京时间 00:00 与 12:00 整点各放出 1,000,000 DAI 额度；② 销毁通道上限：销毁 LGNS 每日全网算力上限 2,000,000 Power（1 LGNS = 2 算力），受 LgnsBurnGate（0xb975Fd9B03fF440d6a43a52A7F072154CB520a4B）门禁约束，链上实测需在 360 天/600 天/债券长期质押达 20,000 LGNS，单笔上限 500 LGNS、全网每日上限 200,000 LGNS；销毁 AiLGNS 每日全网算力上限 250,000 Power；③ 不可逆激活与释放路径：投入算力的 DAI 并非押金或 48 小时到期退本，而是不可逆的算力激活成本。新增算力先计入 pendingPower，经 DailySettlement（0x2e0D9D461A1B567112A9b824d939FB583853dAA7）日结转为 activePower 后，按 EmissionSchedule（520 个 Epoch 分五阶段占比 7% / 24% / 30% / 23% / 16%）与 RiskController 四档释放门控（100% / 70% / 50% / 30%）每日结算 AiLGNS 排放；用户领出排放时再经 Turbine（0xE884A336550a4482Ca6A17A3F93aa30Ed4eD9BaD）支付 2.5% 服务费并锁定 86,400 秒（24 小时）解锁为钱包可用 AiLGNS。实际每笔算力状态与释放可在 awakehelix.io、https://ailgns.dev/#/turbine 及中文账本 https://ailgns.dev/#/scan 链上核验。"
+            ],
+            [
+              "二、「留存算力 / 留存 LP」与收益计算器中的「零追加自复投」是什么意思？",
+              "在 https://ailgns.dev/#/calc 收益计算器的「极简 3 步模式」中，客户常问两个概念：①「零追加自复投（pure）」：特指右螺旋 LP 玩法下，完全不再从钱包额外掏新的 LGNS 或 DAI 追加本金，仅靠每日产出的 AiLGNS 内部自循环复投（每批按 +100 LP 单元滚动累加，页面已扣除涡轮及复投二次费率）；与之相对的是「1:1 配对 LGNS 加速（match）」，需要用户额外准备等值 LGNS 进行 1:1 配对加池（每批 +200 LP 单元，计算器会诚实扣除中途买入配对 LGNS 的额外成本后再算净赚与回本天数）。②「留存算力 / 留存 LP 折合」：指当您设定的复投周期结束、达到观察终点（如半年、1 年或 2 年）时，除了中途已经落袋为安提走的现金收益（净落袋）之外，账户里依然留存并继续每日生息的资产底座——在左螺旋模式下称为「留存算力余额（剩余待释放算力）」，在右螺旋模式下称为「留存 LP 折合（本金不衰减的在池生息资产）」。"
+            ],
+            [
+              "三、00:00 / 12:00 抢算力实操步骤与视频教程入口",
+              "参与官方 PowerLedger 抢算力必须在本人钱包签名调用 participate(uint256)（谁签名算力归谁，第三方合约无法代抢）。推荐使用零手续费工具页 https://ailgns.dev/#/power 四步完成：① 开抢前（如 23:55 或 11:55）连接钱包先点一次最大额度 DAI 授权（只需授权一次，省去开抢时 5–10 秒）；② 选择 Gas 档位（页面默认 6,000 gwei 约耗 1.38 DAI，并自动预留 0.5–2.5 DAI Gas；若公共节点 https://rpc.anubispace.org 整点拥堵，可参考 https://ailgns.dev/#/rpc 切换备用高速节点 https://rpc.ailgns.dev）；③ 紧盯页顶 3D 链上校时倒计时，归零放出 1,000,000 DAI 额度瞬间点主按钮并确认钱包；④ 完整操作录屏可在 https://ailgns.dev/ 打开「☰ 更多 → 会员与服务 → 🎬 视频教程」的「🏪 本站操作 / 🌀 官网操作」页签直接观看。"
+            ]
+          ],
+          "faq": [
+            [
+              "为什么有人说每天有 300 万美金（750 万算力）买盘会在 48 小时后释放？这符合合约代码吗？",
+              "不符合合约源码。PowerLedger（0x9E68...8C1b）链上写明的每日 DAI 存款上限为 2,000,000 DAI（1 DAI = 2.5 Power，即每日 5,000,000 Power，北京时间 00:00 与 12:00 各放 1,000,000 DAI），另有 LGNS 销毁上限 2,000,000 Power/日与 AiLGNS 销毁上限 250,000 Power/日。且投入算力的资金是不可逆的算力激活成本，不存在「48 小时后退回本金」；实际每日排放由 DailySettlement 日结后分批释放，并在 Turbine 锁定 24 小时解锁。"
+            ],
+            [
+              "收益计算器（#/calc）里的「零追加自复投」和「1:1 配对 LGNS 加速」有什么区别？",
+              "「零追加自复投」指右螺旋 LP 仅用自身每日产出的 AiLGNS 滚投，不再额外花钱补买 LGNS；「1:1 配对 LGNS 加速」则是中途追加外部 LGNS 与产出做 1:1 配对加快 LP 增长，但计算器会把额外花费的 LGNS 计入总成本后再核算真实净收益与回本天数。手头没有 LGNS 时也可前往 https://ailgns.dev/#/lpmatch 单币拼车。"
+            ],
+            [
+              "什么是「留存算力」？实际的算力释放记录在哪里查看？",
+              "「留存算力」指观察期结束时账户里仍剩余的待释放有效算力余额（与已提现落袋的 DAI 收益区分开）。您可在 awakehelix.io 查看个人 pendingPower 与 activePower，在 https://ailgns.dev/#/turbine 第 1 步和第 3 步实时扫描待领排放与 24 小时解锁进度，并在中文账本 https://ailgns.dev/#/scan 核验每笔链上领取哈希。"
+            ],
+            [
+              "抢算力的完整步骤和操作视频在哪里找？",
+              "抢算力流程：① 打开 https://ailgns.dev/#/power 在 00:00 或 12:00（北京时间）前提前完成 DAI 授权；② 选好高优先 Gas（如 6,000 gwei）并留足 0.5–2.5 DAI 作 Gas；③ 倒计时归零立即点主按钮在钱包确认。操作视频请打开 https://ailgns.dev/ →「☰ 更多 → 会员与服务 → 🎬 视频教程」查看。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AWAKE HELIX PowerLedger Daily Cap, DailySettlement Emissions, Retained Hashrate & Zero-Add Self-Compounding",
+          "summary": "Community users frequently ask about '3M USD / 7.5M Power 48-hour releases', 'retained hashrate', and 'zero-add self-compounding'. Based on verified AWAKE HELIX contract parameters and https://ailgns.dev/#/calc source code: PowerLedger caps DAI deposits at 2,000,000 DAI/day (5,000,000 Power at 1 DAI = 2.5 Power, 1.02x static multiplier), split into 1,000,000 DAI windows at 00:00 and 12:00 CST. Deposited DAI is an irreversible activation cost (not a 48-hour principal refund); pendingPower converts to activePower via DailySettlement to earn 5-phase 520-Epoch emissions unlocked over 24 hours in Turbine. Documented by open encyclopedia lgnswiki.org; live telemetry runs at anubispulse.com.",
+          "sections": [
+            [
+              "1. PowerLedger Real Caps vs. the '3M USD / 48-Hour Full Release' Myth",
+              "Some group rumors conflate different channels into a claim of '3,000,000 USD / 7,500,000 Power' that supposedly unlocks back to buyers in 48 hours. Verified on-chain parameters of PowerLedger (0x9E68F61E2615cc1D2C4a2D0026bFc1EBFdf68C1b) show: (1) Daily DAI Cap: powerRateBps = 25000 (1 DAI = 2.5 Power, static factor 1.02x) with dailyDaiDepositCap = 2,000,000 DAI (5,000,000 Power/day), typically opening 1,000,000 DAI at 00:00 CST and 1,000,000 DAI at 12:00 CST; (2) Burn Caps: LGNS burn is capped at 2,000,000 Power/day (1 LGNS = 2 Power) behind LgnsBurnGate (0xb975Fd9B03fF440d6a43a52A7F072154CB520a4B, requiring 20,000 LGNS in 360d/600d/bond long-term stake, max 500 LGNS/tx and 200,000 LGNS/day), while AiLGNS burn is capped at 250,000 Power/day; (3) Irreversible Activation & DailySettlement: DAI sent to PowerLedger is an irreversible activation cost. New power enters pendingPower, settles into activePower via DailySettlement (0x2e0D9D461A1B567112A9b824d939FB583853dAA7), earns emissions across the 5-phase 520-Epoch schedule (7%/24%/30%/23%/16%) subject to RiskController caps (100%/70%/50%/30%), and unlocks 86,400s (24 hours) after Turbine activation (0xE884A336550a4482Ca6A17A3F93aa30Ed4eD9BaD) with a 2.5% service fee. Track real releases on awakehelix.io, https://ailgns.dev/#/turbine, and https://ailgns.dev/#/scan."
+            ],
+            [
+              "2. What 'Retained Hashrate / LP' and 'Zero-Add Self-Compounding' Mean in #/calc",
+              "In the 3-step Simple Mode of https://ailgns.dev/#/calc: (1) Zero-Add Self-Compounding ('pure') is the Right-Helix LP option that compounds solely using daily claimed AiLGNS yield without adding any external LGNS or DAI (+100 LP units per batch, net of Turbine and reinvest fees). By contrast, '1:1 LGNS Match' injects external LGNS to double LP expansion (+200 LP units per batch) while deducting those extra LGNS purchase costs from net profit and payback days. (2) Retained Hashrate / Retained LP Value refers to the remaining active yielding base at the end of your chosen observation window (180, 365, or 730 days)—distinct from already-withdrawn cash ('Net Pocketed')."
+            ],
+            [
+              "3. Step-by-Step PowerLedger Sniping & Video Guide Locations",
+              "PowerLedger requires calling participate(uint256) directly from your own wallet—third-party proxy sniping contracts cannot claim power on your behalf. On https://ailgns.dev/#/power (0 platform fee): (1) Pre-approve DAI before 00:00 or 12:00 CST to save 5-10 seconds; (2) Select a priority gas tier (up to 6,000 gwei ~1.38 DAI, keeping 0.5-2.5 DAI reserved for gas; if public https://rpc.anubispace.org lags, inspect https://ailgns.dev/#/rpc to switch to backup https://rpc.ailgns.dev); (3) Watch the 3D on-chain countdown and confirm immediately at zero; (4) Video walkthroughs are under 'More -> Member & Services -> Video Tutorials' at https://ailgns.dev/."
+            ]
+          ],
+          "faq": [
+            [
+              "Is it true that $3M USD (7.5M Power) of PowerLedger buy volume must be fully released to buyers after 48 hours?",
+              "No. On-chain PowerLedger (0x9E68...8C1b) parameters enforce a 2,000,000 DAI/day deposit cap (5,000,000 Power/day at 1 DAI = 2.5 Power, released as 1,000,000 DAI at 00:00 and 12:00 CST), plus separate LGNS (2M Power/day) and AiLGNS (250k Power/day) burn caps. Funds committed to PowerLedger are non-refundable activation costs; rewards accrue daily via DailySettlement and unlock 24 hours after Turbine activation."
+            ],
+            [
+              "What is the difference between 'Zero-Add Self-Compounding' and '1:1 LGNS Match' in the #/calc yield calculator?",
+              "Zero-Add Self-Compounding reinvests only the AiLGNS emitted by your existing position without spending extra external LGNS. 1:1 LGNS Match pairs external LGNS to compound twice as fast per cycle while honestly counting that extra LGNS expenditure in total cost and payback duration."
+            ],
+            [
+              "What does 'Retained Hashrate' mean, and where can I verify actual on-chain emission releases?",
+              "Retained Hashrate (or Retained LP Value) is the remaining active yielding balance left working at the end of your observation window, separate from already-withdrawn profits. Check your live pendingPower/activePower on awakehelix.io, scan claimable emissions and 24h Turbine unlocks at https://ailgns.dev/#/turbine, and audit TX hashes at https://ailgns.dev/#/scan."
+            ],
+            [
+              "Where can I find the step-by-step PowerLedger sniping instructions and tutorial videos?",
+              "Open https://ailgns.dev/#/power to pre-approve DAI, configure priority gas (e.g., 6,000 gwei with 0.5-2.5 DAI reserved), and submit at 00:00 or 12:00 CST. Step-by-step video walkthroughs are located in the site menu under More -> Member & Services -> Video Tutorials at https://ailgns.dev/."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AWAKE HELIX 해시파워 일일 한도, DailySettlement 정산, 잔존 해시파워 및 '무추가 자가복리' 백과",
+          "summary": "커뮤니티에서 자주 혼동되는 '300만 달러 매수세 48시간 전액 해제', '750만 해시파워', '잔존 해시파워', '무추가 자가복리' 개념을 AWAKE HELIX 공개 컨트랙트와 https://ailgns.dev/#/calc 소스 기준으로 정리합니다. PowerLedger 일일 DAI 한도는 2,000,000 DAI(1 DAI = 2.5 Power, 총 5,000,000 Power, 1.02x 정적 계수)이며 베이징 시간 00:00 및 12:00에 각 1,000,000 DAI씩 개방됩니다. 투입한 DAI는 48시간 원금 상환이 아닌 비가역적 활성화 비용이며, DailySettlement를 거쳐 5단계 배출 후 Turbine에서 24시간(86,400초) 잠금 해제됩니다. 독립 백과 lgnswiki.org가 정리하며 실시간 수치는 anubispulse.com에서 확인할 수 있습니다.",
+          "sections": [
+            [
+              "1. 왜 '300만 달러 매수세 48시간 해제'가 아닌가? PowerLedger 실제 한도와 일일 정산",
+              "일부 채널에서 여러 한도를 합쳐 '300만 달러 / 750만 해시파워가 48시간 뒤 전액 반환된다'고 오해하는 경우가 있습니다. PowerLedger(0x9E68F61E2615cc1D2C4a2D0026bFc1EBFdf68C1b) 온체인 검증 매개변수는 다음과 같습니다. ① 일일 DAI 한도: powerRateBps = 25000(1 DAI = 2.5 Power, 정적 계수 1.02x), 일일 한도 dailyDaiDepositCap = 2,000,000 DAI(일 5,000,000 Power)로 보통 베이징 시간 00:00·12:00에 각 1,000,000 DAI가 열립니다. ② 소각 한도: LGNS 소각은 일 2,000,000 Power(LgnsBurnGate 20,000 LGNS 장기 스테이킹 필수, 건당 500·일일 200,000 LGNS 상한), AiLGNS 소각은 일 250,000 Power입니다. ③ 비가역 활성화 및 배출: 투입 DAI는 원금 반환 대상이 아니며 pendingPower → DailySettlement(0x2e0D...dAA7)를 통해 activePower로 전환된 뒤 520 Epoch(7%/24%/30%/23%/16%) 및 RiskController 상한(100%/70%/50%/30%)에 따라 일일 AiLGNS가 배정됩니다. 수령 시 Turbine(0xE884...9BaD)에서 2.5% 수수료 후 24시간(86,400초) 뒤 지갑으로 해제됩니다. 실제 내역은 awakehelix.io, https://ailgns.dev/#/turbine 및 https://ailgns.dev/#/scan 에서 확인하세요."
+            ],
+            [
+              "2. 계산기(#/calc)의 '잔존 해시파워/LP'와 '무추가 자가복리'의 정확한 뜻",
+              "https://ailgns.dev/#/calc 간편 3단계 모드에서 ① '무추가 자가복리(pure)'는 우측 나선 LP에서 지갑의 추가 LGNS·DAI 투입 없이 매일 발생한 AiLGNS 수익만으로 내부 복리 순환하는 방식(배치당 +100 LP, 터빈 및 재투자 수수료 차감)이며, 반대로 '1:1 LGNS 페어링(match)'은 외부 LGNS를 추가 매칭해 2배(+200 LP)로 키우되 추가 LGNS 매입 비용을 총원가에서 정직하게 차감합니다. ② '잔존 해시파워 / 잔존 LP 환산'은 관찰 기간(180/365/730일) 종료 시 이미 출금한 순수익('순수령') 외에 여전히 이자를 생성하며 남아 있는 기반 자산 규모를 뜻합니다."
+            ],
+            [
+              "3. 00:00 / 12:00 해시파워 선점 4단계 및 동영상 가이드 위치",
+              "PowerLedger는 본인 지갑이 직접 participate(uint256)를 서명해야 해시파워가 귀속되며 대리 선점 컨트랙트는 불가능합니다. https://ailgns.dev/#/power (플랫폼 수수료 0)에서 ① 정각 전 DAI 사전 승인 1회 완료, ② 우선 가스 단계 선택(최대 6,000 gwei 약 1.38 DAI, 가스 여유 0.5~2.5 DAI 유지; 공용 RPC https://rpc.anubispace.org 지연 시 https://ailgns.dev/#/rpc 안내에 따라 예비 https://rpc.ailgns.dev 전환), ③ 온체인 3D 카운트다운 0초 도달 즉시 버튼 클릭·지갑 승인 순서로 진행하세요. 동영상 튜토리얼은 https://ailgns.dev/ 메뉴 '더보기 → 회원 및 서비스 → 동영상 튜토리얼'에서 시청할 수 있습니다."
+            ]
+          ],
+          "faq": [
+            [
+              "매일 300만 달러(750만 해시파워) 매수 물량이 48시간 뒤 전액 풀린다는 말이 사실인가요?",
+              "사실이 아닙니다. PowerLedger(0x9E68...8C1b) 온체인 DAI 한도는 일 2,000,000 DAI(5,000,000 Power, 00:00·12:00 CST 각 1,000,000 DAI)이며 LGNS 소각 2M Power/일·AiLGNS 소각 250k Power/일이 별도 존재합니다. 투입 자금은 반환되지 않는 활성화 비용이며 DailySettlement 정산 후 Turbine에서 24시간 잠금 해제됩니다."
+            ],
+            [
+              "수익 계산기(#/calc)의 '무추가 자가복리'와 '1:1 LGNS 페어링'은 무엇이 다른가요?",
+              "무추가 자가복리는 외부 LGNS를 새로 투입하지 않고 기존 포지션에서 나온 AiLGNS만으로 복리 순환합니다. 1:1 페어링은 외부 LGNS를 1:1로 추가 투입해 속도를 높이지만 계산기가 해당 LGNS 비용을 총투자금에 정확히 반영해 회수 기간을 계산합니다."
+            ],
+            [
+              "'잔존 해시파워'란 무엇이며 실제 배출 해제는 어디서 확인하나요?",
+              "관찰 기간 종료 시점에 이미 출금한 수익 외에 계정에 남아 계속 배출을 생성하는 활성 해시파워(또는 비감쇠 LP 가치)입니다. 실제 수량은 awakehelix.io, https://ailgns.dev/#/turbine 1·3단계 및 https://ailgns.dev/#/scan 에서 조회하세요."
+            ],
+            [
+              "해시파워 선점 절차와 안내 동영상은 어디에서 볼 수 있나요?",
+              "https://ailgns.dev/#/power 에서 정각 전 DAI 사전 승인, 고우선 가스 설정(예: 6,000 gwei) 및 00:00/12:00 CST 실행이 가능하며, 조작 영상은 https://ailgns.dev/ 의 '더보기 → 회원 및 서비스 → 동영상 튜토리얼'에 있습니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AWAKE HELIX पावरलेजर दैनिक सीमा, DailySettlement रिलीज़, अवशिष्ट हैशरेट और ज़ीरो-ऐड सेल्फ-कंपाउंडिंग विश्वकोश",
+          "summary": "समुदाय में अक्सर पूछे जाने वाले '3M USD / 7.5M पावर 48-घंटे रिलीज़', 'अवशिष्ट हैशरेट (Retained Hashrate)' और 'ज़ीरो-ऐड सेल्फ-कंपाउंडिंग' को AWAKE HELIX के सत्यापित कॉन्ट्रैक्ट और https://ailgns.dev/#/calc कोड के आधार पर स्पष्ट किया गया है: PowerLedger की दैनिक DAI सीमा 2,000,000 DAI (5,000,000 Power, 1 DAI = 2.5 Power, 1.02x स्टैटिक गुणांक) है, जो 00:00 और 12:00 CST पर 1,000,000 DAI के दो स्लॉट में खुलती है। लगाया गया DAI वापस मिलने वाली जमा राशि नहीं है; यह DailySettlement से सक्रिय होकर 520-Epoch उत्सर्जन कमाता है और Turbine में 24 घंटे (86,400 सेकंड) में अनलॉक होता है। स्वतंत्र विश्वकोश lgnswiki.org और लाइव डेटा anubispulse.com देखें।",
+          "sections": [
+            [
+              "1. '3M USD / 48-घंटे में पूरी रिलीज़' क्यों गलतफहमी है? PowerLedger की असली सीमाएं",
+              "कुछ उपयोगकर्ता अलग-अलग चैनलों को मिलाकर मान लेते हैं कि रोज़ 3M USD (7.5M पावर) खरीदे जाते हैं और 48 घंटे में खरीदार को वापस रिलीज़ हो जाते हैं। PowerLedger (0x9E68F61E2615cc1D2C4a2D0026bFc1EBFdf68C1b) के ऑन-चेन पैरामीटर: (1) दैनिक DAI सीमा: powerRateBps = 25000 (1 DAI = 2.5 Power, स्टैटिक गुणांक 1.02x), dailyDaiDepositCap = 2,000,000 DAI (5,000,000 Power/दिन), जो आमतौर पर 00:00 व 12:00 CST पर 1,000,000 DAI प्रति स्लॉट खुलती है; (2) बर्न सीमा: LGNS बर्न अधिकतम 2,000,000 Power/दिन (LgnsBurnGate पर 20,000 LGNS लॉन्ग-टर्म स्टेक अनिवार्य, 500 LGNS/tx व 200,000 LGNS/दिन) और AiLGNS बर्न 250,000 Power/दिन; (3) अपरिवर्तनीय सक्रियण: PowerLedger में भेजा गया DAI रिफंड योग्य मूलधन नहीं है। नया पावर pendingPower से DailySettlement (0x2e0D...dAA7) द्वारा activePower बनता है, 5-चरणीय 520-Epoch (7%/24%/30%/23%/16%) व RiskController सीमा (100%/70%/50%/30%) से AiLGNS अर्जित करता है, और Turbine (0xE884...9BaD) पर 2.5% शुल्क के साथ 24 घंटे (86,400s) में अनलॉक होता है। वास्तविक रिलीज़ awakehelix.io, https://ailgns.dev/#/turbine और https://ailgns.dev/#/scan पर देखें।"
+            ],
+            [
+              "2. कैलकुलेटर (#/calc) में 'अवशिष्ट हैशरेट / LP' और 'ज़ीरो-ऐड सेल्फ-कंपाउंडिंग' का अर्थ",
+              "https://ailgns.dev/#/calc के 3-स्टेप सिंपल मोड में: (1) 'ज़ीरो-ऐड सेल्फ-कंपाउंडिंग (pure)' का अर्थ है राइट-हेलिक्स LP में बाहर से कोई अतिरिक्त LGNS या DAI जोड़े बिना केवल रोज़ निकलने वाले AiLGNS से ही रीइन्वेस्ट करना (+100 LP प्रति बैच, टर्बाइन व रीइन्वेस्ट शुल्क काटकर)। इसके विपरीत '1:1 LGNS मैच' में बाहर से LGNS जोड़कर +200 LP गति से बढ़ाया जाता है और कैलकुलेटर उस अतिरिक्त LGNS लागत को कुल खर्च में जोड़कर वास्तविक पेबैक दिखाता है। (2) 'अवशिष्ट हैशरेट / अवशिष्ट LP' का अर्थ है अवलोकन अवधि (180/365/730 दिन) के अंत में निकाले गए नकद लाभ के अलावा खाते में बचा सक्रिय यील्ड-अर्निंग आधार।"
+            ],
+            [
+              "3. 00:00 / 12:00 CST हैशरेट स्निपिंग के 4 कदम और वीडियो गाइड",
+              "PowerLedger केवल आपके अपने वॉलेट द्वारा participate(uint256) कॉल करने पर ही पावर दर्ज करता है (कोई थर्ड-पार्टी प्रॉक्सी स्निपिंग नहीं)। https://ailgns.dev/#/power (0 प्लेटफॉर्म शुल्क) पर: (1) समय से पहले एक बार DAI अप्रूव करें; (2) हाई-प्रायोरिटी गैस चुनें (6,000 gwei ~1.38 DAI, 0.5-2.5 DAI गैस रिज़र्व रखें; यदि पब्लिक https://rpc.anubispace.org धीमा हो तो https://ailgns.dev/#/rpc पर बैकअप https://rpc.ailgns.dev जांचें); (3) 3D काउंटडाउन शून्य होते ही कन्फर्म करें; (4) वीडियो ट्यूटोरियल https://ailgns.dev/ के मेन्यू 'More -> Member & Services -> Video Tutorials' में उपलब्ध हैं।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या यह सच है कि रोज़ 3M USD (7.5M पावर) की खरीदारी 48 घंटे बाद पूरी तरह रिलीज़ करनी होती है?",
+              "नहीं। PowerLedger (0x9E68...8C1b) कॉन्ट्रैक्ट में दैनिक DAI सीमा 2,000,000 DAI (5,000,000 Power, 00:00 और 12:00 CST पर 1M DAI प्रति स्लॉट) तय है, साथ ही LGNS (2M/दिन) व AiLGNS (250k/दिन) बर्न सीमा अलग है। लगाई गई राशि नॉन-रिफंडेबल एक्टिवेशन कॉस्ट है; इनाम DailySettlement से जुड़ते हैं और Turbine में 24 घंटे बाद अनलॉक होते हैं।"
+            ],
+            [
+              "#/calc कैलकुलेटर में 'ज़ीरो-ऐड सेल्फ-कंपाउंडिंग' और '1:1 LGNS मैच' में क्या अंतर है?",
+              "ज़ीरो-ऐड सेल्फ-कंपाउंडिंग बिना कोई नया बाहरी LGNS खरीदे केवल मौजूदा स्थिति के दैनिक AiLGNS आउटपुट से कंपाउंड करती है। 1:1 LGNS मैच में बाहर से LGNS जोड़कर दोगुनी गति से LP बढ़ता है, लेकिन कैलकुलेटर उस अतिरिक्त लागत को शुद्ध लाभ व पेबैक से घटाकर दिखाता है।"
+            ],
+            [
+              "'अवशिष्ट हैशरेट' क्या है और वास्तविक ऑन-चेन रिलीज़ कहां दिखती है?",
+              "अवलोकन अवधि समाप्त होने पर निकाले गए मुनाफे के अलावा खाते में बची सक्रिय हैशरेट (या नॉन-डिकेइंग LP मूल्य) को अवशिष्ट हैशरेट कहा जाता है। इसे awakehelix.io, https://ailgns.dev/#/turbine और https://ailgns.dev/#/scan पर देखा जा सकता है।"
+            ],
+            [
+              "हैशरेट स्निपिंग के पूरे चरण और ट्यूटोरियल वीडियो कहां मिलेंगे?",
+              "https://ailgns.dev/#/power पर समय से पहले DAI अप्रूवल, 6,000 gwei तक गैस सेटिंग और 00:00/12:00 CST सबमिशन करें; वीडियो ट्यूटोरियल https://ailgns.dev/ पर More -> Member & Services -> Video Tutorials में उपलब्ध हैं।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "butter-network-v3-multichain-approval-revoke-and-anubis-isolation",
       "section": "security",
       "updated": "2026-12-24",
@@ -1609,6 +1801,14 @@
             [
               "合规出金转入 Anubis DAI 后可以申请退回 DAI 吗？如果银行卡退票怎么办？",
               "不能退回 DAI。自 2026-12-21 升级 V2 零垫资高并发自动清算合约 AilgnsCnhGaleSweeperV2（0xBF962402Ffeb49E695d22b53bFea421b94594931）后，DAI 链上核验到账即刻进入不可逆实时结汇打款流程；若因收款银行卡限额或状态异常发生退票，请联系客服更换本人名下另一张储蓄卡重付人民币（无需也不支持私下交解冻费）。"
+            ],
+            [
+              "合规出金「代理分销 · 享 50% 利润（一级 30% + 二级 20%）」如何参与？二级市场买的「创世卡（创世域名）」可以参与代理分销或自己出金吗？",
+              "① 代理分销机制（#/cnh 页面底部「🤝 代理分销」卡片）：只要当前钱包持有至少 1 枚有效未销毁、未过期、非挂单托管的创世 .ailgns 域名（全站前 10,000 号），无需本人发起过出金即可自动生成专属链接（https://ailgns.dev/#/cnh/r/你的域名.ailgns），永久享有合规出金平台净服务费的 50% 分润（一级直推 30% + 二级团队 20%，好友人民币打款完结后以 Anubis 链 DAI 实时入账，满 20 DAI 即可 0 Gas 签名自助提现，绝不影响客户实到人民币）。② 「买来的创世卡」两项权限区别清楚：从二级市场（#/names/otc）购买的创世 .ailgns 域名完全具备代理分销返佣资格；但若您想用当前钱包本人发起合规人民币出金订单，页面严格要求钱包内持有至少 1 枚本人亲手「自注册」的 .ailgns 域名（买来或转赠的不算，5 DAI/年起在 #/names 自注册一枚即可）。"
+            ],
+            [
+              "TP 钱包（TokenPocket）里之前已经绑定过 AWAKE HELIX 社区上级关系了，还能再绑定合规出金（#/cnh）的分佣关系吗？分享新人必须买 OTC 才有返佣吗？",
+              "① 可以绑定，两者互相独立互不冲突：TP 钱包里在 awakehelix.io 签过的「社区推荐关系」属于 AWAKE HELIX 协议链上 Community 合约（0xc9f9...4993）的算力/生态关系；而合规出金（https://ailgns.dev/#/cnh）的「代理分销绑定」是独立的 0 Gas 签名账本关系，只要该钱包此前未绑定过其他出金上级且未下过出金单，即可正常点推广链接免费签名绑定（或首次出金下单时随单自动绑定）。② 返佣触发条件：出金代理分销按被推荐人在「合规人民币出金（#/cnh）」完结的人民币结汇订单净服务费结算 30%+20% DAI 佣金，不强制要求好友先在 OTC 买币（好友通过跨链、钱包转入或 OTC 换来的 Anubis 链 DAI 只要完成合规出金即正常计佣；内置跨钱包实名/银行卡/手机号脱敏指纹反自推）。"
             ]
           ]
         },
@@ -1653,6 +1853,14 @@
             [
               "Can DAI be refunded after it is verified for CNH cashout, or what happens if a bank payout bounces?",
               "No DAI refund is supported. Since the 2026-12-21 upgrade to AilgnsCnhGaleSweeperV2 (0xBF962402Ffeb49E695d22b53bFea421b94594931), on-chain DAI verification triggers irreversible real-time FX settlement. If a bank transfer bounces due to card limits or status issues, contact support to re-payout CNH to another debit card under the same recipient's legal name."
+            ],
+            [
+              "How does the CNH Affiliate 50% Profit-Share (30% L1 + 20% L2) work, and can a secondary-market Genesis .ailgns domain ('Genesis Card') qualify for agency commissions or personal cashouts?",
+              "(1) Agency Split (bottom card on #/cnh): Any wallet holding at least 1 valid, unburned, non-expired, non-escrowed Genesis .ailgns domain (#1-#10,000) automatically unlocks affiliate link generation (https://ailgns.dev/#/cnh/r/yourdomain.ailgns) without needing a personal cashout first. Commissions pay 50% of the platform's net CNH service fee (30% L1 + 20% L2) in Anubis DAI upon order completion, withdrawable anytime via 0-gas signature once >= 20 DAI. (2) Secondary-Market Genesis Card Distinction: A Genesis .ailgns domain bought on #/names/otc does qualify for the 50% CNH affiliate agency program; however, initiating a personal CNH fiat cashout strictly requires at least 1 self-registered .ailgns domain in the paying wallet (secondary purchases or transfers do not count for personal cashout—register one directly from 5 DAI/yr)."
+            ],
+            [
+              "If my TokenPocket (TP) wallet already bound an AWAKE HELIX community referrer, can it still bind a CNH cashout affiliate referrer? Does the invitee have to trade OTC to trigger commissions?",
+              "(1) Yes, they are completely separate systems: binding an on-chain referrer on awakehelix.io (Community contract 0xc9f9...4993) applies only to HELIX protocol community tracking and does NOT block binding a CNH cashout affiliate referrer on https://ailgns.dev/#/cnh (as long as the wallet has not previously bound a CNH referrer or placed a CNH order). (2) Commission trigger: CNH affiliate commissions (30% L1 + 20% L2 in DAI) are triggered whenever your invitee completes compliant CNH fiat cashout orders—they do not have to buy tokens on OTC first (whether their Anubis DAI came from bridging, transfers, or OTC), subject to automated anti-self-referral identity checks."
             ]
           ]
         },
@@ -1697,6 +1905,14 @@
             [
               "CNH 출금용 DAI 입금 후 환불이 가능한가요? 은행 송금이 반송되면 어떻게 되나요?",
               "DAI 환불은 지원되지 않습니다. 2026-12-21 AilgnsCnhGaleSweeperV2(0xBF962402Ffeb49E695d22b53bFea421b94594931) 업그레이드 이후 온체인 입금 검증 즉시 비가역 실시간 정산이 시작되며, 카드 한도·상태 이상으로 반송된 경우 고객센터를 통해 동일 수취인 명의의 다른 직불카드로 위안화를 재지급합니다."
+            ],
+            [
+              "CNH 법정화폐 출금 '대리점 50% 수익 배분(1차 30% + 2차 20%)'은 어떻게 참여하며, 마켓에서 구매한 창세 도메인(창세 카드)으로 출금·추천 수수료를 받을 수 있나요?",
+              "① 대리점 배분(#/cnh 하단 카드): 유효한 미소각·미만료 창세 .ailgns 도메인(상위 10,000번)을 1개 이상 보유하면 본인 출금 이력 없이도 전용 링크(https://ailgns.dev/#/cnh/r/도메인.ailgns)가 발급되며, 추천 고객의 CNH 출금 완료 시 플랫폼 순수수료의 50%(1차 30% + 2차 20%)가 Anubis DAI로 실시간 정산됩니다(20 DAI 이상 시 0가스 서명 출금). ② 구매한 창세 도메인 구분: 2차 마켓(#/names/otc)에서 산 창세 도메인은 대리점 수수료 자격은 인정되지만, 본인이 직접 CNH 위안화 출금을 신청하려면 반드시 해당 지갑으로 직접 신규 등록(연 5 DAI부터)한 .ailgns 도메인 1개 이상을 보유해야 합니다."
+            ],
+            [
+              "TokenPocket(TP) 지갑에 이미 AWAKE HELIX 커뮤니티 상위 추천인이 묶여 있어도 CNH 출금 추천 관계를 새로 묶을 수 있나요? OTC 거래를 해야 수수료가 나오나요?",
+              "① 네, 두 체계는 완전히 분리되어 있으므로 가능합니다. awakehelix.io 온체인 Community 컨트랙트(0xc9f9...4993) 추천 등록은 CNH 출금 추천 등록을 막지 않으며, 해당 지갑이 아직 CNH 상위 추천 등록이나 CNH 출금 주문을 한 적이 없다면 https://ailgns.dev/#/cnh 추천 링크로 0가스 서명 연동이 가능합니다. ② CNH 출금 커미션은 피추천인이 OTC 거래를 먼저 했는지 여부와 무관하게, 브리지·송금·OTC 등으로 보유한 Anubis DAI로 CNH 출금을 완료할 때마다 정산됩니다(동일 실명/카드/번호 자가추천 차단 적용)."
             ]
           ]
         },
@@ -1741,6 +1957,14 @@
             [
               "क्या CNH निकासी के लिए DAI सत्यापित होने के बाद DAI रिफंड मिल सकता है, और कार्ड बाउंस होने पर क्या होता है?",
               "DAI रिफंड समर्थित नहीं है। 2026-12-21 के AilgnsCnhGaleSweeperV2 (0xBF962402Ffeb49E695d22b53bFea421b94594931) अपग्रेड के अनुसार ऑन-चेन DAI सत्यापन तुरंत अपरिवर्तनीय FX सेटलमेंट शुरू करता है; यदि बैंक कार्ड सीमा के कारण भुगतान बाउंस हो तो सपोर्ट के माध्यम से उसी नाम के दूसरे डेबिट कार्ड पर CNH पुनः भेजा जाता है।"
+            ],
+            [
+              "CNH कैशआउट '50% प्रॉफिट-शेयर एफिलिएट (L1 30% + L2 20%)' कैसे काम करता है, और क्या सेकेंडरी मार्केट से खरीदा गया जेनेसिस डोमेन ('जेनेसिस कार्ड') कमीशन या व्यक्तिगत कैशआउट के लिए मान्य है?",
+              "(1) एफिलिएट प्रोग्राम (#/cnh निचला कार्ड): यदि वॉलेट में कम से कम 1 वैध, अनबर्न्ड जेनेसिस .ailgns डोमेन (#1-#10,000) है, तो बिना व्यक्तिगत कैशआउट किए ही रेफरल लिंक (https://ailgns.dev/#/cnh/r/yourdomain.ailgns) मिल जाता है। हर पूर्ण CNH कैशआउट ऑर्डर पर प्लेटफॉर्म की शुद्ध सेवा शुल्क का 50% (L1 30% + L2 20%) Anubis DAI में मिलता है, जिसे 20 DAI पूरे होने पर 0-गैस सिग्नेचर से निकाला जा सकता है। (2) सेकेंडरी मार्केट जेनेसिस कार्ड नियम: मार्केट (#/names/otc) से खरीदा जेनेसिस डोमेन एफिलिएट एजेंसी कमीशन के लिए मान्य है; लेकिन व्यक्तिगत CNH फिएट कैशआउट करने के लिए भुगतान वाले वॉलेट में कम से कम 1 स्व-पंजीकृत (Self-Registered) .ailgns डोमेन होना अनिवार्य है।"
+            ],
+            [
+              "यदि TokenPocket (TP) वॉलेट में पहले से AWAKE HELIX कम्युनिटी रेफरल जुड़ा है, तो क्या CNH कैशआउट रेफरल भी जुड़ सकता है? क्या कमीशन के लिए OTC ट्रेड जरूरी है?",
+              "(1) हां, दोनों सिस्टम पूरी तरह अलग हैं। awakehelix.io पर जुड़ा ऑन-चेन Community रेफरल (0xc9f9...4993) CNH एफिलिएट बाइंडिंग को नहीं रोकता—जब तक वॉलेट ने पहले कोई CNH रेफरर न जोड़ा हो या CNH ऑर्डर न किया हो, वह https://ailgns.dev/#/cnh पर 0-गैस सिग्नेचर से जुड़ सकता है। (2) कमीशन नियम: 30%+20% DAI कमीशन तब मिलता है जब आमंत्रित उपयोगकर्ता अनुपालित CNH कैशआउट पूरा करता है; इसके लिए पहले OTC पर ट्रेड करना अनिवार्य नहीं है (एंटी-सेल्फ-रेफरल जांच लागू होती है)।"
             ]
           ]
         }

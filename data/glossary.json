@@ -888,6 +888,30 @@
       "en": "An open-source, admin-less, non-upgradeable, zero-custody batch NFT transfer contract on Anubis Mainnet (0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5, deployed 2026-12-23) with 0 platform fee. Supports 1-to-1 wallet migration (up to 50 .ailgns domains per atomic tx) and 1-to-many distribution (up to 200 rows pasted, dispatched in batches of 50) with primary-name transfer locks and safeTransferFrom recipient checks.",
       "ko": "2026-12-23 Anubis 메인넷에 배포된 오픈소스·무관리자·업그레이드 불가·비수탁 일괄 전송 컨트랙트(0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5)로 플랫폼 수수료는 0입니다. 1:1 지갑 이전(트랜잭션당 최대 50개 원자 전송)과 1:다수 배포(최대 200행 붙여넣기·50개 단위 전송)를 지원하며 대표 이름 보호 잠금과 safeTransferFrom 안전 검증을 내장했습니다.",
       "hi": "2026-12-23 को Anubis मेननेट पर तैनात ओपन-सोर्स, एडमिन-रहित, नॉन-अपग्रेडेबल ज़ीरो-कस्टडी बैच ट्रांसफर कॉन्ट्रैक्ट (0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5, 0 प्लेटफॉर्म शुल्क)। यह 1-टू-1 वॉलेट माइग्रेशन (प्रति एटॉमिक ट्रांजैक्शन अधिकतम 50 .ailgns डोमेन) और 1-टू-मेनी वितरण (अधिकतम 200 पंक्तियां, 50 के बैच) का समर्थन करता है।"
+    },
+    {
+      "id": "zero-add-self-compounding",
+      "term": "Zero-Add Self-Compounding (零追加自复投)",
+      "zh": "在收益计算器（ailgns.dev/#/calc）右螺旋 LP 模式下，不从钱包额外投入外部 LGNS 或 DAI，仅靠每日产出的 AiLGNS 内部自循环复投增厚 LP 底座的模式（每批 +100 LP 单元，区别于需外部配币的 1:1 配对加速）。",
+      "en": "A Right-Helix LP compounding mode in ailgns.dev/#/calc that reinvests solely with daily claimed AiLGNS yield (+100 LP units per batch) without injecting extra external LGNS or DAI, unlike 1:1 LGNS Match.",
+      "ko": "ailgns.dev/#/calc 우측 나선 LP 계산기에서 외부 LGNS·DAI를 추가 투입하지 않고 매일 발생한 AiLGNS 수익만으로 복리 순환(+100 LP 단위)하는 방식입니다.",
+      "hi": "ailgns.dev/#/calc राइट-हेलिक्स LP मोड जिसमें बिना अतिरिक्त बाहरी LGNS या DAI जोड़े केवल दैनिक AiLGNS आउटपुट से ही कंपाउंडिंग (+100 LP) की जाती है।"
+    },
+    {
+      "id": "retained-hashrate-and-lp",
+      "term": "Retained Hashrate & Retained LP Value (留存算力与留存资产)",
+      "zh": "在收益计算器（#/calc）设定的观察周期终点，除已落袋提走的现金收益外，账户内仍然留存并持续产生每日排放的有效算力余额（左螺旋）或本金不衰减的在池 LP 折合 DAI 价值（右螺旋）。",
+      "en": "At the end of an observation window in #/calc, the remaining active yielding base left in the position—expressed as remaining active Power (Left-Helix) or non-decaying staked LP value in DAI (Right-Helix)—separate from withdrawn net pocketed cash.",
+      "ko": "#/calc 관찰 기간 종료 시점에 이미 인출한 현금 수익 외에 계정에 남아 계속 이자를 생성하는 잔존 활성 해시파워(좌측 나선) 또는 비감쇠 LP 가치(우측 나선)입니다.",
+      "hi": "#/calc में अवलोकन अवधि के अंत में निकाले गए नकद लाभ के अलावा खाते में बचा सक्रिय हैशरेट (लेफ्ट-हेलिक्स) या गैर-क्षयकारी LP मूल्य (राइट-हेलिक्स)।"
+    },
+    {
+      "id": "cnh-genesis-affiliate-split",
+      "term": "Genesis Domain CNH Affiliate 50% Split (创世域名出金分销)",
+      "zh": "合规人民币出金（ailgns.dev/#/cnh）创世域名专属二级返佣：持有至少 1 枚有效未销毁创世 .ailgns 域名（前 10,000 号，含二级市场购入且无需本人出金）即可享平台出金净服务费 50% 分润（一级 30% + 二级 20%），以 Anubis DAI 结算且满 20 DAI 可 0 Gas 自助提现。",
+      "en": "A Genesis-domain-exclusive referral program on ailgns.dev/#/cnh: wallets holding >= 1 valid Genesis .ailgns domain (#1-#10,000, including secondary purchases, no personal cashout required) earn 50% of net CNH service fees (30% L1 + 20% L2) in Anubis DAI, withdrawable with 0 gas at >= 20 DAI.",
+      "ko": "ailgns.dev/#/cnh 의 창세 도메인 전용 2단계 커미션: 유효한 창세 .ailgns 도메인(1만 호 이내) 1개 이상 보유 시 출금 순수수료의 50%(1차 30%+2차 20%)를 Anubis DAI로 정산받으며 20 DAI부터 0가스 출금할 수 있습니다.",
+      "hi": "ailgns.dev/#/cnh पर जेनेसिस डोमेन विशेष प्रोग्राम: कम से कम 1 वैध जेनेसिस .ailgns डोमेन (#1-#10,000) रखने पर शुद्ध CNH शुल्क का 50% (L1 30% + L2 20%) Anubis DAI में मिलता है, जिसे 20 DAI पर 0-गैस से निकाला जा सकता है।"
     }
   ]
 }

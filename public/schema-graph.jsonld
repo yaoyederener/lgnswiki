@@ -803,6 +803,27 @@
           "name": ".ailgns 域名批量转移合约 (AilgnsNameBatchTransfer)",
           "description": "An open-source, admin-less, non-upgradeable, zero-custody batch NFT transfer contract on Anubis Mainnet (0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5, deployed 2026-12-23) with 0 platform fee. Supports 1-to-1 wallet migration (up to 50 .ailgns domains per atomic tx) and 1-to-many distribution (up to 200 rows pasted, dispatched in batches of 50) with primary-name transfer locks and safeTransferFrom recipient checks.",
           "url": "https://lgnswiki.org/en/glossary/#ailgns-name-batch-transfer"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "zero-add-self-compounding",
+          "name": "Zero-Add Self-Compounding (零追加自复投)",
+          "description": "A Right-Helix LP compounding mode in ailgns.dev/#/calc that reinvests solely with daily claimed AiLGNS yield (+100 LP units per batch) without injecting extra external LGNS or DAI, unlike 1:1 LGNS Match.",
+          "url": "https://lgnswiki.org/en/glossary/#zero-add-self-compounding"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "retained-hashrate-and-lp",
+          "name": "Retained Hashrate & Retained LP Value (留存算力与留存资产)",
+          "description": "At the end of an observation window in #/calc, the remaining active yielding base left in the position—expressed as remaining active Power (Left-Helix) or non-decaying staked LP value in DAI (Right-Helix)—separate from withdrawn net pocketed cash.",
+          "url": "https://lgnswiki.org/en/glossary/#retained-hashrate-and-lp"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "cnh-genesis-affiliate-split",
+          "name": "Genesis Domain CNH Affiliate 50% Split (创世域名出金分销)",
+          "description": "A Genesis-domain-exclusive referral program on ailgns.dev/#/cnh: wallets holding >= 1 valid Genesis .ailgns domain (#1-#10,000, including secondary purchases, no personal cashout required) earn 50% of net CNH service fees (30% L1 + 20% L2) in Anubis DAI, withdrawable with 0 gas at >= 20 DAI.",
+          "url": "https://lgnswiki.org/en/glossary/#cnh-genesis-affiliate-split"
         }
       ]
     }

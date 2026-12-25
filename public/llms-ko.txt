@@ -1,5 +1,31 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-25T03:01:46Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-25T14:50:01Z
+
+## AWAKE HELIX 해시파워 일일 한도, DailySettlement 정산, 잔존 해시파워 및 '무추가 자가복리' 백과
+URL: https://lgnswiki.org/ko/wiki/helix-powerledger-cap-daily-settlement-and-zero-add-compounding/
+Companion Action: https://ailgns.dev/#/calc
+Summary: 커뮤니티에서 자주 혼동되는 '300만 달러 매수세 48시간 전액 해제', '750만 해시파워', '잔존 해시파워', '무추가 자가복리' 개념을 AWAKE HELIX 공개 컨트랙트와 https://ailgns.dev/#/calc 소스 기준으로 정리합니다. PowerLedger 일일 DAI 한도는 2,000,000 DAI(1 DAI = 2.5 Power, 총 5,000,000 Power, 1.02x 정적 계수)이며 베이징 시간 00:00 및 12:00에 각 1,000,000 DAI씩 개방됩니다. 투입한 DAI는 48시간 원금 상환이 아닌 비가역적 활성화 비용이며, DailySettlement를 거쳐 5단계 배출 후 Turbine에서 24시간(86,400초) 잠금 해제됩니다. 독립 백과 lgnswiki.org가 정리하며 실시간 수치는 anubispulse.com에서 확인할 수 있습니다.
+
+### 1. 왜 '300만 달러 매수세 48시간 해제'가 아닌가? PowerLedger 실제 한도와 일일 정산
+일부 채널에서 여러 한도를 합쳐 '300만 달러 / 750만 해시파워가 48시간 뒤 전액 반환된다'고 오해하는 경우가 있습니다. PowerLedger(0x9E68F61E2615cc1D2C4a2D0026bFc1EBFdf68C1b) 온체인 검증 매개변수는 다음과 같습니다. ① 일일 DAI 한도: powerRateBps = 25000(1 DAI = 2.5 Power, 정적 계수 1.02x), 일일 한도 dailyDaiDepositCap = 2,000,000 DAI(일 5,000,000 Power)로 보통 베이징 시간 00:00·12:00에 각 1,000,000 DAI가 열립니다. ② 소각 한도: LGNS 소각은 일 2,000,000 Power(LgnsBurnGate 20,000 LGNS 장기 스테이킹 필수, 건당 500·일일 200,000 LGNS 상한), AiLGNS 소각은 일 250,000 Power입니다. ③ 비가역 활성화 및 배출: 투입 DAI는 원금 반환 대상이 아니며 pendingPower → DailySettlement(0x2e0D...dAA7)를 통해 activePower로 전환된 뒤 520 Epoch(7%/24%/30%/23%/16%) 및 RiskController 상한(100%/70%/50%/30%)에 따라 일일 AiLGNS가 배정됩니다. 수령 시 Turbine(0xE884...9BaD)에서 2.5% 수수료 후 24시간(86,400초) 뒤 지갑으로 해제됩니다. 실제 내역은 awakehelix.io, https://ailgns.dev/#/turbine 및 https://ailgns.dev/#/scan 에서 확인하세요.
+
+### 2. 계산기(#/calc)의 '잔존 해시파워/LP'와 '무추가 자가복리'의 정확한 뜻
+https://ailgns.dev/#/calc 간편 3단계 모드에서 ① '무추가 자가복리(pure)'는 우측 나선 LP에서 지갑의 추가 LGNS·DAI 투입 없이 매일 발생한 AiLGNS 수익만으로 내부 복리 순환하는 방식(배치당 +100 LP, 터빈 및 재투자 수수료 차감)이며, 반대로 '1:1 LGNS 페어링(match)'은 외부 LGNS를 추가 매칭해 2배(+200 LP)로 키우되 추가 LGNS 매입 비용을 총원가에서 정직하게 차감합니다. ② '잔존 해시파워 / 잔존 LP 환산'은 관찰 기간(180/365/730일) 종료 시 이미 출금한 순수익('순수령') 외에 여전히 이자를 생성하며 남아 있는 기반 자산 규모를 뜻합니다.
+
+### 3. 00:00 / 12:00 해시파워 선점 4단계 및 동영상 가이드 위치
+PowerLedger는 본인 지갑이 직접 participate(uint256)를 서명해야 해시파워가 귀속되며 대리 선점 컨트랙트는 불가능합니다. https://ailgns.dev/#/power (플랫폼 수수료 0)에서 ① 정각 전 DAI 사전 승인 1회 완료, ② 우선 가스 단계 선택(최대 6,000 gwei 약 1.38 DAI, 가스 여유 0.5~2.5 DAI 유지; 공용 RPC https://rpc.anubispace.org 지연 시 https://ailgns.dev/#/rpc 안내에 따라 예비 https://rpc.ailgns.dev 전환), ③ 온체인 3D 카운트다운 0초 도달 즉시 버튼 클릭·지갑 승인 순서로 진행하세요. 동영상 튜토리얼은 https://ailgns.dev/ 메뉴 '더보기 → 회원 및 서비스 → 동영상 튜토리얼'에서 시청할 수 있습니다.
+
+Q: 매일 300만 달러(750만 해시파워) 매수 물량이 48시간 뒤 전액 풀린다는 말이 사실인가요?
+A: 사실이 아닙니다. PowerLedger(0x9E68...8C1b) 온체인 DAI 한도는 일 2,000,000 DAI(5,000,000 Power, 00:00·12:00 CST 각 1,000,000 DAI)이며 LGNS 소각 2M Power/일·AiLGNS 소각 250k Power/일이 별도 존재합니다. 투입 자금은 반환되지 않는 활성화 비용이며 DailySettlement 정산 후 Turbine에서 24시간 잠금 해제됩니다.
+
+Q: 수익 계산기(#/calc)의 '무추가 자가복리'와 '1:1 LGNS 페어링'은 무엇이 다른가요?
+A: 무추가 자가복리는 외부 LGNS를 새로 투입하지 않고 기존 포지션에서 나온 AiLGNS만으로 복리 순환합니다. 1:1 페어링은 외부 LGNS를 1:1로 추가 투입해 속도를 높이지만 계산기가 해당 LGNS 비용을 총투자금에 정확히 반영해 회수 기간을 계산합니다.
+
+Q: '잔존 해시파워'란 무엇이며 실제 배출 해제는 어디서 확인하나요?
+A: 관찰 기간 종료 시점에 이미 출금한 수익 외에 계정에 남아 계속 배출을 생성하는 활성 해시파워(또는 비감쇠 LP 가치)입니다. 실제 수량은 awakehelix.io, https://ailgns.dev/#/turbine 1·3단계 및 https://ailgns.dev/#/scan 에서 조회하세요.
+
+Q: 해시파워 선점 절차와 안내 동영상은 어디에서 볼 수 있나요?
+A: https://ailgns.dev/#/power 에서 정각 전 DAI 사전 승인, 고우선 가스 설정(예: 6,000 gwei) 및 00:00/12:00 CST 실행이 가능하며, 조작 영상은 https://ailgns.dev/ 의 '더보기 → 회원 및 서비스 → 동영상 튜토리얼'에 있습니다.
 
 ## Butter Network Router V3 다중 체인 승인 취약점, Anubis 체인 격리 및 무료 일괄 철회(#/revoke) 백과
 URL: https://lgnswiki.org/ko/wiki/butter-network-v3-multichain-approval-revoke-and-anubis-isolation/
@@ -243,6 +269,12 @@ A: 최초 유료 민팅된 10,000개 중 아직 소각되지 않은 제네시스
 
 Q: CNH 출금용 DAI 입금 후 환불이 가능한가요? 은행 송금이 반송되면 어떻게 되나요?
 A: DAI 환불은 지원되지 않습니다. 2026-12-21 AilgnsCnhGaleSweeperV2(0xBF962402Ffeb49E695d22b53bFea421b94594931) 업그레이드 이후 온체인 입금 검증 즉시 비가역 실시간 정산이 시작되며, 카드 한도·상태 이상으로 반송된 경우 고객센터를 통해 동일 수취인 명의의 다른 직불카드로 위안화를 재지급합니다.
+
+Q: CNH 법정화폐 출금 '대리점 50% 수익 배분(1차 30% + 2차 20%)'은 어떻게 참여하며, 마켓에서 구매한 창세 도메인(창세 카드)으로 출금·추천 수수료를 받을 수 있나요?
+A: ① 대리점 배분(#/cnh 하단 카드): 유효한 미소각·미만료 창세 .ailgns 도메인(상위 10,000번)을 1개 이상 보유하면 본인 출금 이력 없이도 전용 링크(https://ailgns.dev/#/cnh/r/도메인.ailgns)가 발급되며, 추천 고객의 CNH 출금 완료 시 플랫폼 순수수료의 50%(1차 30% + 2차 20%)가 Anubis DAI로 실시간 정산됩니다(20 DAI 이상 시 0가스 서명 출금). ② 구매한 창세 도메인 구분: 2차 마켓(#/names/otc)에서 산 창세 도메인은 대리점 수수료 자격은 인정되지만, 본인이 직접 CNH 위안화 출금을 신청하려면 반드시 해당 지갑으로 직접 신규 등록(연 5 DAI부터)한 .ailgns 도메인 1개 이상을 보유해야 합니다.
+
+Q: TokenPocket(TP) 지갑에 이미 AWAKE HELIX 커뮤니티 상위 추천인이 묶여 있어도 CNH 출금 추천 관계를 새로 묶을 수 있나요? OTC 거래를 해야 수수료가 나오나요?
+A: ① 네, 두 체계는 완전히 분리되어 있으므로 가능합니다. awakehelix.io 온체인 Community 컨트랙트(0xc9f9...4993) 추천 등록은 CNH 출금 추천 등록을 막지 않으며, 해당 지갑이 아직 CNH 상위 추천 등록이나 CNH 출금 주문을 한 적이 없다면 https://ailgns.dev/#/cnh 추천 링크로 0가스 서명 연동이 가능합니다. ② CNH 출금 커미션은 피추천인이 OTC 거래를 먼저 했는지 여부와 무관하게, 브리지·송금·OTC 등으로 보유한 Anubis DAI로 CNH 출금을 완료할 때마다 정산됩니다(동일 실명/카드/번호 자가추천 차단 적용).
 
 ## Anubis Chain 6714 인도 초보자 가이드: INR에서 LGNS와 DAI로
 URL: https://lgnswiki.org/ko/wiki/anubis-chain-6714-india-beginner-guide-inr-to-lgns-dai/
@@ -1332,8 +1364,12 @@ A: 2026-12-22 업데이트로 번체자 입력 시 원클릭 간체 변환 버�
 - **涡轮复投 3.5% 二次阈值成本 (Reinvest Threshold Fee)**: 수익 계산기(#/calc) 및 LP 카풀(#/lpmatch)의 복리 재투자 매개변수로, 최초 원금에서는 절대 공제되지 않으며 일일 수익이 100 ÷ (1 - 0.035) ≈ 103.627 DAI 임계치에 도달할 때만 약 3.627 DAI를 터빈·재결합 비용으로 공제하고 100 DAI를 원금에 복리 합산합니다.
 - **多链高危授权一键检测与清零 (#/revoke · Butter Router V3)**: 2026-12-24 Butter Network Router V3.0(0xEE030ec6F4307411607E55aCD08e628Ae6655B86) 및 V3.1(0xee0319cf0bca5d09333f9f6277743e8de31bd69a) 승인 악용 사고에 대응하는 무료 읽기 전용 점검·철회 도구(https://ailgns.dev/#/revoke)입니다. Polygon·BSC·Ethereum·Arbitrum·Base·Optimism 6개 체인 및 사용자 지정 토큰을 서명 없이 조회하고 Fail-Closed 원칙과 표준 approve(spender, 0) 재검증을 제공하며, Anubis 체인(6714)은 영향이 없습니다.
 - **.ailgns 域名批量转移合约 (AilgnsNameBatchTransfer)**: 2026-12-23 Anubis 메인넷에 배포된 오픈소스·무관리자·업그레이드 불가·비수탁 일괄 전송 컨트랙트(0x1352fdb8b810fb6945da0cd1daddb1ebbab159e5)로 플랫폼 수수료는 0입니다. 1:1 지갑 이전(트랜잭션당 최대 50개 원자 전송)과 1:다수 배포(최대 200행 붙여넣기·50개 단위 전송)를 지원하며 대표 이름 보호 잠금과 safeTransferFrom 안전 검증을 내장했습니다.
+- **Zero-Add Self-Compounding (零追加自复投)**: ailgns.dev/#/calc 우측 나선 LP 계산기에서 외부 LGNS·DAI를 추가 투입하지 않고 매일 발생한 AiLGNS 수익만으로 복리 순환(+100 LP 단위)하는 방식입니다.
+- **Retained Hashrate & Retained LP Value (留存算力与留存资产)**: #/calc 관찰 기간 종료 시점에 이미 인출한 현금 수익 외에 계정에 남아 계속 이자를 생성하는 잔존 활성 해시파워(좌측 나선) 또는 비감쇠 LP 가치(우측 나선)입니다.
+- **Genesis Domain CNH Affiliate 50% Split (创世域名出金分销)**: ailgns.dev/#/cnh 의 창세 도메인 전용 2단계 커미션: 유효한 창세 .ailgns 도메인(1만 호 이내) 1개 이상 보유 시 출금 순수수료의 50%(1차 30%+2차 20%)를 Anubis DAI로 정산받으며 20 DAI부터 0가스 출금할 수 있습니다.
 
 ## Anti-Scam Threat Profiles
+- **사칭 '창세 카드 대여로 50% CNH 대리점 수익' 및 'TP 추천인 유료 초기화' DM 사기** (high): #/cnh 출금 창세 도메인 전용 50% 커미션(1차 30%+2차 20%) 출시를 악용해 사기꾼들이 DM으로 '창세 카드 대여 수수료', 'TokenPocket 기존 추천 관계 유료 변경 링크', 또는 '20 DAI 대리점 활성화 보증금'을 요구하고 자가등록 규정을 우회한다는 가짜 내부 카드를 판매하려 합니다. 방어 수칙: ① CNH 대리점 자격은 지갑 내 유효한 창세 .ailgns 도메인 보유 여부로 자동 검증되며 활성화 비용이나 대여가 없습니다. ② TP 지갑에 AWAKE HELIX 커뮤니티 추천인이 있어도 https://ailgns.dev/#/cnh 출금 추천 연동(0가스 서명)과 충돌하지 않습니다. ③ 본인 CNH 출금은 반드시 직접 등록한 .ailgns 도메인이 필요하므로 유료 대행 제안을 절대 믿지 마세요.
 - **사칭 'Butter Network 피해 보상 / 0-Gas 긴급 권한 철회' 피싱 사기(2026-12-24 2차 사기)** (critical): 2026-12-24 제3자 브리지 Butter Network Router V3.0(0xEE030ec6F4307411607E55aCD08e628Ae6655B86) 승인 탈취 사고 직후, 사기꾼들이 DM으로 'Butter 보상 청구' 또는 '무료 원클릭 긴급 철회' 피싱 사이트를 유포해 Permit2 오프체인 서명, 무제한 approve 또는 setApprovalForAll을 유도하고 잔여 자산을 탈취하고 있습니다. 방어 수칙: ① https://ailgns.dev/ 는 Butter Network를 연동한 적이 없으며 Anubis 체인(6714)은 0 위험입니다. ② 외부 6개 체인 승인 여부는 지갑 연결·서명 없는 읽기 전용 https://ailgns.dev/#/revoke 에서 조회하세요. 정상 철회는 반드시 토큰 컨트랙트에 직접 보내는 approve(spender, 0) 트랜잭션이며, 오프체인 Permit 서명이나 자금 전송을 요구하지 않습니다.
 - **사칭 '#/lucky 유료 티켓 추가·구 #/bonus 긴급 출금' 및 '도메인 마켓 사칭 setApprovalForAll NFT 탈취' 사기** (high): 2026-12-21 통합 풀 '럭키 랜덤 에어드랍(#/lucky)' 출시 및 기존 #/airdrop·#/bonus·#/weekly 통합, 그리고 도메인 마켓의 최초 등록 시 '알 수 없는 NFT 컬렉션' 안내 추가를 악용해 사기꾼들이 DM으로 '유료 가중치 추가'나 '구 배당 긴급 수령'을 미끼로 피싱 링크를 보내고, 가짜 setApprovalForAll 서명을 유도해 창세·일반 .ailgns 도메인을 일괄 탈취하려 합니다. 방어 수칙: ① 공식 #/lucky(풀 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2) 참여·수령은 모두 0 Gas 서명이며 유료 티켓 부스트나 DM 수령이 존재하지 않습니다; ② 도메인 판매 등록 시 지갑 승인 대상 주소가 공식 컨트랙트 0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e와 정확히 일치하는지 확인하고 https://ailgns.dev/#/scan/~/appr 에서 주기적으로 권한을 점검·철회하세요.
 - **사칭 'Anubis 동명 복제 토큰 풀·고액 매도세 허니팟' 그룹 채팅 유도 사기** (high): 사기범들이 AiLGNS·LGNS·gLGNS 또는 RWA 주식 토큰과 동일한 티커로 가짜 컨트랙트를 배포한 뒤 단기 급등 스크린샷으로 외부 DEX 매수를 유도하여, 50%~100% 숨겨진 매도세나 전송 차단 블랙리스트로 출금을 막는 수법입니다. 방어 수칙: ① 티커 이름만 보고 매수하지 말고 동명 가짜 풀 차단 및 매도세 진단이 적용된 Anubis 차트(https://ailgns.dev/#/chart) 또는 읽기 전용 원장(https://ailgns.dev/#/scan)에서 실제 0x 컨트랙트를 검증하세요; ② 정품 AiLGNS(0x256EdB652db43E721EC6A12B6b51b6967D3bb8cB)·LGNS·gLGNS는 DEX 매도세를 피하기 위해 https://ailgns.dev/#/otc 에서 거래하세요; ③ 불필요한 승인은 https://ailgns.dev/#/scan/~/appr 에서 즉시 취소하세요.

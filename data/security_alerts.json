@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-cnh-agent-bind-and-genesis-card-rent-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「租用/代绑创世黑金卡享 50% 出金分佣」或「私下帮改 TP 上级关系」私聊诈骗",
+        "随着合规人民币出金（#/cnh）上线创世 .ailgns 域名专属二级分销返佣（一级 30% + 二级 20%），诈骗分子在群聊和私聊冒充代理商，诱骗用户：① 花钱「租赁/代挂创世域名分佣名额」或点击钓鱼链接「一键迁移/重置 TP 钱包已绑定的上级关系」；② 谎称先向其个人地址转入 20 DAI 激活代理权限或购买所谓「可绕过自注册直接出金的内部创世卡」，实则借恶意签名或直接骗取转账。",
+        "防骗核验：① CNH 代理分销资格按链上实时持有的有效创世 .ailgns 域名核验，无需任何激活费，也不存在付费租赁代理后台；② TP 钱包内绑定过 AWAKE HELIX 社区关系并不影响在 https://ailgns.dev/#/cnh 免费 0 Gas 签名绑定出金上级（两者互不冲突），但任何已绑定的出金上级均不可私下付费修改；③ 本人发起合规出金必须由付款钱包亲手自注册至少 1 枚 .ailgns 域名（买来或转赠均不算），切勿轻信「高价包出金/代绑定」私聊。"
+      ],
+      "en": [
+        "Fake 'Genesis Card Rental for 50% CNH Agency' & 'Paid TP Referral Reset' DM Scam",
+        "Following the launch of the Genesis-domain-exclusive 50% CNH affiliate split (30% L1 + 20% L2) on #/cnh, scammers DM users offering 'paid Genesis domain agency slot rentals', fake links claiming to 'reset or migrate an already-bound TokenPocket referral tree', or demanding a 20 DAI 'activation deposit' and selling bogus 'internal Genesis cards that bypass self-registration rules for CNH cashouts'.",
+        "Defense: (1) CNH affiliate eligibility is verified read-only from valid Genesis .ailgns domains held in your wallet—there is zero activation fee or slot rental; (2) An existing AWAKE HELIX community referral in TokenPocket does NOT block 0-gas CNH affiliate binding at https://ailgns.dev/#/cnh, and bound referrers cannot be changed for a fee; (3) Personal CNH fiat cashouts strictly require a self-registered .ailgns domain in the paying wallet—never pay strangers for shortcuts."
+      ],
+      "ko": [
+        "사칭 '창세 카드 대여로 50% CNH 대리점 수익' 및 'TP 추천인 유료 초기화' DM 사기",
+        "#/cnh 출금 창세 도메인 전용 50% 커미션(1차 30%+2차 20%) 출시를 악용해 사기꾼들이 DM으로 '창세 카드 대여 수수료', 'TokenPocket 기존 추천 관계 유료 변경 링크', 또는 '20 DAI 대리점 활성화 보증금'을 요구하고 자가등록 규정을 우회한다는 가짜 내부 카드를 판매하려 합니다.",
+        "방어 수칙: ① CNH 대리점 자격은 지갑 내 유효한 창세 .ailgns 도메인 보유 여부로 자동 검증되며 활성화 비용이나 대여가 없습니다. ② TP 지갑에 AWAKE HELIX 커뮤니티 추천인이 있어도 https://ailgns.dev/#/cnh 출금 추천 연동(0가스 서명)과 충돌하지 않습니다. ③ 본인 CNH 출금은 반드시 직접 등록한 .ailgns 도메인이 필요하므로 유료 대행 제안을 절대 믿지 마세요."
+      ],
+      "hi": [
+        "नकली '50% CNH कमीशन के लिए जेनेसिस कार्ड किराया' और 'पेड TP रेफरल रीसेट' DM घोटाला",
+        "#/cnh पर जेनेसिस डोमेन विशेष 50% CNH एफिलिएट स्प्लिट (L1 30% + L2 20%) लॉन्च होने के बाद, ठग DM में 'जेनेसिस एजेंसी स्लॉट किराए', 'TokenPocket रेफरल ट्री बदलने के फर्जी लिंक' या '20 DAI एक्टिवेशन शुल्क' मांगकर तथाकथित 'सेल्फ-रजिस्ट्रेशन बायपास जेनेसिस कार्ड' बेचने का झांसा दे रहे हैं।",
+        "बचाव: (1) CNH एफिलिएट पात्रता आपके वॉलेट में मौजूद वैध जेनेसिस .ailgns डोमेन से स्वतः सत्यापित होती है—कोई एक्टिवेशन फीस नहीं है; (2) TokenPocket में पहले से जुड़ा AWAKE HELIX कम्युनिटी रेफरल https://ailgns.dev/#/cnh पर 0-गैस CNH बाइंडिंग को नहीं रोकता; (3) व्यक्तिगत CNH कैशआउट के लिए भुगतान वाले वॉलेट से स्व-पंजीकृत .ailgns डोमेन अनिवार्य है।"
+      ]
+    },
+    {
       "id": "butter-v3-fake-revoke-and-okx-crosschain-phishing",
       "severity": "critical",
       "zh": [

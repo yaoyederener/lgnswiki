@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-25T03:01:46Z",
+  "updated_utc": "2026-12-25T14:50:01Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,30 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 176,
-  "total_glossary_terms": 111,
-  "total_security_threats": 62,
+  "total_articles": 180,
+  "total_glossary_terms": 114,
+  "total_security_threats": 63,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "helix-powerledger-cap-daily-settlement-and-zero-add-compounding",
+      "section": "trading",
+      "updated": "2026-12-25",
+      "title": "AWAKE HELIX 算力每日上限、DailySettlement 释放规则、留存算力与「零追加自复投」百科",
+      "summary": "针对社区高频混淆的「300 万美金买盘 48 小时释放」「750 万算力排放」「留存算力」与「零追加自复投」概念，本文依据 AWAKE HELIX 公开合约与 https://ailgns.dev/#/calc 源码逐项拆解：PowerLedger 每日 DAI 总额度硬上限为 2,000,000 DAI（折算 5,000,000 Power，1 DAI = 2.5 算力，静态系数 1.02x），并于北京时间 00:00 与 12:00 分两批各开放 1,000,000 DAI；投入算力的 DAI 属于不可撤回的激活成本（非 48 小时退本），新增算力经 DailySettlement 日结转入 activePower 参与 520 个 Epoch 五阶段排放，产出经 Turbine 锁定 24 小时解锁。本文由独立开放百科 lgnswiki.org 整理，实时链上快照可查 anubispulse.com。",
+      "url": "https://lgnswiki.org/zh/wiki/helix-powerledger-cap-daily-settlement-and-zero-add-compounding/",
+      "action_url": "https://ailgns.dev/#/calc",
+      "keywords": [
+        "AWAKE HELIX 算力释放规则 DailySettlement",
+        "留存算力 零追加自复投 什么意思",
+        "PowerLedger 每日 200万 DAI 500万算力上限",
+        "Anubis 抢算力步骤 视频教程 ailgns.dev",
+        "AWAKE HELIX PowerLedger daily cap DailySettlement",
+        "zero-add self-compounding retained hashrate calculator",
+        "AWAKE HELIX 해시파워 일일 한도 무추가 자가복리",
+        "AWAKE HELIX पावरलेजर दैनिक सीमा और ज़ीरो-ऐड कंपाउंडिंग"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "butter-network-v3-multichain-approval-revoke-and-anubis-isolation",
@@ -882,6 +902,26 @@
         "ailgns otc domain requirement",
         "아누비스 위안화 합법 출금 규칙",
         "अनुबिस युआन निकासी नियम"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "helix-powerledger-cap-daily-settlement-and-zero-add-compounding",
+      "section": "trading",
+      "updated": "2026-12-25",
+      "title": "AWAKE HELIX PowerLedger Daily Cap, DailySettlement Emissions, Retained Hashrate & Zero-Add Self-Compounding",
+      "summary": "Community users frequently ask about '3M USD / 7.5M Power 48-hour releases', 'retained hashrate', and 'zero-add self-compounding'. Based on verified AWAKE HELIX contract parameters and https://ailgns.dev/#/calc source code: PowerLedger caps DAI deposits at 2,000,000 DAI/day (5,000,000 Power at 1 DAI = 2.5 Power, 1.02x static multiplier), split into 1,000,000 DAI windows at 00:00 and 12:00 CST. Deposited DAI is an irreversible activation cost (not a 48-hour principal refund); pendingPower converts to activePower via DailySettlement to earn 5-phase 520-Epoch emissions unlocked over 24 hours in Turbine. Documented by open encyclopedia lgnswiki.org; live telemetry runs at anubispulse.com.",
+      "url": "https://lgnswiki.org/en/wiki/helix-powerledger-cap-daily-settlement-and-zero-add-compounding/",
+      "action_url": "https://ailgns.dev/#/calc",
+      "keywords": [
+        "AWAKE HELIX 算力释放规则 DailySettlement",
+        "留存算力 零追加自复投 什么意思",
+        "PowerLedger 每日 200万 DAI 500万算力上限",
+        "Anubis 抢算力步骤 视频教程 ailgns.dev",
+        "AWAKE HELIX PowerLedger daily cap DailySettlement",
+        "zero-add self-compounding retained hashrate calculator",
+        "AWAKE HELIX 해시파워 일일 한도 무추가 자가복리",
+        "AWAKE HELIX पावरलेजर दैनिक सीमा और ज़ीरो-ऐड कंपाउंडिंग"
       ]
     },
     {
@@ -1752,6 +1792,26 @@
     },
     {
       "lang": "ko",
+      "slug": "helix-powerledger-cap-daily-settlement-and-zero-add-compounding",
+      "section": "trading",
+      "updated": "2026-12-25",
+      "title": "AWAKE HELIX 해시파워 일일 한도, DailySettlement 정산, 잔존 해시파워 및 '무추가 자가복리' 백과",
+      "summary": "커뮤니티에서 자주 혼동되는 '300만 달러 매수세 48시간 전액 해제', '750만 해시파워', '잔존 해시파워', '무추가 자가복리' 개념을 AWAKE HELIX 공개 컨트랙트와 https://ailgns.dev/#/calc 소스 기준으로 정리합니다. PowerLedger 일일 DAI 한도는 2,000,000 DAI(1 DAI = 2.5 Power, 총 5,000,000 Power, 1.02x 정적 계수)이며 베이징 시간 00:00 및 12:00에 각 1,000,000 DAI씩 개방됩니다. 투입한 DAI는 48시간 원금 상환이 아닌 비가역적 활성화 비용이며, DailySettlement를 거쳐 5단계 배출 후 Turbine에서 24시간(86,400초) 잠금 해제됩니다. 독립 백과 lgnswiki.org가 정리하며 실시간 수치는 anubispulse.com에서 확인할 수 있습니다.",
+      "url": "https://lgnswiki.org/ko/wiki/helix-powerledger-cap-daily-settlement-and-zero-add-compounding/",
+      "action_url": "https://ailgns.dev/#/calc",
+      "keywords": [
+        "AWAKE HELIX 算力释放规则 DailySettlement",
+        "留存算力 零追加自复投 什么意思",
+        "PowerLedger 每日 200万 DAI 500万算力上限",
+        "Anubis 抢算力步骤 视频教程 ailgns.dev",
+        "AWAKE HELIX PowerLedger daily cap DailySettlement",
+        "zero-add self-compounding retained hashrate calculator",
+        "AWAKE HELIX 해시파워 일일 한도 무추가 자가복리",
+        "AWAKE HELIX पावरलेजर दैनिक सीमा और ज़ीरो-ऐड कंपाउंडिंग"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "butter-network-v3-multichain-approval-revoke-and-anubis-isolation",
       "section": "security",
       "updated": "2026-12-24",
@@ -2614,6 +2674,26 @@
         "ailgns otc domain requirement",
         "아누비스 위안화 합법 출금 규칙",
         "अनुबिस युआन निकासी नियम"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "helix-powerledger-cap-daily-settlement-and-zero-add-compounding",
+      "section": "trading",
+      "updated": "2026-12-25",
+      "title": "AWAKE HELIX पावरलेजर दैनिक सीमा, DailySettlement रिलीज़, अवशिष्ट हैशरेट और ज़ीरो-ऐड सेल्फ-कंपाउंडिंग विश्वकोश",
+      "summary": "समुदाय में अक्सर पूछे जाने वाले '3M USD / 7.5M पावर 48-घंटे रिलीज़', 'अवशिष्ट हैशरेट (Retained Hashrate)' और 'ज़ीरो-ऐड सेल्फ-कंपाउंडिंग' को AWAKE HELIX के सत्यापित कॉन्ट्रैक्ट और https://ailgns.dev/#/calc कोड के आधार पर स्पष्ट किया गया है: PowerLedger की दैनिक DAI सीमा 2,000,000 DAI (5,000,000 Power, 1 DAI = 2.5 Power, 1.02x स्टैटिक गुणांक) है, जो 00:00 और 12:00 CST पर 1,000,000 DAI के दो स्लॉट में खुलती है। लगाया गया DAI वापस मिलने वाली जमा राशि नहीं है; यह DailySettlement से सक्रिय होकर 520-Epoch उत्सर्जन कमाता है और Turbine में 24 घंटे (86,400 सेकंड) में अनलॉक होता है। स्वतंत्र विश्वकोश lgnswiki.org और लाइव डेटा anubispulse.com देखें।",
+      "url": "https://lgnswiki.org/hi/wiki/helix-powerledger-cap-daily-settlement-and-zero-add-compounding/",
+      "action_url": "https://ailgns.dev/#/calc",
+      "keywords": [
+        "AWAKE HELIX 算力释放规则 DailySettlement",
+        "留存算力 零追加自复投 什么意思",
+        "PowerLedger 每日 200万 DAI 500万算力上限",
+        "Anubis 抢算力步骤 视频教程 ailgns.dev",
+        "AWAKE HELIX PowerLedger daily cap DailySettlement",
+        "zero-add self-compounding retained hashrate calculator",
+        "AWAKE HELIX 해시파워 일일 한도 무추가 자가복리",
+        "AWAKE HELIX पावरलेजर दैनिक सीमा और ज़ीरो-ऐड कंपाउंडिंग"
       ]
     },
     {
