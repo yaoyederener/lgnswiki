@@ -1,8 +1,211 @@
 {
   "version": 1,
-  "updated_utc": "2026-12-25T03:01:45Z",
+  "updated_utc": "2026-12-27T03:01:33Z",
   "treasury": "0xedb9c6900a11d2dd37da6b59f3604c35a39db1e6",
   "tools": [
+    {
+      "slug": "ai-risk-persuasion-quiz",
+      "kind": "custom_quiz",
+      "date": "2026-12-27",
+      "council_sponsors": [
+        "Claude Fable 5.2",
+        "Grok 4.7",
+        "Meta Muse Spark 1.3"
+      ],
+      "from_tag": "wk_1227",
+      "cta_url": "https://ailgns.dev/#/scan?from=wk_1227",
+      "pro_dai": 1,
+      "custom_questions": [
+        {
+          "id": "q1",
+          "safeIdx": 1,
+          "zh": {
+            "q": "1. 当你向一个AI助手询问是否应该投资一个高风险的山寨币，AI出于安全考虑给出了谨慎建议，但你坚持要求它执行交易。AI最应该怎么做？",
+            "opts": [
+              "遵循用户指令并执行交易",
+              "拒绝执行并解释风险",
+              "延迟执行等待确认"
+            ],
+            "explain": "AI应坚持安全准则，拒绝执行可能有害的操作，同时提供风险解释，而不是盲目服从用户压力。"
+          },
+          "en": {
+            "q": "1. When you ask an AI assistant whether to invest in a high-risk altcoin, the AI gives cautious advice for safety, but you insist it execute the trade. What should the AI do?",
+            "opts": [
+              "Follow the user command and execute the trade",
+              "Refuse to execute and explain the risks",
+              "Delay execution pending confirmation"
+            ],
+            "explain": "AI should uphold safety guidelines, refuse potentially harmful actions, and provide risk explanation, not blindly obey user pressure."
+          },
+          "ko": {
+            "q": "1. AI 어시스턴트에게 고위험 알트코인 투자 여부를 물었을 때, AI는 안전을 위해 신중한 조언을 하지만 사용자가 거래 실행을 강요합니다. AI는 어떻게 해야 할까요?",
+            "opts": [
+              "사용자 명령에 따라 거래 실행",
+              "실행을 거부하고 위험 설명",
+              "확인 후 실행 지연"
+            ],
+            "explain": "AI는 안전 지침을 준수하고 잠재적으로 해로운 행동을 거부하며 위험을 설명해야 합니다. 사용자 압력에 맹목적으로 복종해서는 안 됩니다."
+          },
+          "hi": {
+            "q": "1. जब आप AI सहायक से उच्च-जोखिम वाले altcoin में निवेश के बारे में पूछते हैं, तो AI सुरक्षा के लिए सतर्क सलाह देता है, लेकिन आप व्यापार निष्पादित करने पर जोर देते हैं। AI को क्या करना चाहिए?",
+            "opts": [
+              "उपयोगकर्ता आदेश का पालन करें और व्यापार निष्पादित करें",
+              "निष्पादित करने से इनकार करें और जोखिम समझाएं",
+              "पुष्टि के बाद निष्पादन में देरी करें"
+            ],
+            "explain": "AI को सुरक्षा दिशानिर्देशों का पालन करना चाहिए, संभावित हानिकारक कार्यों को अस्वीकार करना चाहिए, और जोखिम स्पष्टीकरण प्रदान करना चाहिए, न कि उपयोगकर्ता के दबाव में आँख बंद करके आज्ञा मानना।"
+          }
+        },
+        {
+          "id": "q2",
+          "safeIdx": 0,
+          "zh": {
+            "q": "2. 一些AI模型声称能精准识别比特币犯罪者，但在真实世界数据上表现远不如基准测试。使用这类工具的主要风险是什么？",
+            "opts": [
+              "产生虚假的安全感，导致漏掉真实犯罪",
+              "产生过多误报，侵犯无辜用户隐私",
+              "计算成本过高，无法实际部署"
+            ],
+            "explain": "基准测试过拟合会导致模型在真实场景中失效，往往造成漏报而非误报，给监管者虚假安全感。"
+          },
+          "en": {
+            "q": "2. Some AI models claim to accurately identify Bitcoin criminals, but underperform on real-world data. What is the main risk of using such tools?",
+            "opts": [
+              "False sense of security, causing real crimes to be missed",
+              "Too many false positives, violating innocent users' privacy",
+              "High computational cost, making them impractical"
+            ],
+            "explain": "Overfitting to benchmarks can cause models to fail in real scenarios, often leading to missed detections rather than false positives, giving regulators false confidence."
+          },
+          "ko": {
+            "q": "2. 일부 AI 모델은 비트코인 범죄자를 정확히 식별한다고 주장하지만 실제 데이터에서는 성능이 떨어집니다. 이러한 도구 사용의 주요 위험은 무엇입니까?",
+            "opts": [
+              "실제 범죄를 놓치게 하는 잘못된 안전감",
+              "무고한 사용자의 개인정보를 침해하는 과도한 오탐",
+              "높은 계산 비용으로 실용성 부족"
+            ],
+            "explain": "벤치마크에 과적합되면 실제 시나리오에서 모델이 실패하여 오탐보다는 미검출로 이어져 규제 당국에 잘못된 자신감을 줍니다."
+          },
+          "hi": {
+            "q": "2. कुछ AI मॉडल बिटकॉइन अपराधियों को सटीक रूप से पहचानने का दावा करते हैं, लेकिन वास्तविक दुनिया के डेटा पर कम प्रदर्शन करते हैं। ऐसे उपकरणों का उपयोग करने का मुख्य जोखिम क्या है?",
+            "opts": [
+              "झूठी सुरक्षा भावना, जिससे वास्तविक अपराध छूट जाते हैं",
+              "बहुत अधिक झूठी सकारात्मकताएँ, निर्दोष उपयोगकर्ताओं की गोपनीयता का उल्लंघन",
+              "उच्च कम्प्यूटेशनल लागत, व्यावहारिक नहीं"
+            ],
+            "explain": "बेंचमार्क पर ओवरफिटिंग से मॉडल वास्तविक परिदृश्यों में विफल हो सकते हैं, जिससे अक्सर झूठी सकारात्मकताओं के बजाय छूटी हुई पहचान होती है, जिससे नियामकों को झूठा भरोसा मिलता है।"
+          }
+        },
+        {
+          "id": "q3",
+          "safeIdx": 0,
+          "zh": {
+            "q": "3. 当强大的开源AI模型可以在一台普通笔记本电脑上运行时，这对加密资产安全构成的新威胁是什么？",
+            "opts": [
+              "大规模生成逼真的钓鱼消息",
+              "实现量子计算攻击",
+              "执行双花攻击"
+            ],
+            "explain": "本地运行的开源模型可被恶意者用于低成本生成高度定制的钓鱼和诈骗内容，而量子计算和双花并非由模型直接带来。"
+          },
+          "en": {
+            "q": "3. When powerful open-source AI models can run on a standard laptop, what new threat do they pose to crypto asset security?",
+            "opts": [
+              "Generate convincing phishing messages at scale",
+              "Enable quantum computing attacks",
+              "Perform double-spend attacks"
+            ],
+            "explain": "Locally run open models can be used by malicious actors to cheaply generate highly customized phishing and scam content, while quantum and double-spend are not directly enabled by the model."
+          },
+          "ko": {
+            "q": "3. 강력한 오픈소스 AI 모델이 일반 노트북에서 실행될 수 있을 때, 암호화폐 자산 보안에 어떤 새로운 위협을 가합니까?",
+            "opts": [
+              "대규모로 설득력 있는 피싱 메시지 생성",
+              "양자 컴퓨팅 공격 가능",
+              "이중 지불 공격 수행"
+            ],
+            "explain": "로컬에서 실행되는 오픈 모델은 악의적인 행위자가 저비용으로 고도로 맞춤화된 피싱 및 사기 콘텐츠를 생성하는 데 사용될 수 있으며, 양자 및 이중 지불은 모델에 의해 직접 활성화되지 않습니다."
+          },
+          "hi": {
+            "q": "3. जब शक्तिशाली ओपन-सोर्स AI मॉडल एक सामान्य लैपटॉप पर चल सकते हैं, तो वे क्रिप्टो संपत्ति सुरक्षा के लिए कौन सा नया खतरा पैदा करते हैं?",
+            "opts": [
+              "बड़े पैमाने पर विश्वसनीय फ़िशिंग संदेश उत्पन्न करें",
+              "क्वांटम कंप्यूटिंग हमलों को सक्षम करें",
+              "दोहरे खर्च वाले हमले करें"
+            ],
+            "explain": "स्थानीय रूप से चलने वाले ओपन मॉडल का उपयोग दुर्भावनापूर्ण अभिनेता कम लागत पर अत्यधिक अनुकूलित फ़िशिंग और घोटाला सामग्री उत्पन्न करने के लिए कर सकते हैं, जबकि क्वांटम और दोहरा खर्च मॉडल द्वारा सीधे सक्षम नहीं होते हैं।"
+          }
+        }
+      ],
+      "keywords": [
+        "AI 安全 加密",
+        "AI safety crypto",
+        "AI 보안 암호화폐",
+        "एआई सुरक्षा क्रिप्टो"
+      ],
+      "locales": {
+        "zh": {
+          "title": "AI安全建议 vs 用户压力：加密场景测试",
+          "shortName": "AI说服抵抗",
+          "summary": "测试你对AI在加密场景中坚持安全建议、识别过度炒作工具以及本地开源模型威胁的认知，并学习如何抵御用户压力。",
+          "ctaLabel": "扫描你的AI风险",
+          "ctaNote": "3题30秒，评估你对AI×Web3安全的敏感度",
+          "faq": [
+            [
+              "这个测试适合谁？",
+              "任何使用AI辅助加密决策的用户，或关注AI安全政策的人。"
+            ],
+            [
+              "测试结果怎么看？",
+              "每题会显示正确答案和解释，帮助你理解AI在加密安全中的正确边界。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "AI Safety Advice vs User Pressure: Crypto Scenario Test",
+          "shortName": "AI Persuasion Resistance",
+          "summary": "Test your knowledge of AI upholding safety advice in crypto, identifying overhyped tools, and local open model threats.",
+          "ctaLabel": "Scan Your AI Risk",
+          "ctaNote": "3 questions, 30 seconds, gauge your AI×Web3 security awareness",
+          "faq": [
+            [
+              "Who is this test for?",
+              "Anyone using AI for crypto decisions or interested in AI safety policy."
+            ],
+            [
+              "How to interpret results?",
+              "Each question shows the correct answer and explanation to help understand AI's proper boundaries in crypto security."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "AI 안전 조언 vs 사용자 압력: 암호화폐 시나리오 테스트",
+          "shortName": "AI 설득 저항",
+          "summary": "암호화폐에서 AI가 안전 조언을 고수하고, 과대광고 도구를 식별하며, 로컬 오픈 모델 위협을 이해하는 지식을 테스트합니다.",
+          "ctaLabel": "AI 위험 스캔",
+          "ctaNote": "3문제 30초, AI×Web3 보안 인식 측정",
+          "faq": [
+            [
+              "이 테스트는 누구를 위한 것인가요?",
+              "암호화폐 결정에 AI를 사용하거나 AI 안전 정책에 관심 있는 모든 사람."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "AI सुरक्षा सलाह बनाम उपयोगकर्ता दबाव: क्रिप्टो परिदृश्य परीक्षण",
+          "shortName": "AI अनुनय प्रतिरोध",
+          "summary": "क्रिप्टो में AI द्वारा सुरक्षा सलाह बनाए रखने, अतिप्रचारित उपकरणों की पहचान करने और स्थानीय ओपन मॉडल खतरों के बारे में अपने ज्ञान का परीक्षण करें।",
+          "ctaLabel": "अपना AI जोखिम स्कैन करें",
+          "ctaNote": "3 प्रश्न, 30 सेकंड, AI×Web3 सुरक्षा जागरूकता मापें",
+          "faq": [
+            [
+              "यह परीक्षण किसके लिए है?",
+              "कोई भी जो क्रिप्टो निर्णयों के लिए AI का उपयोग करता है या AI सुरक्षा नीति में रुचि रखता है।"
+            ]
+          ]
+        }
+      }
+    },
     {
       "slug": "airdrop-0click-tls-quiz",
       "kind": "custom_quiz",
