@@ -824,6 +824,20 @@
           "name": "Genesis Domain CNH Affiliate 50% Split (创世域名出金分销)",
           "description": "A Genesis-domain-exclusive referral program on ailgns.dev/#/cnh: wallets holding >= 1 valid Genesis .ailgns domain (#1-#10,000, including secondary purchases, no personal cashout required) earn 50% of net CNH service fees (30% L1 + 20% L2) in Anubis DAI, withdrawable with 0 gas at >= 20 DAI.",
           "url": "https://lgnswiki.org/en/glossary/#cnh-genesis-affiliate-split"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "lp-carpool-auto-reinvest-0005",
+          "name": "LP Carpool 0-Gas Auto-Reinvest (LP 拼车自动 0 Gas 复投)",
+          "description": "Default compounding mechanism on ailgns.dev/#/lpmatch (launched 2026-12-26): after each 3-day 541 settlement, claimable balances >= 0.005 AiLGNS automatically merge with 0 gas into 1 new AiLGNS carpool share (smaller amounts accumulate safely); pre-dispatch 0-gas refunds and a 0-gas toggle back to manual claiming remain available anytime.",
+          "url": "https://lgnswiki.org/en/glossary/#lp-carpool-auto-reinvest-0005"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "otc-sweep-mm-anti-slippage",
+          "name": "OTC Sweep MM Anti-Slippage & 10% Cap (OTC 扫单做市防滑点与 10% 硬顶)",
+          "description": "Slippage guard on ailgns.dev/#/otc (2026-12-26): One-Click Sweep fills better-priced regular OTC limit orders first, then routes residual depth to official non-custodial market-maker bots (600 AiLGNS sell batching; 6+6 gLGNS two-way atomic fills) under a +/-5% display filter and locked 10% on-chain minOut/minPrice18 cap.",
+          "url": "https://lgnswiki.org/en/glossary/#otc-sweep-mm-anti-slippage"
         }
       ]
     }

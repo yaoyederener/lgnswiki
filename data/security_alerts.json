@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-auto-reinvest-unlock-and-ticket-dm-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「收费关闭 LP 自动复投 / 解冻机器人排队 / 付费看工单」钓鱼私聊诈骗",
+        "近期出现诈骗分子借 2026-12-25 至 12-27 新功能上线散布恐慌私聊：① 谎称「LP 拼车默认自动复投必须交 Gas 或签名 approve 授权才能关闭」；② 冒充技术客服称「极速预言家机器人代点排队卡死会连续扣款，需点第三方链接验证钱包解除」；③ 诱骗跨设备查看工单的用户输入助记词或转账验证。",
+        "防骗核验：① 在 https://ailgns.dev/#/lpmatch 开关自动复投只需 1 次 0 Gas 免费签名（无任何代币授权或转币）；② 极速预言家机器人代点已内置防重复叠单锁定、排队中 0 Gas 一键「取消排队（未扣钱）」及 20 分钟未开工自动作废不扣 DAI；③ 跨设备查看 #/feedback 工单只需本人钱包 0 Gas 免费签名（30 天有效），官方客服绝不私聊索要私钥、助记词或验证转账。"
+      ],
+      "en": [
+        "Fake 'Paid Auto-Reinvest Opt-Out / Bot Queue Unfreeze / Ticket Unlock' DM Scam",
+        "Scammers are exploiting the 2026-12-25 to 12-27 feature rollouts by DMing users claiming: (1) turning off LP Carpool auto-reinvest requires paying gas or signing an ERC-20 approve on an external link; (2) queued Fast Oracle batch-registration bot orders will double-charge unless unlocked via a phishing site; or (3) viewing feedback tickets on another device requires seed phrases or verification transfers.",
+        "Defense: (1) Toggling auto-reinvest on https://ailgns.dev/#/lpmatch uses a single 0-gas signature with zero token approval or transfer; (2) #/fast bot orders include anti-duplicate locking, 0-gas 'Cancel Queue (Unpaid)', and automatic 20-minute expiry with 0 DAI deducted; (3) Cross-device #/feedback viewing uses a 30-day 0-gas signature only—support never asks for seed phrases or verification transfers."
+      ],
+      "ko": [
+        "사칭 'LP 자동 재투자 유료 해제 · 봇 대기열 동결 해제 · 티켓 잠금 해제' DM 사기",
+        "2026-12-25~12-27 기능 업데이트를 악용해 사기꾼들이 DM으로 ① LP 카풀 자동 재투자를 끄려면 외부 링크에서 ERC-20 approve 서명이나 가스비 결제가 필요하다고 속이거나, ② 패스트 오라클 일괄 등록 봇 대기열이 중복 출금된다며 피싱 사이트 연동을 유도하고, ③ 다른 기기에서 티켓을 보려면 시드 구문이나 검증 송금이 필요하다고 요구합니다.",
+        "방어 수칙: ① https://ailgns.dev/#/lpmatch 자동 재투자 설정/해제는 토큰 승인·송금 없는 0가스 무료 서명 1회로 완료됩니다. ② #/fast 봇 등록은 중복 주문 잠금, 0가스 '대기 취소(미결제)', 20분 미착수 자동 무효화 보호가 내장되어 있습니다. ③ 다른 기기의 #/feedback 조회는 30일 유효한 0가스 읽기 서명만 사용하며 절대 시드 구문이나 송금을 요구하지 않습니다."
+      ],
+      "hi": [
+        "नकली 'पेड ऑटो-रीइन्वेस्ट बंद करने / बॉट कतार अनफ्रीज़ / टिकट अनलॉक' DM घोटाला",
+        "25-27 दिसंबर 2026 के नए अपडेट का फायदा उठाकर ठग DM में दावा कर रहे हैं कि: (1) LP कारपूल ऑटो-रीइन्वेस्ट बंद करने के लिए बाहरी लिंक पर ERC-20 approve या शुल्क देना होगा; (2) फास्ट ओरेकल बॉट कतार से बार-बार DAI कट जाएगा जिसे फ़िशिंग साइट से रोकना होगा; या (3) दूसरे डिवाइस पर टिकट देखने के लिए सीड फ्रेज़ या सत्यापन ट्रांसफर जरूरी है।",
+        "बचाव: (1) https://ailgns.dev/#/lpmatch पर ऑटो-रीइन्वेस्ट बदलना बिना किसी टोकन अप्रूवल या ट्रांसफर के 0-गैस हस्ताक्षर से होता है; (2) #/fast बॉट में एंटी-डुप्लिकेट लॉक, 0-गैस कतार रद्दीकरण और 20-मिनट ऑटो-समाप्ति (0 DAI कटौती) सुरक्षा है; (3) दूसरे डिवाइस पर #/feedback देखने के लिए केवल 30-दिन वैध 0-गैस हस्ताक्षर लगता है—सपोर्ट कभी सीड फ्रेज़ या ट्रांसफर नहीं मांगता।"
+      ]
+    },
+    {
       "id": "fake-cnh-agent-bind-and-genesis-card-rent-scam",
       "severity": "high",
       "zh": [

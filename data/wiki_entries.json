@@ -2,6 +2,183 @@
   "version": 1,
   "entries": [
     {
+      "slug": "lp-carpool-auto-reinvest-value-telemetry-and-otc-mm-sweep",
+      "section": "trading",
+      "updated": "2026-12-27",
+      "infobox": [
+        [
+          "Auto-Reinvest Threshold",
+          ">= 0.005 AiLGNS (0-Gas Merge after 3-Day 541 Settlement)"
+        ],
+        [
+          "Carpool 541 Split",
+          "AiLGNS 50% (0 Platform Fee) · Counterpart 40% · Platform 10%"
+        ],
+        [
+          "Carpool Match Address",
+          "0x5b4946b040d1cc4730a54949c51bbdb622258389 (Official Match EOA)"
+        ],
+        [
+          "Payout & Cooldown Guard",
+          "AilgnsBatchTransferV2 (0x5de6...27c1) · 1m Cooldown · Max 20 In-Flight"
+        ],
+        [
+          "OTC Sweep MM Anti-Slippage",
+          "AiLGNS Sell (600 Cap) & gLGNS Two-Way (6+6 Cap) · 1% OTC Taker Fee"
+        ],
+        [
+          "On-Chain Slippage Hard Cap",
+          "+/-5% Book Filter + 10% Locked minOut / minPrice18 Guard"
+        ],
+        [
+          "Verified Action & Telemetry",
+          "https://ailgns.dev/#/lpmatch & https://anubispulse.com/"
+        ]
+      ],
+      "keywords": [
+        "LP拼车 自动0Gas复投 0.005 AiLGNS",
+        "AiLGNS 生态客户真实价值看板 541分账",
+        "OTC 一键扫单 官方做市机器人防滑点 10%硬顶",
+        "LP carpool 0-gas auto-reinvest 0.005 AiLGNS",
+        "AiLGNS ecosystem value dashboard OTC sweep anti-slippage",
+        "LP 카풀 0가스 자동 복리 재투자 0.005 AiLGNS",
+        "OTC 원클릭 스윕 마켓메이커 슬리피지 방지",
+        "LP कारपूल 0-गैस ऑटो-रीइन्वेस्ट 0.005 AiLGNS",
+        "OTC स्वीप मार्केट-मेकर एंटी-स्लिपेज 10% कैप"
+      ],
+      "action_url": "https://ailgns.dev/#/lpmatch",
+      "locales": {
+        "zh": {
+          "title": "LP 拼车全员自动 0 Gas 复投（0.005 AiLGNS）、生态价值看板与 OTC 一键扫单接入做市防滑点百科",
+          "summary": "2026-12-25 至 2026-12-26，独立社区执行工具站 https://ailgns.dev/ 对「LP 拼车（#/lpmatch）」与「OTC 一键扫单（#/otc）」实施三项核心自动化与风控升级：① LP 拼车上线全员默认自动 0 Gas 复投——每 3 天 541 分账后，可领分红满 0.005 AiLGNS 自动 0 Gas 合并为 1 笔新 AiLGNS 份额排入开放期次滚利（不足 0.005 留余额累加，发车前仍可随时 0 Gas 申请退回，并支持 0 Gas 签名随时关闭改回手动领取），同步加装 1 分钟防重冷却与单地址 20 笔在途上限；② LP 拼车首屏新增「AiLGNS 生态客户真实价值看板」（链上可验 LP 拼车净分红折合 DAI + OTC 担保对比 DEX 实省总额）并将历期 541 分账改为折叠明细；③ OTC 一键扫单正式并入官方非托管做市机器人防滑点（AiLGNS 卖单 600 额度分批 + gLGNS 双向 6+6 秒结），严守 ±5% 盘口保护与 10% 链上硬顶。本文由独立开放百科 lgnswiki.org 整理，实时链上指标可查 anubispulse.com。",
+          "sections": [
+            [
+              "一、LP 拼车「全员默认自动 0 Gas 复投」规则、0.005 AiLGNS 门槛与防重保护",
+              "自 2026-12-26 起，LP 拼车（https://ailgns.dev/#/lpmatch）在每 3 天一次的 541 分账（扣除涡轮成本后，AiLGNS 端 50% 享 0 平台抽成、对手单币端 LGNS/gLGNS 40%、平台 10%）结算完成后，默认对所有未主动关闭该功能的地址执行「自动 0 Gas 复投」：① 触发门槛与合并机制：当某钱包在单轮或累计周期后的可领分红余额 >= 0.005 AiLGNS 时，系统自动以 0 Gas 将全部可复投余额合并为 1 笔全新的 AiLGNS 拼车份额，按当前两池缺口与 FIFO 排队顺序排入开放期次滚利（优先配满高息 gLGNS 池，余量配对 LGNS 池）；若可领余额暂低于 0.005 AiLGNS，资金不会丢失，而是安全留在「可领取」余额中继续累加，直到满 0.005 自动入池。② 退出与手动开关自由：自动复投生成的排队份额在发车上池前享有与普通转入份额完全一致的权利，客户可随时在「我的份额」发起 0 Gas 签名申请原路退回钱包；若偏好每次分红直接落袋，只需在「我的份额」分红区点击「关闭自动复投（改为手动领取）」完成 1 次 0 Gas 签名即可切回手动模式（之后亦随时可一键恢复）。③ 并发防重加固（2026-12-25）：为防高并发时段重复点击引起状态错乱，每次手动提交分红领取或复投均设有 1 分钟防重冷却（同笔网络超时重试不受冷却影响），且单地址同时最多允许 20 笔在途待发单，通过零托管防重合约 AilgnsBatchTransferV2（0x5de6907df4af1e21fbae8b0031139c73c77227c1）直发钱包。"
+            ],
+            [
+              "二、「AiLGNS 生态客户真实价值看板」与历期 541 分账链上可验核对",
+              "在 LP 拼车首页顶部，平台上线了纯链上只读统计的「AiLGNS 生态客户真实价值看板」，将历史真实产出汇总为三项可独立核验的数据：① 累计为生态客户创造总收益：等于 LP 拼车累计净分红折合 DAI 加上 OTC 担保累计对比外部 DEX 实省总额；② LP 拼车累计净收益：展示累计已分发的 AiLGNS 数量、折合 DAI 估值、已结算分账期数与当前在池份数；③ OTC 累计为客户多赚：读取全站 /api/saved 链上成交聚合统计（据 anubispulse.com 2026-12-26 链上快照，全站 11,529+ 笔 OTC 成交已累计为交易者多省约 2,134,826 DAI 的 DEX 滑点与高卖税）。同时，原「历期 541 分账公示」默认折叠为紧凑摘要栏，直显总期数与最新一期净分红，点击「展开明细」即可逐期点入中文账本 https://ailgns.dev/#/scan 核验原始交易哈希。需要明确的是，该看板属于历史实发汇总，不构成未来固定收益承诺。"
+            ],
+            [
+              "三、OTC 一键扫单并入官方做市机器人防滑点：水填充分配与 10% 链上硬顶",
+              "此前使用「一键扫单」（https://ailgns.dev/#/otc）时，若客户单笔数量较大且直接吃穿盘口前排挂单，可能触及偏高或偏低的后排滑点单。2026-12-26 升级后，一键扫单将「普通 OTC 挂单」与「官方非托管做市机器人」纳入统一防滑点撮合序列：① 优价挂单永远优先：系统先吃价格更优或持平的普通 OTC 挂单（其中 AiLGNS 卖盘在 0.1% 价差内优先匹配即时买单），保证普通做市商与社区挂单者的优先成交权；② 机器人防滑点接力：当继续往下扫单即将吃到深度滑点单时，系统按边际净到手率水填充算法自动将剩余部分转交官方做市机器人承接（AiLGNS 卖单衔接 600 AiLGNS 额度自动分批卖出，gLGNS 买卖双向衔接 6+6 gLGNS 即时原子秒结），只有机器人额度用满后才允许继续补扫后续合规挂单；③ 余额比例滑块与双重链上硬保护：连钱包后若余额低于深池 90%，滑轨自动切为「按可用余额 1%–100% 比例」；盘口继续过滤超过参考价 ±5% 的异常挂单，并在用户点击确认瞬间锁定 10% 链上硬顶（写入合约 minOut / minPrice18），且必须核验到链上真实成交事件后才推进后续分批步骤，官方做市成交同样计入 OTC 交易量与免费 VIP 升级门槛。再次提示：三站严格分工——lgnswiki.org 为独立百科与防骗手册，anubispulse.com 为独立链上情报站，ailgns.dev 为独立执行工具站。"
+            ]
+          ],
+          "faq": [
+            [
+              "LP 拼车自动 0 Gas 复投把我的分红投进去了，发车前我后悔了还能退回钱包吗？",
+              "可以。自动复投仅在可领分红满 0.005 AiLGNS 时将其合并为 1 笔新 AiLGNS 份额排入开放期次；在当期正式发车上池之前，您可以随时在 https://ailgns.dev/#/lpmatch 「我的份额」点击「申请退回」（0 Gas 免费签名），统一在 1 天处理期内原路退回您的钱包。如果不想自动复投，也可随时 0 Gas 签名切回手动领取。"
+            ],
+            [
+              "为什么我在 LP 拼车「我的份额」提交领息或复投后提示「请 1 分钟后刷新查看状态」？",
+              "这是 2026-12-25 上线的防并发重复单冷却机制：每次成功提交申请后系统设置 1 分钟冷却（同一笔超时重试不受限制），且单地址最多允许 20 笔在途待发单，避免多名用户同秒并发造成重复下单或账本同步延迟，等待约 1 分钟刷新即可确认链上到账。"
+            ],
+            [
+              "OTC 一键扫单接入官方做市机器人后，会抢走普通社区挂单的成交机会吗？",
+              "不会。一键扫单严格按「实时净到手价从优到劣」排序：只要普通社区 OTC 挂单价格优于或持平做市机器人，系统一律优先吃普通挂单（AiLGNS 卖盘 0.1% 价差内优先即时买单）；做市机器人仅在继续扫单即将进入深滑点区间时自动接力承接，帮吃单者省去滑点损失。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "LP Carpool 0-Gas Auto-Reinvest (0.005 AiLGNS), Value Telemetry & OTC Sweep MM Anti-Slippage",
+          "summary": "Between 2026-12-25 and 2026-12-26, independent execution hub https://ailgns.dev/ shipped three core automation and slippage-protection upgrades: (1) LP Carpool (#/lpmatch) enabled default 0-gas auto-reinvest—after every 3-day 541 settlement, claimable balances >= 0.005 AiLGNS automatically merge with 0 gas into 1 new AiLGNS carpool share (balances under 0.005 accumulate safely, pre-dispatch 0-gas refunds remain available, and users can toggle back to manual claiming via a 0-gas signature), backed by a 1-minute duplicate cooldown and 20-order in-flight cap; (2) #/lpmatch added the on-chain verifiable Ecosystem Value Dashboard plus collapsible 541 payout logs; (3) OTC One-Click Sweep (#/otc) integrated official non-custodial market-maker bots (600 AiLGNS sell batching; 6+6 gLGNS two-way atomic settlement) under +/-5% book filtering and a 10% locked on-chain minOut/minPrice18 cap. Documented by independent encyclopedia lgnswiki.org; live telemetry runs at anubispulse.com.",
+          "sections": [
+            [
+              "1. LP Carpool Default 0-Gas Auto-Reinvest (0.005 AiLGNS Threshold & Concurrency Guards)",
+              "Starting 2026-12-26, LP Carpool (https://ailgns.dev/#/lpmatch) defaults to 0-gas auto-reinvest after each 3-day 541 settlement (50% AiLGNS side at 0% platform fee, 40% counterpart LGNS/gLGNS side, 10% platform after turbine cost): (1) Threshold & Merging: When claimable dividends reach >= 0.005 AiLGNS, the protocol merges the entire reinvestable balance with 0 gas into 1 new AiLGNS carpool share queued under current dual-pool gaps and FIFO priority (filling the higher-APR gLGNS pool first, remainder to LGNS). Balances below 0.005 AiLGNS remain in the claimable bucket until they cross the threshold. (2) Pre-Dispatch Freedom & Manual Toggle: Auto-reinvested shares retain full pre-dispatch 0-gas refund rights before pooling; users preferring wallet payouts can click 'Pause Auto-Reinvest (Switch to Manual Claim)' in My Shares with one 0-gas signature (reversible anytime). (3) Concurrency Hardening (2026-12-25): Claim/reinvest submissions enforce a 1-minute anti-duplicate cooldown (network timeout retries exempted) and a cap of 20 pending transfers per address via zero-custody AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1)."
+            ],
+            [
+              "2. AiLGNS Ecosystem Value Telemetry & Collapsible 541 Payout Logs",
+              "The top of #/lpmatch now renders a read-only on-chain Ecosystem Value Dashboard combining two verified metrics: cumulative LP Carpool net dividends (AiLGNS converted to DAI equivalent, settled rounds, and active shares) plus cumulative OTC fee/slippage savings versus DEX execution (/api/saved). According to the 2026-12-26 on-chain snapshot on anubispulse.com, 11,529+ OTC trades have saved traders roughly 2,134,826 DAI against DEX sell-tax and slippage. Historical 541 settlement rounds default to a compact summary bar (total rounds and latest net dividend) with an expand toggle linking directly to https://ailgns.dev/#/scan transaction hashes. Historical telemetry is descriptive and never a guarantee of future yields."
+            ],
+            [
+              "3. OTC One-Click Sweep Market-Maker Anti-Slippage & 10% On-Chain Hard Cap",
+              "Upgraded on 2026-12-26, OTC One-Click Sweep (https://ailgns.dev/#/otc) blends standard limit orders with official non-custodial market-maker bots via marginal net-price water-filling: (1) Limit-Order Priority: Better or equal-priced OTC limit orders always fill first (AiLGNS sells prioritize instant buys within a 0.1% spread); (2) Bot Slippage Backstop: Before sweeping into deep negative-slippage limit orders, remaining size routes to official MM liquidity (600 AiLGNS sell batching and 6+6 gLGNS two-way atomic fills), resuming residual limit orders only if bot capacity is exhausted; (3) Balance Slider & Hard Invariants: When wallet balance is under 90% of pool depth, the slider switches to a 1%-100% balance scale while preserving the +/-5% orderbook guard and locking a 10% on-chain minOut/minPrice18 cap that halts further chunks unless an actual fill event is verified. Across the ecosystem, lgnswiki.org hosts open documentation, anubispulse.com hosts live telemetry, and ailgns.dev hosts non-custodial execution tools."
+            ]
+          ],
+          "faq": [
+            [
+              "If LP Carpool auto-reinvest merges my dividends into a new share, can I still withdraw them before dispatch?",
+              "Yes. Auto-reinvested shares queued into an open round before pool dispatch carry the exact same pre-dispatch 0-gas refund right in My Shares on https://ailgns.dev/#/lpmatch, returning tokens during the 1-day processing window. You can also switch back to manual claiming anytime with a 0-gas signature."
+            ],
+            [
+              "Why does submitting a dividend claim or reinvest show a 1-minute refresh cooldown notice?",
+              "Added on 2026-12-25, the 1-minute cooldown (timeout retries excepted) and 20-order in-flight cap per address prevent duplicate submissions during concurrent multi-user settlement waves. Wait roughly 60 seconds and refresh My Shares to verify status."
+            ],
+            [
+              "Does integrating the official market-maker bot into OTC Sweep bypass regular community limit orders?",
+              "No. Sweep orders strictly rank liquidity by best net user proceeds. Regular OTC limit orders that match or beat the bot fill first (within 0.1% for instant AiLGNS sells); the bot only steps in to absorb size that would otherwise suffer heavy slippage."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "LP 카풀 0가스 자동 복리 재투자(0.005 AiLGNS), 실가치 대시보드 및 OTC 마켓메이커 슬리피지 방지 백과",
+          "summary": "2026-12-25~12-26 동안 독립 실행 허브 https://ailgns.dev/ 는 LP 카풀(#/lpmatch)과 OTC 원클릭 스윕(#/otc)에 세 가지 핵심 자동화·보호 기능을 적용했습니다. ① 3일 541 정산 후 수령 가능 배당이 0.005 AiLGNS 이상이면 0가스로 자동 합산 재투입되며(미만 금액 누적·풀 투입 전 0가스 환불 및 0가스 수동 전환 지원, 1분 중복 방지 쿨다운 및 주소당 진행 중 20건 상한 적용), ② LP 카풀 누적 순배당과 OTC 절감액을 실시간 집계하는 '실가치 대시보드' 및 접이식 541 정산 공시가 추가되었고, ③ OTC 원클릭 스윕은 일반 유리 호가를 우선 체결한 뒤 심층 슬리피지 구간에서 공식 비수탁 마켓메이커 봇(AiLGNS 매도 600 한도·gLGNS 양방향 6+6 즉시 체결)을 연계하며 ±5% 보호 및 10% 온체인 minOut 하드캡을 유지합니다. 독립 백과 lgnswiki.org와 실시간 지표 anubispulse.com을 함께 참고하세요.",
+          "sections": [
+            [
+              "1. LP 카풀 기본 0가스 자동 재투자(0.005 AiLGNS 기준) 및 동시성 보호",
+              "2026-12-26부터 LP 카풀(https://ailgns.dev/#/lpmatch)은 3일 주기 541 정산(터빈 비용 차감 후 AiLGNS 측 50% 무수수료·상대 단코인 40%·플랫폼 10%) 완료 시 수동 해제를 하지 않은 모든 주소에 0가스 자동 재투자를 기본 적용합니다. ① 0.005 AiLGNS 합산 규격: 수령 가능 배당이 0.005 AiLGNS 이상이면 가스비 없이 1건의 신규 AiLGNS 카풀 지분으로 병합되어 현재 양대 풀 잔여 수요 및 FIFO 순번에 맞춰 자동 대기열에 진입합니다(0.005 미만 잔액은 누락 없이 수령 가능 잔고에 누적). ② 풀 투입 전 환불 및 수동 전환: 자동 재투자 지분도 풀 투입 전에는 일반 지분과 동일하게 '내 지분'에서 0가스 서명으로 원지갑 환불을 신청할 수 있으며, 원치 않을 경우 0가스 서명 1회로 언제든 수동 수령 모드로 전환·복구할 수 있습니다. ③ 중복 제출 방지(2026-12-25): 동시 요청 충돌을 막기 위해 수령·재투자 제출 후 1분 쿨다운(타임아웃 재시도 예외)과 주소당 최대 20건 진행 중 상한이 적용되며, 무관리자 AilgnsBatchTransferV2(0x5de6907df4af1e21fbae8b0031139c73c77227c1)로 지급됩니다."
+            ],
+            [
+              "2. AiLGNS 생태계 실가치 대시보드 및 접이식 541 정산 공시",
+              "#/lpmatch 상단에 신설된 온체인 읽기 전용 실가치 대시보드는 'LP 카풀 누적 순배당(DAI 환산·정산 회차·풀 내 지분)'과 'OTC 누적 절감액(/api/saved 기반)'을 합산 표기합니다. anubispulse.com 의 2026-12-26 온체인 스냅샷 기준 11,529건 이상의 OTC 체결로 외부 DEX 슬리피지 및 매도세 대비 약 2,134,826 DAI가 절감되었습니다. 역대 541 정산 기록은 기본 접힘 요약 바(총 회차·최신 순배당)로 정리되며 펼치기를 누르면 https://ailgns.dev/#/scan 에서 원장 해시를 검증할 수 있습니다. 과거 실적 집계는 미래 수익률 보장이 아닙니다."
+            ],
+            [
+              "3. OTC 원클릭 스윕 공식 마켓메이커 봇 연계 및 10% 온체인 상한",
+              "2026-12-26 업데이트로 OTC 원클릭 스윕(https://ailgns.dev/#/otc)은 일반 OTC 지정가 호가와 공식 비수탁 마켓메이커 봇을 한계 순수취율 기준으로 통합 배분합니다. ① 일반 호가 우선 체결: 마켓메이커보다 유리하거나 동등한 일반 OTC 주문이 항상 먼저 체결됩니다(AiLGNS 매도는 0.1% 스프레드 내 즉시 매수 호가 우선). ② 슬리피지 구간 봇 방어: 추가 물량이 불리한 심층 호가로 내려가려 할 때 잔여 물량을 공식 마켓메이커 봇(AiLGNS 매도 600 분할·gLGNS 양방향 6+6 원자 체결)이 자동 인수해 슬리피지 손실을 차단합니다. ③ 비율 슬라이더 및 하드캡: 지갑 잔고가 풀 깊이의 90% 미만이면 가용 잔고 1%~100% 슬라이더로 자동 전환되며 ±5% 필터와 클릭 시점 10% 온체인 minOut/minPrice18 하드캡 및 실제 체결 이벤트 검증을 강제합니다. lgnswiki.org(백과), anubispulse.com(실시간 데이터), ailgns.dev(비수탁 실행)는 각기 독립 운영됩니다."
+            ]
+          ],
+          "faq": [
+            [
+              "자동 재투자로 편입된 LP 카풀 지분도 풀 투입 전이라면 지갑으로 환불받을 수 있나요?",
+              "네. 0.005 AiLGNS 이상 합산되어 열린 회차 대기열에 들어간 지분이라도 공식 풀에 투입되기 전까지는 https://ailgns.dev/#/lpmatch '내 지분'에서 0가스 서명으로 환불 신청이 가능하며, 1일 처리 기간 내 원지갑으로 반환됩니다. 수동 수령으로 전환하는 것도 0가스로 언제든 가능합니다."
+            ],
+            [
+              "배당 수령이나 재투자 클릭 후 '1분 뒤 새로고침' 안내가 뜨는 이유는 무엇인가요?",
+              "2026-12-25 적용된 동시성 중복 방지 쿨다운 때문입니다. 정상 접수 후 1분간 중복 클릭을 차단하며(네트워크 타임아웃 재시도는 즉시 허용) 주소당 최대 20건 진행 중 제한이 적용되므로 약 1분 후 새로고침해 상태를 확인하면 됩니다."
+            ],
+            [
+              "OTC 스윕이 공식 마켓메이커 봇과 연동되면 일반 사용자 지정가 주문 체결이 밀리지 않나요?",
+              "아닙니다. 시스템은 순수취 가격이 가장 좋은 호가부터 엄격히 정렬하여 체결하므로 일반 OTC 주문이 유리하거나 같으면 무조건 먼저 체결되며, 봇은 깊은 슬리피지 구간에서만 방어적으로 잔여 물량을 받아줍니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "LP कारपूल 0-गैस ऑटो-रीइन्वेस्ट (0.005 AiLGNS), वैल्यू डैशबोर्ड और OTC स्वीप MM एंटी-स्लिपेज",
+          "summary": "25-26 दिसंबर 2026 को स्वतंत्र निष्पादन हब https://ailgns.dev/ ने LP कारपूल (#/lpmatch) और OTC वन-क्लिक स्वीप (#/otc) में तीन प्रमुख सुधार किए: (1) LP कारपूल में डिफ़ॉल्ट 0-गैस ऑटो-रीइन्वेस्ट चालू—हर 3-दिन के 541 निपटान के बाद >= 0.005 AiLGNS लाभांश 0 गैस पर स्वतः नए AiLGNS शेयर में जुड़ जाता है (0.005 से कम शेष सुरक्षित संचित होता है, डिस्पैच से पहले 0-गैस रिफंड व मैनुअल टॉगल उपलब्ध हैं, साथ ही 1-मिनट कूलडाउन व 20 लंबित सीमा लागू है); (2) #/lpmatch शीर्ष पर लाइव 'इकोसिस्टम वैल्यू डैशबोर्ड' व संक्षिप्त 541 इतिहास जोड़ा गया; (3) OTC स्वीप में आधिकारिक नॉन-कस्टोडियल मार्केट-मेकर बॉट (600 AiLGNS सेल व 6+6 gLGNS टू-वे) को +/-5% गार्ड और 10% लॉक्ड minOut/minPrice18 कैप के साथ जोड़ा गया। स्वतंत्र विश्वकोश lgnswiki.org और डेटा साइट anubispulse.com देखें।",
+          "sections": [
+            [
+              "1. LP कारपूल डिफ़ॉल्ट 0-गैस ऑटो-रीइन्वेस्ट (0.005 AiLGNS सीमा और सुरक्षा नियम)",
+              "26 दिसंबर 2026 से LP कारपूल (https://ailgns.dev/#/lpmatch) प्रत्येक 3-दिन के 541 वितरण (टर्बाइन लागत घटाकर AiLGNS पक्ष 50% शून्य प्लेटफॉर्म शुल्क, काउंटरपार्ट 40%, प्लेटफॉर्म 10%) के बाद डिफ़ॉल्ट रूप से 0-गैस ऑटो-रीइन्वेस्ट करता है: (1) सीमा व विलय: क्लेम योग्य लाभांश >= 0.005 AiLGNS होते ही पूरी राशि 0 गैस के साथ 1 नए AiLGNS कारपूल शेयर में बदलकर मौजूदा पूल अंतराल और FIFO कतार में लग जाती है (पहले उच्च-APY gLGNS पूल, शेष LGNS पूल में)। 0.005 से कम राशि सुरक्षित रूप से क्लेमेबल बैलेंस में जुड़ती रहती है। (2) पूर्व-डिस्पैच वापसी व मैनुअल विकल्प: पूल में भेजे जाने से पहले ऑटो-रीइन्वेस्टेड शेयर पर भी 0-गैस रिफंड अधिकार लागू रहता है, और उपयोगकर्ता एक 0-गैस हस्ताक्षर से कभी भी मैनुअल क्लेम पर लौट सकते हैं। (3) 2026-12-25 समवर्ती सुरक्षा: डुप्लिकेट क्लेम रोकने हेतु 1-मिनट कूलडाउन (टाइमआउट रीट्राई अपवाद) और प्रति पता अधिकतम 20 इन-फ्लाइट ऑर्डर सीमा AilgnsBatchTransferV2 (0x5de6907df4af1e21fbae8b0031139c73c77227c1) के साथ लागू है।"
+            ],
+            [
+              "2. AiLGNS इकोसिस्टम वैल्यू डैशबोर्ड और संक्षिप्त 541 निपटान लॉग",
+              "#/lpmatch के शीर्ष पर जोड़ा गया ऑन-चेन रीड-ओनली वैल्यू डैशबोर्ड LP कारपूल के कुल शुद्ध लाभांश (DAI समतुल्य, राउंड व सक्रिय शेयर) और OTC द्वारा DEX स्लिपेज व सेल-टैक्स के मुकाबले बचाई गई राशि (/api/saved) को एक साथ दिखाता है। anubispulse.com के 26-12-2026 ऑन-चेन स्नैपशॉट के अनुसार 11,529+ OTC ट्रेडों ने उपयोगकर्ताओं के लगभग 2,134,826 DAI बचाए हैं। पुराने 541 राउंड डिफ़ॉल्ट रूप से संक्षिप्त सारांश पट्टी में दिखते हैं, जिन्हें खोलकर https://ailgns.dev/#/scan पर हैश जांचा जा सकता है। पिछला डेटा भविष्य के निश्चित रिटर्न की गारंटी नहीं है।"
+            ],
+            [
+              "3. OTC वन-क्लिक स्वीप में आधिकारिक MM बॉट एंटी-स्लिपेज और 10% ऑन-चेन कैप",
+              "26 दिसंबर 2026 को अपग्रेड हुए OTC स्वीप (https://ailgns.dev/#/otc) में सामान्य लिमिट ऑर्डर और आधिकारिक नॉन-कस्टोडियल MM बॉट को शुद्ध मूल्य प्राथमिकता से जोड़ा गया है: (1) लिमिट ऑर्डर प्राथमिकता: बेहतर या बराबर कीमत वाले सामुदायिक OTC ऑर्डर हमेशा पहले भरते हैं (AiLGNS बिक्री में 0.1% स्प्रेड के भीतर त्वरित बाई पहले); (2) गहरे स्लिपेज से बचाव: जब नीचे के ऑर्डर गहरे स्लिपेज में जाने लगें, तो शेष मात्रा स्वतः MM बॉट (600 AiLGNS सेल बैचिंग व 6+6 gLGNS एटॉमिक सेटलमेंट) को भेजी जाती है; (3) बैलेंस स्लाइडर व हार्ड कैप: पूल गहराई के 90% से कम बैलेंस पर 1%-100% स्लाइडर सक्रिय होता है और +/-5% गार्ड के साथ क्लिक के समय 10% ऑन-चेन minOut/minPrice18 कैप लॉक रहता है। lgnswiki.org (दस्तावेज़), anubispulse.com (टेलीमेट्री) और ailgns.dev (निष्पादन उपकरण) तीनों स्वतंत्र साइटें हैं।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या ऑटो-रीइन्वेस्ट से जुड़ा नया कारपूल शेयर पूल में जाने से पहले वॉलेट में वापस लिया जा सकता है?",
+              "हाँ। जब तक वह राउंड आधिकारिक पूल में डिस्पैच नहीं हुआ है, आप https://ailgns.dev/#/lpmatch पर 'My Shares' में 0-गैस हस्ताक्षर से रिफंड का अनुरोध कर सकते हैं और 1-दिन की प्रोसेसिंग अवधि में टोकन वापस मिल जाते हैं। आप 0-गैस से मैनुअल क्लेम भी चुन सकते हैं।"
+            ],
+            [
+              "लाभांश क्लेम या रीइन्वेस्ट दबाने के बाद 1-मिनट रिफ्रेश कूलडाउन संदेश क्यों दिखता है?",
+              "25 दिसंबर 2026 को जोड़ा गया यह नियम एक साथ कई अनुरोधों से होने वाले डुप्लिकेट ऑर्डर रोकता है (नेटवर्क टाइमआउट रीट्राई अपवाद है और प्रति पता अधिकतम 20 लंबित ऑर्डर अनुमत हैं)। लगभग 1 मिनट बाद पेज रिफ्रेश कर स्थिति जांचें।"
+            ],
+            [
+              "क्या OTC स्वीप में MM बॉट जुड़ने से सामान्य सामुदायिक लिमिट ऑर्डर की बारी पीछे रह जाती है?",
+              "नहीं। स्वीप इंजन शुद्ध प्राप्ति दर के अनुसार क्रमबद्ध करता है—बॉट से बेहतर या बराबर कीमत वाले सभी सामान्य OTC ऑर्डर पहले भरते हैं, और बॉट केवल भारी स्लिपेज वाली गहराई को रोकने के लिए शेष मात्रा संभालता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "helix-powerledger-cap-daily-settlement-and-zero-add-compounding",
       "section": "trading",
       "updated": "2026-12-25",
@@ -196,31 +373,31 @@
     {
       "slug": "butter-network-v3-multichain-approval-revoke-and-anubis-isolation",
       "section": "security",
-      "updated": "2026-12-24",
+      "updated": "2026-12-27",
       "infobox": [
         [
-          "Incident Date",
-          "2026-12-24"
+          "Incident Date & Upgrade",
+          "2026-12-24 Exploit · 2026-12-25 7-Chain + EIP-7702 Upgrade"
         ],
         [
-          "Exploited Spender (V3.0)",
-          "0xEE030ec6F4307411607E55aCD08e628Ae6655B86"
-        ],
-        [
-          "Related Spender (V3.1)",
-          "0xee0319cf0bca5d09333f9f6277743e8de31bd69a"
+          "Exploited Spender (V3.0/3.1)",
+          "0xEE030ec6F4307411607E55aCD08e628Ae6655B86 / 0xee03...d69a"
         ],
         [
           "Anubis Chain (6714) Status",
-          "Unaffected (Contract Not Deployed; AiLGNS 0 Exposure)"
+          "Unaffected by Butter (Now Included in 7-Chain Audit)"
         ],
         [
-          "6-Chain EVM Scanner",
-          "Polygon (137), BSC (56), Ethereum (1), Arbitrum (42161), Base (8453), Optimism (10)"
+          "7-Chain Concurrent Scanner",
+          "Anubis (6714), Polygon, BSC, ETH, Arbitrum, Base, Optimism (0.4-3.5s)"
+        ],
+        [
+          "EIP-7702 & Risk Tiers",
+          "Detects 0xef0100... Delegations · 4 Risk Tiers + Dual 1-Click Revoke"
         ],
         [
           "TRON Risk Contracts",
-          "TPYm4fQJxmoBuhAbNWCBx2ehzhVJ1fxFNP / TRXHvKozuwbyRZLyPShscieHfGduwvsBFo / TXsDYB9ovFEFg4cja6gn1t1tpmrnSbYhHA"
+          "TPYm4fQJxmoBuhAbNWCBx2ehzhVJ1fxFNP / TRXHv...sBFo / TXsDYB...YhHA"
         ],
         [
           "Free Audit & Revoke Hub",
@@ -254,6 +431,10 @@
             [
               "三、Fail-Closed 6 链并发检测、标准清零撤销与波场排查规范",
               "打开 https://ailgns.dev/#/revoke（或 ☰ 更多 → 官方助手 → 授权检测），无需先连钱包或签名，粘贴任意 0x 地址或 .ailgns 域名即可并发查询 6 条主流 EVM 链的常用稳定币、主流币及 Polygon LGNS 对 Butter V3.0 / V3.1 的链上 allowance 与当前余额，并支持输入任意自定义代币合约补查。该工具遵循两项安全工程原则：① Fail-Closed 失败不误报：当某条链公共 RPC 全部超时或单项查询失败时，系统明确标注检测未完成（ok: false）并提示重试，绝不将超时假装成「安全无风险」；② 链上复核归零：点击撤销时钱包仅按标准 ERC-20 ABI 发送 approve(spender, 0)（部分旧合约如 Ethereum USDT 同样适用先清零规范），交易确认后工具会再次链上读取 allowance 并确认严格等于 0 才标记为已撤销（0 平台手续费，仅需目标链极少原生 Gas）。波场 TRON 用户需重点核对并撤销 TPYm4fQJxmoBuhAbNWCBx2ehzhVJ1fxFNP（V3.0）、TRXHvKozuwbyRZLyPShscieHfGduwvsBFo（V3.1）与 TXsDYB9ovFEFg4cja6gn1t1tpmrnSbYhHA（Bridge V3.1）三条授权。Anubis 本链日常合约授权请通过 https://ailgns.dev/#/scan 检查。"
+            ],
+            [
+              "四、2026-12-25 全链钱包授权安全中心 7 链流式核验与 EIP-7702（0xef0100）检测升级",
+              "2026-12-25 起，https://ailgns.dev/#/revoke 正式升级为「全链钱包授权安全中心」：① 7 链并发流式加载：在原有 6 条外链基础上并入 Anubis 公链（6714，覆盖 ERC-20 与 .ailgns 域名/卡牌 NFT 授权），采用 7 链独立并发 + Multicall3 单次实链核验，单链 0.4～3.5 秒先完先显、互不拖累，并附 8 大历史高危协议（Butter V3、Socket、Sushi、Multichain、TransitSwap 等）保底直查；② 四级清晰标注与双一键批量撤销：按「高危风险 / 其它外部授权 / AiLGNS 本站合约 / 官方与主流协议」四级分级，新增「一键撤销高危授权」与「一键取消其它非官方授权」双批量按钮（自动保护官方与本站合约）；③ 全 7 链 EIP-7702（0xef0100…）检测与一键取消：实时区分恶意自动扫币 7702、未知高危 7702 与官方智能账户，检出风险即置顶提供「一键取消 7702 委托」或原位展开钱包 2 步原生关闭引导。"
             ]
           ],
           "faq": [
@@ -286,6 +467,10 @@
             [
               "3. Fail-Closed 6-Chain Scanning, Standard Zero-Revoke & TRON Checklist",
               "At https://ailgns.dev/#/revoke, anyone can paste a 0x address or .ailgns domain without connecting a wallet or signing anything to scan Butter V3.0 and V3.1 allowances across Polygon (137), BSC (56), Ethereum (1), Arbitrum (42161), Base (8453), and Optimism (10), plus custom token contracts. Two safety invariants govern the tool: (1) Fail-closed reporting—if an RPC times out or returns an error, the chain status is marked incomplete (ok: false) rather than falsely green; (2) Post-receipt verification—after sending a standard approve(spender, 0) transaction (0 platform fee, network gas only), the UI re-reads on-chain allowance and marks it revoked only when allowance === 0. TRON TRC-20 users should also inspect and revoke TPYm4fQJxmoBuhAbNWCBx2ehzhVJ1fxFNP (V3.0), TRXHvKozuwbyRZLyPShscieHfGduwvsBFo (V3.1), and TXsDYB9ovFEFg4cja6gn1t1tpmrnSbYhHA (Bridge V3.1). Routine Anubis Chain approvals can be audited at https://ailgns.dev/#/scan."
+            ],
+            [
+              "4. 2026-12-25 Seven-Chain Streaming Audit & EIP-7702 (0xef0100) Delegation Guard",
+              "On 2026-12-25, https://ailgns.dev/#/revoke upgraded into a unified 7-chain Approval Security Center: (1) 7-Chain Concurrent Streaming: Adds Anubis Chain (6714, covering ERC-20 plus .ailgns domain and NFT approvals) alongside Polygon, BSC, Ethereum, Arbitrum, Base, and Optimism using parallel Multicall3 reads (0.4-3.5s per chain) plus direct fallback checks for 8 historical exploit contracts (Butter V3, Socket, Sushi, Multichain, TransitSwap, etc.); (2) Four-Tier Classification & Dual Batch Revoke: Labels approvals across Critical Risk, Other External, AiLGNS Official, and Major Protocols, adding one-click batch buttons for 'Revoke Critical Approvals' and 'Revoke Other Non-Official Approvals' while protecting official contracts; (3) 7-Chain EIP-7702 (0xef0100...) Detection: Distinguishes malicious sweeper delegations from legitimate smart accounts, surfacing a one-click 7702 revoke button or 2-step native wallet close instructions."
             ]
           ],
           "faq": [
@@ -318,6 +503,10 @@
             [
               "3. Fail-Closed 6개 체인 동시 조회, 표준 0 철회 및 TRON 점검 수칙",
               "https://ailgns.dev/#/revoke 에 0x 주소나 .ailgns 도메인을 입력하면 지갑 연결·서명 없이 6개 EVM 체인의 주요 토큰과 사용자 지정 토큰 컨트랙트를 병렬 조회합니다. ① RPC 타임아웃 시 절대 '안전'으로 오표시하지 않는 Fail-Closed 원칙을 따릅니다. ② 철회 실행 시 표준 approve(spender, 0) 트랜잭션(플랫폼 수수료 0, 체인 가스만 소모) 전송 후 온체인 allowance가 정확히 0인지 재검증합니다. TRON(TRC-20) 사용자는 TPYm4fQJxmoBuhAbNWCBx2ehzhVJ1fxFNP(V3.0), TRXHvKozuwbyRZLyPShscieHfGduwvsBFo(V3.1), TXsDYB9ovFEFg4cja6gn1t1tpmrnSbYhHA(Bridge V3.1) 승인을 반드시 철회해야 합니다. Anubis 자체 권한 점검은 https://ailgns.dev/#/scan 을 이용하세요."
+            ],
+            [
+              "4. 2026-12-25 7개 체인 스트리밍 점검 및 EIP-7702(0xef0100) 위임 탐지 업그레이드",
+              "2026-12-25부터 https://ailgns.dev/#/revoke 는 7개 체인 통합 지갑 권한 보안 센터로 고도화되었습니다. ① Anubis 체인(6714, ERC-20 및 .ailgns 도메인·NFT 승인 포함)을 추가해 7개 체인을 Multicall3로 병렬 스트리밍(체인당 0.4~3.5초)하며 Butter V3·Socket·Multichain 등 8대 취약 컨트랙트를 기본 직조회합니다. ② '고위험·기타 외부·AiLGNS 공식·주요 프로토콜' 4단계 분류 및 공식 컨트랙트를 보호하는 2종의 원클릭 일괄 철회 버튼을 제공합니다. ③ 7개 체인 전체에서 악성 EIP-7702(0xef0100...) 계정 위임을 탐지해 원클릭 위임 해제 또는 2단계 지갑 네이티브 종료 가이드를 즉시 안내합니다."
             ]
           ],
           "faq": [
@@ -350,6 +539,10 @@
             [
               "3. Fail-Closed 6-चेन स्कैन, मानक ज़ीरो-रिवोक और TRON जांच नियम",
               "https://ailgns.dev/#/revoke पर 0x पता या .ailgns नाम डालकर बिना वॉलेट जोड़े या हस्ताक्षर किए 6 EVM चेन व कस्टम टोकन की जांच की जा सकती है। (1) Fail-Closed नियम: किसी RPC टाइमआउट को कभी 'सुरक्षित' नहीं दिखाया जाता, बल्कि पुनः प्रयास का संकेत दिया जाता है; (2) मानक approve(spender, 0) लेनदेन (0 प्लेटफॉर्म शुल्क, केवल नेटवर्क गैस) के बाद ऑन-चेन allowance === 0 की पुनः पुष्टि की जाती है। TRON उपयोगकर्ताओं को TPYm4fQJxmoBuhAbNWCBx2ehzhVJ1fxFNP (V3.0), TRXHvKozuwbyRZLyPShscieHfGduwvsBFo (V3.1) और TXsDYB9ovFEFg4cja6gn1t1tpmrnSbYhHA (Bridge V3.1) की अनुमति तुरंत हटानी चाहिए। Anubis की नियमित जांच https://ailgns.dev/#/scan पर उपलब्ध है।"
+            ],
+            [
+              "4. 2026-12-25 सात-चेन स्ट्रीमिंग ऑडिट और EIP-7702 (0xef0100) डेलिगेशन सुरक्षा अपग्रेड",
+              "25 दिसंबर 2026 से https://ailgns.dev/#/revoke को 7-चेन अनुमोदन सुरक्षा केंद्र में अपग्रेड किया गया है: (1) Anubis Chain (6714, ERC-20 व .ailgns/NFT सहित) के साथ 7 चेनों पर समानांतर Multicall3 स्कैन (0.4-3.5 सेकंड प्रति चेन) और Butter V3, Socket, Multichain जैसे 8 ऐतिहासिक जोखिम कॉन्ट्रैक्ट की सीधी जांच; (2) चार-स्तरीय वर्गीकरण व आधिकारिक कॉन्ट्रैक्ट सुरक्षित रखते हुए दो वन-क्लिक बैच निरस्तीकरण बटन; (3) सभी 7 चेनों पर दुर्भावनापूर्ण EIP-7702 (0xef0100...) अकाउंट डेलिगेशन की पहचान व एक-क्लिक निरस्तीकरण या 2-चरणीय वॉलेट गाइड।"
             ]
           ],
           "faq": [
@@ -4631,27 +4824,23 @@
     {
       "slug": "fast-oracle-airdrop-weekly-rewards-and-ticket-troubleshooting",
       "section": "basics",
-      "updated": "2026-12-21",
+      "updated": "2026-12-27",
       "infobox": [
         [
           "Fast Oracle (#/fast)",
           "10-Min Rounds · 9.5 DAI/Ticket · Max 20/Wallet"
         ],
         [
-          "Fast Pool & Global Cap",
-          "0x8610bf581b1c10cb7d372f93b8cdcde382a7c1d1 · 20% Pool/Digit"
-        ],
-        [
-          "Reward Hub (☰ -> Rewards)",
-          "#/lucky · #/oracle · #/topics (Merged 2026-12-21)"
+          "Bot Buy Upgrade (12-27)",
+          "4 Official RPCs · Anti-Dup Lock · 0-Gas Cancel · 20m Expiry"
         ],
         [
           "Unified Lucky Pool (#/lucky)",
           "0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2 · 7D Weights · <=30 DAI AI Pass"
         ],
         [
-          "24/7 Ticket & Inbox",
-          "#/feedback (100MB Video/4 Img) -> #/inbox (1-2m)"
+          "24/7 Ticket & Privacy (12-25)",
+          "#/feedback -> #/inbox · Cross-Device 0-Gas Sign (30d)"
         ],
         [
           "Ecosystem Boundary",
@@ -4689,6 +4878,10 @@
             [
               "四、防骗边界与三站独立分工核验",
               "请严格区分生态内三大独立站点的职能：lgnswiki.org 为独立开放百科与防骗文档站，anubispulse.com 为独立链上实时数据与算力测算情报站，ailgns.dev 为独立社区非托管执行工具站（链上只读核验统一使用 https://ailgns.dev/#/scan 中文账本，不使用任何跳转外部英文浏览器的链接）。针对活动与客服的高频诈骗红线包括：① 任何在私聊中声称「掌握极速预言家必中规律、出售选号脚本、可代抢代赔」均为诈骗；② 任何假冒客服私聊催促「先转账验证、点击第三方链接加速空投、提交助记词解锁工单」均为诈骗，所有领奖申请仅在 https://ailgns.dev 网页自助提交。"
+            ],
+            [
+              "五、2026-12-25 至 12-27 机器人代点四大保护升级与工单跨设备零 Gas 隐私锁",
+              "① 极速预言家批量注册「机器人代点」2026-12-27 四大升级：全面切换 Anubis 官方 4 路高速节点默认优先 + 本机节点兜底并打通秒级进度心跳；新增「防重复叠单」硬保护（同一钱包有排队委托时锁定重复提交，退出重进自动接回实时进度，避免误操作叠单扣款）；未开始上链前随时可在进度条点「取消排队（未扣钱）」0 Gas 撤单改用自己点付款；极端拥堵下超过 20 分钟未开工的排队委托自动作废，绝不扣任何 DAI。② 工单跨设备隐私保护（2026-12-25）：提交工单的本机浏览器继续免签直看；若更换设备查看「我的反馈进度」历史内容或截图，须点击「免费签名查看我的工单」用本人钱包完成 1 次 0 Gas 签名（30 天有效），彻底防止仅凭公开地址越权偷看他人截图与客服回复。"
             ]
           ],
           "faq": [
@@ -4729,6 +4922,10 @@
             [
               "4. Anti-Scam Boundaries & Tri-Site Verification",
               "Maintain strict boundaries across the three independent ecosystem websites: lgnswiki.org serves as the open encyclopedia and anti-scam manual, anubispulse.com provides live on-chain telemetry and calculators, and ailgns.dev serves as the non-custodial community execution hub (with read-only verification on https://ailgns.dev/#/scan rather than external legacy links). Always reject DMs claiming to sell Fast Oracle prediction scripts, expedite airdrop payouts for a fee, or request seed phrases or verification transfers to close a ticket."
+            ],
+            [
+              "5. 2026-12-25 to 12-27 Bot-Buying Anti-Duplicate Safeguards & Cross-Device Ticket Privacy",
+              "(1) Fast Oracle Batch-Registration Bot Upgrades (2026-12-27): Switched to 4 official Anubis high-speed RPCs with local fallback and second-level progress heartbeats; added an anti-duplicate queue lock (prevents accidental double orders and restores live progress on re-entry); added a 0-gas 'Cancel Queue (Unpaid)' button prior to on-chain execution; and enforced an automatic 20-minute non-execution expiry stop-loss so stalled queued orders void with zero DAI charged. (2) Cross-Device Feedback Privacy Lock (2026-12-25): The originating browser still views ticket progress without signing, while viewing historical tickets, screenshots, or replies from another device requires a single 0-gas wallet signature (valid 30 days) to prevent unauthorized inspection by public wallet address alone."
             ]
           ],
           "faq": [
@@ -4769,6 +4966,10 @@
             [
               "4. 사기 차단 수칙 및 3개 독립 사이트 역할 구분",
               "세 독립 사이트의 역할을 명확히 구분해야 합니다. lgnswiki.org는 오픈 백과 및 사기 예방 문서 사이트, anubispulse.com은 온체인 데이터·수익 계산기 사이트, ailgns.dev는 비수탁 커뮤니티 실행 도구 사이트(읽기 전용 거래 검증은 https://ailgns.dev/#/scan 사용)입니다. 패스트 오라클 적중 번호 유료 예측 봇 판매, 유료 에어드랍 가속, 티켓 완료를 명목으로 한 시드 구문 또는 검증 송금 요구 DM은 100% 사기입니다."
+            ],
+            [
+              "5. 2026-12-25~12-27 봇 일괄 등록 4중 보호 및 티켓 기기 간 0가스 프라이버시 잠금",
+              "① 패스트 오라클 봇 대리 등록 2026-12-27 업그레이드: Anubis 공식 4개 고속 RPC 우선 연결 및 초 단위 진행 하트비트 적용, 동일 지갑 대기열 존재 시 중복 주문 차단(재진입 시 기존 진행 상태 자동 복원), 온체인 실행 전 0가스 '대기 취소(미결제)' 버튼 제공, 20분 이상 미착수 대기 건 자동 무효화(DAI 미차감) 안전장치를 탑재했습니다. ② 티켓 프라이버시 잠금(2026-12-25): 최초 제출 기기는 서명 없이 바로 조회 가능하지만 다른 기기에서 #/feedback 내역·스크린샷을 열람하려면 본인 지갑의 0가스 무료 서명(30일 유효)이 필요해 공개 주소만으로 타인이 티켓을 엿보는 것을 차단합니다."
             ]
           ],
           "faq": [
@@ -4809,6 +5010,10 @@
             [
               "4. धोखाधड़ी-रोधी सीमाएं और तीन स्वतंत्र साइटों की भूमिका",
               "तीनों स्वतंत्र वेबसाइटों का अंतर स्पष्ट रखें: lgnswiki.org खुला विश्वकोश व सुरक्षा गाइड है, anubispulse.com ऑन-चेन डेटा व कैलकुलेटर प्रदान करता है, और ailgns.dev नॉन-कस्टोडियल कम्युनिटी निष्पादन केंद्र है (रीड-ओनली जांच हेतु https://ailgns.dev/#/scan का उपयोग करें)। फास्ट ओरेकल विजेता अंक स्क्रिप्ट बेचने, शुल्क लेकर एयरड्रॉप तेज करने या टिकट बंद करने के नाम पर सीड फ्रेज़/सत्यापन ट्रांसफर मांगने वाला कोई भी निजी संदेश 100% धोखाधड़ी है।"
+            ],
+            [
+              "5. 2026-12-25 से 12-27 बॉट पंजीकरण सुरक्षा व क्रॉस-डिवाइस टिकट गोपनीयता लॉक",
+              "(1) फास्ट ओरेकल बैच-रजिस्ट्रेशन बॉट अपग्रेड (27-12-2026): 4 आधिकारिक Anubis हाई-स्पीड RPC और सेकंड-स्तरीय प्रगति हार्टबीट जोड़े गए; एक ही वॉलेट में कतार होने पर डुप्लिकेट ऑर्डर लॉक लागू किया गया; ऑन-चेन निष्पादन से पहले 0-गैस 'कतार रद्द करें (बिना शुल्क)' विकल्प दिया गया; और 20 मिनट तक शुरू न होने वाले लंबित ऑर्डर बिना किसी DAI कटौती के स्वतः समाप्त हो जाते हैं। (2) क्रॉस-डिवाइस टिकट गोपनीयता (25-12-2026): मूल ब्राउज़र पर बिना हस्ताक्षर स्थिति दिखती है, जबकि दूसरे डिवाइस से #/feedback टिकट व स्क्रीनशॉट देखने के लिए वॉलेट का 30-दिन वैध 0-गैस हस्ताक्षर अनिवार्य है।"
             ]
           ],
           "faq": [

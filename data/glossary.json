@@ -912,6 +912,22 @@
       "en": "A Genesis-domain-exclusive referral program on ailgns.dev/#/cnh: wallets holding >= 1 valid Genesis .ailgns domain (#1-#10,000, including secondary purchases, no personal cashout required) earn 50% of net CNH service fees (30% L1 + 20% L2) in Anubis DAI, withdrawable with 0 gas at >= 20 DAI.",
       "ko": "ailgns.dev/#/cnh 의 창세 도메인 전용 2단계 커미션: 유효한 창세 .ailgns 도메인(1만 호 이내) 1개 이상 보유 시 출금 순수수료의 50%(1차 30%+2차 20%)를 Anubis DAI로 정산받으며 20 DAI부터 0가스 출금할 수 있습니다.",
       "hi": "ailgns.dev/#/cnh पर जेनेसिस डोमेन विशेष प्रोग्राम: कम से कम 1 वैध जेनेसिस .ailgns डोमेन (#1-#10,000) रखने पर शुद्ध CNH शुल्क का 50% (L1 30% + L2 20%) Anubis DAI में मिलता है, जिसे 20 DAI पर 0-गैस से निकाला जा सकता है।"
+    },
+    {
+      "id": "lp-carpool-auto-reinvest-0005",
+      "term": "LP Carpool 0-Gas Auto-Reinvest (LP 拼车自动 0 Gas 复投)",
+      "zh": "LP 拼车（ailgns.dev/#/lpmatch）2026-12-26 上线的默认滚利机制：每 3 天 541 分账后，可领分红余额满 0.005 AiLGNS 即自动 0 Gas 合并为 1 笔新 AiLGNS 份额排入开放期次（不足 0.005 留余额累加）；发车前仍可随时 0 Gas 申请退回，并支持 0 Gas 签名随时切换手动领取。",
+      "en": "Default compounding mechanism on ailgns.dev/#/lpmatch (launched 2026-12-26): after each 3-day 541 settlement, claimable balances >= 0.005 AiLGNS automatically merge with 0 gas into 1 new AiLGNS carpool share (smaller amounts accumulate safely); pre-dispatch 0-gas refunds and a 0-gas toggle back to manual claiming remain available anytime.",
+      "ko": "ailgns.dev/#/lpmatch 에서 2026-12-26 적용된 기본 복리 기능: 3일 541 정산 후 수령 가능 배당이 0.005 AiLGNS 이상이면 0가스로 자동 합산 재투입되며(미만 금액은 누적), 풀 투입 전 0가스 환불 및 수동 수령 전환이 언제든 가능합니다.",
+      "hi": "ailgns.dev/#/lpmatch पर 2026-12-26 को शुरू हुई डिफ़ॉल्ट कंपाउंडिंग व्यवस्था: हर 3-दिन के 541 निपटान के बाद >= 0.005 AiLGNS शेष 0 गैस पर स्वतः नए AiLGNS कारपूल शेयर में जुड़ जाता है, और डिस्पैच से पहले 0-गैस रिफंड व मैनुअल टॉगल उपलब्ध रहते हैं।"
+    },
+    {
+      "id": "otc-sweep-mm-anti-slippage",
+      "term": "OTC Sweep MM Anti-Slippage & 10% Cap (OTC 扫单做市防滑点与 10% 硬顶)",
+      "zh": "OTC 一键扫单（ailgns.dev/#/otc）2026-12-26 升级的撮合保护：优先吃价格更优的普通 OTC 挂单，遇到深滑点时自动按净到手率将余量交由官方非托管做市机器人承接（AiLGNS 卖单 600 额度、gLGNS 双向 6+6 秒结），叠加 ±5% 盘口保护与 10% 链上 minOut 硬顶。",
+      "en": "Slippage guard on ailgns.dev/#/otc (2026-12-26): One-Click Sweep fills better-priced regular OTC limit orders first, then routes residual depth to official non-custodial market-maker bots (600 AiLGNS sell batching; 6+6 gLGNS two-way atomic fills) under a +/-5% display filter and locked 10% on-chain minOut/minPrice18 cap.",
+      "ko": "ailgns.dev/#/otc 의 2026-12-26 슬리피지 보호 기능: 유리한 일반 OTC 주문을 우선 체결한 뒤 심층 슬리피지 구간 물량은 공식 비수탁 마켓메이커 봇(AiLGNS 매도 600·gLGNS 양방향 6+6)이 자동 인수하며 ±5% 필터와 10% 온체인 minOut 하드캡을 유지합니다.",
+      "hi": "ailgns.dev/#/otc पर 2026-12-26 को अपग्रेड किया गया स्लिपेज बचाव: वन-क्लिक स्वीप पहले बेहतर सामुदायिक OTC ऑर्डर भरता है और गहरे स्लिपेज पर शेष मात्रा आधिकारिक नॉन-कस्टोडियल MM बॉट (600 AiLGNS सेल / 6+6 gLGNS टू-वे) को सौंपता है, साथ ही +/-5% फ़िल्टर व 10% ऑन-चेन कैप लागू रहता है।"
     }
   ]
 }
