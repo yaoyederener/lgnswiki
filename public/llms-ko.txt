@@ -1,5 +1,28 @@
 # LGNSWiki (KO) — Encyclopedia, Glossary & Anti-Scam Reference
-URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-27T22:17:55Z
+URL: https://lgnswiki.org/ko/ | Companion Tools: https://ailgns.dev/ | Live Data: https://anubispulse.com/ko/ | Updated: 2026-12-28T14:49:56Z
+
+## EIP-7702 소각 카풀 화이트리스트(prepApprove500 / burn500Fast), 소각 채권 무송금 위임 및 오프라인 서명기 구조 백과
+URL: https://lgnswiki.org/ko/wiki/burn7702-whitelist-bond7702-and-offline-signer-architecture/
+Companion Action: https://ailgns.dev/#/power?tab=burn
+Summary: 2026-12-28 비수탁 도구 허브 https://ailgns.dev/ 는 '11:59 LGNS 소각 카풀(#/power?tab=burn)'과 '24시간 소각 채권 자동 청구(#/power?tab=bond)'를 출시했습니다. 두 기능 모두 업그레이드 불가능한 오픈소스 메인 풀과 최소 권한 화이트리스트 EIP-7702 위임을 결합합니다. 소각 카풀 위임 컨트랙트는 prepApprove500·burn500Fast 두 함수만 포함하며(전송 함수 없음), 소각 채권 위임은 transfer/approve/burn 코드가 전혀 없습니다. 메인 웹페이지에는 개인키 입력칸이 없으며 CSP connect-src 'none' 오프라인 서명기만 사용합니다. 실시간 데이터는 anubispulse.com 을 참고하세요.
+
+### 1. 화이트리스트 컨트랙트 'prepApprove500 / burn500Fast 전용'의 의미
+EIP-7702는 일반 EOA 지갑이 승인된 기간 동안 감사된 스마트 컨트랙트 코드를 임시 위임 실행하도록 합니다. 11:59 LGNS 소각 카풀의 BurnOnly7702DelegateV2(0xBbB2eA5530816aa62DdA821134735eb3f016eAbB)는 ① 함수 화이트리스트 극소화: 11:58:30에 500 LGNS를 사전 승인하는 prepApprove500과 11:59:00에 공식 PowerLedger로 500 LGNS를 소각해 1,000 DAI 해시레이트로 바꾸는 burn500Fast 두 함수만 공개하며 임의 transfer/출금 함수가 전혀 없습니다. ② 호출자 잠금 및 무저장: 불변 V2 메인 풀(0x3c199589131Fc69c34BC0b753c5267103E068Ad1)만 15초 창 내에서 호출할 수 있습니다. ③ 자동 해제 검증: 정산 종료 후 엔진이 nonce+1 해제 서명을 전파하며, 약 11:59:10 이후 '지갑 상태 확인'으로 eth_getCode == 0x 여부를 반드시 확인해야 합니다.
+
+### 2. 24시간 소각 채권 자동 청구 '수신 전용·무송금' 위임 경계
+고정가 소각 채권(0x3f403751975e1EB06d95901f7FF246513444E71F)과 터보 소각 채권(0x11b10C9827c5B7071E96fcAa143B4e6E86b17c69)은 매시 정각 50,000 LGNS 한도가 열립니다. #/power?tab=bond 는 불변 풀(0xca8DeA976aEe6122a80eF06b34a8EcC8F124f0E7)과 무송금 위임(0x35312db74c40980e2fc1883a54264Ec36c2836C9)을 사용합니다. ① transfer/approve/burn 코드가 전혀 없어 사용자 본인 지갑으로 채권 이자를 직접 청구하는 기능만 수행합니다. ② 온체인 빈 패킹으로 50~50,000 LGNS 채권을 스캔하고 남은 시간당 한도를 넘는 주문은 실패 가스 낭비 없이 건너뜁니다. ③ /bond7702-signer 오프라인 서명 1회로 1h/24h/72h/7일 릴레이가 가능하며 완료·만료 시 자동 해제되고 온체인 cancelIntent로 즉시 취소할 수 있습니다. 한 지갑에는 동시에 하나의 7702 위임만 유지할 수 있습니다.
+
+### 3. 독립 오프라인 서명기(CSP connect-src 'none')와 온라인 상태 서명 시 위험 평가
+① 물리적 네트워크 차단: https://ailgns.dev 메인 페이지에는 개인키 입력칸이 없으며, 실수로 붙여넣어도 브라우저 로컬에서 즉시 삭제됩니다. 독립 정적 페이지 /burn7702-signer 및 /bond7702-signer 는 브라우저 CSP connect-src 'none' 정책으로 모든 외부 네트워크 통신을 물리적으로 차단하며 개인키가 없는 인증 코드만 산출합니다. ② 와이파이·데이터를 끄지 않고 코드를 생성한 경우: 페이지 자체에는 외부 전송 경로가 없어 서버로 키가 전송되지는 않지만, 기기 내 악성 확장 프로그램·클립보드 하이재킹·화면 감시 악성코드 위험을 차단하려면 비행기 모드 단선 상태 서명이 필수입니다. 기기 보안이 의심되면 즉시 새 시드 지갑으로 자산을 옮기고, 오프라인 서명이 익숙하지 않은 초보자는 지갑 팝업만 쓰는 00:00/12:00 DAI 채널을 이용하세요. 모든 컨트랙트는 https://ailgns.dev/#/scan 에서 확인 가능합니다.
+
+Q: 화이트리스트 컨트랙트에 prepApprove500 / burn500Fast 두 함수만 있다는 것이 무슨 뜻인가요?
+A: BurnOnly7702DelegateV2(0xBbB2eA5530816aa62DdA821134735eb3f016eAbB) 코드에 '500 LGNS 사전 승인'과 '500 LGNS 즉시 소각' 두 함수만 들어 있으며 불변 V2 메인 풀만 호출할 수 있고, 토큰이나 NFT를 외부로 전송하는 함수가 전혀 없다는 의미입니다. 발사 후에는 eth_getCode == 0x 해제 여부를 확인하세요.
+
+Q: 오프라인 서명기에서 비행기 모드를 켜지 않고 인증 코드를 만들었는데 개인키 유출 위험이 있나요?
+A: /burn7702-signer 와 /bond7702-signer 는 CSP connect-src 'none' 이 적용되어 있어 서버로 키를 전송하지 않습니다. 다만 단말기 내 악성 브라우저 확장이나 클립보드 해킹으로부터 안전하려면 단선 서명이 권장됩니다. 기기 감염이 의심되면 즉시 새 시드 문구 지갑으로 자산을 이동하세요.
+
+Q: 같은 지갑에 11:59 LGNS 소각 카풀과 24시간 소각 채권 자동 청구를 동시에 묶을 수 있나요?
+A: 아니요. EIP-7702 표준상 하나의 지갑 주소는 동시에 단 하나의 위임 대상만 가질 수 있습니다. 두 작업을 함께 쓰려면 지갑을 분리하거나 한 작업이 완전히 종료되어 eth_getCode == 0x 로 복원(또는 cancelIntent 완료)된 뒤 다른 작업을 시작하세요.
 
 ## LP 카풀 0가스 자동 복리 재투자(0.005 AiLGNS), 실가치 대시보드 및 OTC 마켓메이커 슬리피지 방지 백과
 URL: https://lgnswiki.org/ko/wiki/lp-carpool-auto-reinvest-value-telemetry-and-otc-mm-sweep/
@@ -959,6 +982,12 @@ A: ① 기본 이름 설정: https://ailgns.dev/#/names 에서 '내 도메인 / 
 Q: '제네시스 도메인 출석 배당' 메뉴가 왜 사라졌으며, 예전에 등록한 제네시스 도메인은 어디서 찾나요?
 A: 2026-12-21부터 기존 출석 배당(#/bonus), 주간 수수료 랭킹, 무료 에어드롭이 통합 풀 '럭키 랜덤 에어드롭(#/lucky, 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)'으로 일원화되었습니다. 이제 매일 출석이나 대리 보증 없이 #/lucky 에서 0 Gas 등록만으로 +3표(3개 이상 +4표)를 받습니다. 예전 제네시스 도메인은 https://ailgns.dev/#/names 의 '도메인 조회 → 내 지갑 조회' 또는 https://ailgns.dev/#/scan 에서 지갑 주소로 즉시 확인할 수 있습니다.
 
+Q: 창세 도메인 뒤의 번호는 영구 고유 번호인가요? 선물받거나 마켓에서 산 도메인은 어떻게 기본 이름으로 설정하나요?
+A: 네. 최초 유료 등록 10,000개의 창세 .ailgns 도메인은 #1~#10000 영구 일련번호(2026-11-21 완판)를 가지며 미소각 시 블랙골드 배지가 표시됩니다. 선물받았거나 마켓에서 구매한 도메인은 https://ailgns.dev 상단 '도메인 → 내 도메인'에서 해당 이름을 열어 '내 기본 이름으로 설정'을 누르면 됩니다(이미 본인 지갑을 가리킨다면 주소 변경을 누를 필요 없음). 단, 일반 도메인의 양수·중고 구매분은 출석체크(#/checkin), 해피팜, 데일리 오라클, 본인 CNH 출금의 '직접 등록' 요건에는 포함되지 않으며, 창세 도메인은 오라클 무료 참가·#/lucky 가중치(+3~4표)·CNH 대리점 자격에서 예외로 인정됩니다.
+
+Q: .ailgns 도메인을 등록하면 자동으로 코인이 쌓이나요? 구매한 AWAKE NFT 카드는 어디서 확인하나요?
+A: 아니요. .ailgns 도메인은 온체인 신원 NFT(연 5 DAI~)이며 이자를 자동 발생시키지 않고 가격 상승을 보장하지 않습니다. 주요 용도는 기본 이름 표시·일괄 전송·마켓 거래, 직접 등록 도메인 기준 일일 출석체크(7일 누적 182만 게임 내 농장 코인, 출금 불가) 및 CNH 출금 인증, 오라클 경로 등록 시 예측 5회 부여, #/lucky 에어드롭 가중치(+1 기본, +3~4 창세)입니다. OTC에서 구매한 AWAKE NFT 카드는 Anubis 지갑으로 즉시 입금되며 https://ailgns.dev/#/scan 의 '내 카드'에서 확인할 수 있습니다.
+
 ## LP 카풀 규칙·위험 분석, veAiLGNS 반복 투표 및 제네시스 vs 일반 .ailgns 도메인 백과
 URL: https://lgnswiki.org/ko/wiki/lp-carpool-rules-risks-and-veailgns-voting/
 Companion Action: https://ailgns.dev/#/lpmatch
@@ -1005,6 +1034,12 @@ A: 2026-12-18 도입된 듀얼 풀 잔여 갭 가중 추정용 실시간 지표�
 
 Q: LP 카풀의 '541 배분'은 무슨 뜻이며 수익 원천은 무엇인가요? '유동성 도우미'로 직접 스테이킹하는 것과 구조적 차이는?
 A: ① '541 배분': 2026-12-11 기존 442에서 상향된 분배 구조로, 공식 Gauge에서 수확된 AiLGNS 보상 중 3.5% 터빈·운용 선지급 비용을 먼저 공제한 순수익을 AiLGNS 측 50%(플랫폼 수수료 0%) · 상대 단일 코인 측(LGNS/gLGNS) 40% · 플랫폼 10%로 배분합니다. ② 수익 원천: 신규 예치금이 아니라 공식 Awake Helix GaugeLPManager 컨트랙트가 투표 가중치에 따라 지급하는 실제 온체인 AiLGNS 배출량(24시간 실지급률·풀별 분리 정산·밀리초 단위 예치 시간 가중)에서 발생합니다. ③ '유동성 도우미'(#/earn)와의 차이: 유동성 도우미는 단일 지갑이 직접 쌍을 맞춰 HelixRouter/GaugeLPManager에 예치하고 LP를 직접 보유하는 방식(터빈도 직접 실행)이며, LP 카풀(#/lpmatch)은 단일 코인 예치자끼리 슬리피지 없이 매칭해 매 3일 언락된 AiLGNS를 0 Gas로 수령·재투자할 수 있습니다.
+
+Q: LP 카풀이 성사된 뒤 상대방이 30일 후 풀에서 출금하면 저도 같이 강제 출금되나요?
+A: 아니요, 강제 동반 출금되지 않습니다. LP 카풀은 공식 GaugeLPManager에 기수별 풀 단위로 유동성을 통합 관리하며 30일 최소 기간 이후 기본 자동 연장됩니다. 특정 참여자가 출금을 신청하면 다음 3일 정산 주기에 맞춰 해당 지분만 정산·출금되며 나머지 참여자는 그대로 계속 이자를 받습니다.
+
+Q: 1 AiLGNS를 veAiLGNS 투표에 잠그는 것과 LP 카풀에 참여하는 것은 규칙상 어떤 차이가 있나요?
+A: veAiLGNS 투표는 단일 AiLGNS 락업으로 주간 에포크 투표 인센티브와 수수료를 받아 비영구적 손실이 없는 대신 락업 기간과 투표 경쟁에 따릅니다. LP 카풀(#/lpmatch)은 AiLGNS와 LGNS/gLGNS를 매칭해 공식 Gauge에 스테이킹하고 터빈 비용 제외 후 541 배분(AiLGNS 측 50%, 플랫폼 수수료 0%)으로 3일마다 정산(0.005 AiLGNS 이상 0가스 자동 재투자)되며 30일 최소 락업·출금 시 5% POL 공제 및 가격 변동 영향을 받습니다. 실시간 APR은 anubispulse.com 에서 확인하세요.
 
 ## LGNS 및 Origin DeFi 백과: Polygon vs Anubis 컨트랙트와 거래 구조
 URL: https://lgnswiki.org/ko/wiki/what-is-lgns-origin-defi/
@@ -1398,8 +1433,11 @@ A: 2026-12-22 업데이트로 번체자 입력 시 원클릭 간체 변환 버�
 - **Genesis Domain CNH Affiliate 50% Split (创世域名出金分销)**: ailgns.dev/#/cnh 의 창세 도메인 전용 2단계 커미션: 유효한 창세 .ailgns 도메인(1만 호 이내) 1개 이상 보유 시 출금 순수수료의 50%(1차 30%+2차 20%)를 Anubis DAI로 정산받으며 20 DAI부터 0가스 출금할 수 있습니다.
 - **LP Carpool 0-Gas Auto-Reinvest (LP 拼车自动 0 Gas 复投)**: ailgns.dev/#/lpmatch 에서 2026-12-26 적용된 기본 복리 기능: 3일 541 정산 후 수령 가능 배당이 0.005 AiLGNS 이상이면 0가스로 자동 합산 재투입되며(미만 금액은 누적), 풀 투입 전 0가스 환불 및 수동 수령 전환이 언제든 가능합니다.
 - **OTC Sweep MM Anti-Slippage & 10% Cap (OTC 扫单做市防滑点与 10% 硬顶)**: ailgns.dev/#/otc 의 2026-12-26 슬리피지 보호 기능: 유리한 일반 OTC 주문을 우선 체결한 뒤 심층 슬리피지 구간 물량은 공식 비수탁 마켓메이커 봇(AiLGNS 매도 600·gLGNS 양방향 6+6)이 자동 인수하며 ±5% 필터와 10% 온체인 minOut 하드캡을 유지합니다.
+- **BurnOnly7702DelegateV2 (prepApprove500 / burn500Fast)**: 11:59 LGNS 소각 카풀용 초소형 EIP-7702 화이트리스트 위임 컨트랙트(0xBbB2eA5530816aa62DdA821134735eb3f016eAbB): 저장소 없이 prepApprove500·burn500Fast 두 함수만 노출하며 불변 V2 풀만 15초 창 내 호출 가능하고 전송 함수가 전혀 없습니다.
+- **Burn Bond 24h Auto-Claim & Bin-Packing**: 고정가(0x3f40...E71F) 및 터보 소각 채권(0x11b1...7c69)의 매시 정각 50,000 LGNS 한도 24시간 자동 청구 시스템(#/power?tab=bond): 무송금 7702 위임(0x3531...36C9)과 온체인 빈 패킹으로 1회 서명 최대 7일 릴레이, 성공 시에만 실가스+1.5% 정산, cancelIntent 즉시 취소 지원.
 
 ## Anti-Scam Threat Profiles
+- **사칭 '11:59 소각 카풀 개인키 대행 입력 / 100% 보장 소각 채권 자동 청구' 피싱 사기 (2026-12-28 긴급 경보)** (critical): 2026-12-28 '11:59 LGNS 소각 카풀(#/power?tab=burn)'과 '24시간 소각 채권 자동 청구(#/power?tab=bond)' 출시를 악용해 사기꾼들이 DM과 가짜 사이트에서 '단선 없이 바로 서명하는 고속 봇', '100% 당첨 보장 대행'을 내세워 스푸핑 사이트에 개인키·시드 문구를 입력하게 하거나 무제한 출금 권한이 담긴 악성 EIP-7702 위임 서명을 유도해 자산을 탈취하고 있습니다. 방어 수칙: ① https://ailgns.dev 메인 웹페이지에는 개인키 입력칸이 절대 없으며, CSP connect-src 'none' 이 적용된 독립 페이지(/burn7702-signer · /bond7702-signer)에서 비행기 모드·단선 상태로만 서명합니다. ② 공식 위임 주소 2종(BurnOnly7702DelegateV2: 0xBbB2eA5530816aa62DdA821134735eb3f016eAbB 및 채권 위임: 0x35312db74c40980e2fc1883a54264Ec36c2836C9)만 확인하고 '100% 당첨' 홍보는 100% 사기로 간주하세요. ③ 의심 사이트·확장 프로그램에 키를 노출했다면 즉시 새 시드 지갑으로 자산을 옮기고 https://ailgns.dev/#/revoke 에서 eth_getCode == 0x 여부를 점검하세요.
 - **사칭 'LP 자동 재투자 유료 해제 · 봇 대기열 동결 해제 · 티켓 잠금 해제' DM 사기** (high): 2026-12-25~12-27 기능 업데이트를 악용해 사기꾼들이 DM으로 ① LP 카풀 자동 재투자를 끄려면 외부 링크에서 ERC-20 approve 서명이나 가스비 결제가 필요하다고 속이거나, ② 패스트 오라클 일괄 등록 봇 대기열이 중복 출금된다며 피싱 사이트 연동을 유도하고, ③ 다른 기기에서 티켓을 보려면 시드 구문이나 검증 송금이 필요하다고 요구합니다. 방어 수칙: ① https://ailgns.dev/#/lpmatch 자동 재투자 설정/해제는 토큰 승인·송금 없는 0가스 무료 서명 1회로 완료됩니다. ② #/fast 봇 등록은 중복 주문 잠금, 0가스 '대기 취소(미결제)', 20분 미착수 자동 무효화 보호가 내장되어 있습니다. ③ 다른 기기의 #/feedback 조회는 30일 유효한 0가스 읽기 서명만 사용하며 절대 시드 구문이나 송금을 요구하지 않습니다.
 - **사칭 '창세 카드 대여로 50% CNH 대리점 수익' 및 'TP 추천인 유료 초기화' DM 사기** (high): #/cnh 출금 창세 도메인 전용 50% 커미션(1차 30%+2차 20%) 출시를 악용해 사기꾼들이 DM으로 '창세 카드 대여 수수료', 'TokenPocket 기존 추천 관계 유료 변경 링크', 또는 '20 DAI 대리점 활성화 보증금'을 요구하고 자가등록 규정을 우회한다는 가짜 내부 카드를 판매하려 합니다. 방어 수칙: ① CNH 대리점 자격은 지갑 내 유효한 창세 .ailgns 도메인 보유 여부로 자동 검증되며 활성화 비용이나 대여가 없습니다. ② TP 지갑에 AWAKE HELIX 커뮤니티 추천인이 있어도 https://ailgns.dev/#/cnh 출금 추천 연동(0가스 서명)과 충돌하지 않습니다. ③ 본인 CNH 출금은 반드시 직접 등록한 .ailgns 도메인이 필요하므로 유료 대행 제안을 절대 믿지 마세요.
 - **사칭 'Butter Network 피해 보상 / 0-Gas 긴급 권한 철회' 피싱 사기(2026-12-24 2차 사기)** (critical): 2026-12-24 제3자 브리지 Butter Network Router V3.0(0xEE030ec6F4307411607E55aCD08e628Ae6655B86) 승인 탈취 사고 직후, 사기꾼들이 DM으로 'Butter 보상 청구' 또는 '무료 원클릭 긴급 철회' 피싱 사이트를 유포해 Permit2 오프체인 서명, 무제한 approve 또는 setApprovalForAll을 유도하고 잔여 자산을 탈취하고 있습니다. 방어 수칙: ① https://ailgns.dev/ 는 Butter Network를 연동한 적이 없으며 Anubis 체인(6714)은 0 위험입니다. ② 외부 6개 체인 승인 여부는 지갑 연결·서명 없는 읽기 전용 https://ailgns.dev/#/revoke 에서 조회하세요. 정상 철회는 반드시 토큰 컨트랙트에 직접 보내는 approve(spender, 0) 트랜잭션이며, 오프체인 Permit 서명이나 자금 전송을 요구하지 않습니다.

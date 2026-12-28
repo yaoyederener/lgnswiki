@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-27T22:17:55Z",
+  "updated_utc": "2026-12-28T14:49:56Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,31 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 184,
-  "total_glossary_terms": 116,
-  "total_security_threats": 64,
+  "total_articles": 188,
+  "total_glossary_terms": 118,
+  "total_security_threats": 65,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "burn7702-whitelist-bond7702-and-offline-signer-architecture",
+      "section": "chain",
+      "updated": "2026-12-28",
+      "title": "EIP-7702 销毁拼车白名单（prepApprove500 / burn500Fast）、销毁债券零转币委托与离线签名隔离百科",
+      "summary": "2026-12-28，独立非托管工具站 https://ailgns.dev/ 上线「11:59 LGNS 销毁拼车（#/power?tab=burn）」与「24h 销毁债券自动抢领（#/power?tab=bond）」。两套协议均采用不可升级开源主池与极窄功能白名单 EIP-7702 委托：销毁拼车委托合约仅包含 prepApprove500 与 burn500Fast 两个销毁专用函数（无转币函数、仅限 V2 主池调用），销毁债券委托合约彻底剔除 transfer / approve / burn 代码（只进不出将利息直领进本人钱包）；同时主网页严守零私钥输入框铁律，仅通过物理禁网（CSP connect-src 'none'）的独立离线签名页生成不含私钥的公开授权码。本文从维基技术与风险边界角度客观说明，实时链上数据请查 anubispulse.com。",
+      "url": "https://lgnswiki.org/zh/wiki/burn7702-whitelist-bond7702-and-offline-signer-architecture/",
+      "action_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "prepApprove500 burn500Fast 白名单合约",
+        "EIP-7702 断网离线签名 安全边界",
+        "销毁债券 自动抢领 零转币委托",
+        "BurnOnly7702DelegateV2 prepApprove500 burn500Fast",
+        "bond7702-signer CSP connect-src none",
+        "prepApprove500 burn500Fast 화이트리스트 컨트랙트",
+        "오프라인 서명기 EIP-7702 해제 eth_getCode",
+        "prepApprove500 burn500Fast व्हाइटलिस्ट कॉन्ट्रैक्ट",
+        "ऑफलाइन साइनर EIP-7702 सुरक्षा नियम"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "lp-carpool-auto-reinvest-value-telemetry-and-otc-mm-sweep",
@@ -923,6 +944,27 @@
         "ailgns otc domain requirement",
         "아누비스 위안화 합법 출금 규칙",
         "अनुबिस युआन निकासी नियम"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "burn7702-whitelist-bond7702-and-offline-signer-architecture",
+      "section": "chain",
+      "updated": "2026-12-28",
+      "title": "EIP-7702 Burn Carpool Whitelist (prepApprove500 / burn500Fast), Zero-Transfer Bond Delegation & Offline Signer Architecture",
+      "summary": "Launched on 2026-12-28 on non-custodial tool hub https://ailgns.dev/, the 11:59 LGNS Burn Carpool (#/power?tab=burn) and 24h Burn Bond Auto-Claim (#/power?tab=bond) combine immutable open-source pools with narrowly scoped EIP-7702 delegates: BurnOnly7702DelegateV2 exposes only prepApprove500 and burn500Fast (zero token-transfer methods), while the Burn Bond delegate omits transfer, approve, and burn code entirely. Main web pages contain zero private-key inputs, routing key signing exclusively to CSP connect-src 'none' isolated offline signers. Live chain telemetry is tracked separately on anubispulse.com.",
+      "url": "https://lgnswiki.org/en/wiki/burn7702-whitelist-bond7702-and-offline-signer-architecture/",
+      "action_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "prepApprove500 burn500Fast 白名单合约",
+        "EIP-7702 断网离线签名 安全边界",
+        "销毁债券 自动抢领 零转币委托",
+        "BurnOnly7702DelegateV2 prepApprove500 burn500Fast",
+        "bond7702-signer CSP connect-src none",
+        "prepApprove500 burn500Fast 화이트리스트 컨트랙트",
+        "오프라인 서명기 EIP-7702 해제 eth_getCode",
+        "prepApprove500 burn500Fast व्हाइटलिस्ट कॉन्ट्रैक्ट",
+        "ऑफलाइन साइनर EIP-7702 सुरक्षा नियम"
       ]
     },
     {
@@ -1834,6 +1876,27 @@
     },
     {
       "lang": "ko",
+      "slug": "burn7702-whitelist-bond7702-and-offline-signer-architecture",
+      "section": "chain",
+      "updated": "2026-12-28",
+      "title": "EIP-7702 소각 카풀 화이트리스트(prepApprove500 / burn500Fast), 소각 채권 무송금 위임 및 오프라인 서명기 구조 백과",
+      "summary": "2026-12-28 비수탁 도구 허브 https://ailgns.dev/ 는 '11:59 LGNS 소각 카풀(#/power?tab=burn)'과 '24시간 소각 채권 자동 청구(#/power?tab=bond)'를 출시했습니다. 두 기능 모두 업그레이드 불가능한 오픈소스 메인 풀과 최소 권한 화이트리스트 EIP-7702 위임을 결합합니다. 소각 카풀 위임 컨트랙트는 prepApprove500·burn500Fast 두 함수만 포함하며(전송 함수 없음), 소각 채권 위임은 transfer/approve/burn 코드가 전혀 없습니다. 메인 웹페이지에는 개인키 입력칸이 없으며 CSP connect-src 'none' 오프라인 서명기만 사용합니다. 실시간 데이터는 anubispulse.com 을 참고하세요.",
+      "url": "https://lgnswiki.org/ko/wiki/burn7702-whitelist-bond7702-and-offline-signer-architecture/",
+      "action_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "prepApprove500 burn500Fast 白名单合约",
+        "EIP-7702 断网离线签名 安全边界",
+        "销毁债券 自动抢领 零转币委托",
+        "BurnOnly7702DelegateV2 prepApprove500 burn500Fast",
+        "bond7702-signer CSP connect-src none",
+        "prepApprove500 burn500Fast 화이트리스트 컨트랙트",
+        "오프라인 서명기 EIP-7702 해제 eth_getCode",
+        "prepApprove500 burn500Fast व्हाइटलिस्ट कॉन्ट्रैक्ट",
+        "ऑफलाइन साइनर EIP-7702 सुरक्षा नियम"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "lp-carpool-auto-reinvest-value-telemetry-and-otc-mm-sweep",
       "section": "trading",
       "updated": "2026-12-27",
@@ -2737,6 +2800,27 @@
         "ailgns otc domain requirement",
         "아누비스 위안화 합법 출금 규칙",
         "अनुबिस युआन निकासी नियम"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "burn7702-whitelist-bond7702-and-offline-signer-architecture",
+      "section": "chain",
+      "updated": "2026-12-28",
+      "title": "EIP-7702 बर्न कारपूल व्हाइटलिस्ट (prepApprove500 / burn500Fast), ज़ीरो-ट्रांसफर बॉन्ड डेलिगेशन और ऑफलाइन साइनर वास्तुकला",
+      "summary": "28 दिसंबर 2026 को नॉन-कस्टोडियल टूल हब https://ailgns.dev/ ने 11:59 LGNS बर्न कारपूल (#/power?tab=burn) और 24h बर्न बॉन्ड ऑटो-क्लेम (#/power?tab=bond) लॉन्च किया। दोनों सिस्टम अपरिवर्तनीय ओपन-सोर्स पूल और सीमित EIP-7702 डेलिगेट का उपयोग करते हैं: बर्न डेलिगेट में केवल prepApprove500 और burn500Fast फ़ंक्शन हैं (कोई ट्रांसफर फ़ंक्शन नहीं), जबकि बॉन्ड डेलिगेट में कोई transfer/approve/burn कोड नहीं है। मुख्य पेज पर कोई प्राइवेट-की बॉक्स नहीं है; केवल CSP connect-src 'none' ऑफलाइन साइनर उपयोग होते हैं। लाइव डेटा के लिए anubispulse.com देखें।",
+      "url": "https://lgnswiki.org/hi/wiki/burn7702-whitelist-bond7702-and-offline-signer-architecture/",
+      "action_url": "https://ailgns.dev/#/power?tab=burn",
+      "keywords": [
+        "prepApprove500 burn500Fast 白名单合约",
+        "EIP-7702 断网离线签名 安全边界",
+        "销毁债券 自动抢领 零转币委托",
+        "BurnOnly7702DelegateV2 prepApprove500 burn500Fast",
+        "bond7702-signer CSP connect-src none",
+        "prepApprove500 burn500Fast 화이트리스트 컨트랙트",
+        "오프라인 서명기 EIP-7702 해제 eth_getCode",
+        "prepApprove500 burn500Fast व्हाइटलिस्ट कॉन्ट्रैक्ट",
+        "ऑफलाइन साइनर EIP-7702 सुरक्षा नियम"
       ]
     },
     {

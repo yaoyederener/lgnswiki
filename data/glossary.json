@@ -928,6 +928,22 @@
       "en": "Slippage guard on ailgns.dev/#/otc (2026-12-26): One-Click Sweep fills better-priced regular OTC limit orders first, then routes residual depth to official non-custodial market-maker bots (600 AiLGNS sell batching; 6+6 gLGNS two-way atomic fills) under a +/-5% display filter and locked 10% on-chain minOut/minPrice18 cap.",
       "ko": "ailgns.dev/#/otc 의 2026-12-26 슬리피지 보호 기능: 유리한 일반 OTC 주문을 우선 체결한 뒤 심층 슬리피지 구간 물량은 공식 비수탁 마켓메이커 봇(AiLGNS 매도 600·gLGNS 양방향 6+6)이 자동 인수하며 ±5% 필터와 10% 온체인 minOut 하드캡을 유지합니다.",
       "hi": "ailgns.dev/#/otc पर 2026-12-26 को अपग्रेड किया गया स्लिपेज बचाव: वन-क्लिक स्वीप पहले बेहतर सामुदायिक OTC ऑर्डर भरता है और गहरे स्लिपेज पर शेष मात्रा आधिकारिक नॉन-कस्टोडियल MM बॉट (600 AiLGNS सेल / 6+6 gLGNS टू-वे) को सौंपता है, साथ ही +/-5% फ़िल्टर व 10% ऑन-चेन कैप लागू रहता है।"
+    },
+    {
+      "id": "burn-only-7702-delegate-v2",
+      "term": "BurnOnly7702DelegateV2 (prepApprove500 / burn500Fast)",
+      "zh": "11:59 LGNS 销毁拼车使用的极窄 EIP-7702 委托白名单合约（0xBbB2eA5530816aa62DdA821134735eb3f016eAbB）：零存储、仅包含 prepApprove500 与 burn500Fast 两个销毁专用函数且仅限不可升级 V2 主池（0x3c19...8Ad1）在 15 秒窗口内调用，无任何转账或提币函数，发车后自动 nonce+1 解绑恢复 eth_getCode == 0x。",
+      "en": "Narrow EIP-7702 whitelist delegate (0xBbB2eA5530816aa62DdA821134735eb3f016eAbB) for the 11:59 LGNS Burn Carpool: stateless contract exposing only prepApprove500 and burn500Fast, callable solely by immutable V2 pool (0x3c19...8Ad1) inside a 15-second window with zero token-transfer methods, auto-unbinding back to eth_getCode == 0x after settlement.",
+      "ko": "11:59 LGNS 소각 카풀용 초소형 EIP-7702 화이트리스트 위임 컨트랙트(0xBbB2eA5530816aa62DdA821134735eb3f016eAbB): 저장소 없이 prepApprove500·burn500Fast 두 함수만 노출하며 불변 V2 풀만 15초 창 내 호출 가능하고 전송 함수가 전혀 없습니다.",
+      "hi": "11:59 LGNS बर्न कारपूल के लिए सीमित EIP-7702 व्हाइटलिस्ट डेलिगेट (0xBbB2eA5530816aa62DdA821134735eb3f016eAbB): शून्य स्टोरेज, केवल prepApprove500 व burn500Fast फ़ंक्शन (केवल V2 पूल द्वारा 15 सेकंड में कॉल योग्य), कोई ट्रांसफर कोड नहीं।"
+    },
+    {
+      "id": "burn-bond-auto-claim-7702",
+      "term": "Burn Bond 24h Auto-Claim & Bin-Packing",
+      "zh": "针对官方固定价（0x3f40...E71F）与涡轮销毁债券（0x11b1...7c69）每小时整点 50,000 LGNS 额度的自动抢领机制（#/power?tab=bond）：由不可升级主池 0xca8D...f0E7 与零转币 7702 委托 0x3531...36C9（无 transfer/approve/burn 代码）执行链上装箱跳过超额单，1 次离线签名最长接力 7 天，仅成功领币收实耗 Gas + 1.5% 实领估值，支持 cancelIntent 随时作废。",
+      "en": "24/7 hourly auto-claim system (#/power?tab=bond) for Fixed-Price (0x3f40...E71F) and Turbo (0x11b1...7c69) Burn Bonds (50,000 LGNS/hr each): pairs immutable pool 0xca8D...f0E7 with zero-transfer EIP-7702 delegate 0x3531...36C9 (no transfer/approve/burn) and on-chain bin-packing; 1 offline signature relays up to 7 days, charging actual gas + 1.5% of claimed LGNS value only on success (0 fee on miss) with instant cancelIntent.",
+      "ko": "고정가(0x3f40...E71F) 및 터보 소각 채권(0x11b1...7c69)의 매시 정각 50,000 LGNS 한도 24시간 자동 청구 시스템(#/power?tab=bond): 무송금 7702 위임(0x3531...36C9)과 온체인 빈 패킹으로 1회 서명 최대 7일 릴레이, 성공 시에만 실가스+1.5% 정산, cancelIntent 즉시 취소 지원.",
+      "hi": "फिक्स्ड-प्राइस (0x3f40...E71F) और टर्बो बर्न बॉन्ड (0x11b1...7c69) की प्रति घंटे 50,000 LGNS सीमा हेतु 24h ऑटो-क्लेम (#/power?tab=bond): बिना transfer/approve/burn वाले 7702 डेलिगेट (0x3531...36C9) व बिन-पैकिंग से 7 दिन तक रिले, केवल सफल क्लेम पर गैस + 1.5% शुल्क और cancelIntent सपोर्ट।"
     }
   ]
 }

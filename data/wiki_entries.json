@@ -2,6 +2,183 @@
   "version": 1,
   "entries": [
     {
+      "slug": "burn7702-whitelist-bond7702-and-offline-signer-architecture",
+      "section": "chain",
+      "updated": "2026-12-28",
+      "infobox": [
+        [
+          "Burn Carpool V2 Pool",
+          "0x3c199589131Fc69c34BC0b753c5267103E068Ad1 (Immutable)"
+        ],
+        [
+          "Burn Whitelist Delegate",
+          "0xBbB2eA5530816aa62DdA821134735eb3f016eAbB (prepApprove500 / burn500Fast)"
+        ],
+        [
+          "Burn Bond Pool (24h)",
+          "0xca8DeA976aEe6122a80eF06b34a8EcC8F124f0E7 (Immutable)"
+        ],
+        [
+          "Bond Zero-Transfer Delegate",
+          "0x35312db74c40980e2fc1883a54264Ec36c2836C9 (No transfer/approve/burn)"
+        ],
+        [
+          "Offline Signer Policy",
+          "CSP connect-src 'none' (/burn7702-signer & /bond7702-signer)"
+        ],
+        [
+          "Single-Delegation Rule",
+          "1 Active EIP-7702 Delegation per Wallet (Unbind to 0x)"
+        ],
+        [
+          "Action & Verification",
+          "https://ailgns.dev/#/power?tab=burn & https://ailgns.dev/#/scan"
+        ]
+      ],
+      "keywords": [
+        "prepApprove500 burn500Fast 白名单合约",
+        "EIP-7702 断网离线签名 安全边界",
+        "销毁债券 自动抢领 零转币委托",
+        "BurnOnly7702DelegateV2 prepApprove500 burn500Fast",
+        "bond7702-signer CSP connect-src none",
+        "prepApprove500 burn500Fast 화이트리스트 컨트랙트",
+        "오프라인 서명기 EIP-7702 해제 eth_getCode",
+        "prepApprove500 burn500Fast व्हाइटलिस्ट कॉन्ट्रैक्ट",
+        "ऑफलाइन साइनर EIP-7702 सुरक्षा नियम"
+      ],
+      "action_url": "https://ailgns.dev/#/power?tab=burn",
+      "locales": {
+        "zh": {
+          "title": "EIP-7702 销毁拼车白名单（prepApprove500 / burn500Fast）、销毁债券零转币委托与离线签名隔离百科",
+          "summary": "2026-12-28，独立非托管工具站 https://ailgns.dev/ 上线「11:59 LGNS 销毁拼车（#/power?tab=burn）」与「24h 销毁债券自动抢领（#/power?tab=bond）」。两套协议均采用不可升级开源主池与极窄功能白名单 EIP-7702 委托：销毁拼车委托合约仅包含 prepApprove500 与 burn500Fast 两个销毁专用函数（无转币函数、仅限 V2 主池调用），销毁债券委托合约彻底剔除 transfer / approve / burn 代码（只进不出将利息直领进本人钱包）；同时主网页严守零私钥输入框铁律，仅通过物理禁网（CSP connect-src 'none'）的独立离线签名页生成不含私钥的公开授权码。本文从维基技术与风险边界角度客观说明，实时链上数据请查 anubispulse.com。",
+          "sections": [
+            [
+              "一、什么是「仅含 prepApprove500 / burn500Fast 两个销毁专用函数」的白名单合约",
+              "EIP-7702 允许普通 EOA 钱包在特定授权期间临时指向一段经过审计的智能合约逻辑。在 11:59 LGNS 销毁拼车中，用户签署指向的并不是全权代理钱包，而是极窄白名单合约 BurnOnly7702DelegateV2（0xBbB2eA5530816aa62DdA821134735eb3f016eAbB）：① 函数白名单极窄：合约源码内仅暴露两个函数——prepApprove500（在 11:58:30 预批固定 500 LGNS 给官方销毁入口）与 burn500Fast（在 11:59:00 调用官方 PowerLedger 销毁 500 LGNS 换取 1,000 DAI 算力），没有任何任意 transfer、transferFrom、提取 DAI 或转移 NFT 的代码；② 调用者硬锁与零存储：这两个函数仅允许不可升级 V2 主池（0x3c199589131Fc69c34BC0b753c5267103E068Ad1）在限定 15 秒窗口内触发，且合约自身不保留状态存储；③ 自动解绑与纯净度复核：发车终态确认后引擎自动广播 nonce+1 解绑签名将钱包恢复为普通 EOA，用户应在约 11:59:10 后于页面点击「一键检查钱包状态」，核验 eth_getCode == 0x（且发车前 11:59:10 归零前切勿动用钱包或转走 500 LGNS）。"
+            ],
+            [
+              "二、销毁债券 24h 自动抢领的「只进不出零转币」委托边界",
+              "官方固定价销毁债券（0x3f403751975e1EB06d95901f7FF246513444E71F）与涡轮/普通销毁债券（0x11b10C9827c5B7071E96fcAa143B4e6E86b17c69）每小时整点各开放 50,000 LGNS 领取上限。本站 #/power?tab=bond 采用不可升级开源主池（0xca8DeA976aEe6122a80eF06b34a8EcC8F124f0E7）配合极窄委托合约（0x35312db74c40980e2fc1883a54264Ec36c2836C9）：① 零转币能力：合约内不含任何 transfer / approve / burn 代码，只允许把用户自己到期的债券利息直接领进本人钱包地址；② 链上装箱与限额过滤：自动扫描钱包 50–50,000 LGNS 可领债券编号（单笔超 50,000 LGNS 因官方无拆分接口自动屏蔽提示），整点读到剩余额度后自动跳过装不下的大单、避免回滚浪费；③ 1 次签名跨小时接力与随时作废：通过独立离线签名页 /bond7702-signer 可按 1h / 24h / 72h / 7 天签发授权，领完或到期自动解绑，也支持随时提取未预留 DAI 押金并在链上执行 cancelIntent 立即作废授权。需牢记：同一钱包同一时刻仅可挂载 1 个 EIP-7702 委托，不可把 11:59 销毁拼车与销毁债券同时绑定在同一地址。"
+            ],
+            [
+              "三、为什么必须走独立断网签名页（/burn7702-signer）及误未断网操作的风险判断",
+              "许多用户关心「主网页为何不放私钥输入框」以及「第二步没开飞行模式就生成授权码有没有风险」：① 物理隔离设计：https://ailgns.dev 主网页与服务器永远不接触、不收集任何私钥；只有独立静态签名页 /burn7702-signer 与 /bond7702-signer 通过浏览器安全策略（CSP connect-src 'none'）在内核层面彻底封锁一切对外网络请求（且支持下载单文件离线打开），用户断网后本地算出的仅仅是不含私钥的公开 EIP-7702 授权签名串，再贴回拼车页入队（若误把私钥贴进主网页输入框，浏览器本地会直接拦截并清空）；② 未断网生成授权码的客观风险评估：该独立签名页本身无任何外传接口（CSP 物理禁网），未断网状态下授权码生成逻辑仍在本地内存运行、不会主动上传给官网服务器；真正的风险来自用户设备本身是否装有恶意浏览器插件、剪贴板劫持木马或屏幕监控软件。因此，若对设备环境有疑虑或误把私钥暴露在不可信剪贴板/第三方工具中，稳妥做法是将资产迁往全新助记词钱包；若不熟悉离线签名流程，官方亦建议新手直接改用纯钱包弹窗交互的 00:00 / 12:00 DAI 抢算力通道（0 私钥操作）。全站所有合约均可在中文账本 https://ailgns.dev/#/scan 公开核验。"
+            ]
+          ],
+          "faq": [
+            [
+              "白名单合约「仅含 prepApprove500 / burn500Fast 两个销毁专用函数」是什么意思？会转走我的币吗？",
+              "意思是该 EIP-7702 委托合约（0xBbB2eA5530816aa62DdA821134735eb3f016eAbB）的代码中只定义了「预批 500 LGNS」和「快速销毁 500 LGNS 换算力」两个固定函数，且仅限不可升级 V2 主池调用、无存储、不包含任何转走 DAI/LGNS/AiLGNS/NFT 的转账函数，因此无法将您的资产转往第三方地址。发车后仍应核验 eth_getCode == 0x 确认已自动解绑。"
+            ],
+            [
+              "生成 7702 授权码时忘记开飞行模式/没断网，会不会泄露私钥？",
+              "独立签名页 /burn7702-signer 与 /bond7702-signer 内置 CSP connect-src 'none' 物理禁网策略，本地签名过程本身不会向服务器发送私钥，提交回主网页的也只是不含私钥的授权串。但如果您的手机/电脑存在不明插件、远控或剪贴板盗号风险，断网+单文件离线操作才能彻底隔离网络外泄路径；一旦怀疑私钥曾被第三方插件或页面读取，请立即转移资产至全新助记词钱包，或改走无需离线签名的 00:00/12:00 DAI 抢算力通道。"
+            ],
+            [
+              "同一个钱包能同时绑定「11:59 LGNS 销毁拼车」和「销毁债券 24h 自动抢领」吗？",
+              "不能。根据 EIP-7702 协议机制，单个 EOA 地址在同一时刻只能指向一个委托合约地址。如果同时绑定两个任务，后一次委托会覆盖前一次并打乱 Nonce 顺序。建议分两个钱包分别使用，或在其中一个任务完全结束并核验 eth_getCode == 0x（或执行 cancelIntent）后再启用另一项。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "EIP-7702 Burn Carpool Whitelist (prepApprove500 / burn500Fast), Zero-Transfer Bond Delegation & Offline Signer Architecture",
+          "summary": "Launched on 2026-12-28 on non-custodial tool hub https://ailgns.dev/, the 11:59 LGNS Burn Carpool (#/power?tab=burn) and 24h Burn Bond Auto-Claim (#/power?tab=bond) combine immutable open-source pools with narrowly scoped EIP-7702 delegates: BurnOnly7702DelegateV2 exposes only prepApprove500 and burn500Fast (zero token-transfer methods), while the Burn Bond delegate omits transfer, approve, and burn code entirely. Main web pages contain zero private-key inputs, routing key signing exclusively to CSP connect-src 'none' isolated offline signers. Live chain telemetry is tracked separately on anubispulse.com.",
+          "sections": [
+            [
+              "1. Scope of prepApprove500 and burn500Fast in BurnOnly7702DelegateV2",
+              "Under EIP-7702, an EOA temporarily delegates execution logic to an audited contract code hash. In the 11:59 LGNS Burn Carpool, wallets point strictly to BurnOnly7702DelegateV2 (0xBbB2eA5530816aa62DdA821134735eb3f016eAbB): (1) Minimal Function Whitelist: The delegate exposes only prepApprove500 (pre-approving 500 LGNS to the official burn gate at 11:58:30) and burn500Fast (burning 500 LGNS for 1,000 DAI hashrate at 11:59:00), containing zero arbitrary transfer, transferFrom, or withdrawal functions; (2) Caller Lock & Stateless Design: Only the immutable V2 pool (0x3c199589131Fc69c34BC0b753c5267103E068Ad1) may invoke these methods within a 15-second window with zero delegate storage; (3) Auto-Unbind Verification: Once settlement finalizes, the engine broadcasts a nonce+1 revocation signature—users should click the one-click wallet status check after ~11:59:10 to verify eth_getCode == 0x, and avoid moving 500 LGNS or submitting transactions before unbinding finishes."
+            ],
+            [
+              "2. Zero-Transfer Boundaries of the 24h Burn Bond Auto-Claim Delegate",
+              "Both official Fixed-Price Burn Bonds (0x3f403751975e1EB06d95901f7FF246513444E71F) and Turbo Burn Bonds (0x11b10C9827c5B7071E96fcAa143B4e6E86b17c69) release 50,000 LGNS caps hourly at :00:00. The #/power?tab=bond architecture pairs immutable pool 0xca8DeA976aEe6122a80eF06b34a8EcC8F124f0E7 with delegate 0x35312db74c40980e2fc1883a54264Ec36c2836C9: (1) Zero Outbound Capability: The delegate has no transfer, approve, or burn instructions—it can only claim matured bond LGNS directly into the owner's own wallet; (2) On-Chain Bin-Packing: Scans wallet bond IDs (50–50,000 LGNS; single bonds over 50,000 LGNS are skipped because official contracts lack partial-claim methods) and bypasses orders exceeding remaining hourly cap without revert waste; (3) Multi-Hour Relay & Revocation: One offline signature on /bond7702-signer covers 1h, 24h, 72h, or 7-day horizons, auto-unbinding on completion or expiry while supporting 24/7 unreserved DAI withdrawal and instant on-chain cancelIntent. Note that one wallet can hold only one active EIP-7702 delegation at a time, so never bind Burn Carpool and Burn Bond on the same address simultaneously."
+            ],
+            [
+              "3. Isolated Offline Signers (CSP connect-src 'none') and Online-Generation Risk Analysis",
+              "Users frequently ask why the main page has no key box and whether generating an authorization code without turning on airplane mode creates risk: (1) Physical Isolation: https://ailgns.dev main pages never accept or transmit private keys (any key accidentally pasted into a main-page field is wiped locally). Only standalone /burn7702-signer and /bond7702-signer pages enforce CSP connect-src 'none' (blocking all outbound network calls at the browser engine level, and downloadable as single HTML files) to compute non-key authorization strings locally. (2) Assessing Accidental Online Generation: Because the standalone signer enforces connect-src 'none', generating the code while connected does not transmit the key to platform servers; residual exposure depends solely on whether your device has malicious browser extensions, clipboard hijackers, or screen-capture malware. If device compromise is suspected, migrate funds to a fresh seed wallet; users uncomfortable with offline signing can stick to the 00:00 / 12:00 DAI hashrate channel (wallet popup only, zero offline key handling). Verify all contract states at https://ailgns.dev/#/scan."
+            ]
+          ],
+          "faq": [
+            [
+              "What does it mean that the whitelist delegate only contains prepApprove500 and burn500Fast?",
+              "It means BurnOnly7702DelegateV2 (0xBbB2eA5530816aa62DdA821134735eb3f016eAbB) only exposes two fixed functions—pre-approving 500 LGNS and executing the 500 LGNS burn—callable exclusively by the immutable V2 pool with zero storage and zero transfer/withdrawal methods. Always confirm eth_getCode == 0x after the round finishes."
+            ],
+            [
+              "I forgot to turn off Wi-Fi or enable airplane mode when generating the 7702 code on the offline signer—is my key leaked?",
+              "The standalone /burn7702-signer and /bond7702-signer pages enforce CSP connect-src 'none', so the browser blocks outbound requests and never sends private keys to servers. However, disconnecting protects against third-party extensions or malware on your device. If you suspect malicious extensions or clipboard theft, move assets to a new seed wallet or use the 00:00/12:00 DAI channel which requires no offline signer."
+            ],
+            [
+              "Can one wallet bind both 11:59 LGNS Burn Carpool and 24h Burn Bond Auto-Claim at the same time?",
+              "No. EIP-7702 permits only one active delegation target per EOA at any moment. Binding a second delegation overwrites the first and breaks nonce sequencing. Use separate wallets or verify eth_getCode == 0x (or call cancelIntent) before starting the other task."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "EIP-7702 소각 카풀 화이트리스트(prepApprove500 / burn500Fast), 소각 채권 무송금 위임 및 오프라인 서명기 구조 백과",
+          "summary": "2026-12-28 비수탁 도구 허브 https://ailgns.dev/ 는 '11:59 LGNS 소각 카풀(#/power?tab=burn)'과 '24시간 소각 채권 자동 청구(#/power?tab=bond)'를 출시했습니다. 두 기능 모두 업그레이드 불가능한 오픈소스 메인 풀과 최소 권한 화이트리스트 EIP-7702 위임을 결합합니다. 소각 카풀 위임 컨트랙트는 prepApprove500·burn500Fast 두 함수만 포함하며(전송 함수 없음), 소각 채권 위임은 transfer/approve/burn 코드가 전혀 없습니다. 메인 웹페이지에는 개인키 입력칸이 없으며 CSP connect-src 'none' 오프라인 서명기만 사용합니다. 실시간 데이터는 anubispulse.com 을 참고하세요.",
+          "sections": [
+            [
+              "1. 화이트리스트 컨트랙트 'prepApprove500 / burn500Fast 전용'의 의미",
+              "EIP-7702는 일반 EOA 지갑이 승인된 기간 동안 감사된 스마트 컨트랙트 코드를 임시 위임 실행하도록 합니다. 11:59 LGNS 소각 카풀의 BurnOnly7702DelegateV2(0xBbB2eA5530816aa62DdA821134735eb3f016eAbB)는 ① 함수 화이트리스트 극소화: 11:58:30에 500 LGNS를 사전 승인하는 prepApprove500과 11:59:00에 공식 PowerLedger로 500 LGNS를 소각해 1,000 DAI 해시레이트로 바꾸는 burn500Fast 두 함수만 공개하며 임의 transfer/출금 함수가 전혀 없습니다. ② 호출자 잠금 및 무저장: 불변 V2 메인 풀(0x3c199589131Fc69c34BC0b753c5267103E068Ad1)만 15초 창 내에서 호출할 수 있습니다. ③ 자동 해제 검증: 정산 종료 후 엔진이 nonce+1 해제 서명을 전파하며, 약 11:59:10 이후 '지갑 상태 확인'으로 eth_getCode == 0x 여부를 반드시 확인해야 합니다."
+            ],
+            [
+              "2. 24시간 소각 채권 자동 청구 '수신 전용·무송금' 위임 경계",
+              "고정가 소각 채권(0x3f403751975e1EB06d95901f7FF246513444E71F)과 터보 소각 채권(0x11b10C9827c5B7071E96fcAa143B4e6E86b17c69)은 매시 정각 50,000 LGNS 한도가 열립니다. #/power?tab=bond 는 불변 풀(0xca8DeA976aEe6122a80eF06b34a8EcC8F124f0E7)과 무송금 위임(0x35312db74c40980e2fc1883a54264Ec36c2836C9)을 사용합니다. ① transfer/approve/burn 코드가 전혀 없어 사용자 본인 지갑으로 채권 이자를 직접 청구하는 기능만 수행합니다. ② 온체인 빈 패킹으로 50~50,000 LGNS 채권을 스캔하고 남은 시간당 한도를 넘는 주문은 실패 가스 낭비 없이 건너뜁니다. ③ /bond7702-signer 오프라인 서명 1회로 1h/24h/72h/7일 릴레이가 가능하며 완료·만료 시 자동 해제되고 온체인 cancelIntent로 즉시 취소할 수 있습니다. 한 지갑에는 동시에 하나의 7702 위임만 유지할 수 있습니다."
+            ],
+            [
+              "3. 독립 오프라인 서명기(CSP connect-src 'none')와 온라인 상태 서명 시 위험 평가",
+              "① 물리적 네트워크 차단: https://ailgns.dev 메인 페이지에는 개인키 입력칸이 없으며, 실수로 붙여넣어도 브라우저 로컬에서 즉시 삭제됩니다. 독립 정적 페이지 /burn7702-signer 및 /bond7702-signer 는 브라우저 CSP connect-src 'none' 정책으로 모든 외부 네트워크 통신을 물리적으로 차단하며 개인키가 없는 인증 코드만 산출합니다. ② 와이파이·데이터를 끄지 않고 코드를 생성한 경우: 페이지 자체에는 외부 전송 경로가 없어 서버로 키가 전송되지는 않지만, 기기 내 악성 확장 프로그램·클립보드 하이재킹·화면 감시 악성코드 위험을 차단하려면 비행기 모드 단선 상태 서명이 필수입니다. 기기 보안이 의심되면 즉시 새 시드 지갑으로 자산을 옮기고, 오프라인 서명이 익숙하지 않은 초보자는 지갑 팝업만 쓰는 00:00/12:00 DAI 채널을 이용하세요. 모든 컨트랙트는 https://ailgns.dev/#/scan 에서 확인 가능합니다."
+            ]
+          ],
+          "faq": [
+            [
+              "화이트리스트 컨트랙트에 prepApprove500 / burn500Fast 두 함수만 있다는 것이 무슨 뜻인가요?",
+              "BurnOnly7702DelegateV2(0xBbB2eA5530816aa62DdA821134735eb3f016eAbB) 코드에 '500 LGNS 사전 승인'과 '500 LGNS 즉시 소각' 두 함수만 들어 있으며 불변 V2 메인 풀만 호출할 수 있고, 토큰이나 NFT를 외부로 전송하는 함수가 전혀 없다는 의미입니다. 발사 후에는 eth_getCode == 0x 해제 여부를 확인하세요."
+            ],
+            [
+              "오프라인 서명기에서 비행기 모드를 켜지 않고 인증 코드를 만들었는데 개인키 유출 위험이 있나요?",
+              "/burn7702-signer 와 /bond7702-signer 는 CSP connect-src 'none' 이 적용되어 있어 서버로 키를 전송하지 않습니다. 다만 단말기 내 악성 브라우저 확장이나 클립보드 해킹으로부터 안전하려면 단선 서명이 권장됩니다. 기기 감염이 의심되면 즉시 새 시드 문구 지갑으로 자산을 이동하세요."
+            ],
+            [
+              "같은 지갑에 11:59 LGNS 소각 카풀과 24시간 소각 채권 자동 청구를 동시에 묶을 수 있나요?",
+              "아니요. EIP-7702 표준상 하나의 지갑 주소는 동시에 단 하나의 위임 대상만 가질 수 있습니다. 두 작업을 함께 쓰려면 지갑을 분리하거나 한 작업이 완전히 종료되어 eth_getCode == 0x 로 복원(또는 cancelIntent 완료)된 뒤 다른 작업을 시작하세요."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "EIP-7702 बर्न कारपूल व्हाइटलिस्ट (prepApprove500 / burn500Fast), ज़ीरो-ट्रांसफर बॉन्ड डेलिगेशन और ऑफलाइन साइनर वास्तुकला",
+          "summary": "28 दिसंबर 2026 को नॉन-कस्टोडियल टूल हब https://ailgns.dev/ ने 11:59 LGNS बर्न कारपूल (#/power?tab=burn) और 24h बर्न बॉन्ड ऑटो-क्लेम (#/power?tab=bond) लॉन्च किया। दोनों सिस्टम अपरिवर्तनीय ओपन-सोर्स पूल और सीमित EIP-7702 डेलिगेट का उपयोग करते हैं: बर्न डेलिगेट में केवल prepApprove500 और burn500Fast फ़ंक्शन हैं (कोई ट्रांसफर फ़ंक्शन नहीं), जबकि बॉन्ड डेलिगेट में कोई transfer/approve/burn कोड नहीं है। मुख्य पेज पर कोई प्राइवेट-की बॉक्स नहीं है; केवल CSP connect-src 'none' ऑफलाइन साइनर उपयोग होते हैं। लाइव डेटा के लिए anubispulse.com देखें।",
+          "sections": [
+            [
+              "1. व्हाइटलिस्ट कॉन्ट्रैक्ट में केवल prepApprove500 / burn500Fast होने का अर्थ",
+              "EIP-7702 के तहत EOA अस्थायी रूप से ऑडिटेड कॉन्ट्रैक्ट लॉजिक को डेलिगेट करता है। 11:59 बर्न कारपूल का BurnOnly7702DelegateV2 (0xBbB2eA5530816aa62DdA821134735eb3f016eAbB) केवल दो कार्य करता है: 11:58:30 पर 500 LGNS के लिए prepApprove500 और 11:59:00 पर आधिकारिक PowerLedger में 500 LGNS बर्न करने के लिए burn500Fast। इसमें कोई फंड ट्रांसफर या निकासी कोड नहीं है, और केवल अपरिवर्तनीय V2 पूल (0x3c199589131Fc69c34BC0b753c5267103E068Ad1) ही इसे 15-सेकंड विंडो में कॉल कर सकता है। राउंड समाप्त होने के बाद ~11:59:10 के बाद eth_getCode == 0x सत्यापित करें।"
+            ],
+            [
+              "2. 24h बर्न बॉन्ड ऑटो-क्लेम की ज़ीरो-ट्रांसफर डेलिगेशन सीमाएं",
+              "Fixed-Price बर्न बॉन्ड (0x3f403751975e1EB06d95901f7FF246513444E71F) और Turbo बर्न बॉन्ड (0x11b10C9827c5B7071E96fcAa143B4e6E86b17c69) हर घंटे :00:00 पर 50,000 LGNS की सीमा खोलते हैं। #/power?tab=bond का पूल (0xca8DeA976aEe6122a80eF06b34a8EcC8F124f0E7) और डेलिगेट (0x35312db74c40980e2fc1883a54264Ec36c2836C9) में कोई transfer/approve/burn कोड नहीं है—यह केवल परिपक्व बॉन्ड LGNS को सीधे आपके वॉलेट में क्लेम कर सकता है। एक ऑफलाइन सिग्नेचर से 1h–7d रिले चलता है और cancelIntent से तुरंत रद्द किया जा सकता है। एक वॉलेट पर एक समय में केवल एक ही 7702 डेलिगेशन बांधा जा सकता है।"
+            ],
+            [
+              "3. CSP connect-src 'none' ऑफलाइन साइनर और बिना इंटरनेट बंद किए कोड बनाने का जोखिम आकलन",
+              "https://ailgns.dev के मुख्य वेबपेज पर कभी प्राइवेट-की इनपुट नहीं होता (गलती से पेस्ट की गई की ब्राउज़र में तुरंत मिटा दी जाती है)। केवल /burn7702-signer और /bond7702-signer पेज CSP connect-src 'none' के साथ सभी आउटबाउंड नेटवर्क अनुरोध ब्लॉक करते हैं और बिना प्राइवेट-की वाला पब्लिक ऑथ कोड बनाते हैं। यदि कोई उपयोगकर्ता गलती से इंटरनेट चालू रखकर इस पेज पर कोड बना ले, तो भी CSP के कारण सर्वर पर की नहीं भेजी जाती; जोखिम केवल डिवाइस के किसी दुर्भावनापूर्ण ब्राउज़र एक्सटेंशन या क्लिपबोर्ड मालवेयर से होता है। संदेह होने पर तुरंत नए सीड वॉलेट में संपत्ति स्थानांतरित करें, या बिना ऑफलाइन साइनर वाले 00:00/12:00 DAI चैनल का उपयोग करें। सत्यापन के लिए https://ailgns.dev/#/scan देखें।"
+            ]
+          ],
+          "faq": [
+            [
+              "कॉन्ट्रैक्ट में केवल prepApprove500 / burn500Fast होने का क्या मतलब है—क्या यह मेरे टोकन निकाल सकता है?",
+              "इसका अर्थ है कि BurnOnly7702DelegateV2 (0xBbB2eA5530816aa62DdA821134735eb3f016eAbB) में केवल 500 LGNS प्री-अप्रूव और बर्न करने के दो सीमित फ़ंक्शन हैं, जिन्हें केवल V2 पूल कॉल कर सकता है। इसमें कोई ट्रांसफर या निकासी कोड नहीं है। राउंड के बाद eth_getCode == 0x अवश्य जांचें।"
+            ],
+            [
+              "यदि मैंने एयरप्लेन मोड चालू किए बिना ऑफलाइन साइनर से ऑथ कोड बना लिया, तो क्या प्राइवेट की लीक हो गई?",
+              "/burn7702-signer और /bond7702-signer में CSP connect-src 'none' लगा है, इसलिए कोई नेटवर्क डेटा बाहर नहीं जाता। हालांकि, डिवाइस पर किसी संदिग्ध एक्सटेंशन या क्लिपबोर्ड मालवेयर से बचने के लिए डिस्कनेक्ट करना आवश्यक है। डिवाइस पर संदेह हो तो तुरंत नए सीड वॉलेट में फंड भेजें।"
+            ],
+            [
+              "क्या एक ही वॉलेट में 11:59 बर्न कारपूल और 24h बर्न बॉन्ड दोनों एक साथ जोड़े जा सकते हैं?",
+              "नहीं। EIP-7702 एक पते पर एक समय में केवल एक सक्रिय डेलिगेशन की अनुमति देता है। दोनों के लिए अलग वॉलेट उपयोग करें या पहले को eth_getCode == 0x (या cancelIntent) से हटाने के बाद ही दूसरा जोड़ें।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "lp-carpool-auto-reinvest-value-telemetry-and-otc-mm-sweep",
       "section": "trading",
       "updated": "2026-12-27",
@@ -6484,6 +6661,14 @@
             [
               "原来的「创世域名签到分红」菜单栏为什么没有了？以前交过代或买来的创世域名在哪里找回？",
               "2026-12-21 起，原「创世域名签到分红（#/bonus）」「周榜奖金」「免费空投」已正式停办并升级合并为「☰ 更多 → 发奖活动 → 🎲 随机空投（#/lucky）」统一奖池（0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2）：现在无需每日签到或跨钱包作保，持有未销毁创世域名的钱包打开 #/lucky 0 Gas 免费登记即享 +3 签（≥3 枚 +4 签），满 100 DAI 自动公开抽签发 AiLGNS。要找回以前注册过的创世域名，请用原钱包打开 https://ailgns.dev/#/names 点「🔍 查询域名 → 👛 查我的钱包」，或在 https://ailgns.dev/#/scan 输入钱包地址即可查清全部创世编号与当前归属。"
+            ],
+            [
+              "创世域名后面的数字编号是永久牌号吗？别人转赠或二级市场买的域名怎么设为主名字，能参加签到和空投吗？",
+              "① 全站前 10,000 枚付费注册的创世 .ailgns 域名自带永久顺序编号（#1–#10000，已于 2026-11-21 全部注册完），未销毁时在全站展示黑金黑卡徽章；② 收到别人转赠或从市场买来的 .ailgns 域名，进入 https://ailgns.dev 顶部「域名 → 我的域名」点开该域名并点击「设为我的主名字」（若解析指向已自动归属当前钱包，无需再去点「改指向地址」）；③ 权益边界区分：他人转赠或市场买来的「普通域名」可正常用于主名字展示、链上转账与市场转卖（买家付 3% 费），但不计入每日签到（#/checkin）、开心农场（#/farm）、每日预言家（#/oracle）与合规出金（#/cnh）的「亲手自注册」资格；而「创世域名」例外——即使通过二级市场购入或受赠，只要当前有效持有依然具备每日预言家免次数资格、#/lucky +3~4 签权重及合规出金二级分销资格（本人发起 CNH 出金仍需至少 1 枚自注册域名）。"
+            ],
+            [
+              "注册完 .ailgns 域名后本身会直接生币吗？通过域名有哪些合规的生态玩法？买的 AWAKE NFT 卡牌在哪里看？",
+              ".ailgns 域名属于 Anubis 链上的链上身份 NFT（5 DAI/年起），本身不是生息代币，也不承诺升值或保底回购。其核心生态用途包括：① 主名字展示与 1 对 1 / 1 对多批量转移、市场挂卖；② 自注册普通域名设为主名字后可参与每日签到领开心农场金币（#/checkin，7 天连签阶梯共 182 万金币，仅限游戏内使用不可提现）与合规人民币出金（#/cnh）；③ 从每日预言家入口（#/oracle）注册每 5 DAI 得 5 次预测机会（95% 进奖池，完全猜中 4 位小数神算子平分 100% 奖池）；④ 参与统一奖池「幸运随机空投（#/lucky）」主域名 +1 签、创世域名 +3~4 签。另外在 OTC 买入的 AWAKE NFT 卡牌会直接直达您的 Anubis 钱包，可在 https://ailgns.dev/#/scan 输入地址查看「🃏 我的卡牌」编号。"
             ]
           ]
         },
@@ -6560,6 +6745,14 @@
             [
               "Why is the 'Genesis Check-in Dividend' tab gone, and where can I find previously registered Genesis domains?",
               "As of Dec 21, 2026, the former Genesis Check-in (#/bonus), Weekly Fee Leaderboard, and Free Airdrop were retired and consolidated into the unified 'Lucky Random Airdrop' (#/lucky, pool 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2). Daily check-ins and sponsor-wallet bindings are no longer needed—register 0-gas on #/lucky to receive +3 entries (+4 for >=3 Genesis domains). To locate previously registered Genesis domains, open https://ailgns.dev/#/names -> 'Lookup -> Check My Wallet' or enter your address on https://ailgns.dev/#/scan."
+            ],
+            [
+              "Is the number after a Genesis .ailgns domain a permanent serial ID, and how do I bind a gifted/purchased domain as my primary name?",
+              "Yes. The first 10,000 paid .ailgns registrations carry permanent sequential serial numbers (#1–#10000, minted out on 2026-11-21) and display the Black-Gold badge while unburned. To bind a gifted or market-bought domain, open https://ailgns.dev -> Names -> My Domains, select the name, and click 'Set as My Primary Name' (do not click 'Change Target Address' if it already points to your wallet). Rule distinction: gifted or secondary-market ordinary domains work for display, transfers, and resale (3% buyer fee), but do NOT qualify as self-registered for Daily Check-in (#/checkin), Happy Farm, Daily Oracle, or personal CNH cashouts (#/cnh). Genesis domains are the exception for Daily Oracle access, #/lucky +3–4 ticket weights, and CNH L1/L2 affiliate eligibility (personal CNH cashout still requires >=1 self-registered domain)."
+            ],
+            [
+              "Does registering a .ailgns domain automatically generate tokens, and where do purchased AWAKE NFT cards appear?",
+              "No—a .ailgns domain is an on-chain identity NFT (from 5 DAI/year), not a yield-bearing asset, and carries no price-appreciation promise. Verified ecosystem uses include: Primary Name display, batch transfers, and market resale; Daily Check-in (#/checkin, up to 1.82M in-game Farm coins per 7-day streak, non-withdrawable) and CNH fiat cashout verification (#/cnh) for self-registered primary domains; Daily Oracle tickets (5 predictions per 5-DAI domain registered via #/oracle); and #/lucky Random Airdrop ticket weights (+1 primary, +3–4 Genesis). Purchased AWAKE NFT cards arrive directly in your Anubis wallet and can be inspected by token ID under 'My Cards' on https://ailgns.dev/#/scan."
             ]
           ]
         },
@@ -6636,6 +6829,14 @@
             [
               "'제네시스 도메인 출석 배당' 메뉴가 왜 사라졌으며, 예전에 등록한 제네시스 도메인은 어디서 찾나요?",
               "2026-12-21부터 기존 출석 배당(#/bonus), 주간 수수료 랭킹, 무료 에어드롭이 통합 풀 '럭키 랜덤 에어드롭(#/lucky, 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2)'으로 일원화되었습니다. 이제 매일 출석이나 대리 보증 없이 #/lucky 에서 0 Gas 등록만으로 +3표(3개 이상 +4표)를 받습니다. 예전 제네시스 도메인은 https://ailgns.dev/#/names 의 '도메인 조회 → 내 지갑 조회' 또는 https://ailgns.dev/#/scan 에서 지갑 주소로 즉시 확인할 수 있습니다."
+            ],
+            [
+              "창세 도메인 뒤의 번호는 영구 고유 번호인가요? 선물받거나 마켓에서 산 도메인은 어떻게 기본 이름으로 설정하나요?",
+              "네. 최초 유료 등록 10,000개의 창세 .ailgns 도메인은 #1~#10000 영구 일련번호(2026-11-21 완판)를 가지며 미소각 시 블랙골드 배지가 표시됩니다. 선물받았거나 마켓에서 구매한 도메인은 https://ailgns.dev 상단 '도메인 → 내 도메인'에서 해당 이름을 열어 '내 기본 이름으로 설정'을 누르면 됩니다(이미 본인 지갑을 가리킨다면 주소 변경을 누를 필요 없음). 단, 일반 도메인의 양수·중고 구매분은 출석체크(#/checkin), 해피팜, 데일리 오라클, 본인 CNH 출금의 '직접 등록' 요건에는 포함되지 않으며, 창세 도메인은 오라클 무료 참가·#/lucky 가중치(+3~4표)·CNH 대리점 자격에서 예외로 인정됩니다."
+            ],
+            [
+              ".ailgns 도메인을 등록하면 자동으로 코인이 쌓이나요? 구매한 AWAKE NFT 카드는 어디서 확인하나요?",
+              "아니요. .ailgns 도메인은 온체인 신원 NFT(연 5 DAI~)이며 이자를 자동 발생시키지 않고 가격 상승을 보장하지 않습니다. 주요 용도는 기본 이름 표시·일괄 전송·마켓 거래, 직접 등록 도메인 기준 일일 출석체크(7일 누적 182만 게임 내 농장 코인, 출금 불가) 및 CNH 출금 인증, 오라클 경로 등록 시 예측 5회 부여, #/lucky 에어드롭 가중치(+1 기본, +3~4 창세)입니다. OTC에서 구매한 AWAKE NFT 카드는 Anubis 지갑으로 즉시 입금되며 https://ailgns.dev/#/scan 의 '내 카드'에서 확인할 수 있습니다."
             ]
           ]
         },
@@ -6712,6 +6913,14 @@
             [
               "'जेनेसिस डोमेन चेक-इन डिविडेंड' सेक्शन क्यों हट गया और पहले पंजीकृत जेनेसिस डोमेन कहाँ खोजें?",
               "2026-12-21 से पुराना चेक-इन डिविडेंड (#/bonus), वीकली रैंकिंग और फ्री एयरड्रॉप बंद करके एकीकृत 'लकी रैंडम एयरड्रॉप' (#/lucky, पूल 0xf1a871f4f732fb2217cda4e4224d2b2d3b4aa6c2) में मिला दिया गया है। अब रोज़ चेक-इन या स्पॉन्सर वॉलेट की जरूरत नहीं है—#/lucky पर 0-Gas रजिस्टर कर +3 एंट्री (>=3 डोमेन पर +4) पाएं। अपने पुराने जेनेसिस डोमेन देखने के लिए https://ailgns.dev/#/names पर 'Check My Wallet' या https://ailgns.dev/#/scan का उपयोग करें।"
+            ],
+            [
+              "क्या जेनेसिस डोमेन के पीछे का नंबर स्थायी सीरियल ID है, और उपहार में मिले या खरीदे गए डोमेन को प्राइमरी नाम कैसे बनाएं?",
+              "हां। पहले 10,000 पेड .ailgns डोमेन पर स्थायी #1–#10000 सीरियल नंबर होते हैं (21 नवंबर 2026 को समाप्त) और बर्न न होने तक ब्लैक-गोल्ड बैज दिखता है। उपहार या मार्केट से मिले डोमेन के लिए https://ailgns.dev -> Names -> My Domains में जाकर 'Set as My Primary Name' चुनें। नियम का अंतर: खरीदे/उपहार वाले सामान्य डोमेन डिस्प्ले व रीसेल (3% शुल्क) के लिए चलते हैं, लेकिन डेली चेक-इन (#/checkin), हैप्पी फार्म, डेली ओरेकल और व्यक्तिगत CNH कैशआउट (#/cnh) के सेल्फ-रजिस्टर्ड नियम में नहीं गिने जाते; जेनेसिस डोमेन ओरेकल, #/lucky (+3–4 टिकट) और CNH एफिलिएट के लिए मान्य रहते हैं।"
+            ],
+            [
+              "क्या .ailgns डोमेन रजिस्टर करने से सीधे टोकन मिलते हैं, और खरीदे गए AWAKE NFT कार्ड कहां दिखते हैं?",
+              "नहीं—.ailgns डोमेन एक ऑन-चेन पहचान NFT है (5 DAI/वर्ष से), कोई ब्याज देने वाला टोकन नहीं है और मूल्य वृद्धि का कोई वादा नहीं है। इसका उपयोग प्राइमरी नाम, बैच ट्रांसफर, सेल्फ-रजिस्टर्ड नाम पर डेली चेक-इन (7 दिन में 18.2 लाख इन-गेम फार्म कॉइन, नॉन-विथड्रॉएबल), CNH कैशआउट सत्यापन, #/oracle टिकट और #/lucky वेट (+1 प्राइमरी, +3–4 जेनेसिस) में होता है। खरीदे गए AWAKE NFT कार्ड सीधे Anubis वॉलेट में आते हैं और https://ailgns.dev/#/scan पर देखे जा सकते हैं।"
             ]
           ]
         }
@@ -6833,6 +7042,14 @@
             [
               "LP 拼车「541 分账」是什么意思，利润从哪里来？与自己用「流动性助手」单钱包质押有何机制差异？",
               "①「541 分账」含义：自 2026-12-11 起由原 442 让利升级（又称 451），即官方 Gauge 合约产出 AiLGNS 后，先扣除 3.5% 用于垫付涡轮与周转成本，剩余净收益按「AiLGNS 端 50%（0 平台管理费）· 对手单币端（LGNS/gLGNS）40% · 平台 10%」分配；② 利润来源：100% 来自官方 Awake Helix GaugeLPManager 合约按投票权重向质押 LP 实时发放的链上 AiLGNS 排放（按 24 小时实发产量、单池严格隔离与毫秒级在池时长加权核算），并非后金补前金；③ 与「流动性助手」（#/earn）的机制区别：流动性助手由用户单钱包自行通过 OTC/DEX 凑齐双币并直连 HelixRouter 与 GaugeLPManager 质押，LP 凭证自持、净收益独享但须自行操作拆合与涡轮激活；LP 拼车（#/lpmatch）则由同池单币用户免滑点配平进官方池，分红直接以已解锁 AiLGNS 每 3 天 0 Gas 结算领取或复投。"
+            ],
+            [
+              "LP 拼车成功后，如果配对的另一方撤出池子，对应的人也要被迫一起撤池吗？",
+              "不会强制连带撤出。LP 拼车由系统按期次汇总在官方 GaugeLPManager 中统一管理流动性，满 30 天锁定期后默认自动续期生息（不扣 5% POL）。单个参与者提交「我要撤出」申请时，仅排入下一轮 3 天结算日按池子核算与流动性配平单独退出，其余未申请撤出的参与者继续在池中正常生息，不受他人退出操作强迫退池。"
+            ],
+            [
+              "1 个 AiLGNS 参与 veAiLGNS 投票和参与 LP 拼车配对，两者的规则机制和收益来源有什么区别？",
+              "① veAiLGNS 投票：属于单币锁仓治理机制，将 AiLGNS 锁定为 veAiLGNS 后按权重参与每周纪元（Epoch）池子投票，获取协议分配的投票激励与交易费分红，不承担双币 LP 的无常损失，但受锁仓周期约束且收益随当周贿赂/权重波动；② LP 拼车（#/lpmatch）：将单币 AiLGNS 与对手 LGNS/gLGNS 配平后质押进官方 Gauge 池，扣除涡轮成本后净收益按 541 分账（AiLGNS 端占 50% · 0 平台抽成），每 3 天结算一次并默认在 >= 0.005 AiLGNS 时 0 Gas 自动复投，最低锁定 30 天且主动撤押时按官方规则扣除 5% POL 留存，同时受双币相对币价波动影响。两者机制与风险属性不同，不作固定收益对比承诺，实时年化可对照 anubispulse.com。"
             ]
           ]
         },
@@ -6897,6 +7114,14 @@
             [
               "What does the '541 Split' in LP Carpool mean, where does the yield come from, and how does it differ from self-staking via Liquidity Helper?",
               "(1) '541 Split': Upgraded from 442 on 2026-12-11, after deducting 3.5% for platform-advanced turbine & turnover costs from harvested Gauge AiLGNS emissions, net yield is split 50% to the AiLGNS side (0% platform cut), 40% to the counterparty single-coin side (LGNS/gLGNS), and 10% to the platform. (2) Yield Source: All returns originate strictly from live on-chain AiLGNS emissions distributed by the official Awake Helix GaugeLPManager contract (calibrated by 24h actual emissions with strict per-pool isolation and millisecond in-pool weighting), not from new deposits. (3) Difference vs Liquidity Helper (#/earn): Liquidity Helper lets one wallet self-swap, pair via HelixRouter, and hold its own Gauge LP (keeping full net emissions after self-run turbine fees), whereas LP Carpool (#/lpmatch) pairs single-coin depositors with zero swap slippage and distributes unlocked AiLGNS every 3 days via gasless claim or compound."
+            ],
+            [
+              "If my matched counterparty exits LP Carpool after 30 days, am I forced to exit at the same time?",
+              "No. LP Carpool manages staked liquidity in official GaugeLPManager at the pool-round level rather than as a rigid 1-to-1 personal lock. When one participant requests an exit after the 30-day minimum, their withdrawal queues into the next 3-day settlement window while remaining participants continue compounding automatically without forced unstaking or the 5% POL exit deduction."
+            ],
+            [
+              "How does locking 1 AiLGNS for veAiLGNS voting compare in mechanism with pairing 1 AiLGNS in LP Carpool?",
+              "veAiLGNS voting locks single-asset AiLGNS to earn weekly epoch voting bribes and fee shares without dual-token impermanent loss, subject to lock duration and weekly gauge weight competition. LP Carpool (#/lpmatch) pairs AiLGNS with LGNS or gLGNS in official Gauge pools under the 541 split (50% AiLGNS side at 0% platform fee after turbine cost), settling every 3 days with >= 0.005 AiLGNS default 0-gas auto-reinvest, a 30-day minimum lock, a 5% official POL unstake deduction, and dual-asset price exposure. Live APR figures are tracked on anubispulse.com without guaranteed yields."
             ]
           ]
         },
@@ -6961,6 +7186,14 @@
             [
               "LP 카풀의 '541 배분'은 무슨 뜻이며 수익 원천은 무엇인가요? '유동성 도우미'로 직접 스테이킹하는 것과 구조적 차이는?",
               "① '541 배분': 2026-12-11 기존 442에서 상향된 분배 구조로, 공식 Gauge에서 수확된 AiLGNS 보상 중 3.5% 터빈·운용 선지급 비용을 먼저 공제한 순수익을 AiLGNS 측 50%(플랫폼 수수료 0%) · 상대 단일 코인 측(LGNS/gLGNS) 40% · 플랫폼 10%로 배분합니다. ② 수익 원천: 신규 예치금이 아니라 공식 Awake Helix GaugeLPManager 컨트랙트가 투표 가중치에 따라 지급하는 실제 온체인 AiLGNS 배출량(24시간 실지급률·풀별 분리 정산·밀리초 단위 예치 시간 가중)에서 발생합니다. ③ '유동성 도우미'(#/earn)와의 차이: 유동성 도우미는 단일 지갑이 직접 쌍을 맞춰 HelixRouter/GaugeLPManager에 예치하고 LP를 직접 보유하는 방식(터빈도 직접 실행)이며, LP 카풀(#/lpmatch)은 단일 코인 예치자끼리 슬리피지 없이 매칭해 매 3일 언락된 AiLGNS를 0 Gas로 수령·재투자할 수 있습니다."
+            ],
+            [
+              "LP 카풀이 성사된 뒤 상대방이 30일 후 풀에서 출금하면 저도 같이 강제 출금되나요?",
+              "아니요, 강제 동반 출금되지 않습니다. LP 카풀은 공식 GaugeLPManager에 기수별 풀 단위로 유동성을 통합 관리하며 30일 최소 기간 이후 기본 자동 연장됩니다. 특정 참여자가 출금을 신청하면 다음 3일 정산 주기에 맞춰 해당 지분만 정산·출금되며 나머지 참여자는 그대로 계속 이자를 받습니다."
+            ],
+            [
+              "1 AiLGNS를 veAiLGNS 투표에 잠그는 것과 LP 카풀에 참여하는 것은 규칙상 어떤 차이가 있나요?",
+              "veAiLGNS 투표는 단일 AiLGNS 락업으로 주간 에포크 투표 인센티브와 수수료를 받아 비영구적 손실이 없는 대신 락업 기간과 투표 경쟁에 따릅니다. LP 카풀(#/lpmatch)은 AiLGNS와 LGNS/gLGNS를 매칭해 공식 Gauge에 스테이킹하고 터빈 비용 제외 후 541 배분(AiLGNS 측 50%, 플랫폼 수수료 0%)으로 3일마다 정산(0.005 AiLGNS 이상 0가스 자동 재투자)되며 30일 최소 락업·출금 시 5% POL 공제 및 가격 변동 영향을 받습니다. 실시간 APR은 anubispulse.com 에서 확인하세요."
             ]
           ]
         },
@@ -7025,6 +7258,14 @@
             [
               "LP कारपूल में '541 विभाजन' का क्या अर्थ है, लाभ कहाँ से आता है, और यह 'लिक्विडिटी हेल्पर' से स्व-स्टेकिंग से कैसे भिन्न है?",
               "(1) '541 विभाजन': 2026-12-11 को 442 से अपग्रेड होकर, Gauge से प्राप्त AiLGNS उत्सर्जन से 3.5% टर्बाइन व टर्नओवर लागत घटाने के बाद शुद्ध लाभ का 50% AiLGNS पक्ष (0% प्लेटफॉर्म कट), 40% प्रतिपक्ष सिंगल-कॉइन पक्ष (LGNS/gLGNS), और 10% प्लेटफॉर्म को मिलता है। (2) आय का स्रोत: सारा प्रतिफल केवल आधिकारिक Awake Helix GaugeLPManager कॉन्ट्रैक्ट के ऑन-चेन AiLGNS उत्सर्जन (24-घंटे वास्तविक दर, प्रति-पूल पृथक गणना व मिलीसेकंड वेटिंग) से आता है, नए डिपॉजिट से नहीं। (3) लिक्विडिटी हेल्पर (#/earn) से अंतर: हेल्पर में यूज़र खुद दो टोकन जोड़कर LP अपने वॉलेट में रखता है और खुद टर्बाइन चलाता है, जबकि LP कारपूल (#/lpmatch) में सिंगल-टोकन जमाकर्ता बिना स्वैप स्लिपेज के जुड़ते हैं और हर 3 दिन में अनलॉक्ड AiLGNS को 0-गैस क्लेम या रीइन्वेस्ट कर सकते हैं।"
+            ],
+            [
+              "LP कारपूल शुरू होने के बाद यदि सामने वाला सदस्य 30 दिन बाद पूल से बाहर निकलता है, तो क्या मुझे भी साथ निकलना होगा?",
+              "नहीं। LP कारपूल आधिकारिक GaugeLPManager में पूल स्तर पर तरलता का प्रबंधन करता है। यदि कोई एक उपयोगकर्ता 30 दिन पूरे होने के बाद निकासी का अनुरोध करता है, तो केवल उसका हिस्सा अगले 3-दिन के सेटलमेंट चक्र में निकाला जाता है; बाकी सदस्य 5% POL कटौती के बिना स्वतः कम्पाउंड होते रहते हैं।"
+            ],
+            [
+              "1 AiLGNS को veAiLGNS वोटिंग में लॉक करने और LP कारपूल में लगाने के नियमों में क्या अंतर है?",
+              "veAiLGNS वोटिंग में सिंगल AiLGNS लॉक करके साप्ताहिक एपक वोटिंग रिवॉर्ड मिलता है और इम्परमानेंट लॉस नहीं होता। वहीं LP कारपूल (#/lpmatch) में AiLGNS को LGNS/gLGNS के साथ जोड़कर Gauge पूल में लगाया जाता है, जहां टर्बाइन लागत के बाद 541 स्प्लिट (AiLGNS पक्ष 50%, 0% प्लेटफॉर्म कट) के तहत हर 3 दिन में सेटलमेंट होता है, न्यूनतम लॉक 30 दिन है, निकासी पर 5% आधिकारिक POL कटता है और टोकन मूल्य उतार-चढ़ाव लागू होता है। लाइव डेटा anubispulse.com पर देखें।"
             ]
           ]
         }

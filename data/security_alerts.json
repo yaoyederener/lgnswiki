@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-burn7702-private-key-stealer-and-bond-claim-scam",
+      "severity": "critical",
+      "zh": [
+        "假冒「11:59 销毁拼车代填私钥 / 高速抢销毁债券助手」盗号钓鱼诈骗（2026-12-28 高危预警）",
+        "随着 2026-12-28「11:59 LGNS 销毁拼车（#/power?tab=burn）」与「24h 销毁债券自动抢领（#/power?tab=bond）」上线，诈骗分子在群聊私聊与山寨网页散布所谓「免断网一键代签 7702 抢算力」「付费代抢 100% 包中 11:59」或「高价收购/代领销毁债券脚本」，诱导客户在非 ailgns.dev 网页输入钱包私钥/助记词，或签下包含任意转账权限的恶意 EIP-7702 委托合约直接扫空钱包。",
+        "防骗核验：① https://ailgns.dev 主网页与服务器绝无任何私钥输入框，仅支持打开内置 CSP connect-src 'none' 物理禁网的独立页面 /burn7702-signer 与 /bond7702-signer，务必开启飞行模式/断网后再本地签名；② 认准唯二不可升级 V2 委托地址：销毁拼车 BurnOnly7702DelegateV2（0xBbB2eA5530816aa62DdA821134735eb3f016eAbB，仅含 prepApprove500 / burn500Fast）与销毁债券委托（0x35312db74c40980e2fc1883a54264Ec36c2836C9，无任何 transfer/approve/burn），且绝不承诺「100% 包中」；③ 若误向陌生网页或可疑插件泄露私钥，立即将剩余资产转移到全新助记词钱包；每次发车后在 https://ailgns.dev/#/revoke 或页面检查确认 eth_getCode == 0x。"
+      ],
+      "en": [
+        "Fake '11:59 Burn Carpool Key-Input Helper / 100% Guaranteed Burn Bond Bot' Phishing Scam (2026-12-28 Critical Alert)",
+        "Following the 2026-12-28 launch of 11:59 LGNS Burn Carpool (#/power?tab=burn) and 24h Burn Bond Auto-Claim (#/power?tab=bond), scammers are circulating fake 'online 1-click 7702 signer' sites and '100% guaranteed 11:59 sniping' DMs that trick users into typing private keys/seed phrases on spoofed domains or signing malicious EIP-7702 delegations with full sweep permissions.",
+        "Defense: (1) Main pages on https://ailgns.dev NEVER contain private-key input boxes—signing is exclusively supported on standalone CSP connect-src 'none' pages (/burn7702-signer & /bond7702-signer) with Wi-Fi/data turned off; (2) Verify the exact immutable delegate addresses—BurnOnly7702DelegateV2 (0xBbB2eA5530816aa62DdA821134735eb3f016eAbB, prepApprove500 / burn500Fast only) and Burn Bond delegate (0x35312db74c40980e2fc1883a54264Ec36c2836C9, zero transfer/approve/burn)—and reject anyone promising '100% win rates'; (3) If a key was ever typed into an untrusted site or extension, move all remaining funds to a new seed wallet immediately and verify eth_getCode == 0x on https://ailgns.dev/#/revoke."
+      ],
+      "ko": [
+        "사칭 '11:59 소각 카풀 개인키 대행 입력 / 100% 보장 소각 채권 자동 청구' 피싱 사기 (2026-12-28 긴급 경보)",
+        "2026-12-28 '11:59 LGNS 소각 카풀(#/power?tab=burn)'과 '24시간 소각 채권 자동 청구(#/power?tab=bond)' 출시를 악용해 사기꾼들이 DM과 가짜 사이트에서 '단선 없이 바로 서명하는 고속 봇', '100% 당첨 보장 대행'을 내세워 스푸핑 사이트에 개인키·시드 문구를 입력하게 하거나 무제한 출금 권한이 담긴 악성 EIP-7702 위임 서명을 유도해 자산을 탈취하고 있습니다.",
+        "방어 수칙: ① https://ailgns.dev 메인 웹페이지에는 개인키 입력칸이 절대 없으며, CSP connect-src 'none' 이 적용된 독립 페이지(/burn7702-signer · /bond7702-signer)에서 비행기 모드·단선 상태로만 서명합니다. ② 공식 위임 주소 2종(BurnOnly7702DelegateV2: 0xBbB2eA5530816aa62DdA821134735eb3f016eAbB 및 채권 위임: 0x35312db74c40980e2fc1883a54264Ec36c2836C9)만 확인하고 '100% 당첨' 홍보는 100% 사기로 간주하세요. ③ 의심 사이트·확장 프로그램에 키를 노출했다면 즉시 새 시드 지갑으로 자산을 옮기고 https://ailgns.dev/#/revoke 에서 eth_getCode == 0x 여부를 점검하세요."
+      ],
+      "hi": [
+        "नकली '11:59 बर्न कारपूल प्राइवेट-की हेल्पर / 100% गारंटीड बर्न बॉन्ड बॉट' फ़िशिंग घोटाला (28 दिसंबर 2026 गंभीर चेतावनी)",
+        "28 दिसंबर 2026 को 11:59 LGNS बर्न कारपूल (#/power?tab=burn) और 24h बर्न बॉन्ड ऑटो-क्लेम (#/power?tab=bond) लॉन्च होने के बाद, ठग नकली वेबसाइटों और DM में 'बिना ऑफलाइन हुए 1-क्लिक 7702 साइनर' या '100% गारंटीड स्लॉट' का झांसा देकर उपयोगकर्ताओं से प्राइवेट-की/सीड फ्रेज़ मांग रहे हैं या मालवेयर EIP-7702 डेलिगेशन साइन करवाकर वॉलेट खाली कर रहे हैं।",
+        "बचाव: (1) https://ailgns.dev के मुख्य वेबपेज पर कभी प्राइवेट-की बॉक्स नहीं होता—हस्ताक्षर केवल CSP connect-src 'none' वाले /burn7702-signer व /bond7702-signer पेज पर एयरप्लेन मोड में करें; (2) केवल आधिकारिक डेलिगेट पते सत्यापित करें: BurnOnly7702DelegateV2 (0xBbB2eA5530816aa62DdA821134735eb3f016eAbB) और बॉन्ड डेलिगेट (0x35312db74c40980e2fc1883a54264Ec36c2836C9), और '100% जीत की गारंटी' देने वालों से बचें; (3) किसी संदिग्ध साइट पर की डालने पर तुरंत नए सीड वॉलेट में फंड भेजें और https://ailgns.dev/#/revoke पर eth_getCode == 0x जांचें।"
+      ]
+    },
+    {
       "id": "fake-auto-reinvest-unlock-and-ticket-dm-scam",
       "severity": "high",
       "zh": [

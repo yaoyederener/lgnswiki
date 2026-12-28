@@ -838,6 +838,20 @@
           "name": "OTC Sweep MM Anti-Slippage & 10% Cap (OTC 扫单做市防滑点与 10% 硬顶)",
           "description": "Slippage guard on ailgns.dev/#/otc (2026-12-26): One-Click Sweep fills better-priced regular OTC limit orders first, then routes residual depth to official non-custodial market-maker bots (600 AiLGNS sell batching; 6+6 gLGNS two-way atomic fills) under a +/-5% display filter and locked 10% on-chain minOut/minPrice18 cap.",
           "url": "https://lgnswiki.org/en/glossary/#otc-sweep-mm-anti-slippage"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "burn-only-7702-delegate-v2",
+          "name": "BurnOnly7702DelegateV2 (prepApprove500 / burn500Fast)",
+          "description": "Narrow EIP-7702 whitelist delegate (0xBbB2eA5530816aa62DdA821134735eb3f016eAbB) for the 11:59 LGNS Burn Carpool: stateless contract exposing only prepApprove500 and burn500Fast, callable solely by immutable V2 pool (0x3c19...8Ad1) inside a 15-second window with zero token-transfer methods, auto-unbinding back to eth_getCode == 0x after settlement.",
+          "url": "https://lgnswiki.org/en/glossary/#burn-only-7702-delegate-v2"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "burn-bond-auto-claim-7702",
+          "name": "Burn Bond 24h Auto-Claim & Bin-Packing",
+          "description": "24/7 hourly auto-claim system (#/power?tab=bond) for Fixed-Price (0x3f40...E71F) and Turbo (0x11b1...7c69) Burn Bonds (50,000 LGNS/hr each): pairs immutable pool 0xca8D...f0E7 with zero-transfer EIP-7702 delegate 0x3531...36C9 (no transfer/approve/burn) and on-chain bin-packing; 1 offline signature relays up to 7 days, charging actual gas + 1.5% of claimed LGNS value only on success (0 fee on miss) with instant cancelIntent.",
+          "url": "https://lgnswiki.org/en/glossary/#burn-bond-auto-claim-7702"
         }
       ]
     }
