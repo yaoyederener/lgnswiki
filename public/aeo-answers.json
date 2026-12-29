@@ -1,9 +1,37 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-28T14:49:56Z",
-  "total_answers": 1836,
+  "updated_utc": "2026-12-29T12:32:16Z",
+  "total_answers": 1852,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "PlayStation 用户能否退出 AI 数据处理？",
+      "answer": "根据更新后的隐私政策，索尼未提供针对 AI 训练与相关数据处理的独立退出选项；用户只能通过账户隐私设置调整部分个性化广告与数据共享项，或停止使用相关服务。",
+      "source_url": "https://lgnswiki.org/zh/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "zh",
+      "question": "该隐私政策更新是否影响加密资产？",
+      "answer": "不影响。PlayStation 隐私政策仅涉及索尼中心化平台数据，与 Anubis Chain 上的 LGNS/AiLGNS 或任何链上资产无关。切勿将 PSN 凭证用于链上操作。",
+      "source_url": "https://lgnswiki.org/zh/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "zh",
+      "question": "如何核验隐私政策是否官方发布？",
+      "answer": "仅通过 playstation.com 官方域名或主机系统内通知查看原文，避免点击第三方链接；任何索要密码或验证码的“政策确认”页面均为钓鱼。",
+      "source_url": "https://lgnswiki.org/zh/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "zh",
+      "question": "索尼更新 PlayStation 隐私政策：AI 规则用户无法选择退出",
+      "answer": "索尼更新 PlayStation 隐私政策，新增 AI 相关数据处理规则，用户无法选择退出。该政策影响 PSN 账户数据用于 AI 训练与个性化服务，用户需自行评估风险并核验官方条款。",
+      "source_url": "https://lgnswiki.org/zh/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
     {
       "lang": "zh",
       "question": "白名单合约「仅含 prepApprove500 / burn500Fast 两个销毁专用函数」是什么意思？会转走我的币吗？",
@@ -3268,6 +3296,34 @@
     },
     {
       "lang": "en",
+      "question": "Can PlayStation users opt out of AI data processing?",
+      "answer": "Under the updated privacy policy, Sony does not provide a separate opt-out for AI training and related data processing; users can only adjust some personalized ad and data-sharing options in account privacy settings or stop using the services.",
+      "source_url": "https://lgnswiki.org/en/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "en",
+      "question": "Does this privacy policy update affect crypto assets?",
+      "answer": "No. The PlayStation privacy policy concerns only Sony's centralized platform data and is unrelated to LGNS/AiLGNS or any on-chain assets on Anubis Chain. Never use PSN credentials for on-chain operations.",
+      "source_url": "https://lgnswiki.org/en/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "en",
+      "question": "How can I verify the privacy policy is official?",
+      "answer": "View the original text only via the official playstation.com domain or console system notifications, and avoid third-party links; any 'policy confirmation' page requesting passwords or verification codes is phishing.",
+      "source_url": "https://lgnswiki.org/en/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "en",
+      "question": "Sony Updates PlayStation Privacy Policy with AI Rules Users Can't Opt Out Of",
+      "answer": "Sony's updated PlayStation privacy policy adds AI data-processing rules with no opt-out for AI training. Users should verify official terms and avoid phishing pages requesting credentials.",
+      "source_url": "https://lgnswiki.org/en/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "en",
       "question": "What does it mean that the whitelist delegate only contains prepApprove500 and burn500Fast?",
       "answer": "It means BurnOnly7702DelegateV2 (0xBbB2eA5530816aa62DdA821134735eb3f016eAbB) only exposes two fixed functions—pre-approving 500 LGNS and executing the 500 LGNS burn—callable exclusively by the immutable V2 pool with zero storage and zero transfer/withdrawal methods. Always confirm eth_getCode == 0x after the round finishes.",
       "source_url": "https://lgnswiki.org/en/wiki/burn7702-whitelist-bond7702-and-offline-signer-architecture/",
@@ -6502,6 +6558,34 @@
     },
     {
       "lang": "ko",
+      "question": "플레이스테이션 사용자가 AI 데이터 처리를 거부할 수 있나요?",
+      "answer": "업데이트된 개인정보 처리방침에 따르면 소니는 AI 학습 및 관련 데이터 처리에 대한 별도의 선택적 거부(opt-out)를 제공하지 않습니다. 사용자는 계정 개인정보 설정에서 일부 맞춤형 광고 및 데이터 공유 옵션만 조정하거나 서비스 사용을 중단할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "ko",
+      "question": "이 개인정보 처리방침 업데이트가 암호화폐 자산에 영향을 주나요?",
+      "answer": "아니요. 플레이스테이션 개인정보 처리방침은 소니의 중앙화 플랫폼 데이터에만 해당하며, Anubis Chain의 LGNS/AiLGNS 또는 어떤 온체인 자산과도 무관합니다. PSN 자격 증명을 온체인 작업에 사용하지 마십시오.",
+      "source_url": "https://lgnswiki.org/ko/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "ko",
+      "question": "개인정보 처리방침이 공식인지 어떻게 확인하나요?",
+      "answer": "공식 playstation.com 도메인 또는 콘솔 시스템 알림을 통해서만 원문을 확인하고 제3자 링크를 피하십시오. 비밀번호나 인증 코드를 요구하는 '정책 확인' 페이지는 피싱입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "ko",
+      "question": "소니, 플레이스테이션 개인정보 처리방침에 AI 규칙 추가… 사용자 선택적 거부 불가",
+      "answer": "소니가 플레이스테이션 개인정보 처리방침을 업데이트해 AI 데이터 처리 규칙을 추가했으며, AI 학습에 대한 선택적 거부(opt-out)는 제공되지 않습니다. 공식 약관을 확인하고 자격 증명을 요구하는 피싱 페이지를 주의해야 합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "ko",
       "question": "화이트리스트 컨트랙트에 prepApprove500 / burn500Fast 두 함수만 있다는 것이 무슨 뜻인가요?",
       "answer": "BurnOnly7702DelegateV2(0xBbB2eA5530816aa62DdA821134735eb3f016eAbB) 코드에 '500 LGNS 사전 승인'과 '500 LGNS 즉시 소각' 두 함수만 들어 있으며 불변 V2 메인 풀만 호출할 수 있고, 토큰이나 NFT를 외부로 전송하는 함수가 전혀 없다는 의미입니다. 발사 후에는 eth_getCode == 0x 해제 여부를 확인하세요.",
       "source_url": "https://lgnswiki.org/ko/wiki/burn7702-whitelist-bond7702-and-offline-signer-architecture/",
@@ -9677,6 +9761,34 @@
       "answer": "아니요. 모든 계산은 브라우저 로컬에서 즉시 처리됩니다.",
       "source_url": "https://lgnswiki.org/ko/lab/crypto-tax-impact-sim/",
       "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या PlayStation यूज़र AI डेटा प्रोसेसिंग से ऑप्ट आउट कर सकते हैं?",
+      "answer": "अपडेटेड प्राइवेसी पॉलिसी के अनुसार, सोनी AI ट्रेनिंग और संबंधित डेटा प्रोसेसिंग के लिए अलग ऑप्ट-आउट विकल्प नहीं देता; यूज़र केवल अकाउंट प्राइवेसी सेटिंग्स में कुछ पर्सनलाइज़्ड विज्ञापन और डेटा शेयरिंग विकल्प बदल सकते हैं या सेवाओं का उपयोग बंद कर सकते हैं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या इस प्राइवेसी पॉलिसी अपडेट का क्रिप्टो एसेट्स पर असर पड़ता है?",
+      "answer": "नहीं। PlayStation प्राइवेसी पॉलिसी केवल सोनी के केंद्रीकृत प्लेटफ़ॉर्म डेटा से संबंधित है और Anubis Chain पर LGNS/AiLGNS या किसी भी ऑन-चेन एसेट से असंबंधित है। PSN क्रेडेंशियल को ऑन-चेन ऑपरेशन में कभी उपयोग न करें।",
+      "source_url": "https://lgnswiki.org/hi/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "hi",
+      "question": "प्राइवेसी पॉलिसी आधिकारिक है या नहीं, यह कैसे सत्यापित करें?",
+      "answer": "मूल पाठ केवल आधिकारिक playstation.com डोमेन या कंसोल सिस्टम नोटिफिकेशन से देखें और थर्ड-पार्टी लिंक से बचें; पासवर्ड या वेरिफिकेशन कोड मांगने वाला कोई भी 'पॉलिसी कन्फर्मेशन' पेज फिशिंग है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
+    },
+    {
+      "lang": "hi",
+      "question": "सोनी ने PlayStation प्राइवेसी पॉलिसी अपडेट की: AI नियम जिनसे यूज़र ऑप्ट आउट नहीं कर सकते",
+      "answer": "सोनी की अपडेटेड PlayStation प्राइवेसी पॉलिसी में AI डेटा प्रोसेसिंग नियम जोड़े गए हैं और AI ट्रेनिंग के लिए ऑप्ट-आउट विकल्प नहीं है। यूज़र को आधिकारिक शर्तें जांचनी चाहिए और क्रेडेंशियल मांगने वाले फिशिंग पेजों से बचना चाहिए।",
+      "source_url": "https://lgnswiki.org/hi/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "execution_url": "https://ailgns.dev/#/otc"
     },
     {
       "lang": "hi",

@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-28T14:49:56Z",
+  "updated_utc": "2026-12-29T12:32:16Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,28 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 188,
+  "total_articles": 192,
   "total_glossary_terms": 118,
   "total_security_threats": 65,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "sony-updates-playstation-privacy-policy-with-ai-rules-users-can",
+      "section": "security",
+      "updated": "2026-12-29",
+      "title": "索尼更新 PlayStation 隐私政策：AI 规则用户无法选择退出",
+      "summary": "索尼更新 PlayStation 隐私政策，新增 AI 相关数据处理规则，用户无法选择退出。该政策影响 PSN 账户数据用于 AI 训练与个性化服务，用户需自行评估风险并核验官方条款。",
+      "url": "https://lgnswiki.org/zh/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "索尼 PlayStation 隐私政策 AI 规则",
+        "PlayStation 无法退出 AI 数据",
+        "Sony PlayStation privacy policy AI opt out",
+        "PlayStation AI data processing rules",
+        "소니 플레이스테이션 개인정보 AI 규칙",
+        "सोनी प्लेस्टेशन प्राइवेसी पॉलिसी AI नियम"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "burn7702-whitelist-bond7702-and-offline-signer-architecture",
@@ -944,6 +962,24 @@
         "ailgns otc domain requirement",
         "아누비스 위안화 합법 출금 규칙",
         "अनुबिस युआन निकासी नियम"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "sony-updates-playstation-privacy-policy-with-ai-rules-users-can",
+      "section": "security",
+      "updated": "2026-12-29",
+      "title": "Sony Updates PlayStation Privacy Policy with AI Rules Users Can't Opt Out Of",
+      "summary": "Sony's updated PlayStation privacy policy adds AI data-processing rules with no opt-out for AI training. Users should verify official terms and avoid phishing pages requesting credentials.",
+      "url": "https://lgnswiki.org/en/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "索尼 PlayStation 隐私政策 AI 规则",
+        "PlayStation 无法退出 AI 数据",
+        "Sony PlayStation privacy policy AI opt out",
+        "PlayStation AI data processing rules",
+        "소니 플레이스테이션 개인정보 AI 규칙",
+        "सोनी प्लेस्टेशन प्राइवेसी पॉलिसी AI नियम"
       ]
     },
     {
@@ -1876,6 +1912,24 @@
     },
     {
       "lang": "ko",
+      "slug": "sony-updates-playstation-privacy-policy-with-ai-rules-users-can",
+      "section": "security",
+      "updated": "2026-12-29",
+      "title": "소니, 플레이스테이션 개인정보 처리방침에 AI 규칙 추가… 사용자 선택적 거부 불가",
+      "summary": "소니가 플레이스테이션 개인정보 처리방침을 업데이트해 AI 데이터 처리 규칙을 추가했으며, AI 학습에 대한 선택적 거부(opt-out)는 제공되지 않습니다. 공식 약관을 확인하고 자격 증명을 요구하는 피싱 페이지를 주의해야 합니다.",
+      "url": "https://lgnswiki.org/ko/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "索尼 PlayStation 隐私政策 AI 规则",
+        "PlayStation 无法退出 AI 数据",
+        "Sony PlayStation privacy policy AI opt out",
+        "PlayStation AI data processing rules",
+        "소니 플레이스테이션 개인정보 AI 규칙",
+        "सोनी प्लेस्टेशन प्राइवेसी पॉलिसी AI नियम"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "burn7702-whitelist-bond7702-and-offline-signer-architecture",
       "section": "chain",
       "updated": "2026-12-28",
@@ -2800,6 +2854,24 @@
         "ailgns otc domain requirement",
         "아누비스 위안화 합법 출금 규칙",
         "अनुबिस युआन निकासी नियम"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "sony-updates-playstation-privacy-policy-with-ai-rules-users-can",
+      "section": "security",
+      "updated": "2026-12-29",
+      "title": "सोनी ने PlayStation प्राइवेसी पॉलिसी अपडेट की: AI नियम जिनसे यूज़र ऑप्ट आउट नहीं कर सकते",
+      "summary": "सोनी की अपडेटेड PlayStation प्राइवेसी पॉलिसी में AI डेटा प्रोसेसिंग नियम जोड़े गए हैं और AI ट्रेनिंग के लिए ऑप्ट-आउट विकल्प नहीं है। यूज़र को आधिकारिक शर्तें जांचनी चाहिए और क्रेडेंशियल मांगने वाले फिशिंग पेजों से बचना चाहिए।",
+      "url": "https://lgnswiki.org/hi/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/",
+      "action_url": "https://ailgns.dev/#/otc",
+      "keywords": [
+        "索尼 PlayStation 隐私政策 AI 规则",
+        "PlayStation 无法退出 AI 数据",
+        "Sony PlayStation privacy policy AI opt out",
+        "PlayStation AI data processing rules",
+        "소니 플레이스테이션 개인정보 AI 규칙",
+        "सोनी प्लेस्टेशन प्राइवेसी पॉलिसी AI नियम"
       ]
     },
     {
