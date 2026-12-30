@@ -944,6 +944,22 @@
       "en": "24/7 hourly auto-claim system (#/power?tab=bond) for Fixed-Price (0x3f40...E71F) and Turbo (0x11b1...7c69) Burn Bonds (50,000 LGNS/hr each): pairs immutable pool 0xca8D...f0E7 with zero-transfer EIP-7702 delegate 0x3531...36C9 (no transfer/approve/burn) and on-chain bin-packing; 1 offline signature relays up to 7 days, charging actual gas + 1.5% of claimed LGNS value only on success (0 fee on miss) with instant cancelIntent.",
       "ko": "고정가(0x3f40...E71F) 및 터보 소각 채권(0x11b1...7c69)의 매시 정각 50,000 LGNS 한도 24시간 자동 청구 시스템(#/power?tab=bond): 무송금 7702 위임(0x3531...36C9)과 온체인 빈 패킹으로 1회 서명 최대 7일 릴레이, 성공 시에만 실가스+1.5% 정산, cancelIntent 즉시 취소 지원.",
       "hi": "फिक्स्ड-प्राइस (0x3f40...E71F) और टर्बो बर्न बॉन्ड (0x11b1...7c69) की प्रति घंटे 50,000 LGNS सीमा हेतु 24h ऑटो-क्लेम (#/power?tab=bond): बिना transfer/approve/burn वाले 7702 डेलिगेट (0x3531...36C9) व बिन-पैकिंग से 7 दिन तक रिले, केवल सफल क्लेम पर गैस + 1.5% शुल्क और cancelIntent सपोर्ट।"
+    },
+    {
+      "id": "ailgns-domain-market-v2",
+      "term": ".ailgns Domain Market V2 (2% Buyer / 4% Seller)",
+      "zh": "2026-12-29 上线的开源无管理员域名托管合约（0x1d33577bcb069682968b080b235841daf58d7556）：新单买家另付 2%、卖家成交扣 4%（实收 96%），配合混合扫单路由 V2（0x3ec3...5501）支持单笔最多 20 枚 V1/V2 挂单；历史 V1 单（0xcb36...9a7e）沿用 3%/0% 共存。",
+      "en": "Immutable admin-free domain escrow launched 2026-12-29 (0x1d33577bcb069682968b080b235841daf58d7556): 2% buyer fee + 4% seller fee (96% net), paired with V2 mixed sweep router (0x3ec3...5501, up to 20 V1/V2 items/tx), coexisting with legacy V1 (3% buyer / 0% seller).",
+      "ko": "2026-12-29 출시된 무관리자 불변 도메인 에스크로(0x1d33577bcb069682968b080b235841daf58d7556): 신규 매물 매수 2%·매도 4% 공제(96% 실수령) 및 V2 혼합 스윕(0x3ec3...5501, 최대 20개)을 지원하며 V1 구주문(3%/0%)과 공존합니다.",
+      "hi": "29 दिसंबर 2026 को लॉन्च एडमिन-रहित डोमेन एस्क्रो (0x1d33577bcb069682968b080b235841daf58d7556): खरीदार 2% + विक्रेता 4% शुल्क (96% नेट), V2 मिक्स्ड स्वीप (0x3ec3...5501, 20 तक आइटम) और पुराने V1 (3%/0%) के साथ संगत।"
+    },
+    {
+      "id": "rescue-check-7702-shield",
+      "term": "Asset Rescue Shield (#/rescue-check)",
+      "zh": "针对 Anubis 链被盗或恶意 EIP-7702 委派钱包的零私钥只读抢回诊断与入队通道（ailgns.dev/rescue-check）：预计可追回净估值 >=500 DAI 可入队，抢不到 0 收费，成功后先扣实耗 Gas 再按 70% 归原主安全 EOA / 30% 归平台分配。",
+      "en": "Zero-private-key read-only diagnostic and recovery queue at ailgns.dev/rescue-check for Anubis wallets hit by malicious EIP-7702 sweepers: >=500 DAI recoverable net value threshold, 0 fee on failure, and 70% owner clean-EOA / 30% platform split of net profit after actual gas.",
+      "ko": "악성 EIP-7702 탈취 피해를 입은 Anubis 지갑용 무개인키 읽기 전용 복구 채널(ailgns.dev/rescue-check): 예상 순회수 가치 >=500 DAI 시 접수 가능하며, 실패 시 0 수수료, 성공 시 실사용 가스 공제 후 순수익 70%(원소유자)/30%(플랫폼) 배분.",
+      "hi": "दुर्भावनापूर्ण EIP-7702 से प्रभावित Anubis वॉलेट के लिए बिना प्राइवेट-की वाला रीड-ओनली रेस्क्यू पोर्टल (ailgns.dev/rescue-check): >=500 DAI रिकवरी सीमा, विफल पर 0 शुल्क, और सफलता पर गैस के बाद 70% मालिक / 30% प्लेटफ़ॉर्म बंटवारा।"
     }
   ]
 }

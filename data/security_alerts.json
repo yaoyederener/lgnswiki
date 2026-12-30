@@ -2,6 +2,30 @@
   "version": 1,
   "threats": [
     {
+      "id": "fake-retired-7702-signer-and-rescue-upfront-scam",
+      "severity": "critical",
+      "zh": [
+        "假冒「7702 销毁/债券离线签名入口」及「资产抢回先收定金/索要私钥」高危诈骗（2026-12-30 紧急预警）",
+        "2026-12-29 起，11:59 LGNS 销毁拼车、24h 债券 7702 自动抢领及离线签名页 /burn7702-signer、/bond7702-signer 已全部永久停用下线，新上线的创世域名自动抢算力/债券仅通过手机 OKX 钱包改用自定义 RPC（https://ailgns.dev/api/rpc）无私钥预签，且新上线的资产抢回（#/rescue-check）严守零私钥与「抢不到不收费」原则。诈骗分子仍在群外私聊散布仿冒 /burn7702-signer 钓鱼网页骗取私钥，或冒充「资产抢回技术人员」要求先转 Gas 定金、验证钱包或索要助记词。",
+        "防骗核验：① 凡在 2026-12-29 之后仍以「11:59 销毁拼车 / 抢债券」名义要求填私钥、助记词或导出 Keystore 的网页与私聊，100% 为盗号钓鱼诈骗；② 历史拼车/债券押金请本人连钱包回 https://ailgns.dev/#/power 页面直接取回，无需任何客服协助；③ 申请 #/rescue-check 资产抢回严禁输入私钥或预付费用，官方人工核实仅认页面内公示的加拿大客服 DeBox ID（@juzhang）或「Ailgns OTC2群」管理员标识。"
+      ],
+      "en": [
+        "Fake '7702 Burn/Bond Private-Key Signer' & 'Upfront Asset Rescue Deposit' Scam (2026-12-30 Critical Alert)",
+        "On 2026-12-29, the 7702 Burn Carpool, 7702 Bond Auto-Claim, and offline signers (/burn7702-signer, /bond7702-signer) were permanently retired. New Genesis-domain helpers run strictly without private keys via OKX mobile custom RPC (https://ailgns.dev/api/rpc), and Asset Rescue (#/rescue-check) strictly enforces zero private keys and zero upfront fees. Scammers are still circulating spoofed 7702 signer pages to harvest keys or impersonating rescue engineers demanding upfront gas deposits or seed phrases in DMs.",
+        "Defense: (1) Any site or DM after 2026-12-29 asking for private keys or seed phrases for 11:59 LGNS burns or bond claims is 100% a drainer; (2) Withdraw legacy deposits directly on https://ailgns.dev/#/power with your own wallet—no DM agent is needed; (3) #/rescue-check never asks for private keys or prepayments; verify human support exclusively via Canadian Support DeBox ID (@juzhang) shown on the page."
+      ],
+      "ko": [
+        "사칭 '종료된 7702 소각/채권 개인키 서명기' 및 '자산 복구 선입금·시드 요구' 사기 (2026-12-30 긴급 경보)",
+        "2026-12-29부로 7702 소각 카풀·채권 자동 청구 및 오프라인 서명기(/burn7702-signer, /bond7702-signer)는 영구 종료되었습니다. 신규 창세 도메인 도우미는 OKX 모바일 커스텀 RPC(https://ailgns.dev/api/rpc) 무개인키 방식만 사용하며, 자산 복구(#/rescue-check) 역시 개인키 입력과 선납 비용이 0원입니다. 사기꾼들은 여전히 가짜 서명기 페이지나 DM으로 개인키·선불 가스비를 요구하고 있습니다.",
+        "방어 수칙: ① 2026-12-29 이후 11:59 소각·채권 명목으로 개인키나 시드 구문을 요구하는 모든 링크·DM은 100% 피싱입니다. ② 과거 보증금은 본인 지갑으로 https://ailgns.dev/#/power 에서 직접 전액 회수하세요. ③ #/rescue-check 는 개인키와 선입금을 절대 요구하지 않으며, 공식 대면 확인은 페이지에 안내된 캐나다 고객지원 DeBox ID(@juzhang)만 인정합니다."
+      ],
+      "hi": [
+        "नकली 'बंद हो चुके 7702 बर्न/बॉन्ड प्राइवेट-की साइनर' और 'एसेट रेस्क्यू अग्रिम शुल्क' घोटाला (30 दिसंबर 2026 गंभीर चेतावनी)",
+        "29 दिसंबर 2026 को 7702 बर्न कारपूल, बॉन्ड ऑटो-क्लेम और ऑफलाइन साइनर (/burn7702-signer, /bond7702-signer) स्थायी रूप से बंद हो चुके हैं। नए जेनेसिस असिस्टेंट केवल OKX मोबाइल कस्टम RPC (https://ailgns.dev/api/rpc) से बिना प्राइवेट-की चलते हैं, और #/rescue-check भी शून्य प्राइवेट-की व 'विफल होने पर 0 शुल्क' नियम पर आधारित है। ठग अभी भी नकली 7702 साइनर लिंक या DM के ज़रिए प्राइवेट-की व अग्रिम गैस शुल्क मांग रहे हैं।",
+        "बचाव: (1) 29 दिसंबर 2026 के बाद 11:59 बर्न या बॉन्ड क्लेम के नाम पर प्राइवेट-की/सीड मांगने वाला हर लिंक या DM 100% फिशिंग है; (2) पुराने डिपॉजिट अपने वॉलेट से सीधे https://ailgns.dev/#/power पर वापस निकालें; (3) #/rescue-check कभी प्राइवेट-की या अग्रिम भुगतान नहीं मांगता—केवल पेज पर दिखाए कनाडाई सपोर्ट DeBox ID (@juzhang) से ही संपर्क करें।"
+      ]
+    },
+    {
       "id": "fake-burn7702-private-key-stealer-and-bond-claim-scam",
       "severity": "critical",
       "zh": [

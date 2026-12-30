@@ -852,6 +852,20 @@
           "name": "Burn Bond 24h Auto-Claim & Bin-Packing",
           "description": "24/7 hourly auto-claim system (#/power?tab=bond) for Fixed-Price (0x3f40...E71F) and Turbo (0x11b1...7c69) Burn Bonds (50,000 LGNS/hr each): pairs immutable pool 0xca8D...f0E7 with zero-transfer EIP-7702 delegate 0x3531...36C9 (no transfer/approve/burn) and on-chain bin-packing; 1 offline signature relays up to 7 days, charging actual gas + 1.5% of claimed LGNS value only on success (0 fee on miss) with instant cancelIntent.",
           "url": "https://lgnswiki.org/en/glossary/#burn-bond-auto-claim-7702"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "ailgns-domain-market-v2",
+          "name": ".ailgns Domain Market V2 (2% Buyer / 4% Seller)",
+          "description": "Immutable admin-free domain escrow launched 2026-12-29 (0x1d33577bcb069682968b080b235841daf58d7556): 2% buyer fee + 4% seller fee (96% net), paired with V2 mixed sweep router (0x3ec3...5501, up to 20 V1/V2 items/tx), coexisting with legacy V1 (3% buyer / 0% seller).",
+          "url": "https://lgnswiki.org/en/glossary/#ailgns-domain-market-v2"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "rescue-check-7702-shield",
+          "name": "Asset Rescue Shield (#/rescue-check)",
+          "description": "Zero-private-key read-only diagnostic and recovery queue at ailgns.dev/rescue-check for Anubis wallets hit by malicious EIP-7702 sweepers: >=500 DAI recoverable net value threshold, 0 fee on failure, and 70% owner clean-EOA / 30% platform split of net profit after actual gas.",
+          "url": "https://lgnswiki.org/en/glossary/#rescue-check-7702-shield"
         }
       ]
     }

@@ -2,6 +2,194 @@
   "version": 1,
   "entries": [
     {
+      "slug": "genesis-power-assistants-ailgns-market-v2-and-rescue-shield",
+      "section": "trading",
+      "updated": "2026-12-30",
+      "infobox": [
+        [
+          "Genesis Power Assistants",
+          "11:59 LGNS Auto-Snipe (400/day) · Hourly Fixed Bond Auto-Claim · 00:00 AiLGNS (300/day)"
+        ],
+        [
+          "Auto-Relay RPC",
+          "https://ailgns.dev/api/rpc (OKX Mobile Wallet · Zero Private Key · Zero Deposit)"
+        ],
+        [
+          "7702 Carpool Retirement",
+          "Retired 2026-12-29 (/burn7702-signer & /bond7702-signer Closed; Full Deposit Refund)"
+        ],
+        [
+          ".ailgns Market V2",
+          "0x1d33577bcb069682968b080b235841daf58d7556 (2% Buyer / 4% Seller · V2 Sweep 0x3ec3...5501)"
+        ],
+        [
+          "Asset Rescue Shield",
+          "https://ailgns.dev/rescue-check (>=500 DAI Est. · 0 Fee on Fail · 70%/30% Net Profit Split)"
+        ],
+        [
+          "Explorer & Hub",
+          "https://ailgns.dev/#/scan & https://ailgns.dev/#/names/otc"
+        ]
+      ],
+      "keywords": [
+        "创世域名 抢算力 自动抢 自动领 0点助手",
+        ".ailgns 域名市场 V2 2% 4% 混合扫单",
+        "资产抢回 7702 反黑客护盾 rescue-check",
+        "Genesis Domain PowerLedger Auto-Snipe RPC",
+        "ailgns Domain Market V2 2% buyer 4% seller",
+        "Anubis EIP-7702 Asset Rescue Shield 70 30",
+        "창세 도메인 연산력 자동 참여 V2 도메인 마켓 자산 복구",
+        "जेनेसिस डोमेन पावरकोटा ऑटो-स्नाइप V2 मार्केट और 7702 एसेट रेस्क्यू"
+      ],
+      "action_url": "https://ailgns.dev/#/power",
+      "locales": {
+        "zh": {
+          "title": "创世域名专属抢算力自动发单、.ailgns 域名市场 V2（2%/4%）与 7702 资产抢回护盾百科",
+          "summary": "2026-12-29 至 12-30，社区执行工具站 https://ailgns.dev/ 完成三大架构升级：① 全面下线需离线签名的 EIP-7702 销毁拼车与 24h 债券自动抢领（/burn7702-signer 与 /bond7702-signer 永久停用），升级为仅限创世 .ailgns 主域名用户使用的 OKX 手机钱包自定义 RPC（https://ailgns.dev/api/rpc）无私钥预签自动发单，覆盖 11:59 LGNS 销毁（400 份/日）、整点固定价债券与 00:00 AiLGNS 销毁（300 枚/日）；② .ailgns 域名市场升级无管理员 V2 托管合约（0x1d33577bcb069682968b080b235841daf58d7556），新单买家费降至 2%、卖家扣 4%（实收 96%），并支持 V2 路由（0x3ec3bc5683e3a3092264f543c98184832e015501）一次混合扫单 20 枚；③ 上线零私钥只读诊断的「资产抢回 · 7702 反黑客护盾（#/rescue-check）」，抢不到不收费，成功后扣 Gas 余下按客户 70% / 平台 30% 分配。本文由独立开放百科 lgnswiki.org 客观整理，实时链上指标请查 anubispulse.com。",
+          "sections": [
+            [
+              "一、创世域名专属抢算力三通道与 7702 拼车下线架构",
+              "自 2026-12-29 起，原基于 EIP-7702 离线签名的「11:59 LGNS 销毁拼车」与「24h 销毁债券自动抢领」已正式停用，/burn7702-signer 与 /bond7702-signer 页面不再接收私钥或押金；历史押金仍可通过原钱包在 https://ailgns.dev/#/power 随时全额取回（每日北京时间 11:58:15–11:59:30 合约锁窗除外）。2026-12-30 至 12-31 起，抢算力助手升级为创世 .ailgns 域名（需在当前钱包持有并设为主名字）专属无私钥模式：① 🔥 LGNS 销毁 · 自动抢（限 100 钱包试运行）：每日北京时间 11:59:00 官方放 400 份（500 LGNS 换 1,000 算力），要求钱包质押满 20,000 LGNS 且满足 2026-12-29 起实施的每 4 个 Epoch（28 天）1 次冷却期；手机 OKX 钱包将 Anubis RPC 改为 https://ailgns.dev/api/rpc 后预签一次即可熄屏待发，0 押金、0 平台费，仅付链上 Gas（抢到约 1.1 DAI，未抢到约 0.6 DAI，LGNS 不会减少），若取消预约须同步在 OKX 交易历史中取消最早那笔 Pending 交易（约 0.1 DAI Gas）以免卡住后续交易；② 🎫 抢销毁债券 · 自动领（限 20 钱包试运行）：仅支持官方固定价池（0x3f403751975e1EB06d95901f7FF246513444E71F，每整点 50,000 LGNS），不做块首机器人秒光的涡轮池（0x11b10C9827c5B7071E96fcAa143B4e6E86b17c69）；单笔 ≤ 25,000 LGNS 优先拆领、单笔上限 40,000（官方无拆分 >50,000 单笔接口），同一创世域名同时限约一个钱包且领到后有 24 小时跨钱包冷却；③ 🔥 AiLGNS 销毁 · 0 点助手（#/power?tab=ailgns）：每日北京时间 00:00:00 放 300 AiLGNS 总盘额度（单次 ≥ 0.5 AiLGNS，不限质押与 4 周冷却），按数量 × 官方均价 × 2.5 换算算力并按先来后到排队进池（官方每日上限释放 250,000 算力），销毁不可逆且不承诺必抢中。"
+            ],
+            [
+              "二、.ailgns 域名市场 V2 升级（2% 买 / 4% 卖）与混合扫单规则",
+              "2026-12-29 起，https://ailgns.dev/#/names/otc 新挂出的 .ailgns 域名切换至开源、无管理员、不可升级的 V2 托管合约（0x1d33577bcb069682968b080b235841daf58d7556）：买家手续费从旧版 3% 下调至 2%，卖家成交后从标价扣除 4% 卖方手续费（实收标价的 96%），买卖双方合计 6%，挂单、撤单与到期取回依然 0 手续费（最低挂单价 0.001 DAI）。升级前的 V1 历史挂单（0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e）100% 无缝共存并沿用原 3% 买家 / 0% 卖家规则（页面标注「旧单 3%」），.lgns 域名市场维持原规则。批量扫单路由同步升级为 V2 混合路由（0x3ec3bc5683e3a3092264f543c98184832e015501），单笔交易最多可混合扫买 20 个 V1/V2 挂单，求购意向余额门槛同步降至「出价 + 2%」。此外，V2 挂单截止时间自动限制不晚于域名本身到期时间，托管期间合约先清空域名解析指向以防他人按域名转币锁死，成交或撤单后自动重新指向新主人或原卖家。自 2026-12-30 起，幸运随机空投（#/lucky）亦硬性要求钱包持有并绑定有效未过期、非被盗的 .ailgns 主域名方可入池与领奖。"
+            ],
+            [
+              "三、资产抢回 · 7702 反黑客护盾（#/rescue-check）安全边界",
+              "针对被恶意 EIP-7702 扫币委托或私钥泄露威胁的 Anubis 链钱包，https://ailgns.dev/rescue-check（#/rescue-check）提供免连钱包、免签名、绝不索要私钥或助记词的只读抢回评估（前后端自动拦截疑似私钥/助记词输入）。用户只需粘贴 0x 被盗钱包地址，即可实时核验链上 EIP-7702 委托状态、涡轮锁仓、待激活额度及 Origin 质押仓位，并在中文账本 https://ailgns.dev/#/scan 对照核查。预计可追回净估值满 500 DAI 时可登记全新纯 EOA 安全收款地址排队处理：严格实行「抢不到不收费」，抢回成功后先扣除该笔实际消耗的链上 Gas 成本，剩余净利润按 70% 直达客户安全地址、30% 归平台；人工身份核验仅通过页面展示的加拿大客服官方 DeBox ID（@juzhang）或「Ailgns OTC2群」管理员对接，切勿向任何私聊索取预付款或助记词的假客服转账。"
+            ]
+          ],
+          "faq": [
+            [
+              "为什么现在用「LGNS 销毁 · 自动抢」和「债券自动领」必须改 OKX 钱包节点，而且不再有离线签名页？",
+              "旧版 7702 拼车与 /burn7702-signer、/bond7702-signer 已于 2026-12-29 彻底停用，彻底告别私钥输入步骤。新版通过将手机 OKX 钱包的 Anubis RPC 改为 https://ailgns.dev/api/rpc，由本人钱包正常签名一笔无私钥的链上交易暂存节点并掐点广播，仅限创世域名设为主名字且使用手机 OKX 钱包的账户。"
+            ],
+            [
+              "取消「LGNS 销毁 · 自动抢」预约后，为什么钱包后续交易发不出去？",
+              "页面点击取消仅擦除节点暂存的签名交易，但 OKX 钱包本地仍将其视作 Pending 状态，从而阻塞同 Nonce 后续交易。必须在 OKX 钱包首页 → 交易历史中对最早那笔未完成交易执行「取消交易」（约 0.1 DAI Gas），待完成即可恢复正常。"
+            ],
+            [
+              ".ailgns 域名市场 V2 改成了多少手续费？旧单需要下架重挂吗？",
+              "V2 新挂单（0x1d33577bcb069682968b080b235841daf58d7556）买家付 2%、卖家成交扣 4% 实收 96%（合计 6%）。升级前在 V1（0xcb36…9a7e）已挂出的旧单无需下架重挂，继续按买家 3%、卖家 0% 展示成交，也可随时免费撤单。"
+            ],
+            [
+              "被盗钱包在 #/rescue-check 申请资产抢回需要填私钥或先交钱吗？",
+              "绝对不需要。#/rescue-check 严禁输入任何私钥或助记词，全程免连钱包、免预交费用，抢不到 0 收费；仅在成功追回后先扣实耗 Gas，剩余净利润 70% 归原主安全 EOA、30% 归平台。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Genesis PowerLedger Auto-Relay Assistants, .ailgns Market V2 (2%/4% Split) & 7702 Asset Rescue Shield",
+          "summary": "Between 2026-12-29 and 12-30, independent tool hub https://ailgns.dev/ shipped three structural upgrades: (1) EIP-7702 burn carpools and /burn7702-signer + /bond7702-signer were permanently retired on 12-29 (deposits remain withdrawable), replaced by Genesis-domain-exclusive zero-private-key OKX mobile RPC auto-relay (https://ailgns.dev/api/rpc) covering 11:59 LGNS burn, hourly fixed-price bond claims, and 00:00 AiLGNS burn; (2) .ailgns Domain Market V2 (0x1d33577bcb069682968b080b235841daf58d7556) lowers buyer fees to 2% with a 4% seller fee (96% net) alongside V2 mixed sweep routing (0x3ec3bc5683e3a3092264f543c98184832e015501); (3) Asset Rescue Shield (#/rescue-check) provides zero-key diagnostics for hacked wallets with no recovery fee on failure and a 70%/30% net profit split after gas. Compiled objectively by lgnswiki.org; live chain telemetry runs on anubispulse.com.",
+          "sections": [
+            [
+              "1. Genesis-Exclusive PowerLedger Assistants & Retirement of 7702 Signers",
+              "As of 2026-12-29, the EIP-7702 Burn Carpool and 24h Burn Bond auto-claim pools were retired, and both /burn7702-signer and /bond7702-signer permanently stopped accepting private keys or deposits. Existing depositors can withdraw funds anytime at https://ailgns.dev/#/power (except during the daily 11:58:15-11:59:30 Beijing Time contract lock window). Starting 2026-12-30, PowerLedger helpers require holding a valid Genesis .ailgns domain set as the wallet's Primary Name: (a) 11:59 LGNS Burn Auto-Snipe (100-wallet pilot) targets the daily 400-slot window (500 LGNS -> 1,000 power, requiring >=20,000 LGNS staked and the 4-epoch / 28-day cooldown active since 12-29). By setting OKX mobile wallet's Anubis RPC to https://ailgns.dev/api/rpc and signing once ahead of time, the node broadcasts at 11:59 with zero deposit, zero platform fee, and zero private keys (gas ~1.1 DAI if filled, ~0.6 DAI if missed; wallet needs >=500 LGNS and >=2.1 DAI). Canceling requires both canceling on the page and canceling the earliest pending tx in OKX history (~0.1 DAI gas) to prevent nonce blocking. (b) Hourly Fixed-Price Bond Auto-Claim (20-wallet pilot) targets only 0x3f403751975e1EB06d95901f7FF246513444E71F (50,000 LGNS/hour), excludes block-0-dominated Turbo bonds (0x11b10C9827c5B7071E96fcAa143B4e6E86b17c69), prioritizes <=25,000 LGNS chunks (40,000 cap; single bonds >50,000 cannot be split on-chain), and enforces one wallet per Genesis name plus a 24h cross-wallet cooldown after a fill. (c) 00:00 AiLGNS Burn Helper (#/power?tab=ailgns) covers the daily 300 AiLGNS global cap (min 0.5 AiLGNS, no staking or 4-week cooldown; power = qty * avg price * 2.5 queued behind a 250,000/day release limit)."
+            ],
+            [
+              "2. .ailgns Domain Market V2 (2% Buyer / 4% Seller) & Mixed Sweep Router",
+              "Since 2026-12-29, new .ailgns listings on https://ailgns.dev/#/names/otc use immutable, admin-free V2 escrow (0x1d33577bcb069682968b080b235841daf58d7556): the buyer fee drops from 3% to 2%, while sellers pay a 4% fee upon sale (receiving 96% net; 6% combined; 0% listing, cancel, and expiry reclaim fees; 0.001 DAI minimum price). Legacy V1 listings (0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e) remain seamlessly active under original 3% buyer / 0% seller rules (.lgns stays unchanged). Batch sweeps use V2 mixed router 0x3ec3bc5683e3a3092264f543c98184832e015501 (up to 20 V1/V2 domains in one tx), and .ailgns buy-intent balance checks drop to bid + 2%. V2 listing expiries cannot exceed the domain's expiration, and escrow clears resolution pointers until sold or canceled to prevent funds from being locked inside the market contract. Additionally, from 2026-12-30, the Lucky Random Airdrop (#/lucky) enforces holding and binding a valid non-expired, non-stolen .ailgns Primary Name for entry and claims."
+            ],
+            [
+              "3. Asset Rescue 7702 Anti-Hacker Shield (#/rescue-check) Boundaries",
+              "For Anubis wallets compromised by malicious EIP-7702 sweepers or key leaks, https://ailgns.dev/rescue-check offers read-only diagnostics without wallet connection, signatures, or private keys (suspected keys/mnemonics are blocked on both client and server). Pasting a 0x address inspects active EIP-7702 delegations, Turbine locks, and Origin staking balances, cross-referenced via https://ailgns.dev/#/scan. Wallets with >=500 DAI estimated recoverable net value can submit a clean pure-EOA payout address: strictly 0 fee if recovery fails; on success, actual gas is deducted first and remaining net profit splits 70% to the user and 30% to the platform. Human verification is exclusively handled via the official Canadian Support DeBox ID (@juzhang) or Ailgns OTC2 group admins."
+            ]
+          ],
+          "faq": [
+            [
+              "Why were /burn7702-signer and /bond7702-signer shut down in favor of OKX custom RPC?",
+              "The 7702 carpool and offline key signers were retired on 2026-12-29 to eliminate private-key input steps. Switching OKX mobile Anubis RPC to https://ailgns.dev/api/rpc lets the user pre-sign a standard on-chain tx inside their own wallet for timed node relay without exposing private keys."
+            ],
+            [
+              "Why are subsequent OKX transactions stuck after canceling an 11:59 auto-snipe reservation?",
+              "Canceling on the webpage clears the relay queue, but OKX locally keeps the signed tx marked pending at that nonce. Open OKX Wallet Home -> Transaction History and cancel the earliest pending tx (~0.1 DAI gas) to clear the nonce queue."
+            ],
+            [
+              "What are the new .ailgns Domain Market V2 fees, and do V1 listings need relisting?",
+              "New V2 listings (0x1d33577bcb069682968b080b235841daf58d7556) charge 2% to the buyer and deduct 4% from the seller (96% net). Active V1 listings (0xcb36...9a7e) do not need relisting and remain purchasable at 3% buyer / 0% seller."
+            ],
+            [
+              "Does #/rescue-check require private keys or upfront fees?",
+              "Never. #/rescue-check blocks private-key or seed inputs, charges 0 fee if nothing is recovered, and splits post-gas recovered net profit 70% to the owner's clean EOA and 30% to the platform."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "창세 도메인 전용 연산력 자동 릴레이, .ailgns 도메인 마켓 V2(2%/4%) 및 7702 자산 복구 실드 백과",
+          "summary": "2026-12-29~30일 비수탁 도구 허브 https://ailgns.dev/ 는 세 가지 핵심 업그레이드를 적용했습니다. ① 개인키 오프라인 서명이 필요하던 EIP-7702 소각 카풀·채권 자동 청구(/burn7702-signer, /bond7702-signer)를 영구 종료(기존 예치금 전액 출금 가능)하고, 창세 .ailgns 주 도메인 보유자 전용 OKX 모바일 RPC(https://ailgns.dev/api/rpc) 무개인키 자동 발송으로 전환했습니다. ② .ailgns 도메인 마켓 V2(0x1d33577bcb069682968b080b235841daf58d7556)는 매수자 수수료를 2%로 인하하고 매도자 4% 공제(96% 실수령)를 적용하며 V2 혼합 일괄 매수 라우터(0x3ec3bc5683e3a3092264f543c98184832e015501)를 지원합니다. ③ 7702 해킹 방어 자산 복구(#/rescue-check)는 실패 시 0 수수료, 성공 시 가스비 공제 후 순수익 70% 사용자/30% 플랫폼 배분으로 운영됩니다. 이 문서는 독립 백과사전 lgnswiki.org 가 정리하며 실시간 지표는 anubispulse.com 에서 제공합니다.",
+          "sections": [
+            [
+              "1. 창세 도메인 전용 연산력 3종 도우미 및 7702 서명기 종료",
+              "2026-12-29부로 기존 EIP-7702 소각 카풀과 24시간 채권 자동 청구가 중단되었고 /burn7702-signer 및 /bond7702-signer 페이지는 폐쇄되었습니다(기존 예치금은 11:58:15~11:59:30 베이징 시간 잠금 창 외 언제든 https://ailgns.dev/#/power 에서 전액 회수 가능). 12-30부터는 창세 .ailgns 도메인을 주 도메인으로 설정한 지갑만 무개인키 도우미를 이용할 수 있습니다. ① 11:59 LGNS 소각 자동 스나이프(100지갑 시범): 매일 400슬롯(500 LGNS -> 1,000 파워), 20,000 LGNS 스테이킹 및 4에포크(28일) 쿨다운 필요. OKX 모바일 RPC를 https://ailgns.dev/api/rpc 로 변경해 사전 서명하면 보증금·플랫폼 수수료 없이 온체인 가스비만 부담합니다(성공 약 1.1 DAI, 실패 약 0.6 DAI). 예약 취소 시 페이지 취소 후 OKX 거래 내역에서 가장 오래된 대기 거래를 반드시 취소(약 0.1 DAI)해야 후속 거래가 막히지 않습니다. ② 정시 고정가 소각 채권 자동 청구(20지갑 시범): 공식 고정가 풀(0x3f403751975e1EB06d95901f7FF246513444E71F, 매시 50,000 LGNS)만 지원하며 봇이 독점하는 터보 풀(0x11b10C9827c5B7071E96fcAa143B4e6E86b17c69)은 제외됩니다. 25,000 LGNS 이하 우선 분할 청구(1회 최대 40,000) 및 수령 후 24시간 타 지갑 쿨다운이 적용됩니다. ③ 00:00 AiLGNS 소각 도우미(#/power?tab=ailgns): 매일 00:00 총 300 AiLGNS 한도(최소 0.5개, 스테이킹·4주 제한 없음)로 소각하며, 산출 파워(수량×공식 평균가×2.5)는 일일 250,000 방출 대기열에 순차 진입합니다."
+            ],
+            [
+              "2. .ailgns 도메인 마켓 V2(매수 2% / 매도 4%) 및 혼합 스윕 규칙",
+              "2026-12-29부터 https://ailgns.dev/#/names/otc 신규 .ailgns 등록 매물은 관리자 없는 불변 V2 에스크로(0x1d33577bcb069682968b080b235841daf58d7556)를 사용합니다. 매수자 수수료가 3%에서 2%로 낮아졌고 매도자는 체결 시 4% 수수료를 공제(96% 수령, 합계 6%)하며 등록·취소·만료 회수는 무료입니다(최소 0.001 DAI). 기존 V1(0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e) 구주문은 재등록 없이 기존 규칙(매수 3%/매도 0%)으로 공존하며, V2 일괄 매수 라우터(0x3ec3bc5683e3a3092264f543c98184832e015501)로 최대 20개 V1/V2 매물을 한 번에 구매할 수 있습니다. V2 매물은 만료 기한이 도메인 만료일을 넘지 않으며 에스크로 중 주소 매핑을 비워 오송금 잠금을 방지합니다. 또한 12-30부터 랜덤 에어드롭(#/lucky)도 유효한 .ailgns 주 도메인 보유·연결이 필수입니다."
+            ],
+            [
+              "3. 7702 해킹 방어 자산 복구 실드(#/rescue-check) 보안 경계",
+              "악성 EIP-7702 위임이나 키 유출 피해를 입은 지갑을 위해 https://ailgns.dev/rescue-check 는 지갑 연결·서명·개인키 입력을 전면 차단한 읽기 전용 진단을 제공합니다. 0x 주소를 입력하면 7702 위임, 터빈 락업, Origin 스테이킹 잔액을 조회하며 https://ailgns.dev/#/scan 에서 대조할 수 있습니다. 예상 순회수 가치가 500 DAI 이상이면 새 순수 EOA 수신 주소를 등록할 수 있으며, 복구 실패 시 수수료는 0원이고 성공 시 실제 가스비를 먼저 공제한 뒤 순수익의 70%를 원소유자 안전 주소로, 30%를 플랫폼으로 배분합니다. 공식 대면 확인은 페이지에 안내된 캐나다 고객지원 DeBox ID(@juzhang)만 이용하세요."
+            ]
+          ],
+          "faq": [
+            [
+              "왜 /burn7702-signer 와 /bond7702-signer 를 종료하고 OKX RPC 방식으로 바꿨나요?",
+              "2026-12-29부로 개인키 입력을 없애기 위해 7702 오프라인 서명기를 영구 종료했습니다. OKX 모바일 Anubis RPC를 https://ailgns.dev/api/rpc 로 설정하면 본인 지갑에서 직접 서명한 무개인키 트랜잭션을 노드가 정시에 안전하게 브로드캐스트합니다."
+            ],
+            [
+              "11:59 자동 스나이프 예약을 취소했는데 OKX 지갑에서 새 거래가 계속 멈추는 이유는?",
+              "페이지 취소는 노드 대기열만 비우며 OKX 지갑 내부에는 해당 논스 거래가 대기 중으로 남기 때문입니다. OKX 지갑 홈 -> 거래 내역에서 가장 오래된 미완료 거래를 취소(가스 약 0.1 DAI)해야 정상화됩니다."
+            ],
+            [
+              ".ailgns 도메인 마켓 V2 수수료와 기존 V1 매물 처리 방식은?",
+              "V2 신규 매물(0x1d33577bcb069682968b080b235841daf58d7556)은 매수 2%, 매도 4% 공제(96% 실수령)입니다. 기존 V1 매물(0xcb36...9a7e)은 내릴 필요 없이 매수 3%/매도 0% 조건으로 그대로 거래됩니다."
+            ],
+            [
+              "#/rescue-check 자산 복구 신청에 개인키나 선입금이 필요한가요?",
+              "절대 필요하지 않습니다. 개인키/시드 입력은 자동 차단되며 복구 실패 시 비용은 0원입니다. 성공 시에만 실사용 가스비 공제 후 순수익 70%가 고객 새 지갑으로 지급됩니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "जेनेसिस डोमेन पावरकोटा ऑटो-रिले असिस्टेंट, .ailgns मार्केट V2 (2%/4%) और 7702 एसेट रेस्क्यू शील्ड विश्वकोश",
+          "summary": "2026-12-29 से 12-30 के बीच नॉन-कस्टोडियल टूल हब https://ailgns.dev/ ने तीन बड़े अपग्रेड किए: (1) ऑफलाइन प्राइवेट-की वाले EIP-7702 बर्न कारपूल और बॉन्ड ऑटो-क्लेम (/burn7702-signer व /bond7702-signer) 29 दिसंबर को स्थायी रूप से बंद कर दिए गए (पुरानी जमा राशि कभी भी निकाली जा सकती है), और इनकी जगह केवल जेनेसिस .ailgns प्राइमरी डोमेन धारकों के लिए OKX मोबाइल RPC (https://ailgns.dev/api/rpc) बिना प्राइवेट-की प्री-साइन ऑटो-रिले लागू हुआ; (2) .ailgns डोमेन मार्केट V2 (0x1d33577bcb069682968b080b235841daf58d7556) में खरीदार शुल्क 2% और विक्रेता कटौती 4% (96% नेट) तथा V2 मिक्स्ड स्वीप राउटर (0x3ec3bc5683e3a3092264f543c98184832e015501) लागू हुआ; (3) हैक हुए वॉलेट के लिए बिना प्राइवेट-की वाला #/rescue-check शील्ड लॉन्च हुआ (विफल होने पर 0 शुल्क, सफलता पर गैस के बाद 70% यूज़र / 30% प्लेटफ़ॉर्म)। स्वतंत्र विश्वकोश lgnswiki.org द्वारा संकलित; लाइव डेटा anubispulse.com पर उपलब्ध है।",
+          "sections": [
+            [
+              "1. जेनेसिस पावरकोटा ऑटो-असिस्टेंट और 7702 कारपूल समाप्ति",
+              "29 दिसंबर 2026 से EIP-7702 बर्न कारपूल व 24h बॉन्ड ऑटो-क्लेम बंद कर दिए गए हैं और /burn7702-signer व /bond7702-signer कोई प्राइवेट-की या डिपॉजिट स्वीकार नहीं करते। पुराने डिपॉजिट https://ailgns.dev/#/power से किसी भी समय पूरे वापस निकाले जा सकते हैं (दैनिक 11:58:15–11:59:30 बीजिंग समय को छोड़कर)। 30 दिसंबर से पावरकोटा हेल्पर केवल वैध जेनेसिस .ailgns प्राइमरी डोमेन वाले वॉलेट के लिए हैं: (a) 11:59 LGNS बर्न ऑटो-स्नाइप (100-वॉलेट पायलट): प्रतिदिन 400 स्लॉट (500 LGNS -> 1,000 पावर), >=20,000 LGNS स्टेक और 29 दिसंबर से लागू 4-ईपॉक (28-दिन) कूलडाउन आवश्यक है। OKX मोबाइल Anubis RPC को https://ailgns.dev/api/rpc पर सेट करके एक बार प्री-साइन करें—0 डिपॉजिट, 0 प्लेटफ़ॉर्म फीस, केवल गैस (~1.1 DAI सफल / ~0.6 DAI असफल)। रद्द करने पर पेज से हटाने के साथ OKX ट्रांज़ैक्शन हिस्ट्री में सबसे पुराना पेंडिंग tx भी रद्द (~0.1 DAI गैस) करना आवश्यक है। (b) प्रति घंटा फिक्स्ड-प्राइस बॉन्ड ऑटो-क्लेम (20-वॉलेट पायलट): केवल 0x3f403751975e1EB06d95901f7FF246513444E71F (50,000 LGNS/घंटा) का समर्थन करता है और टर्बो पूल (0x11b10C9827c5B7071E96fcAa143B4e6E86b17c69) को छोड़ देता है; <=25,000 LGNS स्प्लिट प्राथमिकता (अधिकतम 40,000) और क्लेम के बाद 24h क्रॉस-वॉलेट कूलडाउन लागू है। (c) 00:00 AiLGNS बर्न हेल्पर (#/power?tab=ailgns): प्रतिदिन 300 AiLGNS सीमा (न्यूनतम 0.5, स्टेक/कूलडाउन नहीं), जिसकी पावर दैनिक 250,000 रिलीज़ कतार में लगती है।"
+            ],
+            [
+              "2. .ailgns डोमेन मार्केट V2 (2% खरीदार / 4% विक्रेता) और मिक्स्ड स्वीप",
+              "29 दिसंबर 2026 से https://ailgns.dev/#/names/otc पर नए .ailgns ऑर्डर अपरिवर्तनीय एडमिन-रहित V2 एस्क्रो (0x1d33577bcb069682968b080b235841daf58d7556) का उपयोग करते हैं: खरीदार शुल्क 3% से घटकर 2% हो गया है और विक्रेता से बिक्री पर 4% कटता है (96% नेट प्राप्ति; कुल 6%; लिस्ट/रद्द/एक्सपायरी वापसी निःशुल्क; न्यूनतम 0.001 DAI)। पुराने V1 ऑर्डर (0xcb3670db84ec9e9dd8c9f341e461c29e4e789a7e) बिना री-लिस्ट किए 3% खरीदार / 0% विक्रेता नियम पर चलते रहते हैं। नया V2 स्वीप राउटर (0x3ec3bc5683e3a3092264f543c98184832e015501) एक ही tx में 20 तक V1/V2 डोमेन खरीद सकता है और बाय-इंटेंट बैलेंस जांच बोली + 2% है। साथ ही 30 दिसंबर से लकी रैंडम एयरड्रॉप (#/lucky) के लिए वैध .ailgns प्राइमरी डोमेन अनिवार्य कर दिया गया है।"
+            ],
+            [
+              "3. एसेट रेस्क्यू 7702 एंटी-हैकर शील्ड (#/rescue-check) सुरक्षा सीमाएं",
+              "दुर्भावनापूर्ण EIP-7702 डेलिगेशन या की लीक से प्रभावित Anubis वॉलेट के लिए https://ailgns.dev/rescue-check बिना वॉलेट कनेक्ट, सिग्नेचर या प्राइवेट-की के रीड-ओनली जांच देता है (प्राइवेट-की/सीड इनपुट स्वतः अवरुद्ध होते हैं)। 0x पता डालने पर EIP-7702, टर्बाइन लॉक और Origin स्टेक स्थिति दिखती है जिसे https://ailgns.dev/#/scan पर जांचा जा सकता है। >=500 DAI अनुमानित रिकवरी मूल्य होने पर नया शुद्ध EOA पता जोड़ा जा सकता है: विफल रहने पर 0 शुल्क; सफलता पर वास्तविक गैस काटकर शेष शुद्ध लाभ 70% उपयोगकर्ता और 30% प्लेटफ़ॉर्म में बंटता है। मानवीय सत्यापन केवल पेज पर दिखाए कनाडाई सपोर्ट DeBox ID (@juzhang) से होता है।"
+            ]
+          ],
+          "faq": [
+            [
+              "/burn7702-signer और /bond7702-signer बंद करके OKX RPC ऑटो-रिले क्यों लाया गया?",
+              "प्राइवेट-की इनपुट पूरी तरह समाप्त करने के लिए 29 दिसंबर 2026 को 7702 कारपूल और ऑफलाइन साइनर बंद कर दिए गए। OKX मोबाइल Anubis RPC को https://ailgns.dev/api/rpc पर सेट करने से आपका वॉलेट बिना की साझा किए प्री-साइन tx समय पर रिले कर देता है।"
+            ],
+            [
+              "11:59 ऑटो-स्नाइप बुकिंग रद्द करने के बाद OKX में नए ट्रांज़ैक्शन क्यों अटक जाते हैं?",
+              "वेबपेज से रद्द करने पर नोड कतार साफ होती है, लेकिन OKX में वह नॉनस पेंडिंग दिखता रहता है। OKX वॉलेट होम -> ट्रांज़ैक्शन हिस्ट्री में जाकर सबसे पुराने पेंडिंग tx को रद्द करें (~0.1 DAI गैस) ताकि आगे के tx चल सकें।"
+            ],
+            [
+              ".ailgns मार्केट V2 की नई फीस क्या है और क्या V1 ऑर्डर दोबारा लगाने होंगे?",
+              "V2 नए ऑर्डर (0x1d33577bcb069682968b080b235841daf58d7556) में खरीदार 2% और विक्रेता 4% (96% नेट) देते हैं। पुराने V1 ऑर्डर (0xcb36...9a7e) हटाने की जरूरत नहीं है; वे 3% खरीदार / 0% विक्रेता नियम पर सक्रिय रहते हैं।"
+            ],
+            [
+              "क्या #/rescue-check आवेदन के लिए प्राइवेट-की या अग्रिम भुगतान देना होता है?",
+              "बिल्कुल नहीं। #/rescue-check प्राइवेट-की इनपुट रोकता है, रिकवरी न होने पर 0 शुल्क लेता है, और सफल होने पर गैस के बाद शुद्ध लाभ 70% मूल मालिक व 30% प्लेटफ़ॉर्म में बांटता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "sony-updates-playstation-privacy-policy-with-ai-rules-users-can",
       "section": "security",
       "updated": "2026-12-29",
@@ -170,7 +358,7 @@
     {
       "slug": "burn7702-whitelist-bond7702-and-offline-signer-architecture",
       "section": "chain",
-      "updated": "2026-12-28",
+      "updated": "2026-12-30",
       "infobox": [
         [
           "Burn Carpool V2 Pool",
@@ -189,8 +377,8 @@
           "0x35312db74c40980e2fc1883a54264Ec36c2836C9 (No transfer/approve/burn)"
         ],
         [
-          "Offline Signer Policy",
-          "CSP connect-src 'none' (/burn7702-signer & /bond7702-signer)"
+          "Retirement Status",
+          "Retired 2026-12-29 (/burn7702-signer & /bond7702-signer Closed; Full Deposit Refund at #/power)"
         ],
         [
           "Single-Delegation Rule",
@@ -216,7 +404,7 @@
       "locales": {
         "zh": {
           "title": "EIP-7702 销毁拼车白名单（prepApprove500 / burn500Fast）、销毁债券零转币委托与离线签名隔离百科",
-          "summary": "2026-12-28，独立非托管工具站 https://ailgns.dev/ 上线「11:59 LGNS 销毁拼车（#/power?tab=burn）」与「24h 销毁债券自动抢领（#/power?tab=bond）」。两套协议均采用不可升级开源主池与极窄功能白名单 EIP-7702 委托：销毁拼车委托合约仅包含 prepApprove500 与 burn500Fast 两个销毁专用函数（无转币函数、仅限 V2 主池调用），销毁债券委托合约彻底剔除 transfer / approve / burn 代码（只进不出将利息直领进本人钱包）；同时主网页严守零私钥输入框铁律，仅通过物理禁网（CSP connect-src 'none'）的独立离线签名页生成不含私钥的公开授权码。本文从维基技术与风险边界角度客观说明，实时链上数据请查 anubispulse.com。",
+          "summary": "【2026-12-29 起已正式下线停用，历史技术归档】2026-12-28 曾上线的「11:59 LGNS 销毁拼车」与「24h 销毁债券自动抢领」及其离线签名页（/burn7702-signer、/bond7702-signer）已于 2026-12-29 永久停用，不再接收私钥与押金；存过押金的用户可随时用原钱包到 https://ailgns.dev/#/power 全额取回（仅每日 11:58:15–11:59:30 合约锁窗除外），现已全面升级为创世域名专属 OKX 手机自定义 RPC（https://ailgns.dev/api/rpc）无私钥自动发单模式。本文保留原 EIP-7702 白名单技术边界归档供安全审计参考。",
           "sections": [
             [
               "一、什么是「仅含 prepApprove500 / burn500Fast 两个销毁专用函数」的白名单合约",
@@ -248,7 +436,7 @@
         },
         "en": {
           "title": "EIP-7702 Burn Carpool Whitelist (prepApprove500 / burn500Fast), Zero-Transfer Bond Delegation & Offline Signer Architecture",
-          "summary": "Launched on 2026-12-28 on non-custodial tool hub https://ailgns.dev/, the 11:59 LGNS Burn Carpool (#/power?tab=burn) and 24h Burn Bond Auto-Claim (#/power?tab=bond) combine immutable open-source pools with narrowly scoped EIP-7702 delegates: BurnOnly7702DelegateV2 exposes only prepApprove500 and burn500Fast (zero token-transfer methods), while the Burn Bond delegate omits transfer, approve, and burn code entirely. Main web pages contain zero private-key inputs, routing key signing exclusively to CSP connect-src 'none' isolated offline signers. Live chain telemetry is tracked separately on anubispulse.com.",
+          "summary": "[Retired 2026-12-29 · Historical Architecture Reference] Launched on 2026-12-28 on https://ailgns.dev/, the EIP-7702 Burn Carpool (#/power?tab=burn), 24h Burn Bond Auto-Claim (#/power?tab=bond), and offline signers (/burn7702-signer & /bond7702-signer) were permanently retired on 2026-12-29 and no longer accept private keys or deposits. Existing depositors can withdraw funds in full at https://ailgns.dev/#/power anytime outside 11:58:15-11:59:30 Beijing Time; new Genesis helpers use zero-key OKX custom RPC relay (https://ailgns.dev/api/rpc).",
           "sections": [
             [
               "1. Scope of prepApprove500 and burn500Fast in BurnOnly7702DelegateV2",
@@ -280,7 +468,7 @@
         },
         "ko": {
           "title": "EIP-7702 소각 카풀 화이트리스트(prepApprove500 / burn500Fast), 소각 채권 무송금 위임 및 오프라인 서명기 구조 백과",
-          "summary": "2026-12-28 비수탁 도구 허브 https://ailgns.dev/ 는 '11:59 LGNS 소각 카풀(#/power?tab=burn)'과 '24시간 소각 채권 자동 청구(#/power?tab=bond)'를 출시했습니다. 두 기능 모두 업그레이드 불가능한 오픈소스 메인 풀과 최소 권한 화이트리스트 EIP-7702 위임을 결합합니다. 소각 카풀 위임 컨트랙트는 prepApprove500·burn500Fast 두 함수만 포함하며(전송 함수 없음), 소각 채권 위임은 transfer/approve/burn 코드가 전혀 없습니다. 메인 웹페이지에는 개인키 입력칸이 없으며 CSP connect-src 'none' 오프라인 서명기만 사용합니다. 실시간 데이터는 anubispulse.com 을 참고하세요.",
+          "summary": "[2026-12-29 영구 종료 · 기술 아카이브] 2026-12-28 출시되었던 EIP-7702 소각 카풀·24시간 채권 자동 청구 및 오프라인 서명기(/burn7702-signer, /bond7702-signer)는 2026-12-29부로 영구 종료되어 더 이상 개인키나 예치금을 받지 않습니다. 기존 예치금은 https://ailgns.dev/#/power 에서 전액 회수 가능하며, 신규 창세 도우미는 무개인키 OKX 커스텀 RPC(https://ailgns.dev/api/rpc) 방식을 사용합니다.",
           "sections": [
             [
               "1. 화이트리스트 컨트랙트 'prepApprove500 / burn500Fast 전용'의 의미",
@@ -312,7 +500,7 @@
         },
         "hi": {
           "title": "EIP-7702 बर्न कारपूल व्हाइटलिस्ट (prepApprove500 / burn500Fast), ज़ीरो-ट्रांसफर बॉन्ड डेलिगेशन और ऑफलाइन साइनर वास्तुकला",
-          "summary": "28 दिसंबर 2026 को नॉन-कस्टोडियल टूल हब https://ailgns.dev/ ने 11:59 LGNS बर्न कारपूल (#/power?tab=burn) और 24h बर्न बॉन्ड ऑटो-क्लेम (#/power?tab=bond) लॉन्च किया। दोनों सिस्टम अपरिवर्तनीय ओपन-सोर्स पूल और सीमित EIP-7702 डेलिगेट का उपयोग करते हैं: बर्न डेलिगेट में केवल prepApprove500 और burn500Fast फ़ंक्शन हैं (कोई ट्रांसफर फ़ंक्शन नहीं), जबकि बॉन्ड डेलिगेट में कोई transfer/approve/burn कोड नहीं है। मुख्य पेज पर कोई प्राइवेट-की बॉक्स नहीं है; केवल CSP connect-src 'none' ऑफलाइन साइनर उपयोग होते हैं। लाइव डेटा के लिए anubispulse.com देखें।",
+          "summary": "[29 दिसंबर 2026 को समाप्त · ऐतिहासिक तकनीकी संदर्भ] 28 दिसंबर 2026 को लॉन्च EIP-7702 बर्न कारपूल, 24h बॉन्ड ऑटो-क्लेम और ऑफलाइन साइनर (/burn7702-signer व /bond7702-signer) 29 दिसंबर 2026 को स्थायी रूप से बंद कर दिए गए हैं और अब प्राइवेट-की या डिपॉजिट स्वीकार नहीं करते। पुराने डिपॉजिट https://ailgns.dev/#/power से पूरे निकाले जा सकते हैं; नए जेनेसिस हेल्पर बिना प्राइवेट-की वाले OKX कस्टम RPC (https://ailgns.dev/api/rpc) पर चलते हैं।",
           "sections": [
             [
               "1. व्हाइटलिस्ट कॉन्ट्रैक्ट में केवल prepApprove500 / burn500Fast होने का अर्थ",
@@ -6000,15 +6188,15 @@
     {
       "slug": "ailgns-domain-secondary-market-nft-cards-and-wallet-safety",
       "section": "basics",
-      "updated": "2026-12-21",
+      "updated": "2026-12-30",
       "infobox": [
         [
           "Domain Registry",
           "0xbc408e9d7350967e7247c917a086cb4ece0ed988 (.ailgns)"
         ],
         [
-          "Batch Sweep Router",
-          "AilgnsNameSweepRouter (0xdCF742...D03A8E · 2–20/Tx)"
+          "Market Escrow V2 / Sweep",
+          "V2 0x1d33...7556 (2% Buyer / 4% Seller) · V2 Sweep 0x3ec3...5501 (<=20/Tx)"
         ],
         [
           "Genesis Cap",
@@ -6016,7 +6204,7 @@
         ],
         [
           "Standard Name Fee",
-          "5 DAI/yr (5+ alphanum / 3+ Hanzi) · 3% Buyer Market Fee"
+          "5 DAI/yr (5+ alphanum / 3+ Hanzi) · V2 2% Buyer / 4% Seller (V1 Legacy 3%)"
         ],
         [
           "AWAKE NFT Market",
@@ -6045,7 +6233,7 @@
       "locales": {
         "zh": {
           "title": ".ailgns 二级市场域名价值、AWAKE NFT 卡牌交易、算力与销毁名额区别及安全断开钱包百科",
-          "summary": "在 Anubis 生态中，普通 .ailgns 域名 5 DAI/年起即可注册（仅限 DAI 或 AiLGNS 付款），但前 1 万枚带永久编号的「创世域名」已于 2026-11-21 全部售罄，只能在二级域名市场购入，且具备创世签到分红与每日预言家永久预测/领奖销毁资格。AWAKE NFT 卡牌在 OTC 第 3 个市场自由标价挂卖（买家付标价 + 3% 手续费），未成交卡可在中文账本（#/scan）查看编号。每日 00:00/12:00 抢算力为 DAI 通道，11:59 为 400 个固定 500 LGNS 销毁名额；网页端断开钱包仅关闭只读显示，真正的代币花币权限需在 #/scan「授权检查」取消。",
+          "summary": "在 Anubis 生态中，普通 .ailgns 域名 5 DAI/年起即可注册（仅限 DAI 或 AiLGNS 付款），前 1 万枚创世域名已于 2026-11-21 售罄，仅可在二级市场买入。2026-12-29 起 .ailgns 市场升级 V2 托管合约（0x1d33577bcb069682968b080b235841daf58d7556）：新单买家付 2%、卖家成交扣 4%（实收 96%），并支持 V2 混合扫单路由（0x3ec3bc5683e3a3092264f543c98184832e015501）一次扫 20 枚，旧版 V1（0xcb36…9a7e）旧单沿用买家 3% 共存；原创世签到分红已合并升级为「幸运随机空投（#/lucky，须绑定有效 .ailgns 主域名）」。AWAKE NFT 卡牌在 OTC 第 3 个市场交易（买家付 3%），网页断开钱包不等于取消链上 Approve，须在 #/revoke 或 #/scan「授权检查」撤销。",
           "sections": [
             [
               "一、自己 5 DAI 能注册普通域名，为什么有人在市场买别人的 .ailgns 域名？",
@@ -6097,7 +6285,7 @@
         },
         "en": {
           "title": ".ailgns Secondary Domain Value, AWAKE NFT Trading, Hashrate vs Burn Slots & Wallet Disconnect Guide",
-          "summary": "Standard .ailgns names register from 5 DAI/year (DAI or AiLGNS only), whereas the 10,000 capped Genesis domains sold out on 2026-11-21 and trade exclusively on the secondary market—carrying permanent Daily Oracle eligibility, Genesis check-in dividends, and reward burn utility. AWAKE NFT cards trade in the OTC third market (3% buyer fee) with on-chain IDs viewable at #/scan. PowerLedger DAI hashrate (00:00/12:00) differs from 11:59 fixed 500-LGNS burn slots (400/day), and disconnecting a DApp UI does not revoke ERC-20 approvals—audit approvals via #/scan.",
+          "summary": "Standard .ailgns names register from 5 DAI/year (DAI or AiLGNS only), while the 10,000 Genesis domains sold out on 2026-11-21 and trade on the secondary market. Since 2026-12-29, .ailgns Marketplace V2 (0x1d33577bcb069682968b080b235841daf58d7556) charges 2% to buyers and 4% to sellers (96% net), paired with V2 mixed sweep router 0x3ec3bc5683e3a3092264f543c98184832e015501 (up to 20/tx), while legacy V1 listings (0xcb36...9a7e) stay active at 3% buyer fee. Legacy Genesis dividends merged into Lucky Random Airdrop (#/lucky, requiring a bound .ailgns Primary Name). AWAKE NFT cards trade in the OTC third market (3% buyer fee), and UI disconnect does not revoke ERC-20 approvals—audit via #/revoke or #/scan.",
           "sections": [
             [
               "1. Why Buy a Secondary .ailgns Domain When Standard Names Cost 5 DAI/Year?",
@@ -6149,7 +6337,7 @@
         },
         "ko": {
           "title": ".ailgns 2차 시장 도메인 가치, AWAKE NFT 카드 거래, 해시레이트·소각 구분 및 지갑 연결 해제 백과",
-          "summary": "일반 .ailgns 도메인은 연 5 DAI부터 등록 가능(DAI/AiLGNS 결제)하지만, 1만 개 한정 제네시스 도메인은 2026-11-21 완판되어 2차 시장에서만 거래되며 제네시스 배당 및 예언가 영구 참여·수령 소각 자격을 가집니다. AWAKE NFT 카드는 OTC 3번째 마켓에서 거래되며(매수자 3% 수수료) 보유 ID는 #/scan 에서 조회합니다. 00:00/12:00 DAI 해시레이트와 11:59 500 LGNS 소각 400슬롯은 별개이며, DApp 연결 해제는 온체인 Approve 철회와 다릅니다.",
+          "summary": "일반 .ailgns 도메인은 연 5 DAI부터 등록 가능(DAI/AiLGNS 결제)하며 1만 개 한정 제네시스 도메인은 2026-11-21 완판되어 2차 시장에서만 거래됩니다. 2026-12-29부터 .ailgns 마켓 V2(0x1d33577bcb069682968b080b235841daf58d7556)는 매수 2%·매도 4% 공제(96% 실수령) 및 V2 혼합 스윕 라우터(0x3ec3bc5683e3a3092264f543c98184832e015501)를 지원하며 기존 V1 매물(매수 3%)과 공존합니다. 기존 창세 배당은 #/lucky 랜덤 에어드롭(유효 .ailgns 주 도메인 필수)으로 통합되었습니다. DApp 연결 해제는 온체인 Approve 철회와 다르므로 #/revoke 또는 #/scan 에서 철회해야 합니다.",
           "sections": [
             [
               "1. 연 5 DAI 직접 등록 대신 2차 시장에서 .ailgns 도메인을 사는 이유",
@@ -6201,7 +6389,7 @@
         },
         "hi": {
           "title": ".ailgns सेकेंडरी डोमेन मूल्य, AWAKE NFT कार्ड बिक्री, हैशरेट बनाम बर्न स्लॉट और वॉलेट डिस्कनेक्ट गाइड",
-          "summary": "सामान्य .ailgns डोमेन 5 DAI/वर्ष से पंजीकृत होते हैं (केवल DAI या AiLGNS द्वारा), लेकिन 10,000 सीमित जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं और अब केवल सेकेंडरी मार्केट में मिलते हैं—जिनमें जेनेसिस लाभांश, स्थायी डेली ओरेकल और रिवॉर्ड बर्न उपयोगिता है। AWAKE NFT कार्ड OTC तीसरे मार्केट में बिकते हैं (3% खरीदार शुल्क) और #/scan पर ID दिखती है। 00:00/12:00 DAI हैशरेट व 11:59 500-LGNS बर्न स्लॉट अलग हैं; UI डिस्कनेक्ट से ERC-20 अप्रूवल रद्द नहीं होता।",
+          "summary": "सामान्य .ailgns डोमेन 5 DAI/वर्ष से पंजीकृत होते हैं (केवल DAI या AiLGNS द्वारा), जबकि 10,000 जेनेसिस डोमेन 2026-11-21 को समाप्त हो चुके हैं और सेकेंडरी मार्केट में मिलते हैं। 29 दिसंबर 2026 से .ailgns मार्केट V2 (0x1d33577bcb069682968b080b235841daf58d7556) में खरीदार शुल्क 2% और विक्रेता 4% (96% नेट) व V2 मिक्स्ड स्वीप राउटर (0x3ec3bc5683e3a3092264f543c98184832e015501) लागू हुआ है, जबकि V1 ऑर्डर 3% पर सक्रिय हैं। पुराना जेनेसिस लाभांश #/lucky में विलय हो गया है (वैध .ailgns प्राइमरी डोमेन अनिवार्य)। UI डिस्कनेक्ट से ERC-20 अप्रूवल रद्द नहीं होता—#/revoke या #/scan से जांचें।",
           "sections": [
             [
               "1. 5 DAI में नया डोमेन मिलने पर भी लोग सेकेंडरी .ailgns डोमेन क्यों खरीदते हैं?",
