@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-30T22:17:16Z",
+  "updated_utc": "2026-12-31T14:49:45Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,30 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 196,
-  "total_glossary_terms": 120,
-  "total_security_threats": 66,
+  "total_articles": 200,
+  "total_glossary_terms": 122,
+  "total_security_threats": 68,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration",
+      "section": "basics",
+      "updated": "2026-12-31",
+      "title": "创世域名与普通域名不可升级边界、转赠重设主名字（「已被注册」误区）及跨钱包助记词导入百科",
+      "summary": "针对社区高频混淆问题，本文基于 https://ailgns.dev/#/names 合约逻辑系统整理三大规则：① 创世域名仅限全站前 10,000 枚按链上顺序永久编号的付费注册，普通域名无论注册多久均无法升级或改成创世域名，也无法直接使用限定创世主域名的抢算力自动发单与出金分销；② 买完或从其他钱包转赠/二级市场购入创世域名后，必须在「我的域名」分区打开该域名点「设为我的主名字」（0 平台费，仅极少 gasDAI），若误在「注册」搜索框输入该域名只会提示「已被注册」；③ 创世域名不会自动销毁，且同一组 EVM 助记词可直接跨 TP 与 OKX 钱包通用，切勿因无扫码功能而使用第三方二维码工具。",
+      "url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名 普通域名 升级 转赠 主名字 已被注册",
+        "买完创世域名在哪看 CTO 二级市场 主名字",
+        "TP 钱包助记词 导入欧易 老链助记词",
+        "ailgns Genesis vs regular domain upgrade primary name",
+        "Transferred Genesis domain already registered error fix",
+        "Import TokenPocket mnemonic to OKX wallet Anubis 6714",
+        "창세 도메인 일반 도메인 업그레이드 주 이름 재설정",
+        "जेनेसिस बनाम साधारण डोमेन प्राइमरी नाम और वॉलेट माइग्रेशन"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "genesis-power-assistants-ailgns-market-v2-and-rescue-shield",
@@ -982,6 +1002,26 @@
         "ailgns otc domain requirement",
         "아누비스 위안화 합법 출금 규칙",
         "अनुबिस युआन निकासी नियम"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration",
+      "section": "basics",
+      "updated": "2026-12-31",
+      "title": "Genesis vs Regular .ailgns Domains (No Upgrade Path), Primary Name Re-Binding After Transfers & Seed Migration Rules",
+      "summary": "Based on the .ailgns registry contract (0xbc408e9d7350967e7247c917a086cb4ece0ed988) at https://ailgns.dev/#/names: (1) only the first 10,000 sequential paid registrations are Genesis domains—regular domains cannot upgrade into Genesis and cannot access Genesis-only PowerLedger auto-relay tools; (2) transferred or marketplace-bought Genesis domains appear under the 'My Domains' tab and must be re-bound via 'Set as Primary Name' (typing an owned name into the 'Register' box falsely triggers 'Already Registered'); (3) Genesis domains do not auto-burn, and standard EVM BIP-39 mnemonics work across TP and OKX without QR scanning.",
+      "url": "https://lgnswiki.org/en/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名 普通域名 升级 转赠 主名字 已被注册",
+        "买完创世域名在哪看 CTO 二级市场 主名字",
+        "TP 钱包助记词 导入欧易 老链助记词",
+        "ailgns Genesis vs regular domain upgrade primary name",
+        "Transferred Genesis domain already registered error fix",
+        "Import TokenPocket mnemonic to OKX wallet Anubis 6714",
+        "창세 도메인 일반 도메인 업그레이드 주 이름 재설정",
+        "जेनेसिस बनाम साधारण डोमेन प्राइमरी नाम और वॉलेट माइग्रेशन"
       ]
     },
     {
@@ -1952,6 +1992,26 @@
     },
     {
       "lang": "ko",
+      "slug": "ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration",
+      "section": "basics",
+      "updated": "2026-12-31",
+      "title": "창세 도메인 대 일반 도메인 업그레이드 불가 경계, 양도 후 주 이름 재설정('이미 등록됨' 오해) 및 니모닉 지갑 이관 백과",
+      "summary": "https://ailgns.dev/#/names 컨트랙트(0xbc408e9d7350967e7247c917a086cb4ece0ed988) 기준 핵심 규칙 정리: ① 온체인 순번 선착순 10,000개만 창세 도메인이며 일반 도메인은 차액 지불 등으로 창세 업그레이드가 불가능합니다. ② 타 지갑 양도 또는 마켓 매수 후에는 '내 도메인(My Domains)' 탭에서 해당 도메인을 열어 '주 이름으로 설정'(플랫폼 수수료 0)을 눌러야 하며, '등록' 검색창에 입력하면 '이미 등록됨'이 표시됩니다. ③ 창세 도메인은 자동 소각되지 않으며 TP·폴리곤 EVM 니모닉은 OKX 지갑에 수동 입력으로 동일하게 연동됩니다.",
+      "url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名 普通域名 升级 转赠 主名字 已被注册",
+        "买完创世域名在哪看 CTO 二级市场 主名字",
+        "TP 钱包助记词 导入欧易 老链助记词",
+        "ailgns Genesis vs regular domain upgrade primary name",
+        "Transferred Genesis domain already registered error fix",
+        "Import TokenPocket mnemonic to OKX wallet Anubis 6714",
+        "창세 도메인 일반 도메인 업그레이드 주 이름 재설정",
+        "जेनेसिस बनाम साधारण डोमेन प्राइमरी नाम और वॉलेट माइग्रेशन"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "genesis-power-assistants-ailgns-market-v2-and-rescue-shield",
       "section": "trading",
       "updated": "2026-12-30",
@@ -2914,6 +2974,26 @@
         "ailgns otc domain requirement",
         "아누비스 위안화 합법 출금 규칙",
         "अनुबिस युआन निकासी नियम"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration",
+      "section": "basics",
+      "updated": "2026-12-31",
+      "title": "जेनेसिस बनाम साधारण .ailgns डोमेन (अपग्रेड सीमा), ट्रांसफर के बाद प्राइमरी नाम बाइंडिंग और सीड माइग्रेशन नियम",
+      "summary": "https://ailgns.dev/#/names कॉन्ट्रैक्ट (0xbc408e9d7350967e7247c917a086cb4ece0ed988) के अनुसार: (1) केवल पहले 10,000 सशुल्क पंजीकरण ही जेनेसिस डोमेन हैं—साधारण डोमेन कभी भी जेनेसिस में अपग्रेड नहीं हो सकते और न ही जेनेसिस-विशेष ऑटो-स्नाइप का उपयोग कर सकते हैं; (2) ट्रांसफर या मार्केट से खरीदे गए जेनेसिस डोमेन 'My Domains' टैब में दिखते हैं और वहां जाकर 'Set as Primary Name' (0 प्लेटफ़ॉर्म शुल्क) करना अनिवार्य है; (3) जेनेसिस डोमेन अपने आप बर्न नहीं होते और TP/Polygon का EVM सीड वाक्यांश OKX वॉलेट में मैन्युअल रूप से समान 0x पते पर काम करता है।",
+      "url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名 普通域名 升级 转赠 主名字 已被注册",
+        "买完创世域名在哪看 CTO 二级市场 主名字",
+        "TP 钱包助记词 导入欧易 老链助记词",
+        "ailgns Genesis vs regular domain upgrade primary name",
+        "Transferred Genesis domain already registered error fix",
+        "Import TokenPocket mnemonic to OKX wallet Anubis 6714",
+        "창세 도메인 일반 도메인 업그레이드 주 이름 재설정",
+        "जेनेसिस बनाम साधारण डोमेन प्राइमरी नाम और वॉलेट माइग्रेशन"
       ]
     },
     {

@@ -866,6 +866,20 @@
           "name": "Asset Rescue Shield (#/rescue-check)",
           "description": "Zero-private-key read-only diagnostic and recovery queue at ailgns.dev/rescue-check for Anubis wallets hit by malicious EIP-7702 sweepers: >=500 DAI recoverable net value threshold, 0 fee on failure, and 70% owner clean-EOA / 30% platform split of net profit after actual gas.",
           "url": "https://lgnswiki.org/en/glossary/#rescue-check-7702-shield"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "primary-name-binding-reset",
+          "name": "Primary Name Binding Reset",
+          "description": "Automatic clearing of an address's Primary Name pointer when a .ailgns NFT transfers between wallets or enters marketplace escrow; the receiving wallet must re-bind 'Set as Primary Name' (0 platform fee) under My Domains to pass Genesis PowerLedger and airdrop checks.",
+          "url": "https://lgnswiki.org/en/glossary/#primary-name-binding-reset"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "gasdai-vs-erc20-dai",
+          "name": "Native gasDAI vs ERC-20 DAI",
+          "description": "The two DAI representations on Anubis Chain (ID 6714): native gasDAI (shown as DAI in wallets) pays on-chain transaction gas fees, whereas ERC-20 DAI (0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14) powers OTC fills, token approvals, and standard ERC-20 transfers.",
+          "url": "https://lgnswiki.org/en/glossary/#gasdai-vs-erc20-dai"
         }
       ]
     }

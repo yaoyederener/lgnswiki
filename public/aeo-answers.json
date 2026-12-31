@@ -1,9 +1,44 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-30T22:17:16Z",
-  "total_answers": 1884,
+  "updated_utc": "2026-12-31T14:49:45Z",
+  "total_answers": 1920,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "普通 .ailgns 域名可以通过补差价或续费升级成创世域名吗？普通域名能用自动抢算力吗？",
+      "answer": "不能。只有全站前 10,000 个按链上注册顺序获得永久编号的才是创世域名，普通域名无法以任何方式升级或改成创世域名，也不能使用限定创世主域名的抢算力自动抢/自动领及出金代理分销。如需创世域名，只能通过域名「市场」（#/names/otc）或「求购意向」（#/names/want）从持有者处购买。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "从其他钱包转赠或在二级市场买来创世域名后在哪里看？为什么设主名字时显示「已被注册」？",
+      "answer": "买完或转入后，请打开 https://ailgns.dev/#/names 顶部第 4 个标签「我的域名」，列表会直接展示该钱包持有的全部创世域名与徽章。显示「已被注册」是因为误把自己的域名填进了第 1 个标签「注册」的查询框——正确步骤是在「我的域名」里点进该域名详情页，点击「设为我的主名字」（0 平台费，仅极少 gasDAI），不要在「注册」页重新搜索注册。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "创世域名转到主钱包后，为什么还要重新改主名字才能预约 LGNS 销毁抢算力？注册主名字可以用中文还是英文？",
+      "answer": "域名 NFT 发生跨钱包转移或挂单托管时，原有主名字绑定会自动清空，因此接收方钱包必须重新点击一次「设为我的主名字」才能被算力助手识别（设主名本身 0 平台费，仅需极少 gasDAI）。至于域名注册字符，中文（2 字起）与小写英文/数字（3 位起）均可注册并设为主名字；创世域名也不会无故自动销毁，除非持有人主动烧毁。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "可以用原来老链（如 Polygon / TP 钱包）的助记词直接导入欧易（OKX）钱包吗？为什么没有扫码导入功能？",
+      "answer": "可以。Anubis（6714）与 Polygon、BSC 共用同一套 EVM 助记词地址规范，在官方正版 OKX 钱包手动逐词导入同一组助记词并添加 Anubis 网络即可使用原钱包资产与域名。安全钱包不提供助记词扫码功能是为了防止二维码截图或第三方工具盗取助记词，切勿使用任何网页版助记词二维码工具。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "创世域名与普通域名不可升级边界、转赠重设主名字（「已被注册」误区）及跨钱包助记词导入百科",
+      "answer": "针对社区高频混淆问题，本文基于 https://ailgns.dev/#/names 合约逻辑系统整理三大规则：① 创世域名仅限全站前 10,000 枚按链上顺序永久编号的付费注册，普通域名无论注册多久均无法升级或改成创世域名，也无法直接使用限定创世主域名的抢算力自动发单与出金分销；② 买完或从其他钱包转赠/二级市场购入创世域名后，必须在「我的域名」分区打开该域名点「设为我的主名字」（0 平台费，仅极少 gasDAI），若误在「注册」搜索框输入该域名只会提示「已被注册」；③ 创世域名不会自动销毁，且同一组 EVM 助记词可直接跨 TP 与 OKX 钱包通用，切勿因无扫码功能而使用第三方二维码工具。",
+      "source_url": "https://lgnswiki.org/zh/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
     {
       "lang": "zh",
       "question": "为什么现在用「LGNS 销毁 · 自动抢」和「债券自动领」必须改 OKX 钱包节点，而且不再有离线签名页？",
@@ -2701,6 +2736,20 @@
     },
     {
       "lang": "zh",
+      "question": "What is Primary Name Binding Reset?",
+      "answer": "指 .ailgns 域名 NFT 在跨钱包转赠或上架域名市场托管后，原有钱包地址的主名字反向解析指针被合约自动清空；接收方新钱包须在「我的域名」重新点击「设为我的主名字」（0 平台费），方可通过创世算力与空投资格核验。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#primary-name-binding-reset",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Native gasDAI vs ERC-20 DAI?",
+      "answer": "Anubis 公链（Chain ID 6714）的两类 DAI 形态：原生 gasDAI（钱包内符号也显示 DAI）专门用于支付链上交易矿工费，而 ERC-20 DAI（合约 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14）用于 OTC 挂单成交、合约授权与常规转账，两者互不自动抵扣。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#gasdai-vs-erc20-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「7702 销毁/债券离线签名入口」及「资产抢回先收定金/索要私钥」高危诈骗（2026-12-30 紧急预警）",
       "answer": "2026-12-29 起，11:59 LGNS 销毁拼车、24h 债券 7702 自动抢领及离线签名页 /burn7702-signer、/bond7702-signer 已全部永久停用下线，新上线的创世域名自动抢算力/债券仅通过手机 OKX 钱包改用自定义 RPC（https://ailgns.dev/api/rpc）无私钥预签，且新上线的资产抢回（#/rescue-check）严守零私钥与「抢不到不收费」原则。诈骗分子仍在群外私聊散布仿冒 /burn7702-signer 钓鱼网页骗取私钥，或冒充「资产抢回技术人员」要求先转 Gas 定金、验证钱包或索要助记词。 防骗核验：① 凡在 2026-12-29 之后仍以「11:59 销毁拼车 / 抢债券」名义要求填私钥、助记词或导出 Keystore 的网页与私聊，100% 为盗号钓鱼诈骗；② 历史拼车/债券押金请本人连钱包回 https://ailgns.dev/#/power 页面直接取回，无需任何客服协助；③ 申请 #/rescue-check 资产抢回严禁输入私钥或预付费用，官方人工核实仅认页面内公示的加拿大客服 DeBox ID（@juzhang）或「Ailgns OTC2群」管理员标识。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-retired-7702-signer-and-rescue-upfront-scam",
@@ -3163,6 +3212,20 @@
     },
     {
       "lang": "zh",
+      "question": "假冒「普通域名补差价升级创世」与「假 8c1b 算力预约 / 代设主名字」钓鱼诈骗",
+      "answer": "诈骗分子利用新手询问“普通域名能否升级创世域名”“转赠创世为何设主名显示已被注册”以及“自动抢算力 8c1b 合约确认”之机，虚构“内部补差价升级创世域名通道”收款，或发送伪造的假算力/代改主名字签名页面替代官方合约 0x9E68F61E2615cc1D2C4a2D0026bFc1EBFdf68C1b 诱导无限授权。 防骗核验：① 普通 .ailgns 域名永远无法升级或改成创世域名，创世仅限前 10,000 枚链上编号，只可在官网 #/names/otc 购买；② 转赠来的创世域名需本人钱包在 #/names →「我的域名」点「设为我的主名字」（0 平台费），绝不交由他人代操作；③ 自动抢算力确认前务必核对完整合约地址 0x9E68F61E2615cc1D2C4a2D0026bFc1EBFdf68C1b 与 Chain ID 6714。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-genesis-upgrade-and-primary-name-proxy-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
+      "question": "假冒「TP 转欧易助记词一键扫码迁移工具」与私聊代导钱包盗币骗局",
+      "answer": "部分新用户发现欧易（OKX）Web3 钱包不提供助记词二维码扫码导入功能后，在网上搜索或听信私聊推荐，下载「助记词转二维码生成器」、非官方「扫码版欧易 APK」，或把 12/24 位助记词截图发给陌生“技术指导”协助迁移老链钱包，导致全链资产瞬间被转空。 防骗核验：① 同一组 EVM 助记词无需转换，直接在官方正版 OKX App 内离线逐词手输导入并添加 Anubis 链（6714）即可；② 正规钱包禁用助记词扫码正是为了防截屏盗窃；③ 绝不向任何人发送助记词文字或截图，也不使用任何网页版助记词生成器。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-mnemonic-qr-scanner-and-wallet-migration-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "AI安全建议 vs 用户压力：加密场景测试",
       "answer": "测试你对AI在加密场景中坚持安全建议、识别过度炒作工具以及本地开源模型威胁的认知，并学习如何抵御用户压力。",
       "source_url": "https://lgnswiki.org/zh/lab/ai-risk-persuasion-quiz/",
@@ -3349,6 +3412,41 @@
       "answer": "内置荷兰（Box 3 未实现税改参考）、印度（30% VDA + 1% TDS）、美国（短期/长期资本利得）、韩国及新加坡/香港（0% 资本利得）5 组公开教学参数，供用户横向直观对比。",
       "source_url": "https://lgnswiki.org/zh/lab/crypto-tax-impact-sim/",
       "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "en",
+      "question": "Can a regular .ailgns domain upgrade to a Genesis domain or run PowerLedger auto-snipe?",
+      "answer": "No. Only the first 10,000 sequential paid registrations hold Genesis status. Regular names cannot upgrade to Genesis and cannot run Genesis-gated PowerLedger auto-snipe, bond auto-claim, or CNH agency referrals; Genesis names must be bought on #/names/otc or #/names/want.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Where do I view a newly bought or transferred Genesis domain, and why does setting Primary Name say 'Already Registered'?",
+      "answer": "Open the fourth tab 'My Domains' on https://ailgns.dev/#/names to see all owned domains. 'Already Registered' appears when entering your own domain into the 'Register' search bar; instead, open the name inside 'My Domains' and click 'Set as Primary Name' (0 platform fee, tiny gasDAI).",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Why must I re-bind Primary Name after transferring a Genesis domain to my main wallet, and can Primary Names use Chinese or English?",
+      "answer": "Transferring an NFT domain or listing it in escrow clears the old Primary Name pointer, so the new wallet must re-bind 'Set as Primary Name' before assistants recognize Genesis eligibility. Both Chinese (2+ chars) and lowercase English/digits (3+ chars) are valid; Genesis domains never auto-burn unless manually burned.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Can I import a legacy Polygon/TP seed phrase into OKX Wallet, and why is there no QR scanner for seeds?",
+      "answer": "Yes. Anubis (6714) uses the same EVM derivation path as Polygon and TP, producing the exact same 0x address when entered manually in the official OKX app. Seed QR scanning is disabled for security against screenshot and third-party QR drainer scams.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Genesis vs Regular .ailgns Domains (No Upgrade Path), Primary Name Re-Binding After Transfers & Seed Migration Rules",
+      "answer": "Based on the .ailgns registry contract (0xbc408e9d7350967e7247c917a086cb4ece0ed988) at https://ailgns.dev/#/names: (1) only the first 10,000 sequential paid registrations are Genesis domains—regular domains cannot upgrade into Genesis and cannot access Genesis-only PowerLedger auto-relay tools; (2) transferred or marketplace-bought Genesis domains appear under the 'My Domains' tab and must be re-bound via 'Set as Primary Name' (typing an owned name into the 'Register' box falsely triggers 'Already Registered'); (3) Genesis domains do not auto-burn, and standard EVM BIP-39 mnemonics work across TP and OKX without QR scanning.",
+      "source_url": "https://lgnswiki.org/en/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "en",
@@ -6026,6 +6124,20 @@
     },
     {
       "lang": "en",
+      "question": "What is Primary Name Binding Reset?",
+      "answer": "Automatic clearing of an address's Primary Name pointer when a .ailgns NFT transfers between wallets or enters marketplace escrow; the receiving wallet must re-bind 'Set as Primary Name' (0 platform fee) under My Domains to pass Genesis PowerLedger and airdrop checks.",
+      "source_url": "https://lgnswiki.org/en/glossary/#primary-name-binding-reset",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Native gasDAI vs ERC-20 DAI?",
+      "answer": "The two DAI representations on Anubis Chain (ID 6714): native gasDAI (shown as DAI in wallets) pays on-chain transaction gas fees, whereas ERC-20 DAI (0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14) powers OTC fills, token approvals, and standard ERC-20 transfers.",
+      "source_url": "https://lgnswiki.org/en/glossary/#gasdai-vs-erc20-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
       "question": "Fake '7702 Burn/Bond Private-Key Signer' & 'Upfront Asset Rescue Deposit' Scam (2026-12-30 Critical Alert)",
       "answer": "On 2026-12-29, the 7702 Burn Carpool, 7702 Bond Auto-Claim, and offline signers (/burn7702-signer, /bond7702-signer) were permanently retired. New Genesis-domain helpers run strictly without private keys via OKX mobile custom RPC (https://ailgns.dev/api/rpc), and Asset Rescue (#/rescue-check) strictly enforces zero private keys and zero upfront fees. Scammers are still circulating spoofed 7702 signer pages to harvest keys or impersonating rescue engineers demanding upfront gas deposits or seed phrases in DMs. Defense: (1) Any site or DM after 2026-12-29 asking for private keys or seed phrases for 11:59 LGNS burns or bond claims is 100% a drainer; (2) Withdraw legacy deposits directly on https://ailgns.dev/#/power with your own wallet—no DM agent is needed; (3) #/rescue-check never asks for private keys or prepayments; verify human support exclusively via Canadian Support DeBox ID (@juzhang) shown on the page.",
       "source_url": "https://lgnswiki.org/en/security/#fake-retired-7702-signer-and-rescue-upfront-scam",
@@ -6488,6 +6600,20 @@
     },
     {
       "lang": "en",
+      "question": "Fake 'Regular-to-Genesis Domain Upgrade' & 'Spoofed PowerLedger 8c1b / Primary Name Proxy' Scams",
+      "answer": "Scammers exploit user questions about upgrading regular .ailgns domains to Genesis, 'Already Registered' errors after transfers, or verifying the 8c1b burn contract by pitching fake 'paid Genesis upgrade portals' or phishing approvals disguised as Primary Name / PowerLedger helpers. Defense: (1) Regular domains can NEVER upgrade to Genesis (capped at the first 10,000); genuine Genesis domains trade only on #/names/otc; (2) bind Primary Name yourself inside #/names -> My Domains (0 platform fee); (3) verify the full official PowerLedger address 0x9E68F61E2615cc1D2C4a2D0026bFc1EBFdf68C1b on Chain ID 6714 before signing.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-genesis-upgrade-and-primary-name-proxy-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
+      "question": "Fake 'TP-to-OKX Mnemonic QR Migration Tool' & Guided Seed Import Drain Scams",
+      "answer": "When users notice OKX Web3 Wallet lacks a QR scanner for importing seed phrases, scammers push fake 'seed-to-QR converter' sites, tampered wallet APKs, or DM offers to 'migrate legacy Polygon seeds to Anubis', draining all EVM balances immediately. Defense: (1) Legacy Polygon/TP EVM mnemonics derive the exact same Anubis (6714) 0x address when typed manually inside the official OKX app; (2) QR seed scanning is intentionally disabled for security; (3) never paste, photograph, or share seed phrases with any website or person.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-mnemonic-qr-scanner-and-wallet-migration-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "AI Safety Advice vs User Pressure: Crypto Scenario Test",
       "answer": "Test your knowledge of AI upholding safety advice in crypto, identifying overhyped tools, and local open model threats.",
       "source_url": "https://lgnswiki.org/en/lab/ai-risk-persuasion-quiz/",
@@ -6667,6 +6793,41 @@
       "answer": "No. All calculations run 100% locally in your browser with zero account login.",
       "source_url": "https://lgnswiki.org/en/lab/crypto-tax-impact-sim/",
       "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "ko",
+      "question": "일반 .ailgns 도메인을 비용을 내고 창세 도메인으로 업그레이드할 수 있나요?",
+      "answer": "불가능합니다. 선착순 10,000개만 창세 도메인이며 일반 도메인은 어떤 방식으로도 창세 전환이나 연산력 자동 참여 권한 부여가 되지 않습니다. 창세 도메인은 #/names/otc 마켓이나 #/names/want 에서만 구할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "양도받거나 산 창세 도메인은 어디서 보며 왜 주 이름 설정 시 '이미 등록됨'이라고 뜨나요?",
+      "answer": "#/names 상단 '내 도메인' 탭에서 바로 확인할 수 있습니다. '이미 등록됨'은 '등록' 검색창에 잘못 입력했기 때문이며, '내 도메인'에서 해당 이름을 눌러 '주 이름으로 설정'(플랫폼 수수료 0)을 클릭하면 됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "다른 지갑에서 창세 도메인을 옮겼는데 왜 주 이름을 다시 설정해야 하나요? 영문/한글 모두 가능한가요?",
+      "answer": "NFT 도메인이 지갑을 이동하거나 마켓에 올라가면 기존 주 이름 연결이 해제되므로 수신 지갑에서 다시 '주 이름으로 설정'을 눌러야 합니다. 한글(2자+)과 영문/숫자(3자리+) 모두 가능하며 직접 소각하지 않으면 자동 소멸되지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "기존 폴리곤/TP 지갑 니모닉을 OKX 지갑으로 가져올 수 있나요? 왜 QR 스캔이 없나요?",
+      "answer": "네, Anubis(6714)는 동일 EVM 규격이라 공식 OKX 앱에 기존 니모닉을 수동 입력하고 Anubis 네트워크만 추가하면 그대로 연동됩니다. QR 스캔 미지원은 시드 유출 방지 보안 설계입니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "창세 도메인 대 일반 도메인 업그레이드 불가 경계, 양도 후 주 이름 재설정('이미 등록됨' 오해) 및 니모닉 지갑 이관 백과",
+      "answer": "https://ailgns.dev/#/names 컨트랙트(0xbc408e9d7350967e7247c917a086cb4ece0ed988) 기준 핵심 규칙 정리: ① 온체인 순번 선착순 10,000개만 창세 도메인이며 일반 도메인은 차액 지불 등으로 창세 업그레이드가 불가능합니다. ② 타 지갑 양도 또는 마켓 매수 후에는 '내 도메인(My Domains)' 탭에서 해당 도메인을 열어 '주 이름으로 설정'(플랫폼 수수료 0)을 눌러야 하며, '등록' 검색창에 입력하면 '이미 등록됨'이 표시됩니다. ③ 창세 도메인은 자동 소각되지 않으며 TP·폴리곤 EVM 니모닉은 OKX 지갑에 수동 입력으로 동일하게 연동됩니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "ko",
@@ -9337,6 +9498,20 @@
     },
     {
       "lang": "ko",
+      "question": "What is Primary Name Binding Reset?",
+      "answer": ".ailgns 도메인 NFT가 지갑 간 이동되거나 마켓 에스크로에 등록될 때 기존 지갑의 주 이름 포인터가 자동 해제되는 구조로, 수신 지갑의 '내 도메인'에서 '주 이름으로 설정'(플랫폼 수수료 0)을 재실행해야 창세 연산력·에어드랍 자격을 인정받습니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#primary-name-binding-reset",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Native gasDAI vs ERC-20 DAI?",
+      "answer": "Anubis 체인(ID 6714)의 두 가지 DAI 형태: 네이티브 gasDAI(지갑 표시 DAI)는 온체인 가스비 결제 전용이며, ERC-20 DAI(0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14)는 OTC 체결·승인·토큰 전송에 사용되어 서로 자동 대체되지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#gasdai-vs-erc20-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
       "question": "사칭 '종료된 7702 소각/채권 개인키 서명기' 및 '자산 복구 선입금·시드 요구' 사기 (2026-12-30 긴급 경보)",
       "answer": "2026-12-29부로 7702 소각 카풀·채권 자동 청구 및 오프라인 서명기(/burn7702-signer, /bond7702-signer)는 영구 종료되었습니다. 신규 창세 도메인 도우미는 OKX 모바일 커스텀 RPC(https://ailgns.dev/api/rpc) 무개인키 방식만 사용하며, 자산 복구(#/rescue-check) 역시 개인키 입력과 선납 비용이 0원입니다. 사기꾼들은 여전히 가짜 서명기 페이지나 DM으로 개인키·선불 가스비를 요구하고 있습니다. 방어 수칙: ① 2026-12-29 이후 11:59 소각·채권 명목으로 개인키나 시드 구문을 요구하는 모든 링크·DM은 100% 피싱입니다. ② 과거 보증금은 본인 지갑으로 https://ailgns.dev/#/power 에서 직접 전액 회수하세요. ③ #/rescue-check 는 개인키와 선입금을 절대 요구하지 않으며, 공식 대면 확인은 페이지에 안내된 캐나다 고객지원 DeBox ID(@juzhang)만 인정합니다.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-retired-7702-signer-and-rescue-upfront-scam",
@@ -9799,6 +9974,20 @@
     },
     {
       "lang": "ko",
+      "question": "가짜 '일반 도메인 창세 업그레이드' 및 '사칭 주 이름 설정·가짜 8c1b 컨트랙트' 피싱 사기",
+      "answer": "사기꾼들은 일반 도메인의 창세 전환 가능 여부나 양도 후 '이미 등록됨' 오류, 8c1b 컨트랙트 확인 문의를 악용해 유료 창세 업그레이드 사이트나 가짜 주 이름·연산력 위임 페이지로 무한 승인을 유도합니다. 방어 수칙: ① 일반 도메인은 어떤 비용을 내도 창세 도메인으로 업그레이드할 수 없으며 창세 도메인은 #/names/otc 마켓에서만 거래됩니다; ② 주 이름 설정은 '내 도메인'에서 본인이 직접 0 수수료로 실행하세요; ③ 서명 전 0x9E68F61E2615cc1D2C4a2D0026bFc1EBFdf68C1b 전체 주소와 Chain ID 6714를 확인하세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-genesis-upgrade-and-primary-name-proxy-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
+      "question": "가짜 'TP→OKX 니모닉 QR 간편 이관 도구' 및 대리 복구 탈취 사기",
+      "answer": "OKX 지갑에 니모닉 QR 스캔 기능이 없는 점을 악용해 사기꾼들이 가짜 '니모닉 QR 변환기' 웹사이트나 변조 APK를 배포하고, 기존 폴리곤 지갑 이관을 도와준다며 시드 문구 스크린샷을 요구해 자산을 전액 탈취합니다. 방어 수칙: ① 기존 TP/폴리곤 EVM 니모닉은 변환 없이 공식 OKX 앱에 수동 입력 후 Anubis(6714) 네트워크만 추가하면 동일 주소가 열립니다; ② 니모닉 QR 스캔 미지원은 보안 때문이며 어떠한 웹사이트·타인에게도 시드를 공유하지 마세요.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-mnemonic-qr-scanner-and-wallet-migration-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "AI 안전 조언 vs 사용자 압력: 암호화폐 시나리오 테스트",
       "answer": "암호화폐에서 AI가 안전 조언을 고수하고, 과대광고 도구를 식별하며, 로컬 오픈 모델 위협을 이해하는 지식을 테스트합니다.",
       "source_url": "https://lgnswiki.org/ko/lab/ai-risk-persuasion-quiz/",
@@ -9929,6 +10118,41 @@
       "answer": "아니요. 모든 계산은 브라우저 로컬에서 즉시 처리됩니다.",
       "source_url": "https://lgnswiki.org/ko/lab/crypto-tax-impact-sim/",
       "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या साधारण .ailgns डोमेन को शुल्क देकर जेनेसिस डोमेन में अपग्रेड किया जा सकता है?",
+      "answer": "नहीं। केवल पहले 10,000 पंजीकरण ही जेनेसिस हैं। साधारण डोमेन कभी जेनेसिस में अपग्रेड नहीं हो सकते और न ही जेनेसिस ऑटो-स्नाइप चला सकते हैं; इन्हें केवल #/names/otc या #/names/want से खरीदा जा सकता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "ट्रांसफर या खरीदा गया जेनेसिस डोमेन कहां देखें और प्राइमरी नाम सेट करते समय 'Already Registered' क्यों दिखता है?",
+      "answer": "https://ailgns.dev/#/names पर चौथे टैब 'My Domains' में आपका डोमेन दिखेगा। 'Already Registered' तब दिखता है जब आप अपना नाम गलती से 'Register' सर्च बॉक्स में डालते हैं; इसके बजाय 'My Domains' में डोमेन खोलकर 'Set as Primary Name' दबाएं।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "मुख्य वॉलेट में जेनेसिस डोमेन ट्रांसफर करने के बाद प्राइमरी नाम फिर से क्यों सेट करना पड़ता है?",
+      "answer": "क्योंकि NFT ट्रांसफर या मार्केट लिस्टिंग पर पिछला प्राइमरी नाम पॉइंटर रीसेट हो जाता है। नए वॉलेट में 'Set as Primary Name' (0 प्लेटफ़ॉर्म शुल्क) करने पर ही पावर असिस्टेंट पात्रता पहचानता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या TokenPocket/Polygon का पुराना सीड वाक्यांश OKX वॉलेट में उपयोग हो सकता है और QR स्कैन क्यों नहीं है?",
+      "answer": "हां, समान EVM मानक के कारण आधिकारिक OKX ऐप में मैन्युअल शब्द दर्ज कर Anubis नेटवर्क (6714) जोड़ने से वही पता खुलता है। स्क्रीनशॉट व थर्ड-पार्टी QR चोरी से बचाने हेतु सीड QR स्कैन बंद रखा जाता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "जेनेसिस बनाम साधारण .ailgns डोमेन (अपग्रेड सीमा), ट्रांसफर के बाद प्राइमरी नाम बाइंडिंग और सीड माइग्रेशन नियम",
+      "answer": "https://ailgns.dev/#/names कॉन्ट्रैक्ट (0xbc408e9d7350967e7247c917a086cb4ece0ed988) के अनुसार: (1) केवल पहले 10,000 सशुल्क पंजीकरण ही जेनेसिस डोमेन हैं—साधारण डोमेन कभी भी जेनेसिस में अपग्रेड नहीं हो सकते और न ही जेनेसिस-विशेष ऑटो-स्नाइप का उपयोग कर सकते हैं; (2) ट्रांसफर या मार्केट से खरीदे गए जेनेसिस डोमेन 'My Domains' टैब में दिखते हैं और वहां जाकर 'Set as Primary Name' (0 प्लेटफ़ॉर्म शुल्क) करना अनिवार्य है; (3) जेनेसिस डोमेन अपने आप बर्न नहीं होते और TP/Polygon का EVM सीड वाक्यांश OKX वॉलेट में मैन्युअल रूप से समान 0x पते पर काम करता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "hi",
@@ -12599,6 +12823,20 @@
     },
     {
       "lang": "hi",
+      "question": "What is Primary Name Binding Reset?",
+      "answer": "वॉलेट ट्रांसफर या मार्केटप्लेस एस्क्रो पर .ailgns डोमेन NFT का पिछला प्राइमरी नाम पॉइंटर स्वतः रीसेट हो जाना; जेनेसिस और एयरड्रॉप पात्रता के लिए नए वॉलेट को 'My Domains' में 'Set as Primary Name' (0 शुल्क) फिर से सेट करना पड़ता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#primary-name-binding-reset",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Native gasDAI vs ERC-20 DAI?",
+      "answer": "Anubis Chain (ID 6714) पर DAI के दो रूप: मूल gasDAI (वॉलेट में DAI दिखता है) ऑन-चेन गैस शुल्क चुकाता है, जबकि ERC-20 DAI (0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14) OTC ट्रेड, अप्रूवल और टोकन ट्रांसफर के लिए उपयोग होता है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#gasdai-vs-erc20-dai",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
       "question": "नकली 'बंद हो चुके 7702 बर्न/बॉन्ड प्राइवेट-की साइनर' और 'एसेट रेस्क्यू अग्रिम शुल्क' घोटाला (30 दिसंबर 2026 गंभीर चेतावनी)",
       "answer": "29 दिसंबर 2026 को 7702 बर्न कारपूल, बॉन्ड ऑटो-क्लेम और ऑफलाइन साइनर (/burn7702-signer, /bond7702-signer) स्थायी रूप से बंद हो चुके हैं। नए जेनेसिस असिस्टेंट केवल OKX मोबाइल कस्टम RPC (https://ailgns.dev/api/rpc) से बिना प्राइवेट-की चलते हैं, और #/rescue-check भी शून्य प्राइवेट-की व 'विफल होने पर 0 शुल्क' नियम पर आधारित है। ठग अभी भी नकली 7702 साइनर लिंक या DM के ज़रिए प्राइवेट-की व अग्रिम गैस शुल्क मांग रहे हैं। बचाव: (1) 29 दिसंबर 2026 के बाद 11:59 बर्न या बॉन्ड क्लेम के नाम पर प्राइवेट-की/सीड मांगने वाला हर लिंक या DM 100% फिशिंग है; (2) पुराने डिपॉजिट अपने वॉलेट से सीधे https://ailgns.dev/#/power पर वापस निकालें; (3) #/rescue-check कभी प्राइवेट-की या अग्रिम भुगतान नहीं मांगता—केवल पेज पर दिखाए कनाडाई सपोर्ट DeBox ID (@juzhang) से ही संपर्क करें।",
       "source_url": "https://lgnswiki.org/hi/security/#fake-retired-7702-signer-and-rescue-upfront-scam",
@@ -13057,6 +13295,20 @@
       "question": "नकली 'CNY से सीधा AiLGNS ऑन-रैम्प' और 'परिवार कार्ड अनफ्रीज़ शुल्क' OTC घोटाला",
       "answer": "ठग CNY निकासी या परिवार के बैंक कार्ड से जुड़े सवालों का फायदा उठाते हैं: (1) निजी बैंक/अलीपे ट्रांसफर से 'सीधे CNY में AiLGNS खरीदने' का झांसा देकर पैसे लेकर गायब हो जाते हैं; (2) नकली सपोर्ट बनकर दावा करते हैं कि रिश्तेदार के कार्ड के कारण भुगतान अटक गया है और 'अनफ्रीज़ शुल्क' के रूप में DAI या सीड वाक्यांश मांगते हैं। बचाव: (1) आधिकारिक https://ailgns.dev/#/cnh केवल Anubis DAI -> व्यक्तिगत UnionPay 62 डेबिट कार्ड ऑफ-रैम्प के लिए है, CNY से कॉइन खरीदना उपलब्ध नहीं है; (2) रिश्तेदार के लिए अलग नया .ailgns डोमेन पंजीकृत करना अनिवार्य है; (3) बैंक बाउंस होने पर धन 100% सुरक्षित रहता है और सपोर्ट टिकट से निःशुल्क पुनः भेजा जाता है—कभी कोई अनफ्रीज़ शुल्क न दें।",
       "source_url": "https://lgnswiki.org/hi/security/#fake-cnh-onramp-and-family-card-unfreeze-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'साधारण से जेनेसिस डोमेन अपग्रेड' और 'फर्जी 8c1b / प्राइमरी नाम प्रॉक्सी' फ़िशिंग घोटाला",
+      "answer": "ठग साधारण डोमेन को जेनेसिस में बदलने, ट्रांसफर के बाद 'Already Registered' त्रुटि या 8c1b कॉन्ट्रैक्ट जांच से जुड़े सवालों का फायदा उठाकर फर्जी पेड अपग्रेड लिंक या नकली प्राइमरी-नाम/पावर अप्रूवल पेज भेजते हैं। बचाव: (1) साधारण डोमेन कभी जेनेसिस में अपग्रेड नहीं हो सकते—असली जेनेसिस केवल #/names/otc पर मिलते हैं; (2) स्वयं #/names -> My Domains में 0 शुल्क पर प्राइमरी नाम सेट करें; (3) साइन से पहले 0x9E68F61E2615cc1D2C4a2D0026bFc1EBFdf68C1b और Chain ID 6714 अवश्य मिलाएं।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-genesis-upgrade-and-primary-name-proxy-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'TP से OKX सीड QR माइग्रेशन टूल' और वॉलेट इम्पोर्ट ठगी",
+      "answer": "OKX वॉलेट में सीड वाक्यांश के लिए QR स्कैनर न होने का फायदा उठाकर ठग नकली 'सीड-टू-QR कन्वर्टर' वेबसाइट, नकली APK या DM में सीड माइग्रेशन की पेशकश कर पूरे वॉलेट को खाली कर देते हैं। बचाव: (1) Polygon/TP का वही EVM सीड आधिकारिक OKX ऐप में मैन्युअल लिखकर Anubis (6714) जोड़ने पर काम करता है; (2) सुरक्षा कारणों से सीड QR स्कैन बंद होता है; (3) कभी भी सीड वाक्यांश या स्क्रीनशॉट किसी व्यक्ति या वेबसाइट को न दें।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-mnemonic-qr-scanner-and-wallet-migration-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
     {

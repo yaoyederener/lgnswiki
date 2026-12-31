@@ -960,6 +960,22 @@
       "en": "Zero-private-key read-only diagnostic and recovery queue at ailgns.dev/rescue-check for Anubis wallets hit by malicious EIP-7702 sweepers: >=500 DAI recoverable net value threshold, 0 fee on failure, and 70% owner clean-EOA / 30% platform split of net profit after actual gas.",
       "ko": "악성 EIP-7702 탈취 피해를 입은 Anubis 지갑용 무개인키 읽기 전용 복구 채널(ailgns.dev/rescue-check): 예상 순회수 가치 >=500 DAI 시 접수 가능하며, 실패 시 0 수수료, 성공 시 실사용 가스 공제 후 순수익 70%(원소유자)/30%(플랫폼) 배분.",
       "hi": "दुर्भावनापूर्ण EIP-7702 से प्रभावित Anubis वॉलेट के लिए बिना प्राइवेट-की वाला रीड-ओनली रेस्क्यू पोर्टल (ailgns.dev/rescue-check): >=500 DAI रिकवरी सीमा, विफल पर 0 शुल्क, और सफलता पर गैस के बाद 70% मालिक / 30% प्लेटफ़ॉर्म बंटवारा।"
+    },
+    {
+      "id": "primary-name-binding-reset",
+      "term": "Primary Name Binding Reset",
+      "zh": "指 .ailgns 域名 NFT 在跨钱包转赠或上架域名市场托管后，原有钱包地址的主名字反向解析指针被合约自动清空；接收方新钱包须在「我的域名」重新点击「设为我的主名字」（0 平台费），方可通过创世算力与空投资格核验。",
+      "en": "Automatic clearing of an address's Primary Name pointer when a .ailgns NFT transfers between wallets or enters marketplace escrow; the receiving wallet must re-bind 'Set as Primary Name' (0 platform fee) under My Domains to pass Genesis PowerLedger and airdrop checks.",
+      "ko": ".ailgns 도메인 NFT가 지갑 간 이동되거나 마켓 에스크로에 등록될 때 기존 지갑의 주 이름 포인터가 자동 해제되는 구조로, 수신 지갑의 '내 도메인'에서 '주 이름으로 설정'(플랫폼 수수료 0)을 재실행해야 창세 연산력·에어드랍 자격을 인정받습니다.",
+      "hi": "वॉलेट ट्रांसफर या मार्केटप्लेस एस्क्रो पर .ailgns डोमेन NFT का पिछला प्राइमरी नाम पॉइंटर स्वतः रीसेट हो जाना; जेनेसिस और एयरड्रॉप पात्रता के लिए नए वॉलेट को 'My Domains' में 'Set as Primary Name' (0 शुल्क) फिर से सेट करना पड़ता है।"
+    },
+    {
+      "id": "gasdai-vs-erc20-dai",
+      "term": "Native gasDAI vs ERC-20 DAI",
+      "zh": "Anubis 公链（Chain ID 6714）的两类 DAI 形态：原生 gasDAI（钱包内符号也显示 DAI）专门用于支付链上交易矿工费，而 ERC-20 DAI（合约 0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14）用于 OTC 挂单成交、合约授权与常规转账，两者互不自动抵扣。",
+      "en": "The two DAI representations on Anubis Chain (ID 6714): native gasDAI (shown as DAI in wallets) pays on-chain transaction gas fees, whereas ERC-20 DAI (0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14) powers OTC fills, token approvals, and standard ERC-20 transfers.",
+      "ko": "Anubis 체인(ID 6714)의 두 가지 DAI 형태: 네이티브 gasDAI(지갑 표시 DAI)는 온체인 가스비 결제 전용이며, ERC-20 DAI(0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14)는 OTC 체결·승인·토큰 전송에 사용되어 서로 자동 대체되지 않습니다.",
+      "hi": "Anubis Chain (ID 6714) पर DAI के दो रूप: मूल gasDAI (वॉलेट में DAI दिखता है) ऑन-चेन गैस शुल्क चुकाता है, जबकि ERC-20 DAI (0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14) OTC ट्रेड, अप्रूवल और टोकन ट्रांसफर के लिए उपयोग होता है।"
     }
   ]
 }

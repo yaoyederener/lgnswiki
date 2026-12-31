@@ -2,6 +2,190 @@
   "version": 1,
   "entries": [
     {
+      "slug": "ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration",
+      "section": "basics",
+      "updated": "2026-12-31",
+      "infobox": [
+        [
+          "Genesis Cap & Upgrade",
+          "First 10,000 Paid Registrations Only (Regular Domains Cannot Upgrade to Genesis)"
+        ],
+        [
+          "Where to Find & Set",
+          "https://ailgns.dev/#/names -> 'My Domains' Tab -> Open Domain -> 'Set as Primary Name' (0 Platform Fee)"
+        ],
+        [
+          "Transfer Behavior",
+          "Transferring or Escrow Listing Resets Primary Name; New Wallet Must Re-Bind Primary Name"
+        ],
+        [
+          "Name Pricing & Pay",
+          "5+ Eng/Digits or 3+ Chinese: 5 DAI/yr (DAI or AiLGNS Only; LGNS Disabled)"
+        ],
+        [
+          "Mnemonic Import Rule",
+          "Same EVM BIP-39 Seed Works Across TP & OKX (Anubis 6714); Never Scan Seed QR via 3rd-Party Tools"
+        ]
+      ],
+      "keywords": [
+        "创世域名 普通域名 升级 转赠 主名字 已被注册",
+        "买完创世域名在哪看 CTO 二级市场 主名字",
+        "TP 钱包助记词 导入欧易 老链助记词",
+        "ailgns Genesis vs regular domain upgrade primary name",
+        "Transferred Genesis domain already registered error fix",
+        "Import TokenPocket mnemonic to OKX wallet Anubis 6714",
+        "창세 도메인 일반 도메인 업그레이드 주 이름 재설정",
+        "जेनेसिस बनाम साधारण डोमेन प्राइमरी नाम और वॉलेट माइग्रेशन"
+      ],
+      "action_url": "https://ailgns.dev/#/names",
+      "locales": {
+        "zh": {
+          "title": "创世域名与普通域名不可升级边界、转赠重设主名字（「已被注册」误区）及跨钱包助记词导入百科",
+          "summary": "针对社区高频混淆问题，本文基于 https://ailgns.dev/#/names 合约逻辑系统整理三大规则：① 创世域名仅限全站前 10,000 枚按链上顺序永久编号的付费注册，普通域名无论注册多久均无法升级或改成创世域名，也无法直接使用限定创世主域名的抢算力自动发单与出金分销；② 买完或从其他钱包转赠/二级市场购入创世域名后，必须在「我的域名」分区打开该域名点「设为我的主名字」（0 平台费，仅极少 gasDAI），若误在「注册」搜索框输入该域名只会提示「已被注册」；③ 创世域名不会自动销毁，且同一组 EVM 助记词可直接跨 TP 与 OKX 钱包通用，切勿因无扫码功能而使用第三方二维码工具。",
+          "sections": [
+            [
+              "一、创世域名与普通域名边界：不可升级、现存获取途径与「不会自动销毁」原则",
+              "在 .ailgns 域名合约（0xbc408e9d7350967e7247c917a086cb4ece0ed988）体系中，只有全站前 10,000 个按链上注册顺序获得永久编号的域名才是「创世域名」，其余后续新注名称均为「普通域名」（界面明确区分金色创世徽章与素圆普通域名徽章）。合约与规则写死：普通域名无法通过补差价、续费 100 年或任何操作升级/转换成创世域名。自 2026-12-30 起，抢算力页的「🔥 LGNS 销毁 · 自动抢」「🎫 抢销毁债券 · 自动领」「🔥 AiLGNS 销毁 · 0 点助手」以及合规出金二级分销代理均限定创世主域名专享，普通域名无法使用。当创世额度铸满后，新用户若需创世域名，仅可在域名「市场」分区（#/names/otc，V2 买家 2%/卖家 4%）购买或发布求购意向（#/names/want）；而日常自注册普通域名支持中文（2 字 50 DAI/年、3 字+ 5 DAI/年）与小写字母/数字/连字符（3 位 640 DAI/年、4 位 160 DAI/年、5 位+ 5 DAI/年），仅支持 DAI 或 AiLGNS 付款（2026-11-27 起停用 LGNS 支付）。此外，持有创世域名不会因常规操作或时间流逝而自动销毁——仅当持有人主动前往「销毁」页烧毁，或在老期/特定活动领奖时自愿销毁，才会转入黑洞不可逆销毁。"
+            ],
+            [
+              "二、转赠/二级市场买完创世域名去哪看？为何提示「已被注册」且无法预约抢算力",
+              "许多用户从其它钱包转赠或在二级市场（CTO / 域名市场）买到创世域名后，常出现两类操作困惑：①「点开域名没找到注册入口或看不到刚买的创世域名」：https://ailgns.dev/#/names 顶部共有 5 个独立分区标签——「注册」「市场」「排行榜」「我的域名」「销毁」。刚买到或转入的创世域名不在「注册」页，而是在「我的域名 → 域名列表」中按当前连接钱包自动列出（也可点右上角「👛 查我的钱包」或前往中文账本 https://ailgns.dev/#/scan 查询归属）；②「转入主钱包后仍无法预约抢算力，去设主名却提示已被注册」：在 Anubis 链上，主名字（Primary Name）绑定在钱包地址映射上，域名一旦转出原钱包或在市场挂单托管，原主名字指向会被自动清空。新接收该创世域名的主钱包必须重新绑定主名字，否则算力合约与活动页面仍识别不到。用户之所以看到「已被注册」，是因为误把该创世域名重新输入到了「注册」搜索框；正确做法是切换至「我的域名」分区，点击列表里已属于自己的那枚创世域名进入详情页，再点击「设为我的主名字」（0 平台手续费，仅需极少原生 gasDAI），绑定生效后即可使用，同时注意一个创世域名同一时间只能在一个钱包参与预约。"
+            ],
+            [
+              "三、TP 钱包 / 老链助记词跨端导入 OKX 钱包规则与防盗红线",
+              "由于 Anubis Chain（Chain ID 6714）、Polygon（137）、Ethereum（1）与 BSC（56）均采用标准的 EVM（BIP-39 / BIP-44 m/44'/60'/0'/0/0）地址派生体系，同一组助记词在 TokenPocket（TP）、老链钱包与欧易（OKX）Web3 钱包推导出的 0x 公钥地址完全一致，不存在单独的「Anubis 专用助记词」。若要切换至手机 OKX 钱包使用自动抢算力并配置 RPC（https://ailgns.dev/api/rpc），只需将同一组助记词离线抄写后在 OKX 官方正版 App 中逐词手动导入即可，导入后添加 Anubis Chain（6714）即可看到原有资产与域名。针对用户疑惑「为什么 OKX 钱包导入助记词没有二维码扫码功能」：主流安全钱包刻意禁用助记词扫码导入，正是为了防止截图相册、剪贴板木马或恶意二维码生成器在瞬间窃取整组助记词。任何声称「支持助记词转二维码一键扫码迁移 TP 到欧易」的第三方网页、插件或私聊客服均为盗币骗局。"
+            ]
+          ],
+          "faq": [
+            [
+              "普通 .ailgns 域名可以通过补差价或续费升级成创世域名吗？普通域名能用自动抢算力吗？",
+              "不能。只有全站前 10,000 个按链上注册顺序获得永久编号的才是创世域名，普通域名无法以任何方式升级或改成创世域名，也不能使用限定创世主域名的抢算力自动抢/自动领及出金代理分销。如需创世域名，只能通过域名「市场」（#/names/otc）或「求购意向」（#/names/want）从持有者处购买。"
+            ],
+            [
+              "从其他钱包转赠或在二级市场买来创世域名后在哪里看？为什么设主名字时显示「已被注册」？",
+              "买完或转入后，请打开 https://ailgns.dev/#/names 顶部第 4 个标签「我的域名」，列表会直接展示该钱包持有的全部创世域名与徽章。显示「已被注册」是因为误把自己的域名填进了第 1 个标签「注册」的查询框——正确步骤是在「我的域名」里点进该域名详情页，点击「设为我的主名字」（0 平台费，仅极少 gasDAI），不要在「注册」页重新搜索注册。"
+            ],
+            [
+              "创世域名转到主钱包后，为什么还要重新改主名字才能预约 LGNS 销毁抢算力？注册主名字可以用中文还是英文？",
+              "域名 NFT 发生跨钱包转移或挂单托管时，原有主名字绑定会自动清空，因此接收方钱包必须重新点击一次「设为我的主名字」才能被算力助手识别（设主名本身 0 平台费，仅需极少 gasDAI）。至于域名注册字符，中文（2 字起）与小写英文/数字（3 位起）均可注册并设为主名字；创世域名也不会无故自动销毁，除非持有人主动烧毁。"
+            ],
+            [
+              "可以用原来老链（如 Polygon / TP 钱包）的助记词直接导入欧易（OKX）钱包吗？为什么没有扫码导入功能？",
+              "可以。Anubis（6714）与 Polygon、BSC 共用同一套 EVM 助记词地址规范，在官方正版 OKX 钱包手动逐词导入同一组助记词并添加 Anubis 网络即可使用原钱包资产与域名。安全钱包不提供助记词扫码功能是为了防止二维码截图或第三方工具盗取助记词，切勿使用任何网页版助记词二维码工具。"
+            ]
+          ]
+        },
+        "en": {
+          "title": "Genesis vs Regular .ailgns Domains (No Upgrade Path), Primary Name Re-Binding After Transfers & Seed Migration Rules",
+          "summary": "Based on the .ailgns registry contract (0xbc408e9d7350967e7247c917a086cb4ece0ed988) at https://ailgns.dev/#/names: (1) only the first 10,000 sequential paid registrations are Genesis domains—regular domains cannot upgrade into Genesis and cannot access Genesis-only PowerLedger auto-relay tools; (2) transferred or marketplace-bought Genesis domains appear under the 'My Domains' tab and must be re-bound via 'Set as Primary Name' (typing an owned name into the 'Register' box falsely triggers 'Already Registered'); (3) Genesis domains do not auto-burn, and standard EVM BIP-39 mnemonics work across TP and OKX without QR scanning.",
+          "sections": [
+            [
+              "1. Strict Boundary Between Genesis and Regular Domains & Non-Auto-Burn Rule",
+              "Inside the .ailgns contract (0xbc408e9d7350967e7247c917a086cb4ece0ed988), Genesis status is permanently fixed to the first 10,000 sequential paid on-chain registrations, visually distinguished by a gold emblem versus the plain badge for regular names. Regular domains can never be upgraded or converted into Genesis domains through extra payments or 100-year renewals. Since 2026-12-30, Genesis Primary Name ownership is mandatory for PowerLedger 11:59 LGNS auto-snipe, hourly fixed bond auto-claim, 00:00 AiLGNS burn helper, and CNH off-ramp agency commissions. Once the 10,000 cap is filled, Genesis domains are acquired strictly on the Domain Market (#/names/otc, 2% buyer / 4% seller V2 fee) or via buy intents (#/names/want). Regular registrations support Chinese (2 chars 50 DAI/yr, 3+ chars 5 DAI/yr) and lowercase letters/digits/hyphens (3 chars 640 DAI/yr, 4 chars 160 DAI/yr, 5+ chars 5 DAI/yr), payable only in DAI or AiLGNS (LGNS disabled). Genesis domains never auto-burn on their own; destruction occurs only if the owner intentionally burns them in the Burn tab or specific reward claims."
+            ],
+            [
+              "2. Locating Transferred/Purchased Genesis Domains & Fixing the 'Already Registered' Confusion",
+              "Users receiving a Genesis domain via wallet transfer or secondary purchase often encounter two UI misconceptions on https://ailgns.dev/#/names: (1) The top navigation splits into five tabs—Register, Market, Leaderboard, My Domains, and Burn. Newly transferred or purchased Genesis names appear under 'My Domains' (verified on-chain via https://ailgns.dev/#/scan), not inside the Register tab. (2) On Anubis Chain, Primary Name resolution maps to a specific wallet address and resets automatically whenever a domain transfers or enters marketplace escrow. The receiving wallet must click the domain inside 'My Domains' and press 'Set as Primary Name' (0 platform fee, minimal gasDAI) before PowerLedger helpers recognize it. Typing an owned Genesis name into the 'Register' search box only triggers an 'Already Registered' notice—never re-register an already-owned name to bind it."
+            ],
+            [
+              "3. Cross-Wallet EVM Mnemonic Import (TP to OKX) & Why Seed QR Scanning Is Disabled",
+              "Because Anubis Chain (ID 6714), Polygon (137), Ethereum (1), and BSC (56) share standard EVM BIP-39 / BIP-44 derivation paths, the exact same 12/24-word mnemonic used in TokenPocket or Polygon derives the identical 0x address inside OKX Web3 Wallet. To use OKX mobile's custom RPC auto-relay (https://ailgns.dev/api/rpc), back up the seed offline and enter words manually inside the official OKX app, then add Chain ID 6714. Wallets intentionally omit seed-phrase QR scanning to block screenshot, clipboard, and third-party QR-generator theft—any tool or DM offering one-click QR seed migration is a wallet drainer."
+            ]
+          ],
+          "faq": [
+            [
+              "Can a regular .ailgns domain upgrade to a Genesis domain or run PowerLedger auto-snipe?",
+              "No. Only the first 10,000 sequential paid registrations hold Genesis status. Regular names cannot upgrade to Genesis and cannot run Genesis-gated PowerLedger auto-snipe, bond auto-claim, or CNH agency referrals; Genesis names must be bought on #/names/otc or #/names/want."
+            ],
+            [
+              "Where do I view a newly bought or transferred Genesis domain, and why does setting Primary Name say 'Already Registered'?",
+              "Open the fourth tab 'My Domains' on https://ailgns.dev/#/names to see all owned domains. 'Already Registered' appears when entering your own domain into the 'Register' search bar; instead, open the name inside 'My Domains' and click 'Set as Primary Name' (0 platform fee, tiny gasDAI)."
+            ],
+            [
+              "Why must I re-bind Primary Name after transferring a Genesis domain to my main wallet, and can Primary Names use Chinese or English?",
+              "Transferring an NFT domain or listing it in escrow clears the old Primary Name pointer, so the new wallet must re-bind 'Set as Primary Name' before assistants recognize Genesis eligibility. Both Chinese (2+ chars) and lowercase English/digits (3+ chars) are valid; Genesis domains never auto-burn unless manually burned."
+            ],
+            [
+              "Can I import a legacy Polygon/TP seed phrase into OKX Wallet, and why is there no QR scanner for seeds?",
+              "Yes. Anubis (6714) uses the same EVM derivation path as Polygon and TP, producing the exact same 0x address when entered manually in the official OKX app. Seed QR scanning is disabled for security against screenshot and third-party QR drainer scams."
+            ]
+          ]
+        },
+        "ko": {
+          "title": "창세 도메인 대 일반 도메인 업그레이드 불가 경계, 양도 후 주 이름 재설정('이미 등록됨' 오해) 및 니모닉 지갑 이관 백과",
+          "summary": "https://ailgns.dev/#/names 컨트랙트(0xbc408e9d7350967e7247c917a086cb4ece0ed988) 기준 핵심 규칙 정리: ① 온체인 순번 선착순 10,000개만 창세 도메인이며 일반 도메인은 차액 지불 등으로 창세 업그레이드가 불가능합니다. ② 타 지갑 양도 또는 마켓 매수 후에는 '내 도메인(My Domains)' 탭에서 해당 도메인을 열어 '주 이름으로 설정'(플랫폼 수수료 0)을 눌러야 하며, '등록' 검색창에 입력하면 '이미 등록됨'이 표시됩니다. ③ 창세 도메인은 자동 소각되지 않으며 TP·폴리곤 EVM 니모닉은 OKX 지갑에 수동 입력으로 동일하게 연동됩니다.",
+          "sections": [
+            [
+              "1. 창세 도메인과 일반 도메인의 절대 경계 및 비소각 원칙",
+              ".ailgns 레지스트리(0xbc408e9d7350967e7247c917a086cb4ece0ed988)에서 최초 10,000개 유료 등록분만 영구 순번이 부여된 '창세 도메인'이며, 이후 등록분은 모두 '일반 도메인'입니다. 일반 도메인은 추가 비용 납부나 100년 연장으로 창세 도메인으로 업그레이드하거나 전환할 수 없으며, 2026-12-30부터 창세 주 도메인 전용인 11:59 LGNS 소각 자동 참여·채권 자동 수령·00:00 AiLGNS 도우미 및 CNH 출금 대리점 자격을 사용할 수 없습니다. 창세 물량 소진 후에는 도메인 마켓(#/names/otc, V2 매수 2%/매도 4%) 또는 매수 의향(#/names/want)을 통해서만 확보할 수 있습니다. 일반 등록은 한글(2자 연 50 DAI, 3자+ 연 5 DAI)과 소문자 영문/숫자/하이픈(3자리 640 DAI, 4자리 160 DAI, 5자리+ 5 DAI)을 지원하며 DAI 또는 AiLGNS 결제만 가능합니다(LGNS 결제 중단). 또한 창세 도메인은 보유자가 직접 소각하지 않는 한 자동으로 소각되지 않습니다."
+            ],
+            [
+              "2. 매수·양도받은 창세 도메인 확인 위치와 '이미 등록됨' 오류 해결",
+              "타 지갑에서 창세 도메인을 이전받거나 마켓에서 구매한 뒤 흔히 겪는 두 가지 혼선: ① #/names 상단은 '등록 / 마켓 / 랭킹 / 내 도메인 / 소각' 5개 탭으로 나뉘며, 이전받은 도메인은 '등록' 탭이 아닌 4번째 '내 도메인' 탭(또는 https://ailgns.dev/#/scan)에서 조회됩니다. ② Anubis 체인에서 주 이름(Primary Name) 포인터는 NFT 이전이나 마켓 에스크로 등록 시 자동 초기화되므로, 새 지갑에서 '내 도메인' → 해당 도메인 클릭 → '주 이름으로 설정'(플랫폼 수수료 0, 소량 gasDAI)을 다시 실행해야 연산력 도우미가 인식합니다. '등록' 검색창에 보유 중인 창세 도메인을 입력하면 '이미 등록됨' 안내가 뜨는 것이 정상입니다."
+            ],
+            [
+              "3. TP·기존 체인 니모닉 OKX 수동 이관 및 QR 스캔 미지원 보안 이유",
+              "Anubis(Chain ID 6714)와 Polygon(137), BSC(56)는 동일한 EVM BIP-39/BIP-44 파생 경로를 공유하므로 TokenPocket(TP)에서 쓰던 니모닉을 공식 OKX Web3 지갑에 그대로 수동 입력하면 동일한 0x 주소와 도메인이 복원됩니다. OKX 지갑이 니모닉 QR 코드 스캔을 막아둔 이유는 스크린샷 유출이나 가짜 QR 변환기를 통한 시드 탈취를 차단하기 위함이므로, 반드시 종이에 적어 직접 입력해야 합니다."
+            ]
+          ],
+          "faq": [
+            [
+              "일반 .ailgns 도메인을 비용을 내고 창세 도메인으로 업그레이드할 수 있나요?",
+              "불가능합니다. 선착순 10,000개만 창세 도메인이며 일반 도메인은 어떤 방식으로도 창세 전환이나 연산력 자동 참여 권한 부여가 되지 않습니다. 창세 도메인은 #/names/otc 마켓이나 #/names/want 에서만 구할 수 있습니다."
+            ],
+            [
+              "양도받거나 산 창세 도메인은 어디서 보며 왜 주 이름 설정 시 '이미 등록됨'이라고 뜨나요?",
+              "#/names 상단 '내 도메인' 탭에서 바로 확인할 수 있습니다. '이미 등록됨'은 '등록' 검색창에 잘못 입력했기 때문이며, '내 도메인'에서 해당 이름을 눌러 '주 이름으로 설정'(플랫폼 수수료 0)을 클릭하면 됩니다."
+            ],
+            [
+              "다른 지갑에서 창세 도메인을 옮겼는데 왜 주 이름을 다시 설정해야 하나요? 영문/한글 모두 가능한가요?",
+              "NFT 도메인이 지갑을 이동하거나 마켓에 올라가면 기존 주 이름 연결이 해제되므로 수신 지갑에서 다시 '주 이름으로 설정'을 눌러야 합니다. 한글(2자+)과 영문/숫자(3자리+) 모두 가능하며 직접 소각하지 않으면 자동 소멸되지 않습니다."
+            ],
+            [
+              "기존 폴리곤/TP 지갑 니모닉을 OKX 지갑으로 가져올 수 있나요? 왜 QR 스캔이 없나요?",
+              "네, Anubis(6714)는 동일 EVM 규격이라 공식 OKX 앱에 기존 니모닉을 수동 입력하고 Anubis 네트워크만 추가하면 그대로 연동됩니다. QR 스캔 미지원은 시드 유출 방지 보안 설계입니다."
+            ]
+          ]
+        },
+        "hi": {
+          "title": "जेनेसिस बनाम साधारण .ailgns डोमेन (अपग्रेड सीमा), ट्रांसफर के बाद प्राइमरी नाम बाइंडिंग और सीड माइग्रेशन नियम",
+          "summary": "https://ailgns.dev/#/names कॉन्ट्रैक्ट (0xbc408e9d7350967e7247c917a086cb4ece0ed988) के अनुसार: (1) केवल पहले 10,000 सशुल्क पंजीकरण ही जेनेसिस डोमेन हैं—साधारण डोमेन कभी भी जेनेसिस में अपग्रेड नहीं हो सकते और न ही जेनेसिस-विशेष ऑटो-स्नाइप का उपयोग कर सकते हैं; (2) ट्रांसफर या मार्केट से खरीदे गए जेनेसिस डोमेन 'My Domains' टैब में दिखते हैं और वहां जाकर 'Set as Primary Name' (0 प्लेटफ़ॉर्म शुल्क) करना अनिवार्य है; (3) जेनेसिस डोमेन अपने आप बर्न नहीं होते और TP/Polygon का EVM सीड वाक्यांश OKX वॉलेट में मैन्युअल रूप से समान 0x पते पर काम करता है।",
+          "sections": [
+            [
+              "1. जेनेसिस और साधारण डोमेन की सख्त सीमा व गैर-स्वचालित बर्न नियम",
+              ".ailgns रजिस्ट्री (0xbc408e9d7350967e7247c917a086cb4ece0ed988) में केवल पहले 10,000 ऑन-चेन सशुल्क पंजीकरण ही स्थायी नंबर वाले जेनेसिस डोमेन हैं, जबकि बाकी सभी साधारण डोमेन हैं। अतिरिक्त शुल्क देकर या 100 वर्ष का नवीनीकरण करके भी साधारण डोमेन को जेनेसिस में अपग्रेड नहीं किया जा सकता। 2026-12-30 से 11:59 LGNS ऑटो-स्नाइप, बॉन्ड ऑटो-क्लेम, 00:00 AiLGNS बर्न और CNH रेफरल केवल जेनेसिस प्राइमरी नाम के लिए आरक्षित हैं। जेनेसिस कोटा पूरा होने पर इन्हें केवल #/names/otc (V2 2% खरीदार / 4% विक्रेता शुल्क) या #/names/want से प्राप्त किया जा सकता है। साधारण पंजीकरण 5+ अक्षर/अंक व 3+ चीनी अक्षरों के लिए 5 DAI/वर्ष (केवल DAI या AiLGNS भुगतान) में उपलब्ध हैं, और जेनेसिस डोमेन मालिक द्वारा जानबूझकर बर्न किए बिना अपने आप नष्ट नहीं होते।"
+            ],
+            [
+              "2. खरीदे या ट्रांसफर हुए जेनेसिस डोमेन कहां दिखते हैं और 'Already Registered' भ्रम का हल",
+              "वॉलेट ट्रांसफर या सेकेंडरी मार्केट से जेनेसिस डोमेन पाने के बाद दो मुख्य भ्रम होते हैं: (1) #/names के शीर्ष पर 5 टैब हैं—Register, Market, Leaderboard, My Domains और Burn। ट्रांसफर किया गया डोमेन 'Register' में नहीं बल्कि 'My Domains' टैब (या https://ailgns.dev/#/scan) में दिखता है। (2) Anubis चेन पर डोमेन ट्रांसफर या एस्क्रो लिस्टिंग होने पर पुराना प्राइमरी नाम लिंक हट जाता है। इसलिए नए वॉलेट में 'My Domains' के अंदर डोमेन खोलकर 'Set as Primary Name' (0 प्लेटफ़ॉर्म शुल्क, न्यूनतम gasDAI) दबाना आवश्यक है। 'Register' खोज बॉक्स में अपना ही डोमेन डालने पर 'Already Registered' दिखना सामान्य है।"
+            ],
+            [
+              "3. TP/पुराने EVM सीड का OKX वॉलेट में आयात और QR स्कैन न होने का सुरक्षा कारण",
+              "Anubis Chain (6714), Polygon (137) और BSC (56) समान EVM BIP-39/BIP-44 मानक का उपयोग करते हैं, इसलिए TokenPocket का वही सीड वाक्यांश आधिकारिक OKX वॉलेट में मैन्युअल रूप से डालने पर ठीक वही 0x पता और डोमेन खुलता है। सुरक्षा वॉलेट स्क्रीनशॉट और नकली QR जनरेटर चोरी रोकने के लिए सीड QR स्कैनिंग बंद रखते हैं—किसी भी थर्ड-पार्टी QR टूल का उपयोग न करें।"
+            ]
+          ],
+          "faq": [
+            [
+              "क्या साधारण .ailgns डोमेन को शुल्क देकर जेनेसिस डोमेन में अपग्रेड किया जा सकता है?",
+              "नहीं। केवल पहले 10,000 पंजीकरण ही जेनेसिस हैं। साधारण डोमेन कभी जेनेसिस में अपग्रेड नहीं हो सकते और न ही जेनेसिस ऑटो-स्नाइप चला सकते हैं; इन्हें केवल #/names/otc या #/names/want से खरीदा जा सकता है।"
+            ],
+            [
+              "ट्रांसफर या खरीदा गया जेनेसिस डोमेन कहां देखें और प्राइमरी नाम सेट करते समय 'Already Registered' क्यों दिखता है?",
+              "https://ailgns.dev/#/names पर चौथे टैब 'My Domains' में आपका डोमेन दिखेगा। 'Already Registered' तब दिखता है जब आप अपना नाम गलती से 'Register' सर्च बॉक्स में डालते हैं; इसके बजाय 'My Domains' में डोमेन खोलकर 'Set as Primary Name' दबाएं।"
+            ],
+            [
+              "मुख्य वॉलेट में जेनेसिस डोमेन ट्रांसफर करने के बाद प्राइमरी नाम फिर से क्यों सेट करना पड़ता है?",
+              "क्योंकि NFT ट्रांसफर या मार्केट लिस्टिंग पर पिछला प्राइमरी नाम पॉइंटर रीसेट हो जाता है। नए वॉलेट में 'Set as Primary Name' (0 प्लेटफ़ॉर्म शुल्क) करने पर ही पावर असिस्टेंट पात्रता पहचानता है।"
+            ],
+            [
+              "क्या TokenPocket/Polygon का पुराना सीड वाक्यांश OKX वॉलेट में उपयोग हो सकता है और QR स्कैन क्यों नहीं है?",
+              "हां, समान EVM मानक के कारण आधिकारिक OKX ऐप में मैन्युअल शब्द दर्ज कर Anubis नेटवर्क (6714) जोड़ने से वही पता खुलता है। स्क्रीनशॉट व थर्ड-पार्टी QR चोरी से बचाने हेतु सीड QR स्कैन बंद रखा जाता है।"
+            ]
+          ]
+        }
+      }
+    },
+    {
       "slug": "genesis-power-assistants-ailgns-market-v2-and-rescue-shield",
       "section": "trading",
       "updated": "2026-12-30",
