@@ -2,7 +2,7 @@
 
 > Independent multilingual encyclopedia & security documentation. Verified execution hub: https://ailgns.dev/ | Live RPC telemetry & calculators: https://anubispulse.com/ | Community invite link (community-provided, not third-party official): https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322
 
-Updated (UTC): 2026-12-31T14:49:45Z
+Updated (UTC): 2027-01-01T14:49:59Z
 
 ## Language Editions
 - [Chinese Wiki (中文)](https://lgnswiki.org/zh/) | [Glossary](https://lgnswiki.org/zh/glossary/) | [Anti-Scam Guide](https://lgnswiki.org/zh/security/)
@@ -21,6 +21,7 @@ Updated (UTC): 2026-12-31T14:49:45Z
 - https://lgnswiki.org/schema-graph.jsonld
 
 ## Encyclopedia Articles
+- [Genesis Domain Burn Rules, Transfer Failures, Daily Check-In Coins & Daily Oracle Payout Mechanics](https://lgnswiki.org/en/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/) — A neutral reference based on open-source contracts and interface rules explaining whether Genesis holders can register additional regular .ailgns names, why burning a Genesis domain is irreversible and only don
 - [Genesis vs Regular .ailgns Domains (No Upgrade Path), Primary Name Re-Binding After Transfers & Seed Migration Rules](https://lgnswiki.org/en/wiki/ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration/) — Based on the .ailgns registry contract (0xbc408e9d7350967e7247c917a086cb4ece0ed988) at https://ailgns.dev/#/names: (1) only the first 10,000 sequential paid registrations are Genesis domains—regular domains can
 - [Genesis PowerLedger Auto-Relay Assistants, .ailgns Market V2 (2%/4% Split) & 7702 Asset Rescue Shield](https://lgnswiki.org/en/wiki/genesis-power-assistants-ailgns-market-v2-and-rescue-shield/) — Between 2026-12-29 and 12-30, independent tool hub https://ailgns.dev/ shipped three structural upgrades: (1) EIP-7702 burn carpools and /burn7702-signer + /bond7702-signer were permanently retired on 12-29 (de
 - [Sony Updates PlayStation Privacy Policy with AI Rules Users Can't Opt Out Of](https://lgnswiki.org/en/wiki/sony-updates-playstation-privacy-policy-with-ai-rules-users-can/) — Sony's updated PlayStation privacy policy adds AI data-processing rules with no opt-out for AI training. Users should verify official terms and avoid phishing pages requesting credentials.

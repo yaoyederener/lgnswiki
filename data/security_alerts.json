@@ -1632,6 +1632,30 @@
         "OKX वॉलेट में सीड वाक्यांश के लिए QR स्कैनर न होने का फायदा उठाकर ठग नकली 'सीड-टू-QR कन्वर्टर' वेबसाइट, नकली APK या DM में सीड माइग्रेशन की पेशकश कर पूरे वॉलेट को खाली कर देते हैं।",
         "बचाव: (1) Polygon/TP का वही EVM सीड आधिकारिक OKX ऐप में मैन्युअल लिखकर Anubis (6714) जोड़ने पर काम करता है; (2) सुरक्षा कारणों से सीड QR स्कैन बंद होता है; (3) कभी भी सीड वाक्यांश या स्क्रीनशॉट किसी व्यक्ति या वेबसाइट को न दें।"
       ]
+    },
+    {
+      "id": "fake-genesis-burn-proxy-and-farm-coin-cashout-scam",
+      "severity": "high",
+      "zh": [
+        "假冒「代销毁创世域名 / 高价回收农场金币变现 / 私聊收费代抢算力」复合骗局",
+        "诈骗分子冒充社区推荐人或团队助理私聊用户，谎称「提前销毁创世域名可领高额分红空投」「可按比例把每日签到农场金币回收换成 DAI」，或以「代抢 LGNS 销毁算力、代配私人节点」为由收取高额预付手续费甚至索要私钥与助记词。",
+        "防骗核验：① 平时未中奖自行销毁创世域名没有任何奖励，反而会永久损失创世编号；② 开心农场金币不上链、绝不能兑换成 DAI/LGNS/AiLGNS；③ 官方没有私聊付费代抢算力通道，https://ailgns.dev/api/rpc 仅转发 0 值签名交易且绝不收费或索要私钥；任何私聊要求转币或交助记词均属诈骗。"
+      ],
+      "en": [
+        "Fake 'Genesis Burn Bonus / Farm Coin-to-DAI Cashout / Paid Proxy Burn Snipe' DM Scams",
+        "Scammers pose as community leaders or support agents in private messages, claiming users can earn bonus payouts by burning Genesis domains early, cash out Happy Farm check-in coins into DAI, or pay upfront proxy fees (or share seed phrases) for guaranteed LGNS burn hashrate sniping.",
+        "Defense: (1) unprompted Genesis domain burns give zero rewards and permanently destroy Genesis status; (2) Happy Farm coins are off-chain points that never convert to DAI or LGNS; (3) no paid private proxy sniping service exists and https://ailgns.dev/api/rpc never asks for fees, transfers, or seed phrases."
+      ],
+      "ko": [
+        "가짜 '창세 도메인 사전 소각 보상 / 농장 코인 DAI 매입 / 유료 대리 채굴' DM 사기",
+        "사기범들이 팀 리더나 운영진을 사칭해 미당첨 상태에서 창세 도메인을 미리 소각하면 보너스를 준다거나 출석체크 농장 코인을 DAI로 환전해 준다고 유인하며, LGNS 소각 대리 참여 선입금 또는 개인키·니모닉을 요구합니다.",
+        "방어 수칙: ① 당첨 전 자발적 창세 도메인 소각은 보상이 전혀 없으며 등급만 영구 상실됩니다; ② 농장 코인은 DAI/LGNS로 환전되지 않습니다; ③ 유료 DM 대리 소각은 존재하지 않으며 https://ailgns.dev/api/rpc 는 수수료나 개인키를 절대 요구하지 않습니다."
+      ],
+      "hi": [
+        "नकली 'जेनेसिस बर्न बोनस / फार्म कॉइन-टू-DAI कैशआउट / पेड प्रॉक्सी स्नाइप' DM ठगी",
+        "ठग समुदाय लीडर या सपोर्ट एजेंट बनकर DM में दावा करते हैं कि जेनेसिस डोमेन पहले बर्न करने पर बोनस मिलेगा, हैप्पी फार्म कॉइन्स DAI में भुनाए जा सकते हैं, या अग्रिम शुल्क व सीड लेकर गारंटीड LGNS बर्न हैशरेट दिला देंगे।",
+        "बचाव: (1) बिना जीत के जेनेसिस डोमेन बर्न करने पर कोई इनाम नहीं मिलता; (2) फार्म कॉइन्स कभी DAI या LGNS में नहीं बदलते; (3) कोई पेड DM प्रॉक्सी स्नाइप सेवा नहीं है और https://ailgns.dev/api/rpc कभी शुल्क या सीड वाक्यांश नहीं मांगता।"
+      ]
     }
   ]
 }

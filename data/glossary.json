@@ -976,6 +976,30 @@
       "en": "The two DAI representations on Anubis Chain (ID 6714): native gasDAI (shown as DAI in wallets) pays on-chain transaction gas fees, whereas ERC-20 DAI (0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14) powers OTC fills, token approvals, and standard ERC-20 transfers.",
       "ko": "Anubis 체인(ID 6714)의 두 가지 DAI 형태: 네이티브 gasDAI(지갑 표시 DAI)는 온체인 가스비 결제 전용이며, ERC-20 DAI(0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14)는 OTC 체결·승인·토큰 전송에 사용되어 서로 자동 대체되지 않습니다.",
       "hi": "Anubis Chain (ID 6714) पर DAI के दो रूप: मूल gasDAI (वॉलेट में DAI दिखता है) ऑन-चेन गैस शुल्क चुकाता है, जबकि ERC-20 DAI (0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14) OTC ट्रेड, अप्रूवल और टोकन ट्रांसफर के लिए उपयोग होता है।"
+    },
+    {
+      "id": "nonce-queue-cancellation",
+      "term": "Nonce Queue & Two-Step Auto-Snipe Cancel",
+      "zh": "EVM 交易序号阻塞与两步取消机制：当使用自定义 RPC（https://ailgns.dev/api/rpc）提交带 ailg-auto 标记的预约交易后若在网页端取消，服务端会删除暂存订单，但钱包本地仍标记序号 N 未确认从而卡住后续转账（N+1）；须在钱包「交易历史」先取消后排新单、再取消最早一笔未确认单（约 0.1 DAI Gas）方能恢复顺畅。",
+      "en": "EVM Nonce Queue Blocking & Two-Step Cancellation: When an ailg-auto booking held on a custom RPC (https://ailgns.dev/api/rpc) is cancelled on the web UI, the relay erases it, yet the wallet still treats nonce N as pending and stalls nonce N+1 transfers until queued later txs and the earliest pending tx are cancelled in Wallet Transaction History.",
+      "ko": "EVM 논스(Nonce) 대기열 정체 및 2단계 취소: https://ailgns.dev/api/rpc 에서 ailg-auto 예약을 웹 취소하면 노드에서는 삭제되지만 지갑 로컬 내역에는 논스 N이 미완료로 남아 N+1 전송이 막힙니다. 지갑 거래 내역에서 뒤쪽 대기 건을 먼저 취소한 뒤 최초 미완료 건(약 0.1 DAI)을 취소해야 풀립니다.",
+      "hi": "EVM नॉन्स कतार लॉक और दो-चरणीय रद्दीकरण: https://ailgns.dev/api/rpc पर होल्ड की गई ailg-auto बुकिंग को वेब पर रद्द करने के बाद भी वॉलेट स्थानीय रूप से नॉन्स N को पेंडिंग मानता है, जिससे N+1 ट्रांसफर अटक जाते हैं; पहले बाद की ट्रांजैक्शन और फिर सबसे पुरानी पेंडिंग ट्रांजैक्शन (~0.1 DAI) रद्द करनी होती है।"
+    },
+    {
+      "id": "farm-coins-vs-onchain-tokens",
+      "term": "Happy Farm Coins Non-Convertibility",
+      "zh": "开心农场金币与链上代币边界：通过「每日签到（#/checkin）」7 天连签最高累计获赠的 182 万金币仅限开心农场游戏内消费，不上链、不具备 ERC-20 合约，也绝不可兑换或提现为 DAI、LGNS 或 AiLGNS。",
+      "en": "Happy Farm Coins Non-Convertibility: Up to 1.82M coins earned via the 7-day Daily Check-In streak (#/checkin) are strictly off-chain in-game entertainment points for Happy Farm and can never be transferred, withdrawn, or converted into DAI, LGNS, or AiLGNS.",
+      "ko": "해피 팜 코인의 온체인 전환 불가 원칙: 매일 출석체크(#/checkin) 7일 연속 보상으로 받는 최대 182만 코인은 오프체인 게임 전용 점수이며 전송·출금·DAI/LGNS/AiLGNS 환전이 불가능합니다.",
+      "hi": "हैप्पी फार्म कॉइन्स की गैर-परिवर्तनीयता: डेली चेक-इन (#/checkin) से 7 दिन में मिलने वाले 1.82M तक कॉइन्स केवल ऑफ-चेन गेम अंक हैं जिन्हें कभी भी DAI, LGNS या AiLGNS में नहीं बदला जा सकता।"
+    },
+    {
+      "id": "genesis-domain-burn-irreversibility",
+      "term": "Genesis Domain Burn Irreversibility",
+      "zh": "创世域名销毁不可逆规则：将创世 .ailgns 域名（#1–#10000）转入黑洞 0x000…dEaD 后，该枚域名的创世编号与权益永久作废，到期后即便被重新注册也不再具备创世身份；仅限特定中奖领奖核验时按需销毁，自发销毁无任何激励。",
+      "en": "Genesis Domain Burn Irreversibility: Sending a Genesis .ailgns domain (#1–#10,000) to 0x000…dEaD permanently destroys its Genesis tier and number—even post-expiry re-registration restores only a regular name. Unprompted self-burns yield zero rewards.",
+      "ko": "창세 도메인 소각 비가역 원칙: 창세 .ailgns 도메인(#1–#10,000)을 0x000…dEaD로 전송하면 창세 번호와 등급이 영구 소멸되며 만료 후 재등록 시에도 복구되지 않습니다. 미당첨 자발 소각에는 보상이 없습니다.",
+      "hi": "जेनेसिस डोमेन बर्न की अपरिवर्तनीयता: #1–#10,000 जेनेसिस .ailgns डोमेन को 0x000…dEaD पर भेजने से उसका जेनेसिस दर्जा और नंबर हमेशा के लिए समाप्त हो जाता है; बिना जीत के खुद बर्न करने पर कोई इनाम नहीं मिलता।"
     }
   ]
 }

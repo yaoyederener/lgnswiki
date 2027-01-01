@@ -2,7 +2,7 @@
   "version": 1,
   "site": "https://lgnswiki.org",
   "name": "LGNSWiki",
-  "updated_utc": "2026-12-31T14:49:45Z",
+  "updated_utc": "2027-01-01T14:49:59Z",
   "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
   "verified_ecosystem_links": {
     "community_tools_hub": "https://ailgns.dev/",
@@ -14,10 +14,30 @@
     "telemetry_and_calculators": "https://anubispulse.com/",
     "community_invite": "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
   },
-  "total_articles": 200,
-  "total_glossary_terms": 122,
-  "total_security_threats": 68,
+  "total_articles": 204,
+  "total_glossary_terms": 125,
+  "total_security_threats": 69,
   "articles": [
+    {
+      "lang": "zh",
+      "slug": "genesis-domain-burn-transfer-checkin-coins-and-oracle-rules",
+      "section": "basics",
+      "updated": "2027-01-01",
+      "title": "创世域名销毁规则与奖励边界、转赠失败排查、签到金币及每日预言家机制百科",
+      "summary": "依据开源前端与链上协议规则，中立说明已持创世域名能否继续注册普通域名、销毁创世域名的不可逆条件与真实用途、域名无法转赠的五类技术原因、每日签到农场金币不可兑币边界、每日预言家最新派奖规则及自定义节点（api/rpc）签名安全原理。",
+      "url": "https://lgnswiki.org/zh/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名 销毁 奖励 好处 转赠不了 原因",
+        "有创世域名还能注册普通域名吗 切换主名字",
+        "每日签到领金币 金币变现 DAI 每日预言家 20 DAI 安慰奖 取消",
+        "换私人节点 ailgns.dev/api/rpc 安全性原理",
+        "ailgns genesis domain burn irreversible transfer failure causes",
+        "daily check-in farm coins vs DAI daily oracle exact match rule",
+        "창세 도메인 소각 보상 전송 불가 원인 출석체크 농장 코인 DAI 환전 불가",
+        "जेनेसिस डोमेन बर्न नियम ट्रांसफर विफलता डेली चेक-इन कॉइन्स और डेली ओरेकल"
+      ]
+    },
     {
       "lang": "zh",
       "slug": "ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration",
@@ -1002,6 +1022,26 @@
         "ailgns otc domain requirement",
         "아누비스 위안화 합법 출금 규칙",
         "अनुबिस युआन निकासी नियम"
+      ]
+    },
+    {
+      "lang": "en",
+      "slug": "genesis-domain-burn-transfer-checkin-coins-and-oracle-rules",
+      "section": "basics",
+      "updated": "2027-01-01",
+      "title": "Genesis Domain Burn Rules, Transfer Failures, Daily Check-In Coins & Daily Oracle Payout Mechanics",
+      "summary": "A neutral reference based on open-source contracts and interface rules explaining whether Genesis holders can register additional regular .ailgns names, why burning a Genesis domain is irreversible and only done for specific prize claims, five reasons domain transfers fail, why Happy Farm check-in coins cannot convert to DAI, and the updated exact-match Daily Oracle payout model.",
+      "url": "https://lgnswiki.org/en/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名 销毁 奖励 好处 转赠不了 原因",
+        "有创世域名还能注册普通域名吗 切换主名字",
+        "每日签到领金币 金币变现 DAI 每日预言家 20 DAI 安慰奖 取消",
+        "换私人节点 ailgns.dev/api/rpc 安全性原理",
+        "ailgns genesis domain burn irreversible transfer failure causes",
+        "daily check-in farm coins vs DAI daily oracle exact match rule",
+        "창세 도메인 소각 보상 전송 불가 원인 출석체크 농장 코인 DAI 환전 불가",
+        "जेनेसिस डोमेन बर्न नियम ट्रांसफर विफलता डेली चेक-इन कॉइन्स और डेली ओरेकल"
       ]
     },
     {
@@ -1992,6 +2032,26 @@
     },
     {
       "lang": "ko",
+      "slug": "genesis-domain-burn-transfer-checkin-coins-and-oracle-rules",
+      "section": "basics",
+      "updated": "2027-01-01",
+      "title": "창세 도메인 소각 조건·전송 실패 원인, 출석체크 농장 코인 한계 및 데일리 오라클 규칙 백과",
+      "summary": "오픈소스 컨트랙트와 UI 규정에 기반해 창세 도메인 보유자의 일반 .ailgns 추가 등록 가능 여부, 창세 도메인 소각의 비가역성과 실제 사용 조건, 도메인 전송 불가 5가지 원인, 출석체크 농장 코인의 현금화 불가 원칙 및 2026-12-20 개편된 데일리 오라클 정산 규칙을 중립적으로 안내합니다.",
+      "url": "https://lgnswiki.org/ko/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名 销毁 奖励 好处 转赠不了 原因",
+        "有创世域名还能注册普通域名吗 切换主名字",
+        "每日签到领金币 金币变现 DAI 每日预言家 20 DAI 安慰奖 取消",
+        "换私人节点 ailgns.dev/api/rpc 安全性原理",
+        "ailgns genesis domain burn irreversible transfer failure causes",
+        "daily check-in farm coins vs DAI daily oracle exact match rule",
+        "창세 도메인 소각 보상 전송 불가 원인 출석체크 농장 코인 DAI 환전 불가",
+        "जेनेसिस डोमेन बर्न नियम ट्रांसफर विफलता डेली चेक-इन कॉइन्स और डेली ओरेकल"
+      ]
+    },
+    {
+      "lang": "ko",
       "slug": "ailgns-genesis-vs-regular-domain-primary-name-and-wallet-migration",
       "section": "basics",
       "updated": "2026-12-31",
@@ -2974,6 +3034,26 @@
         "ailgns otc domain requirement",
         "아누비스 위안화 합법 출금 규칙",
         "अनुबिस युआन निकासी नियम"
+      ]
+    },
+    {
+      "lang": "hi",
+      "slug": "genesis-domain-burn-transfer-checkin-coins-and-oracle-rules",
+      "section": "basics",
+      "updated": "2027-01-01",
+      "title": "जेनेसिस डोमेन बर्न नियम, ट्रांसफर विफलता के कारण, डेली चेक-इन कॉइन्स और डेली ओरेकल भुगतान नियम",
+      "summary": "ओपन-सोर्स कॉन्ट्रैक्ट और प्लेटफॉर्म नियमों के आधार पर निष्पक्ष जानकारी: क्या जेनेसिस धारक साधारण .ailgns डोमेन पंजीकृत कर सकते हैं, जेनेसिस डोमेन बर्न की अपरिवर्तनीयता और वास्तविक पात्रता, डोमेन ट्रांसफर न होने के पांच कारण, हैप्पी फार्म कॉइन्स का DAI में न बदलने का नियम, और नया डेली ओरेकल जैकपॉट मॉडल।",
+      "url": "https://lgnswiki.org/hi/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "action_url": "https://ailgns.dev/#/names",
+      "keywords": [
+        "创世域名 销毁 奖励 好处 转赠不了 原因",
+        "有创世域名还能注册普通域名吗 切换主名字",
+        "每日签到领金币 金币变现 DAI 每日预言家 20 DAI 安慰奖 取消",
+        "换私人节点 ailgns.dev/api/rpc 安全性原理",
+        "ailgns genesis domain burn irreversible transfer failure causes",
+        "daily check-in farm coins vs DAI daily oracle exact match rule",
+        "창세 도메인 소각 보상 전송 불가 원인 출석체크 농장 코인 DAI 환전 불가",
+        "जेनेसिस डोमेन बर्न नियम ट्रांसफर विफलता डेली चेक-इन कॉइन्स और डेली ओरेकल"
       ]
     },
     {

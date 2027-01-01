@@ -880,6 +880,27 @@
           "name": "Native gasDAI vs ERC-20 DAI",
           "description": "The two DAI representations on Anubis Chain (ID 6714): native gasDAI (shown as DAI in wallets) pays on-chain transaction gas fees, whereas ERC-20 DAI (0x83fd06F0846d9D90B3016bF670Efe2E0B11cDe14) powers OTC fills, token approvals, and standard ERC-20 transfers.",
           "url": "https://lgnswiki.org/en/glossary/#gasdai-vs-erc20-dai"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "nonce-queue-cancellation",
+          "name": "Nonce Queue & Two-Step Auto-Snipe Cancel",
+          "description": "EVM Nonce Queue Blocking & Two-Step Cancellation: When an ailg-auto booking held on a custom RPC (https://ailgns.dev/api/rpc) is cancelled on the web UI, the relay erases it, yet the wallet still treats nonce N as pending and stalls nonce N+1 transfers until queued later txs and the earliest pending tx are cancelled in Wallet Transaction History.",
+          "url": "https://lgnswiki.org/en/glossary/#nonce-queue-cancellation"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "farm-coins-vs-onchain-tokens",
+          "name": "Happy Farm Coins Non-Convertibility",
+          "description": "Happy Farm Coins Non-Convertibility: Up to 1.82M coins earned via the 7-day Daily Check-In streak (#/checkin) are strictly off-chain in-game entertainment points for Happy Farm and can never be transferred, withdrawn, or converted into DAI, LGNS, or AiLGNS.",
+          "url": "https://lgnswiki.org/en/glossary/#farm-coins-vs-onchain-tokens"
+        },
+        {
+          "@type": "DefinedTerm",
+          "termCode": "genesis-domain-burn-irreversibility",
+          "name": "Genesis Domain Burn Irreversibility",
+          "description": "Genesis Domain Burn Irreversibility: Sending a Genesis .ailgns domain (#1–#10,000) to 0x000…dEaD permanently destroys its Genesis tier and number—even post-expiry re-registration restores only a regular name. Unprompted self-burns yield zero rewards.",
+          "url": "https://lgnswiki.org/en/glossary/#genesis-domain-burn-irreversibility"
         }
       ]
     }

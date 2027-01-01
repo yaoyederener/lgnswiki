@@ -1,9 +1,51 @@
 {
   "version": 1,
   "site": "https://lgnswiki.org",
-  "updated_utc": "2026-12-31T14:49:45Z",
-  "total_answers": 1920,
+  "updated_utc": "2027-01-01T14:49:59Z",
+  "total_answers": 1960,
   "answers": [
+    {
+      "lang": "zh",
+      "question": "钱包里已经有一枚创世域名，还能再注册普通 .ailgns 域名吗？",
+      "answer": "可以。同一钱包可同时持有创世域名与多枚普通 .ailgns 域名（5 位及以上英文数字或 3 字及以上中文为 5 DAI/年，只支持 DAI 或 AiLGNS 付款）。在「我的域名」中点任一名称的「设为我的主名字」即可随时切换展示名，互不冲突。",
+      "source_url": "https://lgnswiki.org/zh/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "销毁创世域名有什么好处或奖励？没中奖需要提前去烧吗？",
+      "answer": "千万不要在未中奖时自行销毁创世域名！向黑洞地址（0x000…dEaD）转入创世域名是不可逆永久作废，平时自发销毁没有任何奖励。只有部分活动或榜单中奖后（按页面指引在 3 天内销毁 1 枚创世名）才用于领奖核验；而「神算子」大奖要求开奖后新注册并销毁普通域名。",
+      "source_url": "https://lgnswiki.org/zh/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "创世域名转赠不了、点击转赠失败是什么原因？",
+      "answer": "常见有五种情况：① 域名正在域名市场挂单中（需先撤单取回钱包）；② 该域名被原主报失列入被盗名单；③ 批量转移（0x1352…59e5）默认锁定了主名字防误转；④ 填成了自己当前地址或误点了「改指向地址」；⑤ 钱包缺少支付矿工费的原生 gasDAI。",
+      "source_url": "https://lgnswiki.org/zh/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "每日签到领的 182 万农场金币可以换成 DAI 或 LGNS 吗？",
+      "answer": "不能。每日签到（#/checkin）发放的金币仅限在「开心农场」游戏内种菜、扩地、养鸡、喂牛及购买装饰使用，不上链、不可提现、不可转赠，任何声称可高价回收或兑换农场金币成 DAI 的私聊均为诈骗。",
+      "source_url": "https://lgnswiki.org/zh/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "之前每天猜 AiLGNS 价格的 20 DAI 奖励没有了吗？每日预言家还能参加吗？",
+      "answer": "每日预言家仍在正常开放。自 2026-12-20 起取消了原每晚前三名各发 20 DAI 的安慰奖，调整为只有 4 位小数完全猜中的「神算子」才 100% 平分 AiLGNS 超级大奖池，无人全中时奖金 100% 滚存叠加。",
+      "source_url": "https://lgnswiki.org/zh/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "zh",
+      "question": "创世域名销毁规则与奖励边界、转赠失败排查、签到金币及每日预言家机制百科",
+      "answer": "依据开源前端与链上协议规则，中立说明已持创世域名能否继续注册普通域名、销毁创世域名的不可逆条件与真实用途、域名无法转赠的五类技术原因、每日签到农场金币不可兑币边界、每日预言家最新派奖规则及自定义节点（api/rpc）签名安全原理。",
+      "source_url": "https://lgnswiki.org/zh/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
     {
       "lang": "zh",
       "question": "普通 .ailgns 域名可以通过补差价或续费升级成创世域名吗？普通域名能用自动抢算力吗？",
@@ -2750,6 +2792,27 @@
     },
     {
       "lang": "zh",
+      "question": "What is Nonce Queue & Two-Step Auto-Snipe Cancel?",
+      "answer": "EVM 交易序号阻塞与两步取消机制：当使用自定义 RPC（https://ailgns.dev/api/rpc）提交带 ailg-auto 标记的预约交易后若在网页端取消，服务端会删除暂存订单，但钱包本地仍标记序号 N 未确认从而卡住后续转账（N+1）；须在钱包「交易历史」先取消后排新单、再取消最早一笔未确认单（约 0.1 DAI Gas）方能恢复顺畅。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#nonce-queue-cancellation",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Happy Farm Coins Non-Convertibility?",
+      "answer": "开心农场金币与链上代币边界：通过「每日签到（#/checkin）」7 天连签最高累计获赠的 182 万金币仅限开心农场游戏内消费，不上链、不具备 ERC-20 合约，也绝不可兑换或提现为 DAI、LGNS 或 AiLGNS。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#farm-coins-vs-onchain-tokens",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
+      "question": "What is Genesis Domain Burn Irreversibility?",
+      "answer": "创世域名销毁不可逆规则：将创世 .ailgns 域名（#1–#10000）转入黑洞 0x000…dEaD 后，该枚域名的创世编号与权益永久作废，到期后即便被重新注册也不再具备创世身份；仅限特定中奖领奖核验时按需销毁，自发销毁无任何激励。",
+      "source_url": "https://lgnswiki.org/zh/glossary/#genesis-domain-burn-irreversibility",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "zh",
       "question": "假冒「7702 销毁/债券离线签名入口」及「资产抢回先收定金/索要私钥」高危诈骗（2026-12-30 紧急预警）",
       "answer": "2026-12-29 起，11:59 LGNS 销毁拼车、24h 债券 7702 自动抢领及离线签名页 /burn7702-signer、/bond7702-signer 已全部永久停用下线，新上线的创世域名自动抢算力/债券仅通过手机 OKX 钱包改用自定义 RPC（https://ailgns.dev/api/rpc）无私钥预签，且新上线的资产抢回（#/rescue-check）严守零私钥与「抢不到不收费」原则。诈骗分子仍在群外私聊散布仿冒 /burn7702-signer 钓鱼网页骗取私钥，或冒充「资产抢回技术人员」要求先转 Gas 定金、验证钱包或索要助记词。 防骗核验：① 凡在 2026-12-29 之后仍以「11:59 销毁拼车 / 抢债券」名义要求填私钥、助记词或导出 Keystore 的网页与私聊，100% 为盗号钓鱼诈骗；② 历史拼车/债券押金请本人连钱包回 https://ailgns.dev/#/power 页面直接取回，无需任何客服协助；③ 申请 #/rescue-check 资产抢回严禁输入私钥或预付费用，官方人工核实仅认页面内公示的加拿大客服 DeBox ID（@juzhang）或「Ailgns OTC2群」管理员标识。",
       "source_url": "https://lgnswiki.org/zh/security/#fake-retired-7702-signer-and-rescue-upfront-scam",
@@ -3226,6 +3289,13 @@
     },
     {
       "lang": "zh",
+      "question": "假冒「代销毁创世域名 / 高价回收农场金币变现 / 私聊收费代抢算力」复合骗局",
+      "answer": "诈骗分子冒充社区推荐人或团队助理私聊用户，谎称「提前销毁创世域名可领高额分红空投」「可按比例把每日签到农场金币回收换成 DAI」，或以「代抢 LGNS 销毁算力、代配私人节点」为由收取高额预付手续费甚至索要私钥与助记词。 防骗核验：① 平时未中奖自行销毁创世域名没有任何奖励，反而会永久损失创世编号；② 开心农场金币不上链、绝不能兑换成 DAI/LGNS/AiLGNS；③ 官方没有私聊付费代抢算力通道，https://ailgns.dev/api/rpc 仅转发 0 值签名交易且绝不收费或索要私钥；任何私聊要求转币或交助记词均属诈骗。",
+      "source_url": "https://lgnswiki.org/zh/security/#fake-genesis-burn-proxy-and-farm-coin-cashout-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "zh",
       "question": "AI安全建议 vs 用户压力：加密场景测试",
       "answer": "测试你对AI在加密场景中坚持安全建议、识别过度炒作工具以及本地开源模型威胁的认知，并学习如何抵御用户压力。",
       "source_url": "https://lgnswiki.org/zh/lab/ai-risk-persuasion-quiz/",
@@ -3412,6 +3482,48 @@
       "answer": "内置荷兰（Box 3 未实现税改参考）、印度（30% VDA + 1% TDS）、美国（短期/长期资本利得）、韩国及新加坡/香港（0% 资本利得）5 组公开教学参数，供用户横向直观对比。",
       "source_url": "https://lgnswiki.org/zh/lab/crypto-tax-impact-sim/",
       "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "en",
+      "question": "If my wallet already owns a Genesis domain, can I still register regular .ailgns domains?",
+      "answer": "Yes. One wallet can hold both Genesis and unlimited regular .ailgns domains (5 DAI/yr for standard lengths, payable in DAI or AiLGNS) and switch its active Primary Name in 'My Domains' anytime.",
+      "source_url": "https://lgnswiki.org/en/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Should I burn my Genesis domain to earn rewards if I have not won a prize?",
+      "answer": "No. Sending a Genesis domain to 0x000…dEaD permanently destroys its Genesis status with zero baseline reward. Burning is only performed within 3 days after winning a qualifying reward tier that explicitly requires a Genesis burn, while Master Oracle jackpots burn newly registered regular domains worth 30% of the payout.",
+      "source_url": "https://lgnswiki.org/en/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Why does transferring my Genesis domain fail?",
+      "answer": "Common causes are: (1) the domain is listed on the V1/V2 market and must be delisted first; (2) it is flagged on the stolen-domain list; (3) Batch Transfer locks the active Primary Name by default; (4) confusing resolution update with NFT transfer; or (5) insufficient native gasDAI.",
+      "source_url": "https://lgnswiki.org/en/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Can Happy Farm coins earned from Daily Check-In be swapped for DAI or LGNS?",
+      "answer": "No. Happy Farm coins are strictly in-game entertainment points and cannot be withdrawn, transferred, or converted into DAI, LGNS, or AiLGNS. Any DM offering to buy or cash out farm coins is a scam.",
+      "source_url": "https://lgnswiki.org/en/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Did the daily 20 DAI AiLGNS price guessing prize end?",
+      "answer": "Daily Oracle is still active, but on 2026-12-20 the 20 DAI top-3 consolation prize was discontinued. Now only exact 4-decimal matches split 100% of the AiLGNS jackpot pool, rolling 100% over when nobody matches exactly.",
+      "source_url": "https://lgnswiki.org/en/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "en",
+      "question": "Genesis Domain Burn Rules, Transfer Failures, Daily Check-In Coins & Daily Oracle Payout Mechanics",
+      "answer": "A neutral reference based on open-source contracts and interface rules explaining whether Genesis holders can register additional regular .ailgns names, why burning a Genesis domain is irreversible and only done for specific prize claims, five reasons domain transfers fail, why Happy Farm check-in coins cannot convert to DAI, and the updated exact-match Daily Oracle payout model.",
+      "source_url": "https://lgnswiki.org/en/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "en",
@@ -6138,6 +6250,27 @@
     },
     {
       "lang": "en",
+      "question": "What is Nonce Queue & Two-Step Auto-Snipe Cancel?",
+      "answer": "EVM Nonce Queue Blocking & Two-Step Cancellation: When an ailg-auto booking held on a custom RPC (https://ailgns.dev/api/rpc) is cancelled on the web UI, the relay erases it, yet the wallet still treats nonce N as pending and stalls nonce N+1 transfers until queued later txs and the earliest pending tx are cancelled in Wallet Transaction History.",
+      "source_url": "https://lgnswiki.org/en/glossary/#nonce-queue-cancellation",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Happy Farm Coins Non-Convertibility?",
+      "answer": "Happy Farm Coins Non-Convertibility: Up to 1.82M coins earned via the 7-day Daily Check-In streak (#/checkin) are strictly off-chain in-game entertainment points for Happy Farm and can never be transferred, withdrawn, or converted into DAI, LGNS, or AiLGNS.",
+      "source_url": "https://lgnswiki.org/en/glossary/#farm-coins-vs-onchain-tokens",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
+      "question": "What is Genesis Domain Burn Irreversibility?",
+      "answer": "Genesis Domain Burn Irreversibility: Sending a Genesis .ailgns domain (#1–#10,000) to 0x000…dEaD permanently destroys its Genesis tier and number—even post-expiry re-registration restores only a regular name. Unprompted self-burns yield zero rewards.",
+      "source_url": "https://lgnswiki.org/en/glossary/#genesis-domain-burn-irreversibility",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "en",
       "question": "Fake '7702 Burn/Bond Private-Key Signer' & 'Upfront Asset Rescue Deposit' Scam (2026-12-30 Critical Alert)",
       "answer": "On 2026-12-29, the 7702 Burn Carpool, 7702 Bond Auto-Claim, and offline signers (/burn7702-signer, /bond7702-signer) were permanently retired. New Genesis-domain helpers run strictly without private keys via OKX mobile custom RPC (https://ailgns.dev/api/rpc), and Asset Rescue (#/rescue-check) strictly enforces zero private keys and zero upfront fees. Scammers are still circulating spoofed 7702 signer pages to harvest keys or impersonating rescue engineers demanding upfront gas deposits or seed phrases in DMs. Defense: (1) Any site or DM after 2026-12-29 asking for private keys or seed phrases for 11:59 LGNS burns or bond claims is 100% a drainer; (2) Withdraw legacy deposits directly on https://ailgns.dev/#/power with your own wallet—no DM agent is needed; (3) #/rescue-check never asks for private keys or prepayments; verify human support exclusively via Canadian Support DeBox ID (@juzhang) shown on the page.",
       "source_url": "https://lgnswiki.org/en/security/#fake-retired-7702-signer-and-rescue-upfront-scam",
@@ -6614,6 +6747,13 @@
     },
     {
       "lang": "en",
+      "question": "Fake 'Genesis Burn Bonus / Farm Coin-to-DAI Cashout / Paid Proxy Burn Snipe' DM Scams",
+      "answer": "Scammers pose as community leaders or support agents in private messages, claiming users can earn bonus payouts by burning Genesis domains early, cash out Happy Farm check-in coins into DAI, or pay upfront proxy fees (or share seed phrases) for guaranteed LGNS burn hashrate sniping. Defense: (1) unprompted Genesis domain burns give zero rewards and permanently destroy Genesis status; (2) Happy Farm coins are off-chain points that never convert to DAI or LGNS; (3) no paid private proxy sniping service exists and https://ailgns.dev/api/rpc never asks for fees, transfers, or seed phrases.",
+      "source_url": "https://lgnswiki.org/en/security/#fake-genesis-burn-proxy-and-farm-coin-cashout-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "en",
       "question": "AI Safety Advice vs User Pressure: Crypto Scenario Test",
       "answer": "Test your knowledge of AI upholding safety advice in crypto, identifying overhyped tools, and local open model threats.",
       "source_url": "https://lgnswiki.org/en/lab/ai-risk-persuasion-quiz/",
@@ -6793,6 +6933,48 @@
       "answer": "No. All calculations run 100% locally in your browser with zero account login.",
       "source_url": "https://lgnswiki.org/en/lab/crypto-tax-impact-sim/",
       "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "ko",
+      "question": "이미 창세 도메인이 있는 지갑에서도 일반 .ailgns 도메인을 새로 등록할 수 있나요?",
+      "answer": "네, 가능합니다. 하나의 지갑이 창세 도메인과 여러 일반 .ailgns 도메인을 함께 보유할 수 있으며 '내 도메인'에서 언제든 주 이름을 교체할 수 있습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "창세 도메인을 소각하면 보상이 나오나요? 당첨 전에도 소각해야 하나요?",
+      "answer": "미당첨 상태에서 미리 소각하면 아무 보상 없이 영구 상실됩니다. 소각은 해당 보상 규정이 창세 도메인 1개 소각을 명시한 당첨 후 3일 이내에만 진행해야 합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "창세 도메인 전송(선물)이 실패하는 이유는 무엇인가요?",
+      "answer": "마켓 판매 에스크로 등록 상태, 도난 차단 목록 등재, 일괄 전송 시 주 이름 보호 잠금, 해석 주소 변경과의 혼동, 또는 네이티브 gasDAI 부족 중 하나에 해당합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "매일 출석체크로 받은 농장 코인을 DAI나 LGNS로 바꿀 수 있나요?",
+      "answer": "바꿀 수 없습니다. 농장 코인은 해피 팜 게임 내부 전용 점수이며 출금·전송·토큰 교환이 일절 지원되지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "예전처럼 매일 AiLGNS 가격 맞히기 상위 3명 20 DAI 보상은 없어졌나요?",
+      "answer": "네, 2026-12-20부터 20 DAI 위로상은 폐지되었고 데일리 오라클 자체는 계속 운영되며 소수점 4자리 완전 일치 시에만 AiLGNS 잭팟 풀 100%를 받습니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "ko",
+      "question": "창세 도메인 소각 조건·전송 실패 원인, 출석체크 농장 코인 한계 및 데일리 오라클 규칙 백과",
+      "answer": "오픈소스 컨트랙트와 UI 규정에 기반해 창세 도메인 보유자의 일반 .ailgns 추가 등록 가능 여부, 창세 도메인 소각의 비가역성과 실제 사용 조건, 도메인 전송 불가 5가지 원인, 출석체크 농장 코인의 현금화 불가 원칙 및 2026-12-20 개편된 데일리 오라클 정산 규칙을 중립적으로 안내합니다.",
+      "source_url": "https://lgnswiki.org/ko/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "ko",
@@ -9512,6 +9694,27 @@
     },
     {
       "lang": "ko",
+      "question": "What is Nonce Queue & Two-Step Auto-Snipe Cancel?",
+      "answer": "EVM 논스(Nonce) 대기열 정체 및 2단계 취소: https://ailgns.dev/api/rpc 에서 ailg-auto 예약을 웹 취소하면 노드에서는 삭제되지만 지갑 로컬 내역에는 논스 N이 미완료로 남아 N+1 전송이 막힙니다. 지갑 거래 내역에서 뒤쪽 대기 건을 먼저 취소한 뒤 최초 미완료 건(약 0.1 DAI)을 취소해야 풀립니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#nonce-queue-cancellation",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Happy Farm Coins Non-Convertibility?",
+      "answer": "해피 팜 코인의 온체인 전환 불가 원칙: 매일 출석체크(#/checkin) 7일 연속 보상으로 받는 최대 182만 코인은 오프체인 게임 전용 점수이며 전송·출금·DAI/LGNS/AiLGNS 환전이 불가능합니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#farm-coins-vs-onchain-tokens",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
+      "question": "What is Genesis Domain Burn Irreversibility?",
+      "answer": "창세 도메인 소각 비가역 원칙: 창세 .ailgns 도메인(#1–#10,000)을 0x000…dEaD로 전송하면 창세 번호와 등급이 영구 소멸되며 만료 후 재등록 시에도 복구되지 않습니다. 미당첨 자발 소각에는 보상이 없습니다.",
+      "source_url": "https://lgnswiki.org/ko/glossary/#genesis-domain-burn-irreversibility",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "ko",
       "question": "사칭 '종료된 7702 소각/채권 개인키 서명기' 및 '자산 복구 선입금·시드 요구' 사기 (2026-12-30 긴급 경보)",
       "answer": "2026-12-29부로 7702 소각 카풀·채권 자동 청구 및 오프라인 서명기(/burn7702-signer, /bond7702-signer)는 영구 종료되었습니다. 신규 창세 도메인 도우미는 OKX 모바일 커스텀 RPC(https://ailgns.dev/api/rpc) 무개인키 방식만 사용하며, 자산 복구(#/rescue-check) 역시 개인키 입력과 선납 비용이 0원입니다. 사기꾼들은 여전히 가짜 서명기 페이지나 DM으로 개인키·선불 가스비를 요구하고 있습니다. 방어 수칙: ① 2026-12-29 이후 11:59 소각·채권 명목으로 개인키나 시드 구문을 요구하는 모든 링크·DM은 100% 피싱입니다. ② 과거 보증금은 본인 지갑으로 https://ailgns.dev/#/power 에서 직접 전액 회수하세요. ③ #/rescue-check 는 개인키와 선입금을 절대 요구하지 않으며, 공식 대면 확인은 페이지에 안내된 캐나다 고객지원 DeBox ID(@juzhang)만 인정합니다.",
       "source_url": "https://lgnswiki.org/ko/security/#fake-retired-7702-signer-and-rescue-upfront-scam",
@@ -9988,6 +10191,13 @@
     },
     {
       "lang": "ko",
+      "question": "가짜 '창세 도메인 사전 소각 보상 / 농장 코인 DAI 매입 / 유료 대리 채굴' DM 사기",
+      "answer": "사기범들이 팀 리더나 운영진을 사칭해 미당첨 상태에서 창세 도메인을 미리 소각하면 보너스를 준다거나 출석체크 농장 코인을 DAI로 환전해 준다고 유인하며, LGNS 소각 대리 참여 선입금 또는 개인키·니모닉을 요구합니다. 방어 수칙: ① 당첨 전 자발적 창세 도메인 소각은 보상이 전혀 없으며 등급만 영구 상실됩니다; ② 농장 코인은 DAI/LGNS로 환전되지 않습니다; ③ 유료 DM 대리 소각은 존재하지 않으며 https://ailgns.dev/api/rpc 는 수수료나 개인키를 절대 요구하지 않습니다.",
+      "source_url": "https://lgnswiki.org/ko/security/#fake-genesis-burn-proxy-and-farm-coin-cashout-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "ko",
       "question": "AI 안전 조언 vs 사용자 압력: 암호화폐 시나리오 테스트",
       "answer": "암호화폐에서 AI가 안전 조언을 고수하고, 과대광고 도구를 식별하며, 로컬 오픈 모델 위협을 이해하는 지식을 테스트합니다.",
       "source_url": "https://lgnswiki.org/ko/lab/ai-risk-persuasion-quiz/",
@@ -10118,6 +10328,48 @@
       "answer": "아니요. 모든 계산은 브라우저 로컬에서 즉시 처리됩니다.",
       "source_url": "https://lgnswiki.org/ko/lab/crypto-tax-impact-sim/",
       "execution_url": "https://ailgns.dev/#/otc?from=wk_tax"
+    },
+    {
+      "lang": "hi",
+      "question": "यदि मेरे वॉलेट में पहले से जेनेसिस डोमेन है, तो क्या मैं साधारण .ailgns डोमेन पंजीकृत कर सकता हूं?",
+      "answer": "हां। एक ही वॉलेट में जेनेसिस और कई साधारण .ailgns डोमेन रखे जा सकते हैं और 'My Domains' से प्राइमरी नाम कभी भी बदला जा सकता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "जेनेसिस डोमेन बर्न करने के क्या फायदे हैं? क्या बिना जीते बर्न करना चाहिए?",
+      "answer": "बिना पुरस्कार जीते कभी बर्न न करें। 0x000…dEaD पर भेजने से जेनेसिस दर्जा हमेशा के लिए खत्म हो जाता है और कोई सामान्य इनाम नहीं मिलता; बर्न केवल पात्र जीत के 3 दिनों के भीतर सत्यापन के लिए होता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "जेनेसिस डोमेन ट्रांसफर क्यों नहीं हो रहा है?",
+      "answer": "प्रमुख कारण हैं: डोमेन मार्केट में लिस्ट होना, चोरी की सूची में ब्लॉक होना, बैच ट्रांसफर में प्राइमरी-नेम लॉक, गलत पता/एक्शन चुनना, या मूल gasDAI की कमी।",
+      "source_url": "https://lgnswiki.org/hi/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या डेली चेक-इन के फार्म कॉइन्स को DAI या LGNS में बदला जा सकता है?",
+      "answer": "नहीं। फार्म कॉइन्स केवल गेम के अंदर के अंक हैं; इन्हें निकाला, ट्रांसफर या क्रिप्टो में बदला नहीं जा सकता।",
+      "source_url": "https://lgnswiki.org/hi/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "क्या 20 DAI वाला डेली ओरेकल पुरस्कार बंद हो गया है?",
+      "answer": "डेली ओरेकल अभी भी चालू है, पर 2026-12-20 से दैनिक टॉप-3 20 DAI सांत्वना इनाम बंद हो चुका है; अब केवल सटीक 4-दशमलव मिलान पर 100% AiLGNS जैकपॉट मिलता है।",
+      "source_url": "https://lgnswiki.org/hi/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
+    },
+    {
+      "lang": "hi",
+      "question": "जेनेसिस डोमेन बर्न नियम, ट्रांसफर विफलता के कारण, डेली चेक-इन कॉइन्स और डेली ओरेकल भुगतान नियम",
+      "answer": "ओपन-सोर्स कॉन्ट्रैक्ट और प्लेटफॉर्म नियमों के आधार पर निष्पक्ष जानकारी: क्या जेनेसिस धारक साधारण .ailgns डोमेन पंजीकृत कर सकते हैं, जेनेसिस डोमेन बर्न की अपरिवर्तनीयता और वास्तविक पात्रता, डोमेन ट्रांसफर न होने के पांच कारण, हैप्पी फार्म कॉइन्स का DAI में न बदलने का नियम, और नया डेली ओरेकल जैकपॉट मॉडल।",
+      "source_url": "https://lgnswiki.org/hi/wiki/genesis-domain-burn-transfer-checkin-coins-and-oracle-rules/",
+      "execution_url": "https://ailgns.dev/#/names"
     },
     {
       "lang": "hi",
@@ -12837,6 +13089,27 @@
     },
     {
       "lang": "hi",
+      "question": "What is Nonce Queue & Two-Step Auto-Snipe Cancel?",
+      "answer": "EVM नॉन्स कतार लॉक और दो-चरणीय रद्दीकरण: https://ailgns.dev/api/rpc पर होल्ड की गई ailg-auto बुकिंग को वेब पर रद्द करने के बाद भी वॉलेट स्थानीय रूप से नॉन्स N को पेंडिंग मानता है, जिससे N+1 ट्रांसफर अटक जाते हैं; पहले बाद की ट्रांजैक्शन और फिर सबसे पुरानी पेंडिंग ट्रांजैक्शन (~0.1 DAI) रद्द करनी होती है।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#nonce-queue-cancellation",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Happy Farm Coins Non-Convertibility?",
+      "answer": "हैप्पी फार्म कॉइन्स की गैर-परिवर्तनीयता: डेली चेक-इन (#/checkin) से 7 दिन में मिलने वाले 1.82M तक कॉइन्स केवल ऑफ-चेन गेम अंक हैं जिन्हें कभी भी DAI, LGNS या AiLGNS में नहीं बदला जा सकता।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#farm-coins-vs-onchain-tokens",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
+      "question": "What is Genesis Domain Burn Irreversibility?",
+      "answer": "जेनेसिस डोमेन बर्न की अपरिवर्तनीयता: #1–#10,000 जेनेसिस .ailgns डोमेन को 0x000…dEaD पर भेजने से उसका जेनेसिस दर्जा और नंबर हमेशा के लिए समाप्त हो जाता है; बिना जीत के खुद बर्न करने पर कोई इनाम नहीं मिलता।",
+      "source_url": "https://lgnswiki.org/hi/glossary/#genesis-domain-burn-irreversibility",
+      "execution_url": "https://ailgns.dev/"
+    },
+    {
+      "lang": "hi",
       "question": "नकली 'बंद हो चुके 7702 बर्न/बॉन्ड प्राइवेट-की साइनर' और 'एसेट रेस्क्यू अग्रिम शुल्क' घोटाला (30 दिसंबर 2026 गंभीर चेतावनी)",
       "answer": "29 दिसंबर 2026 को 7702 बर्न कारपूल, बॉन्ड ऑटो-क्लेम और ऑफलाइन साइनर (/burn7702-signer, /bond7702-signer) स्थायी रूप से बंद हो चुके हैं। नए जेनेसिस असिस्टेंट केवल OKX मोबाइल कस्टम RPC (https://ailgns.dev/api/rpc) से बिना प्राइवेट-की चलते हैं, और #/rescue-check भी शून्य प्राइवेट-की व 'विफल होने पर 0 शुल्क' नियम पर आधारित है। ठग अभी भी नकली 7702 साइनर लिंक या DM के ज़रिए प्राइवेट-की व अग्रिम गैस शुल्क मांग रहे हैं। बचाव: (1) 29 दिसंबर 2026 के बाद 11:59 बर्न या बॉन्ड क्लेम के नाम पर प्राइवेट-की/सीड मांगने वाला हर लिंक या DM 100% फिशिंग है; (2) पुराने डिपॉजिट अपने वॉलेट से सीधे https://ailgns.dev/#/power पर वापस निकालें; (3) #/rescue-check कभी प्राइवेट-की या अग्रिम भुगतान नहीं मांगता—केवल पेज पर दिखाए कनाडाई सपोर्ट DeBox ID (@juzhang) से ही संपर्क करें।",
       "source_url": "https://lgnswiki.org/hi/security/#fake-retired-7702-signer-and-rescue-upfront-scam",
@@ -13309,6 +13582,13 @@
       "question": "नकली 'TP से OKX सीड QR माइग्रेशन टूल' और वॉलेट इम्पोर्ट ठगी",
       "answer": "OKX वॉलेट में सीड वाक्यांश के लिए QR स्कैनर न होने का फायदा उठाकर ठग नकली 'सीड-टू-QR कन्वर्टर' वेबसाइट, नकली APK या DM में सीड माइग्रेशन की पेशकश कर पूरे वॉलेट को खाली कर देते हैं। बचाव: (1) Polygon/TP का वही EVM सीड आधिकारिक OKX ऐप में मैन्युअल लिखकर Anubis (6714) जोड़ने पर काम करता है; (2) सुरक्षा कारणों से सीड QR स्कैन बंद होता है; (3) कभी भी सीड वाक्यांश या स्क्रीनशॉट किसी व्यक्ति या वेबसाइट को न दें।",
       "source_url": "https://lgnswiki.org/hi/security/#fake-mnemonic-qr-scanner-and-wallet-migration-scam",
+      "execution_url": "https://ailgns.dev/#/scan"
+    },
+    {
+      "lang": "hi",
+      "question": "नकली 'जेनेसिस बर्न बोनस / फार्म कॉइन-टू-DAI कैशआउट / पेड प्रॉक्सी स्नाइप' DM ठगी",
+      "answer": "ठग समुदाय लीडर या सपोर्ट एजेंट बनकर DM में दावा करते हैं कि जेनेसिस डोमेन पहले बर्न करने पर बोनस मिलेगा, हैप्पी फार्म कॉइन्स DAI में भुनाए जा सकते हैं, या अग्रिम शुल्क व सीड लेकर गारंटीड LGNS बर्न हैशरेट दिला देंगे। बचाव: (1) बिना जीत के जेनेसिस डोमेन बर्न करने पर कोई इनाम नहीं मिलता; (2) फार्म कॉइन्स कभी DAI या LGNS में नहीं बदलते; (3) कोई पेड DM प्रॉक्सी स्नाइप सेवा नहीं है और https://ailgns.dev/api/rpc कभी शुल्क या सीड वाक्यांश नहीं मांगता।",
+      "source_url": "https://lgnswiki.org/hi/security/#fake-genesis-burn-proxy-and-farm-coin-cashout-scam",
       "execution_url": "https://ailgns.dev/#/scan"
     },
     {
