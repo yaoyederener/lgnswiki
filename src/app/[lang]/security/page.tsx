@@ -72,7 +72,7 @@ export default async function SecurityPage({
 
           <div className="mt-5 flex flex-wrap gap-3">
             <a
-              href={`${AILGNS_ORIGIN}/#/scan`}
+              href={`${AILGNS_ORIGIN}/?from=lgnswiki#/scan`}
               target="_blank"
               rel="noopener noreferrer"
               className="wk-btn-primary"

@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 import type { WikiLabTool } from "@/lib/data";
 import type { Lang } from "@/lib/i18n";
+import { withLgnsWikiFrom } from "@/lib/i18n";
 import {
   TREASURY_ADDRESS,
   exportJsonDownload,
@@ -616,7 +617,7 @@ export function WikiLabWorkbench({ lang, tool }: { lang: Lang; tool: WikiLabTool
       <div className="mt-7 flex flex-col items-start justify-between gap-4 rounded-xl border border-[var(--wk-cobalt-border)] bg-[var(--wk-cobalt-bg)] p-4 sm:flex-row sm:items-center">
         <p className="max-w-2xl text-xs leading-relaxed text-[var(--wk-ink-muted)]">{loc.ctaNote}</p>
         <a
-          href={tool.cta_url}
+          href={withLgnsWikiFrom(tool.cta_url)}
           target="_blank"
           rel="nofollow sponsored noopener noreferrer"
           className="wk-btn-primary shrink-0 text-xs"

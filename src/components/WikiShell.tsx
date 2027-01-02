@@ -1,11 +1,12 @@
 import Link from "next/link";
-import { ArrowUpRight, BookMarked, BookOpen, FlaskConical, ShieldAlert } from "lucide-react";
+import { ArrowUpRight, BookMarked, BookOpen, Compass, FlaskConical, ShieldAlert } from "lucide-react";
 import { getEntries } from "@/lib/data";
+import { getProducts } from "@/lib/products";
 import { AILGNS_ORIGIN, LANGS, LANG_META, PULSE_ORIGIN, WIKI_UI, type Lang } from "@/lib/i18n";
 
 interface WikiShellProps {
   lang: Lang;
-  activeNav: "home" | "glossary" | "security" | "lab" | "entry";
+  activeNav: "home" | "products" | "glossary" | "security" | "lab" | "entry";
   activeSlug?: string;
   children: React.ReactNode;
 }
@@ -13,6 +14,7 @@ interface WikiShellProps {
 export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellProps) {
   const t = WIKI_UI[lang];
   const entries = getEntries();
+  const products = getProducts();
   const labLabel = lang === "zh" ? "AI 安全实验室" : lang === "ko" ? "AI 랩" : lang === "hi" ? "AI लैब" : "AI Lab";
 
   const groups = [
@@ -23,6 +25,8 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
   ] as const;
 
   function langHref(target: Lang) {
+    if (activeNav === "products" && activeSlug) return `/${target}/products/${activeSlug}/`;
+    if (activeNav === "products") return `/${target}/products/`;
     if (activeNav === "glossary") return `/${target}/glossary/`;
     if (activeNav === "security") return `/${target}/security/`;
     if (activeNav === "lab" && activeSlug) return `/${target}/lab/${activeSlug}/`;
@@ -65,6 +69,17 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
               >
                 <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
                 {t.navWiki}
+              </Link>
+              <Link
+                href={`/${lang}/products/`}
+                className={`inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium no-underline ${
+                  activeNav === "products"
+                    ? "bg-[var(--wk-cobalt-bg)] text-[var(--wk-cobalt)]"
+                    : "text-[var(--wk-ink-muted)] hover:text-[var(--wk-cobalt)]"
+                }`}
+              >
+                <Compass className="h-3.5 w-3.5" aria-hidden="true" />
+                {t.navProducts}
               </Link>
               <Link
                 href={`/${lang}/glossary/`}
@@ -129,11 +144,11 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
         {/* Mobile Nav Strip */}
         <nav
           aria-label="Mobile Navigation"
-          className="flex border-t border-[var(--wk-border)] bg-[var(--wk-sidebar)] px-3 py-1 md:hidden"
+          className="flex gap-1 overflow-x-auto border-t border-[var(--wk-border)] bg-[var(--wk-sidebar)] px-2 py-1 md:hidden"
         >
           <Link
             href={`/${lang}/`}
-            className={`flex min-h-[40px] flex-1 items-center justify-center rounded text-xs font-semibold no-underline ${
+            className={`flex min-h-[40px] shrink-0 flex-1 items-center justify-center whitespace-nowrap rounded px-2 text-xs font-semibold no-underline ${
               activeNav === "home" || activeNav === "entry"
                 ? "bg-white text-[var(--wk-cobalt)] border border-[var(--wk-border)]"
                 : "text-[var(--wk-ink-muted)]"
@@ -142,8 +157,18 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
             {t.navWiki}
           </Link>
           <Link
+            href={`/${lang}/products/`}
+            className={`flex min-h-[40px] shrink-0 flex-1 items-center justify-center whitespace-nowrap rounded px-2 text-xs font-semibold no-underline ${
+              activeNav === "products"
+                ? "bg-white text-[var(--wk-cobalt)] border border-[var(--wk-border)]"
+                : "text-[var(--wk-ink-muted)]"
+            }`}
+          >
+            {t.navProducts}
+          </Link>
+          <Link
             href={`/${lang}/glossary/`}
-            className={`flex min-h-[40px] flex-1 items-center justify-center rounded text-xs font-semibold no-underline ${
+            className={`flex min-h-[40px] shrink-0 flex-1 items-center justify-center whitespace-nowrap rounded px-2 text-xs font-semibold no-underline ${
               activeNav === "glossary"
                 ? "bg-white text-[var(--wk-cobalt)] border border-[var(--wk-border)]"
                 : "text-[var(--wk-ink-muted)]"
@@ -153,7 +178,7 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
           </Link>
           <Link
             href={`/${lang}/security/`}
-            className={`flex min-h-[40px] flex-1 items-center justify-center rounded text-xs font-semibold no-underline ${
+            className={`flex min-h-[40px] shrink-0 flex-1 items-center justify-center whitespace-nowrap rounded px-2 text-xs font-semibold no-underline ${
               activeNav === "security"
                 ? "bg-white text-[var(--wk-danger)] border border-[var(--wk-border)]"
                 : "text-[var(--wk-ink-muted)]"
@@ -163,7 +188,7 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
           </Link>
           <Link
             href={`/${lang}/lab/`}
-            className={`flex min-h-[40px] flex-1 items-center justify-center rounded text-xs font-semibold no-underline ${
+            className={`flex min-h-[40px] shrink-0 flex-1 items-center justify-center whitespace-nowrap rounded px-2 text-xs font-semibold no-underline ${
               activeNav === "lab"
                 ? "bg-white text-[var(--wk-cobalt)] border border-[var(--wk-border)]"
                 : "text-[var(--wk-ink-muted)]"
@@ -177,7 +202,43 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
       {/* Main 2-Column Documentation Body */}
       <div className="mx-auto flex w-full max-w-7xl flex-1">
         <aside className="hidden w-72 shrink-0 border-r border-[var(--wk-border)] bg-[var(--wk-sidebar)] px-4 py-6 lg:block">
-          <div className="sticky top-20 space-y-6">
+          <div className="sticky top-20 max-h-[calc(100vh-6rem)] space-y-6 overflow-y-auto pr-1">
+            {/* 10 Interactive Knowledge Products Quick Nav */}
+            <div>
+              <Link
+                href={`/${lang}/products/`}
+                className={`flex items-center justify-between rounded-md px-2 py-1 text-xs font-bold no-underline ${
+                  activeNav === "products" && !activeSlug
+                    ? "bg-[var(--wk-cobalt-bg)] text-[var(--wk-cobalt)]"
+                    : "text-[var(--wk-ink)] hover:text-[var(--wk-cobalt)]"
+                }`}
+              >
+                <span className="inline-flex items-center gap-1.5">
+                  <Compass className="h-3.5 w-3.5 text-[var(--wk-cobalt)]" aria-hidden="true" />
+                  {t.navProducts}
+                </span>
+                <span className="font-mono-code text-[10px] text-[var(--wk-cobalt)]">10</span>
+              </Link>
+              <ul className="mt-1.5 space-y-0.5">
+                {products.map((p) => {
+                  const isCur = activeNav === "products" && activeSlug === p.slug;
+                  return (
+                    <li key={p.slug}>
+                      <Link
+                        href={`/${lang}/products/${p.slug}/`}
+                        className={`block rounded-md px-2 py-1 text-xs leading-snug no-underline transition-colors ${
+                          isCur
+                            ? "bg-[var(--wk-cobalt-bg)] font-semibold text-[var(--wk-cobalt)]"
+                            : "text-[var(--wk-ink-muted)] hover:bg-white hover:text-[var(--wk-ink)]"
+                        }`}
+                      >
+                        {p.locales[lang].shortTitle}
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
             {groups.map((grp) => {
               const items = entries.filter((e) => e.section === grp.key);
               return (
@@ -208,7 +269,7 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
 
             <div className="border-t border-[var(--wk-border)] pt-4 space-y-1.5 px-2 text-xs">
               <a
-                href={`${AILGNS_ORIGIN}/#/scan`}
+                href={`${AILGNS_ORIGIN}/?from=lgnswiki#/scan`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-between text-[var(--wk-cobalt)] no-underline hover:underline"
@@ -249,7 +310,7 @@ export function WikiShell({ lang, activeNav, activeSlug, children }: WikiShellPr
               sitemap.xml
             </a>
             <a
-              href={`${AILGNS_ORIGIN}/`}
+              href={`${AILGNS_ORIGIN}/?from=lgnswiki`}
               target="_blank"
               rel="noopener noreferrer"
               className="text-[var(--wk-ink-muted)] no-underline hover:underline"

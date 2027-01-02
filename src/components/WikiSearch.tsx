@@ -2,22 +2,36 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { BookOpen, Search } from "lucide-react";
+import { BookOpen, Compass, Search } from "lucide-react";
 import type { GlossaryTerm, WikiEntry } from "@/lib/data";
+import type { WikiProduct } from "@/lib/products";
 import { WIKI_UI, type Lang } from "@/lib/i18n";
 
 export function WikiSearch({
   lang,
   entries,
   terms,
+  products = [],
 }: {
   lang: Lang;
   entries: WikiEntry[];
   terms: GlossaryTerm[];
+  products?: WikiProduct[];
 }) {
   const t = WIKI_UI[lang];
   const [q, setQ] = useState("");
   const s = q.trim().toLowerCase();
+
+  const hitProducts = s
+    ? products.filter(
+        (p) =>
+          p.locales[lang].title.toLowerCase().includes(s) ||
+          p.locales[lang].shortTitle.toLowerCase().includes(s) ||
+          p.locales[lang].tagline.toLowerCase().includes(s) ||
+          p.benchmark.toLowerCase().includes(s) ||
+          p.keywords.some((k) => k.toLowerCase().includes(s))
+      )
+    : [];
 
   const hitEntries = s
     ? entries.filter(
@@ -51,10 +65,27 @@ export function WikiSearch({
 
       {s && (
         <div className="mt-2 rounded-lg border border-[var(--wk-border)] bg-white p-3">
-          {hitEntries.length === 0 && hitTerms.length === 0 ? (
+          {hitProducts.length === 0 && hitEntries.length === 0 && hitTerms.length === 0 ? (
             <p className="text-xs text-[var(--wk-ink-muted)]">{t.searchEmpty}</p>
           ) : (
             <div className="space-y-3">
+              {hitProducts.slice(0, 4).map((p) => (
+                <Link
+                  key={p.slug}
+                  href={`/${lang}/products/${p.slug}/`}
+                  className="flex items-start gap-2 rounded-md p-2 no-underline hover:bg-[var(--wk-cobalt-bg)]/50"
+                >
+                  <Compass className="mt-0.5 h-4 w-4 shrink-0 text-[var(--wk-cobalt)]" />
+                  <div>
+                    <div className="text-sm font-semibold text-[var(--wk-cobalt)]">
+                      {p.locales[lang].title}
+                    </div>
+                    <div className="line-clamp-1 text-xs text-[var(--wk-ink-muted)]">
+                      {p.benchmark} · {p.locales[lang].tagline}
+                    </div>
+                  </div>
+                </Link>
+              ))}
               {hitEntries.slice(0, 5).map((e) => (
                 <Link
                   key={e.slug}

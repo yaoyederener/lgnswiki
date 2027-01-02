@@ -903,6 +903,150 @@
           "url": "https://lgnswiki.org/en/glossary/#genesis-domain-burn-irreversibility"
         }
       ]
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://lgnswiki.org/en/products/#collection",
+      "name": "LGNSWiki 10 Interactive Web3 Encyclopedia, Research & Security Products",
+      "url": "https://lgnswiki.org/en/products/",
+      "inLanguage": [
+        "zh-Hans",
+        "en",
+        "ko",
+        "hi"
+      ],
+      "hasPart": [
+        {
+          "@type": "WebApplication",
+          "name": "Web3 Plain-Language Crash Encyclopedia & Tiered Quiz",
+          "description": "Getting started safely in Web3 rests on four fundamentals: your seed phrase equals absolute custody and must never be typed into websites; gas fees pay network validators rather than wallet apps; DEX trades require an ERC-20 approval before swapping; and every address or transaction should be verified on a read-only explorer before signing. Master these tiers below, pass the 5-question quiz, and move directly to practical execution on ailgns.dev.",
+          "url": "https://lgnswiki.org/en/products/binance-academy-hub/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Any (Web Browser)",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Institutional Crypto Fundamental Research & Tokenomics Scorecard",
+          "description": "Institutional crypto diligence goes beyond price action and evaluates five verifiable pillars: supply emissions & cliff unlocks, real non-subsidized protocol revenue, on-chain treasury transparency, open-source contract security & admin constraints, and organic community consensus. Use the interactive scorecard below to compute a 100-point grade, flag tokenomic risks, and verify net OTC pricing on ailgns.dev/#/otc.",
+          "url": "https://lgnswiki.org/en/products/messari-framework/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Any (Web Browser)",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Global Crypto Regulation, Spot ETF & Compliant Ramp Directory",
+          "description": "Global crypto oversight has converged around licensed exchanges, regulated stablecoins, and strict anti-money-laundering rules across the US, Hong Kong (SFC), Singapore (MAS), EU (MiCA), South Korea (VAUPA), and India (30% VDA + 1% TDS). Retail users must never trade fiat with unverified DM counterparties to avoid bank freezes. Note: the ailgns.dev/#/cnh channel is currently undergoing automated payout optimization—always check its live status directly on the official page.",
+          "url": "https://lgnswiki.org/en/products/coindesk-policy/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Any (Web Browser)",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Crypto Core Metrics Glossary (16 KPIs) & DEX/CEX Ratio Analyzer",
+          "description": "Professional crypto market structure analysis relies on 16 standardized metrics: TVL, Stablecoin Supply, and POL for liquidity; MCap, FDV, and MCap/FDV for overhang risk; Realized Cap and MVRV for cycle valuation; and DEX/CEX Volume Ratio for structural migration on-chain. Explore all 16 definitions and test ratios below, then inspect transparent reserve pools at ailgns.dev/#/funds.",
+          "url": "https://lgnswiki.org/en/products/theblock-metrics/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Any (Web Browser)",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "L1 & L2 Decentralization Security Stages (Stage 0 / 1 / 2) Matrix",
+          "description": "The L2BEAT maturity model classifies rollups into Stage 0 (training wheels, multisig control), Stage 1 (active fraud or validity proofs with constrained Security Council thresholds), and Stage 2 (permissionless proofs, 30+ day upgrade exit windows, and guaranteed L1 escape hatches). Independent L1s such as Anubis Chain (ID 6714) are evaluated by validator consensus, official RPC resilience, and canonical bridge custody. Always verify contracts read-only at ailgns.dev/#/scan.",
+          "url": "https://lgnswiki.org/en/products/l2beat-stages/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Any (Web Browser)",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Crypto News Bullish/Bearish Event Taxonomy & Sentiment Simulator",
+          "description": "Crypto news pricing follows a classic expectation-versus-realization cycle: macro rate cuts shift liquidity regimes but can whipsaw on growth fears; large cliff unlocks are often front-run 7–14 days beforehand; token burns matter sustainably only when funded by real protocol cashflows; Tier-1 listings spike rapidly before mean-reverting; and exploits demand instant verification of treasury impact and approval revocation. Track live community consensus on ailgns.dev/#/topics.",
+          "url": "https://lgnswiki.org/en/products/cryptopanic-signals/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Any (Web Browser)",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Real-World Assets (US Treasuries, Gold & On-Chain Stocks) Yield Desk",
+          "description": "Tokenized Real-World Assets (RWAs) span three core pillars: tokenized US Treasuries delivering ~3.8%–4.8% benchmark yield from short-dated T-Bills; 1:1 vaulted Gold tokens offering zero-yield inflation hedging; and 24×7 tokenized US Stocks enabling fractional, round-the-clock exposure to major equities with instant stablecoin settlement. Experience 6-chain instant swap and tokenized US stocks directly on ailgns.dev/#/stocks.",
+          "url": "https://lgnswiki.org/en/products/rwa-guide/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Any (Web Browser)",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Crypto AI Agents Encyclopedia, Mindshare Metrics & Use-Case Library",
+          "description": "Evaluating Crypto AI Agents combines attention metrics—especially Mindshare (share of high-signal crypto discussion) and Attention-to-MCap ratios—with verifiable on-chain utility such as autonomous transactions, research feeds, and security alerts. Production use cases cluster into Trading Agents, Research/Alpha Agents, and Security/Audit Agents. Never hand a main wallet private key to an unisolated agent; start safely with zero-custody tools on ailgns.dev.",
+          "url": "https://lgnswiki.org/en/products/cookie-ai-agents/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Any (Web Browser)",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "Web3 Classic Exploit Postmortems & Retail Anti-Theft Red/Black List",
+          "description": "Billions in Web3 losses repeat five core failure modes: gasless phishing signatures (Permit/Permit2/Seaport), cross-chain bridge verification or multisig compromises, seed phrase exposure via cloud backups or malware, dormant unlimited ERC-20 approvals drained when legacy routers are exploited, and fake-support trojan APKs. Run the retail exposure check below and clean up stale allowances at ailgns.dev/#/revoke.",
+          "url": "https://lgnswiki.org/en/products/rekt-postmortems/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Any (Web Browser)",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "name": "EVM, ERC-20, Permit2 & EIP-7702 Interactive Developer Reference",
+          "description": "Every EVM developer and power user needs four instant references: canonical event Topic0 signatures (ERC-20 Transfer `0xddf252ad...`, Approval `0x8c5be1e5...`, Permit2); JSON-RPC and Solidity revert error decoders (`0x08c379a0`, `0x4e487b71`, `nonce too low`); exact BigInt Wei/Gwei/Ether conversion; and EIP-7702 delegation inspection (`eth_getCode` returning `0xef0100 || delegate`). Check any address for malicious EIP-7702 sweepers at ailgns.dev/#/rescue-check.",
+          "url": "https://lgnswiki.org/en/products/alchemy-evm-ref/",
+          "applicationCategory": "FinanceApplication",
+          "operatingSystem": "Any (Web Browser)",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
     }
   ]
 }

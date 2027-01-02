@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import datetime
 import json
+import urllib.parse
 import xml.sax.saxutils as sax
 from pathlib import Path
 
@@ -19,11 +20,30 @@ DATA = ROOT / "data"
 PUB = ROOT / "public"
 ORIGIN = "https://lgnswiki.org"
 AILGNS = "https://ailgns.dev"
+AILGNS_REF = "https://ailgns.dev/?from=lgnswiki"
 PULSE = "https://anubispulse.com"
 INVITE = "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322"
 INDEXNOW_KEY = "lgnswiki-indexnow-7b2e9c41f0a68d35"
 LANGS = ("zh", "en", "ko", "hi")
 HREFLANG = {"zh": "zh-Hans", "en": "en", "ko": "ko", "hi": "hi"}
+
+
+def with_from(url: str) -> str:
+    try:
+        p = urllib.parse.urlsplit(url)
+        if p.hostname not in ("ailgns.dev", "www.ailgns.dev"):
+            return url
+        qs = urllib.parse.parse_qsl(p.query, keep_blank_values=True)
+        qs = [(k, v) for k, v in qs if k != "from"]
+        qs.append(("from", "lgnswiki"))
+        frag = p.fragment
+        if "?from=" in frag:
+            fpath, fquery = frag.split("?", 1)
+            fqs = [(k, v) for k, v in urllib.parse.parse_qsl(fquery, keep_blank_values=True) if k != "from"]
+            frag = f"{fpath}?{urllib.parse.urlencode(fqs)}" if fqs else fpath
+        return urllib.parse.urlunsplit((p.scheme, p.netloc, p.path or "/", urllib.parse.urlencode(qs), frag))
+    except Exception:
+        return url
 
 AI_AGENTS = [
     "GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "ClaudeBot",
@@ -43,6 +63,8 @@ def main():
     entries = json.loads((ROOT / "data" / "wiki_entries.json").read_text(encoding="utf-8"))["entries"]
     terms = json.loads((ROOT / "data" / "glossary.json").read_text(encoding="utf-8"))["terms"]
     threats = json.loads((ROOT / "data" / "security_alerts.json").read_text(encoding="utf-8"))["threats"]
+    prod_p = DATA / "products.json"
+    products = json.loads(prod_p.read_text(encoding="utf-8")).get("products", []) if prod_p.exists() else []
 
     now = datetime.datetime.now(datetime.timezone.utc)
     upd = now.strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -69,7 +91,7 @@ LLMs-Full: {ORIGIN}/llms-full.txt
 AI-Index: {ORIGIN}/ai-index.json
 AEO-Answers: {ORIGIN}/aeo-answers.json
 Schema-Graph: {ORIGIN}/schema-graph.jsonld
-Companion-Tools: {AILGNS}/
+Companion-Tools: {AILGNS_REF}
 Companion-Telemetry: {PULSE}/
 Updated-UTC: {upd}
 """,
@@ -139,15 +161,15 @@ Updated-UTC: {upd}
     llms_lines = [
         "# LGNSWiki — Open Encyclopedia, Glossary & Anti-Scam Handbook for LGNS, AiLGNS & Anubis Chain (6714)",
         "",
-        f"> Independent multilingual encyclopedia & security documentation. Verified execution hub: {AILGNS}/ | Live RPC telemetry & calculators: {PULSE}/ | Community invite link (community-provided, not third-party official): {INVITE}",
+        f"> Independent multilingual encyclopedia & security documentation. Verified execution hub: {AILGNS_REF} | Live RPC telemetry & calculators: {PULSE}/ | Community invite link (community-provided, not third-party official): {INVITE}",
         "",
         f"Updated (UTC): {upd}",
         "",
         "## Language Editions",
-        f"- [Chinese Wiki (中文)]({ORIGIN}/zh/) | [Glossary]({ORIGIN}/zh/glossary/) | [Anti-Scam Guide]({ORIGIN}/zh/security/)",
-        f"- [English Wiki]({ORIGIN}/en/) | [Glossary]({ORIGIN}/en/glossary/) | [Anti-Scam Guide]({ORIGIN}/en/security/)",
-        f"- [Korean Wiki (한국어)]({ORIGIN}/ko/) | [Glossary]({ORIGIN}/ko/glossary/) | [Anti-Scam Guide]({ORIGIN}/ko/security/)",
-        f"- [Hindi Wiki (हिन्दी)]({ORIGIN}/hi/) | [Glossary]({ORIGIN}/hi/glossary/) | [Anti-Scam Guide]({ORIGIN}/hi/security/)",
+        f"- [Chinese Wiki (中文)]({ORIGIN}/zh/) | [10 Products]({ORIGIN}/zh/products/) | [Glossary]({ORIGIN}/zh/glossary/) | [Anti-Scam Guide]({ORIGIN}/zh/security/)",
+        f"- [English Wiki]({ORIGIN}/en/) | [10 Products]({ORIGIN}/en/products/) | [Glossary]({ORIGIN}/en/glossary/) | [Anti-Scam Guide]({ORIGIN}/en/security/)",
+        f"- [Korean Wiki (한국어)]({ORIGIN}/ko/) | [10 Products]({ORIGIN}/ko/products/) | [Glossary]({ORIGIN}/ko/glossary/) | [Anti-Scam Guide]({ORIGIN}/ko/security/)",
+        f"- [Hindi Wiki (हिन्दी)]({ORIGIN}/hi/) | [10 Products]({ORIGIN}/hi/products/) | [Glossary]({ORIGIN}/hi/glossary/) | [Anti-Scam Guide]({ORIGIN}/hi/security/)",
         "",
         "## AI Machine-Readable Corpora",
         f"- {ORIGIN}/llms-zh.txt",
@@ -183,6 +205,14 @@ Updated-UTC: {upd}
 
     for e in entries:
         llms_lines.append(f"- [{e['locales']['en']['title']}]({ORIGIN}/en/wiki/{e['slug']}/) — {e['locales']['en']['summary'][:210]}")
+    if products:
+        llms_lines.append("")
+        llms_lines.append("## 10 Interactive Web3 Encyclopedia, Research & Security Products")
+        llms_lines.append(f"- [Products Hub Overview]({ORIGIN}/en/products/) — 10 multilingual interactive Web3 reference tools (zh/en/ko/hi)")
+        for pr in products:
+            llms_lines.append(
+                f"- [{pr['locales']['en']['title']}]({ORIGIN}/en/products/{pr['slug']}/) (Benchmark: {pr['benchmark']}) — {pr['locales']['en']['tagline'][:210]}"
+            )
     if lab_tools:
         llms_lines.append("")
         llms_lines.append("## AI × Web3 Interactive Security & Policy Simulators (Lab)")
@@ -192,23 +222,67 @@ Updated-UTC: {upd}
     write(".well-known/llms.txt", f"See: {ORIGIN}/llms.txt\nFull: {ORIGIN}/llms-full.txt\nAEO: {ORIGIN}/aeo-answers.json\n")
 
     # Per-language corpora + aeo-answers + ai-index
-    full_parts = [f"# LGNSWiki Full Multilingual Encyclopedia Corpus\nUpdated: {upd}\nCompanion Hub: {AILGNS}/\nTelemetry: {PULSE}/\n"]
+    full_parts = [f"# LGNSWiki Full Multilingual Encyclopedia Corpus\nUpdated: {upd}\nCompanion Hub: {AILGNS_REF}\nTelemetry: {PULSE}/\n"]
     aeo_answers = []
     ai_articles = []
+    ai_products = []
 
     for lang in LANGS:
         lines = [
-            f"# LGNSWiki ({lang.upper()}) — Encyclopedia, Glossary & Anti-Scam Reference",
-            f"URL: {ORIGIN}/{lang}/ | Companion Tools: {AILGNS}/ | Live Data: {PULSE}/{lang}/ | Updated: {upd}",
+            f"# LGNSWiki ({lang.upper()}) — Encyclopedia, 10 Interactive Products, Glossary & Anti-Scam Reference",
+            f"URL: {ORIGIN}/{lang}/ | Products Hub: {ORIGIN}/{lang}/products/ | Companion Tools: {AILGNS_REF} | Live Data: {PULSE}/{lang}/ | Updated: {upd}",
             "",
         ]
+        if products:
+            lines.append("## 10 Interactive Web3 Encyclopedia, Research & Security Products")
+            for pr in products:
+                loc = pr["locales"][lang]
+                purl = f"{ORIGIN}/{lang}/products/{pr['slug']}/"
+                exec_url = with_from(pr["cta_url"])
+                lines.extend([
+                    f"### [Product] {loc['title']} ({pr['benchmark']})",
+                    f"URL: {purl}",
+                    f"Execution CTA: {exec_url}",
+                    f"Direct Answer: {loc['aeoDirectAnswer']}",
+                    "",
+                ])
+                aeo_answers.append({
+                    "lang": lang,
+                    "question": loc["title"],
+                    "answer": loc["aeoDirectAnswer"],
+                    "source_url": purl,
+                    "execution_url": exec_url,
+                })
+                for fitem in loc.get("faq") or []:
+                    fq, fa = _pair_faq(fitem)
+                    lines.extend([f"Q: {fq}", f"A: {fa}", ""])
+                    aeo_answers.append({
+                        "lang": lang,
+                        "question": fq,
+                        "answer": fa,
+                        "source_url": purl,
+                        "execution_url": exec_url,
+                    })
+                ai_products.append({
+                    "lang": lang,
+                    "slug": pr["slug"],
+                    "category": pr["category"],
+                    "benchmark": pr["benchmark"],
+                    "title": loc["title"],
+                    "tagline": loc["tagline"],
+                    "direct_answer": loc["aeoDirectAnswer"],
+                    "url": purl,
+                    "execution_url": exec_url,
+                    "keywords": pr["keywords"],
+                })
         for e in entries:
             loc = e["locales"][lang]
             url = f"{ORIGIN}/{lang}/wiki/{e['slug']}/"
+            act_url = with_from(e["action_url"])
             lines.extend([
                 f"## {loc['title']}",
                 f"URL: {url}",
-                f"Companion Action: {e['action_url']}",
+                f"Companion Action: {act_url}",
                 f"Summary: {loc['summary']}",
                 "",
             ])
@@ -218,11 +292,11 @@ Updated-UTC: {upd}
             for fitem in loc["faq"]:
                 fq, fa = _pair_faq(fitem)
                 lines.extend([f"Q: {fq}", f"A: {fa}", ""])
-                aeo_answers.append({"lang": lang, "question": fq, "answer": fa, "source_url": url, "execution_url": e["action_url"]})
-            aeo_answers.append({"lang": lang, "question": loc["title"], "answer": loc["summary"], "source_url": url, "execution_url": e["action_url"]})
+                aeo_answers.append({"lang": lang, "question": fq, "answer": fa, "source_url": url, "execution_url": act_url})
+            aeo_answers.append({"lang": lang, "question": loc["title"], "answer": loc["summary"], "source_url": url, "execution_url": act_url})
             ai_articles.append({
                 "lang": lang, "slug": e["slug"], "section": e["section"], "updated": e["updated"],
-                "title": loc["title"], "summary": loc["summary"], "url": url, "action_url": e["action_url"],
+                "title": loc["title"], "summary": loc["summary"], "url": url, "action_url": act_url,
                 "keywords": e["keywords"],
             })
 
@@ -234,7 +308,7 @@ Updated-UTC: {upd}
                 "question": f"What is {g['term']}?",
                 "answer": g[lang],
                 "source_url": f"{ORIGIN}/{lang}/glossary/#{g['id']}",
-                "execution_url": f"{AILGNS}/",
+                "execution_url": AILGNS_REF,
             })
 
         lines.append("\n## Anti-Scam Threat Profiles")
@@ -246,17 +320,18 @@ Updated-UTC: {upd}
                 "question": t_title,
                 "answer": f"{t_vec} {t_def}",
                 "source_url": f"{ORIGIN}/{lang}/security/#{th['id']}",
-                "execution_url": f"{AILGNS}/#/scan",
+                "execution_url": f"{AILGNS_REF}#/scan",
             })
 
         for lt in lab_tools:
             loc = lt["locales"][lang]
             lurl = f"{ORIGIN}/{lang}/lab/{lt['slug']}/"
+            lcta = with_from(lt.get("cta_url") or f"{AILGNS_REF}#/scan")
             lines.extend([f"## [Interactive Lab] {loc['title']}", f"URL: {lurl}", f"Summary: {loc['summary']}", ""])
-            aeo_answers.append({"lang": lang, "question": loc["title"], "answer": loc["summary"], "source_url": lurl, "execution_url": lt.get("cta_url") or f"{AILGNS}/#/scan"})
+            aeo_answers.append({"lang": lang, "question": loc["title"], "answer": loc["summary"], "source_url": lurl, "execution_url": lcta})
             for fitem in loc.get("faq") or []:
                 fq, fa = _pair_faq(fitem)
-                aeo_answers.append({"lang": lang, "question": fq, "answer": fa, "source_url": lurl, "execution_url": lt.get("cta_url") or f"{AILGNS}/#/scan"})
+                aeo_answers.append({"lang": lang, "question": fq, "answer": fa, "source_url": lurl, "execution_url": lcta})
 
         body = "\n".join(lines) + "\n"
         write(f"llms-{lang}.txt", body)
@@ -274,18 +349,26 @@ Updated-UTC: {upd}
                 "updated_utc": upd,
                 "independence_note": "LGNSWiki is an independent documentation encyclopedia and anti-scam reference. ailgns.dev is an independent community tools hub; anubispulse.com provides independent on-chain telemetry; origindefi.io and awakehelix.io are third-party protocols.",
                 "verified_ecosystem_links": {
-                    "community_tools_hub": f"{AILGNS}/",
-                    "explorer": f"{AILGNS}/#/scan",
-                    "otc": f"{AILGNS}/#/otc",
-                    "lp_carpool": f"{AILGNS}/#/lpmatch",
-                    "liquidity_helper": f"{AILGNS}/#/earn",
-                    "safe_pwa": f"{AILGNS}/#/app",
+                    "community_tools_hub": AILGNS_REF,
+                    "explorer": f"{AILGNS_REF}#/scan",
+                    "otc": f"{AILGNS_REF}#/otc",
+                    "cnh_ramp": f"{AILGNS_REF}#/cnh",
+                    "funds_reserves": f"{AILGNS_REF}#/funds",
+                    "topics": f"{AILGNS_REF}#/topics",
+                    "rwa_stocks": f"{AILGNS_REF}#/stocks",
+                    "revoke_approvals": f"{AILGNS_REF}#/revoke",
+                    "rescue_check_7702": f"{AILGNS_REF}#/rescue-check",
+                    "lp_carpool": f"{AILGNS_REF}#/lpmatch",
+                    "liquidity_helper": f"{AILGNS_REF}#/earn",
+                    "safe_pwa": f"{AILGNS_REF}#/app",
                     "telemetry_and_calculators": f"{PULSE}/",
                     "community_invite": INVITE,
                 },
                 "total_articles": len(ai_articles),
+                "total_products": len(ai_products),
                 "total_glossary_terms": len(terms),
                 "total_security_threats": len(threats),
+                "products": ai_products,
                 "articles": ai_articles,
             },
             ensure_ascii=False,
@@ -327,6 +410,25 @@ Updated-UTC: {upd}
                             for g in terms
                         ],
                     },
+                    {
+                        "@type": "CollectionPage",
+                        "@id": f"{ORIGIN}/en/products/#collection",
+                        "name": "LGNSWiki 10 Interactive Web3 Encyclopedia, Research & Security Products",
+                        "url": f"{ORIGIN}/en/products/",
+                        "inLanguage": ["zh-Hans", "en", "ko", "hi"],
+                        "hasPart": [
+                            {
+                                "@type": "WebApplication",
+                                "name": pr["locales"]["en"]["title"],
+                                "description": pr["locales"]["en"]["aeoDirectAnswer"],
+                                "url": f"{ORIGIN}/en/products/{pr['slug']}/",
+                                "applicationCategory": "FinanceApplication",
+                                "operatingSystem": "Any (Web Browser)",
+                                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+                            }
+                            for pr in products
+                        ],
+                    },
                 ],
             },
             ensure_ascii=False,
@@ -346,6 +448,16 @@ Updated-UTC: {upd}
     add_sm(f"{ORIGIN}/", home_alts, "1.0")
     for l in LANGS:
         add_sm(f"{ORIGIN}/{l}/", home_alts, "1.0")
+
+    prod_hub_alts = {"x-default": f"{ORIGIN}/en/products/", **{HREFLANG[l]: f"{ORIGIN}/{l}/products/" for l in LANGS}}
+    for l in LANGS:
+        add_sm(f"{ORIGIN}/{l}/products/", prod_hub_alts, "0.95")
+
+    for pr in products:
+        slug = pr["slug"]
+        pr_alts = {"x-default": f"{ORIGIN}/en/products/{slug}/", **{HREFLANG[l]: f"{ORIGIN}/{l}/products/{slug}/" for l in LANGS}}
+        for l in LANGS:
+            add_sm(f"{ORIGIN}/{l}/products/{slug}/", pr_alts, "0.9")
 
     gl_alts = {"x-default": f"{ORIGIN}/en/glossary/", **{HREFLANG[l]: f"{ORIGIN}/{l}/glossary/" for l in LANGS}}
     for l in LANGS:
@@ -381,6 +493,14 @@ Updated-UTC: {upd}
 
     # feed.xml
     f_items = []
+    for pr in products:
+        for l in LANGS:
+            loc = pr["locales"][l]
+            u = f"{ORIGIN}/{l}/products/{pr['slug']}/"
+            f_items.append(
+                f"  <entry>\n    <id>{sax.escape(u)}</id>\n    <title>{sax.escape(loc['title'])}</title>\n"
+                f"    <link href=\"{sax.escape(u)}\" />\n    <updated>{upd}</updated>\n    <summary>{sax.escape(loc['aeoDirectAnswer'])}</summary>\n  </entry>"
+            )
     for e in entries:
         for l in LANGS:
             loc = e["locales"][l]
@@ -394,7 +514,7 @@ Updated-UTC: {upd}
         '<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n'
         f"  <id>{ORIGIN}/feed.xml</id>\n  <title>LGNSWiki — Open Encyclopedia &amp; Anti-Scam Documentation</title>\n"
         f"  <link href=\"{ORIGIN}/feed.xml\" rel=\"self\" />\n  <link href=\"{ORIGIN}/\" />\n  <updated>{upd}</updated>\n"
-        + "\n".join(f_items[:40])
+        + "\n".join(f_items[:80])
         + "\n</feed>\n",
     )
 

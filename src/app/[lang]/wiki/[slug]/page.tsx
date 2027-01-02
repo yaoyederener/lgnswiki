@@ -10,6 +10,7 @@ import {
   PULSE_ORIGIN,
   SITE_ORIGIN,
   WIKI_UI,
+  withLgnsWikiFrom,
   type Lang,
 } from "@/lib/i18n";
 import { WikiShell } from "@/components/WikiShell";
@@ -67,6 +68,8 @@ export default async function WikiArticlePage({
   const t = WIKI_UI[l];
   const loc = entry.locales[l];
   const canonical = `${SITE_ORIGIN}/${l}/wiki/${slug}/`;
+  const actionUrl = withLgnsWikiFrom(entry.action_url);
+  const scanUrl = `${AILGNS_ORIGIN}/?from=lgnswiki#/scan`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -85,7 +88,7 @@ export default async function WikiArticlePage({
           "@type": "SpeakableSpecification",
           cssSelector: ["[data-speakable='true']", "h1"],
         },
-        citation: [entry.action_url, `${AILGNS_ORIGIN}/#/scan`, `${PULSE_ORIGIN}/${l}/`],
+        citation: [actionUrl, scanUrl, `${PULSE_ORIGIN}/${l}/`],
       },
       {
         "@type": "FAQPage",
@@ -143,7 +146,7 @@ export default async function WikiArticlePage({
             </p>
             <div className="mt-4 flex flex-wrap gap-2.5">
               <a
-                href={entry.action_url}
+                href={actionUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="wk-btn-primary"
@@ -194,23 +197,23 @@ export default async function WikiArticlePage({
             <ul className="mt-2.5 space-y-1.5">
               <li>
                 <a
-                  href={entry.action_url}
+                  href={actionUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 font-medium text-[var(--wk-cobalt)] no-underline hover:underline"
                 >
-                  {entry.action_url}
+                  {actionUrl}
                   <ArrowUpRight className="h-3 w-3" />
                 </a>
               </li>
               <li>
                 <a
-                  href={`${AILGNS_ORIGIN}/#/scan`}
+                  href={scanUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 font-medium text-[var(--wk-cobalt)] no-underline hover:underline"
                 >
-                  https://ailgns.dev/#/scan (Anubis Chain Explorer)
+                  https://ailgns.dev/?from=lgnswiki#/scan (Anubis Chain Explorer)
                   <ArrowUpRight className="h-3 w-3" />
                 </a>
               </li>

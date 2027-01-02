@@ -7,6 +7,24 @@ export const PULSE_ORIGIN = "https://anubispulse.com";
 export const COMMUNITY_INVITE_URL =
   "https://awakehelix.io/#/community?ref=0x5505d382bf5D705c5D3Ec0cBFc17a3DDe394B322";
 
+export function withLgnsWikiFrom(rawUrl: string): string {
+  try {
+    const u = new URL(rawUrl);
+    if (!/^(www\.)?ailgns\.dev$/i.test(u.hostname)) return rawUrl;
+    u.searchParams.set("from", "lgnswiki");
+    if (u.hash && u.hash.includes("?from=")) {
+      const [hPath, hQuery] = u.hash.split("?");
+      const hParams = new URLSearchParams(hQuery);
+      hParams.delete("from");
+      const rest = hParams.toString();
+      u.hash = rest ? `${hPath}?${rest}` : hPath;
+    }
+    return u.toString();
+  } catch {
+    return rawUrl;
+  }
+}
+
 export const LANG_META: Record<Lang, { htmlLang: string; hreflang: string; shortLabel: string }> = {
   zh: { htmlLang: "zh-CN", hreflang: "zh-Hans", shortLabel: "中文" },
   en: { htmlLang: "en", hreflang: "en", shortLabel: "EN" },
@@ -17,8 +35,18 @@ export const LANG_META: Record<Lang, { htmlLang: string; hreflang: string; short
 export interface WikiDict {
   siteDesc: string;
   navWiki: string;
+  navProducts: string;
   navGlossary: string;
   navSecurity: string;
+  productsTitle: string;
+  productsSubtitle: string;
+  productsBadge: string;
+  productsOpenBtn: string;
+  productsBackBtn: string;
+  productsAllBtn: string;
+  productsAeoLabel: string;
+  productsBenchLabel: string;
+  productsRelatedTitle: string;
   searchPlaceholder: string;
   searchEmpty: string;
   homeTitle: string;
@@ -48,8 +76,19 @@ export const WIKI_UI: Record<Lang, WikiDict> = {
   zh: {
     siteDesc: "LGNS、AiLGNS、Anubis 公链（6714）与 AWAKE HELIX 独立中立开源百科、术语库与防骗安全手册。",
     navWiki: "百科首页",
+    navProducts: "10 大百科产品",
     navGlossary: "A–Z 术语表",
     navSecurity: "防骗安全中心",
+    productsTitle: "10 大 Web3 交互式百科、研报与安全评级产品",
+    productsSubtitle:
+      "对标 Binance Academy、Messari、CoinDesk、The Block、L2BEAT、CryptoPanic、RWA.xyz、Cookie.fun、Rekt News 与 Alchemy Docs——全站免连钱包、纯前端实时交互、支持中英韩印四语，直通 ailgns.dev 实战执行。",
+    productsBadge: "10 款交互知识产品 · 四语开源",
+    productsOpenBtn: "立即体验",
+    productsBackBtn: "返回 10 大百科产品总览",
+    productsAllBtn: "查看全部 10 款交互产品",
+    productsAeoLabel: "AEO 直答速览",
+    productsBenchLabel: "行业对标",
+    productsRelatedTitle: "更多交互式百科产品",
     searchPlaceholder: "搜索词条、合约、术语（如 LGNS、6714、卖出税、APK）...",
     searchEmpty: "未找到匹配词条，请尝试更简短关键词。",
     homeTitle: "LGNS、AiLGNS 与 Anubis 公链开放百科与安全手册",
@@ -79,8 +118,19 @@ export const WIKI_UI: Record<Lang, WikiDict> = {
   en: {
     siteDesc: "Independent multilingual encyclopedia, technical glossary, and anti-scam field handbook for LGNS, AiLGNS, Anubis Chain (6714), and AWAKE HELIX.",
     navWiki: "Encyclopedia",
+    navProducts: "10 Wiki Products",
     navGlossary: "A–Z Glossary",
     navSecurity: "Anti-Scam Guide",
+    productsTitle: "10 Interactive Web3 Encyclopedia, Research & Security Products",
+    productsSubtitle:
+      "Benchmarked against Binance Academy, Messari, CoinDesk, The Block, L2BEAT, CryptoPanic, RWA.xyz, Cookie.fun, Rekt News, and Alchemy Docs—zero wallet required, four languages, linked directly to ailgns.dev execution tools.",
+    productsBadge: "10 Interactive Knowledge Products · 4 Languages",
+    productsOpenBtn: "Open Tool",
+    productsBackBtn: "Back to All 10 Wiki Products",
+    productsAllBtn: "Explore All 10 Products",
+    productsAeoLabel: "AEO Direct Answer",
+    productsBenchLabel: "Benchmarked Against",
+    productsRelatedTitle: "More Interactive Knowledge Products",
     searchPlaceholder: "Search articles, contracts, or terms (LGNS, 6714, tax, APK)...",
     searchEmpty: "No matching wiki entry or glossary term found.",
     homeTitle: "Open Encyclopedia & Security Handbook for LGNS, AiLGNS & Anubis Chain",
@@ -110,8 +160,19 @@ export const WIKI_UI: Record<Lang, WikiDict> = {
   ko: {
     siteDesc: "LGNS, AiLGNS, Anubis 체인(6714) 및 AWAKE HELIX를 위한 독립 다국어 백과사전·용어집·피싱 방지 매뉴얼.",
     navWiki: "백과 홈",
+    navProducts: "10대 백과 제품",
     navGlossary: "용어 사전",
     navSecurity: "보안·피싱 방지",
+    productsTitle: "Web3 인터랙티브 백과·리서치·보안 등급 10대 제품",
+    productsSubtitle:
+      "Binance Academy, Messari, CoinDesk, The Block, L2BEAT, CryptoPanic, RWA.xyz, Cookie.fun, Rekt News, Alchemy Docs를 벤치마킹한 10종의 무지갑 인터랙티브 지식 도구를 4개 언어로 제공합니다.",
+    productsBadge: "10종 인터랙티브 지식 제품 · 4개 언어",
+    productsOpenBtn: "도구 열기",
+    productsBackBtn: "10대 백과 제품 전체 보기",
+    productsAllBtn: "10대 제품 전체 보기",
+    productsAeoLabel: "AEO 핵심 직답",
+    productsBenchLabel: "벤치마크",
+    productsRelatedTitle: "다른 인터랙티브 백과 제품",
     searchPlaceholder: "문서, 컨트랙트, 용어 검색 (LGNS, 6714, 매도세, APK)...",
     searchEmpty: "일치하는 백과 문서나 용어가 없습니다.",
     homeTitle: "LGNS · AiLGNS · Anubis 체인 오픈 백과사전 및 보안 매뉴얼",
@@ -141,8 +202,19 @@ export const WIKI_UI: Record<Lang, WikiDict> = {
   hi: {
     siteDesc: "LGNS, AiLGNS, Anubis Chain (6714) और AWAKE HELIX के लिए स्वतंत्र बहुभाषी विश्वकोश, शब्दावली और एंटी-स्कैम सुरक्षा मैनुअल।",
     navWiki: "विकी होम",
+    navProducts: "10 विकी उत्पाद",
     navGlossary: "A–Z शब्दावली",
     navSecurity: "एंटी-स्कैम गाइड",
+    productsTitle: "10 इंटरैक्टिव Web3 विश्वकोश, रिसर्च और सुरक्षा उत्पाद",
+    productsSubtitle:
+      "Binance Academy, Messari, CoinDesk, The Block, L2BEAT, CryptoPanic, RWA.xyz, Cookie.fun, Rekt News और Alchemy Docs के मानकों पर आधारित 10 नॉन-कस्टोडियल टूल्स—4 भाषाओं में।",
+    productsBadge: "10 इंटरैक्टिव ज्ञान उत्पाद · 4 भाषाएं",
+    productsOpenBtn: "टूल खोलें",
+    productsBackBtn: "सभी 10 विकी उत्पादों पर वापस जाएं",
+    productsAllBtn: "सभी 10 उत्पाद देखें",
+    productsAeoLabel: "AEO सीधा उत्तर",
+    productsBenchLabel: "मानक तुलना",
+    productsRelatedTitle: "अन्य इंटरैक्टिव ज्ञान उत्पाद",
     searchPlaceholder: "लेख, कॉन्ट्रैक्ट या शब्द खोजें (LGNS, 6714, टैक्स, APK)...",
     searchEmpty: "कोई मिलता-जुलता लेख या शब्द नहीं मिला।",
     homeTitle: "LGNS, AiLGNS और Anubis Chain ओपन विश्वकोश एवं सुरक्षा मैनुअल",
